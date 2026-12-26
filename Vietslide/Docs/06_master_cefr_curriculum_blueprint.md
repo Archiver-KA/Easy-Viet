@@ -1,16 +1,29 @@
-# Master CEFR Curriculum Blueprint (Pre-A1 $\rightarrow$ C2) — VietSlide
+# Master CEFR Curriculum Blueprint (Pre-A1 $\rightarrow$ C2) — Easy Việt
 
 Tài liệu quy hoạch tổng thể toàn bộ giáo trình Tiếng Việt cho người nước ngoài theo chuẩn **Khung năng lực tiếng Việt 6 bậc (Thông tư 17/2015/TT-BGDĐT)** tương thích **CEFR (A1–C2)**, bổ sung Module Nhập môn Ngữ âm (Pre-A1), Đời sống hiện đại và các bài kiểm tra chuyển bậc (Milestone Boss Nodes).
 
-## 1. Cấu trúc Phân kỳ Phát hành (Release Phases)
+## 1. Phân kỳ phát hành (đã đồng bộ 2026-12-26)
 
-Toàn bộ **50 Nodes** từ Pre-A1 đến C2 được định danh cố định ngay từ đầu trong `07_Master_Curriculum_Nodes_A1_to_C2.csv` và gắn cờ `release_phase` để triển khai theo từng giai đoạn mà không phá vỡ dữ liệu cũ:
+Nguồn duy nhất của graph và chỉ tiêu từ vựng là CSV 07; matrix 04 giữ chỉ tiêu phiên/slide. 11 arc gồm 9 tuyến chủ đề, nhập môn và tổng kiểm tra. 50 node được giữ nguyên ID, parent, layer, tier và phase. Các số là mục tiêu sản xuất, không phải số nội dung đã hoàn thành.
 
-| Giai đoạn | Số Tuyến (Arcs) | Số Nodes | Cấp độ CEFR phủ | Vốn từ tích lũy | Trọng tâm tính năng |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **`v1.0` (MVP)** | 3 Tuyến + Nhập môn | **20 Nodes** | Pre-A1 $\rightarrow$ B2 (mẫu) | ~360 từ cốt lõi | Nhập môn 6 thanh điệu & Telex, Bản đồ VN, Slide-as-Code, Google Auth, Mastery Gate 75–80%, Boss A1, Creem Quota, `ts-fsrs`, Pre-generated TTS. |
-| **`v1.1` (Mở rộng)** | +2 Tuyến (tổng 5) | +14 Nodes (tổng 33) | Củng cố A2–B2 + Boss A2/B2 | ~1.600 từ | Thêm tuyến Miền Tây, Hạ Long, Đời sống (Grab/QR/Gia đình), Micro ASR chấm thanh điệu, giọng Miền Nam. |
-| **`v2.0` (Toàn diện)** | +3 Tuyến (tổng 8) | +17 Nodes (tổng 50) | Chuyên sâu C1–C2 | ~4.500+ từ | Tuyến Công sở, Văn hóa–Thành ngữ, Thời sự–Pháp lý, AI Roleplay Tutor (LLM + Streaming TTS). |
+| Release | Node mới | Tổng node | Phiên mới | Mục từ mới | Mục từ tích lũy | Slide dự kiến mới |
+|---|---:|---:|---:|---:|---:|---:|
+| v1.0 | 19 | 19 | 170 | 1.360 | 1.360 | 1.020 |
+| v1.1 | 16 | 35 | 156 | 1.241 | 2.601 | 936 |
+| v2.0 | 15 | 50 | 250 | 1.934 | 4.535 | 1.500 |
+| Tổng | 50 | 50 | 576 | 4.535 | 4.535 | 3.456 |
+
+| Cấp | Phiên | Mục từ mới | Mục từ tích lũy |
+|---|---:|---:|---:|
+| Pre-A1 | 6 | 35 | 35 |
+| A1 | 60 | 500 | 535 |
+| A2 | 80 | 650 | 1.185 |
+| B1 | 100 | 800 | 1.985 |
+| B2 | 110 | 850 | 2.835 |
+| C1 | 110 | 875 | 3.710 |
+| C2 | 110 | 825 | 4.535 |
+
+Mục tiêu tổng: 180 chủ điểm ngữ pháp, 1.000 mẫu câu, 600 hội thoại, 6.000–9.000 câu hỏi/bài luyện. 3.456 slide nằm trong khoảng 3.000–4.000. Mục tiêu được duyệt không phải định mức CEFR; 4.535 chưa phải catalog item duy nhất đã kiểm định. Chi tiết 50 node trong 13b; v1.0 index 13. Không thêm node chỉ để khớp số đếm cũ. Roadmap ASR, giọng vùng miền, AI Tutor, Slide Studio vẫn là roadmap, không xác nhận triển khai.
 
 ## 2. Lộ trình Sư phạm từ Pre-A1 đến C2
 
@@ -20,9 +33,9 @@ Toàn bộ **50 Nodes** từ Pre-A1 đến C2 được định danh cố định
 
 ### Bậc 1 — A1 (Sơ cấp Sinh tồn & Đời sống Cơ bản)
 - **Mục tiêu giao tiếp:** Chào hỏi đúng vai vế, gọi đồ ăn/thức uống, đếm số, hỏi giờ/ngày tháng, giao tiếp gia đình và đặt xe/chuyển khoản QR.
-- **Trọng tâm ngữ âm:** Củng cố 6 thanh điệu chuẩn Bắc qua biểu đồ cao độ SVG.
+- **Trọng tâm ngữ âm:** Củng cố sáu thanh điệu bằng mẫu giọng Bắc được ghi nhãn qua biểu đồ cao độ SVG.
 - **Trọng tâm ngữ pháp:** Đại từ nhân xưng cơ bản (*cô–cháu, anh–em, bạn–tôi*), từ chỉ loại (*ly, tô, cái*), cấu trúc câu khẳng định/nghi vấn đơn (*"Cho cháu một ly..."*).
-- **Checkpoint:** Vượt qua **Boss Node A1** (tổng hợp nghe – ghép câu – gõ Telex) đạt $\ge 80\%$ để mở khóa hoàn toàn cấp độ A2.
+- **Checkpoint:** Vượt qua **Boss Node A1** (tổng hợp nghe – ghép câu – gõ Telex) đạt $\ge 80\%$ ; việc mở khóa tuân graph cha–con hiện có, không đồng nghĩa đạt CEFR A1.
 
 ### Bậc 2 — A2 (Sơ cấp Giao tiếp Hàng ngày)
 - **Mục tiêu giao tiếp:** Hỏi đường, thanh toán tiền mặt (tiền Polymer), mua sắm, mô tả kích cỡ và màu sắc, đặt phòng/xe, đọc hiểu tin nhắn và biển báo ngắn.
@@ -39,7 +52,7 @@ Toàn bộ **50 Nodes** từ Pre-A1 đến C2 được định danh cố định
 - **Mục tiêu giao tiếp:** Trò chuyện với người dân địa phương tại vùng nguyên liệu/làng nghề, hiểu câu chuyện lịch sử và văn hóa.
 - **Trọng tâm ngữ âm:** Làm quen **phương ngữ Bắc – Trung – Nam** (biến âm và từ vựng địa phương).
 - **Trọng tâm ngữ pháp:** Từ láy tượng hình/tượng thanh (*thoang thoảng, lung linh*), thành ngữ giao tiếp phổ biến, diễn đạt quan điểm cá nhân mạch lạc.
-- **Checkpoint:** Vượt qua **Boss Node B1–B2** đạt $\ge 80\%$ trước khi lên nhóm Cao cấp.
+- **Checkpoint:** Vượt qua **Boss Node B1–B2** đạt $\ge 80\%$ ; không mặc định là cổng toàn cấp nếu graph chưa khai báo.
 
 ### Bậc 5 — C1 (Cao cấp Chuyên môn & Công sở)
 - **Mục tiêu giao tiếp:** Làm việc trong môi trường công sở Việt Nam, thuyết trình, đàm phán hợp đồng, đọc hiểu tin tức kinh tế – xã hội.
@@ -51,7 +64,7 @@ Toàn bộ **50 Nodes** từ Pre-A1 đến C2 được định danh cố định
 
 ## 3. Quy tắc Quản trị Dữ liệu Khi Sản xuất
 1. **Định danh bất biến:** `node_id` và `vocab_id` không bao giờ đổi tên sau khi đã phát hành để bảo toàn lịch sử `UserNodeProgress` và thẻ `ts-fsrs`.
-2. **Chống trùng lặp từ vựng (`introduced_in_node_id`):** Mỗi từ vựng chỉ được gắn vào duy nhất 1 Node khai sinh. Các Node cấp cao hơn tái sử dụng lại từ cũ ở dạng đọc hiểu nhưng không tạo thẻ FSRS mới.
+2. **Chống trùng lặp từ vựng (`introduced_in_node_id`):** Mỗi từ vựng chỉ được gắn vào duy nhất 1 Node khai sinh. Các Node cấp cao hơn tái sử dụng lại từ cũ để đọc, nghe, nói, viết phù hợp mục tiêu nhưng không tạo thẻ FSRS mới.
 3. **Phân luồng sản xuất Asset (`asset_strategy`):**
    - `open_source_recolor`: Tải SVG nguồn mở (CC0/MIT) và đổi màu theo `05_Design_Style_Guide.md`.
    - `custom_pipeline`: Tạo ảnh PNG theo Style Guide $\rightarrow$ `baidu/Unlimited-SVG` $\rightarrow$ Opus 5/5.5 gắn `<g id="hotspot_...">`.
