@@ -1,0 +1,76 @@
+// Offline authoring validation; no runtime DB or network writes.
+import { readFileSync } from "node:fs";
+function parseCSV(input) {
+  const text=input.replace(/^\uFEFF/,"");let rows=[],row=[],field="",quoted=false,closed=false;
+  for(let i=0;i<text.length;i++){
+    let c=text[i];
+    if(quoted){if(c==='"'){if(text[i+1]==='"'){field+='"';i++}else{quoted=false;closed=true}}else field+=c;continue}
+    if(closed&&c!==","&&c!=="\n"&&c!=="\r")throw Error("Unexpected character after closing quote");
+    if(c==='"'){if(field.length||closed)throw Error("Unexpected opening quote");quoted=true;continue}
+    if(c===","){row.push(field);field="";closed=false;continue}
+    if(c==="\n"||c==="\r"){if(c==="\r"&&text[i+1]==="\n")i++;row.push(field);rows.push(row);row=[];field="";closed=false;continue}
+    field+=c
+  }
+  if(quoted)throw Error("Unclosed quoted field");
+  if(field.length||row.length||closed){row.push(field);rows.push(row)}
+  const head=rows.shift();if(!head||new Set(head).size!==head.length)throw Error("Invalid CSV header");
+  if(rows.some(r=>r.length!==head.length))throw Error("CSV column mismatch");
+  return rows.map(r=>Object.fromEntries(head.map((k,i)=>[k,r[i]])));
+}
+function validate(catalog,master,matrix,syllabus,opts={}) {
+  const errors=[],nodes=new Map(master.map(r=>[r.node_id,r])),mat=new Map(matrix.map(r=>[r.node_id,r])),counts={},sessionCounts={},ids=new Map(),keys=new Set(),surfaces=new Map(),plans=new Map(),checks={};
+  const fail=(s)=>errors.push(s);
+  const norm=(s)=>s.normalize("NFC").trim().toLowerCase().replace(/\s+/g," ");
+  const orthTone=(s)=>{const m=s.normalize("NFD").match(/[\u0300\u0301\u0309\u0303\u0323]/g)||[];return m.length>1?"INVALID":({"̀":"HUYEN","́":"SAC","̉":"HOI","̃":"NGA","̣":"NANG"}[m[0]]??"NGANG")};
+  let node="";
+  for(const line of syllabus.split(/\r?\n/)){
+    let h=line.match(/^- \*\*ID:\*\* `(node_[^`]+)`/);if(h)node=h[1];
+    let p=line.match(/^\| (P\d{3}) \|.*\| (\d+) \|$/);if(p){let k=node+"/"+p[1];if(plans.has(k))fail("duplicate plan "+k);plans.set(k,Number(p[2]))}
+  }
+  if(master.length!==50||nodes.size!==50||matrix.length!==50||mat.size!==50)fail("Initial curriculum must contain exactly 50 master and matrix rows");
+  if(master.reduce((s,r)=>s+Number(r.vocab_target_count),0)!==4535)fail("Approved curriculum vocabulary target mismatch");
+  for(const n of master){let m=mat.get(n.node_id);if(!m||Number(m.vocab_count)!==Number(n.vocab_target_count))fail("Master/matrix mismatch "+n.node_id);const ps=[...plans.entries()].filter(([k])=>k.startsWith(n.node_id+"/"));if(ps.length!==Number(m?.session_count)||ps.reduce((s,[,v])=>s+v,0)!==Number(n.vocab_target_count))fail("Syllabus plan mismatch "+n.node_id)}
+  const required=["vocab_id","introduced_in_node_id","cefr_level","session_plan_id","word_vi","sense_key","entry_type","meaning_vi","meaning_en","meaning_ja","meaning_ko","meaning_zh","example_vi","tone_pattern","ipa_segmental","ipa_status","audio_status","review_status","reference_dialect"];
+  for(const r of catalog){
+    const id=r.vocab_id,label=id||"(missing ID)";
+    for(const k of required)if(typeof r[k]!=="string"||!r[k].trim())fail(label+" missing "+k);
+    if(!/^voc_[a-z0-9_]+$/.test(id))fail(label+" invalid ID");
+    if(ids.has(id))fail(label+" duplicate ID");ids.set(id,r);
+    if(!r.word_vi||r.word_vi!==r.word_vi.normalize("NFC")||r.word_vi!==norm(r.word_vi))fail(label+" word_vi must be canonical NFC, lowercase and whitespace-normalized");
+    const k=norm(r.word_vi)+"|"+r.sense_key;if(keys.has(k))fail(label+" duplicate surface+sense");keys.add(k);
+    if(!/^[a-z0-9_]+$/.test(r.sense_key))fail(label+" invalid sense_key");
+    (surfaces.get(norm(r.word_vi))??surfaces.set(norm(r.word_vi),[]).get(norm(r.word_vi))).push(r);
+    let n=nodes.get(r.introduced_in_node_id);if(!n||r.cefr_level!==n.cefr_level)fail(label+" invalid node/CEFR");
+    if(n?.arc_id==="arc_milestone")fail(label+" milestone cannot introduce vocabulary");
+    counts[r.introduced_in_node_id]=(counts[r.introduced_in_node_id]??0)+1;
+    if(!r.session_plan_id.startsWith(r.introduced_in_node_id+"/")||!plans.has(r.session_plan_id))fail(label+" invalid session plan");
+    sessionCounts[r.session_plan_id]=(sessionCounts[r.session_plan_id]??0)+1;
+    if(r.tone_pattern!==r.word_vi.split(" ").map(orthTone).join("-")||r.tone_pattern.includes("INVALID"))fail(label+" tone mismatch");
+    if(!norm(r.example_vi).includes(norm(r.word_vi)))fail(label+" example must include the target surface");
+    if(!/[\u3040-\u30ff\u3400-\u9fff]/u.test(r.meaning_ja)||!/[가-힣]/u.test(r.meaning_ko)||!/[\u3400-\u9fff]/u.test(r.meaning_zh))fail(label+" missing expected language script");
+    if(!["noun","verb","adjective","adverb","particle","pronoun","numeral","determiner","classifier","expression","verb_phrase","adjective_phrase","fixed_phrase","other"].includes(r.entry_type))fail(label+" invalid entry type");
+    if(!["DRAFT_UNVERIFIED","VERIFIED"].includes(r.ipa_status))fail(label+" invalid IPA status");
+    if(!["MISSING","VERIFIED"].includes(r.audio_status))fail(label+" invalid audio status");
+    if(!["DRAFT_UNREVIEWED","REVIEWED"].includes(r.review_status))fail(label+" invalid review status");
+    if(!["NORTHERN","SOUTHERN"].includes(r.reference_dialect))fail(label+" invalid reference dialect");
+    if(r.ipa_status==="DRAFT_UNVERIFIED"&&r.ipa_full)fail(label+" draft IPA cannot populate verified field");
+    if(r.ipa_status==="VERIFIED"&&!r.ipa_full.trim())fail(label+" verified IPA missing");
+    if(r.audio_status==="MISSING"&&r.audio_url)fail(label+" missing audio cannot have a fake URL");
+    if(r.audio_status==="VERIFIED"&&!/^https:\/\/\S+$/.test(r.audio_url))fail(label+" verified audio URL missing/invalid");
+    if(r.review_status==="REVIEWED"&&!r.review_reference.trim())fail(label+" reviewed content needs review reference");
+    if(opts.publishReady&&(r.ipa_status!=="VERIFIED"||r.audio_status!=="VERIFIED"||r.review_status!=="REVIEWED"))fail(label+" not publish-ready");
+  }
+  for(const [name,list] of surfaces){if(list.length>1&&list.some(r=>!r.usage_note.trim()))fail("Homograph needs explicit distinction: "+name)}
+  for(const r of catalog)if(r.variant_of){let p=r.variant_of,seen=new Set([r.vocab_id]);while(p){if(seen.has(p)||!ids.has(p)){fail(r.vocab_id+" invalid/cyclic variant_of");break}seen.add(p);p=ids.get(p).variant_of}}
+  for(const [n,c] of Object.entries(counts))if(c>Number(nodes.get(n)?.vocab_target_count))fail("node quota exceeded "+n);
+  for(const [p,c] of Object.entries(sessionCounts))if(c>plans.get(p))fail("session quota exceeded "+p);
+  if(opts.complete||opts.publishReady){for(const n of master)if((counts[n.node_id]??0)!==Number(n.vocab_target_count))fail("incomplete node "+n.node_id);for(const [p,v] of plans)if((sessionCounts[p]??0)!==v)fail("incomplete session "+p)}
+  const progress=master.map(n=>({node_id:n.node_id,cefr_level:n.cefr_level,target:Number(n.vocab_target_count),authored:counts[n.node_id]??0,remaining:Number(n.vocab_target_count)-(counts[n.node_id]??0)}));
+  const result={ok:errors.length===0,errors,summary:{target:master.reduce((s,r)=>s+Number(r.vocab_target_count),0),authored:catalog.length,remaining:master.reduce((s,r)=>s+Number(r.vocab_target_count),0)-catalog.length,completeLexicalNodes:progress.filter(r=>r.target>0&&r.authored===r.target).length,authoredSessions:Object.keys(sessionCounts).length,linguisticallyReviewed:catalog.filter(r=>r.review_status==="REVIEWED").length,verifiedIPA:catalog.filter(r=>r.ipa_status==="VERIFIED").length,verifiedAudio:catalog.filter(r=>r.audio_status==="VERIFIED").length},progress};return result
+}
+const read = (name) => readFileSync(new URL(name, import.meta.url), "utf8");
+const flags = process.argv.slice(2);
+if (flags.some(f => !["--complete","--publish-ready"].includes(f))) throw Error("Unknown option");
+const result = validate(parseCSV(read("27_vocabulary_catalog.csv")),parseCSV(read("07_Master_Curriculum_Nodes_A1_to_C2.csv")),parseCSV(read("04_MVP_Content_and_Asset_Matrix.csv")), read("13b_curriculum_syllabus_full.md"), {complete:flags.includes("--complete"),publishReady:flags.includes("--publish-ready")});
+console.log(JSON.stringify(result, null, 2));
+if (!result.ok) process.exitCode = 1;

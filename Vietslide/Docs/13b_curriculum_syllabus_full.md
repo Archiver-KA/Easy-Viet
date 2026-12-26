@@ -21,6 +21,8 @@ Nguồn có thẩm quyền: `07_Master_Curriculum_Nodes_A1_to_C2.csv` cho ID, qu
 | v1.1 | 16 | 156 | 1241 | 936 |
 | v2.0 | 15 | 250 | 1934 | 1500 |
 
+**Kho từ đang biên soạn:** [27_vocabulary_catalog.csv](27_vocabulary_catalog.csv) · [quy tắc, tiến độ và kiểm định](27_vocabulary_catalog_spec.md). Chỉ mục đã được soạn không đồng nghĩa với item đã nghiệm thu; không seed bản nháp.
+
 ## Quy trình và chuẩn biên soạn
 
 - Một phiên 15–25 phút (mẫu 20 phút): 4 phút ôn cũ, 3 phút bối cảnh, 4 phút từ mới, 3 phút cấu trúc, 4 phút thực hành, 2 phút tổng kết. Phiên kiểm tra không giới thiệu từ mới. Pre-A1 ưu tiên âm/chữ; các phiên học chính trung bình khoảng 6–10 mục mới, điều chỉnh theo tải nhận thức và lịch FSRS.
