@@ -183,6 +183,10 @@ model UserNodeProgress {
   @@unique([userId, nodeId])
 }
 
+// Staging biên soạn đã được phê duyệt về hướng thiết kế, không thuộc runtime Prisma.
+// Xem 27_vocabulary_catalog_spec.md: snapshot theo commit/blob, IPA Bắc/Nam,
+// chấp nhận nghĩa/audio chưa hoàn tất; không tạo schema/bảng hoặc import ở giai đoạn này.
+// VocabItem và các bất biến runtime dưới đây giữ nguyên. Không seed dữ liệu draft.
 model VocabItem {
   id                  String     @id // vd: "voc_caphe_suada"
   wordVi              String
