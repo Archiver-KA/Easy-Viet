@@ -44,15 +44,113 @@
 
 Không biến CSV này trực tiếp thành VocabItem khi chưa đủ `ipa_full`, verified audio, bản dịch và review. Projection `tonePattern` sang convention hiện tại của runtime cần đối chiếu từ schema thật; không âm thầm đổi format đang sử dụng. `meaning_vi`, `example_vi`, `sense_key`, `session_plan_id` và metadata kiểm định là trường biên soạn ngoài persisted schema hiện tại. Không tự ý thêm cột DB.
 
-Phiên âm âm đoạn là dự thảo biên soạn, biểu diễn rộng theo cấu trúc âm tiết và phương án âm vị tham chiếu Hà Nội; không suy diễn tất cả coda, nói tự nhiên, thanh điệu hay biến thể là giống nhau. Tài liệu ngữ âm tham chiếu: James P. Kirby, *Vietnamese (Hanoi Vietnamese)*, Journal of the International Phonetic Association (2011), [bài minh họa](https://www.phonetik.uni-muenchen.de/~jkirby/docs/kirby2011vietnamese.pdf). Bài này là nguồn phương pháp, không chứng minh từng IPA draft trong CSV. Cần đối chiếu từng từ, giọng, người nói, thanh và audio trước VERIFIED. Ký hiệu thanh quy ước trong IPA nháp: ngang ˧, huyền ˧˩, sắc ˧˥, hỏi ˨˩˦, ngã ˧ˀ˥, nặng ˨˩ʔ; âm tiết kết thúc tắc dùng sắc ˦˥ hoặc nặng ˨˩. Đây là biểu diễn âm vị rộng, không phải số đo cao độ hay phiên âm hẹp. Từ có gạch nối được tách theo âm tiết. Không tạo đường cao độ, audio hoặc URL giả. Audio được hoãn theo yêu cầu; không gọi TTS hay thay đổi tài sản âm thanh hiện có.
+Phiên âm âm đoạn là dự thảo biên soạn, biểu diễn rộng theo cấu trúc âm tiết và phương án âm vị tham chiếu Hà Nội; không suy diễn tất cả coda, nói tự nhiên, thanh điệu hay biến thể là giống nhau. Tài liệu ngữ âm tham chiếu: James P. Kirby, *Vietnamese (Hanoi Vietnamese)*, Journal of the International Phonetic Association (2011), [bài minh họa](https://www.phonetik.uni-muenchen.de/~jkirby/docs/kirby2011vietnamese.pdf). Bài này là nguồn phương pháp, không chứng minh từng IPA draft trong CSV. Cần đối chiếu từng từ, giọng, người nói, thanh và audio trước VERIFIED. Ký hiệu thanh quy ước trong IPA nháp: ngang ˧, huyền ˧˩, sắc ˧˥, hỏi ˨˩˦, ngã ˧ˀ˥, nặng ˨˩ʔ; âm tiết kết thúc tắc dùng sắc ˦˥ hoặc nặng ˨˩. Đây là ký hiệu phát âm rộng có ghi một số chi tiết âm vị/âm đoạn cần thiết cho người học; không phải số đo cao độ hay phiên âm hẹp. Từ có gạch nối được tách theo âm tiết. Không tạo đường cao độ, audio hoặc URL giả. Audio được hoãn theo yêu cầu; không gọi TTS hay thay đổi tài sản âm thanh hiện có.
 
 ## IPA miền Nam — quy ước biên soạn
 
-- Tham chiếu cách phát âm Sài Gòn/TP.HCM, không đại diện mọi biến thể miền Nam. Các trường IPA cũ (Bắc) và `tone_pattern` chính tả giữ nguyên; không đổi ID, nghĩa, phiên hoặc quota.
+- Tham chiếu cách phát âm Sài Gòn/TP.HCM, không đại diện mọi biến thể miền Nam. Các trường IPA Bắc tách biệt với IPA Nam; `tone_pattern` chính tả giữ nguyên; không đổi ID, nghĩa, phiên hoặc quota.
 - Ký hiệu rộng, quy tắc nhất quán từ chính tả: d/gi/v dùng /j/ (biến thể lựa chọn), r dùng /ɣ/, tr /ʈ/, s /ʂ/, ch /c/, qu /w/. Âm cuối n/t sau nhóm nguyên âm trung tâm và sau thường chuyển về ŋ/k; nh/ch về n/t với biến đổi nguyên âm; một số vần có âm cuối kép môi–ngạc mềm. Chi tiết quy tắc nằm trong hàm `southern` của validator. Đây là lựa chọn mô hình biên soạn, không khẳng định mọi người nói đều dùng các âm này.
 - Thanh ngã/hỏi có cùng ký hiệu ˦˨˦, nhưng dấu chính tả vẫn phân biệt. Quy ước gần đúng: ngang ˧˧, huyền ˨˩, sắc ˧˥, nặng ˨˩˨; ở âm tiết tắc cuối sắc ˦˥ và nặng ˨˩. Không coi đây là số đo F0 hay phiên âm hẹp.
 - Tài liệu tham chiếu phương pháp: [Phạm & McLeod (2016), *Consonants, vowels and tones across Vietnamese dialects*](https://pubmed.ncbi.nlm.nih.gov/27172848/); [*Stress and phrasal prominence in tone languages: The case of Southern Vietnamese*](https://www.cambridge.org/core/journals/journal-of-the-international-phonetic-association/article/stress-and-phrasal-prominence-in-tone-languages-the-case-of-southern-vietnamese/13F3BF93FCA2C9BD365B2AC012C35B7D); [*The Vietnamese Language*, mục đặc điểm âm vị miền Nam](https://thanhvietcao.github.io/others/files/Vietnamese_LOTW_2025.pdf); [bảng vần Sài Gòn, tổng quan](https://en.wikipedia.org/wiki/Vietnamese_phonology#Table_of_Saigon_finals). Các nguồn mô tả hệ thống, không xác nhận từng mục từ.
 - Đủ 4.535 mục giọng Nam; mọi mục có IPA âm đoạn, bản có thanh và nhãn chưa kiểm định. Không tạo audio; review độc lập vẫn bắt buộc, đặc biệt tên riêng, từ mượn và biến thể vùng. Validator kiểm tra tính đầy đủ và nhất quán của quy tắc, không thay thế thẩm định ngôn ngữ. `--publish-ready` yêu cầu cả hai IPA đã được kiểm định, không phải điều kiện merge tài liệu biên soạn vào main.
+
+## Rà soát IPA Bắc — chuẩn hóa nhóm âm cuối nh/ch
+
+Theo mô tả của James P. Kirby (2011), mục Velar fronting, âm cuối của các vần nh/ch có vị trí phát âm ngạc mềm hướng ra trước, thay vì âm ngạc cứng thực sự. Tham chiếu: [bài báo JIPA, tr. 383](https://doi.org/10.1017/S0025100311000181).
+
+| Vần chính tả | Ký hiệu nháp trước | Ký hiệu nháp sau |
+|---|---|---|
+| anh / ach | aɲ / ac | ɛŋ̟ / ɛk̟ |
+| ênh / êch | eɲ / ec | eŋ̟ / ek̟ |
+| inh / ich | iɲ / ic | iŋ̟ / ik̟ |
+
+Ký hiệu dấu hướng trước dưới phụ âm (`ŋ̟`, `k̟`) được giữ cho mục đích dạy phát âm và tránh đồng nhất máy móc với các vần ng/c khác. Quy ước dấu gạch chéo của catalog là biểu diễn rộng thiên về phát âm; không tự tuyên bố một phân tích âm vị duy nhất cho mọi hệ thống. Sửa 661 mục, 722 âm tiết, chỉ trong `ipa_segmental` và `ipa_tonal_draft`; không thay dấu thanh, chính tả, ID, IPA Nam, nghĩa, audio hay trạng thái nghiệm thu.
+
+Ví dụ: sách /sɛk̟/, anh /ɛŋ̟/, mình /miŋ̟/. Đây là sửa quy tắc hệ thống có căn cứ, chưa phải thẩm định độc lập từng mục. Validator yêu cầu hậu tố đúng khi gặp các vần nh/ch này; kiểm thử âm tính chèn lại /sac/ cho sách đã bị từ chối.
+
+## Thiết kế staging cho lần nhập database sau — chưa thực thi
+
+### Ranh giới và nguồn sự thật
+
+- CSV trong GitHub là nguồn sự thật duy nhất của dữ liệu biên soạn. Staging chỉ là bản sao snapshot bất biến theo commit, không phải nguồn sửa từ, nghĩa hoặc trạng thái review.
+- Không ghi vào `VocabItem`, `MapNode`, `UserVocabCard`, `UserNodeProgress` hay các bảng runtime. Không cấp quyền Data API, không seed, không tạo audio. Không sửa Prisma runtime hiện tại.
+- Chưa xác định project PostgreSQL đích. DDL dưới đây là thiết kế để kiểm tra khi được duyệt nhập database; chưa chạy, chưa tạo schema/bảng/migration. Kiểm tra schema đang tồn tại, quyền truy cập và cách phơi bày API trước mọi thao tác. Staging phải nằm ngoài schema được phơi bày, không có luồng truy cập cho client ứng dụng.
+- Mỗi snapshot được định danh bởi SHA commit Git chứa CSV và SHA blob CSV; mỗi bản ghi bởi `(source_commit, vocab_id)`. Không thay ID đã có. `introduced_in_node_id`, `session_plan_id` là tham chiếu tới kế hoạch đã duyệt, chưa phải liên kết FK runtime. `variant_of` là liên kết trong cùng snapshot.
+- CSV để trống nghĩa, ví dụ, IPA đã kiểm định, URL audio, review reference hoặc variant; khi nhập staging dùng NULL, không chèn URL/giải nghĩa/IPA giả. Dữ liệu draft được phép tồn tại trong staging nhưng không xuất bản.
+
+### DDL đề xuất (chỉ tài liệu, không thực thi)
+
+```sql
+CREATE SCHEMA authoring;
+
+CREATE TABLE authoring.vocabulary_catalog_stage (
+  source_commit text NOT NULL CHECK (source_commit ~ '^[0-9a-f]{40}$'),
+  source_blob_sha text NOT NULL CHECK (source_blob_sha ~ '^[0-9a-f]{40}$'),
+  vocab_id text NOT NULL CHECK (vocab_id ~ '^voc_[a-z0-9_]+$'),
+  introduced_in_node_id text NOT NULL CHECK (introduced_in_node_id ~ '^node_[a-z0-9_]+$'),
+  cefr_level text NOT NULL CHECK (cefr_level IN ('PRE_A1','A1','A2','B1','B2','C1','C2')),
+  session_plan_id text NOT NULL,
+  word_vi text NOT NULL CHECK (btrim(word_vi) <> ''),
+  sense_key text NOT NULL CHECK (sense_key ~ '^[a-z0-9_]+$'),
+  entry_type text,
+  meaning_vi text,
+  meaning_en text,
+  meaning_ja text,
+  meaning_ko text,
+  meaning_zh text,
+  example_vi text,
+  tone_pattern text NOT NULL,
+  ipa_segmental text NOT NULL,
+  ipa_tonal_draft text NOT NULL,
+  ipa_full text,
+  reference_dialect text NOT NULL CHECK (reference_dialect = 'NORTHERN'),
+  ipa_status text NOT NULL CHECK (ipa_status IN ('DRAFT_UNVERIFIED','VERIFIED')),
+  audio_url text,
+  audio_status text NOT NULL CHECK (audio_status IN ('DEFERRED','MISSING','VERIFIED')),
+  review_status text NOT NULL CHECK (review_status IN ('DRAFT_UNREVIEWED','REVIEWED')),
+  review_reference text,
+  variant_of text,
+  usage_note text,
+  ipa_southern_segmental text NOT NULL,
+  ipa_southern_tonal_draft text NOT NULL,
+  ipa_southern_full text,
+  ipa_southern_status text NOT NULL CHECK (ipa_southern_status IN ('DRAFT_UNVERIFIED','VERIFIED')),
+  PRIMARY KEY (source_commit, vocab_id),
+  FOREIGN KEY (source_commit, variant_of)
+    REFERENCES authoring.vocabulary_catalog_stage(source_commit, vocab_id)
+    DEFERRABLE INITIALLY DEFERRED,
+  CHECK (session_plan_id ~ '^node_[a-z0-9_]+/P[0-9]{3}$'
+         AND split_part(session_plan_id,'/',1) = introduced_in_node_id),
+  CHECK (variant_of IS NULL OR variant_of <> vocab_id),
+  CHECK (btrim(ipa_segmental) <> '' AND btrim(ipa_tonal_draft) <> ''
+         AND btrim(ipa_southern_segmental) <> '' AND btrim(ipa_southern_tonal_draft) <> ''),
+  CHECK ((ipa_status = 'DRAFT_UNVERIFIED' AND ipa_full IS NULL)
+         OR (ipa_status = 'VERIFIED' AND ipa_full IS NOT NULL AND btrim(ipa_full) <> '')),
+  CHECK ((ipa_southern_status = 'DRAFT_UNVERIFIED' AND ipa_southern_full IS NULL)
+         OR (ipa_southern_status = 'VERIFIED' AND ipa_southern_full IS NOT NULL AND btrim(ipa_southern_full) <> '')),
+  CHECK ((audio_status IN ('DEFERRED','MISSING') AND audio_url IS NULL)
+         OR (audio_status = 'VERIFIED' AND audio_url IS NOT NULL AND audio_url ~ '^https://[^[:space:]]+$')),
+  CHECK (review_status <> 'REVIEWED' OR
+         (review_reference IS NOT NULL AND btrim(review_reference) <> '')),
+  CHECK (sense_key <> 'pending' OR
+         (entry_type IS NULL AND meaning_vi IS NULL AND meaning_en IS NULL
+          AND meaning_ja IS NULL AND meaning_ko IS NULL AND meaning_zh IS NULL
+          AND example_vi IS NULL AND review_status = 'DRAFT_UNREVIEWED'))
+);
+ALTER TABLE authoring.vocabulary_catalog_stage ENABLE ROW LEVEL SECURITY;
+-- Không GRANT, không tạo policy client, không dùng schema public.
+-- Chỉ thực thi sau khi xác nhận DB đích và quyền tối thiểu cho người nhập.
+```
+
+### Quy trình nhập khi được phê duyệt riêng
+
+1. Xác nhận database đích, quyền thực thi, phạm vi môi trường và bản backup phù hợp. Đọc schema thật; dừng nếu schema/table trùng tên hoặc cấu trúc không khớp. Không tự mở quyền hay chuyển môi trường.
+2. Chốt commit/blob SHA CSV và các nguồn master/matrix/syllabus cùng commit. Chạy validator `--complete`; kiểm tra đủ 4.535 ID duy nhất, 47 node dạy từ + 3 checkpoint và 576 phiên, cả hai IPA draft. Vẫn yêu cầu audio DEFERRED và URL trống ở giai đoạn này. Nếu lệch thì dừng trước ghi.
+3. Trong một transaction, kiểm tra snapshot đã tồn tại theo source_commit. Nếu đã có, so toàn bộ bản ghi với CSV: khớp hoàn toàn thì no-op; lệch thì rollback. Nếu chưa có, chèn đủ snapshot (parameter hóa, chuyển ô trống thành NULL); không upsert âm thầm hoặc xoá dữ liệu cũ. Không thêm/bớt quyền hoặc liên kết runtime.
+4. Trước commit, kiểm tra số dòng, ID, quota, hai IPA, trạng thái review/audio, variant và đối chiếu nội dung từng trường. Sai bất kỳ điều kiện nào thì rollback toàn bộ. Sau commit đọc lại snapshot để xác thực.
+5. Chuyển sang `VocabItem` là bước riêng, chỉ sau khi `--publish-ready` đạt, đầy đủ nghĩa, IPA đã kiểm định, audio thật và migration runtime được duyệt. Không dùng staging thay generation FSRS hoặc tạo thẻ mới tự động.
+
+**Trạng thái:** đã phê duyệt hướng staging, chưa nhập dữ liệu, chưa chạy DDL, chưa xác định database đích. DDL là hợp đồng dự thảo, chưa được chạy thử với PostgreSQL thật.
 
 ## 3. Tiến độ giai đoạn từ và IPA
 
@@ -68,7 +166,7 @@ Phiên âm âm đoạn là dự thảo biên soạn, biểu diễn rộng theo c
 | **Tổng** | **4.535** | **4.535** | **0** |
 
 - 47 node dạy từ đạt chỉ tiêu; 3 checkpoint có 0 mục mới. 573 phiên có từ mới, 3 phiên không có từ mới; toàn bộ 576 phiên theo 13b đạt hạn mức từ.
-- 179 mục cũ giữ ID, nội dung nghĩa/bản dịch/ví dụ và IPA âm đoạn; bổ sung IPA có thanh dạng nháp Bắc và Nam. 4.356 mục mới chỉ có hình thức từ/cụm, IPA âm đoạn và IPA có thanh Bắc và Nam, nhãn thanh, node, cấp và phiên; không điền bản dịch, nghĩa, câu ví dụ hoặc loại từ giả.
+- 179 mục cũ giữ ID và nội dung nghĩa/bản dịch/ví dụ; IPA nháp Bắc/Nam được giữ song song và có thể hiệu chỉnh theo hồ sơ rà soát. 4.356 mục mới chỉ có hình thức từ/cụm, IPA âm đoạn và IPA có thanh Bắc và Nam, nhãn thanh, node, cấp và phiên; không điền bản dịch, nghĩa, câu ví dụ hoặc loại từ giả.
 - Toàn bộ 4.535 mục: IPA Bắc/Nam `DRAFT_UNVERIFIED`, audio `DEFERRED`, review `DRAFT_UNREVIEWED`; 0 IPA Bắc/Nam đã kiểm định, 0 audio được tạo, 0 mục nghiệm thu. Đủ quota không đồng nghĩa đủ chất lượng ngôn ngữ hoặc sẵn sàng học/publish.
 
 ## 4. Quy trình và kiểm định

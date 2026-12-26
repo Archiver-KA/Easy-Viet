@@ -83,6 +83,15 @@ function validate(catalog,master,matrix,syllabus,opts={}) {
     const toneMarks={NGANG:"˧",HUYEN:"˧˩",SAC:"˧˥",HOI:"˨˩˦",NGA:"˧ˀ˥",NANG:"˨˩ʔ"};
     const tonalParts=r.ipa_tonal_draft.slice(1,-1).split(" "),segmentalParts=r.ipa_segmental.slice(1,-1).split(" ");
     for(let i=0;i<syllables.length;i++){const tone=orthTone(syllables[i]),plain=syllables[i].toLowerCase().normalize("NFD").replace(/[\u0300\u0301\u0309\u0303\u0323]/g,"").normalize("NFC"),checked=/(ch|[cpt])$/.test(plain);if(checked&&!["SAC","NANG"].includes(tone))fail(label+" invalid checked syllable tone");const mark=checked&&tone==="SAC"?"˦˥":checked&&tone==="NANG"?"˨˩":toneMarks[tone];if(tonalParts[i]!==segmentalParts[i]+mark)fail(label+" tonal IPA mismatch")}
+    // Hanoi reference: nh/ch are pre-velar realizations of ŋ/k; keep the fronting
+    // diacritic and conditioning vowel in the pronunciation-oriented broad draft.
+    for(let i=0;i<syllables.length;i++){
+      const plain=syllables[i].toLowerCase().normalize("NFD").replace(/[\u0300\u0301\u0309\u0303\u0323]/g,"").normalize("NFC");
+      const match=plain.match(/([aêiy])(nh|ch)$/);
+      const segment=segmentalParts[i]??"";
+      if(match){const vowel={a:"ɛ",ê:"e",i:"i",y:"i"}[match[1]],coda=match[2]==="nh"?"ŋ̟":"k̟";if(!segment.endsWith(vowel+coda))fail(label+" northern fronted velar draft mismatch")}
+      else if(/[ɲc]$/u.test(segment))fail(label+" unexpected northern palatal coda");
+    }
     const southernToneMarks={NGANG:"˧˧",HUYEN:"˨˩",SAC:"˧˥",HOI:"˦˨˦",NGA:"˦˨˦",NANG:"˨˩˨"};
     const southernSegments=(r.ipa_southern_segmental??"").slice(1,-1).split(" "),southernTonal=(r.ipa_southern_tonal_draft??"").slice(1,-1).split(" ");
     for(let i=0;i<syllables.length;i++){
