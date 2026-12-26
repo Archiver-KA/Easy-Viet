@@ -1,12 +1,12 @@
 # System Architecture & Technical Specification (v1.0 MVP + Roadmap)
-**Dự án:** VietSlide — Nền tảng học Tiếng Việt cho người nước ngoài theo hành trình bản đồ nhiều tầng (Travel Multi-Layer Slide-as-Code)
+**Dự án:** Easy Việt — Nền tảng học Tiếng Việt cho người nước ngoài theo hành trình bản đồ nhiều tầng (Travel Multi-Layer Slide-as-Code)
 
 ---
 
 ## 1. Tổng quan & Mục tiêu Sản phẩm
-VietSlide biến việc học tiếng Việt thành một hành trình khám phá địa lý và văn hóa Việt Nam nhiều tầng (từ bản đồ tổng thể $\rightarrow$ thành phố $\rightarrow$ vật thể tương tác $\rightarrow$ quy trình & vùng nguyên liệu).
+Easy Việt biến việc học tiếng Việt thành một hành trình khám phá địa lý và văn hóa Việt Nam nhiều tầng (từ bản đồ tổng thể $\rightarrow$ thành phố $\rightarrow$ vật thể tương tác $\rightarrow$ quy trình & vùng nguyên liệu).
 
-- **Đối tượng người học (Source Languages):** Người Nhật (`ja`), người Hàn (`ko`), người nói tiếng Anh (`en`). Giao diện và giải thích ngữ pháp hiển thị bằng ngôn ngữ gốc của người học; nội dung mục tiêu luôn là tiếng Việt chuẩn.
+- **Đối tượng người học (Source Languages):** Người Nhật (`ja`), người Hàn (`ko`), người nói tiếng Anh (`en`) và tiếng Trung (`zh`, hợp đồng nội dung được duyệt; chưa xác nhận tích hợp runtime). Giao diện và giải thích ngữ pháp hiển thị bằng ngôn ngữ gốc của người học; nội dung mục tiêu luôn là tiếng Việt chuẩn.
 - **Chuẩn năng lực:** Bám sát Khung năng lực tiếng Việt 6 bậc (Thông tư 17/2015/TT-BGDĐT), tương thích CEFR (`A1` $\rightarrow$ `C2`).
 
 ---
@@ -17,7 +17,7 @@ VietSlide biến việc học tiếng Việt thành một hành trình khám ph�
 | :--- | :--- | :--- |
 | **Frontend Framework** | Next.js (App Router), React, TypeScript, Tailwind CSS | SSR/SPA kết hợp, tối ưu SEO trang chủ và tốc độ chuyển slide. |
 | **Animation & Map** | Framer Motion, `d3-geo` + TopoJSON, Inline SVG / Rive | Layer 0 dùng `d3-geo` vẽ bản đồ VN chuẩn tọa độ; Layer 1–4 dùng SVG/Rive zoom mượt không vỡ nét. |
-| **Đa ngôn ngữ gốc (i18n)** | `next-intl` + Localized Slide JSON | Tách biệt UI Locale (`ja`/`ko`/`en`) khỏi nội dung tiếng Việt bất biến. |
+| **Đa ngôn ngữ gốc (i18n)** | `next-intl` + Localized Slide JSON | Tách biệt UI Locale (`ja`/`ko`/`en`/`zh`) khỏi nội dung tiếng Việt bất biến. |
 | **Backend & Database** | Next.js Route Handlers, PostgreSQL, Prisma ORM | API chấm điểm, kiểm tra quyền mở khóa Node, lưu tiến độ & FSRS. |
 | **Authentication** | Better Auth (Google OAuth 2.0) | Đăng nhập một chạm bằng Google, đồng bộ `userId` với Creem qua `@creem_io/better-auth`. |
 | **Payment (MoR)** | Creem (`@creem_io/nextjs`, Webhook HMAC-SHA256) | Thu phí gói tháng (Subscription) và mở khóa lẻ từng tuyến (One-time), tự động xử lý thuế quốc tế. |
@@ -66,8 +66,12 @@ Khi người dùng bấm vào một Node `N` ở Layer >= 2:
 
 ## 4. Roadmap Mở rộng Sản phẩm
 
-| Giai đoạn | Phạm vi Nội dung (Nodes) | Tính năng Kỹ thuật & AI |
-| :--- | :--- | :--- |
-| **v1.0 (MVP)** | **3 Tuyến + Nhập môn** (Sài Gòn–Tây Nguyên, Hà Nội, Đà Nẵng–Hội An): **20 Nodes**, ~75 Slides, ~360 từ vựng, ~95 Vector Assets. | Bản đồ VN + Zoom 4 tầng, Slide-as-Code đa ngôn ngữ gốc (`ja`/`ko`/`en`), Google Auth, Chấm điểm bài tập + Mastery Gate 75%, `ts-fsrs`, Pre-generated TTS, Creem Subscription & One-time. *(Chưa tích hợp Micro ASR)*. |
-| **v1.1 (Voice & Dialects)** | Bổ sung 2 tuyến mới (Miền Tây sông nước, Hải Phòng–Hạ Long): nâng lên **25 Nodes**. | Tích hợp **Micro ASR & Chấm phát âm/thanh điệu** (Azure Pronunciation Assessment / Whisper); thêm tùy chọn giọng **Miền Nam** song song giọng Bắc. |
-| **v2.0 (AI Tutor & Scale)** | Mở rộng **10+ Tuyến** phủ khắp 3 miền (A1 $\rightarrow$ C1), ~100+ Nodes. | Bổ sung **AI Roleplay Slide** (LLM giải thích lỗi sai theo tiếng mẹ đẻ + Streaming TTS); xây dựng **Internal Slide Studio** để đội ngũ giáo viên tự soạn Node & Slide trực quan. |
+Các số dưới đây là mục tiêu curriculum theo CSV 07/matrix 04, không phải dữ liệu đã publish. 11 arc, 50 node; tổng 576 phiên học, 4.535 mục từ mới, 3.456 slide dự kiến. Phiên chỉ là đơn vị kế hoạch biên soạn trong một node; không thay quyền hoặc quota.
+
+| Giai đoạn | Nội dung mới (node / phiên / mục từ / slide) | Tính năng kế hoạch, chưa xác nhận hiện có |
+|---|---|---|
+| v1.0 (MVP) | 19 / 170 / 1.360 / 1.020 | Bản đồ, 5 SlideType, chấm điểm và mastery, ts-fsrs, TTS tiền tạo, Google Auth, Creem. Không ASR. |
+| v1.1 | 16 / 156 / 1.241 / 936 | Miền Tây, Hạ Long, đời sống; roadmap ASR và giọng Nam. |
+| v2.0 | 15 / 250 / 1.934 / 1.500 | Công sở, văn hóa, xã hội và mở rộng vùng; roadmap AI Roleplay và Slide Studio. |
+
+Ngôn ngữ hỗ trợ ZH/zh cần migration, bản địa hóa, validation và kiểm thử runtime trước phát hành. Không đổi contract quyền/FSRS/graph khi biên soạn. Tham chiếu 06, 07, 13b và 26.

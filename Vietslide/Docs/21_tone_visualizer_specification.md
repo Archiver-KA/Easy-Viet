@@ -16,7 +16,7 @@ Specify a reusable visualizer for the six Vietnamese lexical tones. The visualiz
 | TonePlaybackController | Playback position and synchronization clock |
 | ToneCurveRenderer | Rendering of supplied contour samples |
 | Learning Engine | Quiz result, correctness, progress, mastery |
-| Localization | EN/JA/KO labels and explanations |
+| Localization | EN/JA/KO/ZH labels and explanations |
 
 The renderer must not infer tone identity from audio at runtime unless a separately specified analysis subsystem is introduced. A visual curve is not itself evidence that the learner pronounced the tone correctly.
 
@@ -81,7 +81,7 @@ The visualizer may support replay, slow playback where audio quality permits, an
 
 ## 8. Localization
 
-All labels, instructions, and explanatory text use localization keys for EN, JA, and KO. Tone IDs remain language-neutral. Avoid embedding translated strings in tone records. Locale selection must not change the underlying tone identity.
+All labels, instructions, and explanatory text use localization keys for EN, JA, KO, and ZH. Tone IDs remain language-neutral. Avoid embedding translated strings in tone records. Locale selection must not change the underlying tone identity.
 
 ## 9. Accessibility
 

@@ -1,6 +1,6 @@
-# Danh sách tuyến (Arc) chính thức — VietSlide
+# Danh sách tuyến (Arc) chính thức — Easy Việt
 
-Ghi chênh lệch: blueprint `06_master_cefr_curriculum_blueprint.md` nêu "8 tuyến" nhưng `07_Master_Curriculum_Nodes_A1_to_C2.csv` định nghĩa **11 `arc_id`** (bao gồm `arc_foundation` nhập môn và `arc_milestone` tổng kiểm tra). Tài liệu này thống nhất danh sách arc dùng làm single source of truth khi seed DB và mapping giáo trình.
+CSV 07 là nguồn có thẩm quyền về danh tính node, quan hệ và arc. Danh sách 11 arc dưới đây là bản đối chiếu dẫn xuất (9 tuyến chủ đề + nhập môn + tổng kiểm tra). Không thêm arc/node để khớp mô tả cũ.
 
 | # | arc_id | slug | Tên tuyến | Miền | Nó (theo CSV 07) | Số node | release_phase | Tier chính |
 |---|--------|------|-----------|------|------------------|---------|---------------|------------|
@@ -17,12 +17,12 @@ Ghi chênh lệch: blueprint `06_master_cefr_curriculum_blueprint.md` nêu "8 tu
 | 11 | `arc_milestone` | tuyen-tong-kiem-tra | Tuyến Tổng kiểm tra (Milestone Boss A1/A2/B1-B2) | Milestone | boss_a1_checkpoint, boss_a2_checkpoint, boss_b1_b2_checkpoint | 3 | v1.0/v1.1 | FREE/PRO |
 | | **Tổng** | | | | | **50** | | |
 
-## Lưu ý về bản phát hành (theo CSV 07)
+## Phân kỳ theo CSV 07 (đồng bộ 2026-12-26)
 
-- **v1.0 (MVP):** 19 node (arc_coffee_journey 5, arc_hanoi_pho 5, arc_heritage_central 5, arc_foundation 2, arc_urban_living 1 [life_time_schedule], arc_milestone 1 [boss_a1]).
-  - *Ghi nhận chênh lệch:* blueprint nêu 20 node v1.0, CSV chỉ có 19 node gắn `release_phase = v1.0`. Cần xác nhận 1 node còn thiếu hoặc điều chỉnh blueprint (đề xuất: thêm 1 node FREE layer 1 của arc_urban_living, hoặc điều lệ blueprint về 19).
-- **v1.1:** 16 node (arc_mekong_delta 5, arc_halong_bay 5, arc_urban_living 2, arc_milestone 2 [boss_a2, boss_b1_b2], arc_mekong_delta/arc_halong_bay phần còn lại).
-- **v2.0:** 15 node (arc_hanoi_pho 1 [sp_l2_sapa_highland], arc_heritage_central 1 [sp_l1_hue_royal], arc_mekong_delta 1 [sp_l3_phuquoc_eco], arc_business_vietnam 4, arc_culture_literature 4, arc_society_debate 4).
+- v1.0: 19 node (15 node 3 tuyến du lịch + 2 nhập môn + 1 đời sống + 1 checkpoint).
+- v1.1: 16 node (5 Miền Tây + 5 Hạ Long + 4 đời sống + 2 checkpoint).
+- v2.0: 15 node (3 mở rộng vùng + 4 công sở + 4 văn hóa + 4 xã hội).
+- Tổng 50 node. Chỉ tiêu nội dung xem CSV 07 và matrix 04; không tạo node mới để đạt con số 20 cũ.
 
 ## Quy tắc mapping arc → DB
 

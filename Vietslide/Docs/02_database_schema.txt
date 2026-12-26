@@ -1,5 +1,5 @@
 // Database Schema (Prisma ORM + PostgreSQL)
-// Hệ thống VietSlide: Travel Multi-Layer Vietnamese Learning Platform
+// Hệ thống Easy Việt: Travel Multi-Layer Vietnamese Learning Platform
 
 generator client {
   provider = "prisma-client-js"
@@ -14,6 +14,7 @@ enum SourceLang {
   JA // Tiếng Nhật
   KO // Tiếng Hàn
   EN // Tiếng Anh
+  ZH // Tiếng Trung (hợp đồng nội dung; cần migration/runtime trước khi dùng)
 }
 
 enum Dialect {
@@ -112,7 +113,7 @@ model Session {
 model StoryArc {
   id             String   @id // vd: "arc_coffee_journey"
   slug           String   @unique
-  titleJson      Json     // { en: "...", ja: "...", ko: "..." }
+  titleJson      Json     // { en: "...", ja: "...", ko: "...", zh: "..." }
   descriptionJson Json
   creemProductId String?  // Product ID trên Creem nếu bán đứt cả tuyến
   isPublished    Boolean  @default(false)
@@ -131,7 +132,7 @@ model MapNode {
   accessTier       AccessTier @default(FREE)
   passThresholdPct Int        @default(75) // Mastery Gate: 70 - 80%
   titleVi          String
-  titleLocalized   Json       // { en: "...", ja: "...", ko: "..." }
+  titleLocalized   Json       // { en: "...", ja: "...", ko: "...", zh: "..." }
   mapCoordsJson    Json?      // { lng: 106.7009, lat: 10.7769 } cho Layer 0/4
   sceneAssetId     String     // vd: "scene_sidewalk_cafe"
   hotspotsJson     Json       // Danh sách vùng bấm SVG dẫn tới các childNodes
@@ -152,7 +153,7 @@ model LessonSlide {
   nodeId      String
   orderIndex  Int
   slideType   SlideType // IntroSceneSlide | ToneVisualizerSlide | PronounMapSlide | SentenceBuilderSlide | SummaryScoreSlide
-  contentJson Json    // Schema Slide-as-Code đa ngôn ngữ gốc (ja/ko/en)
+  contentJson Json    // Schema Slide-as-Code đa ngôn ngữ gốc (ja/ko/en/zh; chỉ publish sau kiểm tra đầy đủ)
   maxPoints   Int     @default(20)
 
   node MapNode @relation(fields: [nodeId], references: [id], onDelete: Cascade)
@@ -188,11 +189,11 @@ model VocabItem {
   ipa                 String
   tonePattern         String
   cefrLevel           CefrLevel
-  meaningJson         Json       // { en: "...", ja: "...", ko: "..." }
+  meaningJson         Json       // { en: "...", ja: "...", ko: "...", zh: "..." }
   audioUrl            String     // URL trên Cloudflare R2
   assetId             String?    // Mapping tới Vector Asset (vd: "prop_caphe_suada")
   // Node khai sinh từ vựng này. Mỗi vocab chỉ được gắn vào duy nhất 1 node khai sinh
-  // (quy tắc blueprint #2). Các node cấp cao hơn tái sử dụng ở dạng đọc hiểu,
+  // (quy tắc blueprint #2). Các node cấp cao hơn tái sử dụng theo nhiệm vụ nghe/nói/đọc/viết,
   // không tạo thẻ FSRS mới.
   introducedInNodeId  String?    // MapNode.id khai sinh vocab này
   introducedInNode    MapNode?   @relation("VocabIntroduction", fields: [introducedInNodeId], references: [id])

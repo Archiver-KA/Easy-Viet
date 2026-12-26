@@ -1,4 +1,4 @@
-# VietSlide — Phase 1: Curriculum Foundation
+# Easy Việt — Phase 1: Curriculum Foundation
 
 - **Tài liệu:** `26_phase1_curriculum_foundation.md`
 - **Phiên bản:** 1.0-draft
@@ -34,7 +34,7 @@ Phase 1 xác lập chuẩn năng lực, learning outcomes, nguyên tắc phân t
 
 ### 2.1 Đối tượng
 
-Người học tiếng Việt như ngoại ngữ. Ngôn ngữ hỗ trợ/giao diện có thể là tiếng Nhật, tiếng Hàn hoặc tiếng Anh; lựa chọn này không làm thay đổi chuẩn năng lực tiếng Việt.
+Người học tiếng Việt như ngoại ngữ. Ngôn ngữ hỗ trợ mục tiêu gồm tiếng Nhật, Hàn, Trung (Quan thoại) và Anh; lựa chọn này không làm thay đổi chuẩn năng lực tiếng Việt.
 
 ### 2.2 Cấp độ
 
@@ -373,8 +373,8 @@ Các tài liệu đã được rà soát trong quá trình chuẩn bị Phase 1:
 
 | ID | Vấn đề đã ghi nhận | Xử lý/ranh giới | Trạng thái |
 |---|---|---|---|
-| R-01 | Blueprint và Arc Master List có số lượng arc khác nhau | Chọn danh mục có thẩm quyền; ghi lý do thay đổi | Chưa đối chiếu từng arc |
-| R-02 | Blueprint và CSV chênh lệch số node v1.0 | Đối chiếu từng node; không tự động thêm/xóa | Chưa nghiệm thu |
+| R-01 | Blueprint và Arc Master List từng lệch số arc | CSV 07: 11 arc | Đã đồng bộ quy hoạch |
+| R-02 | Blueprint và CSV từng lệch số node v1.0 | 19/16/15 theo CSV 07, không thêm/xóa | Đã đồng bộ quy hoạch |
 | R-03 | Asset/content matrix chỉ bao phủ một phần node theo tài liệu mapping | Không dùng asset coverage làm thước đo chuẩn năng lực | Chuyển mapping chi tiết sang phase sau |
 | R-04 | Tài liệu mapping có nhận định thiếu trường mà schema hiện tại đã có | Kiểm tra phiên bản; không coi ghi chú cũ là trạng thái hiện tại | Cần cập nhật tài liệu |
 | R-05 | `PRE_A1` tồn tại trong schema/shared types | Giữ ngoài sáu cấp độ chính; không sửa schema trong Phase 1 | Đã chốt phạm vi |
@@ -445,3 +445,7 @@ Phase 2 chuyển chuẩn nội dung thành taxonomy và data dictionary, bao g�
 Phase 1 xác định chuẩn năng lực và nguyên tắc phân tầng chương trình tiếng Việt A1–C2. Tài liệu này là nền tảng nội dung cho Phase 2, không phải xác nhận rằng toàn bộ curriculum đã được sản xuất hoặc kiểm định thực nghiệm.
 
 **Điều kiện đóng Phase 1:** hoàn tất rà soát chuyên môn, xử lý các mâu thuẫn repository, duyệt learning outcomes và xác nhận khung đánh giá. Sau khi các điều kiện này được đáp ứng, phiên bản chuẩn có thể được đóng băng làm căn cứ cho Phase 2.
+
+## 15. Quyết định bổ sung được chủ dự án duyệt ngày 2026-12-26
+
+Phương pháp: contextual/visual learning, active recall, spaced repetition (ts-fsrs), spiral learning và task-based learning. Giáo trình là nguồn Việt duy nhất, giải thích đối chiếu JA/KO/ZH/EN. 50 node, 11 arc; 576 phiên, 4.535 mục từ mới dự kiến, 3.456 slide; 180 chủ điểm ngữ pháp, 1.000 mẫu câu, 600 hội thoại, 6.000–9.000 câu hỏi. Nguồn số liệu: 07, 04, 06; syllabus 13b. Phê duyệt chủ dự án là phê duyệt hướng biên soạn, không thay rà soát chuyên môn/hiệu chuẩn CEFR. PRE_A1 vẫn ngoài 6 cấp chính. Điểm node không thay đánh giá bốn kỹ năng. Không thêm node/checkpoint/tính năng khi chưa có quyết định. ZH/zh là hợp đồng nội dung, runtime chưa kiểm chứng. Các quyết định và vấn đề mở tại §13 còn hiệu lực trừ việc số liệu graph đã được đối chiếu.

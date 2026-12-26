@@ -3,8 +3,8 @@
 // ============================================================================
 
 // Persisted enum values match Prisma and 03b_shared_types.ts.
-// UI locale values (en/ja/ko) are normalized at the application boundary.
-export type SourceLang = "JA" | "KO" | "EN";
+// UI locale values (en/ja/ko/zh) are normalized at the application boundary.
+export type SourceLang = "JA" | "KO" | "EN" | "ZH";
 export type CefrLevel = "PRE_A1" | "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
 // VietnameseToneId is canonical in 03b_shared_types.ts.
 
@@ -12,6 +12,7 @@ export interface LocalizedText {
   en: string;
   ja: string;
   ko: string;
+  zh: string; // hợp đồng nội dung, yêu cầu dịch và kiểm định trước phát hành
 }
 
 export interface VectorHotspot {
@@ -26,7 +27,7 @@ export interface MapNodeSchema {
   id: string;
   arcId: string;
   parentId: string | null;
-  // layer: 0 = Root Map (bản đồ tổng thể, KHÔNG là node học);
+  // layer: 0 = foundation nodes PRE_A1 riêng; Root Map hiển thị bản đồ tổng thể, KHÔNG là node học;
   // 1 = City, 2 = Object Hotspot, 3 = Process, 4 = Region (các node curriculum).
   layer: 0 | 1 | 2 | 3 | 4;
   cefrLevel: CefrLevel;
@@ -150,7 +151,8 @@ export const SAMPLE_SAIGON_NODE: MapNodeSchema = {
   titleLocalized: {
     en: "Saigon: Sidewalk Café",
     ja: "サイゴン：路上のカフェ",
-    ko: "사이공: 길거리 카페"
+    ko: "사이공: 길거리 카페",
+    zh: "西贡：路边咖啡馆"
   },
   mapCoords: [106.7009, 10.7769],
   sceneAssetId: "scene_sidewalk_cafe",
@@ -160,9 +162,10 @@ export const SAMPLE_SAIGON_NODE: MapNodeSchema = {
       hotspotId: "hotspot_coffee_glass",
       targetNodeId: "node_sg_l2_order_coffee",
       label: {
-        en: "Zoom into Iced Milk Coffee (A2)",
-        ja: "ベトナムコーヒーを拡大して学ぶ (A2)",
-        ko: "연유 아이스 커피 확대해서 배우기 (A2)"
+        en: "Zoom into Iced Milk Coffee (A1)",
+        ja: "ベトナムコーヒーを拡大して学ぶ (A1)",
+        ko: "연유 아이스 커피 확대해서 배우기 (A1)",
+        zh: "探索越南冰炼乳咖啡（A1）"
       }
       // requiredParentPassPct đã loại bỏ — mastery threshold lấy duy nhất từ MapNode.passThresholdPct của node cha
     }
@@ -174,7 +177,8 @@ export const SAMPLE_SAIGON_NODE: MapNodeSchema = {
       title: {
         en: "Greeting at a sidewalk café",
         ja: "路上のカフェでの挨拶",
-        ko: "길거리 카페에서의 인사"
+        ko: "길거리 카페에서의 인사",
+        zh: "在路边咖啡馆打招呼"
       },
       characters: [
         { id: "co_lan", mood: "happy" },
@@ -187,7 +191,8 @@ export const SAMPLE_SAIGON_NODE: MapNodeSchema = {
         translation: {
           en: "Hello ma'am, please give me one iced milk coffee.",
           ja: "こんにちは（おばさん）、アイスミルクコーヒーを1杯ください。",
-          ko: "안녕하세요(아주머니), 연유 아이스 커피 한 잔 주세요."
+          ko: "안녕하세요(아주머니), 연유 아이스 커피 한 잔 주세요.",
+          zh: "阿姨您好，请给我一杯冰炼乳咖啡。"
         },
         tokens: [
           {
@@ -198,7 +203,8 @@ export const SAMPLE_SAIGON_NODE: MapNodeSchema = {
             meaning: {
               en: "iced milk coffee",
               ja: "ベトナム風練乳アイスコーヒー",
-              ko: "연유 아이스 커피"
+              ko: "연유 아이스 커피",
+              zh: "冰炼乳咖啡"
             }
           }
         ]

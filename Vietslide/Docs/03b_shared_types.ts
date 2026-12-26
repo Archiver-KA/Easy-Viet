@@ -8,7 +8,7 @@
 // Enum types (đồng bộ với Prisma enum)
 // ---------------------------------------------------------------------------
 
-export type SourceLang = "JA" | "KO" | "EN";
+export type SourceLang = "JA" | "KO" | "EN" | "ZH";
 
 export type Dialect = "NORTHERN" | "SOUTHERN";
 
@@ -53,6 +53,7 @@ export interface LocalizedText {
   en: string;
   ja: string;
   ko: string;
+  zh: string; // hợp đồng nội dung; dữ liệu cũ cần được biên dịch/kiểm tra trước khi publish
 }
 
 // ---------------------------------------------------------------------------
@@ -117,7 +118,7 @@ export interface Session {
 export interface StoryArc {
   id: string;                 // @id (vd: "arc_coffee_journey")
   slug: string;               // @unique
-  titleJson: Json;            // { en: "...", ja: "...", ko: "..." }
+  titleJson: Json;            // { en: "...", ja: "...", ko: "...", zh: "..." }
   descriptionJson: Json;
   creemProductId?: string | null; // Product ID trên Creem nếu bán đứt cả tuyến
   isPublished: boolean;       // default false
@@ -153,7 +154,7 @@ export interface VocabItem {
   ipa: string;
   tonePattern: string;
   cefrLevel: CefrLevel;
-  meaningJson: Json;          // { en: "...", ja: "...", ko: "..." }
+  meaningJson: Json;          // { en: "...", ja: "...", ko: "...", zh: "..." }
   audioUrl: string;           // URL trên Cloudflare R2
   assetId?: string | null;    // Mapping tới Vector Asset
   // Node khai sinh từ vựng này. Mỗi vocab chỉ được gắn vào duy nhất 1 node khai sinh

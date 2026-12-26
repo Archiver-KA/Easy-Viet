@@ -19,7 +19,7 @@ The engine is a presentation and navigation subsystem. It does not own lesson co
 | Scene Runtime | Runtime scene graph, hit testing, rendering, transitions | Persistent curriculum state |
 | Asset Pipeline | Validated source SVG, compiled manifests, generated textures | Runtime learning decisions |
 | Slide Renderer | Slide content and instructional interactions | Scene lifecycle or camera state |
-| Localization | EN/JA/KO strings and locale resolution | Linguistic source-of-truth data |
+| Localization | EN/JA/KO/ZH strings and locale resolution | Linguistic source-of-truth data |
 
 The existing application stack remains authoritative: Next.js App Router, React, TypeScript, d3-geo/TopoJSON for geographic projection, SVG/Rive for authored visuals, Framer Motion for UI-level motion, and the existing persistence and learning services. PixiJS is an optional renderer for dense interactive scenes; it is not a replacement for React or the geographic map implementation.
 
@@ -102,8 +102,10 @@ A non-curriculum visual context is outside the current MapNode unlock contract. 
 
 ### 11.3 Canonical language and curriculum enums
 
-Persisted/shared SourceLang values are "JA" | "KO" | "EN", matching Prisma and document 03b. UI locale strings ja | ko | en are boundary values and must be normalized at the localization/API boundary; they are not persisted enum values. CefrLevel includes PRE_A1 followed by A1–C2, matching Prisma and the curriculum CSV. Document 03 is updated to this canonical contract.
+Persisted/shared SourceLang values are "JA" | "KO" | "EN" | "ZH", matching Prisma and document 03b. UI locale strings ja | ko | en | zh are boundary values and must be normalized at the localization/API boundary; they are not persisted enum values. CefrLevel includes PRE_A1 followed by A1–C2, matching Prisma and the curriculum CSV. Document 03 is updated to this canonical contract.
 
 ### 11.4 Renderer and learning state boundary
 
 The SceneManager owns transient scene navigation only. It does not own the unlock decision, UserNodeProgress, mastery, score, vocabulary introduction, or FSRS state. A backend authorization response is a gate result, not a learning-state mutation by the renderer.
+
+ZH/zh is the approved content contract; migration, UI locale registration, translation validation and runtime verification are required before release. Existing persisted language identities are unchanged.
