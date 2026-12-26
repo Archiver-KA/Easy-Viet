@@ -21,7 +21,7 @@ Nguồn có thẩm quyền: `07_Master_Curriculum_Nodes_A1_to_C2.csv` cho ID, qu
 | v1.1 | 16 | 156 | 1241 | 936 |
 | v2.0 | 15 | 250 | 1934 | 1500 |
 
-**Kho từ/IPA nháp đủ 4.535 mục, audio hoãn:** [27_vocabulary_catalog.csv](27_vocabulary_catalog.csv) · [quy tắc, tiến độ và kiểm định](27_vocabulary_catalog_spec.md). Chỉ mục đã được soạn không đồng nghĩa với item đã nghiệm thu; không seed bản nháp.
+**Kho từ/IPA nháp Bắc và Nam đủ 4.535 mục, audio hoãn:** [27_vocabulary_catalog.csv](27_vocabulary_catalog.csv) · [quy tắc, tiến độ và kiểm định](27_vocabulary_catalog_spec.md). Chỉ mục đã được soạn không đồng nghĩa với item đã nghiệm thu; không seed bản nháp.
 
 ## Quy trình và chuẩn biên soạn
 

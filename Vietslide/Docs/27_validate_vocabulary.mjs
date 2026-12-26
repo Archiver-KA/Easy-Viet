@@ -17,6 +17,38 @@ function parseCSV(input) {
   if(rows.some(r=>r.length!==head.length))throw Error("CSV column mismatch");
   return rows.map(r=>Object.fromEntries(head.map((k,i)=>[k,r[i]])));
 }
+// Southern reference draft: HCMC-oriented broad mapping from Vietnamese orthography.
+function southern(s) {
+  const plain=s.toLowerCase().normalize("NFD").replace(/[\u0300\u0301\u0309\u0303\u0323]/g,"").normalize("NFC");
+  const ons={ngh:"ŋ",ng:"ŋ",gh:"ɣ",gi:"j",qu:"w",kh:"x",ph:"f",th:"tʰ",tr:"ʈ",ch:"c",nh:"ɲ",b:"ɓ",c:"k",d:"j",đ:"ɗ",g:"ɣ",h:"h",k:"k",l:"l",m:"m",n:"n",p:"p",r:"ɣ",s:"ʂ",t:"t",v:"j",x:"s"};
+  const rimes={a:"aː",ă:"ă",â:"ɤ̆",e:"ɛ",ê:"e",i:"i",y:"i",o:"ɔ",ô:"o",ơ:"ɤ",u:"u",ư:"ɯ",ia:"iə",iê:"iə",ya:"iə",yê:"iə",ua:"uə",uô:"uə",ưa:"ɯə",ươ:"ɯə",oa:"waː",oă:"wă",oe:"wɛ",oo:"ɔː",uâ:"wɤ̆",uă:"wă",uê:"we",uy:"wi",uya:"wiə",uyê:"wiə",uơ:"wɤ",ue:"wɛ",ai:"aːj",ay:"ăj",au:"ăw",ao:"aːw",eo:"ɛw",êu:"ew",iu:"iw",ui:"uj",uôi:"uəj",ươi:"ɯəj",ươu:"ɯəw",ưu:"ɯw",iêu:"iəw",yêu:"iəw",ơi:"ɤj",oi:"ɔj",ôi:"oj",âu:"ɤ̆w",ây:"ɤ̆j",uây:"wɤ̆j",uai:"waːj",uay:"wăj",oai:"waːj",oay:"wăj",oao:"waːw",oeo:"wɛw","ưi":"ɯj"};
+  const key=Object.keys(ons).sort((a,b)=>b.length-a.length).find(k=>plain.startsWith(k));
+  let onset=key?ons[key]:"",rest=key?plain.slice(key.length):plain;
+  if(key==="gi"){if(!rest)rest="i";else if(rest.startsWith("ê"))rest="i"+rest}
+  if(key==="qu"&&!rest)rest="u";
+  if(rimes[rest])return onset+rimes[rest];
+  const coda=["ng","nh","ch","c","n","m","p","t"].find(k=>rest.endsWith(k));
+  if(!coda)return null;
+  const nuc=rest.slice(0,-coda.length);
+  if(!rimes[nuc])return null;
+  const vowel=rimes[nuc], glide=vowel.startsWith("w")?"w":"", mono=glide?vowel.slice(1):vowel;
+  const nasal=["ng","nh","n"].includes(coda), stop=["ch","c","t"].includes(coda);
+  if(!nasal&&!stop)return onset+vowel+coda;
+  let final;
+  if(["nh","ch"].includes(coda)){
+    const v={"aː":"ă","e":"ɤ","i":"ɪ"}[mono];
+    if(!v)return null;
+    final=glide+v+(nasal?"n":"t");
+  }else if(["n","t"].includes(coda)&&["i","e"].includes(mono)){
+    final=glide+(mono==="i"?"ɪ":"e")+(nasal?"n":"t");
+  }else if(["o","ɔ","u"].includes(mono)){
+    let v=mono;
+    if(["ng","c"].includes(coda))v=mono==="u"?"ʊw":"ăw";
+    else if(mono==="u"||mono==="o")v+="ː";
+    final=glide+v+(nasal?"ŋ͡m":"k͡p");
+  }else final=vowel+(nasal?"ŋ":"k");
+  return onset+final;
+}
 function validate(catalog,master,matrix,syllabus,opts={}) {
   const errors=[],nodes=new Map(master.map(r=>[r.node_id,r])),mat=new Map(matrix.map(r=>[r.node_id,r])),counts={},sessionCounts={},ids=new Map(),keys=new Set(),surfaces=new Map(),plans=new Map(),checks={};
   const fail=(s)=>errors.push(s);
@@ -30,7 +62,7 @@ function validate(catalog,master,matrix,syllabus,opts={}) {
   if(master.length!==50||nodes.size!==50||matrix.length!==50||mat.size!==50)fail("Initial curriculum must contain exactly 50 master and matrix rows");
   if(master.reduce((s,r)=>s+Number(r.vocab_target_count),0)!==4535)fail("Approved curriculum vocabulary target mismatch");
   for(const n of master){let m=mat.get(n.node_id);if(!m||Number(m.vocab_count)!==Number(n.vocab_target_count))fail("Master/matrix mismatch "+n.node_id);const ps=[...plans.entries()].filter(([k])=>k.startsWith(n.node_id+"/"));if(ps.length!==Number(m?.session_count)||ps.reduce((s,[,v])=>s+v,0)!==Number(n.vocab_target_count))fail("Syllabus plan mismatch "+n.node_id)}
-  const required=["vocab_id","introduced_in_node_id","cefr_level","session_plan_id","word_vi","sense_key","tone_pattern","ipa_segmental","ipa_tonal_draft","ipa_status","audio_status","review_status","reference_dialect"];
+  const required=["vocab_id","introduced_in_node_id","cefr_level","session_plan_id","word_vi","sense_key","tone_pattern","ipa_segmental","ipa_tonal_draft","ipa_southern_segmental","ipa_southern_tonal_draft","ipa_southern_status","ipa_status","audio_status","review_status","reference_dialect"];
   for(const r of catalog){
     const id=r.vocab_id,label=id||"(missing ID)";
     for(const k of required)if(typeof r[k]!=="string"||!r[k].trim())fail(label+" missing "+k);
@@ -47,10 +79,22 @@ function validate(catalog,master,matrix,syllabus,opts={}) {
     sessionCounts[r.session_plan_id]=(sessionCounts[r.session_plan_id]??0)+1;
     if(r.tone_pattern!==r.word_vi.split(/[\s-]+/).map(orthTone).join("-")||r.tone_pattern.includes("INVALID"))fail(label+" tone mismatch");
     const syllables=r.word_vi.split(/[\s-]+/);
-    for(const field of ["ipa_segmental","ipa_tonal_draft"]){const p=r[field];if(!/^\/[^/]+\/$/u.test(p)||p.slice(1,-1).split(" ").length!==syllables.length)fail(label+" invalid "+field)}
+    for(const field of ["ipa_segmental","ipa_tonal_draft","ipa_southern_segmental","ipa_southern_tonal_draft"]){const p=r[field];if(!/^\/[^/]+\/$/u.test(p)||p.slice(1,-1).split(" ").length!==syllables.length)fail(label+" invalid "+field)}
     const toneMarks={NGANG:"˧",HUYEN:"˧˩",SAC:"˧˥",HOI:"˨˩˦",NGA:"˧ˀ˥",NANG:"˨˩ʔ"};
     const tonalParts=r.ipa_tonal_draft.slice(1,-1).split(" "),segmentalParts=r.ipa_segmental.slice(1,-1).split(" ");
     for(let i=0;i<syllables.length;i++){const tone=orthTone(syllables[i]),plain=syllables[i].toLowerCase().normalize("NFD").replace(/[\u0300\u0301\u0309\u0303\u0323]/g,"").normalize("NFC"),checked=/(ch|[cpt])$/.test(plain);if(checked&&!["SAC","NANG"].includes(tone))fail(label+" invalid checked syllable tone");const mark=checked&&tone==="SAC"?"˦˥":checked&&tone==="NANG"?"˨˩":toneMarks[tone];if(tonalParts[i]!==segmentalParts[i]+mark)fail(label+" tonal IPA mismatch")}
+    const southernToneMarks={NGANG:"˧˧",HUYEN:"˨˩",SAC:"˧˥",HOI:"˦˨˦",NGA:"˦˨˦",NANG:"˨˩˨"};
+    const southernSegments=(r.ipa_southern_segmental??"").slice(1,-1).split(" "),southernTonal=(r.ipa_southern_tonal_draft??"").slice(1,-1).split(" ");
+    for(let i=0;i<syllables.length;i++){
+      const word=syllables[i],tone=orthTone(word),plain=word.toLowerCase().normalize("NFD").replace(/[\u0300\u0301\u0309\u0303\u0323]/g,"").normalize("NFC"),checked=/(ch|[cpt])$/.test(plain);
+      const expected=southern(word),mark=checked&&tone==="SAC"?"˦˥":checked&&tone==="NANG"?"˨˩":southernToneMarks[tone];
+      if(!expected||southernSegments[i]!==expected)fail(label+" southern segmental draft rule mismatch");
+      if(southernTonal[i]!==southernSegments[i]+mark)fail(label+" southern tonal IPA mismatch");
+    }
+    if(!["DRAFT_UNVERIFIED","VERIFIED"].includes(r.ipa_southern_status))fail(label+" invalid southern IPA status");
+    if(typeof r.ipa_southern_full!=="string")fail(label+" missing southern full IPA field");
+    if(r.ipa_southern_status==="DRAFT_UNVERIFIED"&&r.ipa_southern_full)fail(label+" southern draft cannot populate verified field");
+    if(r.ipa_southern_status==="VERIFIED"&&!r.ipa_southern_full?.trim())fail(label+" verified southern IPA missing");
     const meaningFields=["entry_type","meaning_vi","meaning_en","meaning_ja","meaning_ko","meaning_zh","example_vi"];
     if(r.sense_key==="pending"){if(meaningFields.some(k=>r[k])||r.review_status!=="DRAFT_UNREVIEWED")fail(label+" pending lexical record must not claim reviewed content");if(opts.publishReady)fail(label+" pending sense cannot publish")}else{
     for(const k of meaningFields)if(!r[k]?.trim())fail(label+" missing "+k);
@@ -67,7 +111,7 @@ function validate(catalog,master,matrix,syllabus,opts={}) {
     if(["DEFERRED","MISSING"].includes(r.audio_status)&&r.audio_url)fail(label+" missing audio cannot have a fake URL");
     if(r.audio_status==="VERIFIED"&&!/^https:\/\/\S+$/.test(r.audio_url))fail(label+" verified audio URL missing/invalid");
     if(r.review_status==="REVIEWED"&&!r.review_reference.trim())fail(label+" reviewed content needs review reference");
-    if(opts.publishReady&&(r.ipa_status!=="VERIFIED"||r.audio_status!=="VERIFIED"||r.review_status!=="REVIEWED"))fail(label+" not publish-ready");
+    if(opts.publishReady&&(r.ipa_southern_status!=="VERIFIED"||r.ipa_status!=="VERIFIED"||r.audio_status!=="VERIFIED"||r.review_status!=="REVIEWED"))fail(label+" not publish-ready");
   }
   for(const [name,list] of surfaces){if(list.length>1&&list.some(r=>r.sense_key==="pending"||!r.usage_note.trim()))fail("Homograph needs explicit reviewed sense distinction: "+name)}
   for(const r of catalog)if(r.variant_of){let p=r.variant_of,seen=new Set([r.vocab_id]);while(p){if(seen.has(p)||!ids.has(p)){fail(r.vocab_id+" invalid/cyclic variant_of");break}seen.add(p);p=ids.get(p).variant_of}}
@@ -75,7 +119,7 @@ function validate(catalog,master,matrix,syllabus,opts={}) {
   for(const [p,c] of Object.entries(sessionCounts))if(c>plans.get(p))fail("session quota exceeded "+p);
   if(opts.complete||opts.publishReady){for(const n of master)if((counts[n.node_id]??0)!==Number(n.vocab_target_count))fail("incomplete node "+n.node_id);for(const [p,v] of plans)if((sessionCounts[p]??0)!==v)fail("incomplete session "+p)}
   const progress=master.map(n=>({node_id:n.node_id,cefr_level:n.cefr_level,target:Number(n.vocab_target_count),authored:counts[n.node_id]??0,remaining:Number(n.vocab_target_count)-(counts[n.node_id]??0)}));
-  const result={ok:errors.length===0,errors,summary:{target:master.reduce((s,r)=>s+Number(r.vocab_target_count),0),authored:catalog.length,remaining:master.reduce((s,r)=>s+Number(r.vocab_target_count),0)-catalog.length,completeLexicalNodes:progress.filter(r=>r.target>0&&r.authored===r.target).length,authoredSessions:Object.keys(sessionCounts).length,linguisticallyReviewed:catalog.filter(r=>r.review_status==="REVIEWED").length,verifiedIPA:catalog.filter(r=>r.ipa_status==="VERIFIED").length,verifiedAudio:catalog.filter(r=>r.audio_status==="VERIFIED").length,tonalDrafts:catalog.filter(r=>r.ipa_tonal_draft).length,pendingSenses:catalog.filter(r=>r.sense_key==="pending").length,deferredAudio:catalog.filter(r=>r.audio_status==="DEFERRED").length},progress};return result
+  const result={ok:errors.length===0,errors,summary:{target:master.reduce((s,r)=>s+Number(r.vocab_target_count),0),authored:catalog.length,remaining:master.reduce((s,r)=>s+Number(r.vocab_target_count),0)-catalog.length,completeLexicalNodes:progress.filter(r=>r.target>0&&r.authored===r.target).length,authoredSessions:Object.keys(sessionCounts).length,linguisticallyReviewed:catalog.filter(r=>r.review_status==="REVIEWED").length,verifiedIPA:catalog.filter(r=>r.ipa_status==="VERIFIED").length,southernDrafts:catalog.filter(r=>r.ipa_southern_tonal_draft).length,verifiedSouthernIPA:catalog.filter(r=>r.ipa_southern_status==="VERIFIED").length,verifiedAudio:catalog.filter(r=>r.audio_status==="VERIFIED").length,tonalDrafts:catalog.filter(r=>r.ipa_tonal_draft).length,pendingSenses:catalog.filter(r=>r.sense_key==="pending").length,deferredAudio:catalog.filter(r=>r.audio_status==="DEFERRED").length},progress};return result
 }
 const read = (name) => readFileSync(new URL(name, import.meta.url), "utf8");
 const flags = process.argv.slice(2);
