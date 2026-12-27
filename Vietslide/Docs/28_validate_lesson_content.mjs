@@ -42,6 +42,9 @@ catch (e) { console.error(JSON.stringify({ ok: false, errors: [`Cannot read/pars
 const nodeId = content?.node?.id;
 const matrix = csv(readFileSync(resolve(root, 'Docs/04_MVP_Content_and_Asset_Matrix.csv'), 'utf8'));
 const master = csv(readFileSync(resolve(root, 'Docs/07_Master_Curriculum_Nodes_A1_to_C2.csv'), 'utf8'));
+const masterById = new Map(master.map(r => [r.node_id, r]));
+const cefrRank = new Map(['PRE_A1', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map((level, index) => [level, index]));
+const phaseRank = new Map(['v1.0', 'v1.1', 'v2.0'].map((phase, index) => [phase, index]));
 const catalog = csv(readFileSync(resolve(root, 'Docs/27_vocabulary_catalog.csv'), 'utf8'));
 const catalogById = new Map(catalog.map(r => [r.vocab_id, r]));
 const syllabus = readFileSync(resolve(root, 'Docs/13b_curriculum_syllabus_full.md'), 'utf8');
@@ -63,6 +66,7 @@ if (!isObject(content) || !isObject(content.node) || !Array.isArray(content.sess
   const sessionPlan = new Map([...syllabusBlock.matchAll(/^\| (P\d{3}) \|.*\| (\d+) \|$/gm)].map(m => [m[1], Number(m[2])]));
   const sessionThemes = new Map([...syllabusBlock.matchAll(/^\| (P\d{3}) \| ([^|]+) \|.*\| \d+ \|$/gm)].map(m => [m[1], m[2].trim()]));
   const expectedIds = [...sessionPlan.keys()];
+  if (content.sessions.map(s => s?.id).join(',') !== expectedIds.join(',')) errorsAt('sessions', 'session order must match syllabus P### order');
   const catalogRows = catalog.filter(r => r.introduced_in_node_id === nodeId);
   const byId = new Map(catalogRows.map(r => [r.vocab_id, r]));
   const sessionOrder = new Map(expectedIds.map((id, i) => [id, i]));
@@ -131,11 +135,44 @@ if (!isObject(content) || !isObject(content.node) || !Array.isArray(content.sess
           else if (!nonempty(slide.interaction.answerVi) || slide.interaction.answerVi.normalize('NFC').trim() !== correct.textVi?.normalize('NFC').trim()) errorsAt(`${q}.interaction.answerVi`, 'must equal the selected option text');
         }
         if (!nonempty(slide.interaction.promptVi) || !nonempty(slide.interaction.feedbackVi)) errorsAt(`${q}.interaction`, 'promptVi and feedbackVi are required');
+        const barePrompt = slide.interaction.promptVi?.replace(/\s*\(Hoạt động \d+:.*?\)\.?$/u, '').trim().replace(/[.?!]+$/u, '').trim().toLocaleLowerCase('vi');
+        const bareAnswer = slide.interaction.answerVi?.trim().replace(/[.?!]+$/u, '').trim().toLocaleLowerCase('vi');
+        if (barePrompt && bareAnswer && barePrompt === bareAnswer) errorsAt(`${q}.interaction.promptVi`, 'prompt must ask a task, not reveal the answer verbatim');
+        if (/^Đổi thông tin trong tình huống\b/u.test(slide.interaction.promptVi ?? '')) errorsAt(`${q}.interaction.promptVi`, 'transfer prompt needs a concrete changed situation');
+        if (slide.interaction.promptVi?.includes('xuất hiện nguyên văn')) {
+          const quoted = slide.interaction.promptVi.match(/“([^”]+)”/)?.[1];
+          if (quoted) {
+            const matching = options.filter(o => {
+              const word = o?.textVi?.trim();
+              return word && new RegExp(`(?<![\\p{L}\\p{N}])${word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\p{N}])`, 'iu').test(quoted);
+            });
+            if (matching.length !== 1 || matching[0]?.id !== slide.interaction.correctOptionId) errorsAt(`${q}.interaction.options`, 'exactly the correct option must appear in the quoted sentence');
+          }
+        }
+        const insideSentence = slide.interaction.promptVi?.match(/^Trong câu “([^”]+)”/);
+        if (insideSentence && slide.interaction.answerVi) {
+          const word = slide.interaction.answerVi.trim();
+          const found = new RegExp(`(?<![\\p{L}\\p{N}])${word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\p{N}])`, 'iu').test(insideSentence[1]);
+          if (!found) errorsAt(`${q}.interaction.answerVi`, 'answer must appear in the quoted sentence');
+        }
+        const nextTurn = slide.interaction.promptVi?.match(/^Sau lượt “([^”]+)”/);
+        if (nextTurn) {
+          const sceneLines = session.slides?.[0]?.dialogue?.map(d => d.textVi) ?? [];
+          const pos = sceneLines.indexOf(nextTurn[1]);
+          if (pos < 0 || sceneLines[pos + 1] !== slide.interaction.answerVi) errorsAt(`${q}.interaction.answerVi`, 'next-turn answer must immediately follow the quoted line in the scene');
+        }
+        const sceneInference = slide.interaction.promptVi?.match(/^Dựa vào lượt[^“]*“([^”]+)”/);
+        if (sceneInference && !slide.dialogue?.some(d => d.textVi === sceneInference[1])) errorsAt(`${q}.interaction.promptVi`, 'quoted dialogue line must appear in this slide');
       }
       if (!Array.isArray(slide.vocabRefs)) errorsAt(`${q}.vocabRefs`, 'must be an array');
       else for (const id of slide.vocabRefs) {
         if (!catalogById.has(id)) errorsAt(`${q}.vocabRefs`, `${id} not found in vocabulary catalog`);
         else if (byId.has(id) && (vocabOrder.get(id) ?? 0) > (sessionOrder.get(session.id) ?? 0)) errorsAt(`${q}.vocabRefs`, `${id} is referenced before its introduction in ${byId.get(id).session_plan_id}`);
+        else if (!byId.has(id)) {
+          const sourceNode = masterById.get(catalogById.get(id).introduced_in_node_id);
+          if (!sourceNode) errorsAt(`${q}.vocabRefs`, `${id} has no source node in master curriculum`);
+          else if ((cefrRank.get(sourceNode.cefr_level) ?? 99) > (cefrRank.get(masterNode?.cefr_level) ?? -1) || (phaseRank.get(sourceNode.release_phase) ?? 99) > (phaseRank.get(masterNode?.release_phase) ?? -1)) errorsAt(`${q}.vocabRefs`, `${id} comes from a higher-level or later-release node`);
+        }
       }
       if (slide.type === 'SummaryScoreSlide') {
         if (slide.maxPoints !== 0) errorsAt(`${q}.maxPoints`, 'SummaryScoreSlide must have maxPoints 0');
@@ -150,6 +187,8 @@ if (!isObject(content) || !isObject(content.node) || !Array.isArray(content.sess
   for (const id of expectedIds) if (!seenSessionIds.has(id)) errorsAt('sessions', `missing planned session ${id}`);
   for (const session of content.sessions) {
     const fingerprints = new Set(), promptFingerprints = new Set();
+    const genericFrames = new Map();
+    const answerCounts = new Map();
     for (const slide of session.slides ?? []) if (slide.interaction) {
       const fingerprint = JSON.stringify(slide.interaction);
       if (fingerprints.has(fingerprint)) errorsAt(`sessions.${session.id}`, 'duplicate identical interaction repeated within session');
@@ -159,8 +198,14 @@ if (!isObject(content) || !isObject(content.node) || !Array.isArray(content.sess
       if (prompt) {
         if (promptFingerprints.has(prompt)) errorsAt(`sessions.${session.id}`, 'repeated prompt with only a step number changed');
         promptFingerprints.add(prompt);
+        const frame = prompt.replace(/“[^”]+”/gu, '“…”');
+        if (frame.startsWith('trong tình huống')) genericFrames.set(frame, (genericFrames.get(frame) ?? 0) + 1);
       }
+      const answer = slide.interaction.answerVi?.normalize('NFC').trim().toLocaleLowerCase('vi');
+      if (answer) answerCounts.set(answer, (answerCounts.get(answer) ?? 0) + 1);
     }
+    for (const [frame, count] of genericFrames) if (count >= 3) errorsAt(`sessions.${session.id}`, `${count} slides repeat the same generic situation prompt frame: ${frame}`);
+    for (const [answer, count] of answerCounts) if (count >= 3) errorsAt(`sessions.${session.id}`, `${count} slides repeat the same answer: ${answer}`);
   }
   for (const row of catalogRows) if (!introduced.has(row.vocab_id)) errorsAt('sessions.newVocabIds', `catalog ID not introduced: ${row.vocab_id}`);
   for (const id of introduced) if (!byId.has(id)) errorsAt('sessions.newVocabIds', `unknown ID ${id}`);

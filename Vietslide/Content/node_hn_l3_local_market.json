@@ -1,0 +1,4545 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_hn_l3_local_market",
+    "arcId": "arc_hanoi_pho",
+    "parentId": "node_hn_l2_order_pho",
+    "layer": 3,
+    "cefrLevel": "B1",
+    "accessTier": "PRO",
+    "passThresholdPct": 75,
+    "titleVi": "Đi chợ truyền thống & Mặc cả",
+    "plannedSessions": 12,
+    "plannedSlides": 72,
+    "plannedNewVocabulary": 96,
+    "sceneAssetId": "scene_hn_market",
+    "characterAssetIds": [
+      "co_tieu_thuong",
+      "alex"
+    ],
+    "propAssetIds": [
+      "prop_scale",
+      "prop_herbs",
+      "prop_meat_basket"
+    ]
+  },
+  "authoringNotes": {
+    "audio": "Deferred; no URLs or generated audio are included.",
+    "visuals": "Asset IDs are unverified production briefs only.",
+    "vocabulary": "Tham chiếu theo phiên của catalog 27. Từ phát sinh trong hội thoại dùng ở mức tiếp nhận.",
+    "assessment": "Nhiệm vụ đọc, chọn lời đáp và áp dụng trong tình huống mới. Tổng kết chỉ hiển thị kết quả hợp lệ từ runtime.",
+    "runtimeAlignment": "Dữ liệu biên soạn tiếng Việt. Chưa kiểm định ánh xạ runtime, tài sản, audio hoặc dịch thuật."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_hn_l3_local_market/P001",
+      "theme": "Hàng hóa và lượng",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt đơn vị mua rau và thịt.",
+      "newVocabIds": [
+        "voc_cho_truyen_thong_9733fa96",
+        "voc_sap_06c68d4b",
+        "voc_gian_hang_27dbaf09",
+        "voc_quay_7b5ff707",
+        "voc_quay_hang_5314d052",
+        "voc_tieu_thuong_d5f00c9e",
+        "voc_nguoi_mua_add9039d",
+        "voc_nguoi_ban_hang_1f6e46d8"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hàng hóa và lượng",
+          "learningOutcome": "Phân biệt đơn vị mua rau và thịt.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Hàng hóa và lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, rau muống bán theo mớ hay theo cân ạ?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Rau bán theo mớ, còn thịt ba chỉ bán theo cân cháu ạ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cô lấy cho cháu hai mớ rau và nửa cân thịt nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cho_truyen_thong_9733fa96",
+            "voc_sap_06c68d4b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Phân biệt đơn vị mua rau và thịt.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Hàng hóa và lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Ở chợ miền Bắc, “mớ” thường dùng cho một phần rau bó hoặc gom sẵn, còn “cân” là một ki-lô-gam."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: chợ truyền thống, sạp, gian hàng, quầy, quầy hàng, tiểu thương, người mua, người bán hàng."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cho_truyen_thong_9733fa96",
+            "voc_sap_06c68d4b",
+            "voc_gian_hang_27dbaf09",
+            "voc_quay_7b5ff707",
+            "voc_quay_hang_5314d052",
+            "voc_tieu_thuong_d5f00c9e",
+            "voc_nguoi_mua_add9039d",
+            "voc_nguoi_ban_hang_1f6e46d8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Phân biệt đơn vị mua rau và thịt.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Hàng hóa và lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, rau muống bán theo mớ hay theo cân ạ?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Rau bán theo mớ, còn thịt ba chỉ bán theo cân cháu ạ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cô lấy cho cháu hai mớ rau và nửa cân thịt nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Mặt hàng nào người bán cần cân?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thịt ba chỉ"
+              },
+              {
+                "id": "o2",
+                "textVi": "Rau muống"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả hai mặt hàng"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thịt ba chỉ",
+            "feedbackVi": "Đơn dùng mớ cho rau, cân cho thịt."
+          },
+          "vocabRefs": [
+            "voc_cho_truyen_thong_9733fa96",
+            "voc_sap_06c68d4b",
+            "voc_gian_hang_27dbaf09",
+            "voc_quay_7b5ff707"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Phân biệt đơn vị mua rau và thịt.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Hàng hóa và lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, rau muống bán theo mớ hay theo cân ạ?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Rau bán theo mớ, còn thịt ba chỉ bán theo cân cháu ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Rau bán theo mớ, còn thịt ba chỉ bán theo cân cháu ạ.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô cân giúp cháu mỗi thứ nửa cân ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô lấy cho cháu hai mớ rau và nửa cân thịt nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô ơi, rau muống bán theo mớ hay theo cân ạ?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cô lấy cho cháu hai mớ rau và nửa cân thịt nhé.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Cô lấy cho cháu hai mớ rau và nửa cân thịt nhé.”"
+          },
+          "vocabRefs": [
+            "voc_sap_06c68d4b",
+            "voc_gian_hang_27dbaf09",
+            "voc_quay_7b5ff707",
+            "voc_quay_hang_5314d052"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Phân biệt đơn vị mua rau và thịt.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Hàng hóa và lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người bán đổi sang bán rau theo cân. Cháu cần 500 gam rau và vẫn lấy nửa cân thịt. Cháu sửa đơn thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô lấy giúp cháu mỗi thứ hai mớ ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô cân giúp cháu nửa cân rau, thịt cháu không lấy nữa ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô cân giúp cháu mỗi thứ nửa cân ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cô cân giúp cháu mỗi thứ nửa cân ạ.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Cô cân giúp cháu mỗi thứ nửa cân ạ.”"
+          },
+          "vocabRefs": [
+            "voc_gian_hang_27dbaf09",
+            "voc_quay_7b5ff707",
+            "voc_quay_hang_5314d052",
+            "voc_tieu_thuong_d5f00c9e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Phân biệt đơn vị mua rau và thịt.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Hàng hóa và lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người bán chưa nói rau bán theo cân hay theo mớ. Hỏi thế nào để biết đơn vị trước khi so giá?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô bán rau này theo mớ hay theo cân ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô có ba loại rau này không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô có thể đưa cháu thêm một túi không ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô bán rau này theo mớ hay theo cân ạ?",
+            "feedbackVi": "Ở chợ miền Bắc, “mớ” thường dùng cho một phần rau bó hoặc gom sẵn, còn “cân” là một ki-lô-gam."
+          },
+          "vocabRefs": [
+            "voc_cho_truyen_thong_9733fa96",
+            "voc_sap_06c68d4b",
+            "voc_gian_hang_27dbaf09",
+            "voc_quay_7b5ff707",
+            "voc_quay_hang_5314d052",
+            "voc_tieu_thuong_d5f00c9e",
+            "voc_nguoi_mua_add9039d",
+            "voc_nguoi_ban_hang_1f6e46d8"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_hn_l3_local_market/P002",
+      "theme": "Hàng hóa và lượng",
+      "mode": "Tái tạo",
+      "learningOutcome": "Hỏi hàng còn bao nhiêu và cân nhắc thay thế.",
+      "newVocabIds": [
+        "voc_hang_hoa_eb09a69e",
+        "voc_hang_tuoi_7998b050",
+        "voc_hang_kho_0e24c36b",
+        "voc_do_kho_fad59170",
+        "voc_thuc_pham_ac052301",
+        "voc_rau_41ff0fcb",
+        "voc_cu_da33d2ef",
+        "voc_qua_tuoi_fbbc5ada"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hàng hóa và lượng",
+          "learningOutcome": "Hỏi hàng còn bao nhiêu và cân nhắc thay thế.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Hàng hóa và lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô còn đủ ba bìa đậu phụ không ạ?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Cô chỉ còn hai bìa thôi. Cháu lấy thêm một quả trứng được không?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu lấy hai bìa thôi ạ, ở nhà cháu có trứng rồi."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_hang_hoa_eb09a69e",
+            "voc_hang_tuoi_7998b050"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Hỏi hàng còn bao nhiêu và cân nhắc thay thế.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Hàng hóa và lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "“Còn đủ ba bìa không?” xác nhận ít nhất ba bìa. “Còn mấy bìa?” dùng khi chưa biết lượng."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: hàng hóa, hàng tươi, hàng khô, đồ khô, thực phẩm, rau, củ, quả tươi."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_hang_hoa_eb09a69e",
+            "voc_hang_tuoi_7998b050",
+            "voc_hang_kho_0e24c36b",
+            "voc_do_kho_fad59170",
+            "voc_thuc_pham_ac052301",
+            "voc_rau_41ff0fcb",
+            "voc_cu_da33d2ef",
+            "voc_qua_tuoi_fbbc5ada"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Hỏi hàng còn bao nhiêu và cân nhắc thay thế.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Hàng hóa và lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô còn đủ ba bìa đậu phụ không ạ?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Cô chỉ còn hai bìa thôi. Cháu lấy thêm một quả trứng được không?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu lấy hai bìa thôi ạ, ở nhà cháu có trứng rồi."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Vì sao khách không lấy thêm trứng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khách không muốn mua đậu phụ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhà khách đã có trứng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Quầy không còn trứng."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nhà khách đã có trứng.",
+            "feedbackVi": "Khách chỉ đổi lượng đậu phụ."
+          },
+          "vocabRefs": [
+            "voc_hang_hoa_eb09a69e",
+            "voc_hang_tuoi_7998b050",
+            "voc_hang_kho_0e24c36b",
+            "voc_do_kho_fad59170"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Hỏi hàng còn bao nhiêu và cân nhắc thay thế.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Hàng hóa và lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô còn đủ ba bìa đậu phụ không ạ?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Cô chỉ còn hai bìa thôi. Cháu lấy thêm một quả trứng được không?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Cô chỉ còn hai bìa thôi. Cháu lấy thêm một quả trứng được không?”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô còn đủ ba bìa đậu phụ không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô còn đủ ba bìa đậu phụ không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cháu lấy hai bìa thôi ạ, ở nhà cháu có trứng rồi."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cháu lấy hai bìa thôi ạ, ở nhà cháu có trứng rồi.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Cháu lấy hai bìa thôi ạ, ở nhà cháu có trứng rồi.”"
+          },
+          "vocabRefs": [
+            "voc_hang_tuoi_7998b050",
+            "voc_hang_kho_0e24c36b",
+            "voc_do_kho_fad59170",
+            "voc_thuc_pham_ac052301"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Hỏi hàng còn bao nhiêu và cân nhắc thay thế.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Hàng hóa và lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu cần ba bìa đậu mà thấy quầy bên cạnh bán đậu, cháu hỏi thế nào trước khi quyết định?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô còn đủ ba bìa đậu phụ không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô bán ba bìa đậu này bao nhiêu ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô giữ lại đúng hai bìa cho cháu nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô còn đủ ba bìa đậu phụ không ạ?",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Cô còn đủ ba bìa đậu phụ không ạ?”"
+          },
+          "vocabRefs": [
+            "voc_hang_kho_0e24c36b",
+            "voc_do_kho_fad59170",
+            "voc_thuc_pham_ac052301",
+            "voc_rau_41ff0fcb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Hỏi hàng còn bao nhiêu và cân nhắc thay thế.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Hàng hóa và lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cần biết chính xác lượng còn lại mà chưa nêu số cần mua. Hỏi sao?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô cho cháu ba bìa đậu phụ ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô còn mấy bìa đậu phụ ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô còn đủ ba bìa không ạ?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cô còn mấy bìa đậu phụ ạ?",
+            "feedbackVi": "“Còn đủ ba bìa không?” xác nhận ít nhất ba bìa. “Còn mấy bìa?” dùng khi chưa biết lượng."
+          },
+          "vocabRefs": [
+            "voc_hang_hoa_eb09a69e",
+            "voc_hang_tuoi_7998b050",
+            "voc_hang_kho_0e24c36b",
+            "voc_do_kho_fad59170",
+            "voc_thuc_pham_ac052301",
+            "voc_rau_41ff0fcb",
+            "voc_cu_da33d2ef",
+            "voc_qua_tuoi_fbbc5ada"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_hn_l3_local_market/P003",
+      "theme": "Hàng hóa và lượng",
+      "mode": "Biến đổi",
+      "learningOutcome": "Điều chỉnh lượng theo số người ăn.",
+      "newVocabIds": [
+        "voc_rau_muong_8e0d9ecd",
+        "voc_rau_ngot_674b08d9",
+        "voc_rau_den_d2ed0a2c",
+        "voc_bap_cai_bee027df",
+        "voc_cai_thao_0e9db4f0",
+        "voc_cai_thia_67a0b5ad",
+        "voc_rau_can_ab9c59f7",
+        "voc_ca_rot_b4e04105"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hàng hóa và lượng",
+          "learningOutcome": "Điều chỉnh lượng theo số người ăn.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Hàng hóa và lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu nấu cho sáu người, một mớ rau ngót có đủ không cô?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Mớ này nhỏ. Với sáu người, cháu nên lấy hai mớ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cháu lấy hai mớ rau ngót và một mớ hành nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_rau_muong_8e0d9ecd",
+            "voc_rau_ngot_674b08d9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Điều chỉnh lượng theo số người ăn.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Hàng hóa và lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Đơn có nhiều mặt hàng. Khi đổi, nhắc tên loại thay đổi và nói rõ phần nào giữ nguyên."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: rau muống, rau ngót, rau dền, bắp cải, cải thảo, cải thìa, rau cần, cà rốt."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_rau_muong_8e0d9ecd",
+            "voc_rau_ngot_674b08d9",
+            "voc_rau_den_d2ed0a2c",
+            "voc_bap_cai_bee027df",
+            "voc_cai_thao_0e9db4f0",
+            "voc_cai_thia_67a0b5ad",
+            "voc_rau_can_ab9c59f7",
+            "voc_ca_rot_b4e04105"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Điều chỉnh lượng theo số người ăn.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Hàng hóa và lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu nấu cho sáu người, một mớ rau ngót có đủ không cô?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Mớ này nhỏ. Với sáu người, cháu nên lấy hai mớ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cháu lấy hai mớ rau ngót và một mớ hành nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khách mua mấy mớ tất cả?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hai mớ"
+              },
+              {
+                "id": "o2",
+                "textVi": "Một mớ"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ba mớ"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ba mớ",
+            "feedbackVi": "Hai mớ rau ngót và một mớ hành là ba mớ."
+          },
+          "vocabRefs": [
+            "voc_rau_muong_8e0d9ecd",
+            "voc_rau_ngot_674b08d9",
+            "voc_rau_den_d2ed0a2c",
+            "voc_bap_cai_bee027df"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Điều chỉnh lượng theo số người ăn.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Hàng hóa và lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu nấu cho sáu người, một mớ rau ngót có đủ không cô?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Mớ này nhỏ. Với sáu người, cháu nên lấy hai mớ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Mớ này nhỏ. Với sáu người, cháu nên lấy hai mớ.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vậy cháu lấy hai mớ rau ngót và một mớ hành nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cháu nấu cho sáu người, một mớ rau ngót có đủ không cô?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô bớt một mớ rau ngót, còn hành giữ nguyên giúp cháu ạ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Vậy cháu lấy hai mớ rau ngót và một mớ hành nhé.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Vậy cháu lấy hai mớ rau ngót và một mớ hành nhé.”"
+          },
+          "vocabRefs": [
+            "voc_rau_ngot_674b08d9",
+            "voc_rau_den_d2ed0a2c",
+            "voc_bap_cai_bee027df",
+            "voc_cai_thao_0e9db4f0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Điều chỉnh lượng theo số người ăn.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Hàng hóa và lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu giảm xuống hai người và chỉ cần một mớ rau ngót, cháu đổi gì để giữ nguyên phần hành?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô thêm một mớ rau ngót và bớt hành giúp cháu ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô bớt một mớ rau ngót, còn hành giữ nguyên giúp cháu ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô bớt hành, giữ nguyên hai mớ rau ngót giúp cháu ạ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cô bớt một mớ rau ngót, còn hành giữ nguyên giúp cháu ạ.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Cô bớt một mớ rau ngót, còn hành giữ nguyên giúp cháu ạ.”"
+          },
+          "vocabRefs": [
+            "voc_rau_den_d2ed0a2c",
+            "voc_bap_cai_bee027df",
+            "voc_cai_thao_0e9db4f0",
+            "voc_cai_thia_67a0b5ad"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Điều chỉnh lượng theo số người ăn.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Hàng hóa và lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cô định lấy hai mớ hành. Đơn đã chốt hai mớ rau ngót và một mớ hành. Cháu sửa riêng phần hành thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Rau ngót một mớ thôi ạ, hành vẫn hai mớ cô nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hành và rau ngót mỗi thứ một mớ cô nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hành một mớ thôi ạ, rau ngót vẫn hai mớ cô nhé."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Hành một mớ thôi ạ, rau ngót vẫn hai mớ cô nhé.",
+            "feedbackVi": "Đơn có nhiều mặt hàng. Khi đổi, nhắc tên loại thay đổi và nói rõ phần nào giữ nguyên."
+          },
+          "vocabRefs": [
+            "voc_rau_muong_8e0d9ecd",
+            "voc_rau_ngot_674b08d9",
+            "voc_rau_den_d2ed0a2c",
+            "voc_bap_cai_bee027df",
+            "voc_cai_thao_0e9db4f0",
+            "voc_cai_thia_67a0b5ad",
+            "voc_rau_can_ab9c59f7",
+            "voc_ca_rot_b4e04105"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_hn_l3_local_market/P004",
+      "theme": "Chất lượng, lựa chọn",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "So sánh độ tươi từ dấu hiệu quan sát.",
+      "newVocabIds": [
+        "voc_khoai_tay_7102b2c0",
+        "voc_khoai_lang_2c0d6c0f",
+        "voc_khoai_so_1a40fabb",
+        "voc_bi_do_b2e2ae1c",
+        "voc_bi_xanh_f5f2242d",
+        "voc_muop_9e6cd26b",
+        "voc_dua_chuot_f693fc37",
+        "voc_dua_leo_e3a8971c"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chất lượng, lựa chọn",
+          "learningOutcome": "So sánh độ tươi từ dấu hiệu quan sát.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Chất lượng, lựa chọn; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Hai mớ rau này giá như nhau, mớ nào mới về hả cô?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Mớ bên trái mới về sáng nay. Mớ bên phải để từ hôm qua, lá đã hơi héo."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu lấy mớ bên trái vì lá còn tươi hơn ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_khoai_tay_7102b2c0",
+            "voc_khoai_lang_2c0d6c0f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "So sánh độ tươi từ dấu hiệu quan sát.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Chất lượng, lựa chọn; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "“Hơn” so hai lựa chọn. “Nhất” chọn mức đứng đầu trong một nhóm đang xét."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: khoai tây, khoai lang, khoai sọ, bí đỏ, bí xanh, mướp, dưa chuột, dưa leo."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_khoai_tay_7102b2c0",
+            "voc_khoai_lang_2c0d6c0f",
+            "voc_khoai_so_1a40fabb",
+            "voc_bi_do_b2e2ae1c",
+            "voc_bi_xanh_f5f2242d",
+            "voc_muop_9e6cd26b",
+            "voc_dua_chuot_f693fc37",
+            "voc_dua_leo_e3a8971c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "So sánh độ tươi từ dấu hiệu quan sát.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Chất lượng, lựa chọn; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Hai mớ rau này giá như nhau, mớ nào mới về hả cô?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Mớ bên trái mới về sáng nay. Mớ bên phải để từ hôm qua, lá đã hơi héo."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu lấy mớ bên trái vì lá còn tươi hơn ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Hai mớ khác nhau về điều gì theo lời người bán?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Độ tươi"
+              },
+              {
+                "id": "o2",
+                "textVi": "Giá bán"
+              },
+              {
+                "id": "o3",
+                "textVi": "Số mớ"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Độ tươi",
+            "feedbackVi": "Giá như nhau, nhưng mớ bên phải đã hơi héo."
+          },
+          "vocabRefs": [
+            "voc_khoai_tay_7102b2c0",
+            "voc_khoai_lang_2c0d6c0f",
+            "voc_khoai_so_1a40fabb",
+            "voc_bi_do_b2e2ae1c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "So sánh độ tươi từ dấu hiệu quan sát.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Chất lượng, lựa chọn; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Hai mớ rau này giá như nhau, mớ nào mới về hả cô?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Mớ bên trái mới về sáng nay. Mớ bên phải để từ hôm qua, lá đã hơi héo."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Mớ bên trái mới về sáng nay. Mớ bên phải để từ hôm qua, lá đã hơi héo.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mớ C"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cháu lấy mớ bên trái vì lá còn tươi hơn ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai mớ rau này giá như nhau, mớ nào mới về hả cô?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cháu lấy mớ bên trái vì lá còn tươi hơn ạ.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Cháu lấy mớ bên trái vì lá còn tươi hơn ạ.”"
+          },
+          "vocabRefs": [
+            "voc_khoai_lang_2c0d6c0f",
+            "voc_khoai_so_1a40fabb",
+            "voc_bi_do_b2e2ae1c",
+            "voc_bi_xanh_f5f2242d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "So sánh độ tươi từ dấu hiệu quan sát.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Chất lượng, lựa chọn; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Có ba mớ cùng giá. Mớ A tươi hơn B, mớ C tươi hơn cả A và B. Cháu chọn mớ nào để lấy mớ tươi nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mớ A"
+              },
+              {
+                "id": "o2",
+                "textVi": "Mớ B"
+              },
+              {
+                "id": "o3",
+                "textVi": "Mớ C"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mớ C",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Mớ C”"
+          },
+          "vocabRefs": [
+            "voc_khoai_so_1a40fabb",
+            "voc_bi_do_b2e2ae1c",
+            "voc_bi_xanh_f5f2242d",
+            "voc_muop_9e6cd26b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "So sánh độ tươi từ dấu hiệu quan sát.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Chất lượng, lựa chọn; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào so trực tiếp độ tươi của hai mớ mà không nói về cả chợ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mớ bên trái tươi hơn mớ bên phải."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mớ bên trái tươi nhất chợ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai mớ đều có cùng giá."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mớ bên trái tươi hơn mớ bên phải.",
+            "feedbackVi": "“Hơn” so hai lựa chọn. “Nhất” chọn mức đứng đầu trong một nhóm đang xét."
+          },
+          "vocabRefs": [
+            "voc_khoai_tay_7102b2c0",
+            "voc_khoai_lang_2c0d6c0f",
+            "voc_khoai_so_1a40fabb",
+            "voc_bi_do_b2e2ae1c",
+            "voc_bi_xanh_f5f2242d",
+            "voc_muop_9e6cd26b",
+            "voc_dua_chuot_f693fc37",
+            "voc_dua_leo_e3a8971c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_hn_l3_local_market/P005",
+      "theme": "Chất lượng, lựa chọn",
+      "mode": "Tái tạo",
+      "learningOutcome": "Giải thích lựa chọn giữa hàng tươi và hàng khô.",
+      "newVocabIds": [
+        "voc_ca_chua_bd23aba7",
+        "voc_ca_tim_301390d0",
+        "voc_dau_que_80caf8df",
+        "voc_dau_co_ve_cfe9a85e",
+        "voc_dau_ha_lan_986380b5",
+        "voc_nam_166f5643",
+        "voc_nam_huong_f32016ff",
+        "voc_nam_rom_a99cfee7"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chất lượng, lựa chọn",
+          "learningOutcome": "Giải thích lựa chọn giữa hàng tươi và hàng khô.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Chất lượng, lựa chọn; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, nấm tươi với nấm khô khác nhau thế nào ạ?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Nấm tươi nấu ngay được. Nấm khô để được lâu hơn, nhưng phải ngâm trước khi nấu."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu mua để cuối tuần sau mới nấu, vậy cho cháu nấm khô ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ca_chua_bd23aba7",
+            "voc_ca_tim_301390d0"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Giải thích lựa chọn giữa hàng tươi và hàng khô.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Chất lượng, lựa chọn; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Có thể nêu tiêu chí trước khi chọn: nấu ngay, để lâu, hay cần chuẩn bị ít bước."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: cà chua, cà tím, đậu que, đậu cô ve, đậu Hà Lan, nấm, nấm hương, nấm rơm."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ca_chua_bd23aba7",
+            "voc_ca_tim_301390d0",
+            "voc_dau_que_80caf8df",
+            "voc_dau_co_ve_cfe9a85e",
+            "voc_dau_ha_lan_986380b5",
+            "voc_nam_166f5643",
+            "voc_nam_huong_f32016ff",
+            "voc_nam_rom_a99cfee7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Giải thích lựa chọn giữa hàng tươi và hàng khô.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Chất lượng, lựa chọn; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, nấm tươi với nấm khô khác nhau thế nào ạ?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Nấm tươi nấu ngay được. Nấm khô để được lâu hơn, nhưng phải ngâm trước khi nấu."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu mua để cuối tuần sau mới nấu, vậy cho cháu nấm khô ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khách ưu tiên tiêu chí nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Không phải ngâm"
+              },
+              {
+                "id": "o2",
+                "textVi": "Để được lâu"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nấu ngay"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Để được lâu",
+            "feedbackVi": "Chưa nấu ngay nên khách ưu tiên loại để lâu hơn."
+          },
+          "vocabRefs": [
+            "voc_ca_chua_bd23aba7",
+            "voc_ca_tim_301390d0",
+            "voc_dau_que_80caf8df",
+            "voc_dau_co_ve_cfe9a85e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Giải thích lựa chọn giữa hàng tươi và hàng khô.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Chất lượng, lựa chọn; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, nấm tươi với nấm khô khác nhau thế nào ạ?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Nấm tươi nấu ngay được. Nấm khô để được lâu hơn, nhưng phải ngâm trước khi nấu."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Nấm tươi nấu ngay được. Nấm khô để được lâu hơn, nhưng phải ngâm trước khi nấu.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô ơi, nấm tươi với nấm khô khác nhau thế nào ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cháu lấy nấm tươi vì hôm nay cháu cần nấu luôn ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cháu mua để cuối tuần sau mới nấu, vậy cho cháu nấm khô ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cháu mua để cuối tuần sau mới nấu, vậy cho cháu nấm khô ạ.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Cháu mua để cuối tuần sau mới nấu, vậy cho cháu nấm khô ạ.”"
+          },
+          "vocabRefs": [
+            "voc_ca_tim_301390d0",
+            "voc_dau_que_80caf8df",
+            "voc_dau_co_ve_cfe9a85e",
+            "voc_dau_ha_lan_986380b5"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Giải thích lựa chọn giữa hàng tươi và hàng khô.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Chất lượng, lựa chọn; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu nấu ngay và không có thời gian ngâm, cháu giải thích lựa chọn thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu lấy nấm tươi vì hôm nay cháu cần nấu luôn ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cháu lấy nấm khô vì loại này không cần ngâm ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cháu lấy cả hai vì loại nào cũng phải ngâm lâu ạ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cháu lấy nấm tươi vì hôm nay cháu cần nấu luôn ạ.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Cháu lấy nấm tươi vì hôm nay cháu cần nấu luôn ạ.”"
+          },
+          "vocabRefs": [
+            "voc_dau_que_80caf8df",
+            "voc_dau_co_ve_cfe9a85e",
+            "voc_dau_ha_lan_986380b5",
+            "voc_nam_166f5643"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Giải thích lựa chọn giữa hàng tươi và hàng khô.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Chất lượng, lựa chọn; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khách phải mang nấm đi xa và không nấu trong vài ngày. Hỏi gì sát với mối quan tâm nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Loại nào đặt gần cửa hơn hả cô?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Loại nào để được lâu hơn hả cô?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Loại nào cân được nhiều hơn trong một lần hả cô?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Loại nào để được lâu hơn hả cô?",
+            "feedbackVi": "Có thể nêu tiêu chí trước khi chọn: nấu ngay, để lâu, hay cần chuẩn bị ít bước."
+          },
+          "vocabRefs": [
+            "voc_ca_chua_bd23aba7",
+            "voc_ca_tim_301390d0",
+            "voc_dau_que_80caf8df",
+            "voc_dau_co_ve_cfe9a85e",
+            "voc_dau_ha_lan_986380b5",
+            "voc_nam_166f5643",
+            "voc_nam_huong_f32016ff",
+            "voc_nam_rom_a99cfee7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_hn_l3_local_market/P006",
+      "theme": "Chất lượng, lựa chọn",
+      "mode": "Biến đổi",
+      "learningOutcome": "Đề nghị đổi hàng mà không làm mất lịch sự.",
+      "newVocabIds": [
+        "voc_nam_kim_cham_8bb5df1a",
+        "voc_thit_tuoi_2b16454c",
+        "voc_ca_tuoi_15bb1f81",
+        "voc_trung_ga_40116428",
+        "voc_trung_vit_192c3fcc",
+        "voc_gao_6a50433e",
+        "voc_gao_nep_76b06eeb",
+        "voc_gao_te_748d35e3"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chất lượng, lựa chọn",
+          "learningOutcome": "Đề nghị đổi hàng mà không làm mất lịch sự.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Chất lượng, lựa chọn; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, quả này bị dập một chỗ. Cháu đổi sang quả khác được không ạ?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Được chứ. Quả bên phải còn nguyên, nhưng nhỏ hơn một chút."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Quả nhỏ cũng được cô ạ, cháu cần quả không bị dập."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nam_kim_cham_8bb5df1a",
+            "voc_thit_tuoi_2b16454c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Đề nghị đổi hàng mà không làm mất lịch sự.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Chất lượng, lựa chọn; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "“Cháu đổi sang… được không ạ?” là lời đề nghị. Nêu lỗi cụ thể thay vì nhận xét chung về quầy."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: nấm kim châm, thịt tươi, cá tươi, trứng gà, trứng vịt, gạo, gạo nếp, gạo tẻ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nam_kim_cham_8bb5df1a",
+            "voc_thit_tuoi_2b16454c",
+            "voc_ca_tuoi_15bb1f81",
+            "voc_trung_ga_40116428",
+            "voc_trung_vit_192c3fcc",
+            "voc_gao_6a50433e",
+            "voc_gao_nep_76b06eeb",
+            "voc_gao_te_748d35e3"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Đề nghị đổi hàng mà không làm mất lịch sự.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Chất lượng, lựa chọn; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, quả này bị dập một chỗ. Cháu đổi sang quả khác được không ạ?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Được chứ. Quả bên phải còn nguyên, nhưng nhỏ hơn một chút."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Quả nhỏ cũng được cô ạ, cháu cần quả không bị dập."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khách chấp nhận nhượng bộ điều gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tình trạng bị dập"
+              },
+              {
+                "id": "o2",
+                "textVi": "Loại quả"
+              },
+              {
+                "id": "o3",
+                "textVi": "Kích cỡ"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Kích cỡ",
+            "feedbackVi": "Khách đồng ý lấy quả nhỏ hơn miễn không bị dập."
+          },
+          "vocabRefs": [
+            "voc_nam_kim_cham_8bb5df1a",
+            "voc_thit_tuoi_2b16454c",
+            "voc_ca_tuoi_15bb1f81",
+            "voc_trung_ga_40116428"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Đề nghị đổi hàng mà không làm mất lịch sự.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Chất lượng, lựa chọn; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, quả này bị dập một chỗ. Cháu đổi sang quả khác được không ạ?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Được chứ. Quả bên phải còn nguyên, nhưng nhỏ hơn một chút."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Được chứ. Quả bên phải còn nguyên, nhưng nhỏ hơn một chút.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Quả nhỏ cũng được cô ạ, cháu cần quả không bị dập."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô ơi, quả này bị dập một chỗ. Cháu đổi sang quả khác được không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Vậy hôm nay cháu xin phép không lấy ạ. Cháu cảm ơn cô."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Quả nhỏ cũng được cô ạ, cháu cần quả không bị dập.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Quả nhỏ cũng được cô ạ, cháu cần quả không bị dập.”"
+          },
+          "vocabRefs": [
+            "voc_thit_tuoi_2b16454c",
+            "voc_ca_tuoi_15bb1f81",
+            "voc_trung_ga_40116428",
+            "voc_trung_vit_192c3fcc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Đề nghị đổi hàng mà không làm mất lịch sự.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Chất lượng, lựa chọn; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu cô chỉ còn quả bị dập và cháu chưa trả tiền, từ chối sao cho lịch sự?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô phải bán rẻ cho cháu vì cháu không thích quả này."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vậy hôm nay cháu xin phép không lấy ạ. Cháu cảm ơn cô."
+              },
+              {
+                "id": "o3",
+                "textVi": "Quầy cô chẳng có gì đáng mua cả."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Vậy hôm nay cháu xin phép không lấy ạ. Cháu cảm ơn cô.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Vậy hôm nay cháu xin phép không lấy ạ. Cháu cảm ơn cô.”"
+          },
+          "vocabRefs": [
+            "voc_ca_tuoi_15bb1f81",
+            "voc_trung_ga_40116428",
+            "voc_trung_vit_192c3fcc",
+            "voc_gao_6a50433e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Đề nghị đổi hàng mà không làm mất lịch sự.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Chất lượng, lựa chọn; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cháu muốn xin đổi vì túi cà chua có quả dập. Cách nào giải thích cụ thể và giữ lịch sự?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô đã chọn cả túi toàn quả dập cho cháu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cháu bớt tiền vì túi này chẳng ra gì."
+              },
+              {
+                "id": "o3",
+                "textVi": "Có một quả bị dập, cô đổi giúp cháu được không ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Có một quả bị dập, cô đổi giúp cháu được không ạ?",
+            "feedbackVi": "“Cháu đổi sang… được không ạ?” là lời đề nghị. Nêu lỗi cụ thể thay vì nhận xét chung về quầy."
+          },
+          "vocabRefs": [
+            "voc_nam_kim_cham_8bb5df1a",
+            "voc_thit_tuoi_2b16454c",
+            "voc_ca_tuoi_15bb1f81",
+            "voc_trung_ga_40116428",
+            "voc_trung_vit_192c3fcc",
+            "voc_gao_6a50433e",
+            "voc_gao_nep_76b06eeb",
+            "voc_gao_te_748d35e3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_hn_l3_local_market/P007",
+      "theme": "So sánh và trả giá",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Quy giá về cùng đơn vị để so sánh.",
+      "newVocabIds": [
+        "voc_bun_tuoi_3232d2f1",
+        "voc_mien_kho_863167ef",
+        "voc_mi_kho_d1ccda71",
+        "voc_hat_nem_707e9421",
+        "voc_bot_ngot_8b50062e",
+        "voc_mi_chinh_2f79baa8",
+        "voc_hat_tieu_2bb314b0",
+        "voc_gung_7e42ab14"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "So sánh và trả giá",
+          "learningOutcome": "Quy giá về cùng đơn vị để so sánh.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa So sánh và trả giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô bán cà chua bao nhiêu một cân ạ?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Ba mươi nghìn nửa cân cháu ạ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Sạp bên kia bán năm mươi nghìn một cân. Vậy nếu mua một cân thì sạp bên kia rẻ hơn ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_bun_tuoi_3232d2f1",
+            "voc_mien_kho_863167ef"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Quy giá về cùng đơn vị để so sánh.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa So sánh và trả giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Chỉ so sau khi đưa hai mức giá về cùng đơn vị. Hỏi cả loại và đơn vị để khỏi nhầm."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: bún tươi, miến khô, mì khô, hạt nêm, bột ngọt, mì chính, hạt tiêu, gừng."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_bun_tuoi_3232d2f1",
+            "voc_mien_kho_863167ef",
+            "voc_mi_kho_d1ccda71",
+            "voc_hat_nem_707e9421",
+            "voc_bot_ngot_8b50062e",
+            "voc_mi_chinh_2f79baa8",
+            "voc_hat_tieu_2bb314b0",
+            "voc_gung_7e42ab14"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Quy giá về cùng đơn vị để so sánh.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa So sánh và trả giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô bán cà chua bao nhiêu một cân ạ?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Ba mươi nghìn nửa cân cháu ạ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Sạp bên kia bán năm mươi nghìn một cân. Vậy nếu mua một cân thì sạp bên kia rẻ hơn ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Một cân ở quầy này tính ra bao nhiêu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Sáu mươi nghìn"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ba mươi nghìn"
+              },
+              {
+                "id": "o3",
+                "textVi": "Năm mươi nghìn"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Sáu mươi nghìn",
+            "feedbackVi": "Hai phần nửa cân, mỗi phần 30.000 đồng, thành 60.000 đồng."
+          },
+          "vocabRefs": [
+            "voc_bun_tuoi_3232d2f1",
+            "voc_mien_kho_863167ef",
+            "voc_mi_kho_d1ccda71",
+            "voc_hat_nem_707e9421"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Quy giá về cùng đơn vị để so sánh.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa So sánh và trả giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô bán cà chua bao nhiêu một cân ạ?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Ba mươi nghìn nửa cân cháu ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Ba mươi nghìn nửa cân cháu ạ.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Quầy mới, 48.000 đồng một cân."
+              },
+              {
+                "id": "o2",
+                "textVi": "Sạp bên kia bán năm mươi nghìn một cân. Vậy nếu mua một cân thì sạp bên kia rẻ hơn ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô bán cà chua bao nhiêu một cân ạ?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Sạp bên kia bán năm mươi nghìn một cân. Vậy nếu mua một cân thì sạp bên kia rẻ hơn ạ.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Sạp bên kia bán năm mươi nghìn một cân. Vậy nếu mua một cân thì sạp bên kia rẻ hơn ạ.”"
+          },
+          "vocabRefs": [
+            "voc_mien_kho_863167ef",
+            "voc_mi_kho_d1ccda71",
+            "voc_hat_nem_707e9421",
+            "voc_bot_ngot_8b50062e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Quy giá về cùng đơn vị để so sánh.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa So sánh và trả giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một quầy mới bán 24.000 đồng nửa cân. Với cùng một cân, quầy nào rẻ nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Sạp bên kia, 50.000 đồng một cân."
+              },
+              {
+                "id": "o2",
+                "textVi": "Quầy đầu tiên, 60.000 đồng một cân."
+              },
+              {
+                "id": "o3",
+                "textVi": "Quầy mới, 48.000 đồng một cân."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Quầy mới, 48.000 đồng một cân.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Quầy mới, 48.000 đồng một cân.”"
+          },
+          "vocabRefs": [
+            "voc_mi_kho_d1ccda71",
+            "voc_hat_nem_707e9421",
+            "voc_bot_ngot_8b50062e",
+            "voc_mi_chinh_2f79baa8"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Quy giá về cùng đơn vị để so sánh.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa So sánh và trả giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Táo 25.000 đồng nửa cân, lê 48.000 đồng một cân. Khi mua một cân, loại nào rẻ hơn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lê, vì một cân táo giá 50.000 đồng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Táo, vì 25.000 thấp hơn 48.000 đồng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai loại đều 48.000 đồng một cân."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Lê, vì một cân táo giá 50.000 đồng.",
+            "feedbackVi": "Chỉ so sau khi đưa hai mức giá về cùng đơn vị. Hỏi cả loại và đơn vị để khỏi nhầm."
+          },
+          "vocabRefs": [
+            "voc_bun_tuoi_3232d2f1",
+            "voc_mien_kho_863167ef",
+            "voc_mi_kho_d1ccda71",
+            "voc_hat_nem_707e9421",
+            "voc_bot_ngot_8b50062e",
+            "voc_mi_chinh_2f79baa8",
+            "voc_hat_tieu_2bb314b0",
+            "voc_gung_7e42ab14"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_hn_l3_local_market/P008",
+      "theme": "So sánh và trả giá",
+      "mode": "Tái tạo",
+      "learningOutcome": "Đề nghị giảm giá khi mua nhiều.",
+      "newVocabIds": [
+        "voc_sa_767374f3",
+        "voc_nghe_e8ab007b",
+        "voc_rieng_0d9ff35c",
+        "voc_hanh_kho_bb18de92",
+        "voc_rau_gia_vi_aa10ee5b",
+        "voc_can_nang_4412ec52",
+        "voc_can_ky_202a6826",
+        "voc_nua_can_872dcef2"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "So sánh và trả giá",
+          "learningOutcome": "Đề nghị giảm giá khi mua nhiều.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa So sánh và trả giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, một mớ rau là mười hai nghìn, đúng không ạ?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Ừ. Cháu mua ba mớ thì cô lấy ba mươi ba nghìn cả ba nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nếu cô để ba mươi nghìn cả ba thì cháu lấy luôn được không ạ?"
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_sa_767374f3",
+            "voc_nghe_e8ab007b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Đề nghị giảm giá khi mua nhiều.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa So sánh và trả giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Có thể đưa điều kiện mua nhiều bằng “nếu”, rồi đề nghị một mức giá. Dấu phẩy đánh dấu chỗ tách hai ý khi đọc."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: sả, nghệ, riềng, hành khô, rau gia vị, cân nặng, cân ký, nửa cân."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_sa_767374f3",
+            "voc_nghe_e8ab007b",
+            "voc_rieng_0d9ff35c",
+            "voc_hanh_kho_bb18de92",
+            "voc_rau_gia_vi_aa10ee5b",
+            "voc_can_nang_4412ec52",
+            "voc_can_ky_202a6826",
+            "voc_nua_can_872dcef2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Đề nghị giảm giá khi mua nhiều.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa So sánh và trả giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, một mớ rau là mười hai nghìn, đúng không ạ?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Ừ. Cháu mua ba mớ thì cô lấy ba mươi ba nghìn cả ba nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nếu cô để ba mươi nghìn cả ba thì cháu lấy luôn được không ạ?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khách đang đề nghị giảm thêm bao nhiêu từ mức cô vừa đưa ra?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mười hai nghìn"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ba nghìn"
+              },
+              {
+                "id": "o3",
+                "textVi": "Sáu nghìn"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ba nghìn",
+            "feedbackVi": "33.000 trừ 30.000 là 3.000 đồng."
+          },
+          "vocabRefs": [
+            "voc_sa_767374f3",
+            "voc_nghe_e8ab007b",
+            "voc_rieng_0d9ff35c",
+            "voc_hanh_kho_bb18de92"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Đề nghị giảm giá khi mua nhiều.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa So sánh và trả giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, một mớ rau là mười hai nghìn, đúng không ạ?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Ừ. Cháu mua ba mớ thì cô lấy ba mươi ba nghìn cả ba nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Ừ. Cháu mua ba mớ thì cô lấy ba mươi ba nghìn cả ba nhé.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô ơi, một mớ rau là mười hai nghìn, đúng không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu cháu lấy hai cân táo, cô bớt cho cháu một chút được không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nếu cô để ba mươi nghìn cả ba thì cháu lấy luôn được không ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nếu cô để ba mươi nghìn cả ba thì cháu lấy luôn được không ạ?",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Nếu cô để ba mươi nghìn cả ba thì cháu lấy luôn được không ạ?”"
+          },
+          "vocabRefs": [
+            "voc_nghe_e8ab007b",
+            "voc_rieng_0d9ff35c",
+            "voc_hanh_kho_bb18de92",
+            "voc_rau_gia_vi_aa10ee5b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Đề nghị giảm giá khi mua nhiều.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa So sánh và trả giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khách mua hai cân táo, mong được bớt một chút vì mua nhiều. Câu nào nêu đủ lượng và lời đề nghị mềm?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu cháu lấy hai cân táo, cô bớt cho cháu một chút được không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô phải bớt cho cháu vì cháu chỉ mua một quả."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô cân đúng hai cân rồi tính đúng giá niêm yết giúp cháu."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nếu cháu lấy hai cân táo, cô bớt cho cháu một chút được không ạ?",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Nếu cháu lấy hai cân táo, cô bớt cho cháu một chút được không ạ?”"
+          },
+          "vocabRefs": [
+            "voc_rieng_0d9ff35c",
+            "voc_hanh_kho_bb18de92",
+            "voc_rau_gia_vi_aa10ee5b",
+            "voc_can_nang_4412ec52"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Đề nghị giảm giá khi mua nhiều.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa So sánh và trả giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào đề nghị mức 55.000 đồng cho hai món, để người bán tự quyết định?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hai món phải là năm mươi lăm nghìn, cô tính ngay đi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu cháu lấy cả hai, cô để năm mươi lăm nghìn được không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cháu chỉ mang năm mươi lăm nghìn nhưng cô cứ gói hết đi."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nếu cháu lấy cả hai, cô để năm mươi lăm nghìn được không ạ?",
+            "feedbackVi": "Có thể đưa điều kiện mua nhiều bằng “nếu”, rồi đề nghị một mức giá. Dấu phẩy đánh dấu chỗ tách hai ý khi đọc."
+          },
+          "vocabRefs": [
+            "voc_sa_767374f3",
+            "voc_nghe_e8ab007b",
+            "voc_rieng_0d9ff35c",
+            "voc_hanh_kho_bb18de92",
+            "voc_rau_gia_vi_aa10ee5b",
+            "voc_can_nang_4412ec52",
+            "voc_can_ky_202a6826",
+            "voc_nua_can_872dcef2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_hn_l3_local_market/P009",
+      "theme": "So sánh và trả giá",
+      "mode": "Biến đổi",
+      "learningOutcome": "Đáp lại khi người bán giữ giá.",
+      "newVocabIds": [
+        "voc_lang_de6ce315",
+        "voc_ta_781b1c26",
+        "voc_can_treo_575cbe84",
+        "voc_qua_can_efbcfa05",
+        "voc_mo_ee322399",
+        "voc_bich_08bfec79",
+        "voc_tui_ni_long_32d8465d",
+        "voc_gio_fd596d76"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "So sánh và trả giá",
+          "learningOutcome": "Đáp lại khi người bán giữ giá.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa So sánh và trả giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô có thể bớt cho cháu mười nghìn được không ạ?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Giá này cô không bớt được. Nếu muốn ít tiền hơn thì cháu lấy nửa cân nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cháu lấy nửa cân thôi ạ, không sao đâu cô."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_lang_de6ce315",
+            "voc_ta_781b1c26"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Đáp lại khi người bán giữ giá.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa So sánh và trả giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Khi quầy giữ giá, có thể đổi lượng hoặc từ chối. Khi đọc thử, ngắt sau lời xác nhận “dạ vâng” trước khi nêu lựa chọn."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: lạng, tạ, cân treo, quả cân, mớ, bịch, túi ni-lông, giỏ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_lang_de6ce315",
+            "voc_ta_781b1c26",
+            "voc_can_treo_575cbe84",
+            "voc_qua_can_efbcfa05",
+            "voc_mo_ee322399",
+            "voc_bich_08bfec79",
+            "voc_tui_ni_long_32d8465d",
+            "voc_gio_fd596d76"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Đáp lại khi người bán giữ giá.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa So sánh và trả giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô có thể bớt cho cháu mười nghìn được không ạ?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Giá này cô không bớt được. Nếu muốn ít tiền hơn thì cháu lấy nửa cân nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cháu lấy nửa cân thôi ạ, không sao đâu cô."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khách chọn điều chỉnh điều gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Giá mỗi cân"
+              },
+              {
+                "id": "o2",
+                "textVi": "Loại hàng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Số lượng mua"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Số lượng mua",
+            "feedbackVi": "Người bán giữ nguyên đơn giá, khách chọn mua ít đi."
+          },
+          "vocabRefs": [
+            "voc_lang_de6ce315",
+            "voc_ta_781b1c26",
+            "voc_can_treo_575cbe84",
+            "voc_qua_can_efbcfa05"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Đáp lại khi người bán giữ giá.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa So sánh và trả giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô có thể bớt cho cháu mười nghìn được không ạ?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Giá này cô không bớt được. Nếu muốn ít tiền hơn thì cháu lấy nửa cân nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Giá này cô không bớt được. Nếu muốn ít tiền hơn thì cháu lấy nửa cân nhé.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vậy cháu lấy nửa cân thôi ạ, không sao đâu cô."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô có thể bớt cho cháu mười nghìn được không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Với bốn mươi nghìn, cháu mua được khoảng bao nhiêu ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Vậy cháu lấy nửa cân thôi ạ, không sao đâu cô.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Vậy cháu lấy nửa cân thôi ạ, không sao đâu cô.”"
+          },
+          "vocabRefs": [
+            "voc_ta_781b1c26",
+            "voc_can_treo_575cbe84",
+            "voc_qua_can_efbcfa05",
+            "voc_mo_ee322399"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Đáp lại khi người bán giữ giá.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa So sánh và trả giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Quầy treo biển giá niêm yết và không giảm giá. Cháu chỉ có 40.000 đồng. Câu nào giúp tìm lựa chọn phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu lấy một cân rồi sẽ trả ít hơn giá trên biển ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Với bốn mươi nghìn, cháu mua được khoảng bao nhiêu ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô phải thay giá niêm yết để cháu mua đủ một cân."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Với bốn mươi nghìn, cháu mua được khoảng bao nhiêu ạ?",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Với bốn mươi nghìn, cháu mua được khoảng bao nhiêu ạ?”"
+          },
+          "vocabRefs": [
+            "voc_can_treo_575cbe84",
+            "voc_qua_can_efbcfa05",
+            "voc_mo_ee322399",
+            "voc_bich_08bfec79"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Đáp lại khi người bán giữ giá.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa So sánh và trả giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu giảm từ một cân xuống nửa cân nhưng giữ nguyên giá mỗi cân, tổng tiền thay đổi thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đơn giá giảm một nửa còn tổng tiền giữ nguyên."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả tổng tiền lẫn đơn giá giữ nguyên."
+              },
+              {
+                "id": "o3",
+                "textVi": "Giảm còn một nửa."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Giảm còn một nửa.",
+            "feedbackVi": "Khi quầy giữ giá, có thể đổi lượng hoặc từ chối. Khi đọc thử, ngắt sau lời xác nhận “dạ vâng” trước khi nêu lựa chọn."
+          },
+          "vocabRefs": [
+            "voc_lang_de6ce315",
+            "voc_ta_781b1c26",
+            "voc_can_treo_575cbe84",
+            "voc_qua_can_efbcfa05",
+            "voc_mo_ee322399",
+            "voc_bich_08bfec79",
+            "voc_tui_ni_long_32d8465d",
+            "voc_gio_fd596d76"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "planId": "node_hn_l3_local_market/P010",
+      "theme": "Kết thúc thỏa thuận",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Chốt đúng mặt hàng, số lượng và tổng giá.",
+      "newVocabIds": [
+        "voc_lan_599ff64d",
+        "voc_ro_a8714940",
+        "voc_thung_6ddf059e",
+        "voc_cai_can_d222d85d",
+        "voc_mac_ca_1974aa9c",
+        "voc_tra_gia_4d0bf1df",
+        "voc_bot_gia_636d09b5",
+        "voc_gia_re_0a087d43"
+      ],
+      "slides": [
+        {
+          "id": "P010-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Kết thúc thỏa thuận",
+          "learningOutcome": "Chốt đúng mặt hàng, số lượng và tổng giá.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Kết thúc thỏa thuận; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho cháu một cân cam ngọt và nửa cân quýt ạ."
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Cam bốn mươi nghìn một cân, nửa cân quýt hai mươi lăm nghìn."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy hai món cả thảy sáu mươi lăm nghìn, cô gói riêng giúp cháu ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_lan_599ff64d",
+            "voc_ro_a8714940"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Chốt đúng mặt hàng, số lượng và tổng giá.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Kết thúc thỏa thuận; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "“Cả thảy” ở đây nêu tổng tiền. Có thể đọc lần lượt từng món, rồi ngắt một nhịp trước khi nói tổng."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: làn, rổ, thúng, cái cân, mặc cả, trả giá, bớt giá, giá rẻ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_lan_599ff64d",
+            "voc_ro_a8714940",
+            "voc_thung_6ddf059e",
+            "voc_cai_can_d222d85d",
+            "voc_mac_ca_1974aa9c",
+            "voc_tra_gia_4d0bf1df",
+            "voc_bot_gia_636d09b5",
+            "voc_gia_re_0a087d43"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Chốt đúng mặt hàng, số lượng và tổng giá.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Kết thúc thỏa thuận; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho cháu một cân cam ngọt và nửa cân quýt ạ."
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Cam bốn mươi nghìn một cân, nửa cân quýt hai mươi lăm nghìn."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy hai món cả thảy sáu mươi lăm nghìn, cô gói riêng giúp cháu ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Con số 25.000 đồng chỉ giá nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Giá nửa cân quýt"
+              },
+              {
+                "id": "o2",
+                "textVi": "Giá một cân quýt"
+              },
+              {
+                "id": "o3",
+                "textVi": "Giá cả đơn"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Giá nửa cân quýt",
+            "feedbackVi": "Người bán báo giá cho phần quýt khách mua."
+          },
+          "vocabRefs": [
+            "voc_lan_599ff64d",
+            "voc_ro_a8714940",
+            "voc_thung_6ddf059e",
+            "voc_cai_can_d222d85d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Chốt đúng mặt hàng, số lượng và tổng giá.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Kết thúc thỏa thuận; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho cháu một cân cam ngọt và nửa cân quýt ạ."
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Cam bốn mươi nghìn một cân, nửa cân quýt hai mươi lăm nghìn."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Cam bốn mươi nghìn một cân, nửa cân quýt hai mươi lăm nghìn.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu lấy một cân cam, tổng bốn mươi nghìn thôi ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vậy hai món cả thảy sáu mươi lăm nghìn, cô gói riêng giúp cháu ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho cháu một cân cam ngọt và nửa cân quýt ạ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Vậy hai món cả thảy sáu mươi lăm nghìn, cô gói riêng giúp cháu ạ.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Vậy hai món cả thảy sáu mươi lăm nghìn, cô gói riêng giúp cháu ạ.”"
+          },
+          "vocabRefs": [
+            "voc_ro_a8714940",
+            "voc_thung_6ddf059e",
+            "voc_cai_can_d222d85d",
+            "voc_mac_ca_1974aa9c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Chốt đúng mặt hàng, số lượng và tổng giá.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Kết thúc thỏa thuận; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu chỉ lấy cam và vẫn giữ lượng một cân, cháu chốt đơn thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu lấy nửa cân quýt, tổng hai mươi lăm nghìn thôi ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cháu vẫn lấy cả cam lẫn quýt, tổng bốn mươi nghìn ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cháu lấy một cân cam, tổng bốn mươi nghìn thôi ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cháu lấy một cân cam, tổng bốn mươi nghìn thôi ạ.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Cháu lấy một cân cam, tổng bốn mươi nghìn thôi ạ.”"
+          },
+          "vocabRefs": [
+            "voc_thung_6ddf059e",
+            "voc_cai_can_d222d85d",
+            "voc_mac_ca_1974aa9c",
+            "voc_tra_gia_4d0bf1df"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Chốt đúng mặt hàng, số lượng và tổng giá.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Kết thúc thỏa thuận; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hai món 42.000 đồng và 28.000 đồng, khách đưa 100.000 đồng. Tiền trả lại bao nhiêu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ba mươi nghìn"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai mươi tám nghìn"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bảy mươi nghìn"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ba mươi nghìn",
+            "feedbackVi": "“Cả thảy” ở đây nêu tổng tiền. Có thể đọc lần lượt từng món, rồi ngắt một nhịp trước khi nói tổng."
+          },
+          "vocabRefs": [
+            "voc_lan_599ff64d",
+            "voc_ro_a8714940",
+            "voc_thung_6ddf059e",
+            "voc_cai_can_d222d85d",
+            "voc_mac_ca_1974aa9c",
+            "voc_tra_gia_4d0bf1df",
+            "voc_bot_gia_636d09b5",
+            "voc_gia_re_0a087d43"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "planId": "node_hn_l3_local_market/P011",
+      "theme": "Kết thúc thỏa thuận",
+      "mode": "Tái tạo",
+      "learningOutcome": "Khép lại một cuộc mặc cả không thành.",
+      "newVocabIds": [
+        "voc_gia_dat_cd555034",
+        "voc_dat_fa373527",
+        "voc_re_96712cea",
+        "voc_dat_qua_94b0d01e",
+        "voc_hop_ly_24c13047",
+        "voc_phai_chang_043fa99e",
+        "voc_tuoi_ae9f4023",
+        "voc_hang_tot_c263d293"
+      ],
+      "slides": [
+        {
+          "id": "P011-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Kết thúc thỏa thuận",
+          "learningOutcome": "Khép lại một cuộc mặc cả không thành.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Kết thúc thỏa thuận; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Cô chỉ bớt được năm nghìn thôi cháu ạ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, vẫn hơi quá số tiền cháu mang theo. Cháu xin phép không lấy ạ."
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Ừ, khi khác có dịp qua cô nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_gia_dat_cd555034",
+            "voc_dat_fa373527"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Khép lại một cuộc mặc cả không thành.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Kết thúc thỏa thuận; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Khi không mua, có thể nêu lý do ngắn rồi cảm ơn. Lời hẹn “khi khác cháu ghé” chỉ dùng nếu phù hợp."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: giá đắt, đắt, rẻ, đắt quá, hợp lý, phải chăng, tươi, hàng tốt."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_gia_dat_cd555034",
+            "voc_dat_fa373527",
+            "voc_re_96712cea",
+            "voc_dat_qua_94b0d01e",
+            "voc_hop_ly_24c13047",
+            "voc_phai_chang_043fa99e",
+            "voc_tuoi_ae9f4023",
+            "voc_hang_tot_c263d293"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Khép lại một cuộc mặc cả không thành.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Kết thúc thỏa thuận; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Cô chỉ bớt được năm nghìn thôi cháu ạ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, vẫn hơi quá số tiền cháu mang theo. Cháu xin phép không lấy ạ."
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Ừ, khi khác có dịp qua cô nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khách đã quyết định gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Yêu cầu người bán giữ hàng đến tối."
+              },
+              {
+                "id": "o2",
+                "textVi": "Không mua vì chưa vừa ngân sách."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đồng ý mua với mức giảm năm nghìn."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Không mua vì chưa vừa ngân sách.",
+            "feedbackVi": "Khách nói rõ xin phép không lấy."
+          },
+          "vocabRefs": [
+            "voc_gia_dat_cd555034",
+            "voc_dat_fa373527",
+            "voc_re_96712cea",
+            "voc_dat_qua_94b0d01e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Khép lại một cuộc mặc cả không thành.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Kết thúc thỏa thuận; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Cô chỉ bớt được năm nghìn thôi cháu ạ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, vẫn hơi quá số tiền cháu mang theo. Cháu xin phép không lấy ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Dạ, vẫn hơi quá số tiền cháu mang theo. Cháu xin phép không lấy ạ.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô chỉ bớt được năm nghìn thôi cháu ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cháu cần rau tươi hơn nên hôm nay cháu chưa lấy ạ. Cháu cảm ơn cô."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ừ, khi khác có dịp qua cô nhé."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ừ, khi khác có dịp qua cô nhé.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Ừ, khi khác có dịp qua cô nhé.”"
+          },
+          "vocabRefs": [
+            "voc_dat_fa373527",
+            "voc_re_96712cea",
+            "voc_dat_qua_94b0d01e",
+            "voc_hop_ly_24c13047"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Khép lại một cuộc mặc cả không thành.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Kết thúc thỏa thuận; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cháu cần rau tươi hơn để ăn sống. Người bán không có loại khác. Cháu nói gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu cần rau tươi hơn nên hôm nay cháu chưa lấy ạ. Cháu cảm ơn cô."
+              },
+              {
+                "id": "o2",
+                "textVi": "Rau này xấu nhất chợ, cháu không mua đâu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô cứ gói luôn cho cháu dù cháu chưa quyết định."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cháu cần rau tươi hơn nên hôm nay cháu chưa lấy ạ. Cháu cảm ơn cô.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Cháu cần rau tươi hơn nên hôm nay cháu chưa lấy ạ. Cháu cảm ơn cô.”"
+          },
+          "vocabRefs": [
+            "voc_re_96712cea",
+            "voc_dat_qua_94b0d01e",
+            "voc_hop_ly_24c13047",
+            "voc_phai_chang_043fa99e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Khép lại một cuộc mặc cả không thành.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Kết thúc thỏa thuận; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào từ chối vì không vừa ngân sách nhưng vẫn đáp lại đề nghị của cô?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dạ, cháu lấy luôn dù không đủ tiền."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dạ, mức này vẫn quá ngân sách của cháu. Cháu cảm ơn cô ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô giảm thêm đi, không thì cháu không bao giờ quay lại."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Dạ, mức này vẫn quá ngân sách của cháu. Cháu cảm ơn cô ạ.",
+            "feedbackVi": "Khi không mua, có thể nêu lý do ngắn rồi cảm ơn. Lời hẹn “khi khác cháu ghé” chỉ dùng nếu phù hợp."
+          },
+          "vocabRefs": [
+            "voc_gia_dat_cd555034",
+            "voc_dat_fa373527",
+            "voc_re_96712cea",
+            "voc_dat_qua_94b0d01e",
+            "voc_hop_ly_24c13047",
+            "voc_phai_chang_043fa99e",
+            "voc_tuoi_ae9f4023",
+            "voc_hang_tot_c263d293"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "planId": "node_hn_l3_local_market/P012",
+      "theme": "Kết thúc thỏa thuận",
+      "mode": "Biến đổi",
+      "learningOutcome": "Xác nhận thỏa thuận và xử lý nhầm số tiền.",
+      "newVocabIds": [
+        "voc_hang_moi_d9b61ce5",
+        "voc_hang_cu_8f4b33f2",
+        "voc_hang_hong_04d895fc",
+        "voc_hong_f8e107ef",
+        "voc_oi_3f08107e",
+        "voc_thiu_dc2bd5a7",
+        "voc_dap_1bcd40be",
+        "voc_nat_16cc1f4c"
+      ],
+      "slides": [
+        {
+          "id": "P012-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Kết thúc thỏa thuận",
+          "learningOutcome": "Xác nhận thỏa thuận và xử lý nhầm số tiền.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Kết thúc thỏa thuận; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu lấy hai mớ rau, mỗi mớ mười nghìn, đúng không cô?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Đúng rồi. Cô gói chung, tổng cộng hai mươi nghìn nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu gửi cô hai mươi nghìn. Cháu cảm ơn cô ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_hang_moi_d9b61ce5",
+            "voc_hang_cu_8f4b33f2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Xác nhận thỏa thuận và xử lý nhầm số tiền.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Kết thúc thỏa thuận; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Khi kết thúc, nhắc lại đơn và số tiền, rồi cảm ơn. Bài đọc cung cấp lời mẫu để luyện nhịp. Luyện nhại theo giọng cần mẫu âm thanh đã xác minh."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: hàng mới, hàng cũ, hàng hỏng, hỏng, ôi, thiu, dập, nát."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_hang_moi_d9b61ce5",
+            "voc_hang_cu_8f4b33f2",
+            "voc_hang_hong_04d895fc",
+            "voc_hong_f8e107ef",
+            "voc_oi_3f08107e",
+            "voc_thiu_dc2bd5a7",
+            "voc_dap_1bcd40be",
+            "voc_nat_16cc1f4c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Xác nhận thỏa thuận và xử lý nhầm số tiền.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Kết thúc thỏa thuận; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu lấy hai mớ rau, mỗi mớ mười nghìn, đúng không cô?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Đúng rồi. Cô gói chung, tổng cộng hai mươi nghìn nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu gửi cô hai mươi nghìn. Cháu cảm ơn cô ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Giá đã chốt được tính theo đơn vị nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cân"
+              },
+              {
+                "id": "o2",
+                "textVi": "Lạng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Mớ"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mớ",
+            "feedbackVi": "Mỗi mớ có giá 10.000 đồng."
+          },
+          "vocabRefs": [
+            "voc_hang_moi_d9b61ce5",
+            "voc_hang_cu_8f4b33f2",
+            "voc_hang_hong_04d895fc",
+            "voc_hong_f8e107ef"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Xác nhận thỏa thuận và xử lý nhầm số tiền.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Kết thúc thỏa thuận; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu lấy hai mớ rau, mỗi mớ mười nghìn, đúng không cô?"
+            },
+            {
+              "speakerId": "co_tieu_thuong",
+              "textVi": "Đúng rồi. Cô gói chung, tổng cộng hai mươi nghìn nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Đúng rồi. Cô gói chung, tổng cộng hai mươi nghìn nhé.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dạ, cháu gửi cô hai mươi nghìn. Cháu cảm ơn cô ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cháu lấy hai mớ rau, mỗi mớ mười nghìn, đúng không cô?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô xem lại giúp cháu với ạ. Hai mớ, mỗi mớ mười nghìn, có phải tổng hai mươi nghìn không ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dạ, cháu gửi cô hai mươi nghìn. Cháu cảm ơn cô ạ.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Dạ, cháu gửi cô hai mươi nghìn. Cháu cảm ơn cô ạ.”"
+          },
+          "vocabRefs": [
+            "voc_hang_cu_8f4b33f2",
+            "voc_hang_hong_04d895fc",
+            "voc_hong_f8e107ef",
+            "voc_oi_3f08107e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Xác nhận thỏa thuận và xử lý nhầm số tiền.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Kết thúc thỏa thuận; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu cô lỡ tính thành 30.000 đồng, cháu hỏi lại thế nào cho lịch sự?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu mua ba mớ nên gửi cô ba mươi nghìn ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô xem lại giúp cháu với ạ. Hai mớ, mỗi mớ mười nghìn, có phải tổng hai mươi nghìn không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô tính sai rồi, cháu chỉ trả mười nghìn thôi."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cô xem lại giúp cháu với ạ. Hai mớ, mỗi mớ mười nghìn, có phải tổng hai mươi nghìn không ạ?",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Cô xem lại giúp cháu với ạ. Hai mớ, mỗi mớ mười nghìn, có phải tổng hai mươi nghìn không ạ?”"
+          },
+          "vocabRefs": [
+            "voc_hang_hong_04d895fc",
+            "voc_hong_f8e107ef",
+            "voc_oi_3f08107e",
+            "voc_thiu_dc2bd5a7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết: Đi chợ truyền thống & Mặc cả",
+          "learningOutcome": "Xem kết quả của các hoạt động đã hoàn thành.",
+          "visual": {
+            "sceneAssetId": "scene_hn_market",
+            "description": "Brief minh họa Kết thúc thỏa thuận; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người mua"
+              },
+              {
+                "id": "co_tieu_thuong",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_scale",
+              "prop_herbs",
+              "prop_meat_basket"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "selfAssessment": {
+            "promptVi": "Chọn một mặt hàng khác. So hai giá theo cùng đơn vị, đề nghị một giao dịch và nói lời kết nếu người bán giữ giá.",
+            "rubricVi": [
+              "So giá theo cùng đơn vị.",
+              "Nêu số lượng và điều kiện mua.",
+              "Xác nhận nếu đồng ý hoặc từ chối lịch sự nếu không phù hợp."
+            ],
+            "scoring": "unscored"
+          },
+          "scorePct": null,
+          "actualScore": null,
+          "passed": null,
+          "messageVi": "Kết quả hiện khi hệ thống nhận được điểm hợp lệ từ các hoạt động."
+        }
+      ]
+    }
+  ]
+}

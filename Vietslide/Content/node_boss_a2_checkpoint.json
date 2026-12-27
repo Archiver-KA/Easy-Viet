@@ -1,0 +1,359 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_boss_a2_checkpoint",
+    "arcId": "arc_milestone",
+    "parentId": "node_boss_a1_checkpoint",
+    "layer": 2,
+    "cefrLevel": "A2",
+    "accessTier": "PRO",
+    "passThresholdPct": 80,
+    "titleVi": "Tổng kiểm tra Bậc A2 (Milestone Boss)",
+    "plannedSessions": 1,
+    "plannedSlides": 6,
+    "plannedNewVocabulary": 0,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Audio deferred. Tasks use written prompts and dialogue.",
+    "visuals": "Asset references are unverified briefs. Non-asset characters are dialogue roles.",
+    "translation": "Vietnamese only. No translations are included.",
+    "assessment": "Ôn tình huống A2 trong chương trình. Kết quả có phạm vi nội bộ và không cấp chứng nhận CEFR. Chỉ câu có lựa chọn định sẵn mới có điểm; phần nói và viết dùng tiêu chí tự kiểm hoặc duyệt riêng.",
+    "runtimeAlignment": "Đã rà soát giáo án tiếng Việt. Chưa kiểm định tích hợp runtime, hình ảnh, âm thanh hay bản dịch.",
+    "vocabulary": "Không có mục từ mới. Mọi vocabRef trỏ đến một mục PRE_A1, A1 hoặc A2 đã có trong kế hoạch."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_boss_a2_checkpoint/P001",
+      "theme": "Nghe chỉ dẫn; Đọc lịch, bảng giá; Ghép câu theo tình huống; Tự nói và viết theo rubric",
+      "mode": "Kiểm tra tích hợp",
+      "learningOutcome": "Đọc tin nhắn, theo chỉ dẫn đường đi và xác nhận việc mua sắm khi lịch hẹn thay đổi.",
+      "newVocabIds": [],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hẹn thử áo dài",
+          "learningOutcome": "Đọc lời hẹn, yêu cầu báo giá và hướng dẫn đi bộ.",
+          "visual": {
+            "description": "Màn hình tin nhắn giả lập giữa Alex và nhân viên cửa hàng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách hẹn thử đồ"
+              },
+              {
+                "id": "linh",
+                "role": "nhân viên cửa hàng, vai thoại"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Anh muốn thử áo dài lúc ba giờ chiều. Cửa hàng còn mở chứ em?"
+            },
+            {
+              "speakerId": "linh",
+              "textVi": "Dạ còn. Từ bến xe, anh đi thẳng đến ngã tư rồi rẽ trái. Cửa hàng ở bên phải."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Anh chưa biết giá. Em gửi bảng giá giúp anh nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_muon_want",
+            "voc_thu_3c2a4b34",
+            "voc_ao_dai_1a52eeba",
+            "voc_chieu_0ae8661b",
+            "voc_cua_hang_710de9db",
+            "voc_di_thang_d3d4f635",
+            "voc_nga_tu_8f00af15",
+            "voc_re_trai_41bd3a40",
+            "voc_ben_phai_5e8cfba3",
+            "voc_chua_not_yet",
+            "voc_gia_e72a10d4"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Từ ngã tư đến cửa hàng",
+          "learningOutcome": "Chọn đúng hướng rẽ và phía có cửa hàng.",
+          "visual": {
+            "description": "Sơ đồ văn bản gồm bến xe, một ngã tư và hai vỉa hè trên đường sau ngã tư.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách hẹn thử đồ"
+              },
+              {
+                "id": "linh",
+                "role": "nhân viên cửa hàng, vai thoại"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Từ bến xe, Alex đã đi thẳng đến ngã tư. Dựa vào lời chỉ đường trong tin nhắn trước, Alex cần làm gì tiếp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Rẽ phải rồi tìm cửa hàng bên phải."
+              },
+              {
+                "id": "o2",
+                "textVi": "Rẽ trái rồi tìm cửa hàng bên phải."
+              },
+              {
+                "id": "o3",
+                "textVi": "Rẽ trái rồi tìm cửa hàng bên trái."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Rẽ trái rồi tìm cửa hàng bên phải.",
+            "feedbackVi": "Hai chi tiết phải khớp lời chỉ dẫn: phía rẽ và phía cửa hàng."
+          },
+          "vocabRefs": [
+            "voc_nga_tu_8f00af15",
+            "voc_re_trai_41bd3a40",
+            "voc_ben_phai_5e8cfba3",
+            "voc_di_thang_d3d4f635"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "route_comprehension"
+        },
+        {
+          "id": "P001-S03",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Đọc hai vần trong tin nhắn",
+          "learningOutcome": "Nhận diện uô và ươ qua chữ có trong cuộc hẹn.",
+          "visual": {
+            "description": "Thẻ chữ lấy từ lời nhắn của Alex và từ biển chỉ dẫn đường đi.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách hẹn thử đồ"
+              },
+              {
+                "id": "linh",
+                "role": "nhân viên cửa hàng, vai thoại"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Biển chỉ dẫn ghi “đường” và tin nhắn có từ “muốn”. Từ nào viết với uô?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "muốn"
+              },
+              {
+                "id": "o2",
+                "textVi": "đường"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả hai từ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "muốn",
+            "feedbackVi": "“Muốn” viết với uô trước n, còn “đường” viết với ươ trước ng."
+          },
+          "vocabRefs": [
+            "voc_muon_want",
+            "voc_di_thang_d3d4f635"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "visual_vowel_spelling"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giờ mới và bảng giá",
+          "learningOutcome": "Đọc giờ hẹn mới và chọn món phù hợp với số tiền có.",
+          "visual": {
+            "description": "Tin nhắn cập nhật và bảng giá bằng chữ: áo dài xanh 280.000 đồng; áo dài đỏ 340.000 đồng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách hẹn thử đồ"
+              },
+              {
+                "id": "linh",
+                "role": "nhân viên cửa hàng, vai thoại"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "linh",
+              "textVi": "Em xin dời lịch hẹn sang bốn giờ chiều. Anh xem bảng giá em gửi nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex có 300.000 đồng để mua áo. Bảng giá cửa hàng gửi: áo dài xanh 280.000 đồng, áo dài đỏ 340.000 đồng. Kế hoạch nào khớp với bảng giá và giờ trong tin nhắn mới?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đến lúc ba giờ chiều để thử áo dài xanh."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đến lúc bốn giờ chiều để thử áo dài đỏ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đến lúc bốn giờ chiều để thử áo dài xanh."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Đến lúc bốn giờ chiều để thử áo dài xanh.",
+            "feedbackVi": "Bốn giờ là giờ mới; áo xanh giá 280.000 đồng, vừa số tiền Alex có."
+          },
+          "vocabRefs": [
+            "voc_doi_lich_f906e4c9",
+            "voc_lich_hen_71ecc8a0",
+            "voc_chieu_0ae8661b",
+            "voc_ao_dai_1a52eeba",
+            "voc_gia_e72a10d4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_schedule_and_price"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhắn lại khi đến muộn",
+          "learningOutcome": "Dùng chưa và sẽ để báo tình trạng hiện tại và dự định.",
+          "visual": {
+            "description": "Alex vẫn ở bến xe khi cửa hàng hỏi đã tới chưa. Đồng hồ chỉ bốn giờ; Alex dự kiến cần thêm 15 phút.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách hẹn thử đồ"
+              },
+              {
+                "id": "linh",
+                "role": "nhân viên cửa hàng, vai thoại"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "linh",
+              "textVi": "Anh đã tới cửa hàng chưa ạ?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Bây giờ là bốn giờ chiều. Alex vẫn ở bến xe và cần thêm mười lăm phút để tới cửa hàng. Tin nhắn nào vừa báo Alex chưa đến vừa cho biết giờ sẽ đến?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Anh chưa tới. Anh sẽ đến lúc ba giờ mười lăm nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Anh chưa tới. Anh sẽ đến lúc bốn giờ mười lăm nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Anh đã tới. Anh sẽ đến lúc bốn giờ mười lăm nhé."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Anh chưa tới. Anh sẽ đến lúc bốn giờ mười lăm nhé.",
+            "feedbackVi": "“Chưa” đúng khi Alex vẫn ở bến. “Sẽ” báo giờ dự kiến, tức là bốn giờ cộng mười lăm phút."
+          },
+          "vocabRefs": [
+            "voc_da_ec20c88d",
+            "voc_chua_not_yet",
+            "voc_se_9473a42d",
+            "voc_cua_hang_710de9db"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "construct_transfer_message"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tự kiểm tra cuối chặng",
+          "learningOutcome": "Tự nói và viết một lời phản hồi đầy đủ khi đổi lượt hẹn.",
+          "visual": {
+            "description": "Phiếu tự kiểm cho nhiệm vụ độc lập với giờ và giá mới.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách hẹn thử đồ"
+              },
+              {
+                "id": "linh",
+                "role": "nhân viên cửa hàng, vai thoại"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_lich_hen_71ecc8a0",
+            "voc_gia_e72a10d4",
+            "voc_ao_dai_1a52eeba",
+            "voc_re_trai_41bd3a40",
+            "voc_ben_phai_5e8cfba3"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "summary_score_report_only",
+          "selfAssessment": {
+            "promptVi": "Cửa hàng dời giờ hẹn sang năm giờ chiều. Áo xanh đã hết, áo đỏ còn nhưng giá 340.000 đồng. Hãy nói lại đường đi từ bến xe rồi viết tin nhắn xác nhận giờ mới và hỏi xem cửa hàng có áo nào dưới 300.000 đồng không.",
+            "rubricVi": [
+              "Nêu đúng hướng đi từ bến xe và phía cửa hàng.",
+              "Xác nhận mốc giờ mới là năm giờ.",
+              "Hỏi lịch sự về áo dưới 300.000 đồng.",
+              "Dùng phó từ phù hợp khi báo việc đã xảy ra hoặc việc dự định làm."
+            ],
+            "scoring": "unscored"
+          }
+        }
+      ]
+    }
+  ]
+}

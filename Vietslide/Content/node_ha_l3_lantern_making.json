@@ -1,0 +1,4101 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_ha_l3_lantern_making",
+    "arcId": "arc_heritage_central",
+    "parentId": "node_ha_l2_tailor_shop",
+    "layer": 3,
+    "cefrLevel": "B1",
+    "accessTier": "PRO",
+    "passThresholdPct": 75,
+    "titleVi": "Làm đèn lồng thủ công",
+    "plannedSessions": 11,
+    "plannedSlides": 66,
+    "plannedNewVocabulary": 88,
+    "sceneAssetId": "scene_lantern_workshop",
+    "characterAssetIds": [
+      "nghe_nhan_ha",
+      "alex"
+    ],
+    "propAssetIds": [
+      "prop_bamboo_frame",
+      "prop_silk"
+    ]
+  },
+  "authoringNotes": {
+    "audio": "Deferred; no URLs or generated audio are included.",
+    "visuals": "Asset IDs are unverified production briefs only.",
+    "vocabulary": "Tham chiếu theo phiên của catalog 27. Từ phát sinh trong hội thoại dùng ở mức tiếp nhận.",
+    "assessment": "Nhiệm vụ đọc, chọn lời đáp và áp dụng trong tình huống mới. Tổng kết chỉ hiển thị kết quả hợp lệ từ runtime.",
+    "runtimeAlignment": "Dữ liệu biên soạn tiếng Việt. Chưa kiểm định ánh xạ runtime, tài sản, audio hoặc dịch thuật."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_ha_l3_lantern_making/P001",
+      "theme": "Vật liệu và dụng cụ",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt phần khung và phần bọc của đèn lồng.",
+      "newVocabIds": [
+        "voc_nan_tre_694dbb63",
+        "voc_tre_981d9092",
+        "voc_nua_fb191b4b",
+        "voc_truc_78f64448",
+        "voc_than_tre_5fbd9014",
+        "voc_tach_nan_90894cc8",
+        "voc_che_tre_e244e47a",
+        "voc_vot_tre_635d3cc7"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Vật liệu và dụng cụ",
+          "learningOutcome": "Phân biệt phần khung và phần bọc của đèn lồng.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Vật liệu và dụng cụ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, mình dùng nan tre và lụa vào việc gì ạ?"
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Nan tre để làm khung. Lụa dùng để bọc bên ngoài khung."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cháu xếp nan theo chiều dài rồi chọn tấm lụa sau ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nan_tre_694dbb63",
+            "voc_tre_981d9092"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Phân biệt phần khung và phần bọc của đèn lồng.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Vật liệu và dụng cụ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Phần khung định hình đèn. “Bọc bên ngoài khung” nói vị trí của lớp vải."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: nan tre, tre, nứa, trúc, thân tre, tách nan, chẻ tre, vót tre."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nan_tre_694dbb63",
+            "voc_tre_981d9092",
+            "voc_nua_fb191b4b",
+            "voc_truc_78f64448",
+            "voc_than_tre_5fbd9014",
+            "voc_tach_nan_90894cc8",
+            "voc_che_tre_e244e47a",
+            "voc_vot_tre_635d3cc7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Phân biệt phần khung và phần bọc của đèn lồng.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Vật liệu và dụng cụ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, mình dùng nan tre và lụa vào việc gì ạ?"
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Nan tre để làm khung. Lụa dùng để bọc bên ngoài khung."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cháu xếp nan theo chiều dài rồi chọn tấm lụa sau ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Nếu chỉ muốn thay màu đèn mà giữ nguyên hình dáng, đổi phần nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tấm vải bọc"
+              },
+              {
+                "id": "o2",
+                "textVi": "Các nan tre"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả khung tre"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tấm vải bọc",
+            "feedbackVi": "Lụa tạo lớp bọc, còn khung quyết định hình dáng."
+          },
+          "vocabRefs": [
+            "voc_nan_tre_694dbb63",
+            "voc_tre_981d9092",
+            "voc_nua_fb191b4b",
+            "voc_truc_78f64448"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Phân biệt phần khung và phần bọc của đèn lồng.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Vật liệu và dụng cụ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, mình dùng nan tre và lụa vào việc gì ạ?"
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Nan tre để làm khung. Lụa dùng để bọc bên ngoài khung."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Nan tre để làm khung. Lụa dùng để bọc bên ngoài khung.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu thay nan gãy rồi giữ nguyên tấm vải ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vậy cháu xếp nan theo chiều dài rồi chọn tấm lụa sau ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô ơi, mình dùng nan tre và lụa vào việc gì ạ?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Vậy cháu xếp nan theo chiều dài rồi chọn tấm lụa sau ạ.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Vậy cháu xếp nan theo chiều dài rồi chọn tấm lụa sau ạ.”"
+          },
+          "vocabRefs": [
+            "voc_tre_981d9092",
+            "voc_nua_fb191b4b",
+            "voc_truc_78f64448",
+            "voc_than_tre_5fbd9014"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Phân biệt phần khung và phần bọc của đèn lồng.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Vật liệu và dụng cụ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một chiếc đèn có vải còn nguyên nhưng khung gãy một nan. Nói rõ phần cần thay.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu thay tấm vải rồi giữ nguyên nan gãy ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cháu chỉ đổi màu vải, còn khung gãy vẫn dùng ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cháu thay nan gãy rồi giữ nguyên tấm vải ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cháu thay nan gãy rồi giữ nguyên tấm vải ạ.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Cháu thay nan gãy rồi giữ nguyên tấm vải ạ.”"
+          },
+          "vocabRefs": [
+            "voc_nua_fb191b4b",
+            "voc_truc_78f64448",
+            "voc_than_tre_5fbd9014",
+            "voc_tach_nan_90894cc8"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Phân biệt phần khung và phần bọc của đèn lồng.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Vật liệu và dụng cụ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người xem nhầm lụa với một bộ phận giữ hình. Câu nào sửa đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vải lụa bọc bên ngoài, còn nan tre tạo khung giữ dáng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vải lụa tạo khung, còn nan tre chỉ để phủ bên ngoài."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai vật liệu đều nằm ngoài khung và không giữ hình."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Vải lụa bọc bên ngoài, còn nan tre tạo khung giữ dáng.",
+            "feedbackVi": "Phần khung định hình đèn. “Bọc bên ngoài khung” nói vị trí của lớp vải."
+          },
+          "vocabRefs": [
+            "voc_nan_tre_694dbb63",
+            "voc_tre_981d9092",
+            "voc_nua_fb191b4b",
+            "voc_truc_78f64448",
+            "voc_than_tre_5fbd9014",
+            "voc_tach_nan_90894cc8",
+            "voc_che_tre_e244e47a",
+            "voc_vot_tre_635d3cc7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_ha_l3_lantern_making/P002",
+      "theme": "Vật liệu và dụng cụ",
+      "mode": "Tái tạo",
+      "learningOutcome": "Chọn nan phù hợp và giải thích thứ tự chuẩn bị.",
+      "newVocabIds": [
+        "voc_lua_to_tam_cf8024ea",
+        "voc_uon_130c1887",
+        "voc_uon_cong_a64cd564",
+        "voc_khung_86e76406",
+        "voc_khung_tre_6667b7df",
+        "voc_khung_den_df142257",
+        "voc_trang_tri_c8ba9dd4",
+        "voc_vong_tron_84d83dd0"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Vật liệu và dụng cụ",
+          "learningOutcome": "Chọn nan phù hợp và giải thích thứ tự chuẩn bị.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Vật liệu và dụng cụ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, sao mình lựa nan trước khi uốn?"
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Nếu nan không đều, các đường cong sẽ khó cân nhau."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cháu xếp riêng những nan có bề rộng gần bằng nhau trước ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_lua_to_tam_cf8024ea",
+            "voc_uon_130c1887"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Chọn nan phù hợp và giải thích thứ tự chuẩn bị.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Vật liệu và dụng cụ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Ngắt nhẹ giữa hai vế trong “Nếu nan không đều, / các đường cong sẽ khó cân nhau.” Vế đầu nêu điều kiện."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: lụa tơ tằm, uốn, uốn cong, khung, khung tre, khung đèn, trang trí, vòng tròn."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_lua_to_tam_cf8024ea",
+            "voc_uon_130c1887",
+            "voc_uon_cong_a64cd564",
+            "voc_khung_86e76406",
+            "voc_khung_tre_6667b7df",
+            "voc_khung_den_df142257",
+            "voc_trang_tri_c8ba9dd4",
+            "voc_vong_tron_84d83dd0"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Chọn nan phù hợp và giải thích thứ tự chuẩn bị.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Vật liệu và dụng cụ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, sao mình lựa nan trước khi uốn?"
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Nếu nan không đều, các đường cong sẽ khó cân nhau."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cháu xếp riêng những nan có bề rộng gần bằng nhau trước ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Vì sao cần so bề rộng các nan?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Để khỏi cần tạo khung."
+              },
+              {
+                "id": "o2",
+                "textVi": "Để chọn nan đều cho các đường cong cân nhau."
+              },
+              {
+                "id": "o3",
+                "textVi": "Để chọn được màu lụa sáng nhất."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Để chọn nan đều cho các đường cong cân nhau.",
+            "feedbackVi": "Cô nêu nan không đều là nguyên nhân khiến đường cong khó cân."
+          },
+          "vocabRefs": [
+            "voc_lua_to_tam_cf8024ea",
+            "voc_uon_130c1887",
+            "voc_uon_cong_a64cd564",
+            "voc_khung_86e76406"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Chọn nan phù hợp và giải thích thứ tự chuẩn bị.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Vật liệu và dụng cụ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, sao mình lựa nan trước khi uốn?"
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Nếu nan không đều, các đường cong sẽ khó cân nhau."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Nếu nan không đều, các đường cong sẽ khó cân nhau.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô ơi, sao mình lựa nan trước khi uốn?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cháu đánh dấu chiều dài cần dùng rồi chuẩn bị nan theo dấu ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vậy cháu xếp riêng những nan có bề rộng gần bằng nhau trước ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Vậy cháu xếp riêng những nan có bề rộng gần bằng nhau trước ạ.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Vậy cháu xếp riêng những nan có bề rộng gần bằng nhau trước ạ.”"
+          },
+          "vocabRefs": [
+            "voc_uon_130c1887",
+            "voc_uon_cong_a64cd564",
+            "voc_khung_86e76406",
+            "voc_khung_tre_6667b7df"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Chọn nan phù hợp và giải thích thứ tự chuẩn bị.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Vật liệu và dụng cụ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thanh nan còn dài hơn dấu đã đo. Cháu nên làm việc nào trước khi gắn vào khung?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu đánh dấu chiều dài cần dùng rồi chuẩn bị nan theo dấu ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cháu dán vải lên rồi mới chọn chiều dài nan ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cháu gắn nguyên thanh dài rồi bỏ luôn phần đo ạ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cháu đánh dấu chiều dài cần dùng rồi chuẩn bị nan theo dấu ạ.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Cháu đánh dấu chiều dài cần dùng rồi chuẩn bị nan theo dấu ạ.”"
+          },
+          "vocabRefs": [
+            "voc_uon_cong_a64cd564",
+            "voc_khung_86e76406",
+            "voc_khung_tre_6667b7df",
+            "voc_khung_den_df142257"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Chọn nan phù hợp và giải thích thứ tự chuẩn bị.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Vật liệu và dụng cụ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đoạn nào trong câu mẫu nói kết quả có thể xảy ra?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nan không đều."
+              },
+              {
+                "id": "o2",
+                "textVi": "Các đường cong sẽ khó cân nhau."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nếu nan không đều."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Các đường cong sẽ khó cân nhau.",
+            "feedbackVi": "Ngắt nhẹ giữa hai vế trong “Nếu nan không đều, / các đường cong sẽ khó cân nhau.” Vế đầu nêu điều kiện."
+          },
+          "vocabRefs": [
+            "voc_lua_to_tam_cf8024ea",
+            "voc_uon_130c1887",
+            "voc_uon_cong_a64cd564",
+            "voc_khung_86e76406",
+            "voc_khung_tre_6667b7df",
+            "voc_khung_den_df142257",
+            "voc_trang_tri_c8ba9dd4",
+            "voc_vong_tron_84d83dd0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_ha_l3_lantern_making/P003",
+      "theme": "Vật liệu và dụng cụ",
+      "mode": "Biến đổi",
+      "learningOutcome": "Đổi vật liệu bọc theo mục đích sử dụng.",
+      "newVocabIds": [
+        "voc_vong_tre_2d180107",
+        "voc_day_dd8a0b4e",
+        "voc_day_buoc_cae0384b",
+        "voc_day_thep_11e24767",
+        "voc_day_kem_17758945",
+        "voc_kem_46ee9d48",
+        "voc_lung_linh_071e8e6a",
+        "voc_soi_day_9ffdc473"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Vật liệu và dụng cụ",
+          "learningOutcome": "Đổi vật liệu bọc theo mục đích sử dụng.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Vật liệu và dụng cụ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mẫu này cần hứng ánh sáng nhẹ. Cháu chọn vải nào ạ?"
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Trong hai mẫu thử, tấm lụa mỏng cho nhiều ánh sáng qua hơn tấm vải dày."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cháu chọn lụa mỏng và giữ nguyên khung mẫu ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_vong_tre_2d180107",
+            "voc_day_dd8a0b4e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Đổi vật liệu bọc theo mục đích sử dụng.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Vật liệu và dụng cụ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Mô tả lựa chọn bằng cặp “mỏng hơn”, “dày hơn” rồi nêu mục đích."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: vòng tre, dây, dây buộc, dây thép, dây kẽm, kẽm, lung linh, sợi dây."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_vong_tre_2d180107",
+            "voc_day_dd8a0b4e",
+            "voc_day_buoc_cae0384b",
+            "voc_day_thep_11e24767",
+            "voc_day_kem_17758945",
+            "voc_kem_46ee9d48",
+            "voc_lung_linh_071e8e6a",
+            "voc_soi_day_9ffdc473"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Đổi vật liệu bọc theo mục đích sử dụng.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Vật liệu và dụng cụ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mẫu này cần hứng ánh sáng nhẹ. Cháu chọn vải nào ạ?"
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Trong hai mẫu thử, tấm lụa mỏng cho nhiều ánh sáng qua hơn tấm vải dày."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cháu chọn lụa mỏng và giữ nguyên khung mẫu ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Lựa chọn dựa vào đặc điểm nào của vật liệu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bề rộng của nan"
+              },
+              {
+                "id": "o2",
+                "textVi": "Màu của tua rua"
+              },
+              {
+                "id": "o3",
+                "textVi": "Mức ánh sáng đi qua"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mức ánh sáng đi qua",
+            "feedbackVi": "Hai tấm bọc được so qua lượng ánh sáng truyền qua."
+          },
+          "vocabRefs": [
+            "voc_vong_tre_2d180107",
+            "voc_day_dd8a0b4e",
+            "voc_day_buoc_cae0384b",
+            "voc_day_thep_11e24767"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Đổi vật liệu bọc theo mục đích sử dụng.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Vật liệu và dụng cụ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mẫu này cần hứng ánh sáng nhẹ. Cháu chọn vải nào ạ?"
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Trong hai mẫu thử, tấm lụa mỏng cho nhiều ánh sáng qua hơn tấm vải dày."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Trong hai mẫu thử, tấm lụa mỏng cho nhiều ánh sáng qua hơn tấm vải dày.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vậy cháu chọn lụa mỏng và giữ nguyên khung mẫu ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mẫu này cần hứng ánh sáng nhẹ. Cháu chọn vải nào ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cháu đổi sang tấm dày để ánh sáng qua ít hơn ạ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Vậy cháu chọn lụa mỏng và giữ nguyên khung mẫu ạ.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Vậy cháu chọn lụa mỏng và giữ nguyên khung mẫu ạ.”"
+          },
+          "vocabRefs": [
+            "voc_day_dd8a0b4e",
+            "voc_day_buoc_cae0384b",
+            "voc_day_thep_11e24767",
+            "voc_day_kem_17758945"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Đổi vật liệu bọc theo mục đích sử dụng.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Vật liệu và dụng cụ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu cần ánh sáng dịu hơn và tấm vải dày vẫn vừa khung, cháu giải thích sao?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu đổi nan dài hơn để tấm lụa đổi màu ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cháu đổi sang tấm dày để ánh sáng qua ít hơn ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cháu đổi sang tấm dày để ánh sáng qua nhiều hơn ạ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cháu đổi sang tấm dày để ánh sáng qua ít hơn ạ.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Cháu đổi sang tấm dày để ánh sáng qua ít hơn ạ.”"
+          },
+          "vocabRefs": [
+            "voc_day_buoc_cae0384b",
+            "voc_day_thep_11e24767",
+            "voc_day_kem_17758945",
+            "voc_kem_46ee9d48"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Đổi vật liệu bọc theo mục đích sử dụng.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Vật liệu và dụng cụ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào nêu đúng nhận xét về hai tấm trong mẫu thử?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tấm lụa mỏng cho ít ánh sáng qua hơn tấm dày."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai tấm cho ánh sáng qua như nhau."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tấm lụa mỏng cho nhiều ánh sáng qua hơn."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Tấm lụa mỏng cho nhiều ánh sáng qua hơn.",
+            "feedbackVi": "Mô tả lựa chọn bằng cặp “mỏng hơn”, “dày hơn” rồi nêu mục đích."
+          },
+          "vocabRefs": [
+            "voc_vong_tre_2d180107",
+            "voc_day_dd8a0b4e",
+            "voc_day_buoc_cae0384b",
+            "voc_day_thep_11e24767",
+            "voc_day_kem_17758945",
+            "voc_kem_46ee9d48",
+            "voc_lung_linh_071e8e6a",
+            "voc_soi_day_9ffdc473"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_ha_l3_lantern_making/P004",
+      "theme": "Khung và bọc vải",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Kiểm tra độ cân của khung trước khi bọc.",
+      "newVocabIds": [
+        "voc_soi_chi_edbbfb70",
+        "voc_can_doi_8d5200c7",
+        "voc_to_78427726",
+        "voc_tam_7dd4cbe1",
+        "voc_vai_lua_e10237ef",
+        "voc_vai_gam_c1e2e9de",
+        "voc_vai_mau_57b05a45",
+        "voc_giay_d5e823a3"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Khung và bọc vải",
+          "learningOutcome": "Kiểm tra độ cân của khung trước khi bọc.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Khung và bọc vải; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu thấy vòng trên lệch sang một bên so với vòng dưới."
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Nếu hai vòng lệch tâm, thân đèn trông sẽ nghiêng dù vải được kéo phẳng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cháu chỉnh hai vòng cho thẳng tâm trước khi bọc ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_soi_chi_edbbfb70",
+            "voc_can_doi_8d5200c7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Kiểm tra độ cân của khung trước khi bọc.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Khung và bọc vải; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "“Thẳng tâm” mô tả vị trí của hai vòng. “Phẳng” mô tả bề mặt vải."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: sợi chỉ, cân đối, tơ, tằm, vải lụa, vải gấm, vải màu, giấy."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_soi_chi_edbbfb70",
+            "voc_can_doi_8d5200c7",
+            "voc_to_78427726",
+            "voc_tam_7dd4cbe1",
+            "voc_vai_lua_e10237ef",
+            "voc_vai_gam_c1e2e9de",
+            "voc_vai_mau_57b05a45",
+            "voc_giay_d5e823a3"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Kiểm tra độ cân của khung trước khi bọc.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Khung và bọc vải; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu thấy vòng trên lệch sang một bên so với vòng dưới."
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Nếu hai vòng lệch tâm, thân đèn trông sẽ nghiêng dù vải được kéo phẳng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cháu chỉnh hai vòng cho thẳng tâm trước khi bọc ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chỗ lệch bắt nguồn từ đâu trong cảnh?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vị trí tương đối của hai vòng"
+              },
+              {
+                "id": "o2",
+                "textVi": "Độ dày của lụa"
+              },
+              {
+                "id": "o3",
+                "textVi": "Màu của đèn"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Vị trí tương đối của hai vòng",
+            "feedbackVi": "Hai vòng không thẳng tâm trước khi bọc."
+          },
+          "vocabRefs": [
+            "voc_soi_chi_edbbfb70",
+            "voc_can_doi_8d5200c7",
+            "voc_to_78427726",
+            "voc_tam_7dd4cbe1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Kiểm tra độ cân của khung trước khi bọc.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Khung và bọc vải; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu thấy vòng trên lệch sang một bên so với vòng dưới."
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Nếu hai vòng lệch tâm, thân đèn trông sẽ nghiêng dù vải được kéo phẳng."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Nếu hai vòng lệch tâm, thân đèn trông sẽ nghiêng dù vải được kéo phẳng.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phần vải bọc và độ căng của vải."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vậy cháu chỉnh hai vòng cho thẳng tâm trước khi bọc ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cháu thấy vòng trên lệch sang một bên so với vòng dưới."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Vậy cháu chỉnh hai vòng cho thẳng tâm trước khi bọc ạ.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Vậy cháu chỉnh hai vòng cho thẳng tâm trước khi bọc ạ.”"
+          },
+          "vocabRefs": [
+            "voc_can_doi_8d5200c7",
+            "voc_to_78427726",
+            "voc_tam_7dd4cbe1",
+            "voc_vai_lua_e10237ef"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Kiểm tra độ cân của khung trước khi bọc.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Khung và bọc vải; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mẫu khác có hai vòng cân nhưng vải nhăn. Cháu kiểm tra phần nào trước?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Màu của hai vòng tre."
+              },
+              {
+                "id": "o2",
+                "textVi": "Số lượng đèn treo trong phòng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phần vải bọc và độ căng của vải."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Phần vải bọc và độ căng của vải.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Phần vải bọc và độ căng của vải.”"
+          },
+          "vocabRefs": [
+            "voc_to_78427726",
+            "voc_tam_7dd4cbe1",
+            "voc_vai_lua_e10237ef",
+            "voc_vai_gam_c1e2e9de"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Kiểm tra độ cân của khung trước khi bọc.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Khung và bọc vải; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào tách đúng hai tiêu chí cần nhìn khi kiểm tra?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hai vòng phải thẳng tâm, còn lớp vải cần phẳng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai vòng phải phẳng, còn lớp vải phải thẳng tâm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai tiêu chí đều chỉ màu của vải."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Hai vòng phải thẳng tâm, còn lớp vải cần phẳng.",
+            "feedbackVi": "“Thẳng tâm” mô tả vị trí của hai vòng. “Phẳng” mô tả bề mặt vải."
+          },
+          "vocabRefs": [
+            "voc_soi_chi_edbbfb70",
+            "voc_can_doi_8d5200c7",
+            "voc_to_78427726",
+            "voc_tam_7dd4cbe1",
+            "voc_vai_lua_e10237ef",
+            "voc_vai_gam_c1e2e9de",
+            "voc_vai_mau_57b05a45",
+            "voc_giay_d5e823a3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_ha_l3_lantern_making/P005",
+      "theme": "Khung và bọc vải",
+      "mode": "Tái tạo",
+      "learningOutcome": "Dùng từ nối để giải thích trình tự dựng khung và bọc.",
+      "newVocabIds": [
+        "voc_giay_mau_908cb2f3",
+        "voc_hinh_dang_724e55e5",
+        "voc_giay_bong_2b2bca3d",
+        "voc_vai_boc_c6449757",
+        "voc_boc_vai_72236ce7",
+        "voc_dan_ee8c64a8",
+        "voc_keo_7615de76",
+        "voc_keo_dan_395bac05"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Khung và bọc vải",
+          "learningOutcome": "Dùng từ nối để giải thích trình tự dựng khung và bọc.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Khung và bọc vải; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu muốn dán vải vào nan trước rồi mới ghép thành khung, được không ạ?"
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Với mẫu này, uốn và ghép nan thành khung trước. Có khung rồi mới canh mép vải cho vừa."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cháu bọc vải sau khi ghép xong khung ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_giay_mau_908cb2f3",
+            "voc_hinh_dang_724e55e5"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Dùng từ nối để giải thích trình tự dựng khung và bọc.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Khung và bọc vải; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "“Sau khi ghép xong khung / mới bọc vải” có thể ngắt nhẹ sau cụm chỉ thời điểm."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: giấy màu, hình dạng, giấy bóng, vải bọc, bọc vải, dán, keo, keo dán."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_giay_mau_908cb2f3",
+            "voc_hinh_dang_724e55e5",
+            "voc_giay_bong_2b2bca3d",
+            "voc_vai_boc_c6449757",
+            "voc_boc_vai_72236ce7",
+            "voc_dan_ee8c64a8",
+            "voc_keo_7615de76",
+            "voc_keo_dan_395bac05"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Dùng từ nối để giải thích trình tự dựng khung và bọc.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Khung và bọc vải; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu muốn dán vải vào nan trước rồi mới ghép thành khung, được không ạ?"
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Với mẫu này, uốn và ghép nan thành khung trước. Có khung rồi mới canh mép vải cho vừa."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cháu bọc vải sau khi ghép xong khung ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Tại sao cô yêu cầu ghép khung trước?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Để không cần đo hay chỉnh mép vải."
+              },
+              {
+                "id": "o2",
+                "textVi": "Để canh mép vải theo kích thước của khung."
+              },
+              {
+                "id": "o3",
+                "textVi": "Để vải làm thay chức năng của nan."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Để canh mép vải theo kích thước của khung.",
+            "feedbackVi": "Khung hoàn chỉnh là căn cứ canh mép."
+          },
+          "vocabRefs": [
+            "voc_giay_mau_908cb2f3",
+            "voc_hinh_dang_724e55e5",
+            "voc_giay_bong_2b2bca3d",
+            "voc_vai_boc_c6449757"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Dùng từ nối để giải thích trình tự dựng khung và bọc.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Khung và bọc vải; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu muốn dán vải vào nan trước rồi mới ghép thành khung, được không ạ?"
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Với mẫu này, uốn và ghép nan thành khung trước. Có khung rồi mới canh mép vải cho vừa."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Với mẫu này, uốn và ghép nan thành khung trước. Có khung rồi mới canh mép vải cho vừa.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu muốn dán vải vào nan trước rồi mới ghép thành khung, được không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ghép khung trước, rồi ướm vải để canh mép cho vừa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vậy cháu bọc vải sau khi ghép xong khung ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Vậy cháu bọc vải sau khi ghép xong khung ạ.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Vậy cháu bọc vải sau khi ghép xong khung ạ.”"
+          },
+          "vocabRefs": [
+            "voc_hinh_dang_724e55e5",
+            "voc_giay_bong_2b2bca3d",
+            "voc_vai_boc_c6449757",
+            "voc_boc_vai_72236ce7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Dùng từ nối để giải thích trình tự dựng khung và bọc.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Khung và bọc vải; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hướng dẫn một bạn chưa làm khung. Câu nào giữ đúng thứ tự và nêu lý do?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ghép khung trước, rồi ướm vải để canh mép cho vừa."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dán vải trước rồi mới uốn nan để canh mép."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cắt bỏ mép trước khi biết khung rộng bao nhiêu."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ghép khung trước, rồi ướm vải để canh mép cho vừa.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Ghép khung trước, rồi ướm vải để canh mép cho vừa.”"
+          },
+          "vocabRefs": [
+            "voc_giay_bong_2b2bca3d",
+            "voc_vai_boc_c6449757",
+            "voc_boc_vai_72236ce7",
+            "voc_dan_ee8c64a8"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Dùng từ nối để giải thích trình tự dựng khung và bọc.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Khung và bọc vải; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chọn cụm hoàn chỉnh để đặt trước động tác “mới bọc vải”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mặc dù chưa đo được khung"
+              },
+              {
+                "id": "o2",
+                "textVi": "Sau khi ghép xong khung"
+              },
+              {
+                "id": "o3",
+                "textVi": "Sau khi vải đã bọc xong"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Sau khi ghép xong khung",
+            "feedbackVi": "“Sau khi ghép xong khung / mới bọc vải” có thể ngắt nhẹ sau cụm chỉ thời điểm."
+          },
+          "vocabRefs": [
+            "voc_giay_mau_908cb2f3",
+            "voc_hinh_dang_724e55e5",
+            "voc_giay_bong_2b2bca3d",
+            "voc_vai_boc_c6449757",
+            "voc_boc_vai_72236ce7",
+            "voc_dan_ee8c64a8",
+            "voc_keo_7615de76",
+            "voc_keo_dan_395bac05"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_ha_l3_lantern_making/P006",
+      "theme": "Khung và bọc vải",
+      "mode": "Biến đổi",
+      "learningOutcome": "Điều chỉnh vải khi căng không đều.",
+      "newVocabIds": [
+        "voc_ho_dan_8c67fd07",
+        "voc_boi_keo_88aa0d27",
+        "voc_phet_keo_dda71697",
+        "voc_keo_cang_87e9c08b",
+        "voc_cang_540e2550",
+        "voc_buoc_29817cf8",
+        "voc_that_09fb41aa",
+        "voc_that_nut_348703fe"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Khung và bọc vải",
+          "learningOutcome": "Điều chỉnh vải khi căng không đều.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Khung và bọc vải; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Một bên vải phẳng rồi, bên kia vẫn nhăn cô ạ."
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Nếu một bên căng hơn, cháu nới tay ở bên đó rồi chỉnh từng mép cho đều trước khi dán."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu chỉnh từ từ cả hai bên rồi mới cố định mép ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ho_dan_8c67fd07",
+            "voc_boi_keo_88aa0d27"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Điều chỉnh vải khi căng không đều.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Khung và bọc vải; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Trong “Nếu một bên căng hơn / thì chỉnh lại trước khi dán”, vế đầu nêu dấu hiệu, vế sau nêu cách xử lý."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: hồ dán, bôi keo, phết keo, kéo căng, căng, buộc, thắt, thắt nút."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ho_dan_8c67fd07",
+            "voc_boi_keo_88aa0d27",
+            "voc_phet_keo_dda71697",
+            "voc_keo_cang_87e9c08b",
+            "voc_cang_540e2550",
+            "voc_buoc_29817cf8",
+            "voc_that_09fb41aa",
+            "voc_that_nut_348703fe"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Điều chỉnh vải khi căng không đều.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Khung và bọc vải; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Một bên vải phẳng rồi, bên kia vẫn nhăn cô ạ."
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Nếu một bên căng hơn, cháu nới tay ở bên đó rồi chỉnh từng mép cho đều trước khi dán."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu chỉnh từ từ cả hai bên rồi mới cố định mép ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cháu cần làm gì trước khi dán mép?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dán luôn bên nhăn rồi căng mạnh bên kia."
+              },
+              {
+                "id": "o2",
+                "textVi": "Thay một vòng tre dù khung vẫn cân."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chỉnh cho độ căng hai bên đều hơn."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chỉnh cho độ căng hai bên đều hơn.",
+            "feedbackVi": "Cô dặn chỉnh trước khi cố định."
+          },
+          "vocabRefs": [
+            "voc_ho_dan_8c67fd07",
+            "voc_boi_keo_88aa0d27",
+            "voc_phet_keo_dda71697",
+            "voc_keo_cang_87e9c08b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Điều chỉnh vải khi căng không đều.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Khung và bọc vải; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Một bên vải phẳng rồi, bên kia vẫn nhăn cô ạ."
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Nếu một bên căng hơn, cháu nới tay ở bên đó rồi chỉnh từng mép cho đều trước khi dán."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Nếu một bên căng hơn, cháu nới tay ở bên đó rồi chỉnh từng mép cho đều trước khi dán.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu chỉnh từ từ cả hai bên rồi mới cố định mép ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Một bên vải phẳng rồi, bên kia vẫn nhăn cô ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nếu góc bìa còn nhăn thì chỉnh lại trước khi keo khô."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cháu chỉnh từ từ cả hai bên rồi mới cố định mép ạ.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Cháu chỉnh từ từ cả hai bên rồi mới cố định mép ạ.”"
+          },
+          "vocabRefs": [
+            "voc_boi_keo_88aa0d27",
+            "voc_phet_keo_dda71697",
+            "voc_keo_cang_87e9c08b",
+            "voc_cang_540e2550"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Điều chỉnh vải khi căng không đều.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Khung và bọc vải; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khi bọc bìa cho một hộp giấy, một góc bị nhăn nhưng keo chưa khô. Dùng câu điều kiện nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu bìa đã phẳng thì phải làm góc đó nhăn lên."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu góc bìa còn nhăn thì chỉnh lại trước khi keo khô."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nếu góc bìa còn nhăn thì đợi keo khô rồi mới chỉnh."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nếu góc bìa còn nhăn thì chỉnh lại trước khi keo khô.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Nếu góc bìa còn nhăn thì chỉnh lại trước khi keo khô.”"
+          },
+          "vocabRefs": [
+            "voc_phet_keo_dda71697",
+            "voc_keo_cang_87e9c08b",
+            "voc_cang_540e2550",
+            "voc_buoc_29817cf8"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Điều chỉnh vải khi căng không đều.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Khung và bọc vải; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Điều kiện ở câu mẫu là gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đã dán kín các mép vải."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đã tháo cả khung tre."
+              },
+              {
+                "id": "o3",
+                "textVi": "Một bên vải căng hơn."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Một bên vải căng hơn.",
+            "feedbackVi": "Trong “Nếu một bên căng hơn / thì chỉnh lại trước khi dán”, vế đầu nêu dấu hiệu, vế sau nêu cách xử lý."
+          },
+          "vocabRefs": [
+            "voc_ho_dan_8c67fd07",
+            "voc_boi_keo_88aa0d27",
+            "voc_phet_keo_dda71697",
+            "voc_keo_cang_87e9c08b",
+            "voc_cang_540e2550",
+            "voc_buoc_29817cf8",
+            "voc_that_09fb41aa",
+            "voc_that_nut_348703fe"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_ha_l3_lantern_making/P007",
+      "theme": "Các bước hoàn thiện",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Tách bước kiểm tra khung và hoàn thiện phần trang trí.",
+      "newVocabIds": [
+        "voc_chap_49ad9879",
+        "voc_noi_f32c966b",
+        "voc_ghep_2abca4ab",
+        "voc_lap_4bfbfdd4",
+        "voc_lap_rap_529fd133",
+        "voc_gan_6b5654ff",
+        "voc_gai_5c5235a1",
+        "voc_dung_7b9e24ad"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Các bước hoàn thiện",
+          "learningOutcome": "Tách bước kiểm tra khung và hoàn thiện phần trang trí.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Các bước hoàn thiện; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu gắn tua rua trước hay kiểm tra các mối nối trước hả cô?"
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Cháu kiểm tra mối nối trước. Khung chắc rồi mới gắn tua rua và đặt bộ đèn LED có sẵn."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu sẽ kiểm tra từng góc trước khi trang trí ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_chap_49ad9879",
+            "voc_noi_f32c966b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Tách bước kiểm tra khung và hoàn thiện phần trang trí.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Các bước hoàn thiện; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "“Tua rua” là phần trang trí treo. Kiểm tra chi tiết chịu lực trước khi lắp phần trang trí."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: chắp, nối, ghép, lắp, lắp ráp, gắn, gài, dựng."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_chap_49ad9879",
+            "voc_noi_f32c966b",
+            "voc_ghep_2abca4ab",
+            "voc_lap_4bfbfdd4",
+            "voc_lap_rap_529fd133",
+            "voc_gan_6b5654ff",
+            "voc_gai_5c5235a1",
+            "voc_dung_7b9e24ad"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Tách bước kiểm tra khung và hoàn thiện phần trang trí.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Các bước hoàn thiện; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu gắn tua rua trước hay kiểm tra các mối nối trước hả cô?"
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Cháu kiểm tra mối nối trước. Khung chắc rồi mới gắn tua rua và đặt bộ đèn LED có sẵn."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu sẽ kiểm tra từng góc trước khi trang trí ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Việc nào phải làm trước cả hai bước hoàn thiện?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Kiểm tra các mối nối"
+              },
+              {
+                "id": "o2",
+                "textVi": "Gắn tua rua"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đặt bộ đèn LED"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Kiểm tra các mối nối",
+            "feedbackVi": "Cô chỉ làm hai bước kia sau khi khung chắc."
+          },
+          "vocabRefs": [
+            "voc_chap_49ad9879",
+            "voc_noi_f32c966b",
+            "voc_ghep_2abca4ab",
+            "voc_lap_4bfbfdd4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Tách bước kiểm tra khung và hoàn thiện phần trang trí.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Các bước hoàn thiện; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu gắn tua rua trước hay kiểm tra các mối nối trước hả cô?"
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Cháu kiểm tra mối nối trước. Khung chắc rồi mới gắn tua rua và đặt bộ đèn LED có sẵn."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Cháu kiểm tra mối nối trước. Khung chắc rồi mới gắn tua rua và đặt bộ đèn LED có sẵn.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bỏ gắn tua rua và vẫn kiểm tra các mối nối."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dạ, cháu sẽ kiểm tra từng góc trước khi trang trí ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cháu gắn tua rua trước hay kiểm tra các mối nối trước hả cô?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Dạ, cháu sẽ kiểm tra từng góc trước khi trang trí ạ.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Dạ, cháu sẽ kiểm tra từng góc trước khi trang trí ạ.”"
+          },
+          "vocabRefs": [
+            "voc_noi_f32c966b",
+            "voc_ghep_2abca4ab",
+            "voc_lap_4bfbfdd4",
+            "voc_lap_rap_529fd133"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Tách bước kiểm tra khung và hoàn thiện phần trang trí.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Các bước hoàn thiện; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một mẫu không có tua rua. Cháu bỏ bước nào nhưng vẫn bảo đảm khung chắc?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bỏ kiểm tra các mối nối nhưng vẫn gắn tua rua."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bỏ luôn khung để chỉ giữ phần trang trí."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bỏ gắn tua rua và vẫn kiểm tra các mối nối."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bỏ gắn tua rua và vẫn kiểm tra các mối nối.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Bỏ gắn tua rua và vẫn kiểm tra các mối nối.”"
+          },
+          "vocabRefs": [
+            "voc_ghep_2abca4ab",
+            "voc_lap_4bfbfdd4",
+            "voc_lap_rap_529fd133",
+            "voc_gan_6b5654ff"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Tách bước kiểm tra khung và hoàn thiện phần trang trí.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Các bước hoàn thiện; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu chưa kiểm tra xong các mối nối, nên nói thế nào với bạn đang cầm tua rua?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đợi mình kiểm tra xong mối nối rồi gắn tua rua nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bạn gắn tua rua trước rồi chuyển sang kiểm tra mối nối nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bạn chỉ kiểm tra tua rua, bỏ qua các mối nối nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đợi mình kiểm tra xong mối nối rồi gắn tua rua nhé.",
+            "feedbackVi": "“Tua rua” là phần trang trí treo. Kiểm tra chi tiết chịu lực trước khi lắp phần trang trí."
+          },
+          "vocabRefs": [
+            "voc_chap_49ad9879",
+            "voc_noi_f32c966b",
+            "voc_ghep_2abca4ab",
+            "voc_lap_4bfbfdd4",
+            "voc_lap_rap_529fd133",
+            "voc_gan_6b5654ff",
+            "voc_gai_5c5235a1",
+            "voc_dung_7b9e24ad"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_ha_l3_lantern_making/P008",
+      "theme": "Các bước hoàn thiện",
+      "mode": "Tái tạo",
+      "learningOutcome": "Mô tả cách xử lý mối nối lỏng.",
+      "newVocabIds": [
+        "voc_dung_khung_7bead6a0",
+        "voc_uon_khung_37e839a6",
+        "voc_co_dinh_8581caa1",
+        "voc_gia_co_8e5200f4",
+        "voc_diem_noi_e83a79e7",
+        "voc_moi_noi_778b7922",
+        "voc_duong_vien_154ac3c2",
+        "voc_vien_ad27ed27"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Các bước hoàn thiện",
+          "learningOutcome": "Mô tả cách xử lý mối nối lỏng.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Các bước hoàn thiện; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu lắc nhẹ mà nan này vẫn xê dịch ạ."
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Nếu mối nối còn lỏng, cháu giữ nan đúng vị trí rồi buộc lại. Khi thả tay, nan không trượt nữa mới được."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu giữ nan, buộc lại rồi thử thả tay ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dung_khung_7bead6a0",
+            "voc_uon_khung_37e839a6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Mô tả cách xử lý mối nối lỏng.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Các bước hoàn thiện; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "“Buộc lại” nêu thao tác sửa. “Không xê dịch” là kết quả dùng để kiểm tra."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: dựng khung, uốn khung, cố định, gia cố, điểm nối, mối nối, đường viền, viền."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dung_khung_7bead6a0",
+            "voc_uon_khung_37e839a6",
+            "voc_co_dinh_8581caa1",
+            "voc_gia_co_8e5200f4",
+            "voc_diem_noi_e83a79e7",
+            "voc_moi_noi_778b7922",
+            "voc_duong_vien_154ac3c2",
+            "voc_vien_ad27ed27"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Mô tả cách xử lý mối nối lỏng.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Các bước hoàn thiện; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu lắc nhẹ mà nan này vẫn xê dịch ạ."
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Nếu mối nối còn lỏng, cháu giữ nan đúng vị trí rồi buộc lại. Khi thả tay, nan không trượt nữa mới được."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu giữ nan, buộc lại rồi thử thả tay ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Dấu hiệu nào cho thấy đã xử lý được mối nối?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mép vải đổi màu khi thả tay."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nan giữ nguyên khi thả tay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nan trượt ra khi thả tay."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nan giữ nguyên khi thả tay.",
+            "feedbackVi": "Cô kiểm tra xem nan có còn trượt không."
+          },
+          "vocabRefs": [
+            "voc_dung_khung_7bead6a0",
+            "voc_uon_khung_37e839a6",
+            "voc_co_dinh_8581caa1",
+            "voc_gia_co_8e5200f4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Mô tả cách xử lý mối nối lỏng.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Các bước hoàn thiện; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu lắc nhẹ mà nan này vẫn xê dịch ạ."
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Nếu mối nối còn lỏng, cháu giữ nan đúng vị trí rồi buộc lại. Khi thả tay, nan không trượt nữa mới được."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Nếu mối nối còn lỏng, cháu giữ nan đúng vị trí rồi buộc lại. Khi thả tay, nan không trượt nữa mới được.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu lắc nhẹ mà nan này vẫn xê dịch ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nới mối buộc, đưa nan về đúng dấu rồi buộc lại."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dạ, cháu giữ nan, buộc lại rồi thử thả tay ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Dạ, cháu giữ nan, buộc lại rồi thử thả tay ạ.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Dạ, cháu giữ nan, buộc lại rồi thử thả tay ạ.”"
+          },
+          "vocabRefs": [
+            "voc_uon_khung_37e839a6",
+            "voc_co_dinh_8581caa1",
+            "voc_gia_co_8e5200f4",
+            "voc_diem_noi_e83a79e7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Mô tả cách xử lý mối nối lỏng.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Các bước hoàn thiện; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ở mẫu mới, nan lệch khỏi dấu dù dây đã chặt. Nêu cách sửa hợp lý.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nới mối buộc, đưa nan về đúng dấu rồi buộc lại."
+              },
+              {
+                "id": "o2",
+                "textVi": "Siết dây thêm và giữ nguyên nan đã lệch."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dán vải lên để khỏi thấy dấu."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nới mối buộc, đưa nan về đúng dấu rồi buộc lại.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Nới mối buộc, đưa nan về đúng dấu rồi buộc lại.”"
+          },
+          "vocabRefs": [
+            "voc_co_dinh_8581caa1",
+            "voc_gia_co_8e5200f4",
+            "voc_diem_noi_e83a79e7",
+            "voc_moi_noi_778b7922"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Mô tả cách xử lý mối nối lỏng.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Các bước hoàn thiện; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một bạn đã buộc lại nhưng nan vẫn trượt khi thả tay. Câu nào kết luận đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vải đã được bọc đều."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mối nối vẫn còn lỏng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nan đã cố định chắc chắn."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mối nối vẫn còn lỏng.",
+            "feedbackVi": "“Buộc lại” nêu thao tác sửa. “Không xê dịch” là kết quả dùng để kiểm tra."
+          },
+          "vocabRefs": [
+            "voc_dung_khung_7bead6a0",
+            "voc_uon_khung_37e839a6",
+            "voc_co_dinh_8581caa1",
+            "voc_gia_co_8e5200f4",
+            "voc_diem_noi_e83a79e7",
+            "voc_moi_noi_778b7922",
+            "voc_duong_vien_154ac3c2",
+            "voc_vien_ad27ed27"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_ha_l3_lantern_making/P009",
+      "theme": "Các bước hoàn thiện",
+      "mode": "Biến đổi",
+      "learningOutcome": "Chuyển thứ tự thao tác sang đèn gấp.",
+      "newVocabIds": [
+        "voc_duong_mep_3329ba96",
+        "voc_mep_d0cc8349",
+        "voc_mep_vai_5959f69f",
+        "voc_bong_den_6d3f24e4",
+        "voc_day_dien_5f551fd9",
+        "voc_chuoi_den_db1053db",
+        "voc_nen_f761adec",
+        "voc_ngon_nen_03154fca"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Các bước hoàn thiện",
+          "learningOutcome": "Chuyển thứ tự thao tác sang đèn gấp.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Các bước hoàn thiện; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mẫu đèn gấp này có khung làm sẵn. Cháu có phải uốn nan nữa không?"
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Không cần. Cháu mở khung, kiểm tra khớp gấp hoạt động rồi mới gắn phần trang trí."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cháu bỏ bước uốn nan, nhưng vẫn kiểm tra khung ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_duong_mep_3329ba96",
+            "voc_mep_d0cc8349"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Chuyển thứ tự thao tác sang đèn gấp.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Các bước hoàn thiện; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Với mẫu có khung sẵn, giải thích bước có thể bỏ và bước cần giữ. Có thể ngắt nhẹ trước từ “nhưng”."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: đường mép, mép, mép vải, bóng đèn, dây điện, chuôi đèn, nến, ngọn nến."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_duong_mep_3329ba96",
+            "voc_mep_d0cc8349",
+            "voc_mep_vai_5959f69f",
+            "voc_bong_den_6d3f24e4",
+            "voc_day_dien_5f551fd9",
+            "voc_chuoi_den_db1053db",
+            "voc_nen_f761adec",
+            "voc_ngon_nen_03154fca"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Chuyển thứ tự thao tác sang đèn gấp.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Các bước hoàn thiện; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mẫu đèn gấp này có khung làm sẵn. Cháu có phải uốn nan nữa không?"
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Không cần. Cháu mở khung, kiểm tra khớp gấp hoạt động rồi mới gắn phần trang trí."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cháu bỏ bước uốn nan, nhưng vẫn kiểm tra khung ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Bước nào thay cho việc uốn nan ở mẫu mới?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cắt hết nan cũ và uốn lại."
+              },
+              {
+                "id": "o2",
+                "textVi": "Gắn trang trí trước khi mở khung."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mở sẵn khung rồi kiểm tra khớp."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mở sẵn khung rồi kiểm tra khớp.",
+            "feedbackVi": "Mẫu đã có khung, chỉ cần mở và kiểm tra khớp."
+          },
+          "vocabRefs": [
+            "voc_duong_mep_3329ba96",
+            "voc_mep_d0cc8349",
+            "voc_mep_vai_5959f69f",
+            "voc_bong_den_6d3f24e4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Chuyển thứ tự thao tác sang đèn gấp.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Các bước hoàn thiện; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mẫu đèn gấp này có khung làm sẵn. Cháu có phải uốn nan nữa không?"
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Không cần. Cháu mở khung, kiểm tra khớp gấp hoạt động rồi mới gắn phần trang trí."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Không cần. Cháu mở khung, kiểm tra khớp gấp hoạt động rồi mới gắn phần trang trí.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vậy cháu bỏ bước uốn nan, nhưng vẫn kiểm tra khung ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mẫu đèn gấp này có khung làm sẵn. Cháu có phải uốn nan nữa không?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nếu khớp chưa mở hết thì kiểm tra lại rồi mới gắn phần trang trí."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Vậy cháu bỏ bước uốn nan, nhưng vẫn kiểm tra khung ạ.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Vậy cháu bỏ bước uốn nan, nhưng vẫn kiểm tra khung ạ.”"
+          },
+          "vocabRefs": [
+            "voc_mep_d0cc8349",
+            "voc_mep_vai_5959f69f",
+            "voc_bong_den_6d3f24e4",
+            "voc_day_dien_5f551fd9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Chuyển thứ tự thao tác sang đèn gấp.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Các bước hoàn thiện; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu khớp chưa mở hết, câu nào vừa nêu điều kiện vừa nói cách xử lý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu khớp chưa mở hết thì coi như khung đã cân."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu khớp chưa mở hết thì kiểm tra lại rồi mới gắn phần trang trí."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nếu khớp chưa mở hết thì cứ gắn trang trí để che khớp."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nếu khớp chưa mở hết thì kiểm tra lại rồi mới gắn phần trang trí.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Nếu khớp chưa mở hết thì kiểm tra lại rồi mới gắn phần trang trí.”"
+          },
+          "vocabRefs": [
+            "voc_mep_vai_5959f69f",
+            "voc_bong_den_6d3f24e4",
+            "voc_day_dien_5f551fd9",
+            "voc_chuoi_den_db1053db"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Chuyển thứ tự thao tác sang đèn gấp.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Các bước hoàn thiện; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào nêu đúng một bước bỏ và một bước giữ với đèn gấp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Không cần kiểm tra khớp, nhưng phải uốn lại toàn bộ nan."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cứ bỏ mở khung và chỉ cần kiểm tra vải."
+              },
+              {
+                "id": "o3",
+                "textVi": "Không cần uốn nan, nhưng vẫn phải kiểm tra khớp."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Không cần uốn nan, nhưng vẫn phải kiểm tra khớp.",
+            "feedbackVi": "Với mẫu có khung sẵn, giải thích bước có thể bỏ và bước cần giữ. Có thể ngắt nhẹ trước từ “nhưng”."
+          },
+          "vocabRefs": [
+            "voc_duong_mep_3329ba96",
+            "voc_mep_d0cc8349",
+            "voc_mep_vai_5959f69f",
+            "voc_bong_den_6d3f24e4",
+            "voc_day_dien_5f551fd9",
+            "voc_chuoi_den_db1053db",
+            "voc_nen_f761adec",
+            "voc_ngon_nen_03154fca"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "planId": "node_ha_l3_lantern_making/P010",
+      "theme": "Lỗi thường gặp và cách tránh",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện nguyên nhân đèn bị lệch qua dấu hiệu.",
+      "newVocabIds": [
+        "voc_thap_05fb3b5e",
+        "voc_thap_sang_9d69b755",
+        "voc_tat_60c593b0",
+        "voc_tat_den_315b3dbd",
+        "voc_chieu_sang_dbb30440",
+        "voc_anh_sang_b509f699",
+        "voc_thi_3d0df6c7",
+        "voc_neu_1261d86d"
+      ],
+      "slides": [
+        {
+          "id": "P010-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Lỗi thường gặp và cách tránh",
+          "learningOutcome": "Nhận diện nguyên nhân đèn bị lệch qua dấu hiệu.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Lỗi thường gặp và cách tránh; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Hai vòng khung đã thẳng tâm, nhưng đèn vẫn lệch về một bên."
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Cháu nhìn mép vải xem. Bên này bị kéo căng quá, bên kia còn chùng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cháu chỉnh độ căng của vải trước, chưa cần tháo khung ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_thap_05fb3b5e",
+            "voc_thap_sang_9d69b755"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Nhận diện nguyên nhân đèn bị lệch qua dấu hiệu.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Lỗi thường gặp và cách tránh; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "“Chùng” chỉ phần không căng. “Lệch tâm” chỉ bộ phận không đúng vị trí so với tâm."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: thắp, thắp sáng, tắt, tắt đèn, chiếu sáng, ánh sáng, thì, nếu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_thap_05fb3b5e",
+            "voc_thap_sang_9d69b755",
+            "voc_tat_60c593b0",
+            "voc_tat_den_315b3dbd",
+            "voc_chieu_sang_dbb30440",
+            "voc_anh_sang_b509f699",
+            "voc_thi_3d0df6c7",
+            "voc_neu_1261d86d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Nhận diện nguyên nhân đèn bị lệch qua dấu hiệu.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Lỗi thường gặp và cách tránh; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Hai vòng khung đã thẳng tâm, nhưng đèn vẫn lệch về một bên."
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Cháu nhìn mép vải xem. Bên này bị kéo căng quá, bên kia còn chùng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cháu chỉnh độ căng của vải trước, chưa cần tháo khung ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Dấu hiệu nào cho thấy nên chỉnh vải trước?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một bên vải căng, bên kia chùng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai vòng khung chồng đúng tâm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai mặt vải có cùng màu."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Một bên vải căng, bên kia chùng.",
+            "feedbackVi": "Khung đã cân, độ căng vải mới là điểm bất thường."
+          },
+          "vocabRefs": [
+            "voc_thap_05fb3b5e",
+            "voc_thap_sang_9d69b755",
+            "voc_tat_60c593b0",
+            "voc_tat_den_315b3dbd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Nhận diện nguyên nhân đèn bị lệch qua dấu hiệu.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Lỗi thường gặp và cách tránh; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Hai vòng khung đã thẳng tâm, nhưng đèn vẫn lệch về một bên."
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Cháu nhìn mép vải xem. Bên này bị kéo căng quá, bên kia còn chùng."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Cháu nhìn mép vải xem. Bên này bị kéo căng quá, bên kia còn chùng.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vị trí vòng trên so với vòng dưới."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vậy cháu chỉnh độ căng của vải trước, chưa cần tháo khung ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai vòng khung đã thẳng tâm, nhưng đèn vẫn lệch về một bên."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Vậy cháu chỉnh độ căng của vải trước, chưa cần tháo khung ạ.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Vậy cháu chỉnh độ căng của vải trước, chưa cần tháo khung ạ.”"
+          },
+          "vocabRefs": [
+            "voc_thap_sang_9d69b755",
+            "voc_tat_60c593b0",
+            "voc_tat_den_315b3dbd",
+            "voc_chieu_sang_dbb30440"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Nhận diện nguyên nhân đèn bị lệch qua dấu hiệu.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Lỗi thường gặp và cách tránh; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một mẫu khác có vải căng đều nhưng vòng trên lệch tâm. Cháu nên kiểm tra gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Màu vải ở hai mặt đèn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Số nút trên phần tua rua."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vị trí vòng trên so với vòng dưới."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Vị trí vòng trên so với vòng dưới.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Vị trí vòng trên so với vòng dưới.”"
+          },
+          "vocabRefs": [
+            "voc_tat_60c593b0",
+            "voc_tat_den_315b3dbd",
+            "voc_chieu_sang_dbb30440",
+            "voc_anh_sang_b509f699"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Nhận diện nguyên nhân đèn bị lệch qua dấu hiệu.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Lỗi thường gặp và cách tránh; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu mép vải rủ xuống trong khi hai vòng đã thẳng tâm, dùng từ nào tả đúng mép vải?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chùng"
+              },
+              {
+                "id": "o2",
+                "textVi": "Lệch tâm"
+              },
+              {
+                "id": "o3",
+                "textVi": "Gãy"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chùng",
+            "feedbackVi": "“Chùng” chỉ phần không căng. “Lệch tâm” chỉ bộ phận không đúng vị trí so với tâm."
+          },
+          "vocabRefs": [
+            "voc_thap_05fb3b5e",
+            "voc_thap_sang_9d69b755",
+            "voc_tat_60c593b0",
+            "voc_tat_den_315b3dbd",
+            "voc_chieu_sang_dbb30440",
+            "voc_anh_sang_b509f699",
+            "voc_thi_3d0df6c7",
+            "voc_neu_1261d86d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "planId": "node_ha_l3_lantern_making/P011",
+      "theme": "Lỗi thường gặp và cách tránh",
+      "mode": "Tái tạo",
+      "learningOutcome": "Nêu điều kiện cần và chuyển sang quy trình thủ công khác.",
+      "newVocabIds": [
+        "voc_nhan_69965552",
+        "voc_long_leo_0d515479",
+        "voc_do_cang_afc531c8",
+        "voc_tao_hinh_7edcef8b",
+        "voc_tua_rua_e211e361",
+        "voc_do_cong_4fa0524c",
+        "voc_lech_3f9c3b57",
+        "voc_le_hoi_8a6c3af8"
+      ],
+      "slides": [
+        {
+          "id": "P011-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Lỗi thường gặp và cách tránh",
+          "learningOutcome": "Nêu điều kiện cần và chuyển sang quy trình thủ công khác.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Lỗi thường gặp và cách tránh; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu đã bọc vải xong. Làm sao biết đèn có thể treo được ạ?"
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Nếu khung cân, mối nối chắc và dây treo gắn đúng giữa thì đèn mới treo thẳng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cháu thử treo thấp để kiểm tra dây trước ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nhan_69965552",
+            "voc_long_leo_0d515479"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Nêu điều kiện cần và chuyển sang quy trình thủ công khác.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Lỗi thường gặp và cách tránh; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Tóm trình tự bằng từ nối và nêu một điều kiện cần. Khi đọc, ngắt giữa các bước và giữa vế điều kiện với vế kết quả."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: nhăn, lỏng lẻo, độ căng, tạo hình, tua rua, độ cong, lệch, lễ hội."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nhan_69965552",
+            "voc_long_leo_0d515479",
+            "voc_do_cang_afc531c8",
+            "voc_tao_hinh_7edcef8b",
+            "voc_tua_rua_e211e361",
+            "voc_do_cong_4fa0524c",
+            "voc_lech_3f9c3b57",
+            "voc_le_hoi_8a6c3af8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Nêu điều kiện cần và chuyển sang quy trình thủ công khác.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Lỗi thường gặp và cách tránh; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu đã bọc vải xong. Làm sao biết đèn có thể treo được ạ?"
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Nếu khung cân, mối nối chắc và dây treo gắn đúng giữa thì đèn mới treo thẳng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cháu thử treo thấp để kiểm tra dây trước ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong cảnh, cần kiểm tra chi tiết nào trực tiếp chịu sức nặng khi treo?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Độ dài của tua rua"
+              },
+              {
+                "id": "o2",
+                "textVi": "Dây treo và chỗ gắn dây"
+              },
+              {
+                "id": "o3",
+                "textVi": "Màu lụa ở mặt trước"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Dây treo và chỗ gắn dây",
+            "feedbackVi": "Thử treo để xem dây và điểm gắn có giữ đèn thẳng không."
+          },
+          "vocabRefs": [
+            "voc_nhan_69965552",
+            "voc_long_leo_0d515479",
+            "voc_do_cang_afc531c8",
+            "voc_tao_hinh_7edcef8b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Nêu điều kiện cần và chuyển sang quy trình thủ công khác.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Lỗi thường gặp và cách tránh; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu đã bọc vải xong. Làm sao biết đèn có thể treo được ạ?"
+            },
+            {
+              "speakerId": "nghe_nhan_ha",
+              "textVi": "Nếu khung cân, mối nối chắc và dây treo gắn đúng giữa thì đèn mới treo thẳng."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Nếu khung cân, mối nối chắc và dây treo gắn đúng giữa thì đèn mới treo thẳng.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu đã bọc vải xong. Làm sao biết đèn có thể treo được ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu dây gắn lệch tâm thì khung ảnh sẽ nghiêng. Mình chuyển dây về giữa nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vậy cháu thử treo thấp để kiểm tra dây trước ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Vậy cháu thử treo thấp để kiểm tra dây trước ạ.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Vậy cháu thử treo thấp để kiểm tra dây trước ạ.”"
+          },
+          "vocabRefs": [
+            "voc_long_leo_0d515479",
+            "voc_do_cang_afc531c8",
+            "voc_tao_hinh_7edcef8b",
+            "voc_tua_rua_e211e361"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Nêu điều kiện cần và chuyển sang quy trình thủ công khác.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Lỗi thường gặp và cách tránh; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đổi sang làm khung ảnh thủ công. Nếu dây treo gắn lệch một bên, em giải thích và đề nghị gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu dây gắn lệch tâm thì khung ảnh sẽ nghiêng. Mình chuyển dây về giữa nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu dây gắn lệch tâm thì mình đổi màu bìa để khung ảnh thẳng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nếu dây gắn ở giữa thì mình chuyển dây sang một góc để khung không nghiêng."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nếu dây gắn lệch tâm thì khung ảnh sẽ nghiêng. Mình chuyển dây về giữa nhé.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Nếu dây gắn lệch tâm thì khung ảnh sẽ nghiêng. Mình chuyển dây về giữa nhé.”"
+          },
+          "vocabRefs": [
+            "voc_do_cang_afc531c8",
+            "voc_tao_hinh_7edcef8b",
+            "voc_tua_rua_e211e361",
+            "voc_do_cong_4fa0524c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết: Làm đèn lồng thủ công",
+          "learningOutcome": "Xem kết quả của các hoạt động đã hoàn thành.",
+          "visual": {
+            "sceneAssetId": "scene_lantern_workshop",
+            "description": "Brief minh họa Lỗi thường gặp và cách tránh; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "học viên"
+              },
+              {
+                "id": "nghe_nhan_ha",
+                "role": "nghệ nhân"
+              }
+            ],
+            "props": [
+              "prop_bamboo_frame",
+              "prop_silk"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "selfAssessment": {
+            "promptVi": "Nói lại các bước chuẩn bị, bọc và kiểm tra đèn. Đổi sang một đồ thủ công khác và nêu một điều kiện giúp tránh lỗi.",
+            "rubricVi": [
+              "Nêu các bước theo thứ tự.",
+              "Dùng một câu nếu… thì… hợp với nguyên nhân và kết quả.",
+              "Ngắt nhẹ giữa các bước khi đọc."
+            ],
+            "scoring": "unscored"
+          },
+          "scorePct": null,
+          "actualScore": null,
+          "passed": null,
+          "messageVi": "Kết quả hiện khi hệ thống nhận được điểm hợp lệ từ các hoạt động."
+        }
+      ]
+    }
+  ]
+}

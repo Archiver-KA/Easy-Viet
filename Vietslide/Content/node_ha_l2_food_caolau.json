@@ -1,0 +1,2786 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_ha_l2_food_caolau",
+    "arcId": "arc_heritage_central",
+    "parentId": "node_ha_l1_ancient_town",
+    "layer": 2,
+    "cefrLevel": "A2",
+    "accessTier": "PRO",
+    "passThresholdPct": 75,
+    "titleVi": "Ẩm thực phố Hội: Cao lầu & Mì Quảng",
+    "plannedSessions": 7,
+    "plannedSlides": 42,
+    "plannedNewVocabulary": 57,
+    "sceneAssetId": "scene_hoian_eatery",
+    "characterAssetIds": [
+      "chi_mai",
+      "alex"
+    ],
+    "propAssetIds": [
+      "prop_caolau_bowl",
+      "prop_rice_cracker"
+    ]
+  },
+  "authoringNotes": {
+    "audio": "Deferred; no URLs or generated audio are included.",
+    "visuals": "Matrix asset IDs are referenced only as unverified production briefs.",
+    "vocabulary": "New IDs follow the catalog assignments; all content remains draft.",
+    "assessment": "Each session contains six distinct activities: scene context, listening/recognition, focused retrieval, response choice, sentence building, and transfer. Final slide is report-only with no score.",
+    "runtimeAlignment": "Interaction payloads are draft authoring data; runtime mapping and specialist review remain pending."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_ha_l2_food_caolau/P001",
+      "theme": "Tên món và thành phần",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện tên món, thành phần và khẩu phần trong thực đơn.",
+      "newVocabIds": [
+        "voc_cao_lau_4044c63a",
+        "voc_mi_quang_a18ac824",
+        "voc_dac_san_a9d0490a",
+        "voc_am_thuc_6177841d",
+        "voc_mon_an_8ea56c76",
+        "voc_nguyen_lieu_5bec269b",
+        "voc_thanh_phan_bc9bc2fa",
+        "voc_khau_phan_d5022c91"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên món và thành phần: Gặp trong cảnh",
+          "learningOutcome": "Nhận diện tên món, thành phần và khẩu phần trong thực đơn.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Tên món và thành phần; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em hỏi cao lầu và mì Quảng khác nhau ở thành phần nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn biết khẩu phần trước khi chọn món ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cao_lau_4044c63a",
+            "voc_mi_quang_a18ac824"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên món và thành phần: Nghe và nhận diện",
+          "learningOutcome": "Nhận diện tên món, thành phần và khẩu phần trong thực đơn.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Tên món và thành phần; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em hỏi cao lầu và mì Quảng khác nhau ở thành phần nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn biết khẩu phần trước khi chọn món ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cao_lau_4044c63a",
+            "voc_mi_quang_a18ac824",
+            "voc_dac_san_a9d0490a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Tên món và thành phần: Phân biệt từ khóa",
+          "learningOutcome": "Nhận diện tên món, thành phần và khẩu phần trong thực đơn.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Tên món và thành phần; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em hỏi cao lầu và mì Quảng khác nhau ở thành phần nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn biết khẩu phần trước khi chọn món ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ở quán cao lầu, câu nào nhắc đúng đến “đặc sản”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cao lầu là đặc sản của Hội An phải không ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cao lầu là đặc sản của Hội An phải không ạ.",
+            "feedbackVi": "Câu đúng dùng “đặc sản” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_cao_lau_4044c63a",
+            "voc_mi_quang_a18ac824",
+            "voc_dac_san_a9d0490a",
+            "voc_am_thuc_6177841d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Tên món và thành phần: Chọn đáp lời phù hợp",
+          "learningOutcome": "Nhận diện tên món, thành phần và khẩu phần trong thực đơn.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Tên món và thành phần; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em hỏi cao lầu và mì Quảng khác nhau ở thành phần nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn biết khẩu phần trước khi chọn món ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Câu nào cho thấy thực khách đang hỏi hoặc nói về “ẩm thực”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em muốn tìm hiểu về ẩm thực Hội An ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em muốn tìm hiểu về ẩm thực Hội An ạ.",
+            "feedbackVi": "Câu đúng dùng “ẩm thực” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_mi_quang_a18ac824",
+            "voc_dac_san_a9d0490a",
+            "voc_am_thuc_6177841d",
+            "voc_mon_an_8ea56c76"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tên món và thành phần: Xếp ý thành câu",
+          "learningOutcome": "Nhận diện tên món, thành phần và khẩu phần trong thực đơn.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Tên món và thành phần; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em hỏi cao lầu và mì Quảng khác nhau ở thành phần nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn biết khẩu phần trước khi chọn món ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chọn câu tự nhiên để trao đổi với quán về “món ăn”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cao lầu là món ăn đặc trưng của Hội An ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cao lầu là món ăn đặc trưng của Hội An ạ.",
+            "feedbackVi": "Câu đúng dùng “món ăn” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_dac_san_a9d0490a",
+            "voc_am_thuc_6177841d",
+            "voc_mon_an_8ea56c76",
+            "voc_nguyen_lieu_5bec269b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tên món và thành phần: Đổi yêu cầu theo tình huống",
+          "learningOutcome": "Nhận diện tên món, thành phần và khẩu phần trong thực đơn.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Tên món và thành phần; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em hỏi cao lầu và mì Quảng khác nhau ở thành phần nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn biết khẩu phần trước khi chọn món ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khi gọi món, bạn nói câu nào để diễn đạt “nguyên liệu”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cao lầu có những nguyên liệu nào vậy ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cao lầu có những nguyên liệu nào vậy ạ.",
+            "feedbackVi": "Câu đúng dùng “nguyên liệu” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_cao_lau_4044c63a",
+            "voc_mi_quang_a18ac824",
+            "voc_dac_san_a9d0490a",
+            "voc_am_thuc_6177841d",
+            "voc_mon_an_8ea56c76",
+            "voc_nguyen_lieu_5bec269b",
+            "voc_thanh_phan_bc9bc2fa",
+            "voc_khau_phan_d5022c91"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_ha_l2_food_caolau/P002",
+      "theme": "Tên món và thành phần",
+      "mode": "Tái tạo",
+      "learningOutcome": "Hỏi lại thành phần của cao lầu hoặc mì Quảng.",
+      "newVocabIds": [
+        "voc_mi_soi_f2a6c001",
+        "voc_soi_mi_c7d72e6b",
+        "voc_banh_trang_2322348c",
+        "voc_banh_da_dcabe694",
+        "voc_dau_phong_a34c0562",
+        "voc_lac_5f0b2647",
+        "voc_me_db2edfb0",
+        "voc_vung_5cf0738d"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên món và thành phần: Gặp trong cảnh",
+          "learningOutcome": "Hỏi lại thành phần của cao lầu hoặc mì Quảng.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Tên món và thành phần; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em hỏi cao lầu và mì Quảng khác nhau ở thành phần nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn biết khẩu phần trước khi chọn món ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_mi_soi_f2a6c001",
+            "voc_soi_mi_c7d72e6b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên món và thành phần: Nghe và nhận diện",
+          "learningOutcome": "Hỏi lại thành phần của cao lầu hoặc mì Quảng.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Tên món và thành phần; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em hỏi cao lầu và mì Quảng khác nhau ở thành phần nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn biết khẩu phần trước khi chọn món ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_mi_soi_f2a6c001",
+            "voc_soi_mi_c7d72e6b",
+            "voc_banh_trang_2322348c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Tên món và thành phần: Phân biệt từ khóa",
+          "learningOutcome": "Hỏi lại thành phần của cao lầu hoặc mì Quảng.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Tên món và thành phần; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em hỏi cao lầu và mì Quảng khác nhau ở thành phần nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn biết khẩu phần trước khi chọn món ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ở quán cao lầu, câu nào nhắc đúng đến “bánh đa”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cao lầu có thêm bánh đa không ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cao lầu có thêm bánh đa không ạ.",
+            "feedbackVi": "Câu đúng dùng “bánh đa” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_mi_soi_f2a6c001",
+            "voc_soi_mi_c7d72e6b",
+            "voc_banh_trang_2322348c",
+            "voc_banh_da_dcabe694"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Tên món và thành phần: Chọn đáp lời phù hợp",
+          "learningOutcome": "Hỏi lại thành phần của cao lầu hoặc mì Quảng.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Tên món và thành phần; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em hỏi cao lầu và mì Quảng khác nhau ở thành phần nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn biết khẩu phần trước khi chọn món ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Câu nào cho thấy thực khách đang hỏi hoặc nói về “đậu phộng”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cao lầu có thêm đậu phộng không ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cao lầu có thêm đậu phộng không ạ.",
+            "feedbackVi": "Câu đúng dùng “đậu phộng” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_soi_mi_c7d72e6b",
+            "voc_banh_trang_2322348c",
+            "voc_banh_da_dcabe694",
+            "voc_dau_phong_a34c0562"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tên món và thành phần: Xếp ý thành câu",
+          "learningOutcome": "Hỏi lại thành phần của cao lầu hoặc mì Quảng.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Tên món và thành phần; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em hỏi cao lầu và mì Quảng khác nhau ở thành phần nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn biết khẩu phần trước khi chọn món ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chọn câu tự nhiên để trao đổi với quán về “lạc”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cao lầu có thêm lạc không ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cao lầu có thêm lạc không ạ.",
+            "feedbackVi": "Câu đúng dùng “lạc” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_banh_trang_2322348c",
+            "voc_banh_da_dcabe694",
+            "voc_dau_phong_a34c0562",
+            "voc_lac_5f0b2647"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tên món và thành phần: Đổi yêu cầu theo tình huống",
+          "learningOutcome": "Hỏi lại thành phần của cao lầu hoặc mì Quảng.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Tên món và thành phần; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em hỏi cao lầu và mì Quảng khác nhau ở thành phần nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn biết khẩu phần trước khi chọn món ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khi gọi món, bạn nói câu nào để diễn đạt “mè”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cao lầu có thêm mè không ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cao lầu có thêm mè không ạ.",
+            "feedbackVi": "Câu đúng dùng “mè” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_mi_soi_f2a6c001",
+            "voc_soi_mi_c7d72e6b",
+            "voc_banh_trang_2322348c",
+            "voc_banh_da_dcabe694",
+            "voc_dau_phong_a34c0562",
+            "voc_lac_5f0b2647",
+            "voc_me_db2edfb0",
+            "voc_vung_5cf0738d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_ha_l2_food_caolau/P003",
+      "theme": "Mùi vị và kết cấu",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Mô tả kết cấu và mùi vị của món ăn.",
+      "newVocabIds": [
+        "voc_rau_cai_b0a6ef32",
+        "voc_rau_diep_379bc565",
+        "voc_xa_lach_86402f4b",
+        "voc_rau_ram_499a7919",
+        "voc_ngo_gai_e1a7310f",
+        "voc_hanh_phi_891a8678",
+        "voc_top_mo_760d01a2",
+        "voc_thit_heo_3bc3b0c2"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Mùi vị và kết cấu: Gặp trong cảnh",
+          "learningOutcome": "Mô tả kết cấu và mùi vị của món ăn.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Mùi vị và kết cấu; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Món cao lầu này có vị và kết cấu như thế nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nghe hấp dẫn quá, em muốn thử một phần ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_rau_cai_b0a6ef32",
+            "voc_rau_diep_379bc565"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Mùi vị và kết cấu: Nghe và nhận diện",
+          "learningOutcome": "Mô tả kết cấu và mùi vị của món ăn.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Mùi vị và kết cấu; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Món cao lầu này có vị và kết cấu như thế nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nghe hấp dẫn quá, em muốn thử một phần ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_rau_cai_b0a6ef32",
+            "voc_rau_diep_379bc565",
+            "voc_xa_lach_86402f4b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Mùi vị và kết cấu: Phân biệt từ khóa",
+          "learningOutcome": "Mô tả kết cấu và mùi vị của món ăn.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Mùi vị và kết cấu; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Món cao lầu này có vị và kết cấu như thế nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nghe hấp dẫn quá, em muốn thử một phần ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ở quán cao lầu, câu nào nhắc đúng đến “ngò gai”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Món này có ngò gai không ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Món này có ngò gai không ạ.",
+            "feedbackVi": "Câu đúng dùng “ngò gai” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_rau_cai_b0a6ef32",
+            "voc_rau_diep_379bc565",
+            "voc_xa_lach_86402f4b",
+            "voc_rau_ram_499a7919"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Mùi vị và kết cấu: Chọn đáp lời phù hợp",
+          "learningOutcome": "Mô tả kết cấu và mùi vị của món ăn.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Mùi vị và kết cấu; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Món cao lầu này có vị và kết cấu như thế nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nghe hấp dẫn quá, em muốn thử một phần ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Câu nào cho thấy thực khách đang hỏi hoặc nói về “hành phi”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Món này có hành phi không ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Món này có hành phi không ạ.",
+            "feedbackVi": "Câu đúng dùng “hành phi” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_rau_diep_379bc565",
+            "voc_xa_lach_86402f4b",
+            "voc_rau_ram_499a7919",
+            "voc_ngo_gai_e1a7310f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mùi vị và kết cấu: Xếp ý thành câu",
+          "learningOutcome": "Mô tả kết cấu và mùi vị của món ăn.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Mùi vị và kết cấu; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Món cao lầu này có vị và kết cấu như thế nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nghe hấp dẫn quá, em muốn thử một phần ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chọn câu tự nhiên để trao đổi với quán về “tóp mỡ”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Món này có tóp mỡ không ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Món này có tóp mỡ không ạ.",
+            "feedbackVi": "Câu đúng dùng “tóp mỡ” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_xa_lach_86402f4b",
+            "voc_rau_ram_499a7919",
+            "voc_ngo_gai_e1a7310f",
+            "voc_hanh_phi_891a8678"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mùi vị và kết cấu: Đổi yêu cầu theo tình huống",
+          "learningOutcome": "Mô tả kết cấu và mùi vị của món ăn.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Mùi vị và kết cấu; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Món cao lầu này có vị và kết cấu như thế nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nghe hấp dẫn quá, em muốn thử một phần ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khi gọi món, bạn nói câu nào để diễn đạt “thịt heo”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Món này có thịt heo không ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Món này có thịt heo không ạ.",
+            "feedbackVi": "Câu đúng dùng “thịt heo” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_rau_cai_b0a6ef32",
+            "voc_rau_diep_379bc565",
+            "voc_xa_lach_86402f4b",
+            "voc_rau_ram_499a7919",
+            "voc_ngo_gai_e1a7310f",
+            "voc_hanh_phi_891a8678",
+            "voc_top_mo_760d01a2",
+            "voc_thit_heo_3bc3b0c2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_ha_l2_food_caolau/P004",
+      "theme": "Mùi vị và kết cấu",
+      "mode": "Tái tạo",
+      "learningOutcome": "Chọn món theo mô tả về độ giòn, dai và nước chan.",
+      "newVocabIds": [
+        "voc_thit_lon_a3c6f6f7",
+        "voc_hop_khau_vi_a504a1d8",
+        "voc_tom_baee0c48",
+        "voc_trung_cut_f254400a",
+        "voc_nuoc_chan_cdc6d39f",
+        "voc_nuoc_leo_c778e750",
+        "voc_nuoc_xot_370fc43c",
+        "voc_nuoc_sot_416a6675"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Mùi vị và kết cấu: Gặp trong cảnh",
+          "learningOutcome": "Chọn món theo mô tả về độ giòn, dai và nước chan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Mùi vị và kết cấu; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Món cao lầu này có vị và kết cấu như thế nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nghe hấp dẫn quá, em muốn thử một phần ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_thit_lon_a3c6f6f7",
+            "voc_hop_khau_vi_a504a1d8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Mùi vị và kết cấu: Nghe và nhận diện",
+          "learningOutcome": "Chọn món theo mô tả về độ giòn, dai và nước chan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Mùi vị và kết cấu; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Món cao lầu này có vị và kết cấu như thế nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nghe hấp dẫn quá, em muốn thử một phần ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_thit_lon_a3c6f6f7",
+            "voc_hop_khau_vi_a504a1d8",
+            "voc_tom_baee0c48"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Mùi vị và kết cấu: Phân biệt từ khóa",
+          "learningOutcome": "Chọn món theo mô tả về độ giòn, dai và nước chan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Mùi vị và kết cấu; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Món cao lầu này có vị và kết cấu như thế nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nghe hấp dẫn quá, em muốn thử một phần ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ở quán cao lầu, câu nào nhắc đúng đến “nước lèo”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cao lầu dùng nước lèo hay không ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cao lầu dùng nước lèo hay không ạ.",
+            "feedbackVi": "Câu đúng dùng “nước lèo” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_thit_lon_a3c6f6f7",
+            "voc_hop_khau_vi_a504a1d8",
+            "voc_tom_baee0c48",
+            "voc_trung_cut_f254400a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Mùi vị và kết cấu: Chọn đáp lời phù hợp",
+          "learningOutcome": "Chọn món theo mô tả về độ giòn, dai và nước chan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Mùi vị và kết cấu; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Món cao lầu này có vị và kết cấu như thế nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nghe hấp dẫn quá, em muốn thử một phần ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Câu nào cho thấy thực khách đang hỏi hoặc nói về “nước xốt”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cao lầu dùng nước xốt hay không ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cao lầu dùng nước xốt hay không ạ.",
+            "feedbackVi": "Câu đúng dùng “nước xốt” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_hop_khau_vi_a504a1d8",
+            "voc_tom_baee0c48",
+            "voc_trung_cut_f254400a",
+            "voc_nuoc_chan_cdc6d39f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mùi vị và kết cấu: Xếp ý thành câu",
+          "learningOutcome": "Chọn món theo mô tả về độ giòn, dai và nước chan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Mùi vị và kết cấu; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Món cao lầu này có vị và kết cấu như thế nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nghe hấp dẫn quá, em muốn thử một phần ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chọn câu tự nhiên để trao đổi với quán về “nước sốt”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cao lầu dùng nước sốt hay không ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cao lầu dùng nước sốt hay không ạ.",
+            "feedbackVi": "Câu đúng dùng “nước sốt” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_tom_baee0c48",
+            "voc_trung_cut_f254400a",
+            "voc_nuoc_chan_cdc6d39f",
+            "voc_nuoc_leo_c778e750"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mùi vị và kết cấu: Đổi yêu cầu theo tình huống",
+          "learningOutcome": "Chọn món theo mô tả về độ giòn, dai và nước chan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Mùi vị và kết cấu; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Món cao lầu này có vị và kết cấu như thế nào ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nghe hấp dẫn quá, em muốn thử một phần ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khi gọi món, bạn nói câu nào để diễn đạt “thịt lợn”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cao lầu có thịt lợn không ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cao lầu có thịt lợn không ạ.",
+            "feedbackVi": "Câu đúng dùng “thịt lợn” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_thit_lon_a3c6f6f7",
+            "voc_hop_khau_vi_a504a1d8",
+            "voc_tom_baee0c48",
+            "voc_trung_cut_f254400a",
+            "voc_nuoc_chan_cdc6d39f",
+            "voc_nuoc_leo_c778e750",
+            "voc_nuoc_xot_370fc43c",
+            "voc_nuoc_sot_416a6675"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_ha_l2_food_caolau/P005",
+      "theme": "Sở thích và không thích",
+      "mode": "Biến đổi",
+      "learningOutcome": "Nói món mình thích và giải thích khẩu vị.",
+      "newVocabIds": [
+        "voc_gion_a3180449",
+        "voc_bui_7cb67dc7",
+        "voc_dai_f44f3b2d",
+        "voc_san_sat_60052647",
+        "voc_mo_mang_e12d15f3",
+        "voc_thanh_mat_78ea50c0",
+        "voc_dam_da_4e1ed1e7",
+        "voc_chua_ngot_15ef29ae"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Sở thích và không thích: Gặp trong cảnh",
+          "learningOutcome": "Nói món mình thích và giải thích khẩu vị.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Sở thích và không thích; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em thích món không quá cay và có vị thanh. Quán có gợi ý nào không ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em không thích món quá mặn, nên chị giúp em nói rõ với bếp nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_gion_a3180449",
+            "voc_bui_7cb67dc7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Sở thích và không thích: Nghe và nhận diện",
+          "learningOutcome": "Nói món mình thích và giải thích khẩu vị.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Sở thích và không thích; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em thích món không quá cay và có vị thanh. Quán có gợi ý nào không ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em không thích món quá mặn, nên chị giúp em nói rõ với bếp nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_gion_a3180449",
+            "voc_bui_7cb67dc7",
+            "voc_dai_f44f3b2d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Sở thích và không thích: Phân biệt từ khóa",
+          "learningOutcome": "Nói món mình thích và giải thích khẩu vị.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Sở thích và không thích; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em thích món không quá cay và có vị thanh. Quán có gợi ý nào không ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em không thích món quá mặn, nên chị giúp em nói rõ với bếp nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ở quán cao lầu, câu nào nhắc đúng đến “đậm đà”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em thích món đậm đà ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em thích món đậm đà ạ.",
+            "feedbackVi": "Câu đúng dùng “đậm đà” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_gion_a3180449",
+            "voc_bui_7cb67dc7",
+            "voc_dai_f44f3b2d",
+            "voc_san_sat_60052647"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Sở thích và không thích: Chọn đáp lời phù hợp",
+          "learningOutcome": "Nói món mình thích và giải thích khẩu vị.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Sở thích và không thích; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em thích món không quá cay và có vị thanh. Quán có gợi ý nào không ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em không thích món quá mặn, nên chị giúp em nói rõ với bếp nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Câu nào cho thấy thực khách đang hỏi hoặc nói về “chua ngọt”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em thích món chua ngọt ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em thích món chua ngọt ạ.",
+            "feedbackVi": "Câu đúng dùng “chua ngọt” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_bui_7cb67dc7",
+            "voc_dai_f44f3b2d",
+            "voc_san_sat_60052647",
+            "voc_mo_mang_e12d15f3"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sở thích và không thích: Xếp ý thành câu",
+          "learningOutcome": "Nói món mình thích và giải thích khẩu vị.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Sở thích và không thích; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em thích món không quá cay và có vị thanh. Quán có gợi ý nào không ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em không thích món quá mặn, nên chị giúp em nói rõ với bếp nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chọn câu tự nhiên để trao đổi với quán về “giòn”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em thích món giòn ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em thích món giòn ạ.",
+            "feedbackVi": "Câu đúng dùng “giòn” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_dai_f44f3b2d",
+            "voc_san_sat_60052647",
+            "voc_mo_mang_e12d15f3",
+            "voc_thanh_mat_78ea50c0"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sở thích và không thích: Đổi yêu cầu theo tình huống",
+          "learningOutcome": "Nói món mình thích và giải thích khẩu vị.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Sở thích và không thích; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em thích món không quá cay và có vị thanh. Quán có gợi ý nào không ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em không thích món quá mặn, nên chị giúp em nói rõ với bếp nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khi gọi món, bạn nói câu nào để diễn đạt “bùi”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em thích món bùi ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em thích món bùi ạ.",
+            "feedbackVi": "Câu đúng dùng “bùi” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_gion_a3180449",
+            "voc_bui_7cb67dc7",
+            "voc_dai_f44f3b2d",
+            "voc_san_sat_60052647",
+            "voc_mo_mang_e12d15f3",
+            "voc_thanh_mat_78ea50c0",
+            "voc_dam_da_4e1ed1e7",
+            "voc_chua_ngot_15ef29ae"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_ha_l2_food_caolau/P006",
+      "theme": "Sở thích và không thích",
+      "mode": "Tái tạo",
+      "learningOutcome": "Nói món mình không thích dựa trên mùi vị.",
+      "newVocabIds": [
+        "voc_man_ma_d25c5036",
+        "voc_ngot_thanh_7f80d31a",
+        "voc_thom_ngon_085778bb",
+        "voc_huong_vi_353cc0f2",
+        "voc_mui_vi_ba56c50d",
+        "voc_mui_thom_9fe1c3e8",
+        "voc_vi_cay_27894eed",
+        "voc_vi_ngot_6abd9168"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Sở thích và không thích: Gặp trong cảnh",
+          "learningOutcome": "Nói món mình không thích dựa trên mùi vị.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Sở thích và không thích; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em thích món không quá cay và có vị thanh. Quán có gợi ý nào không ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em không thích món quá mặn, nên chị giúp em nói rõ với bếp nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_man_ma_d25c5036",
+            "voc_ngot_thanh_7f80d31a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Sở thích và không thích: Nghe và nhận diện",
+          "learningOutcome": "Nói món mình không thích dựa trên mùi vị.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Sở thích và không thích; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em thích món không quá cay và có vị thanh. Quán có gợi ý nào không ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em không thích món quá mặn, nên chị giúp em nói rõ với bếp nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_man_ma_d25c5036",
+            "voc_ngot_thanh_7f80d31a",
+            "voc_thom_ngon_085778bb"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Sở thích và không thích: Phân biệt từ khóa",
+          "learningOutcome": "Nói món mình không thích dựa trên mùi vị.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Sở thích và không thích; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em thích món không quá cay và có vị thanh. Quán có gợi ý nào không ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em không thích món quá mặn, nên chị giúp em nói rõ với bếp nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ở quán cao lầu, câu nào nhắc đúng đến “vị ngọt”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em thích món có vị ngọt vừa phải ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em thích món có vị ngọt vừa phải ạ.",
+            "feedbackVi": "Câu đúng dùng “vị ngọt” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_man_ma_d25c5036",
+            "voc_ngot_thanh_7f80d31a",
+            "voc_thom_ngon_085778bb",
+            "voc_huong_vi_353cc0f2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Sở thích và không thích: Chọn đáp lời phù hợp",
+          "learningOutcome": "Nói món mình không thích dựa trên mùi vị.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Sở thích và không thích; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em thích món không quá cay và có vị thanh. Quán có gợi ý nào không ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em không thích món quá mặn, nên chị giúp em nói rõ với bếp nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Câu nào cho thấy thực khách đang hỏi hoặc nói về “mặn mà”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em thích món đậm đà, mặn mà ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em thích món đậm đà, mặn mà ạ.",
+            "feedbackVi": "Câu đúng dùng “mặn mà” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_ngot_thanh_7f80d31a",
+            "voc_thom_ngon_085778bb",
+            "voc_huong_vi_353cc0f2",
+            "voc_mui_vi_ba56c50d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sở thích và không thích: Xếp ý thành câu",
+          "learningOutcome": "Nói món mình không thích dựa trên mùi vị.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Sở thích và không thích; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em thích món không quá cay và có vị thanh. Quán có gợi ý nào không ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em không thích món quá mặn, nên chị giúp em nói rõ với bếp nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chọn câu tự nhiên để trao đổi với quán về “ngọt thanh”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em thích món ngọt thanh ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em thích món ngọt thanh ạ.",
+            "feedbackVi": "Câu đúng dùng “ngọt thanh” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_thom_ngon_085778bb",
+            "voc_huong_vi_353cc0f2",
+            "voc_mui_vi_ba56c50d",
+            "voc_mui_thom_9fe1c3e8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sở thích và không thích: Đổi yêu cầu theo tình huống",
+          "learningOutcome": "Nói món mình không thích dựa trên mùi vị.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Sở thích và không thích; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em thích món không quá cay và có vị thanh. Quán có gợi ý nào không ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em không thích món quá mặn, nên chị giúp em nói rõ với bếp nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khi gọi món, bạn nói câu nào để diễn đạt “thơm ngon”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em thích món thơm ngon ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em thích món thơm ngon ạ.",
+            "feedbackVi": "Câu đúng dùng “thơm ngon” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_man_ma_d25c5036",
+            "voc_ngot_thanh_7f80d31a",
+            "voc_thom_ngon_085778bb",
+            "voc_huong_vi_353cc0f2",
+            "voc_mui_vi_ba56c50d",
+            "voc_mui_thom_9fe1c3e8",
+            "voc_vi_cay_27894eed",
+            "voc_vi_ngot_6abd9168"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_ha_l2_food_caolau/P007",
+      "theme": "Yêu cầu thay đổi món",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Đề nghị thay đổi món khi ăn chay, dị ứng hoặc kiêng một thành phần.",
+      "newVocabIds": [
+        "voc_vi_chua_9c475f97",
+        "voc_vi_man_4f034520",
+        "voc_an_kem_f058d7de",
+        "voc_khong_thich_0bbf4bc9",
+        "voc_an_chay_3638bdd9",
+        "voc_goi_y_mon_a21e7d1f",
+        "voc_di_ung_269e5730",
+        "voc_kieng_9f4dfa06",
+        "voc_tranh_e39dbc30"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Yêu cầu thay đổi món: Gặp trong cảnh",
+          "learningOutcome": "Đề nghị thay đổi món khi ăn chay, dị ứng hoặc kiêng một thành phần.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Yêu cầu thay đổi món; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em ăn chay và bị dị ứng đậu phộng. Quán có thể đổi thành phần này không ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Được, chị sẽ báo bếp bỏ đậu phộng và tư vấn món ăn kèm phù hợp."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cảm ơn chị, em muốn xác nhận lại món trước khi gọi ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_vi_chua_9c475f97",
+            "voc_vi_man_4f034520"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Yêu cầu thay đổi món: Nghe và nhận diện",
+          "learningOutcome": "Đề nghị thay đổi món khi ăn chay, dị ứng hoặc kiêng một thành phần.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Yêu cầu thay đổi món; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em ăn chay và bị dị ứng đậu phộng. Quán có thể đổi thành phần này không ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Được, chị sẽ báo bếp bỏ đậu phộng và tư vấn món ăn kèm phù hợp."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cảm ơn chị, em muốn xác nhận lại món trước khi gọi ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_vi_chua_9c475f97",
+            "voc_vi_man_4f034520",
+            "voc_an_kem_f058d7de"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Yêu cầu thay đổi món: Phân biệt từ khóa",
+          "learningOutcome": "Đề nghị thay đổi món khi ăn chay, dị ứng hoặc kiêng một thành phần.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Yêu cầu thay đổi món; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em ăn chay và bị dị ứng đậu phộng. Quán có thể đổi thành phần này không ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Được, chị sẽ báo bếp bỏ đậu phộng và tư vấn món ăn kèm phù hợp."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cảm ơn chị, em muốn xác nhận lại món trước khi gọi ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ở quán cao lầu, câu nào nhắc đúng đến “tránh”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em muốn tránh đậu phộng vì bị dị ứng ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em muốn tránh đậu phộng vì bị dị ứng ạ.",
+            "feedbackVi": "Câu đúng dùng “tránh” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_vi_chua_9c475f97",
+            "voc_vi_man_4f034520",
+            "voc_an_kem_f058d7de",
+            "voc_khong_thich_0bbf4bc9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Yêu cầu thay đổi món: Chọn đáp lời phù hợp",
+          "learningOutcome": "Đề nghị thay đổi món khi ăn chay, dị ứng hoặc kiêng một thành phần.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Yêu cầu thay đổi món; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em ăn chay và bị dị ứng đậu phộng. Quán có thể đổi thành phần này không ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Được, chị sẽ báo bếp bỏ đậu phộng và tư vấn món ăn kèm phù hợp."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cảm ơn chị, em muốn xác nhận lại món trước khi gọi ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Câu nào cho thấy thực khách đang hỏi hoặc nói về “vị chua”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em muốn món không có vị chua ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em muốn món không có vị chua ạ.",
+            "feedbackVi": "Câu đúng dùng “vị chua” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_vi_man_4f034520",
+            "voc_an_kem_f058d7de",
+            "voc_khong_thich_0bbf4bc9",
+            "voc_an_chay_3638bdd9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Yêu cầu thay đổi món: Xếp ý thành câu",
+          "learningOutcome": "Đề nghị thay đổi món khi ăn chay, dị ứng hoặc kiêng một thành phần.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Yêu cầu thay đổi món; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em ăn chay và bị dị ứng đậu phộng. Quán có thể đổi thành phần này không ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Được, chị sẽ báo bếp bỏ đậu phộng và tư vấn món ăn kèm phù hợp."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cảm ơn chị, em muốn xác nhận lại món trước khi gọi ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chọn câu tự nhiên để trao đổi với quán về “vị mặn”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em muốn món không có vị mặn ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn hỏi giá món này ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một ly nước lọc trước nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em muốn món không có vị mặn ạ.",
+            "feedbackVi": "Câu đúng dùng “vị mặn” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+          },
+          "vocabRefs": [
+            "voc_an_kem_f058d7de",
+            "voc_khong_thich_0bbf4bc9",
+            "voc_an_chay_3638bdd9",
+            "voc_goi_y_mon_a21e7d1f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Yêu cầu thay đổi món: Tổng kết",
+          "learningOutcome": "Đề nghị thay đổi món khi ăn chay, dị ứng hoặc kiêng một thành phần.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_eatery",
+            "description": "Bản nháp minh họa cho Yêu cầu thay đổi món; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caolau_bowl",
+              "prop_rice_cracker"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em đã luyện yêu cầu thay đổi món qua nhiều tình huống."
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Hãy tự nói lại yêu cầu của em; màn hình này chỉ ghi nhận tổng kết, không chấm điểm."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_vi_chua_9c475f97",
+            "voc_vi_man_4f034520",
+            "voc_an_kem_f058d7de",
+            "voc_khong_thich_0bbf4bc9",
+            "voc_an_chay_3638bdd9",
+            "voc_goi_y_mon_a21e7d1f",
+            "voc_di_ung_269e5730",
+            "voc_kieng_9f4dfa06",
+            "voc_tranh_e39dbc30"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5136 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_mt_l4_flood_season",
+    "arcId": "arc_mekong_delta",
+    "parentId": "node_mt_l3_coconut_candy",
+    "layer": 4,
+    "cefrLevel": "B2",
+    "accessTier": "PRO",
+    "passThresholdPct": 80,
+    "titleVi": "Mùa nước nổi & Đời sống sông nước",
+    "plannedSessions": 16,
+    "plannedSlides": 96,
+    "plannedNewVocabulary": 125,
+    "sceneAssetId": null,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Chưa có bản thu. Các lời kể minh họa dùng để chuẩn bị nghe giọng Nam Bộ khi có bản thu đã xác minh. Số liệu và địa điểm nhỏ trong phiếu là tình huống học tập.",
+    "visuals": "Mô tả minh họa và vai trong cảnh dùng cho bản thảo; chưa gắn asset.",
+    "vocabulary": "Giữ mã và phiên giới thiệu theo catalog 27.",
+    "assessment": "Hoạt động làm quen, câu chọn có phản hồi và tự luyện cuối bài; chưa ghi điểm. Chỉ chấm nói hoặc viết tự do khi có minh chứng phù hợp.",
+    "runtimeAlignment": "Đã rà soát bản đọc và bài tập tiếng Việt. Chưa kiểm định tích hợp runtime, hình ảnh, âm thanh hay bản dịch."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_mt_l4_flood_season/P001",
+      "theme": "Cảnh quan mùa nước",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Tách bối cảnh mùa nước nổi khỏi tình trạng ngập được từng người quan sát.",
+      "newVocabIds": [
+        "voc_mua_nuoc_noi_5ce8b2ea",
+        "voc_dong_bang_song_cuu_long_951e165f",
+        "voc_lu_40302a46",
+        "voc_lut_4cb3667a",
+        "voc_ngap_7debf457",
+        "voc_ngap_nuoc_f7bd88f1",
+        "voc_ngap_lut_8b1a988a"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai lời kể cùng một buổi sáng",
+          "learningOutcome": "Tách bối cảnh mùa nước nổi khỏi tình trạng ngập được từng người quan sát.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ xóm minh họa ở đồng bằng sông Cửu Long, ảnh sân nước phủ và một đoạn đường còn khô.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_nam",
+              "textVi": "Ở xóm cô, cứ vào mùa nước nổi là bà con để ý bờ sông. Sáng nay sân nhà cô ngập, nhưng đoạn trước nhà dì Út vẫn khô."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu ghi hai chỗ đó riêng, để người đọc khỏi nghĩ cả xóm bị ngập như nhau."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_mua_nuoc_noi_5ce8b2ea",
+            "voc_ngap_7debf457"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tên mùa hay tình trạng tại chỗ?",
+          "learningOutcome": "Tách bối cảnh mùa nước nổi khỏi tình trạng ngập được từng người quan sát.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ xóm minh họa ở đồng bằng sông Cửu Long, ảnh sân nước phủ và một đoạn đường còn khô. Thẻ đọc: tên mùa hay tình trạng tại chỗ?.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản ghi về một xóm ở đồng bằng sông Cửu Long có hai lời: “Đang vào mùa nước nổi” và “Sân nhà cô ngập”. Chọn bản biên tập giữ đúng phạm vi của hai lời.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cả hai lời đều xác nhận toàn bộ xóm bị lụt."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đoạn sân ngập đủ để xác định ngày bắt đầu mùa nước nổi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mùa nước nổi là bối cảnh. Sân nhà cô ngập là quan sát tại một chỗ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mùa nước nổi là bối cảnh. Sân nhà cô ngập là quan sát tại một chỗ.",
+            "feedbackVi": "Tên mùa không tự cho biết từng nhà ngập hay khô."
+          },
+          "vocabRefs": [
+            "voc_mua_nuoc_noi_5ce8b2ea",
+            "voc_dong_bang_song_cuu_long_951e165f",
+            "voc_ngap_7debf457"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ phạm vi của câu",
+          "learningOutcome": "Tách bối cảnh mùa nước nổi khỏi tình trạng ngập được từng người quan sát.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ xóm minh họa ở đồng bằng sông Cửu Long, ảnh sân nước phủ và một đoạn đường còn khô. Thẻ đọc: giữ phạm vi của câu.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cô Năm nói: “Sân nhà cô ngập nước sáng nay, còn đoạn trước nhà dì Út vẫn khô.” Cụm nào trong lời cô tả tình trạng sân, để biên tập viên khỏi ghi thành tình trạng cả xóm?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "ngập lụt"
+              },
+              {
+                "id": "o2",
+                "textVi": "ngập nước"
+              },
+              {
+                "id": "o3",
+                "textVi": "mùa nước nổi"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "ngập nước",
+            "feedbackVi": "“Ngập nước” tả sân nhà cô. Mốc và địa điểm tiếp theo cho biết không thể mở rộng nhận xét ra cả xóm."
+          },
+          "vocabRefs": [
+            "voc_ngap_7debf457",
+            "voc_ngap_nuoc_f7bd88f1"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hai cụm gần nhau",
+          "learningOutcome": "Tách bối cảnh mùa nước nổi khỏi tình trạng ngập được từng người quan sát.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ xóm minh họa ở đồng bằng sông Cửu Long, ảnh sân nước phủ và một đoạn đường còn khô. Thẻ đọc: hai cụm gần nhau.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sổ bài tập phân mục “dòng nước lũ đi qua” và “khu dân cư bị ngập lụt”. Đâu là cụm mô tả tình trạng khu dân cư?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khu dân cư bị ngập lụt."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dòng nước lũ đi qua."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đã vào mùa nước nổi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Khu dân cư bị ngập lụt.",
+            "feedbackVi": "Cụm “bị ngập lụt” tập trung vào tình trạng khu dân cư, còn “dòng nước lũ” gọi dòng nước."
+          },
+          "vocabRefs": [
+            "voc_lu_40302a46",
+            "voc_lut_4cb3667a",
+            "voc_ngap_7debf457",
+            "voc_ngap_lut_8b1a988a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đánh dấu trên sơ đồ",
+          "learningOutcome": "Tách bối cảnh mùa nước nổi khỏi tình trạng ngập được từng người quan sát.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ xóm minh họa ở đồng bằng sông Cửu Long, ảnh sân nước phủ và một đoạn đường còn khô. Thẻ đọc: đánh dấu trên sơ đồ.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hai chấm trên bản đồ nhỏ chỉ sân cô Năm và đường trước nhà dì Út. Chú giải ghi “tô màu nơi bị ngập”. Cần tô chỗ nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chỉ đoạn đường trước nhà dì Út."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả hai vị trí."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chỉ sân nhà cô Năm."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chỉ sân nhà cô Năm.",
+            "feedbackVi": "Lời kể chỉ xác nhận sân nhà cô Năm ngập."
+          },
+          "vocabRefs": [
+            "voc_ngap_7debf457"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thêm lời chứng mới",
+          "learningOutcome": "Tách bối cảnh mùa nước nổi khỏi tình trạng ngập được từng người quan sát.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ xóm minh họa ở đồng bằng sông Cửu Long, ảnh sân nước phủ và một đoạn đường còn khô. Thẻ đọc: thêm lời chứng mới.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cuối ngày dì Út gọi báo nước vừa phủ một đoạn đường trước nhà, chưa ngập sân. Câu cập nhật nào giữ đúng cả địa điểm và mốc thời gian?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Sân nhà dì Út ngập từ sáng đến chiều."
+              },
+              {
+                "id": "o2",
+                "textVi": "Sáng đường trước nhà dì Út còn khô, chiều một đoạn đường đã ngập."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả đoạn đường trước nhà dì Út đã ngập từ đầu ngày."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Sáng đường trước nhà dì Út còn khô, chiều một đoạn đường đã ngập.",
+            "feedbackVi": "So sánh đúng cùng tuyến đường ở hai thời điểm và giữ phạm vi “một đoạn”."
+          },
+          "vocabRefs": [
+            "voc_ngap_7debf457"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_mt_l4_flood_season/P002",
+      "theme": "Cảnh quan mùa nước",
+      "mode": "Tái tạo",
+      "learningOutcome": "Khôi phục các mốc nước và chủ thể quan sát trong nhật ký.",
+      "newVocabIds": [
+        "voc_nuoc_dang_dbe4f9f2",
+        "voc_muc_nuoc_cc7fe2ec",
+        "voc_muc_nuoc_song_93587460",
+        "voc_nuoc_tran_d8aca1f3",
+        "voc_nuoc_rut_fbb3248d",
+        "voc_dong_lu_d55962d7",
+        "voc_luu_vuc_9fc90082",
+        "voc_vung_trung_5af788f5"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Mũi tên lên xuống trên sổ",
+          "learningOutcome": "Khôi phục các mốc nước và chủ thể quan sát trong nhật ký.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản chép ba mốc đo ở bến và một sơ đồ lưu vực có đánh dấu vùng trũng.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_nam",
+              "textVi": "Sáng cô thấy mực nước sông cao hơn hôm qua. Trưa nước tràn qua lối thấp, tới tối chỗ đó mới bắt đầu khô lại."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu sẽ kể từ sáng tới tối rồi phân biệt mốc đo ngoài sông với chuyện trong xóm."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_muc_nuoc_cc7fe2ec",
+            "voc_muc_nuoc_song_93587460",
+            "voc_nuoc_tran_d8aca1f3"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Một ngày theo ba mốc",
+          "learningOutcome": "Khôi phục các mốc nước và chủ thể quan sát trong nhật ký.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản chép ba mốc đo ở bến và một sơ đồ lưu vực có đánh dấu vùng trũng. Thẻ đọc: một ngày theo ba mốc.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghi chú sáng “nước dâng”, trưa “nước tràn”, tối “nước rút”. Hãy chọn dòng tường thuật giữ thứ tự.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Sáng nước rút rồi tối mới dâng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Sáng nước dâng, trưa nước tràn vào lối thấp, tối nước mới rút."
+              },
+              {
+                "id": "o3",
+                "textVi": "Sáng nước tràn, trưa nước rút, tối nước dâng."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Sáng nước dâng, trưa nước tràn vào lối thấp, tối nước mới rút.",
+            "feedbackVi": "Các trạng thái đổi theo đúng ba mốc trên phiếu."
+          },
+          "vocabRefs": [
+            "voc_nuoc_dang_dbe4f9f2",
+            "voc_nuoc_tran_d8aca1f3",
+            "voc_nuoc_rut_fbb3248d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn điểm cho số đo",
+          "learningOutcome": "Khôi phục các mốc nước và chủ thể quan sát trong nhật ký.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản chép ba mốc đo ở bến và một sơ đồ lưu vực có đánh dấu vùng trũng. Thẻ đọc: chọn điểm cho số đo.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cháu chép “mực nước sông” vào ô “sân”. Ô nào phù hợp với tên chỉ số này ở bản đồ bài học?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Điểm đo tại bến sông."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vùng trũng ở sân sau."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lối đất cạnh nhà."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Điểm đo tại bến sông.",
+            "feedbackVi": "“Mực nước sông” gọi số đo ngoài sông, nên gắn với điểm đo ở bến."
+          },
+          "vocabRefs": [
+            "voc_muc_nuoc_cc7fe2ec",
+            "voc_muc_nuoc_song_93587460"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phần và toàn thể",
+          "learningOutcome": "Khôi phục các mốc nước và chủ thể quan sát trong nhật ký.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản chép ba mốc đo ở bến và một sơ đồ lưu vực có đánh dấu vùng trũng. Thẻ đọc: phần và toàn thể.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sơ đồ bài tập đánh dấu vùng trũng A nằm trong đường viền lưu vực. Nhắc lại quan hệ thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Toàn bộ lưu vực chỉ gồm chỗ trũng A."
+              },
+              {
+                "id": "o2",
+                "textVi": "A nằm ngoài lưu vực vì thấp hơn bờ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vùng trũng A là một phần nằm trong lưu vực trên sơ đồ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Vùng trũng A là một phần nằm trong lưu vực trên sơ đồ.",
+            "feedbackVi": "Sơ đồ đặt A bên trong đường viền lưu vực."
+          },
+          "vocabRefs": [
+            "voc_luu_vuc_9fc90082",
+            "voc_vung_trung_5af788f5"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục chỗ thiếu động từ",
+          "learningOutcome": "Khôi phục các mốc nước và chủ thể quan sát trong nhật ký.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản chép ba mốc đo ở bến và một sơ đồ lưu vực có đánh dấu vùng trũng. Thẻ đọc: khôi phục chỗ thiếu động từ.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu ghi “Nước … qua mép lối thấp rồi đọng lại”. Chọn động từ khớp với việc nước vượt qua mép.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "rút"
+              },
+              {
+                "id": "o2",
+                "textVi": "tràn"
+              },
+              {
+                "id": "o3",
+                "textVi": "cạn"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "tràn",
+            "feedbackVi": "“Nước tràn” mô tả nước vượt qua mép lối."
+          },
+          "vocabRefs": [
+            "voc_nuoc_tran_d8aca1f3"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Không nhầm dòng và độ cao",
+          "learningOutcome": "Khôi phục các mốc nước và chủ thể quan sát trong nhật ký.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản chép ba mốc đo ở bến và một sơ đồ lưu vực có đánh dấu vùng trũng. Thẻ đọc: không nhầm dòng và độ cao.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sổ có người tả dòng lũ chảy qua bến và người khác đọc mực nước tại cọc. Dòng nào chép lại đúng hai kiểu thông tin?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một người tả dòng lũ, người kia đọc mực nước."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả hai người đều đọc cùng một con số."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả hai người đều chỉ nói về hướng dòng chảy."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Một người tả dòng lũ, người kia đọc mực nước.",
+            "feedbackVi": "Lời thứ nhất mô tả dòng nước, lời thứ hai ghi mức cao ở điểm đo."
+          },
+          "vocabRefs": [
+            "voc_lu_40302a46",
+            "voc_muc_nuoc_cc7fe2ec",
+            "voc_dong_lu_d55962d7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_mt_l4_flood_season/P003",
+      "theme": "Cảnh quan mùa nước",
+      "mode": "Biến đổi",
+      "learningOutcome": "Cập nhật tên công trình và giữ riêng chức năng ghi trên sơ đồ minh họa.",
+      "newVocabIds": [
+        "voc_de_e320ba62",
+        "voc_de_bao_f8bcf628",
+        "voc_bo_bao_a4c0cf16",
+        "voc_ke_bf3c2b26",
+        "voc_ke_chan_48dc08bc",
+        "voc_bo_ke_241509b3",
+        "voc_cong_19e021d6",
+        "voc_cua_cong_8b199d7b"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi nơi trong bản tin xóm",
+          "learningOutcome": "Cập nhật tên công trình và giữ riêng chức năng ghi trên sơ đồ minh họa.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai sơ đồ công trình trước và sau khi đổi điểm quan sát, cạnh bản ghi của cô Năm.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_nam",
+              "textVi": "Hôm qua chú ghi hình ở bờ kè, hôm nay lại đứng cạnh cửa cống. Cháu xem tên nào cần đổi trên bản tin nghen."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, trên sơ đồ đê bao và bờ bao cũng có nhãn riêng để khỏi chép nhầm."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_de_e320ba62",
+            "voc_de_bao_f8bcf628",
+            "voc_bo_bao_a4c0cf16",
+            "voc_ke_bf3c2b26",
+            "voc_bo_ke_241509b3",
+            "voc_cong_19e021d6",
+            "voc_cua_cong_8b199d7b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Bản tin ghi sai vị trí",
+          "learningOutcome": "Cập nhật tên công trình và giữ riêng chức năng ghi trên sơ đồ minh họa.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai sơ đồ công trình trước và sau khi đổi điểm quan sát, cạnh bản ghi của cô Năm. Thẻ đọc: bản tin ghi sai vị trí.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Kịch bản cũ viết “đứng cạnh bờ kè”. Điểm ghi hình mới nằm ngay phía trước cửa cống. Chọn câu mở đầu đã sửa.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hôm nay người ghi hình đứng trước cửa cống."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hôm nay người ghi hình đứng cạnh bờ kè."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hôm nay người ghi hình đứng trên đê bao."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Hôm nay người ghi hình đứng trước cửa cống.",
+            "feedbackVi": "Lời mới cần nêu đúng điểm đứng mới."
+          },
+          "vocabRefs": [
+            "voc_ke_bf3c2b26",
+            "voc_bo_ke_241509b3",
+            "voc_cong_19e021d6",
+            "voc_cua_cong_8b199d7b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Một bộ phận của công trình",
+          "learningOutcome": "Cập nhật tên công trình và giữ riêng chức năng ghi trên sơ đồ minh họa.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai sơ đồ công trình trước và sau khi đổi điểm quan sát, cạnh bản ghi của cô Năm. Thẻ đọc: một bộ phận của công trình.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhãn cả công trình ghi “cống”, mũi tên chỉ riêng bộ phận mở đóng ghi “cửa cống”. Biên tập viên đang diễn tả bộ phận có mũi tên. Dùng từ nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cả hệ thống cống"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bờ bao"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cửa cống"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cửa cống",
+            "feedbackVi": "“Cửa cống” gọi riêng phần được chỉ, thay vì toàn bộ công trình."
+          },
+          "vocabRefs": [
+            "voc_cong_19e021d6",
+            "voc_cua_cong_8b199d7b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chép theo chú giải",
+          "learningOutcome": "Cập nhật tên công trình và giữ riêng chức năng ghi trên sơ đồ minh họa.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai sơ đồ công trình trước và sau khi đổi điểm quan sát, cạnh bản ghi của cô Năm. Thẻ đọc: chép theo chú giải.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản A ghi “kè chắn” bên đoạn mái gia cố. Bản B di chuyển nhãn sang đoạn khác, vẫn dùng đúng cụm đó. Điều gì đã đổi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tên từ “kè” sang “đê”."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đoạn được gắn nhãn kè chắn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chữ trên chú giải từ “kè chắn” sang “bờ bao”."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Đoạn được gắn nhãn kè chắn.",
+            "feedbackVi": "Đổi vị trí gắn nhãn không đồng nghĩa đổi tên."
+          },
+          "vocabRefs": [
+            "voc_ke_bf3c2b26",
+            "voc_ke_chan_48dc08bc"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi góc nhìn",
+          "learningOutcome": "Cập nhật tên công trình và giữ riêng chức năng ghi trên sơ đồ minh họa.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai sơ đồ công trình trước và sau khi đổi điểm quan sát, cạnh bản ghi của cô Năm. Thẻ đọc: đổi góc nhìn.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một ảnh chụp dọc theo bờ bao nhỏ sát ruộng, ảnh khác nhìn lên tuyến đê có mốc giao thông trong bài. Cô chuyển lời dẫn từ ảnh đầu sang ảnh sau. Câu nào hợp với ảnh sau?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ảnh này nhìn lên tuyến đê cạnh mốc giao thông."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ảnh này vẫn chụp bờ bao sát ruộng như ảnh trước."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ảnh này chỉ quay cửa cống."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ảnh này nhìn lên tuyến đê cạnh mốc giao thông.",
+            "feedbackVi": "Câu đúng cập nhật cả loại công trình lẫn vật làm mốc."
+          },
+          "vocabRefs": [
+            "voc_de_e320ba62",
+            "voc_bo_bao_a4c0cf16"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra một lời chép quá tay",
+          "learningOutcome": "Cập nhật tên công trình và giữ riêng chức năng ghi trên sơ đồ minh họa.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai sơ đồ công trình trước và sau khi đổi điểm quan sát, cạnh bản ghi của cô Năm. Thẻ đọc: kiểm tra một lời chép quá tay.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản chú giải gọi công trình X là “đê bao”. Bản tin mới chỉ biết tuyến X nằm cạnh kè, chưa ghi chức năng cụ thể. Nên sửa câu “Kè là đê bao” thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Kè và đê bao chắc chắn có cấu tạo như nhau."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả hai tên đều chỉ cửa cống X."
+              },
+              {
+                "id": "o3",
+                "textVi": "Kè nằm cạnh tuyến đê bao X trên sơ đồ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Kè nằm cạnh tuyến đê bao X trên sơ đồ.",
+            "feedbackVi": "Quan hệ nằm cạnh nhau là dữ kiện có trong bản mới, còn đồng nhất hai công trình thì không."
+          },
+          "vocabRefs": [
+            "voc_de_e320ba62",
+            "voc_de_bao_f8bcf628",
+            "voc_ke_bf3c2b26"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_mt_l4_flood_season/P004",
+      "theme": "Cảnh quan mùa nước",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Chuyển kỹ năng đọc chú giải sang sơ đồ thoát nước mới và nuôi dưỡng lập luận hai mặt.",
+      "newVocabIds": [
+        "voc_cong_thoat_nuoc_517b7ad2",
+        "voc_thoat_nuoc_71161719",
+        "voc_mat_tich_cuc_bae60874",
+        "voc_kenh_dao_abaa917c",
+        "voc_rach_nuoc_858d1389",
+        "voc_ao_4224f479",
+        "voc_ao_ho_2f88a02e",
+        "voc_dam_e14c2884"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc ký hiệu ở một xã khác",
+          "learningOutcome": "Chuyển kỹ năng đọc chú giải sang sơ đồ thoát nước mới và nuôi dưỡng lập luận hai mặt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ giả định có kênh đào, rạch nước, cống thoát nước và ba mảng nước được đặt tên.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_nam",
+              "textVi": "Qua xã bên, cô thấy họ dùng ký hiệu khác cho cống thoát nước. Cháu đọc chú giải rồi hẵng nói nước chảy theo hướng nào nghen."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu sẽ dùng chữ trên bản đồ, rồi hỏi dân ở đó về mặt tích cực và điều còn vướng."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cong_19e021d6",
+            "voc_cong_thoat_nuoc_517b7ad2",
+            "voc_thoat_nuoc_71161719",
+            "voc_mat_tich_cuc_bae60874"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tìm công trình theo chức năng đã ghi",
+          "learningOutcome": "Chuyển kỹ năng đọc chú giải sang sơ đồ thoát nước mới và nuôi dưỡng lập luận hai mặt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ giả định có kênh đào, rạch nước, cống thoát nước và ba mảng nước được đặt tên. Thẻ đọc: tìm công trình theo chức năng đã ghi.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chú giải mới đánh dấu X là “cống thoát nước”, Y là “ao”. Chọn câu hướng dẫn người đọc tìm X mà không thêm thông tin.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "X là hồ chứa nước của cả xã."
+              },
+              {
+                "id": "o2",
+                "textVi": "X là nơi chắc chắn không bao giờ bị ngập."
+              },
+              {
+                "id": "o3",
+                "textVi": "X là vị trí cống thoát nước trên sơ đồ này."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "X là vị trí cống thoát nước trên sơ đồ này.",
+            "feedbackVi": "Chú giải xác nhận loại công trình, không cho thêm thông số về hiệu quả."
+          },
+          "vocabRefs": [
+            "voc_cong_19e021d6",
+            "voc_cong_thoat_nuoc_517b7ad2",
+            "voc_thoat_nuoc_71161719",
+            "voc_ao_4224f479"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nghe tên riêng để khỏi đoán",
+          "learningOutcome": "Chuyển kỹ năng đọc chú giải sang sơ đồ thoát nước mới và nuôi dưỡng lập luận hai mặt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ giả định có kênh đào, rạch nước, cống thoát nước và ba mảng nước được đặt tên. Thẻ đọc: nghe tên riêng để khỏi đoán.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trên bản đồ mới, nét thẳng được ghi “kênh đào” và nét uốn ghi “rạch nước”. Lời dẫn bằng chữ ghi “gặp nhau ở chỗ có nét uốn”. Ghi điểm hẹn ở đâu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cạnh kênh đào."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cạnh rạch nước."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cạnh ký hiệu cống thoát nước."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cạnh rạch nước.",
+            "feedbackVi": "Đối chiếu đặc điểm nét uốn với tên rạch nước trong bảng chú giải."
+          },
+          "vocabRefs": [
+            "voc_kenh_dao_abaa917c",
+            "voc_rach_nuoc_858d1389"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đường nước trên hình",
+          "learningOutcome": "Chuyển kỹ năng đọc chú giải sang sơ đồ thoát nước mới và nuôi dưỡng lập luận hai mặt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ giả định có kênh đào, rạch nước, cống thoát nước và ba mảng nước được đặt tên. Thẻ đọc: đường nước trên hình.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mũi tên đi từ lối thấp qua cống rồi ra kênh. Chọn lời diễn giải đúng hướng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Theo hình, nước thoát qua cống rồi ra kênh."
+              },
+              {
+                "id": "o2",
+                "textVi": "Theo hình, nước đổ từ kênh ngược qua cống vào lối thấp."
+              },
+              {
+                "id": "o3",
+                "textVi": "Theo hình, nước không đi qua cống."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Theo hình, nước thoát qua cống rồi ra kênh.",
+            "feedbackVi": "“Qua cống rồi ra kênh” giữ đúng hướng mũi tên."
+          },
+          "vocabRefs": [
+            "voc_cong_19e021d6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách tên chung và nhãn riêng",
+          "learningOutcome": "Chuyển kỹ năng đọc chú giải sang sơ đồ thoát nước mới và nuôi dưỡng lập luận hai mặt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ giả định có kênh đào, rạch nước, cống thoát nước và ba mảng nước được đặt tên. Thẻ đọc: tách tên chung và nhãn riêng.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tiêu đề bản phụ là “Ao hồ trong khu vực”, dưới đó một ô ghi “ao A”, ô kia “đầm B”. Nếu trích riêng ô B, viết gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ao A trong bản phụ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Toàn bộ ao hồ trong khu vực."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đầm B trong bản phụ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Đầm B trong bản phụ.",
+            "feedbackVi": "“Ao hồ” là tiêu đề nhóm, còn ô B có nhãn riêng."
+          },
+          "vocabRefs": [
+            "voc_ao_4224f479",
+            "voc_ao_ho_2f88a02e",
+            "voc_dam_e14c2884"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cân bằng khi đổi địa bàn",
+          "learningOutcome": "Chuyển kỹ năng đọc chú giải sang sơ đồ thoát nước mới và nuôi dưỡng lập luận hai mặt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ giả định có kênh đào, rạch nước, cống thoát nước và ba mảng nước được đặt tên. Thẻ đọc: cân bằng khi đổi địa bàn.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Lời kể mới nói sau khi nước thoát, người dân đi lại dễ hơn, nhưng lối sát đầm vẫn trơn. Chọn câu tóm tắt đủ hai ý.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nước thoát nên mọi lối đều đi lại dễ dàng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nước thoát giúp người dân đi lại dễ hơn, nhưng lối sát đầm vẫn trơn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lối sát đầm trơn chứng tỏ việc thoát nước không giúp gì."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nước thoát giúp người dân đi lại dễ hơn, nhưng lối sát đầm vẫn trơn.",
+            "feedbackVi": "Câu đúng giữ lợi ích được nêu và giới hạn còn lại ở một lối."
+          },
+          "vocabRefs": [
+            "voc_dam_e14c2884"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_mt_l4_flood_season/P005",
+      "theme": "Sinh hoạt và sinh kế",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện từ chỉ cảnh quan canh tác và tin trực tiếp trong lời người dân.",
+      "newVocabIds": [
+        "voc_dam_lay_cb8a62d4",
+        "voc_ruong_c93d8038",
+        "voc_dong_ruong_57788d45",
+        "voc_canh_dong_f11726ba",
+        "voc_ruong_lua_09eee739",
+        "voc_ruong_ngap_6a796ea2",
+        "voc_lua_nuoc_79b43982",
+        "voc_phu_sa_87b0b6b4"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Quan sát ở ruộng và mé đầm",
+          "learningOutcome": "Nhận diện từ chỉ cảnh quan canh tác và tin trực tiếp trong lời người dân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ảnh cánh đồng có ruộng lúa, vệt bùn mịn và đầm lầy tách riêng.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_nam",
+              "textVi": "Cánh đồng trong hình nằm gần một đầm lầy. Trên ruộng lúa của cô, sau khi nước rút có một lớp đất mịn mà cô gọi là phù sa."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu sẽ phân biệt điều cô thấy trên ruộng với điều chưa đo được ở cả vùng."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nuoc_rut_fbb3248d",
+            "voc_dam_e14c2884",
+            "voc_dam_lay_cb8a62d4",
+            "voc_ruong_c93d8038",
+            "voc_canh_dong_f11726ba",
+            "voc_ruong_lua_09eee739",
+            "voc_phu_sa_87b0b6b4"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Lời tả của ai?",
+          "learningOutcome": "Nhận diện từ chỉ cảnh quan canh tác và tin trực tiếp trong lời người dân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ảnh cánh đồng có ruộng lúa, vệt bùn mịn và đầm lầy tách riêng. Thẻ đọc: lời tả của ai?.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cô kể ruộng nhà có lớp đất mịn sau khi nước rút. Dòng nào chuyển lời có ghi rõ nguồn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Các nhà trong xóm đều xác nhận ruộng có lớp phù sa giống nhau."
+              },
+              {
+                "id": "o2",
+                "textVi": "Theo cô Năm, ruộng nhà cô có lớp đất mịn sau khi nước rút."
+              },
+              {
+                "id": "o3",
+                "textVi": "Kết quả xét nghiệm cho thấy đất ở mọi ruộng tốt hơn."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Theo cô Năm, ruộng nhà cô có lớp đất mịn sau khi nước rút.",
+            "feedbackVi": "“Theo cô Năm” đặt thông tin về đúng người kể và đúng thửa ruộng."
+          },
+          "vocabRefs": [
+            "voc_nuoc_rut_fbb3248d",
+            "voc_ruong_c93d8038"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn nhãn rộng hơn",
+          "learningOutcome": "Nhận diện từ chỉ cảnh quan canh tác và tin trực tiếp trong lời người dân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ảnh cánh đồng có ruộng lúa, vệt bùn mịn và đầm lầy tách riêng. Thẻ đọc: chọn nhãn rộng hơn.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Có ba ruộng nhỏ liền nhau. Người viết muốn gọi toàn bộ khoảng đồng ruộng trong ảnh. Chọn nhãn thích hợp hơn “thửa ruộng số 2”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cánh đồng"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ruộng lúa số 2"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đầm lầy ở mé ngoài"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cánh đồng",
+            "feedbackVi": "“Cánh đồng” phù hợp với khoảng đất rộng gồm nhiều thửa."
+          },
+          "vocabRefs": [
+            "voc_ruong_c93d8038",
+            "voc_dong_ruong_57788d45",
+            "voc_canh_dong_f11726ba"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đối chiếu từ trên bản ảnh",
+          "learningOutcome": "Nhận diện từ chỉ cảnh quan canh tác và tin trực tiếp trong lời người dân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ảnh cánh đồng có ruộng lúa, vệt bùn mịn và đầm lầy tách riêng. Thẻ đọc: đối chiếu từ trên bản ảnh.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một ảnh có ô ghi “ruộng ngập”, ô kế bên “ruộng lúa có bờ còn lộ”. Bạn cần trình bày riêng ô nơi nước che mặt ruộng. Dùng nhãn nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ruộng lúa có bờ còn lộ"
+              },
+              {
+                "id": "o2",
+                "textVi": "Đầm lầy"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ruộng ngập"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ruộng ngập",
+            "feedbackVi": "Dòng “ruộng ngập” gọi đúng chi tiết của ô được hỏi."
+          },
+          "vocabRefs": [
+            "voc_ngap_7debf457",
+            "voc_ruong_c93d8038",
+            "voc_ruong_lua_09eee739",
+            "voc_ruong_ngap_6a796ea2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt cây và nơi",
+          "learningOutcome": "Nhận diện từ chỉ cảnh quan canh tác và tin trực tiếp trong lời người dân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ảnh cánh đồng có ruộng lúa, vệt bùn mịn và đầm lầy tách riêng. Thẻ đọc: phân biệt cây và nơi.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cô nói “Nhà cô trồng lúa nước ở ruộng này”. Đâu là tên loại cây được trồng trong câu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ruộng"
+              },
+              {
+                "id": "o2",
+                "textVi": "Lúa nước"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đồng ruộng"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Lúa nước",
+            "feedbackVi": "Cụm theo sau “trồng” gọi cây, còn “ở ruộng này” chỉ nơi trồng."
+          },
+          "vocabRefs": [
+            "voc_ruong_c93d8038",
+            "voc_lua_nuoc_79b43982"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối nhận xét giới hạn",
+          "learningOutcome": "Nhận diện từ chỉ cảnh quan canh tác và tin trực tiếp trong lời người dân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ảnh cánh đồng có ruộng lúa, vệt bùn mịn và đầm lầy tách riêng. Thẻ đọc: nối nhận xét giới hạn.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cô Năm thấy lớp đất mịn trên ruộng sau khi nước rút, nhưng chưa biết ruộng kế bên có lớp đất ấy không. Câu nào dùng nhượng bộ mà vẫn giữ giới hạn của lời kể?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mặc dù cô Năm chỉ xem một ruộng, cả vùng chắc chắn đều được bồi phù sa."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô Năm nói ruộng nào cũng có đất mịn, nhưng nhà cô thì không."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mặc dù ruộng nhà cô Năm có lớp đất mịn sau khi nước rút, mình vẫn chưa biết ruộng bên cạnh có hiện tượng ấy không."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mặc dù ruộng nhà cô Năm có lớp đất mịn sau khi nước rút, mình vẫn chưa biết ruộng bên cạnh có hiện tượng ấy không.",
+            "feedbackVi": "Lời kể xác nhận một ruộng. Vế sau giữ phần thông tin còn thiếu ở ruộng kế."
+          },
+          "vocabRefs": [
+            "voc_ruong_c93d8038"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_mt_l4_flood_season/P006",
+      "theme": "Sinh hoạt và sinh kế",
+      "mode": "Tái tạo",
+      "learningOutcome": "Ghép quan sát về đất bồi và sạt lở thành lời thuật có sự đối lập.",
+      "newVocabIds": [
+        "voc_boi_dap_233eb251",
+        "voc_boi_tu_264fd290",
+        "voc_bun_79b6790e",
+        "voc_bun_dat_408d2b28",
+        "voc_bun_lay_791e2e02",
+        "voc_sat_lo_0bee572c",
+        "voc_trai_lai_5200833b"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Khôi phục hai dòng đối lập",
+          "learningOutcome": "Ghép quan sát về đất bồi và sạt lở thành lời thuật có sự đối lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu chia hai cột ruộng gần bờ và đoạn bờ bị mất đất, ảnh bùn trên lối đi.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_nam",
+              "textVi": "Thửa ruộng phía trong được nước mang đất mịn tới bồi đắp. Trái lại, ngoài mé rạch có đoạn bờ bị sạt lở."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu sẽ chép hai ý cạnh nhau để người đọc hiểu cô nói về hai vị trí."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ruong_c93d8038",
+            "voc_boi_dap_233eb251",
+            "voc_sat_lo_0bee572c",
+            "voc_trai_lai_5200833b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Điền từ nối",
+          "learningOutcome": "Ghép quan sát về đất bồi và sạt lở thành lời thuật có sự đối lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu chia hai cột ruộng gần bờ và đoạn bờ bị mất đất, ảnh bùn trên lối đi. Thẻ đọc: điền từ nối.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Lời chép thiếu từ giữa hai ý “trong ruộng có thêm lớp đất” và “ngoài mé rạch mất một đoạn bờ”. Chọn từ nhấn sự tương phản.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trái lại"
+              },
+              {
+                "id": "o2",
+                "textVi": "Do đó"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đồng thời ở cùng một chỗ"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Trái lại",
+            "feedbackVi": "“Trái lại” làm nổi bật việc đất thêm ở một nơi và mất ở nơi khác."
+          },
+          "vocabRefs": [
+            "voc_ruong_c93d8038",
+            "voc_trai_lai_5200833b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gọi lớp dưới chân",
+          "learningOutcome": "Ghép quan sát về đất bồi và sạt lở thành lời thuật có sự đối lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu chia hai cột ruộng gần bờ và đoạn bờ bị mất đất, ảnh bùn trên lối đi. Thẻ đọc: gọi lớp dưới chân.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh lối đi có đất nhão làm dép lún. Cuốn sổ mô tả tình trạng lối bằng cụm nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lối vừa được bồi đắp thành bờ cao."
+              },
+              {
+                "id": "o2",
+                "textVi": "Lối đã khô và không còn bùn đất."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lối đầy bùn lầy."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Lối đầy bùn lầy.",
+            "feedbackVi": "“Bùn lầy” gợi nền nhão lún, phù hợp với dấu dép trong ảnh."
+          },
+          "vocabRefs": [
+            "voc_bun_79b6790e",
+            "voc_bun_lay_791e2e02"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách quá trình và chất liệu",
+          "learningOutcome": "Ghép quan sát về đất bồi và sạt lở thành lời thuật có sự đối lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu chia hai cột ruộng gần bờ và đoạn bờ bị mất đất, ảnh bùn trên lối đi. Thẻ đọc: tách quá trình và chất liệu.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nháp “Bùn đất ở đây được gọi là bồi tụ”. Người biên tập muốn dùng “bồi tụ” cho quá trình thay vì vật liệu. Sửa thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bồi tụ là tên một loại bùn cụ thể."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bồi tụ là quá trình vật liệu tích lại tại chỗ trong mô tả này."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bồi tụ là tên của đoạn bờ vừa sạt lở."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bồi tụ là quá trình vật liệu tích lại tại chỗ trong mô tả này.",
+            "feedbackVi": "“Bồi tụ” gọi sự tích lại, còn “bùn đất” gọi vật liệu."
+          },
+          "vocabRefs": [
+            "voc_boi_tu_264fd290",
+            "voc_bun_79b6790e",
+            "voc_bun_dat_408d2b28"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tái tạo một câu ngắn",
+          "learningOutcome": "Ghép quan sát về đất bồi và sạt lở thành lời thuật có sự đối lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu chia hai cột ruộng gần bờ và đoạn bờ bị mất đất, ảnh bùn trên lối đi. Thẻ đọc: tái tạo một câu ngắn.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hai mẩu “nước để lại đất mịn” và “lớp đất được bồi đắp” nói về cùng thửa ruộng. Ghép lại thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nước để lại đất mịn, bồi đắp thêm một lớp cho thửa ruộng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Lớp bùn ở thửa ruộng làm cho đoạn bờ kia tự sạt."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nước cuốn đi hết đất mịn nên thửa ruộng được bồi đắp."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nước để lại đất mịn, bồi đắp thêm một lớp cho thửa ruộng.",
+            "feedbackVi": "Câu đúng gắn hành động để lại đất với kết quả thêm một lớp."
+          },
+          "vocabRefs": [
+            "voc_ruong_c93d8038",
+            "voc_boi_dap_233eb251"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Bản ghi có thiếu địa điểm",
+          "learningOutcome": "Ghép quan sát về đất bồi và sạt lở thành lời thuật có sự đối lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu chia hai cột ruộng gần bờ và đoạn bờ bị mất đất, ảnh bùn trên lối đi. Thẻ đọc: bản ghi có thiếu địa điểm.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mảng ruộng bên trong có thêm đất mịn, trong khi mé rạch mất một đoạn bờ. Câu nào thể hiện hai tác động trái chiều mà không nhập hai vị trí làm một?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dù đất mịn bồi thêm cho ruộng phía trong, ngoài mé rạch vẫn có đoạn bờ bị sạt lở."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vì mất một đoạn bờ nên chính đoạn đó đã được bồi thêm đất."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả ruộng trong lẫn mé rạch đều chỉ bị sạt lở."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dù đất mịn bồi thêm cho ruộng phía trong, ngoài mé rạch vẫn có đoạn bờ bị sạt lở.",
+            "feedbackVi": "So sánh hai kết quả: bồi thêm đất trong ruộng và mất đất ở mé rạch."
+          },
+          "vocabRefs": [
+            "voc_bun_79b6790e",
+            "voc_sat_lo_0bee572c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_mt_l4_flood_season/P007",
+      "theme": "Sinh hoạt và sinh kế",
+      "mode": "Biến đổi",
+      "learningOutcome": "Bảo toàn nguồn lời kể khi chuyển từ thượng nguồn xuống hạ lưu.",
+      "newVocabIds": [
+        "voc_bo_dat_9dceaf5a",
+        "voc_dat_boi_389e1177",
+        "voc_mac_du_d34625a5",
+        "voc_mat_khac_d44eec7e",
+        "voc_ha_luu_d08c444d",
+        "voc_thuong_nguon_b7f4bf74",
+        "voc_nguon_nuoc_cf956898",
+        "voc_nuoc_ngot_d4a12dd9"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi góc nhìn dọc dòng nước",
+          "learningOutcome": "Bảo toàn nguồn lời kể khi chuyển từ thượng nguồn xuống hạ lưu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản đồ sơ lược hai điểm phỏng vấn và ảnh bờ đất mới bồi.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_nam",
+              "textVi": "Người ở điểm thượng nguồn nói nguồn nước nhà họ vẫn là nước ngọt. Còn ở hạ lưu, cô chỉ kể phần bờ đất mới nhìn thấy thôi."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, khi chuyển địa điểm cháu sẽ không tự gán thông tin nguồn nước cho nhà cô."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_bo_dat_9dceaf5a",
+            "voc_ha_luu_d08c444d",
+            "voc_thuong_nguon_b7f4bf74",
+            "voc_nguon_nuoc_cf956898",
+            "voc_nuoc_ngot_d4a12dd9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hai nơi, hai dữ kiện",
+          "learningOutcome": "Bảo toàn nguồn lời kể khi chuyển từ thượng nguồn xuống hạ lưu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản đồ sơ lược hai điểm phỏng vấn và ảnh bờ đất mới bồi. Thẻ đọc: hai nơi, hai dữ kiện.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hai lời kể nói về hai địa điểm và hai hiện tượng khác nhau. Câu chuyển ý nào gắn đúng từng hiện tượng với nơi đã quan sát?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ở thượng nguồn, người được hỏi nói về nguồn nước. Còn ở hạ lưu, cô Năm chỉ kể về phần đất bồi ở mé bờ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Người ở cả hai nơi đều xác nhận nguồn nước dùng giống nhau."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô Năm ở hạ lưu xác nhận nguồn nước thượng nguồn đã đổi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ở thượng nguồn, người được hỏi nói về nguồn nước. Còn ở hạ lưu, cô Năm chỉ kể về phần đất bồi ở mé bờ.",
+            "feedbackVi": "Mỗi lời kể giữ địa điểm và đối tượng của chính người nói."
+          },
+          "vocabRefs": [
+            "voc_bo_dat_9dceaf5a",
+            "voc_dat_boi_389e1177",
+            "voc_mat_khac_d44eec7e",
+            "voc_ha_luu_d08c444d",
+            "voc_thuong_nguon_b7f4bf74",
+            "voc_nguon_nuoc_cf956898",
+            "voc_nuoc_ngot_d4a12dd9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhượng bộ khi đổi người được hỏi",
+          "learningOutcome": "Bảo toàn nguồn lời kể khi chuyển từ thượng nguồn xuống hạ lưu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản đồ sơ lược hai điểm phỏng vấn và ảnh bờ đất mới bồi. Thẻ đọc: nhượng bộ khi đổi người được hỏi.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khách tưởng ai cũng nhìn thấy bờ mới bồi. Người ở bờ đối diện nói mình không thấy. Câu nào ghi đúng khác biệt?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mặc dù mọi người đều thấy đất bồi, người ở bờ đối diện cũng thấy."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mặc dù cô Năm thấy đất bồi ở bờ đất trước nhà, người ở bờ đối diện nói họ không thấy."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vì người ở bờ đối diện không thấy, cô Năm chắc chắn cũng không thấy."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mặc dù cô Năm thấy đất bồi ở bờ đất trước nhà, người ở bờ đối diện nói họ không thấy.",
+            "feedbackVi": "Vế “mặc dù” đưa vào lời cô Năm rồi đối chiếu lời người khác."
+          },
+          "vocabRefs": [
+            "voc_bo_dat_9dceaf5a",
+            "voc_dat_boi_389e1177",
+            "voc_mac_du_d34625a5"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đánh dấu đúng đoạn",
+          "learningOutcome": "Bảo toàn nguồn lời kể khi chuyển từ thượng nguồn xuống hạ lưu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản đồ sơ lược hai điểm phỏng vấn và ảnh bờ đất mới bồi. Thẻ đọc: đánh dấu đúng đoạn.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản đồ đổi chấm phỏng vấn số 2 từ thượng nguồn xuống hạ lưu. Dòng nào bị lỗi nếu vẫn dùng cho chấm số 2?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phỏng vấn số 2 ở thượng nguồn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phỏng vấn số 2 ở điểm cuối sơ đồ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chấm số 2 thuộc bản đồ hôm nay."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Phỏng vấn số 2 ở thượng nguồn.",
+            "feedbackVi": "Dòng đầu giữ vị trí cũ, trái với thay đổi trên bản mới."
+          },
+          "vocabRefs": [
+            "voc_ha_luu_d08c444d",
+            "voc_thuong_nguon_b7f4bf74"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ nguyên đối tượng quy chiếu",
+          "learningOutcome": "Bảo toàn nguồn lời kể khi chuyển từ thượng nguồn xuống hạ lưu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản đồ sơ lược hai điểm phỏng vấn và ảnh bờ đất mới bồi. Thẻ đọc: giữ nguyên đối tượng quy chiếu.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trên ảnh, tên “bờ đất” gắn cả dải bờ, còn “đất bồi” gắn mảng mới có đường viền. Khi phóng to mảng mới, ghi chữ gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cả bờ đất"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nguồn nước ngọt"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đất bồi"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Đất bồi",
+            "feedbackVi": "Mũi tên bám mảng mới có đường viền, không gọi cả dải."
+          },
+          "vocabRefs": [
+            "voc_bo_dat_9dceaf5a",
+            "voc_dat_boi_389e1177"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Lời bổ sung từ hạ lưu",
+          "learningOutcome": "Bảo toàn nguồn lời kể khi chuyển từ thượng nguồn xuống hạ lưu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản đồ sơ lược hai điểm phỏng vấn và ảnh bờ đất mới bồi. Thẻ đọc: lời bổ sung từ hạ lưu.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người được hỏi ở hạ lưu chỉ mới xác nhận thấy bờ đất đổi hình. Nếu biên tập viên hỏi thêm về nguồn nước, chọn cách hỏi không cài sẵn đáp án.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhà cô vẫn dùng nước ngọt giống thượng nguồn phải không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Dạo này nhà cô lấy nước sinh hoạt từ nguồn nào ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nguồn nước đổi là do bờ bồi thêm, đúng không ạ?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Dạo này nhà cô lấy nước sinh hoạt từ nguồn nào ạ?",
+            "feedbackVi": "Câu hỏi mở lấy dữ liệu mới mà chưa giả định nước thuộc loại nào."
+          },
+          "vocabRefs": [
+            "voc_bo_dat_9dceaf5a",
+            "voc_ha_luu_d08c444d",
+            "voc_nguon_nuoc_cf956898"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_mt_l4_flood_season/P008",
+      "theme": "Sinh hoạt và sinh kế",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Giải thích mức độ chắc chắn khi lời kể và phiếu quan trắc nói về hai việc khác nhau.",
+      "newVocabIds": [
+        "voc_nuoc_man_71d2d23b",
+        "voc_nuoc_lo_716ecd4a",
+        "voc_xam_nhap_man_0b98103b",
+        "voc_do_man_e71f50c1",
+        "voc_sinh_hoat_71a07c55",
+        "voc_du_d01d853e",
+        "voc_nha_san_c83a9bea",
+        "voc_nha_tren_song_9576e67b"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Từ câu chuyện nhà sàn sang phiếu nước",
+          "learningOutcome": "Giải thích mức độ chắc chắn khi lời kể và phiếu quan trắc nói về hai việc khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ảnh nhà sàn và nhà trên sông, cạnh phiếu giả định phân loại mẫu theo độ mặn.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_nam",
+              "textVi": "Dù nhà cô là nhà sàn, chuyện nước dùng trong sinh hoạt vẫn phải xem phiếu riêng. Ảnh nhà không cho biết nước ngọt hay nước lợ đâu cháu."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu sẽ không suy ra loại nước chỉ từ ảnh chụp."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nuoc_ngot_d4a12dd9",
+            "voc_nuoc_lo_716ecd4a",
+            "voc_sinh_hoat_71a07c55",
+            "voc_du_d01d853e",
+            "voc_nha_san_c83a9bea"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân loại mẫu trên phiếu",
+          "learningOutcome": "Giải thích mức độ chắc chắn khi lời kể và phiếu quan trắc nói về hai việc khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ảnh nhà sàn và nhà trên sông, cạnh phiếu giả định phân loại mẫu theo độ mặn. Thẻ đọc: phân loại mẫu trên phiếu.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu giả định ghi A là nước ngọt, B là nước lợ, C là nước mặn. Lời dẫn cần nhắc mẫu B. Giữ tên nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nước mặn"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nước lợ"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nước ngọt"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nước lợ",
+            "feedbackVi": "Tên mức độ của mẫu B được ghi trực tiếp trên phiếu."
+          },
+          "vocabRefs": [
+            "voc_nuoc_ngot_d4a12dd9",
+            "voc_nuoc_man_71d2d23b",
+            "voc_nuoc_lo_716ecd4a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn dữ kiện về độ mặn",
+          "learningOutcome": "Giải thích mức độ chắc chắn khi lời kể và phiếu quan trắc nói về hai việc khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ảnh nhà sàn và nhà trên sông, cạnh phiếu giả định phân loại mẫu theo độ mặn. Thẻ đọc: chọn dữ kiện về độ mặn.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Lời kể chỉ ghi “nhà trên sông”; phiếu đính kèm có cột độ mặn. Để so sánh giữa hai mẫu, trích nguồn nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cột độ mặn trên phiếu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ảnh nhà trên sông."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tên gọi nhà sàn."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cột độ mặn trên phiếu.",
+            "feedbackVi": "Ảnh và tên nhà mô tả công trình, không cho biết chỉ số của mẫu nước."
+          },
+          "vocabRefs": [
+            "voc_do_man_e71f50c1",
+            "voc_nha_tren_song_9576e67b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giới hạn của một lần đo",
+          "learningOutcome": "Giải thích mức độ chắc chắn khi lời kể và phiếu quan trắc nói về hai việc khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ảnh nhà sàn và nhà trên sông, cạnh phiếu giả định phân loại mẫu theo độ mặn. Thẻ đọc: giới hạn của một lần đo.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu mẫu chỉ có một ngày và một mẫu nước lợ, không có số cũ. Bản tin nháp nói xâm nhập mặn tăng dần. Chỉnh thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một mẫu chứng minh xâm nhập mặn đang tăng mỗi ngày."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ảnh nhà trên sông xác nhận xu hướng tăng dần."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phiếu ghi một mẫu nước lợ, chưa đủ để nói xu hướng tăng dần."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Phiếu ghi một mẫu nước lợ, chưa đủ để nói xu hướng tăng dần.",
+            "feedbackVi": "Nói về xu hướng cần đối chiếu qua nhiều thời điểm."
+          },
+          "vocabRefs": [
+            "voc_nuoc_lo_716ecd4a",
+            "voc_xam_nhap_man_0b98103b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Câu nhượng bộ cho vấn đề mới",
+          "learningOutcome": "Giải thích mức độ chắc chắn khi lời kể và phiếu quan trắc nói về hai việc khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ảnh nhà sàn và nhà trên sông, cạnh phiếu giả định phân loại mẫu theo độ mặn. Thẻ đọc: câu nhượng bộ cho vấn đề mới.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ở vùng khác, người kể sống trên nhà sàn nhưng lấy nước sinh hoạt từ nơi khác. Câu nào giữ ý đối lập?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vì sống trong nhà sàn, họ chắc chắn dùng thẳng nước sông."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dù sống trong nhà sàn gần sông, họ lấy nước sinh hoạt từ nơi khác."
+              },
+              {
+                "id": "o3",
+                "textVi": "Họ lấy nước ở nơi khác nên nhà họ biến thành nhà nổi."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Dù sống trong nhà sàn gần sông, họ lấy nước sinh hoạt từ nơi khác.",
+            "feedbackVi": "“Dù” giữ được hai điều cùng đúng mà không biến chúng thành quan hệ nhân quả."
+          },
+          "vocabRefs": [
+            "voc_sinh_hoat_71a07c55",
+            "voc_du_d01d853e",
+            "voc_nha_san_c83a9bea"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi từ quan sát sang phỏng vấn",
+          "learningOutcome": "Giải thích mức độ chắc chắn khi lời kể và phiếu quan trắc nói về hai việc khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ảnh nhà sàn và nhà trên sông, cạnh phiếu giả định phân loại mẫu theo độ mặn. Thẻ đọc: đổi từ quan sát sang phỏng vấn.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trợ giảng muốn bổ sung cách một gia đình lấy nước dùng khi độ mặn thay đổi. Câu hỏi nào đúng trọng tâm và không giả định họ dùng nước mặn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khi độ mặn thay đổi, gia đình cô lấy nước dùng hằng ngày ở đâu ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhà cô có mái tôn màu gì ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Gia đình cô luôn dùng nước mặn phải không ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Khi độ mặn thay đổi, gia đình cô lấy nước dùng hằng ngày ở đâu ạ?",
+            "feedbackVi": "Câu hỏi hướng về cách lấy nước mà không gán trước loại nước."
+          },
+          "vocabRefs": [
+            "voc_nuoc_man_71d2d23b",
+            "voc_do_man_e71f50c1"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_mt_l4_flood_season/P009",
+      "theme": "Khó khăn và thích ứng",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt lời tả sinh hoạt và nhận định khái quát về khả năng thích nghi.",
+      "newVocabIds": [
+        "voc_nha_noi_0695fdad",
+        "voc_gac_cao_d469267f",
+        "voc_san_nha_c7001d2a",
+        "voc_vat_dung_304a72f0",
+        "voc_do_dac_20ec078e",
+        "voc_luong_thuc_0791af69",
+        "voc_kha_nang_thich_nghi_a8c01323",
+        "voc_di_chuyen_802dc1c6"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Những đồ để lại và đồ chuyển lên",
+          "learningOutcome": "Phân biệt lời tả sinh hoạt và nhận định khái quát về khả năng thích nghi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản cảnh căn nhà có gác cao, ảnh minh họa nhà nổi và phiếu đồ dùng của một gia đình.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_nam",
+              "textVi": "Nhà cô có gác cao. Nước lên gần sàn nhà thì cô chuyển đồ đạc và ít lương thực lên gác. Cô chỉ kể cách nhà cô làm thôi nghen."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu sẽ giữ chữ “nhà cô” khi chép để không biến một chuyện riêng thành lời chung của cả vùng."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_gac_cao_d469267f",
+            "voc_san_nha_c7001d2a",
+            "voc_do_dac_20ec078e",
+            "voc_luong_thuc_0791af69"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mục nào chuyển lên gác?",
+          "learningOutcome": "Phân biệt lời tả sinh hoạt và nhận định khái quát về khả năng thích nghi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản cảnh căn nhà có gác cao, ảnh minh họa nhà nổi và phiếu đồ dùng của một gia đình. Thẻ đọc: mục nào chuyển lên gác?.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo cô, nhà cô chuyển đồ đạc và lương thực trong mùa nước. Câu nào giữ nguyên điều cô đã kể?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhà cô đưa đồ đạc và lương thực lên gác cao."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhà cô đưa tất cả vật dụng lên nhà nổi của hàng xóm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả xóm đều chuyển hết đồ đạc đi xa."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nhà cô đưa đồ đạc và lương thực lên gác cao.",
+            "feedbackVi": "Lời cô nêu hai nhóm đồ và địa điểm là gác cao."
+          },
+          "vocabRefs": [
+            "voc_gac_cao_d469267f",
+            "voc_do_dac_20ec078e",
+            "voc_luong_thuc_0791af69"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhà nổi khác gác cao",
+          "learningOutcome": "Phân biệt lời tả sinh hoạt và nhận định khái quát về khả năng thích nghi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản cảnh căn nhà có gác cao, ảnh minh họa nhà nổi và phiếu đồ dùng của một gia đình. Thẻ đọc: nhà nổi khác gác cao.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh A ghi “nhà nổi”, ảnh B ghi “gác cao trong nhà”. Đâu là nhãn đúng cho chi tiết cô Năm tận dụng theo lời kể?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhà nổi ở ảnh A."
+              },
+              {
+                "id": "o2",
+                "textVi": "Sàn nhà thấp sát bờ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Gác cao trong nhà."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Gác cao trong nhà.",
+            "feedbackVi": "Cô Năm tận dụng một phần căn nhà, không nói chuyển sang loại nhà khác."
+          },
+          "vocabRefs": [
+            "voc_nha_noi_0695fdad",
+            "voc_gac_cao_d469267f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn câu ghi cách di chuyển",
+          "learningOutcome": "Phân biệt lời tả sinh hoạt và nhận định khái quát về khả năng thích nghi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản cảnh căn nhà có gác cao, ảnh minh họa nhà nổi và phiếu đồ dùng của một gia đình. Thẻ đọc: chọn câu ghi cách di chuyển.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bạn ghi “lương thực tự di chuyển lên gác”. Sửa chủ thể cho đúng lời kể.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Sàn nhà di chuyển lương thực lên gác."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhà cô Năm chuyển lương thực lên gác."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nước di chuyển lương thực lên gác."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nhà cô Năm chuyển lương thực lên gác.",
+            "feedbackVi": "Người trong nhà thực hiện thao tác chuyển đồ."
+          },
+          "vocabRefs": [
+            "voc_luong_thuc_0791af69",
+            "voc_di_chuyen_802dc1c6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thu hẹp kết luận",
+          "learningOutcome": "Phân biệt lời tả sinh hoạt và nhận định khái quát về khả năng thích nghi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản cảnh căn nhà có gác cao, ảnh minh họa nhà nổi và phiếu đồ dùng của một gia đình. Thẻ đọc: thu hẹp kết luận.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cách đưa vật dụng lên gác cho thấy một cách sắp xếp của gia đình trong bối cảnh đó. Tựa nào khớp nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một ví dụ về khả năng thích nghi của gia đình cô Năm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bằng chứng mọi nhà đều có gác cao."
+              },
+              {
+                "id": "o3",
+                "textVi": "Không còn bất kỳ khó khăn nào trong mùa nước."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Một ví dụ về khả năng thích nghi của gia đình cô Năm.",
+            "feedbackVi": "Một cách của một gia đình minh họa sự thích nghi, chưa đại diện cho mọi nhà."
+          },
+          "vocabRefs": [
+            "voc_vat_dung_304a72f0",
+            "voc_kha_nang_thich_nghi_a8c01323"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nghe thêm nhà khác",
+          "learningOutcome": "Phân biệt lời tả sinh hoạt và nhận định khái quát về khả năng thích nghi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản cảnh căn nhà có gác cao, ảnh minh họa nhà nổi và phiếu đồ dùng của một gia đình. Thẻ đọc: nghe thêm nhà khác.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhà bác Tư không có gác cao, nhưng cho biết họ chuyển lương thực sang một căn nhà khô gần đó. Câu tóm tắt hai lời kể nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hai nhà đều chuyển lương thực lên gác cao."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chỉ nhà cô Năm biết lương thực được để ở đâu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai nhà đều chuyển lương thực, nhưng chọn hai chỗ khác nhau."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Hai nhà đều chuyển lương thực, nhưng chọn hai chỗ khác nhau.",
+            "feedbackVi": "Mục đích chuyển đồ giống nhau, nơi đặt đồ khác nhau."
+          },
+          "vocabRefs": [
+            "voc_gac_cao_d469267f",
+            "voc_luong_thuc_0791af69"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "planId": "node_mt_l4_flood_season/P010",
+      "theme": "Khó khăn và thích ứng",
+      "mode": "Tái tạo",
+      "learningOutcome": "Nhắc đúng mức ngập và phạm vi tác động khi kể lại hai tuyến.",
+      "newVocabIds": [
+        "voc_di_lai_037caebd",
+        "voc_giao_thong_ddba0256",
+        "voc_duong_bo_a1713f05",
+        "voc_duong_ngap_4b220362",
+        "voc_ngap_sau_5d5ca97f",
+        "voc_ngap_nong_689f59bc",
+        "voc_tac_duong_521ccae6",
+        "voc_cach_tro_d30861a9"
+      ],
+      "slides": [
+        {
+          "id": "P010-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Dựng lại bản tin đường đi",
+          "learningOutcome": "Nhắc đúng mức ngập và phạm vi tác động khi kể lại hai tuyến.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng giao thông giả định có đường A ngập nông, đường B ngập sâu và ghi chú chờ.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_nam",
+              "textVi": "Phiếu đường ngập buổi sáng ghi đường A ngập nông. Đường B ngập sâu, xe phải chờ ở đầu đường nên chỗ đó có lúc tắc đường."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu sẽ ghi đúng tên tuyến, không lấy tình trạng ở đường B gán cho đường A."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ngap_7debf457",
+            "voc_duong_ngap_4b220362",
+            "voc_ngap_sau_5d5ca97f",
+            "voc_ngap_nong_689f59bc",
+            "voc_tac_duong_521ccae6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục hai mức",
+          "learningOutcome": "Nhắc đúng mức ngập và phạm vi tác động khi kể lại hai tuyến.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng giao thông giả định có đường A ngập nông, đường B ngập sâu và ghi chú chờ. Thẻ đọc: khôi phục hai mức.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cặp ghi chú nào khớp với phiếu buổi sáng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "A ngập sâu, B ngập nông."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả hai đường ngập sâu như nhau."
+              },
+              {
+                "id": "o3",
+                "textVi": "A ngập nông, B ngập sâu."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "A ngập nông, B ngập sâu.",
+            "feedbackVi": "Phiếu cho biết hai mức khác nhau, nên giữ rõ từng tuyến."
+          },
+          "vocabRefs": [
+            "voc_ngap_7debf457",
+            "voc_ngap_sau_5d5ca97f",
+            "voc_ngap_nong_689f59bc"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đi lại và giao thông",
+          "learningOutcome": "Nhắc đúng mức ngập và phạm vi tác động khi kể lại hai tuyến.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng giao thông giả định có đường A ngập nông, đường B ngập sâu và ghi chú chờ. Thẻ đọc: đi lại và giao thông.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Gia đình nói “đi lại cách trở”; bảng có thêm một dòng tắc đường ở đầu tuyến B. Chọn câu tách trải nghiệm khỏi ghi chú giao thông.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tắc đường và cách trở luôn có nghĩa mọi người ngừng đi lại."
+              },
+              {
+                "id": "o2",
+                "textVi": "Gia đình thấy đi lại cách trở, còn bảng ghi tắc đường ở đầu tuyến B."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả gia đình đều không thể ra khỏi nhà trong nhiều ngày."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Gia đình thấy đi lại cách trở, còn bảng ghi tắc đường ở đầu tuyến B.",
+            "feedbackVi": "Câu đúng giữ riêng cảm nhận của người kể và điểm giao thông được ghi."
+          },
+          "vocabRefs": [
+            "voc_di_lai_037caebd",
+            "voc_giao_thong_ddba0256",
+            "voc_tac_duong_521ccae6",
+            "voc_cach_tro_d30861a9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tít cần giới hạn",
+          "learningOutcome": "Nhắc đúng mức ngập và phạm vi tác động khi kể lại hai tuyến.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng giao thông giả định có đường A ngập nông, đường B ngập sâu và ghi chú chờ. Thẻ đọc: tít cần giới hạn.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh duy nhất là đoạn đường bộ B trước bến bị ngập. Tiêu đề nào sát phạm vi ảnh?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một đoạn đường bộ trước bến bị ngập."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tất cả đường bộ bị ngập."
+              },
+              {
+                "id": "o3",
+                "textVi": "Giao thông cả tỉnh bị tê liệt."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Một đoạn đường bộ trước bến bị ngập.",
+            "feedbackVi": "Ảnh chỉ mô tả một đoạn đường."
+          },
+          "vocabRefs": [
+            "voc_ngap_7debf457",
+            "voc_duong_bo_a1713f05"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chỗ sửa từ trong đoạn tường thuật",
+          "learningOutcome": "Nhắc đúng mức ngập và phạm vi tác động khi kể lại hai tuyến.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng giao thông giả định có đường A ngập nông, đường B ngập sâu và ghi chú chờ. Thẻ đọc: chỗ sửa từ trong đoạn tường thuật.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu cũ “Tuyến B thông thoáng” phải sửa theo tin “tắc đường lúc xe xếp hàng”. Thay đoạn nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tuyến B không còn là đường bộ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tuyến A ngập sâu hơn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tuyến B có lúc tắc đường."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Tuyến B có lúc tắc đường.",
+            "feedbackVi": "Tin mới cập nhật tình trạng chờ xe trên tuyến B."
+          },
+          "vocabRefs": [
+            "voc_tac_duong_521ccae6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cập nhật sau khi mưa tạnh",
+          "learningOutcome": "Nhắc đúng mức ngập và phạm vi tác động khi kể lại hai tuyến.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng giao thông giả định có đường A ngập nông, đường B ngập sâu và ghi chú chờ. Thẻ đọc: cập nhật sau khi mưa tạnh.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bảng chiều ghi đường A khô, đường B còn đoạn ngập nông. Chọn câu ghi trạng thái mới, không chép lại mức buổi sáng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chiều cả hai đường ngập sâu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chiều đường A khô, đường B vẫn còn một đoạn ngập nông."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chiều đường A vẫn là đường ngập, đường B khô hẳn."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chiều đường A khô, đường B vẫn còn một đoạn ngập nông.",
+            "feedbackVi": "Bản cập nhật phải đổi cả hai mức so với buổi sáng."
+          },
+          "vocabRefs": [
+            "voc_ngap_7debf457",
+            "voc_ngap_nong_689f59bc"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "planId": "node_mt_l4_flood_season/P011",
+      "theme": "Khó khăn và thích ứng",
+      "mode": "Biến đổi",
+      "learningOutcome": "Chuyển trọng tâm phỏng vấn để phân biệt bất tiện, thuận lợi và phần ứng phó chủ động.",
+      "newVocabIds": [
+        "voc_gian_doan_09cca18d",
+        "voc_kho_khan_61b1dfcb",
+        "voc_thuan_loi_6593bfa3",
+        "voc_bat_tien_b708387e",
+        "voc_thich_ung_3bb3efbb",
+        "voc_ung_pho_9de111c6",
+        "voc_chu_dong_c7c302f8"
+      ],
+      "slides": [
+        {
+          "id": "P011-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "So sánh hai cách thích ứng",
+          "learningOutcome": "Chuyển trọng tâm phỏng vấn để phân biệt bất tiện, thuận lợi và phần ứng phó chủ động.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai lời kể in song song của một hộ bán hàng và một hộ có người đi làm xa.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_nam",
+              "textVi": "Mấy bữa đường khó đi, việc giao hàng nhà cô bị gián đoạn. Cô chủ động báo khách đổi giờ từ trước, nên đỡ cập rập."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nhà bác Tư lại nói khi đổi giờ thì thuận lợi hơn cho người nhận, nhưng bất tiện cho người phải đi làm."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_gian_doan_09cca18d",
+            "voc_thuan_loi_6593bfa3",
+            "voc_bat_tien_b708387e",
+            "voc_thich_ung_3bb3efbb",
+            "voc_chu_dong_c7c302f8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách khó khăn và cách làm",
+          "learningOutcome": "Chuyển trọng tâm phỏng vấn để phân biệt bất tiện, thuận lợi và phần ứng phó chủ động.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai lời kể in song song của một hộ bán hàng và một hộ có người đi làm xa. Thẻ đọc: tách khó khăn và cách làm.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đoạn nào là việc cô chủ động làm, thay vì khó khăn cô gặp phải?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Việc giao hàng bị gián đoạn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Báo khách đổi giờ từ trước."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đường khó đi mấy bữa."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Báo khách đổi giờ từ trước.",
+            "feedbackVi": "Báo trước là phản ứng chủ động; hai ý còn lại là hoàn cảnh và tác động."
+          },
+          "vocabRefs": [
+            "voc_kho_khan_61b1dfcb",
+            "voc_chu_dong_c7c302f8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hai đối tượng có thuận lợi khác nhau",
+          "learningOutcome": "Chuyển trọng tâm phỏng vấn để phân biệt bất tiện, thuận lợi và phần ứng phó chủ động.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai lời kể in song song của một hộ bán hàng và một hộ có người đi làm xa. Thẻ đọc: hai đối tượng có thuận lợi khác nhau.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo bác Tư, đổi giờ thuận lợi cho người nhận nhưng bất tiện cho người đi làm. Câu nào nhắc lại đúng chủ thể?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Người nhận thấy thuận lợi, người đi làm thấy bất tiện."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả hai đều thấy thuận lợi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người đi làm thuận lợi, người nhận bất tiện."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Người nhận thấy thuận lợi, người đi làm thấy bất tiện.",
+            "feedbackVi": "Câu đúng giữ đối lập và không đảo đối tượng."
+          },
+          "vocabRefs": [
+            "voc_thuan_loi_6593bfa3",
+            "voc_bat_tien_b708387e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ độ mạnh của lời kể",
+          "learningOutcome": "Chuyển trọng tâm phỏng vấn để phân biệt bất tiện, thuận lợi và phần ứng phó chủ động.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai lời kể in song song của một hộ bán hàng và một hộ có người đi làm xa. Thẻ đọc: giữ độ mạnh của lời kể.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người bán nói công việc gián đoạn hai buổi, chưa nói phải nghỉ hẳn. Tóm tắt nào sát hơn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Công việc chấm dứt hẳn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Việc bán hàng chưa từng gặp khó khăn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Công việc gián đoạn trong hai buổi."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Công việc gián đoạn trong hai buổi.",
+            "feedbackVi": "“Gián đoạn” ở đây có phạm vi rõ là hai buổi."
+          },
+          "vocabRefs": [
+            "voc_gian_doan_09cca18d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi từ phản ứng sang thích ứng",
+          "learningOutcome": "Chuyển trọng tâm phỏng vấn để phân biệt bất tiện, thuận lợi và phần ứng phó chủ động.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai lời kể in song song của một hộ bán hàng và một hộ có người đi làm xa. Thẻ đọc: đổi từ phản ứng sang thích ứng.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tuần đầu nhà cô đổi giờ để ứng phó một lần. Sau đó nhà cô dùng giờ ấy cho cả mùa để thích ứng với lịch mới. Câu nào ghi đúng sự thay đổi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhà cô chỉ đổi giờ một lần, rồi bỏ hẳn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhà cô chuyển từ ứng phó một lần sang duy trì giờ mới cả mùa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhà cô dùng giờ mới cả mùa ngay từ đầu."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nhà cô chuyển từ ứng phó một lần sang duy trì giờ mới cả mùa.",
+            "feedbackVi": "Câu đúng phân biệt việc làm trước mắt và nếp làm duy trì về sau."
+          },
+          "vocabRefs": [
+            "voc_thich_ung_3bb3efbb",
+            "voc_ung_pho_9de111c6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Bổ sung người giao hàng",
+          "learningOutcome": "Chuyển trọng tâm phỏng vấn để phân biệt bất tiện, thuận lợi và phần ứng phó chủ động.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai lời kể in song song của một hộ bán hàng và một hộ có người đi làm xa. Thẻ đọc: bổ sung người giao hàng.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người nhận thấy đổi giờ thuận lợi. Người giao giảm thời gian chờ nhưng phải bắt đầu sớm hơn. Câu nào gom đủ cả ba chi tiết bằng cách lập luận nhượng bộ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đổi giờ thuận lợi cho mọi người vì người giao được bắt đầu muộn hơn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mặc dù đổi giờ có lợi, người giao phải chờ lâu hơn mới bắt đầu được."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mặc dù đổi giờ thuận lợi cho người nhận và giảm thời gian chờ của người giao, người giao vẫn phải bắt đầu sớm hơn."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mặc dù đổi giờ thuận lợi cho người nhận và giảm thời gian chờ của người giao, người giao vẫn phải bắt đầu sớm hơn.",
+            "feedbackVi": "Hai lợi ích và một bất tiện phải thuộc đúng người trong lời kể."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "planId": "node_mt_l4_flood_season/P012",
+      "theme": "Khó khăn và thích ứng",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Chuyển cách phân biệt từ ngữ sang tình huống tạm cư và an cư mới.",
+      "newVocabIds": [
+        "voc_so_tan_8510f5ee",
+        "voc_di_doi_84e66934",
+        "voc_tam_cu_cdc38c50",
+        "voc_thiet_hai_82b45385",
+        "voc_an_cu_47c70cc9",
+        "voc_an_toan_59ae6671",
+        "voc_nguy_co_22c76754",
+        "voc_nhung_e5e8175e"
+      ],
+      "slides": [
+        {
+          "id": "P012-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc hai thông báo giả định",
+          "learningOutcome": "Chuyển cách phân biệt từ ngữ sang tình huống tạm cư và an cư mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai phiếu bài tập về nơi ở tạm và phương án chỗ ở dài hạn, không có lịch thực tế.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_nam",
+              "textVi": "Trong phiếu A, bà con sơ tán vì có nguy cơ ở khu thấp rồi tạm cư. Phiếu B nói một gia đình đang tính di dời lâu dài để an cư."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu sẽ đối chiếu động từ và mốc thời gian trước khi tóm tắt."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_so_tan_8510f5ee",
+            "voc_di_doi_84e66934",
+            "voc_tam_cu_cdc38c50",
+            "voc_an_cu_47c70cc9",
+            "voc_nguy_co_22c76754"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc chủ đích của chỗ ở",
+          "learningOutcome": "Chuyển cách phân biệt từ ngữ sang tình huống tạm cư và an cư mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai phiếu bài tập về nơi ở tạm và phương án chỗ ở dài hạn, không có lịch thực tế. Thẻ đọc: đọc chủ đích của chỗ ở.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu A ghi chỉ dùng chỗ ở ba đêm. Nếu đang gọi tình trạng ở chỗ mới, từ nào sát nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tạm cư"
+              },
+              {
+                "id": "o2",
+                "textVi": "An cư lâu dài"
+              },
+              {
+                "id": "o3",
+                "textVi": "Định cư vĩnh viễn"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tạm cư",
+            "feedbackVi": "“Tạm cư” phù hợp với thời gian ngắn nêu rõ trong phiếu."
+          },
+          "vocabRefs": [
+            "voc_tam_cu_cdc38c50"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách nguy cơ và điều đã xảy ra",
+          "learningOutcome": "Chuyển cách phân biệt từ ngữ sang tình huống tạm cư và an cư mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai phiếu bài tập về nơi ở tạm và phương án chỗ ở dài hạn, không có lịch thực tế. Thẻ đọc: tách nguy cơ và điều đã xảy ra.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu A ghi “có nguy cơ ngập”, chưa thống kê thiệt hại. Bản tin nháp nói “mọi nhà đều thiệt hại”. Sửa thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phiếu A xác nhận mỗi nhà đều chịu thiệt hại."
+              },
+              {
+                "id": "o2",
+                "textVi": "Không có thiệt hại vì phiếu không nói đến."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phiếu A nêu nguy cơ, chưa có số liệu thiệt hại."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Phiếu A nêu nguy cơ, chưa có số liệu thiệt hại.",
+            "feedbackVi": "Nguy cơ chưa phải là thiệt hại đã ghi nhận."
+          },
+          "vocabRefs": [
+            "voc_ngap_7debf457",
+            "voc_thiet_hai_82b45385",
+            "voc_nguy_co_22c76754"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Từ sơ tán sang di dời",
+          "learningOutcome": "Chuyển cách phân biệt từ ngữ sang tình huống tạm cư và an cư mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai phiếu bài tập về nơi ở tạm và phương án chỗ ở dài hạn, không có lịch thực tế. Thẻ đọc: từ sơ tán sang di dời.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Lịch của trường hợp mới nói chuyển hẳn nơi ở thay vì rời chỗ ở trong ít ngày. Nếu chỉ thay một cụm ở tiêu đề, viết gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Sơ tán trong ba đêm"
+              },
+              {
+                "id": "o2",
+                "textVi": "Di dời lâu dài"
+              },
+              {
+                "id": "o3",
+                "textVi": "Tạm cư theo phiếu A"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Di dời lâu dài",
+            "feedbackVi": "Cụm mới phải nêu rõ việc chuyển nơi ở lâu dài."
+          },
+          "vocabRefs": [
+            "voc_so_tan_8510f5ee",
+            "voc_di_doi_84e66934"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Câu nhượng bộ có chứng cứ",
+          "learningOutcome": "Chuyển cách phân biệt từ ngữ sang tình huống tạm cư và an cư mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai phiếu bài tập về nơi ở tạm và phương án chỗ ở dài hạn, không có lịch thực tế. Thẻ đọc: câu nhượng bộ có chứng cứ.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người kể nói chỗ tạm có người trông coi nhưng họ nhớ nhà cũ. Dòng nào tóm đúng hai mặt theo lời kể?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chỗ tạm có người trông coi, nhưng họ vẫn nhớ nhà cũ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chỗ tạm có người trông coi nên họ không còn nhớ nhà."
+              },
+              {
+                "id": "o3",
+                "textVi": "Họ nhớ nhà cũ nên chỗ tạm chắc chắn không an toàn."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chỗ tạm có người trông coi, nhưng họ vẫn nhớ nhà cũ.",
+            "feedbackVi": "“Nhưng” nối hai nhận xét cùng đúng; không có dữ kiện đánh giá mức an toàn."
+          },
+          "vocabRefs": [
+            "voc_an_toan_59ae6671",
+            "voc_nhung_e5e8175e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Trường hợp không ghi thời hạn",
+          "learningOutcome": "Chuyển cách phân biệt từ ngữ sang tình huống tạm cư và an cư mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai phiếu bài tập về nơi ở tạm và phương án chỗ ở dài hạn, không có lịch thực tế. Thẻ đọc: trường hợp không ghi thời hạn.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu mới nói một hộ đã dọn sang chỗ khác, chưa rõ ở bao lâu. Chọn lời biên tập phù hợp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hộ chỉ tạm cư đúng ba đêm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hộ chắc chắn đã an cư ở chỗ mới."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hộ đã dọn đi, nhưng phiếu chưa cho biết họ sẽ ở chỗ mới bao lâu."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Hộ đã dọn đi, nhưng phiếu chưa cho biết họ sẽ ở chỗ mới bao lâu.",
+            "feedbackVi": "Câu đúng giữ điều đã biết và chỉ rõ dữ kiện còn thiếu."
+          },
+          "vocabRefs": [
+            "voc_nhung_e5e8175e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P013",
+      "planId": "node_mt_l4_flood_season/P013",
+      "theme": "Đối chiếu trải nghiệm",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đối chiếu lời người trồng lúa với thông báo và bảng số liệu mẫu.",
+      "newVocabIds": [
+        "voc_canh_bao_54af1a3f",
+        "voc_tuy_vay_5fd5521d",
+        "voc_thuy_van_dbe96eee",
+        "voc_luong_mua_07c66781",
+        "voc_luu_luong_ddb856de",
+        "voc_mua_gat_fe0f5324",
+        "voc_gat_7569ec75",
+        "voc_gat_lua_16a0c5a8"
+      ],
+      "slides": [
+        {
+          "id": "P013-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai tiếng nói ở đầu mùa gặt",
+          "learningOutcome": "Đối chiếu lời người trồng lúa với thông báo và bảng số liệu mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng thủy văn giả định cạnh lịch mùa gặt của hai hộ và mẩu cảnh báo bài tập.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_nam",
+              "textVi": "Nhà cô dời ngày gặt lúa vì chỗ vào ruộng có nước. Dì Út vẫn gặt theo lịch vì lối ruộng nhà dì còn khô."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu sẽ để bảng lượng mưa và lưu lượng ở một chỗ khác, để người đọc khỏi lẫn với lời hai nhà."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ruong_c93d8038",
+            "voc_luong_mua_07c66781",
+            "voc_luu_luong_ddb856de",
+            "voc_mua_gat_fe0f5324",
+            "voc_gat_7569ec75",
+            "voc_gat_lua_16a0c5a8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Điểm giống, điểm khác",
+          "learningOutcome": "Đối chiếu lời người trồng lúa với thông báo và bảng số liệu mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng thủy văn giả định cạnh lịch mùa gặt của hai hộ và mẩu cảnh báo bài tập. Thẻ đọc: điểm giống, điểm khác.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cả hai nhà đều nói về mùa gặt. Điều khác nhau nào được nêu trực tiếp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô Năm đã gặt xong từ lâu, dì Út chưa trồng lúa."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai nhà đều dời ngày gặt vì cùng một lối vào."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô Năm dời ngày gặt, dì Út vẫn giữ lịch."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cô Năm dời ngày gặt, dì Út vẫn giữ lịch.",
+            "feedbackVi": "Lịch thay đổi ở một nhà, còn nhà kia giữ lịch."
+          },
+          "vocabRefs": [
+            "voc_mua_gat_fe0f5324",
+            "voc_gat_7569ec75"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân nguồn của thông tin",
+          "learningOutcome": "Đối chiếu lời người trồng lúa với thông báo và bảng số liệu mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng thủy văn giả định cạnh lịch mùa gặt của hai hộ và mẩu cảnh báo bài tập. Thẻ đọc: phân nguồn của thông tin.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản thủy văn có cột “lượng mưa” và “lưu lượng”, còn lời cô nói về lối vào ruộng. Câu nào chỉ thuộc lời cô?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lưu lượng được ghi ở cột thứ hai."
+              },
+              {
+                "id": "o2",
+                "textVi": "Lối vào ruộng nhà cô có nước."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lượng mưa được ghi theo từng mốc."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Lối vào ruộng nhà cô có nước.",
+            "feedbackVi": "Cô kể về nơi mình quan sát, còn hai dữ kiện kia là thông tin trình bày của bảng."
+          },
+          "vocabRefs": [
+            "voc_ruong_c93d8038",
+            "voc_thuy_van_dbe96eee",
+            "voc_luong_mua_07c66781",
+            "voc_luu_luong_ddb856de"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Một mẩu cảnh báo",
+          "learningOutcome": "Đối chiếu lời người trồng lúa với thông báo và bảng số liệu mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng thủy văn giả định cạnh lịch mùa gặt của hai hộ và mẩu cảnh báo bài tập. Thẻ đọc: một mẩu cảnh báo.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu tập đọc ghi “cảnh báo lối thấp có thể có nước”. Cô nói “lối nhà cô đã có nước”. Sự khác biệt quan trọng là gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một lời nêu khả năng, một lời kể điều đã thấy tại một nơi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả hai đều chứng minh mọi lối đã ngập."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai lời trái hẳn nhau nên phải bỏ một lời."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Một lời nêu khả năng, một lời kể điều đã thấy tại một nơi.",
+            "feedbackVi": "“Có thể” chỉ khả năng; lời cô giới hạn ở nơi đã quan sát."
+          },
+          "vocabRefs": [
+            "voc_canh_bao_54af1a3f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc từ nối trong bản tóm tắt",
+          "learningOutcome": "Đối chiếu lời người trồng lúa với thông báo và bảng số liệu mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng thủy văn giả định cạnh lịch mùa gặt của hai hộ và mẩu cảnh báo bài tập. Thẻ đọc: đọc từ nối trong bản tóm tắt.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản ghi “Cô Năm dời ngày gặt. Tuy vậy, dì Út giữ lịch cũ.” Tác dụng của “tuy vậy” là gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cho biết dì Út đổi lịch vì cô Năm đã đổi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cho biết hai nhà thống nhất dời lịch."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đặt lời của dì Út cạnh một kết quả khác ở nhà cô Năm."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Đặt lời của dì Út cạnh một kết quả khác ở nhà cô Năm.",
+            "feedbackVi": "“Tuy vậy” báo sự tương phản giữa hai quyết định."
+          },
+          "vocabRefs": [
+            "voc_tuy_vay_5fd5521d",
+            "voc_gat_7569ec75"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thêm lời của nhà thứ ba",
+          "learningOutcome": "Đối chiếu lời người trồng lúa với thông báo và bảng số liệu mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng thủy văn giả định cạnh lịch mùa gặt của hai hộ và mẩu cảnh báo bài tập. Thẻ đọc: thêm lời của nhà thứ ba.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhà thứ ba giữ lịch gặt như dì Út, nhưng họ không quan sát lối vào ruộng. Câu nào đối chiếu đúng điểm chung và lý do chưa rõ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hai nhà giữ lịch vì lối vào ruộng của cả hai đều khô."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai nhà đều giữ lịch, nhưng chỉ dì Út nói lối vào ruộng còn khô."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dì Út giữ lịch còn nhà thứ ba dời lịch vì lối vào có nước."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Hai nhà đều giữ lịch, nhưng chỉ dì Út nói lối vào ruộng còn khô.",
+            "feedbackVi": "Giữ lịch là điểm chung; điều kiện lối đi chỉ được mô tả trong lời dì Út."
+          },
+          "vocabRefs": [
+            "voc_ruong_c93d8038",
+            "voc_nhung_e5e8175e",
+            "voc_gat_7569ec75"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P014",
+      "planId": "node_mt_l4_flood_season/P014",
+      "theme": "Đối chiếu trải nghiệm",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo hai lời kể về canh tác và đánh bắt mà không gộp nghề hoặc nguyên nhân.",
+      "newVocabIds": [
+        "voc_lua_2eaebd26",
+        "voc_lua_non_cea654dd",
+        "voc_bat_loi_a1eef0c8",
+        "voc_hoa_mau_fc4838eb",
+        "voc_gieo_trong_8baa9b15",
+        "voc_chan_nuoi_adf5b8b7",
+        "voc_danh_bat_d6204dd8",
+        "voc_ngu_cu_96d286e2"
+      ],
+      "slides": [
+        {
+          "id": "P014-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhắc lại bức tranh sinh kế",
+          "learningOutcome": "Tái tạo hai lời kể về canh tác và đánh bắt mà không gộp nghề hoặc nguyên nhân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn ghi âm giả định có phiếu ruộng lúa non và phiếu ngư cụ của hộ đánh bắt.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_nam",
+              "textVi": "Nhà cô đang có lúa non nên quan tâm lối ra ruộng. Hộ bên kia chủ yếu đánh bắt, chú ấy nói về ngư cụ và thời điểm ra bến."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu sẽ trình bày mỗi nhà một câu rồi đặt chúng cạnh nhau."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ruong_c93d8038",
+            "voc_lua_2eaebd26",
+            "voc_lua_non_cea654dd",
+            "voc_danh_bat_d6204dd8",
+            "voc_ngu_cu_96d286e2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P014-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn mục cho lời nhà cô",
+          "learningOutcome": "Tái tạo hai lời kể về canh tác và đánh bắt mà không gộp nghề hoặc nguyên nhân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn ghi âm giả định có phiếu ruộng lúa non và phiếu ngư cụ của hộ đánh bắt. Thẻ đọc: chọn mục cho lời nhà cô.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản chép có hai đề mục “Gieo trồng” và “Đánh bắt”. Lời về lúa non nằm ở mục nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đánh bắt"
+              },
+              {
+                "id": "o2",
+                "textVi": "Gieo trồng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chăn nuôi"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Gieo trồng",
+            "feedbackVi": "Lúa non là cây đang trồng, nên thuộc lời kể về gieo trồng."
+          },
+          "vocabRefs": [
+            "voc_lua_2eaebd26",
+            "voc_lua_non_cea654dd",
+            "voc_gieo_trong_8baa9b15",
+            "voc_danh_bat_d6204dd8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P014-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhớ đúng tên nhóm đồ",
+          "learningOutcome": "Tái tạo hai lời kể về canh tác và đánh bắt mà không gộp nghề hoặc nguyên nhân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn ghi âm giả định có phiếu ruộng lúa non và phiếu ngư cụ của hộ đánh bắt. Thẻ đọc: nhớ đúng tên nhóm đồ.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người đánh bắt nói họ soạn ngư cụ trước khi ra bến. Nếu tóm tắt thành “chuẩn bị đồ để làm nghề”, tên chung nào giữ được nghề đã nói?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ngư cụ"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hoa màu"
+              },
+              {
+                "id": "o3",
+                "textVi": "Lương thực"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ngư cụ",
+            "feedbackVi": "“Ngư cụ” gọi các dụng cụ phục vụ nghề đánh bắt."
+          },
+          "vocabRefs": [
+            "voc_danh_bat_d6204dd8",
+            "voc_ngu_cu_96d286e2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P014-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối hai lời với “còn”",
+          "learningOutcome": "Tái tạo hai lời kể về canh tác và đánh bắt mà không gộp nghề hoặc nguyên nhân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn ghi âm giả định có phiếu ruộng lúa non và phiếu ngư cụ của hộ đánh bắt. Thẻ đọc: nối hai lời với “còn”.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một hộ nói nước dâng gây bất lợi cho lối ra ruộng, hộ khác kể có thêm thời gian chuẩn bị ngư cụ. Chọn cách ghép giữ đúng hai người.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cả hai hộ gặp cùng một bất lợi khi chăn nuôi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hộ đánh bắt chuẩn bị vì nhà cô đi ra ruộng khó khăn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhà cô gặp bất lợi khi ra ruộng, còn hộ đánh bắt có thêm thời gian chuẩn bị."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nhà cô gặp bất lợi khi ra ruộng, còn hộ đánh bắt có thêm thời gian chuẩn bị.",
+            "feedbackVi": "“Còn” đặt hai lời cạnh nhau mà không tự tạo quan hệ nguyên nhân."
+          },
+          "vocabRefs": [
+            "voc_nuoc_dang_dbe4f9f2",
+            "voc_ruong_c93d8038",
+            "voc_bat_loi_a1eef0c8",
+            "voc_danh_bat_d6204dd8",
+            "voc_ngu_cu_96d286e2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P014-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn dòng chưa có lời chứng",
+          "learningOutcome": "Tái tạo hai lời kể về canh tác và đánh bắt mà không gộp nghề hoặc nguyên nhân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn ghi âm giả định có phiếu ruộng lúa non và phiếu ngư cụ của hộ đánh bắt. Thẻ đọc: chọn dòng chưa có lời chứng.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản ghi chỉ có lời về lúa và đánh bắt. Đề mục nào cần tìm thêm người kể trước khi viết một nhận xét?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lúa non"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chăn nuôi"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ngư cụ"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chăn nuôi",
+            "feedbackVi": "Bản ghi chưa có hộ nào nói về chăn nuôi."
+          },
+          "vocabRefs": [
+            "voc_lua_2eaebd26",
+            "voc_chan_nuoi_adf5b8b7",
+            "voc_danh_bat_d6204dd8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P014-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục tên cây sau khi đổi phiếu",
+          "learningOutcome": "Tái tạo hai lời kể về canh tác và đánh bắt mà không gộp nghề hoặc nguyên nhân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn ghi âm giả định có phiếu ruộng lúa non và phiếu ngư cụ của hộ đánh bắt. Thẻ đọc: khôi phục tên cây sau khi đổi phiếu.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu mới không ghi riêng cây lúa mà ghi chung “hoa màu”. Biên tập viên điều chỉnh câu mở đầu thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hộ này đang nói về hoa màu họ gieo trồng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hộ này chỉ đang nói về lúa non."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hộ này chuẩn bị ngư cụ để đánh bắt."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Hộ này đang nói về hoa màu họ gieo trồng.",
+            "feedbackVi": "Giữ phạm vi rộng của “hoa màu” thay vì tự chỉ định cây lúa."
+          },
+          "vocabRefs": [
+            "voc_lua_2eaebd26",
+            "voc_hoa_mau_fc4838eb",
+            "voc_gieo_trong_8baa9b15"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P015",
+      "planId": "node_mt_l4_flood_season/P015",
+      "theme": "Đối chiếu trải nghiệm",
+      "mode": "Biến đổi",
+      "learningOutcome": "So sánh lời kể khi đổi đối tượng quan sát và giữ đúng mặt tiêu cực được nêu.",
+      "newVocabIds": [
+        "voc_luoi_cbd19ae5",
+        "voc_luoi_ca_78858c4f",
+        "voc_tha_luoi_2f06c1d2",
+        "voc_keo_luoi_54893ede",
+        "voc_giang_luoi_3623c2a7",
+        "voc_ca_dong_48b64084",
+        "voc_ca_linh_f80410e2",
+        "voc_mat_tieu_cuc_9c13f8fe"
+      ],
+      "slides": [
+        {
+          "id": "P015-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi vị trí và cách kể chuyện đánh bắt",
+          "learningOutcome": "So sánh lời kể khi đổi đối tượng quan sát và giữ đúng mặt tiêu cực được nêu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai lời kể có ảnh lưới và sổ ghi các loại cá tại hai điểm thu mẫu.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_nam",
+              "textVi": "Bác Tư kể có lần kéo lưới lên thấy cá linh. Ở khúc khác, cô kéo lưới lên thì thấy có ít cá đồng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu sẽ ghi rõ ai kể, ở đâu và họ gọi tên cá cụ thể đến mức nào."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_danh_bat_d6204dd8",
+            "voc_luoi_cbd19ae5",
+            "voc_tha_luoi_2f06c1d2",
+            "voc_keo_luoi_54893ede",
+            "voc_ca_dong_48b64084",
+            "voc_ca_linh_f80410e2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P015-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi từ tên chung sang cụ thể",
+          "learningOutcome": "So sánh lời kể khi đổi đối tượng quan sát và giữ đúng mặt tiêu cực được nêu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai lời kể có ảnh lưới và sổ ghi các loại cá tại hai điểm thu mẫu. Thẻ đọc: đổi từ tên chung sang cụ thể.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bảng A ghi “cá đồng”, bảng B ghi “cá linh”. Nếu được giao trích bảng B, câu nào sát hơn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bảng B ghi cá linh."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bảng B ghi mọi loại cá đồng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bảng B xác nhận cả hai nơi đều có cá linh."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bảng B ghi cá linh.",
+            "feedbackVi": "Tên cụ thể chỉ có trong bảng B; không suy ra thông tin cho bảng A."
+          },
+          "vocabRefs": [
+            "voc_ca_dong_48b64084",
+            "voc_ca_linh_f80410e2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P015-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hai thao tác ngược chiều",
+          "learningOutcome": "So sánh lời kể khi đổi đối tượng quan sát và giữ đúng mặt tiêu cực được nêu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai lời kể có ảnh lưới và sổ ghi các loại cá tại hai điểm thu mẫu. Thẻ đọc: hai thao tác ngược chiều.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh cũ là lúc thả lưới, ảnh mới chụp lúc đưa lưới lên. Đổi chú thích thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thả lưới xuống."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bắt đầu giăng lưới."
+              },
+              {
+                "id": "o3",
+                "textVi": "Kéo lưới lên."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Kéo lưới lên.",
+            "feedbackVi": "“Kéo lưới lên” gọi đúng hướng thao tác của ảnh mới."
+          },
+          "vocabRefs": [
+            "voc_luoi_cbd19ae5",
+            "voc_tha_luoi_2f06c1d2",
+            "voc_keo_luoi_54893ede"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P015-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khi chỉ còn tên dụng cụ",
+          "learningOutcome": "So sánh lời kể khi đổi đối tượng quan sát và giữ đúng mặt tiêu cực được nêu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai lời kể có ảnh lưới và sổ ghi các loại cá tại hai điểm thu mẫu. Thẻ đọc: khi chỉ còn tên dụng cụ.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tờ phiếu mất động từ nhưng còn dòng “lưới cá”. Câu nào giữ điều xác nhận được?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phiếu khẳng định họ đang giăng lưới."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phiếu cho biết có lưới cá, chưa rõ đang thực hiện thao tác nào."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phiếu xác nhận họ vừa kéo lưới lên đầy cá."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Phiếu cho biết có lưới cá, chưa rõ đang thực hiện thao tác nào.",
+            "feedbackVi": "Tên dụng cụ một mình không cho biết thao tác hoặc kết quả."
+          },
+          "vocabRefs": [
+            "voc_nhung_e5e8175e",
+            "voc_luoi_cbd19ae5",
+            "voc_luoi_ca_78858c4f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P015-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mặt tiêu cực của ai?",
+          "learningOutcome": "So sánh lời kể khi đổi đối tượng quan sát và giữ đúng mặt tiêu cực được nêu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai lời kể có ảnh lưới và sổ ghi các loại cá tại hai điểm thu mẫu. Thẻ đọc: mặt tiêu cực của ai?.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bác Tư nói đi đặt lưới xa hơn; cô Năm nói tốn thêm thời gian sửa lưới rách. Câu đối chiếu mới nào giữ trọn cả hai ý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bác Tư phải đi xa hơn, còn cô Năm tốn thêm thời gian sửa lưới."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả hai đều chỉ than đi xa hơn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô Năm phải đi xa vì bác Tư làm rách lưới."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bác Tư phải đi xa hơn, còn cô Năm tốn thêm thời gian sửa lưới.",
+            "feedbackVi": "Hai người nêu hai bất tiện khác nhau."
+          },
+          "vocabRefs": [
+            "voc_bat_tien_b708387e",
+            "voc_luoi_cbd19ae5",
+            "voc_mat_tieu_cuc_9c13f8fe"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P015-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thêm chuyện thứ ba",
+          "learningOutcome": "So sánh lời kể khi đổi đối tượng quan sát và giữ đúng mặt tiêu cực được nêu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai lời kể có ảnh lưới và sổ ghi các loại cá tại hai điểm thu mẫu. Thẻ đọc: thêm chuyện thứ ba.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người thứ ba nói họ giăng lưới gần bến nhưng sổ không ghi được cá gì. Chọn câu thêm vào bài tóm tắt.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Người thứ ba giăng lưới nên chắc chắn được cá linh."
+              },
+              {
+                "id": "o2",
+                "textVi": "Người thứ ba kéo lưới ở xa bến."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người thứ ba giăng lưới gần bến, chưa rõ đã bắt được loại cá nào."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Người thứ ba giăng lưới gần bến, chưa rõ đã bắt được loại cá nào.",
+            "feedbackVi": "Câu đúng không suy ra sản lượng hay loài cá từ chỗ giăng lưới."
+          },
+          "vocabRefs": [
+            "voc_nhung_e5e8175e",
+            "voc_luoi_cbd19ae5",
+            "voc_giang_luoi_3623c2a7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P016",
+      "planId": "node_mt_l4_flood_season/P016",
+      "theme": "Đối chiếu trải nghiệm",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Chuyển cách lập luận cân bằng sang lời kể mới và giữ rõ nguồn của từng ý.",
+      "newVocabIds": [
+        "voc_rau_dong_15752be6",
+        "voc_nguon_loi_8b3e84c0",
+        "voc_nguon_song_1f4d90db",
+        "voc_san_vat_6bd91788",
+        "voc_me_ca_f9a28dab",
+        "voc_tuy_nhien_4cd8e704",
+        "voc_co_hoi_ba950d4b",
+        "voc_tap_quan_37d3578b"
+      ],
+      "slides": [
+        {
+          "id": "P016-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đưa hai mặt sang một lịch theo mùa khác",
+          "learningOutcome": "Chuyển cách lập luận cân bằng sang lời kể mới và giữ rõ nguồn của từng ý.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai phiếu học tập về rau đồng và mẻ cá, cạnh bảng so sánh cơ hội và bất tiện.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_nam",
+              "textVi": "Có nhà kể rau đồng và mẻ cá là sản vật theo mùa. Cô cũng nghe một nhà nói đường đi khó hơn, chớ ai cũng được lợi như nhau đâu."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu sẽ đặt hai lời cạnh nhau để phân biệt nguồn sống của từng nhà với chuyện đi lại."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_di_lai_037caebd",
+            "voc_rau_dong_15752be6",
+            "voc_nguon_song_1f4d90db",
+            "voc_san_vat_6bd91788",
+            "voc_me_ca_f9a28dab"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P016-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cơ hội phụ thuộc vào ai?",
+          "learningOutcome": "Chuyển cách lập luận cân bằng sang lời kể mới và giữ rõ nguồn của từng ý.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai phiếu học tập về rau đồng và mẻ cá, cạnh bảng so sánh cơ hội và bất tiện. Thẻ đọc: cơ hội phụ thuộc vào ai?.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhà A gọi mẻ cá mùa nước là một cơ hội bán thêm. Nhà B không bán cá và chỉ nói đường khó đi. Tít nào cân bằng nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mùa nước đem doanh thu cao cho tất cả các nhà."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mùa nước chỉ làm mọi nhà đi lại khó khăn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mùa nước mở cơ hội cho một hộ, trong khi hộ khác kể chuyện đi lại khó hơn."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mùa nước mở cơ hội cho một hộ, trong khi hộ khác kể chuyện đi lại khó hơn.",
+            "feedbackVi": "Dữ kiện chỉ cho phép gắn cơ hội với hộ A và nhận xét đi lại với hộ B."
+          },
+          "vocabRefs": [
+            "voc_di_lai_037caebd",
+            "voc_me_ca_f9a28dab",
+            "voc_co_hoi_ba950d4b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P016-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nguồn lợi và nguồn sống",
+          "learningOutcome": "Chuyển cách lập luận cân bằng sang lời kể mới và giữ rõ nguồn của từng ý.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai phiếu học tập về rau đồng và mẻ cá, cạnh bảng so sánh cơ hội và bất tiện. Thẻ đọc: nguồn lợi và nguồn sống.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản kể A ghi “rau đồng là nguồn lợi theo mùa”; bản B ghi “bán cá là nguồn sống chính của gia đình”. Cụm nào cần giữ nguyên từ lời B để tránh biến sinh kế thường ngày thành một món thu thêm theo mùa?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "nguồn lợi theo mùa"
+              },
+              {
+                "id": "o2",
+                "textVi": "nguồn sống chính"
+              },
+              {
+                "id": "o3",
+                "textVi": "sản vật trưng bày"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "nguồn sống chính",
+            "feedbackVi": "“Nguồn sống chính” nêu tầm quan trọng với gia đình B. Lời A có phạm vi khác, chỉ nói một nguồn lợi theo mùa."
+          },
+          "vocabRefs": [
+            "voc_rau_dong_15752be6",
+            "voc_nguon_loi_8b3e84c0",
+            "voc_nguon_song_1f4d90db"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P016-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gỡ câu nhân quả vội",
+          "learningOutcome": "Chuyển cách lập luận cân bằng sang lời kể mới và giữ rõ nguồn của từng ý.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai phiếu học tập về rau đồng và mẻ cá, cạnh bảng so sánh cơ hội và bất tiện. Thẻ đọc: gỡ câu nhân quả vội.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cô kể có gia đình điều chỉnh tập quán đi chợ vào mùa nước, nhưng chưa cho biết vì sao. Chọn cách viết chính xác.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một gia đình đổi tập quán đi chợ. Lời kể chưa nêu lý do đổi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Một gia đình đổi tập quán vì đánh bắt được mẻ cá lớn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mọi nhà phải đổi tập quán vì rau đồng bán chạy."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Một gia đình đổi tập quán đi chợ. Lời kể chưa nêu lý do đổi.",
+            "feedbackVi": "Lời kể chỉ xác nhận thay đổi, không cung cấp nguyên nhân."
+          },
+          "vocabRefs": [
+            "voc_nhung_e5e8175e",
+            "voc_tap_quan_37d3578b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P016-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối hai lời với “tuy nhiên”",
+          "learningOutcome": "Chuyển cách lập luận cân bằng sang lời kể mới và giữ rõ nguồn của từng ý.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai phiếu học tập về rau đồng và mẻ cá, cạnh bảng so sánh cơ hội và bất tiện. Thẻ đọc: nối hai lời với “tuy nhiên”.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ở xóm vùng đồi, người bán kể mùa thu hoạch rau đông khách. Người giao hàng kể dốc trơn khiến chuyến đi lâu hơn. Chọn câu nêu lợi ích và bất tiện mà không gán chúng cho cùng một người.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mặc dù mùa thu hoạch giúp quầy rau đông khách, người giao hàng vẫn mất thêm thời gian vì dốc trơn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Người bán tranh thủ dốc trơn để thu hút thêm khách."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mùa thu hoạch làm cả người bán lẫn người giao mất khách."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mặc dù mùa thu hoạch giúp quầy rau đông khách, người giao hàng vẫn mất thêm thời gian vì dốc trơn.",
+            "feedbackVi": "Lợi ích thuộc quầy rau, bất tiện thuộc người giao; nguyên nhân dốc trơn chỉ giải thích thời gian giao hàng."
+          },
+          "vocabRefs": [
+            "voc_kho_khan_61b1dfcb",
+            "voc_tuy_nhien_4cd8e704"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P016-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tóm tắt hai lời kể về mùa mưa ở vùng đồi",
+          "learningOutcome": "Tự đối chiếu lời nói với dữ kiện và lời mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai phiếu học tập về rau đồng và mẻ cá, cạnh bảng so sánh cơ hội và bất tiện. Thẻ tổng kết gồm yêu cầu tự nói và lời mẫu.",
+            "characters": [
+              {
+                "id": "co_nam",
+                "role": "nông dân trong lời kể minh họa"
+              },
+              {
+                "id": "alex",
+                "role": "người phỏng vấn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_mac_du_d34625a5",
+            "voc_du_d01d853e",
+            "voc_thuan_loi_6593bfa3",
+            "voc_bat_tien_b708387e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "selfAssessment": {
+            "promptVi": "Người bán kể mưa giúp vườn đỡ khô, còn người giao hàng nói đường đất trơn làm chuyến đi lâu hơn. Nói hai hoặc ba câu ghi rõ ai kể, điều thuận lợi và điều bất tiện. Dùng một câu nhượng bộ rồi tự kiểm xem có thêm chi tiết nào ngoài lời kể không.",
+            "rubricVi": [
+              "Gắn đúng ý với từng người kể.",
+              "Giữ đủ kết quả thuận lợi và bất tiện.",
+              "Dùng mặc dù… nhưng/vẫn đúng quan hệ nhượng bộ.",
+              "Chỉ nêu nguyên nhân có trong tư liệu."
+            ],
+            "scoring": "unscored"
+          }
+        }
+      ]
+    }
+  ]
+}

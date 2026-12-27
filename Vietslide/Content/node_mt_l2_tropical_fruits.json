@@ -1,0 +1,3648 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_mt_l2_tropical_fruits",
+    "arcId": "arc_mekong_delta",
+    "parentId": "node_mt_l1_floating_market",
+    "layer": 2,
+    "cefrLevel": "A2",
+    "accessTier": "PRO",
+    "passThresholdPct": 75,
+    "titleVi": "Trái cây miệt vườn & Cân đo",
+    "plannedSessions": 9,
+    "plannedSlides": 54,
+    "plannedNewVocabulary": 74,
+    "sceneAssetId": "scene_mekong_market",
+    "characterAssetIds": [
+      "alex",
+      "co_ba"
+    ],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Deferred; no URLs or generated audio are included.",
+    "visuals": "Scene ID is an unverified production brief; no media is claimed as present.",
+    "vocabulary": "New IDs follow the catalog assignments; all content remains draft.",
+    "assessment": "Each session uses scene comprehension, recognition, detail inference, sentence building, and transfer. Final slide is a report-only summary placeholder with no score claim.",
+    "runtimeAlignment": "Interaction payloads are draft authoring data; runtime mapping and specialist review remain pending."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_mt_l2_tropical_fruits/P001",
+      "theme": "Tên trái cây",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên.",
+      "newVocabIds": [
+        "voc_xoai_ba2af9b3",
+        "voc_xoai_xanh_b4d91770",
+        "voc_xoai_chin_e203ea89",
+        "voc_chuoi_9885a7fb",
+        "voc_chuoi_cau_42d3f9f0",
+        "voc_chuoi_su_6af4f20d",
+        "voc_chuoi_tieu_a96acb87",
+        "voc_sau_rieng_0a0bbf68"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên trái cây: Gặp trong cảnh",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Gặp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh tên trái cây trên ghe hàng ở chợ nổi Cần Thơ; đây là brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, cho con hỏi loại xoài chín này."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Ừ, con coi kỹ rồi nói cô nghe nghen."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Con muốn mua xoài chín."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Được con, cô cân rồi báo lại cho con."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_xoai_ba2af9b3",
+            "voc_xoai_xanh_b4d91770",
+            "voc_xoai_chin_e203ea89",
+            "voc_chuoi_9885a7fb",
+            "voc_chuoi_cau_42d3f9f0",
+            "voc_chuoi_su_6af4f20d",
+            "voc_chuoi_tieu_a96acb87",
+            "voc_sau_rieng_0a0bbf68"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "PronounMapSlide",
+          "titleVi": "Đọc đúng ý: Tên trái cây",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Đọc đúng ý: Tên trái cây.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh tên trái cây với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, cho con hỏi loại xoài chín này."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Ừ, con coi kỹ rồi nói cô nghe nghen."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lời “Cô ơi, cho con hỏi loại xoài chín này.”, câu đáp nào tiếp nối tự nhiên?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ừ, con coi kỹ rồi nói cô nghe nghen."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi không mua món này."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghe đã rời bến rồi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ừ, con coi kỹ rồi nói cô nghe nghen.",
+            "feedbackVi": "Câu trả lời tiếp ngay sau lời hỏi trong cảnh."
+          },
+          "vocabRefs": [
+            "voc_xoai_ba2af9b3",
+            "voc_xoai_xanh_b4d91770",
+            "voc_xoai_chin_e203ea89",
+            "voc_chuoi_9885a7fb",
+            "voc_chuoi_cau_42d3f9f0",
+            "voc_chuoi_su_6af4f20d",
+            "voc_chuoi_tieu_a96acb87",
+            "voc_sau_rieng_0a0bbf68"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Nghe nhận diện: Tên trái cây",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Nghe nhận diện: Tên trái cây.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh tên trái cây với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cô ơi, cho con hỏi loại xoài chín này."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Ừ, con coi kỹ rồi nói cô nghe nghen."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Cô ơi, cho con hỏi loại xoài chín này.”, từ/cụm nào thuộc từ mới của phiên và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "xoài chín"
+              },
+              {
+                "id": "o2",
+                "textVi": "măng cụt"
+              },
+              {
+                "id": "o3",
+                "textVi": "dưa hấu"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "xoài chín",
+            "feedbackVi": "“xoài chín” xuất hiện nguyên văn trong câu đã trích."
+          },
+          "vocabRefs": [
+            "voc_xoai_ba2af9b3",
+            "voc_xoai_xanh_b4d91770",
+            "voc_xoai_chin_e203ea89",
+            "voc_chuoi_9885a7fb",
+            "voc_chuoi_cau_42d3f9f0",
+            "voc_chuoi_su_6af4f20d",
+            "voc_chuoi_tieu_a96acb87",
+            "voc_sau_rieng_0a0bbf68"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Hiểu chi tiết: Tên trái cây",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Hiểu chi tiết: Tên trái cây.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh tên trái cây với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, cho con hỏi loại xoài chín này."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Ừ, con coi kỹ rồi nói cô nghe nghen."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Theo đoạn hội thoại, người bán đã làm gì hoặc sẽ làm gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Được con, cô cân rồi báo lại cho con."
+              },
+              {
+                "id": "o2",
+                "textVi": "Người bán rời khỏi ghe ngay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người mua đổi sang hỏi đường."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Được con, cô cân rồi báo lại cho con.",
+            "feedbackVi": "Lượt lời cuối cho biết đúng hành động của người bán."
+          },
+          "vocabRefs": [
+            "voc_xoai_ba2af9b3",
+            "voc_xoai_xanh_b4d91770",
+            "voc_xoai_chin_e203ea89",
+            "voc_chuoi_9885a7fb",
+            "voc_chuoi_cau_42d3f9f0",
+            "voc_chuoi_su_6af4f20d",
+            "voc_chuoi_tieu_a96acb87",
+            "voc_sau_rieng_0a0bbf68"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Lắp câu: Tên trái cây",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Lắp câu: Tên trái cây.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh tên trái cây với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cô ơi, cho con hỏi loại xoài chín này."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Ừ, con coi kỹ rồi nói cô nghe nghen."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Câu nào giữ đúng ý “Con muốn mua xoài chín.”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Con muốn mua xoài chín."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi không hỏi gì cả."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghe đã rời bến rồi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Con muốn mua xoài chín.",
+            "feedbackVi": "Câu đúng giữ nguyên ý và cách xưng hô trong cảnh."
+          },
+          "vocabRefs": [
+            "voc_xoai_ba2af9b3",
+            "voc_xoai_xanh_b4d91770",
+            "voc_xoai_chin_e203ea89",
+            "voc_chuoi_9885a7fb",
+            "voc_chuoi_cau_42d3f9f0",
+            "voc_chuoi_su_6af4f20d",
+            "voc_chuoi_tieu_a96acb87",
+            "voc_sau_rieng_0a0bbf68"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi tình huống: Tên trái cây",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Đổi tình huống: Tên trái cây.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh tên trái cây với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, cho con hỏi loại xoài chín này."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Ừ, con coi kỹ rồi nói cô nghe nghen."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Nếu đổi tình huống, câu nào vẫn lịch sự và rõ ý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô ơi, cho con hỏi xoài xanh này."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đưa đây, tôi lấy ngay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Không cần nói gì với người bán."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô ơi, cho con hỏi xoài xanh này.",
+            "feedbackVi": "Câu đúng giữ cách hỏi lịch sự trong tình huống mới."
+          },
+          "vocabRefs": [
+            "voc_xoai_ba2af9b3",
+            "voc_xoai_xanh_b4d91770",
+            "voc_xoai_chin_e203ea89",
+            "voc_chuoi_9885a7fb",
+            "voc_chuoi_cau_42d3f9f0",
+            "voc_chuoi_su_6af4f20d",
+            "voc_chuoi_tieu_a96acb87",
+            "voc_sau_rieng_0a0bbf68"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_mt_l2_tropical_fruits/P002",
+      "theme": "Tên trái cây",
+      "mode": "Tái tạo",
+      "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên.",
+      "newVocabIds": [
+        "voc_mit_e4d73021",
+        "voc_tram_gam_15382588",
+        "voc_mit_dai_3c12736f",
+        "voc_mit_mat_0bdf40f3",
+        "voc_chom_chom_07055583",
+        "voc_mang_cut_2f1776da",
+        "voc_vai_thieu_8fc2c090",
+        "voc_oi_1a47a21b"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên trái cây: Gặp trong cảnh",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Gặp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh tên trái cây trên ghe hàng ở chợ nổi Cần Thơ; đây là brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, cho con hỏi loại mít dai này."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Mít này là mít dai, con xem thử nghen."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Con muốn mua một ít chôm chôm nữa."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Được con, cô cân rồi báo lại cho con."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_mit_e4d73021",
+            "voc_tram_gam_15382588",
+            "voc_mit_dai_3c12736f",
+            "voc_mit_mat_0bdf40f3",
+            "voc_chom_chom_07055583",
+            "voc_mang_cut_2f1776da",
+            "voc_vai_thieu_8fc2c090",
+            "voc_oi_1a47a21b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "PronounMapSlide",
+          "titleVi": "Đọc đúng ý: Tên trái cây",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Đọc đúng ý: Tên trái cây.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh tên trái cây với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, cho con hỏi loại mít dai này."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Mít này là mít dai, con xem thử nghen."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lời “Cô ơi, cho con hỏi loại mít dai này.”, câu đáp nào tiếp nối tự nhiên?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mít này là mít dai, con xem thử nghen."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi không mua món này."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghe đã rời bến rồi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mít này là mít dai, con xem thử nghen.",
+            "feedbackVi": "Câu trả lời tiếp ngay sau lời hỏi trong cảnh."
+          },
+          "vocabRefs": [
+            "voc_mit_e4d73021",
+            "voc_tram_gam_15382588",
+            "voc_mit_dai_3c12736f",
+            "voc_mit_mat_0bdf40f3",
+            "voc_chom_chom_07055583",
+            "voc_mang_cut_2f1776da",
+            "voc_vai_thieu_8fc2c090",
+            "voc_oi_1a47a21b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Nghe nhận diện: Tên trái cây",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Nghe nhận diện: Tên trái cây.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh tên trái cây với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cô ơi, cho con hỏi loại mít dai này."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Mít này là mít dai, con xem thử nghen."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Cô ơi, cho con hỏi loại mít dai này.”, từ/cụm nào thuộc từ mới của phiên và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "mít dai"
+              },
+              {
+                "id": "o2",
+                "textVi": "măng cụt"
+              },
+              {
+                "id": "o3",
+                "textVi": "dưa hấu"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "mít dai",
+            "feedbackVi": "“mít dai” xuất hiện nguyên văn trong câu đã trích."
+          },
+          "vocabRefs": [
+            "voc_mit_e4d73021",
+            "voc_tram_gam_15382588",
+            "voc_mit_dai_3c12736f",
+            "voc_mit_mat_0bdf40f3",
+            "voc_chom_chom_07055583",
+            "voc_mang_cut_2f1776da",
+            "voc_vai_thieu_8fc2c090",
+            "voc_oi_1a47a21b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Hiểu chi tiết: Tên trái cây",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Hiểu chi tiết: Tên trái cây.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh tên trái cây với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, cho con hỏi loại mít dai này."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Mít này là mít dai, con xem thử nghen."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Theo đoạn hội thoại, người bán đã làm gì hoặc sẽ làm gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Được con, cô cân rồi báo lại cho con."
+              },
+              {
+                "id": "o2",
+                "textVi": "Người bán rời khỏi ghe ngay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người mua đổi sang hỏi đường."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Được con, cô cân rồi báo lại cho con.",
+            "feedbackVi": "Lượt lời cuối cho biết đúng hành động của người bán."
+          },
+          "vocabRefs": [
+            "voc_mit_e4d73021",
+            "voc_tram_gam_15382588",
+            "voc_mit_dai_3c12736f",
+            "voc_mit_mat_0bdf40f3",
+            "voc_chom_chom_07055583",
+            "voc_mang_cut_2f1776da",
+            "voc_vai_thieu_8fc2c090",
+            "voc_oi_1a47a21b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Lắp câu: Tên trái cây",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Lắp câu: Tên trái cây.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh tên trái cây với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cô ơi, cho con hỏi loại mít dai này."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Mít này là mít dai, con xem thử nghen."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Câu nào giữ đúng ý “Con muốn mua một ít chôm chôm nữa.”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Con muốn mua một ít chôm chôm nữa."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi không hỏi gì cả."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghe đã rời bến rồi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Con muốn mua một ít chôm chôm nữa.",
+            "feedbackVi": "Câu đúng giữ nguyên ý và cách xưng hô trong cảnh."
+          },
+          "vocabRefs": [
+            "voc_mit_e4d73021",
+            "voc_tram_gam_15382588",
+            "voc_mit_dai_3c12736f",
+            "voc_mit_mat_0bdf40f3",
+            "voc_chom_chom_07055583",
+            "voc_mang_cut_2f1776da",
+            "voc_vai_thieu_8fc2c090",
+            "voc_oi_1a47a21b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi tình huống: Tên trái cây",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Đổi tình huống: Tên trái cây.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh tên trái cây với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, cho con hỏi loại mít dai này."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Mít này là mít dai, con xem thử nghen."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Nếu đổi tình huống, câu nào vẫn lịch sự và rõ ý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô ơi, cho con hỏi măng cụt này."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đưa đây, tôi lấy ngay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Không cần nói gì với người bán."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô ơi, cho con hỏi măng cụt này.",
+            "feedbackVi": "Câu đúng giữ cách hỏi lịch sự trong tình huống mới."
+          },
+          "vocabRefs": [
+            "voc_mit_e4d73021",
+            "voc_tram_gam_15382588",
+            "voc_mit_dai_3c12736f",
+            "voc_mit_mat_0bdf40f3",
+            "voc_chom_chom_07055583",
+            "voc_mang_cut_2f1776da",
+            "voc_vai_thieu_8fc2c090",
+            "voc_oi_1a47a21b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_mt_l2_tropical_fruits/P003",
+      "theme": "Tên trái cây",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên.",
+      "newVocabIds": [
+        "voc_buong_58729376",
+        "voc_na_543659f0",
+        "voc_mang_cau_3f188b63",
+        "voc_xanh_06d773d4",
+        "voc_thanh_long_044130ac",
+        "voc_chuc_5627e116",
+        "voc_nai_1e6ae5ad",
+        "voc_dua_1424d79d"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên trái cây: Gặp trong cảnh",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Gặp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh tên trái cây trên ghe hàng ở chợ nổi Cần Thơ; đây là brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, buồng chuối này bán theo nải hay theo chục vậy cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Chuối bán theo nải, con chọn đi nghen."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, con lấy một nải chuối."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Được con, cô buộc lại cho con."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_buong_58729376",
+            "voc_na_543659f0",
+            "voc_mang_cau_3f188b63",
+            "voc_xanh_06d773d4",
+            "voc_thanh_long_044130ac",
+            "voc_chuc_5627e116",
+            "voc_nai_1e6ae5ad",
+            "voc_dua_1424d79d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "PronounMapSlide",
+          "titleVi": "Đọc đúng ý: Tên trái cây",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Đọc đúng ý: Tên trái cây.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh tên trái cây với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, buồng chuối này bán theo nải hay theo chục vậy cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Chuối bán theo nải, con chọn đi nghen."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lời “Cô ơi, buồng chuối này bán theo nải hay theo chục vậy cô?”, câu đáp nào tiếp nối tự nhiên?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chuối bán theo nải, con chọn đi nghen."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi không mua món này."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghe đã rời bến rồi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chuối bán theo nải, con chọn đi nghen.",
+            "feedbackVi": "Câu trả lời tiếp ngay sau lời hỏi trong cảnh."
+          },
+          "vocabRefs": [
+            "voc_buong_58729376",
+            "voc_na_543659f0",
+            "voc_mang_cau_3f188b63",
+            "voc_xanh_06d773d4",
+            "voc_thanh_long_044130ac",
+            "voc_chuc_5627e116",
+            "voc_nai_1e6ae5ad",
+            "voc_dua_1424d79d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Nghe nhận diện: Tên trái cây",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Nghe nhận diện: Tên trái cây.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh tên trái cây với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cô ơi, buồng chuối này bán theo nải hay theo chục vậy cô?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Chuối bán theo nải, con chọn đi nghen."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Cô ơi, buồng chuối này bán theo nải hay theo chục vậy cô?”, từ/cụm nào thuộc từ mới của phiên và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "nải"
+              },
+              {
+                "id": "o2",
+                "textVi": "măng cụt"
+              },
+              {
+                "id": "o3",
+                "textVi": "dưa hấu"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "nải",
+            "feedbackVi": "“nải” xuất hiện nguyên văn trong câu đã trích."
+          },
+          "vocabRefs": [
+            "voc_buong_58729376",
+            "voc_na_543659f0",
+            "voc_mang_cau_3f188b63",
+            "voc_xanh_06d773d4",
+            "voc_thanh_long_044130ac",
+            "voc_chuc_5627e116",
+            "voc_nai_1e6ae5ad",
+            "voc_dua_1424d79d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Hiểu chi tiết: Tên trái cây",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Hiểu chi tiết: Tên trái cây.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh tên trái cây với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, buồng chuối này bán theo nải hay theo chục vậy cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Chuối bán theo nải, con chọn đi nghen."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Theo đoạn hội thoại, người bán đã làm gì hoặc sẽ làm gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Được con, cô buộc lại cho con."
+              },
+              {
+                "id": "o2",
+                "textVi": "Người bán rời khỏi ghe ngay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người mua đổi sang hỏi đường."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Được con, cô buộc lại cho con.",
+            "feedbackVi": "Lượt lời cuối cho biết đúng hành động của người bán."
+          },
+          "vocabRefs": [
+            "voc_buong_58729376",
+            "voc_na_543659f0",
+            "voc_mang_cau_3f188b63",
+            "voc_xanh_06d773d4",
+            "voc_thanh_long_044130ac",
+            "voc_chuc_5627e116",
+            "voc_nai_1e6ae5ad",
+            "voc_dua_1424d79d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Lắp câu: Tên trái cây",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Lắp câu: Tên trái cây.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh tên trái cây với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cô ơi, buồng chuối này bán theo nải hay theo chục vậy cô?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Chuối bán theo nải, con chọn đi nghen."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Câu nào giữ đúng ý “Dạ, con lấy một nải chuối.”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dạ, con lấy một nải chuối."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi không hỏi gì cả."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghe đã rời bến rồi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dạ, con lấy một nải chuối.",
+            "feedbackVi": "Câu đúng giữ nguyên ý và cách xưng hô trong cảnh."
+          },
+          "vocabRefs": [
+            "voc_buong_58729376",
+            "voc_na_543659f0",
+            "voc_mang_cau_3f188b63",
+            "voc_xanh_06d773d4",
+            "voc_thanh_long_044130ac",
+            "voc_chuc_5627e116",
+            "voc_nai_1e6ae5ad",
+            "voc_dua_1424d79d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi tình huống: Tên trái cây",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Đổi tình huống: Tên trái cây.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh tên trái cây với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, buồng chuối này bán theo nải hay theo chục vậy cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Chuối bán theo nải, con chọn đi nghen."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Nếu đổi tình huống, câu nào vẫn lịch sự và rõ ý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô ơi, cho con hỏi một chục chuối."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đưa đây, tôi lấy ngay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Không cần nói gì với người bán."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô ơi, cho con hỏi một chục chuối.",
+            "feedbackVi": "Câu đúng giữ cách hỏi lịch sự trong tình huống mới."
+          },
+          "vocabRefs": [
+            "voc_buong_58729376",
+            "voc_na_543659f0",
+            "voc_mang_cau_3f188b63",
+            "voc_xanh_06d773d4",
+            "voc_thanh_long_044130ac",
+            "voc_chuc_5627e116",
+            "voc_nai_1e6ae5ad",
+            "voc_dua_1424d79d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_mt_l2_tropical_fruits/P004",
+      "theme": "Đơn vị ký/chục/nải",
+      "mode": "Tái tạo",
+      "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên.",
+      "newVocabIds": [
+        "voc_khom_561a7206",
+        "voc_dua_hau_6b2e344e",
+        "voc_dua_luoi_26779f0c",
+        "voc_dua_gang_f0e6cd3b",
+        "voc_du_du_2245e3a5",
+        "voc_buoi_8dc7161b",
+        "voc_cam_ed7434ac",
+        "voc_quyt_467bef82"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đơn vị ký/chục/nải: Gặp trong cảnh",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Gặp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh đơn vị ký/chục/nải trên ghe hàng ở chợ nổi Cần Thơ; đây là brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, cho con hỏi loại khóm này."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Khóm này ngọt, con coi kỹ rồi chọn nghen."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Con muốn mua hai ký khóm."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Được con, cô cân rồi báo lại cho con."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_khom_561a7206",
+            "voc_dua_hau_6b2e344e",
+            "voc_dua_luoi_26779f0c",
+            "voc_dua_gang_f0e6cd3b",
+            "voc_du_du_2245e3a5",
+            "voc_buoi_8dc7161b",
+            "voc_cam_ed7434ac",
+            "voc_quyt_467bef82"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "PronounMapSlide",
+          "titleVi": "Đọc đúng ý: Đơn vị ký/chục/nải",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Đọc đúng ý: Đơn vị ký/chục/nải.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh đơn vị ký/chục/nải với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, cho con hỏi loại khóm này."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Khóm này ngọt, con coi kỹ rồi chọn nghen."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lời “Cô ơi, cho con hỏi loại khóm này.”, câu đáp nào tiếp nối tự nhiên?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khóm này ngọt, con coi kỹ rồi chọn nghen."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi không mua món này."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghe đã rời bến rồi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Khóm này ngọt, con coi kỹ rồi chọn nghen.",
+            "feedbackVi": "Câu trả lời tiếp ngay sau lời hỏi trong cảnh."
+          },
+          "vocabRefs": [
+            "voc_khom_561a7206",
+            "voc_dua_hau_6b2e344e",
+            "voc_dua_luoi_26779f0c",
+            "voc_dua_gang_f0e6cd3b",
+            "voc_du_du_2245e3a5",
+            "voc_buoi_8dc7161b",
+            "voc_cam_ed7434ac",
+            "voc_quyt_467bef82"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Nghe nhận diện: Đơn vị ký/chục/nải",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Nghe nhận diện: Đơn vị ký/chục/nải.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh đơn vị ký/chục/nải với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cô ơi, cho con hỏi loại khóm này."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Khóm này ngọt, con coi kỹ rồi chọn nghen."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Cô ơi, cho con hỏi loại khóm này.”, từ/cụm nào thuộc từ mới của phiên và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "khóm"
+              },
+              {
+                "id": "o2",
+                "textVi": "măng cụt"
+              },
+              {
+                "id": "o3",
+                "textVi": "dưa hấu"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "khóm",
+            "feedbackVi": "“khóm” xuất hiện nguyên văn trong câu đã trích."
+          },
+          "vocabRefs": [
+            "voc_khom_561a7206",
+            "voc_dua_hau_6b2e344e",
+            "voc_dua_luoi_26779f0c",
+            "voc_dua_gang_f0e6cd3b",
+            "voc_du_du_2245e3a5",
+            "voc_buoi_8dc7161b",
+            "voc_cam_ed7434ac",
+            "voc_quyt_467bef82"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Hiểu chi tiết: Đơn vị ký/chục/nải",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Hiểu chi tiết: Đơn vị ký/chục/nải.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh đơn vị ký/chục/nải với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, cho con hỏi loại khóm này."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Khóm này ngọt, con coi kỹ rồi chọn nghen."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Theo đoạn hội thoại, người bán đã làm gì hoặc sẽ làm gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Được con, cô cân rồi báo lại cho con."
+              },
+              {
+                "id": "o2",
+                "textVi": "Người bán rời khỏi ghe ngay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người mua đổi sang hỏi đường."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Được con, cô cân rồi báo lại cho con.",
+            "feedbackVi": "Lượt lời cuối cho biết đúng hành động của người bán."
+          },
+          "vocabRefs": [
+            "voc_khom_561a7206",
+            "voc_dua_hau_6b2e344e",
+            "voc_dua_luoi_26779f0c",
+            "voc_dua_gang_f0e6cd3b",
+            "voc_du_du_2245e3a5",
+            "voc_buoi_8dc7161b",
+            "voc_cam_ed7434ac",
+            "voc_quyt_467bef82"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Lắp câu: Đơn vị ký/chục/nải",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Lắp câu: Đơn vị ký/chục/nải.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh đơn vị ký/chục/nải với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cô ơi, cho con hỏi loại khóm này."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Khóm này ngọt, con coi kỹ rồi chọn nghen."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Câu nào giữ đúng ý “Con muốn mua hai ký khóm.”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Con muốn mua hai ký khóm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi không hỏi gì cả."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghe đã rời bến rồi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Con muốn mua hai ký khóm.",
+            "feedbackVi": "Câu đúng giữ nguyên ý và cách xưng hô trong cảnh."
+          },
+          "vocabRefs": [
+            "voc_khom_561a7206",
+            "voc_dua_hau_6b2e344e",
+            "voc_dua_luoi_26779f0c",
+            "voc_dua_gang_f0e6cd3b",
+            "voc_du_du_2245e3a5",
+            "voc_buoi_8dc7161b",
+            "voc_cam_ed7434ac",
+            "voc_quyt_467bef82"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi tình huống: Đơn vị ký/chục/nải",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Đổi tình huống: Đơn vị ký/chục/nải.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh đơn vị ký/chục/nải với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, cho con hỏi loại khóm này."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Khóm này ngọt, con coi kỹ rồi chọn nghen."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Nếu đổi tình huống, câu nào vẫn lịch sự và rõ ý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô ơi, cho con hỏi dưa hấu này."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đưa đây, tôi lấy ngay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Không cần nói gì với người bán."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô ơi, cho con hỏi dưa hấu này.",
+            "feedbackVi": "Câu đúng giữ cách hỏi lịch sự trong tình huống mới."
+          },
+          "vocabRefs": [
+            "voc_khom_561a7206",
+            "voc_dua_hau_6b2e344e",
+            "voc_dua_luoi_26779f0c",
+            "voc_dua_gang_f0e6cd3b",
+            "voc_du_du_2245e3a5",
+            "voc_buoi_8dc7161b",
+            "voc_cam_ed7434ac",
+            "voc_quyt_467bef82"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_mt_l2_tropical_fruits/P005",
+      "theme": "Đơn vị ký/chục/nải",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên.",
+      "newVocabIds": [
+        "voc_tac_57c58585",
+        "voc_chanh_day_3a45cf22",
+        "voc_man_d069a9f3",
+        "voc_roi_320e0125",
+        "voc_hong_xiem_6d7d8263",
+        "voc_ky_d43c4c35",
+        "voc_le_bf328533",
+        "voc_tao_9cba01ab",
+        "voc_nho_30a66e9c"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đơn vị ký/chục/nải: Gặp trong cảnh",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Gặp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh đơn vị ký/chục/nải trên ghe hàng ở chợ nổi Cần Thơ; đây là brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, chanh dây này tính theo ký phải không cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Đúng rồi, cô cân theo ký cho con."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, con mua hai ký chanh dây."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cô báo giá sau khi cân nghen."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tac_57c58585",
+            "voc_chanh_day_3a45cf22",
+            "voc_man_d069a9f3",
+            "voc_roi_320e0125",
+            "voc_hong_xiem_6d7d8263",
+            "voc_ky_d43c4c35",
+            "voc_le_bf328533",
+            "voc_tao_9cba01ab",
+            "voc_nho_30a66e9c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "PronounMapSlide",
+          "titleVi": "Đọc đúng ý: Đơn vị ký/chục/nải",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Đọc đúng ý: Đơn vị ký/chục/nải.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh đơn vị ký/chục/nải với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, chanh dây này tính theo ký phải không cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Đúng rồi, cô cân theo ký cho con."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lời “Cô ơi, chanh dây này tính theo ký phải không cô?”, câu đáp nào tiếp nối tự nhiên?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đúng rồi, cô cân theo ký cho con."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi không mua món này."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghe đã rời bến rồi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đúng rồi, cô cân theo ký cho con.",
+            "feedbackVi": "Câu trả lời tiếp ngay sau lời hỏi trong cảnh."
+          },
+          "vocabRefs": [
+            "voc_tac_57c58585",
+            "voc_chanh_day_3a45cf22",
+            "voc_man_d069a9f3",
+            "voc_roi_320e0125",
+            "voc_hong_xiem_6d7d8263",
+            "voc_ky_d43c4c35",
+            "voc_le_bf328533",
+            "voc_tao_9cba01ab",
+            "voc_nho_30a66e9c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Nghe nhận diện: Đơn vị ký/chục/nải",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Nghe nhận diện: Đơn vị ký/chục/nải.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh đơn vị ký/chục/nải với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cô ơi, chanh dây này tính theo ký phải không cô?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Đúng rồi, cô cân theo ký cho con."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Cô ơi, chanh dây này tính theo ký phải không cô?”, từ/cụm nào thuộc từ mới của phiên và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "ký"
+              },
+              {
+                "id": "o2",
+                "textVi": "măng cụt"
+              },
+              {
+                "id": "o3",
+                "textVi": "dưa hấu"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "ký",
+            "feedbackVi": "“ký” xuất hiện nguyên văn trong câu đã trích."
+          },
+          "vocabRefs": [
+            "voc_tac_57c58585",
+            "voc_chanh_day_3a45cf22",
+            "voc_man_d069a9f3",
+            "voc_roi_320e0125",
+            "voc_hong_xiem_6d7d8263",
+            "voc_ky_d43c4c35",
+            "voc_le_bf328533",
+            "voc_tao_9cba01ab",
+            "voc_nho_30a66e9c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Hiểu chi tiết: Đơn vị ký/chục/nải",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Hiểu chi tiết: Đơn vị ký/chục/nải.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh đơn vị ký/chục/nải với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, chanh dây này tính theo ký phải không cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Đúng rồi, cô cân theo ký cho con."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Theo đoạn hội thoại, người bán đã làm gì hoặc sẽ làm gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô báo giá sau khi cân nghen."
+              },
+              {
+                "id": "o2",
+                "textVi": "Người bán rời khỏi ghe ngay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người mua đổi sang hỏi đường."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô báo giá sau khi cân nghen.",
+            "feedbackVi": "Lượt lời cuối cho biết đúng hành động của người bán."
+          },
+          "vocabRefs": [
+            "voc_tac_57c58585",
+            "voc_chanh_day_3a45cf22",
+            "voc_man_d069a9f3",
+            "voc_roi_320e0125",
+            "voc_hong_xiem_6d7d8263",
+            "voc_ky_d43c4c35",
+            "voc_le_bf328533",
+            "voc_tao_9cba01ab",
+            "voc_nho_30a66e9c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Lắp câu: Đơn vị ký/chục/nải",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Lắp câu: Đơn vị ký/chục/nải.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh đơn vị ký/chục/nải với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cô ơi, chanh dây này tính theo ký phải không cô?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Đúng rồi, cô cân theo ký cho con."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Câu nào giữ đúng ý “Dạ, con mua hai ký chanh dây.”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dạ, con mua hai ký chanh dây."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi không hỏi gì cả."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghe đã rời bến rồi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dạ, con mua hai ký chanh dây.",
+            "feedbackVi": "Câu đúng giữ nguyên ý và cách xưng hô trong cảnh."
+          },
+          "vocabRefs": [
+            "voc_tac_57c58585",
+            "voc_chanh_day_3a45cf22",
+            "voc_man_d069a9f3",
+            "voc_roi_320e0125",
+            "voc_hong_xiem_6d7d8263",
+            "voc_ky_d43c4c35",
+            "voc_le_bf328533",
+            "voc_tao_9cba01ab",
+            "voc_nho_30a66e9c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi tình huống: Đơn vị ký/chục/nải",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Đổi tình huống: Đơn vị ký/chục/nải.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh đơn vị ký/chục/nải với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, chanh dây này tính theo ký phải không cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Đúng rồi, cô cân theo ký cho con."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Nếu đổi tình huống, câu nào vẫn lịch sự và rõ ý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô ơi, cho con hỏi một chục chanh dây."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đưa đây, tôi lấy ngay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Không cần nói gì với người bán."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô ơi, cho con hỏi một chục chanh dây.",
+            "feedbackVi": "Câu đúng giữ cách hỏi lịch sự trong tình huống mới."
+          },
+          "vocabRefs": [
+            "voc_tac_57c58585",
+            "voc_chanh_day_3a45cf22",
+            "voc_man_d069a9f3",
+            "voc_roi_320e0125",
+            "voc_hong_xiem_6d7d8263",
+            "voc_ky_d43c4c35",
+            "voc_le_bf328533",
+            "voc_tao_9cba01ab",
+            "voc_nho_30a66e9c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_mt_l2_tropical_fruits/P006",
+      "theme": "Mức chín và chất lượng",
+      "mode": "Tái tạo",
+      "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên.",
+      "newVocabIds": [
+        "voc_dau_tay_6f688cdf",
+        "voc_dau_da_9f7613e5",
+        "voc_dua_0820478b",
+        "voc_dua_xiem_26ab956b",
+        "voc_dua_kho_74595e32",
+        "voc_me_682e2aa7",
+        "voc_vu_sua_5cf5d4ac",
+        "voc_so_ri_89919926"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Mức chín và chất lượng: Gặp trong cảnh",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Gặp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh mức chín và chất lượng trên ghe hàng ở chợ nổi Cần Thơ; đây là brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, dừa xiêm này đã chín chưa vậy cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Dừa xiêm này vừa chín, uống nước ngọt lắm con."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, con lấy hai trái dừa xiêm."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cô chọn trái tươi cho con nghen."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dau_tay_6f688cdf",
+            "voc_dau_da_9f7613e5",
+            "voc_dua_0820478b",
+            "voc_dua_xiem_26ab956b",
+            "voc_dua_kho_74595e32",
+            "voc_me_682e2aa7",
+            "voc_vu_sua_5cf5d4ac",
+            "voc_so_ri_89919926"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "PronounMapSlide",
+          "titleVi": "Đọc đúng ý: Mức chín và chất lượng",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Đọc đúng ý: Mức chín và chất lượng.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh mức chín và chất lượng với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, dừa xiêm này đã chín chưa vậy cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Dừa xiêm này vừa chín, uống nước ngọt lắm con."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lời “Cô ơi, dừa xiêm này đã chín chưa vậy cô?”, câu đáp nào tiếp nối tự nhiên?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dừa xiêm này vừa chín, uống nước ngọt lắm con."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi không mua món này."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghe đã rời bến rồi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dừa xiêm này vừa chín, uống nước ngọt lắm con.",
+            "feedbackVi": "Câu trả lời tiếp ngay sau lời hỏi trong cảnh."
+          },
+          "vocabRefs": [
+            "voc_dau_tay_6f688cdf",
+            "voc_dau_da_9f7613e5",
+            "voc_dua_0820478b",
+            "voc_dua_xiem_26ab956b",
+            "voc_dua_kho_74595e32",
+            "voc_me_682e2aa7",
+            "voc_vu_sua_5cf5d4ac",
+            "voc_so_ri_89919926"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Nghe nhận diện: Mức chín và chất lượng",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Nghe nhận diện: Mức chín và chất lượng.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh mức chín và chất lượng với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cô ơi, dừa xiêm này đã chín chưa vậy cô?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dừa xiêm này vừa chín, uống nước ngọt lắm con."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Cô ơi, dừa xiêm này đã chín chưa vậy cô?”, từ/cụm nào thuộc từ mới của phiên và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "dừa xiêm"
+              },
+              {
+                "id": "o2",
+                "textVi": "măng cụt"
+              },
+              {
+                "id": "o3",
+                "textVi": "dưa hấu"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "dừa xiêm",
+            "feedbackVi": "“dừa xiêm” xuất hiện nguyên văn trong câu đã trích."
+          },
+          "vocabRefs": [
+            "voc_dau_tay_6f688cdf",
+            "voc_dau_da_9f7613e5",
+            "voc_dua_0820478b",
+            "voc_dua_xiem_26ab956b",
+            "voc_dua_kho_74595e32",
+            "voc_me_682e2aa7",
+            "voc_vu_sua_5cf5d4ac",
+            "voc_so_ri_89919926"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Hiểu chi tiết: Mức chín và chất lượng",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Hiểu chi tiết: Mức chín và chất lượng.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh mức chín và chất lượng với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, dừa xiêm này đã chín chưa vậy cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Dừa xiêm này vừa chín, uống nước ngọt lắm con."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Theo đoạn hội thoại, người bán đã làm gì hoặc sẽ làm gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô chọn trái tươi cho con nghen."
+              },
+              {
+                "id": "o2",
+                "textVi": "Người bán rời khỏi ghe ngay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người mua đổi sang hỏi đường."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô chọn trái tươi cho con nghen.",
+            "feedbackVi": "Lượt lời cuối cho biết đúng hành động của người bán."
+          },
+          "vocabRefs": [
+            "voc_dau_tay_6f688cdf",
+            "voc_dau_da_9f7613e5",
+            "voc_dua_0820478b",
+            "voc_dua_xiem_26ab956b",
+            "voc_dua_kho_74595e32",
+            "voc_me_682e2aa7",
+            "voc_vu_sua_5cf5d4ac",
+            "voc_so_ri_89919926"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Lắp câu: Mức chín và chất lượng",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Lắp câu: Mức chín và chất lượng.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh mức chín và chất lượng với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cô ơi, dừa xiêm này đã chín chưa vậy cô?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dừa xiêm này vừa chín, uống nước ngọt lắm con."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Câu nào giữ đúng ý “Dạ, con lấy hai trái dừa xiêm.”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dạ, con lấy hai trái dừa xiêm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi không hỏi gì cả."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghe đã rời bến rồi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dạ, con lấy hai trái dừa xiêm.",
+            "feedbackVi": "Câu đúng giữ nguyên ý và cách xưng hô trong cảnh."
+          },
+          "vocabRefs": [
+            "voc_dau_tay_6f688cdf",
+            "voc_dau_da_9f7613e5",
+            "voc_dua_0820478b",
+            "voc_dua_xiem_26ab956b",
+            "voc_dua_kho_74595e32",
+            "voc_me_682e2aa7",
+            "voc_vu_sua_5cf5d4ac",
+            "voc_so_ri_89919926"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi tình huống: Mức chín và chất lượng",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Đổi tình huống: Mức chín và chất lượng.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh mức chín và chất lượng với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, dừa xiêm này đã chín chưa vậy cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Dừa xiêm này vừa chín, uống nước ngọt lắm con."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Nếu đổi tình huống, câu nào vẫn lịch sự và rõ ý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô ơi, cho con hỏi dâu da này."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đưa đây, tôi lấy ngay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Không cần nói gì với người bán."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô ơi, cho con hỏi dâu da này.",
+            "feedbackVi": "Câu đúng giữ cách hỏi lịch sự trong tình huống mới."
+          },
+          "vocabRefs": [
+            "voc_dau_tay_6f688cdf",
+            "voc_dau_da_9f7613e5",
+            "voc_dua_0820478b",
+            "voc_dua_xiem_26ab956b",
+            "voc_dua_kho_74595e32",
+            "voc_me_682e2aa7",
+            "voc_vu_sua_5cf5d4ac",
+            "voc_so_ri_89919926"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_mt_l2_tropical_fruits/P007",
+      "theme": "Mức chín và chất lượng",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên.",
+      "newVocabIds": [
+        "voc_sung_212d3672",
+        "voc_khe_a5e4855b",
+        "voc_coc_04846c30",
+        "voc_sau_f9cf7330",
+        "voc_qua_mong_03f3e2bd",
+        "voc_trai_non_1b790b46",
+        "voc_trai_gia_d0230e31",
+        "voc_trai_chin_3e3d9207"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Mức chín và chất lượng: Gặp trong cảnh",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Gặp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh mức chín và chất lượng trên ghe hàng ở chợ nổi Cần Thơ; đây là brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, trái này chín tới hay còn non vậy cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Trái này chín tới, ăn hôm nay vừa ngon."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, con không lấy trái bị thối ạ."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cô lựa trái lành cho con nghen."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_sung_212d3672",
+            "voc_khe_a5e4855b",
+            "voc_coc_04846c30",
+            "voc_sau_f9cf7330",
+            "voc_qua_mong_03f3e2bd",
+            "voc_trai_non_1b790b46",
+            "voc_trai_gia_d0230e31",
+            "voc_trai_chin_3e3d9207"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "PronounMapSlide",
+          "titleVi": "Đọc đúng ý: Mức chín và chất lượng",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Đọc đúng ý: Mức chín và chất lượng.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh mức chín và chất lượng với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, trái này chín tới hay còn non vậy cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Trái này chín tới, ăn hôm nay vừa ngon."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lời “Cô ơi, trái này chín tới hay còn non vậy cô?”, câu đáp nào tiếp nối tự nhiên?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trái này chín tới, ăn hôm nay vừa ngon."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi không mua món này."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghe đã rời bến rồi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Trái này chín tới, ăn hôm nay vừa ngon.",
+            "feedbackVi": "Câu trả lời tiếp ngay sau lời hỏi trong cảnh."
+          },
+          "vocabRefs": [
+            "voc_sung_212d3672",
+            "voc_khe_a5e4855b",
+            "voc_coc_04846c30",
+            "voc_sau_f9cf7330",
+            "voc_qua_mong_03f3e2bd",
+            "voc_trai_non_1b790b46",
+            "voc_trai_gia_d0230e31",
+            "voc_trai_chin_3e3d9207"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Nghe nhận diện: Mức chín và chất lượng",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Nghe nhận diện: Mức chín và chất lượng.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh mức chín và chất lượng với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cô ơi, trái này chín tới hay còn non vậy cô?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Trái này chín tới, ăn hôm nay vừa ngon."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Cô ơi, trái này chín tới hay còn non vậy cô?”, từ/cụm nào thuộc từ mới của phiên và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "chín tới"
+              },
+              {
+                "id": "o2",
+                "textVi": "măng cụt"
+              },
+              {
+                "id": "o3",
+                "textVi": "dưa hấu"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "chín tới",
+            "feedbackVi": "“chín tới” xuất hiện nguyên văn trong câu đã trích."
+          },
+          "vocabRefs": [
+            "voc_sung_212d3672",
+            "voc_khe_a5e4855b",
+            "voc_coc_04846c30",
+            "voc_sau_f9cf7330",
+            "voc_qua_mong_03f3e2bd",
+            "voc_trai_non_1b790b46",
+            "voc_trai_gia_d0230e31",
+            "voc_trai_chin_3e3d9207"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Hiểu chi tiết: Mức chín và chất lượng",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Hiểu chi tiết: Mức chín và chất lượng.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh mức chín và chất lượng với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, trái này chín tới hay còn non vậy cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Trái này chín tới, ăn hôm nay vừa ngon."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Theo đoạn hội thoại, người bán đã làm gì hoặc sẽ làm gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô lựa trái lành cho con nghen."
+              },
+              {
+                "id": "o2",
+                "textVi": "Người bán rời khỏi ghe ngay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người mua đổi sang hỏi đường."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô lựa trái lành cho con nghen.",
+            "feedbackVi": "Lượt lời cuối cho biết đúng hành động của người bán."
+          },
+          "vocabRefs": [
+            "voc_sung_212d3672",
+            "voc_khe_a5e4855b",
+            "voc_coc_04846c30",
+            "voc_sau_f9cf7330",
+            "voc_qua_mong_03f3e2bd",
+            "voc_trai_non_1b790b46",
+            "voc_trai_gia_d0230e31",
+            "voc_trai_chin_3e3d9207"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Lắp câu: Mức chín và chất lượng",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Lắp câu: Mức chín và chất lượng.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh mức chín và chất lượng với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cô ơi, trái này chín tới hay còn non vậy cô?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Trái này chín tới, ăn hôm nay vừa ngon."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Câu nào giữ đúng ý “Dạ, con không lấy trái bị thối ạ.”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dạ, con không lấy trái bị thối ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi không hỏi gì cả."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghe đã rời bến rồi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dạ, con không lấy trái bị thối ạ.",
+            "feedbackVi": "Câu đúng giữ nguyên ý và cách xưng hô trong cảnh."
+          },
+          "vocabRefs": [
+            "voc_sung_212d3672",
+            "voc_khe_a5e4855b",
+            "voc_coc_04846c30",
+            "voc_sau_f9cf7330",
+            "voc_qua_mong_03f3e2bd",
+            "voc_trai_non_1b790b46",
+            "voc_trai_gia_d0230e31",
+            "voc_trai_chin_3e3d9207"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi tình huống: Mức chín và chất lượng",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Đổi tình huống: Mức chín và chất lượng.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh mức chín và chất lượng với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, trái này chín tới hay còn non vậy cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Trái này chín tới, ăn hôm nay vừa ngon."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Nếu đổi tình huống, câu nào vẫn lịch sự và rõ ý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô ơi, cho con hỏi trái già này."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đưa đây, tôi lấy ngay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Không cần nói gì với người bán."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô ơi, cho con hỏi trái già này.",
+            "feedbackVi": "Câu đúng giữ cách hỏi lịch sự trong tình huống mới."
+          },
+          "vocabRefs": [
+            "voc_sung_212d3672",
+            "voc_khe_a5e4855b",
+            "voc_coc_04846c30",
+            "voc_sau_f9cf7330",
+            "voc_qua_mong_03f3e2bd",
+            "voc_trai_non_1b790b46",
+            "voc_trai_gia_d0230e31",
+            "voc_trai_chin_3e3d9207"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_mt_l2_tropical_fruits/P008",
+      "theme": "Cân, tính tiền và xác nhận",
+      "mode": "Tái tạo",
+      "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên.",
+      "newVocabIds": [
+        "voc_chin_cay_6b49b391",
+        "voc_chin_toi_7745cc85",
+        "voc_chin_mem_f6a3d918",
+        "voc_ung_4725143a",
+        "voc_thoi_eaff8e0b",
+        "voc_vo_a2780372",
+        "voc_vo_day_19197c41",
+        "voc_vo_mong_c2fb0971"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cân, tính tiền và xác nhận: Gặp trong cảnh",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Gặp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh cân, tính tiền và xác nhận trên ghe hàng ở chợ nổi Cần Thơ; đây là brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, trái này có vỏ dày không cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Vỏ hơi dày nhưng ruột ngọt, con yên tâm."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cô cân trái cây giúp con nhé."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cô gọt thử một miếng cho con xem nghen."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_chin_cay_6b49b391",
+            "voc_chin_toi_7745cc85",
+            "voc_chin_mem_f6a3d918",
+            "voc_ung_4725143a",
+            "voc_thoi_eaff8e0b",
+            "voc_vo_a2780372",
+            "voc_vo_day_19197c41",
+            "voc_vo_mong_c2fb0971"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S02",
+          "type": "PronounMapSlide",
+          "titleVi": "Đọc đúng ý: Cân, tính tiền và xác nhận",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Đọc đúng ý: Cân, tính tiền và xác nhận.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh cân, tính tiền và xác nhận với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, trái này có vỏ dày không cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Vỏ hơi dày nhưng ruột ngọt, con yên tâm."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lời “Cô ơi, trái này có vỏ dày không cô?”, câu đáp nào tiếp nối tự nhiên?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vỏ hơi dày nhưng ruột ngọt, con yên tâm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi không mua món này."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghe đã rời bến rồi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Vỏ hơi dày nhưng ruột ngọt, con yên tâm.",
+            "feedbackVi": "Câu trả lời tiếp ngay sau lời hỏi trong cảnh."
+          },
+          "vocabRefs": [
+            "voc_chin_cay_6b49b391",
+            "voc_chin_toi_7745cc85",
+            "voc_chin_mem_f6a3d918",
+            "voc_ung_4725143a",
+            "voc_thoi_eaff8e0b",
+            "voc_vo_a2780372",
+            "voc_vo_day_19197c41",
+            "voc_vo_mong_c2fb0971"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S03",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Nghe nhận diện: Cân, tính tiền và xác nhận",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Nghe nhận diện: Cân, tính tiền và xác nhận.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh cân, tính tiền và xác nhận với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cô ơi, trái này có vỏ dày không cô?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vỏ hơi dày nhưng ruột ngọt, con yên tâm."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Cô ơi, trái này có vỏ dày không cô?”, từ/cụm nào thuộc từ mới của phiên và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "vỏ dày"
+              },
+              {
+                "id": "o2",
+                "textVi": "măng cụt"
+              },
+              {
+                "id": "o3",
+                "textVi": "dưa hấu"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "vỏ dày",
+            "feedbackVi": "“vỏ dày” xuất hiện nguyên văn trong câu đã trích."
+          },
+          "vocabRefs": [
+            "voc_chin_cay_6b49b391",
+            "voc_chin_toi_7745cc85",
+            "voc_chin_mem_f6a3d918",
+            "voc_ung_4725143a",
+            "voc_thoi_eaff8e0b",
+            "voc_vo_a2780372",
+            "voc_vo_day_19197c41",
+            "voc_vo_mong_c2fb0971"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Hiểu chi tiết: Cân, tính tiền và xác nhận",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Hiểu chi tiết: Cân, tính tiền và xác nhận.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh cân, tính tiền và xác nhận với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, trái này có vỏ dày không cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Vỏ hơi dày nhưng ruột ngọt, con yên tâm."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Theo đoạn hội thoại, người bán đã làm gì hoặc sẽ làm gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô gọt thử một miếng cho con xem nghen."
+              },
+              {
+                "id": "o2",
+                "textVi": "Người bán rời khỏi ghe ngay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người mua đổi sang hỏi đường."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô gọt thử một miếng cho con xem nghen.",
+            "feedbackVi": "Lượt lời cuối cho biết đúng hành động của người bán."
+          },
+          "vocabRefs": [
+            "voc_chin_cay_6b49b391",
+            "voc_chin_toi_7745cc85",
+            "voc_chin_mem_f6a3d918",
+            "voc_ung_4725143a",
+            "voc_thoi_eaff8e0b",
+            "voc_vo_a2780372",
+            "voc_vo_day_19197c41",
+            "voc_vo_mong_c2fb0971"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Lắp câu: Cân, tính tiền và xác nhận",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Lắp câu: Cân, tính tiền và xác nhận.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh cân, tính tiền và xác nhận với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cô ơi, trái này có vỏ dày không cô?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vỏ hơi dày nhưng ruột ngọt, con yên tâm."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Câu nào giữ đúng ý “Dạ, cô cân trái cây giúp con nhé.”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dạ, cô cân trái cây giúp con nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi không hỏi gì cả."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghe đã rời bến rồi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dạ, cô cân trái cây giúp con nhé.",
+            "feedbackVi": "Câu đúng giữ nguyên ý và cách xưng hô trong cảnh."
+          },
+          "vocabRefs": [
+            "voc_chin_cay_6b49b391",
+            "voc_chin_toi_7745cc85",
+            "voc_chin_mem_f6a3d918",
+            "voc_ung_4725143a",
+            "voc_thoi_eaff8e0b",
+            "voc_vo_a2780372",
+            "voc_vo_day_19197c41",
+            "voc_vo_mong_c2fb0971"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi tình huống: Cân, tính tiền và xác nhận",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Đổi tình huống: Cân, tính tiền và xác nhận.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh cân, tính tiền và xác nhận với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, trái này có vỏ dày không cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Vỏ hơi dày nhưng ruột ngọt, con yên tâm."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Nếu đổi tình huống, câu nào vẫn lịch sự và rõ ý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô ơi, cho con hỏi trái này có hột không."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đưa đây, tôi lấy ngay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Không cần nói gì với người bán."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô ơi, cho con hỏi trái này có hột không.",
+            "feedbackVi": "Câu đúng giữ cách hỏi lịch sự trong tình huống mới."
+          },
+          "vocabRefs": [
+            "voc_chin_cay_6b49b391",
+            "voc_chin_toi_7745cc85",
+            "voc_chin_mem_f6a3d918",
+            "voc_ung_4725143a",
+            "voc_thoi_eaff8e0b",
+            "voc_vo_a2780372",
+            "voc_vo_day_19197c41",
+            "voc_vo_mong_c2fb0971"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_mt_l2_tropical_fruits/P009",
+      "theme": "Cân, tính tiền và xác nhận",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên.",
+      "newVocabIds": [
+        "voc_ruot_e26b781d",
+        "voc_hot_e0e76dda",
+        "voc_hat_d1e85f02",
+        "voc_mui_cfa7b0dd",
+        "voc_cuong_5d2cbb03",
+        "voc_can_trai_cay_ea724baa",
+        "voc_got_71aa8d7f",
+        "voc_boc_4ea72ad3",
+        "voc_don_vi_do_0311edd6"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cân, tính tiền và xác nhận: Gặp trong cảnh",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Gặp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh cân, tính tiền và xác nhận trên ghe hàng ở chợ nổi Cần Thơ; đây là brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, cô cân trái cây giúp con nhé."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Được, cô cân rồi nói rõ đơn vị đo cho con."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, con muốn biết trong trái có hột không ạ."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cô bóc thử một múi cho con xem nghen."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ruot_e26b781d",
+            "voc_hot_e0e76dda",
+            "voc_hat_d1e85f02",
+            "voc_mui_cfa7b0dd",
+            "voc_cuong_5d2cbb03",
+            "voc_can_trai_cay_ea724baa",
+            "voc_got_71aa8d7f",
+            "voc_boc_4ea72ad3",
+            "voc_don_vi_do_0311edd6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S02",
+          "type": "PronounMapSlide",
+          "titleVi": "Đọc đúng ý: Cân, tính tiền và xác nhận",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Đọc đúng ý: Cân, tính tiền và xác nhận.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh cân, tính tiền và xác nhận với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, cô cân trái cây giúp con nhé."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Được, cô cân rồi nói rõ đơn vị đo cho con."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lời “Cô ơi, cô cân trái cây giúp con nhé.”, câu đáp nào tiếp nối tự nhiên?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Được, cô cân rồi nói rõ đơn vị đo cho con."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi không mua món này."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghe đã rời bến rồi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Được, cô cân rồi nói rõ đơn vị đo cho con.",
+            "feedbackVi": "Câu trả lời tiếp ngay sau lời hỏi trong cảnh."
+          },
+          "vocabRefs": [
+            "voc_ruot_e26b781d",
+            "voc_hot_e0e76dda",
+            "voc_hat_d1e85f02",
+            "voc_mui_cfa7b0dd",
+            "voc_cuong_5d2cbb03",
+            "voc_can_trai_cay_ea724baa",
+            "voc_got_71aa8d7f",
+            "voc_boc_4ea72ad3",
+            "voc_don_vi_do_0311edd6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S03",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Nghe nhận diện: Cân, tính tiền và xác nhận",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Nghe nhận diện: Cân, tính tiền và xác nhận.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh cân, tính tiền và xác nhận với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cô ơi, cô cân trái cây giúp con nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Được, cô cân rồi nói rõ đơn vị đo cho con."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Cô ơi, cô cân trái cây giúp con nhé.”, từ/cụm nào thuộc từ mới của phiên và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "cân trái cây"
+              },
+              {
+                "id": "o2",
+                "textVi": "măng cụt"
+              },
+              {
+                "id": "o3",
+                "textVi": "dưa hấu"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "cân trái cây",
+            "feedbackVi": "“cân trái cây” xuất hiện nguyên văn trong câu đã trích."
+          },
+          "vocabRefs": [
+            "voc_ruot_e26b781d",
+            "voc_hot_e0e76dda",
+            "voc_hat_d1e85f02",
+            "voc_mui_cfa7b0dd",
+            "voc_cuong_5d2cbb03",
+            "voc_can_trai_cay_ea724baa",
+            "voc_got_71aa8d7f",
+            "voc_boc_4ea72ad3",
+            "voc_don_vi_do_0311edd6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Hiểu chi tiết: Cân, tính tiền và xác nhận",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Hiểu chi tiết: Cân, tính tiền và xác nhận.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh cân, tính tiền và xác nhận với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, cô cân trái cây giúp con nhé."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Được, cô cân rồi nói rõ đơn vị đo cho con."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Theo đoạn hội thoại, người bán đã làm gì hoặc sẽ làm gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô bóc thử một múi cho con xem nghen."
+              },
+              {
+                "id": "o2",
+                "textVi": "Người bán rời khỏi ghe ngay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người mua đổi sang hỏi đường."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô bóc thử một múi cho con xem nghen.",
+            "feedbackVi": "Lượt lời cuối cho biết đúng hành động của người bán."
+          },
+          "vocabRefs": [
+            "voc_ruot_e26b781d",
+            "voc_hot_e0e76dda",
+            "voc_hat_d1e85f02",
+            "voc_mui_cfa7b0dd",
+            "voc_cuong_5d2cbb03",
+            "voc_can_trai_cay_ea724baa",
+            "voc_got_71aa8d7f",
+            "voc_boc_4ea72ad3",
+            "voc_don_vi_do_0311edd6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Lắp câu: Cân, tính tiền và xác nhận",
+          "learningOutcome": "Hỏi, chọn đơn vị, cân và xác nhận việc mua trái cây bằng ngôn ngữ tự nhiên. Lắp câu: Cân, tính tiền và xác nhận.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh cân, tính tiền và xác nhận với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cô ơi, cô cân trái cây giúp con nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Được, cô cân rồi nói rõ đơn vị đo cho con."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Câu nào giữ đúng ý “Dạ, con muốn biết trong trái có hột không ạ.”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dạ, con muốn biết trong trái có hột không ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi không hỏi gì cả."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghe đã rời bến rồi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dạ, con muốn biết trong trái có hột không ạ.",
+            "feedbackVi": "Câu đúng giữ nguyên ý và cách xưng hô trong cảnh."
+          },
+          "vocabRefs": [
+            "voc_ruot_e26b781d",
+            "voc_hot_e0e76dda",
+            "voc_hat_d1e85f02",
+            "voc_mui_cfa7b0dd",
+            "voc_cuong_5d2cbb03",
+            "voc_can_trai_cay_ea724baa",
+            "voc_got_71aa8d7f",
+            "voc_boc_4ea72ad3",
+            "voc_don_vi_do_0311edd6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết node: Trái cây miệt vườn & Cân đo",
+          "learningOutcome": "Ghi nhận cuối node; kết quả cần tính từ dữ liệu runtime đã xác minh.",
+          "visual": {
+            "sceneAssetId": "scene_mekong_market",
+            "description": "Cảnh cân, tính tiền và xác nhận với Alex và cô Ba trên ghe; brief minh họa, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách mua hàng"
+              },
+              {
+                "id": "co_ba",
+                "role": "người bán miền Tây"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "scorePct": null,
+          "actualScore": null,
+          "passed": null,
+          "messageVi": "Chưa có kết quả chấm runtime; không kết luận đạt hay chưa đạt."
+        }
+      ]
+    }
+  ]
+}
