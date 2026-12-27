@@ -1,0 +1,2936 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "draft_unreviewed",
+  "node": {
+    "id": "node_ha_l1_ancient_town",
+    "arcId": "arc_heritage_central",
+    "parentId": null,
+    "layer": 1,
+    "cefrLevel": "A1",
+    "accessTier": "FREE",
+    "passThresholdPct": 75,
+    "titleVi": "Đà Nẵng - Hội An: Chào hỏi du lịch",
+    "plannedSessions": 8,
+    "plannedSlides": 48,
+    "plannedNewVocabulary": 68,
+    "characterAssetIds": [
+      "chi_mai",
+      "alex"
+    ],
+    "propAssetIds": [
+      "prop_lantern",
+      "prop_boat"
+    ],
+    "sceneAssetId": "scene_hoian_river"
+  },
+  "authoringNotes": {
+    "audio": "Chưa có audio. Bài cảm thán và thanh điệu trong câu chỉ là đặc tả; cần mẫu tiếng Việt đã xác minh trước khi nghe hoặc chấm ngữ điệu.",
+    "visuals": "Descriptions are briefs only. Existing matrix IDs are referenced only for Hội An; the schedule node has no scene/character/prop asset IDs because the matrix does not specify them.",
+    "vocabulary": "New IDs follow the catalog assignments for this node and session; all remain draft references.",
+    "assessment": "Every session uses scene, response recognition, lexical retrieval, scene-specific inference, sentence construction, and contextual transfer. The final node slide is a report-only SummaryScoreSlide with null score fields pending runtime evidence.",
+    "runtimeAlignment": "Interaction payloads are draft authoring data; runtime mapping and language review remain pending."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_ha_l1_ancient_town/P001",
+      "theme": "Chào trong dịch vụ",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện lời chào và trao đổi ban đầu với người hỗ trợ tham quan.",
+      "newVocabIds": [
+        "voc_da_nang_6e2ef396",
+        "voc_hoi_an_c6b35080",
+        "voc_song_40f72299",
+        "voc_bo_song_1b313f8c",
+        "voc_bien_91f941d1",
+        "voc_bai_bien_5c93262b",
+        "voc_thuyen_95551c2c",
+        "voc_den_long_46445e38"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chào trong dịch vụ: Gặp trong cảnh",
+          "learningOutcome": "Theo dõi bối cảnh và vai giao tiếp. Nhận diện lời chào và trao đổi ban đầu với người hỗ trợ tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Chào trong dịch vụ: gặp trong cảnh tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chào chị. Đây là lối vào phố cổ phải không ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Đúng rồi. Em muốn đi dạo bên bờ sông hay ra biển?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn ngắm sông trước, rồi đi thuyền."
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Bờ sông ở phía trước, bến thuyền ở bên trái."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_da_nang_6e2ef396",
+            "voc_thuyen_95551c2c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chào trong dịch vụ: Đọc lượt lời",
+          "learningOutcome": "Nghe hoặc đọc lượt đáp để hiểu điều vừa xảy ra. Nhận diện lời chào và trao đổi ban đầu với người hỗ trợ tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Chào trong dịch vụ: đọc lượt lời tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chào chị. Đây là lối vào phố cổ phải không ạ?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Chào chị. Đây là lối vào phố cổ phải không ạ?”, câu đáp nào xuất hiện trong cảnh “Chào trong dịch vụ”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đúng rồi. Em muốn đi dạo bên bờ sông hay ra biển?"
+              },
+              {
+                "id": "o2",
+                "textVi": "m"
+              },
+              {
+                "id": "o3",
+                "textVi": "ờ"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đúng rồi. Em muốn đi dạo bên bờ sông hay ra biển?",
+            "feedbackVi": "chị Mai đáp: “Đúng rồi. Em muốn đi dạo bên bờ sông hay ra biển?”. Câu này tiếp nối trực tiếp lượt lời trước."
+          },
+          "vocabRefs": [
+            "voc_hoi_an_c6b35080",
+            "voc_den_long_46445e38"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chào trong dịch vụ: Tìm từ khóa",
+          "learningOutcome": "Nhận ra từ mới xuất hiện trong câu cụ thể. Nhận diện lời chào và trao đổi ban đầu với người hỗ trợ tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Chào trong dịch vụ: tìm từ khóa tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em đang tham quan Đà Nẵng."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Em đang tham quan Đà Nẵng.”, từ/cụm nào thuộc nhóm mục từ mới của phiên “Chào trong dịch vụ” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đà Nẵng"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hội An"
+              },
+              {
+                "id": "o3",
+                "textVi": "sông"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đà Nẵng",
+            "feedbackVi": "Cụm “Đà Nẵng” xuất hiện nguyên văn trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_song_40f72299"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Chào trong dịch vụ: Hiểu chi tiết",
+          "learningOutcome": "Suy ra chi tiết từ lời nói trong cảnh. Nhận diện lời chào và trao đổi ban đầu với người hỗ trợ tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Chào trong dịch vụ: hiểu chi tiết tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn ngắm sông trước, rồi đi thuyền."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Dựa vào lượt “Bờ sông ở phía trước, bến thuyền ở bên trái.”, kết luận nào khớp với cảnh “Chào trong dịch vụ”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bờ sông ở phía trước, bến thuyền ở bên trái."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bãi biển ở phía sau, bến thuyền ở bên phải."
+              },
+              {
+                "id": "o3",
+                "textVi": "Quầy quà lưu niệm ở phía trước, bờ sông ở bên trái."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bờ sông ở phía trước, bến thuyền ở bên trái.",
+            "feedbackVi": "Chi Mai chỉ bờ sông ở phía trước và bến thuyền ở bên trái."
+          },
+          "vocabRefs": [
+            "voc_bo_song_1b313f8c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chào trong dịch vụ: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tiếng Việt. Nhận diện lời chào và trao đổi ban đầu với người hỗ trợ tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Chào trong dịch vụ: lắp câu tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Bờ sông ở phía trước."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chi Mai chỉ vị trí bờ sông. Chọn câu diễn đạt đúng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bờ sông ở phía trước."
+              },
+              {
+                "id": "o2",
+                "textVi": "sông ở phía trước. Bờ"
+              },
+              {
+                "id": "o3",
+                "textVi": "trước. phía ở sông Bờ"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bờ sông ở phía trước.",
+            "feedbackVi": "Câu đúng là “Bờ sông ở phía trước.”; trật tự này nêu đúng ý của phiên."
+          },
+          "vocabRefs": [
+            "voc_bien_91f941d1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Chào trong dịch vụ: Đổi tình huống",
+          "learningOutcome": "Chuyển cách nói sang một tình huống mới. Nhận diện lời chào và trao đổi ban đầu với người hỗ trợ tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Chào trong dịch vụ: đổi tình huống tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chào chị, bãi biển ở đâu ạ?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ở bãi biển mới, Alex muốn chào hỏi và xin vị trí. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chào chị, bãi biển ở đâu ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chào chị, bãi biển là một giờ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chào chị, em chụp người khác không cần hỏi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chào chị, bãi biển ở đâu ạ?",
+            "feedbackVi": "Câu mới mở bằng lời chào và hỏi vị trí bằng “ở đâu”."
+          },
+          "vocabRefs": [
+            "voc_bai_bien_5c93262b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_ha_l1_ancient_town/P002",
+      "theme": "Chào trong dịch vụ",
+      "mode": "Tái tạo",
+      "learningOutcome": "Gọi tên cảnh đẹp và diễn đạt sở thích trong chuyến đi.",
+      "newVocabIds": [
+        "voc_canh_f2e1c5cd",
+        "voc_phong_canh_d0d9b9db",
+        "voc_dep_0214af7d",
+        "voc_do_luu_niem_3dab6303",
+        "voc_thich_c5528c27",
+        "voc_yeu_thich_dac2d889",
+        "voc_thu_vi_b1794f6c",
+        "voc_qua_luu_niem_73950417",
+        "voc_tuyet_voi_a4d2182a"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chào trong dịch vụ: Gặp trong cảnh",
+          "learningOutcome": "Theo dõi bối cảnh và vai giao tiếp. Gọi tên cảnh đẹp và diễn đạt sở thích trong chuyến đi.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Chào trong dịch vụ: gặp trong cảnh tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Phong cảnh ở Hội An đẹp quá!"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Em thích bờ sông hay bãi biển hơn?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em thích cảnh có đèn lồng và muốn mua quà lưu niệm."
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Quầy quà lưu niệm ở gần đây."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_canh_f2e1c5cd",
+            "voc_thu_vi_b1794f6c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chào trong dịch vụ: Đọc lượt lời",
+          "learningOutcome": "Nghe hoặc đọc lượt đáp để hiểu điều vừa xảy ra. Gọi tên cảnh đẹp và diễn đạt sở thích trong chuyến đi.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Chào trong dịch vụ: đọc lượt lời tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Phong cảnh ở Hội An đẹp quá!"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Phong cảnh ở Hội An đẹp quá!”, câu đáp nào xuất hiện trong cảnh “Chào trong dịch vụ”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em thích bờ sông hay bãi biển hơn?"
+              },
+              {
+                "id": "o2",
+                "textVi": "m"
+              },
+              {
+                "id": "o3",
+                "textVi": "u"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em thích bờ sông hay bãi biển hơn?",
+            "feedbackVi": "chị Mai đáp: “Em thích bờ sông hay bãi biển hơn?”. Câu này tiếp nối trực tiếp lượt lời trước."
+          },
+          "vocabRefs": [
+            "voc_phong_canh_d0d9b9db",
+            "voc_qua_luu_niem_73950417"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chào trong dịch vụ: Tìm từ khóa",
+          "learningOutcome": "Nhận ra từ mới xuất hiện trong câu cụ thể. Gọi tên cảnh đẹp và diễn đạt sở thích trong chuyến đi.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Chào trong dịch vụ: tìm từ khóa tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Phong cảnh ở Hội An đẹp quá!"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Phong cảnh ở Hội An đẹp quá!”, từ/cụm nào thuộc nhóm mục từ mới của phiên “Chào trong dịch vụ” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "cảnh"
+              },
+              {
+                "id": "o2",
+                "textVi": "phong cảnh"
+              },
+              {
+                "id": "o3",
+                "textVi": "đẹp"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "cảnh",
+            "feedbackVi": "Cụm “cảnh” xuất hiện nguyên văn trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_dep_0214af7d",
+            "voc_tuyet_voi_a4d2182a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Chào trong dịch vụ: Hiểu chi tiết",
+          "learningOutcome": "Suy ra chi tiết từ lời nói trong cảnh. Gọi tên cảnh đẹp và diễn đạt sở thích trong chuyến đi.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Chào trong dịch vụ: hiểu chi tiết tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em thích cảnh có đèn lồng và muốn mua quà lưu niệm."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Dựa vào lượt “Quầy quà lưu niệm ở gần đây.”, kết luận nào khớp với cảnh “Chào trong dịch vụ”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Quầy quà lưu niệm ở gần đây."
+              },
+              {
+                "id": "o2",
+                "textVi": "Quầy quà lưu niệm ở bên kia bãi biển."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chi Mai không biết quầy quà ở đâu."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Quầy quà lưu niệm ở gần đây.",
+            "feedbackVi": "Chi Mai cho biết quầy quà lưu niệm ở gần đây."
+          },
+          "vocabRefs": [
+            "voc_do_luu_niem_3dab6303"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chào trong dịch vụ: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tiếng Việt. Gọi tên cảnh đẹp và diễn đạt sở thích trong chuyến đi.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Chào trong dịch vụ: lắp câu tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Phong cảnh ở Hội An đẹp quá!"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex khen phong cảnh Hội An. Chọn câu cảm thán tự nhiên.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phong cảnh ở Hội An đẹp quá!"
+              },
+              {
+                "id": "o2",
+                "textVi": "cảnh ở Hội An đẹp quá! Phong"
+              },
+              {
+                "id": "o3",
+                "textVi": "quá! đẹp An Hội ở cảnh Phong"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Phong cảnh ở Hội An đẹp quá!",
+            "feedbackVi": "Câu đúng là “Phong cảnh ở Hội An đẹp quá!”; trật tự này nêu đúng ý của phiên."
+          },
+          "vocabRefs": [
+            "voc_thich_c5528c27"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "plannedProsodyTask": {
+            "textVi": "Phong cảnh ở Hội An đẹp quá!",
+            "focus": "ngữ điệu cảm thán phù hợp với thanh điệu từng âm tiết",
+            "status": "awaiting_verified_audio",
+            "scoreOnlyAfterAudioQA": true
+          }
+        },
+        {
+          "id": "P002-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Chào trong dịch vụ: Đổi tình huống",
+          "learningOutcome": "Chuyển cách nói sang một tình huống mới. Gọi tên cảnh đẹp và diễn đạt sở thích trong chuyến đi.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Chào trong dịch vụ: đổi tình huống tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Phong cảnh ở đây đẹp quá! Em thích nơi này."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Đến một cảnh khác, Alex muốn bày tỏ sở thích. Câu nào tự nhiên?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phong cảnh ở đây đẹp quá! Em thích nơi này."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phong cảnh ở đây đóng cửa quá. Em mua bờ sông."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em không biết giờ làm việc của biển."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Phong cảnh ở đây đẹp quá! Em thích nơi này.",
+            "feedbackVi": "Câu cảm thán dùng “đẹp quá” và nói rõ Alex thích địa điểm."
+          },
+          "vocabRefs": [
+            "voc_yeu_thich_dac2d889"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_ha_l1_ancient_town/P003",
+      "theme": "Hỏi thăm",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận ra lời xin phép và cách đáp khi muốn chụp ảnh.",
+      "newVocabIds": [
+        "voc_chup_hinh_24b2c823",
+        "voc_anh_69e5bf54",
+        "voc_hinh_anh_68b24b1c",
+        "voc_may_anh_c9679b4d",
+        "voc_xin_phep_4264bbcd",
+        "voc_cho_phep_f8bf3470",
+        "voc_co_the_2ffa107a",
+        "voc_khach_du_lich_fa7ee35d"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi thăm: Gặp trong cảnh",
+          "learningOutcome": "Theo dõi bối cảnh và vai giao tiếp. Nhận ra lời xin phép và cách đáp khi muốn chụp ảnh.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Hỏi thăm: gặp trong cảnh tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị ơi, em xin phép chụp hình ở đây."
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Em có thể chụp ảnh bên bờ sông."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Khách du lịch có thể dùng máy ảnh ở đây không ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Được, nhưng em nhớ hỏi trước khi chụp người khác."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_chup_hinh_24b2c823",
+            "voc_co_the_2ffa107a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi thăm: Đọc lượt lời",
+          "learningOutcome": "Nghe hoặc đọc lượt đáp để hiểu điều vừa xảy ra. Nhận ra lời xin phép và cách đáp khi muốn chụp ảnh.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Hỏi thăm: đọc lượt lời tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị ơi, em xin phép chụp hình ở đây."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Chị ơi, em xin phép chụp hình ở đây.”, câu đáp nào xuất hiện trong cảnh “Hỏi thăm”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em có thể chụp ảnh bên bờ sông."
+              },
+              {
+                "id": "o2",
+                "textVi": "h"
+              },
+              {
+                "id": "o3",
+                "textVi": "ư"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em có thể chụp ảnh bên bờ sông.",
+            "feedbackVi": "chị Mai đáp: “Em có thể chụp ảnh bên bờ sông.”. Câu này tiếp nối trực tiếp lượt lời trước."
+          },
+          "vocabRefs": [
+            "voc_anh_69e5bf54",
+            "voc_khach_du_lich_fa7ee35d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi thăm: Tìm từ khóa",
+          "learningOutcome": "Nhận ra từ mới xuất hiện trong câu cụ thể. Nhận ra lời xin phép và cách đáp khi muốn chụp ảnh.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Hỏi thăm: tìm từ khóa tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn chụp hình ở đây."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Em muốn chụp hình ở đây.”, từ/cụm nào thuộc nhóm mục từ mới của phiên “Hỏi thăm” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "chụp hình"
+              },
+              {
+                "id": "o2",
+                "textVi": "ảnh"
+              },
+              {
+                "id": "o3",
+                "textVi": "hình ảnh"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "chụp hình",
+            "feedbackVi": "Cụm “chụp hình” xuất hiện nguyên văn trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_hinh_anh_68b24b1c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Hỏi thăm: Hiểu chi tiết",
+          "learningOutcome": "Suy ra chi tiết từ lời nói trong cảnh. Nhận ra lời xin phép và cách đáp khi muốn chụp ảnh.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Hỏi thăm: hiểu chi tiết tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Khách du lịch có thể dùng máy ảnh ở đây không ạ?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Dựa vào lượt “Được, nhưng em nhớ hỏi trước khi chụp người khác.”, kết luận nào khớp với cảnh “Hỏi thăm”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chi Mai cho phép chụp ở bờ sông và nhắc Alex hỏi trước khi chụp người khác."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chi Mai cấm chụp ảnh ở mọi nơi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chi Mai bảo Alex chụp người khác mà không cần hỏi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chi Mai cho phép chụp ở bờ sông và nhắc Alex hỏi trước khi chụp người khác.",
+            "feedbackVi": "Chi Mai cho phép chụp ở bờ sông, đồng thời nhắc xin phép khi chụp người khác."
+          },
+          "vocabRefs": [
+            "voc_may_anh_c9679b4d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi thăm: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tiếng Việt. Nhận ra lời xin phép và cách đáp khi muốn chụp ảnh.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Hỏi thăm: lắp câu tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em xin phép chụp ảnh ở đây."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn xin phép chụp ảnh. Chọn lời xin phép.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em xin phép chụp ảnh ở đây."
+              },
+              {
+                "id": "o2",
+                "textVi": "xin phép chụp ảnh ở đây. Em"
+              },
+              {
+                "id": "o3",
+                "textVi": "đây. ở ảnh chụp phép xin Em"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em xin phép chụp ảnh ở đây.",
+            "feedbackVi": "Câu đúng là “Em xin phép chụp ảnh ở đây.”; trật tự này nêu đúng ý của phiên."
+          },
+          "vocabRefs": [
+            "voc_xin_phep_4264bbcd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Hỏi thăm: Đổi tình huống",
+          "learningOutcome": "Chuyển cách nói sang một tình huống mới. Nhận ra lời xin phép và cách đáp khi muốn chụp ảnh.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Hỏi thăm: đổi tình huống tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em có thể chụp ảnh ở đây không ạ?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Tại một khu vườn, Alex muốn xin phép chụp ảnh. Câu nào lịch sự?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em có thể chụp ảnh ở đây không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Em chụp ảnh người khác luôn nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho phép em chụp ảnh mà không cần hỏi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em có thể chụp ảnh ở đây không ạ?",
+            "feedbackVi": "Câu hỏi “Em có thể… không ạ?” xin phép lịch sự."
+          },
+          "vocabRefs": [
+            "voc_cho_phep_f8bf3470"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_ha_l1_ancient_town/P004",
+      "theme": "Hỏi thăm",
+      "mode": "Tái tạo",
+      "learningOutcome": "Hỏi thăm, nhận trợ giúp và diễn đạt trải nghiệm tham quan.",
+      "newVocabIds": [
+        "voc_huong_dan_vien_bdd177a1",
+        "voc_binh_yen_35e9c742",
+        "voc_chuyen_di_3945d71d",
+        "voc_di_choi_0f2bd9f4",
+        "voc_ngam_84e7822e",
+        "voc_ngam_canh_5421d6be",
+        "voc_mua_e684e5a2",
+        "voc_ban_597a1c86",
+        "voc_than_thien_b932c2b7"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi thăm: Gặp trong cảnh",
+          "learningOutcome": "Theo dõi bối cảnh và vai giao tiếp. Hỏi thăm, nhận trợ giúp và diễn đạt trải nghiệm tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Hỏi thăm: gặp trong cảnh tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị khỏe không ạ? Hôm nay mình đi khá nhiều."
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Chị khỏe, cảm ơn em. Chị là hướng dẫn viên ở đây."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em thấy chuyến đi bình yên quá."
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Em muốn ngắm cảnh ở đâu? Chị có thể giúp."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_huong_dan_vien_bdd177a1",
+            "voc_mua_e684e5a2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi thăm: Đọc lượt lời",
+          "learningOutcome": "Nghe hoặc đọc lượt đáp để hiểu điều vừa xảy ra. Hỏi thăm, nhận trợ giúp và diễn đạt trải nghiệm tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Hỏi thăm: đọc lượt lời tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị khỏe không ạ? Hôm nay mình đi khá nhiều."
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Chị khỏe, cảm ơn em. Chị là hướng dẫn viên ở đây."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chi Mai đáp lời hỏi thăm sức khỏe thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị khỏe, cảm ơn em."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị muốn mua đồ uống."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị không biết đường."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chị khỏe, cảm ơn em.",
+            "feedbackVi": "Chi Mai nói mình khỏe và cảm ơn Alex."
+          },
+          "vocabRefs": [
+            "voc_binh_yen_35e9c742",
+            "voc_ban_597a1c86"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi thăm: Tìm từ khóa",
+          "learningOutcome": "Nhận ra từ mới xuất hiện trong câu cụ thể. Hỏi thăm, nhận trợ giúp và diễn đạt trải nghiệm tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Hỏi thăm: tìm từ khóa tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị là hướng dẫn viên; mình cùng ngắm cảnh nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Chị là hướng dẫn viên; mình cùng ngắm cảnh nhé.”, từ/cụm nào thuộc nhóm mục từ mới của phiên “Hỏi thăm” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "hướng dẫn viên"
+              },
+              {
+                "id": "o2",
+                "textVi": "bình yên"
+              },
+              {
+                "id": "o3",
+                "textVi": "chuyến đi"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "hướng dẫn viên",
+            "feedbackVi": "Cụm “hướng dẫn viên” xuất hiện nguyên văn trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_chuyen_di_3945d71d",
+            "voc_than_thien_b932c2b7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Hỏi thăm: Hiểu chi tiết",
+          "learningOutcome": "Suy ra chi tiết từ lời nói trong cảnh. Hỏi thăm, nhận trợ giúp và diễn đạt trải nghiệm tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Hỏi thăm: hiểu chi tiết tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Em muốn ngắm cảnh ở đâu? Chị có thể giúp."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chi Mai đề nghị giúp Alex việc gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chọn nơi ngắm cảnh"
+              },
+              {
+                "id": "o2",
+                "textVi": "Gọi một món ăn"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đổi vé tàu"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chọn nơi ngắm cảnh",
+            "feedbackVi": "Chi Mai hỏi Alex muốn ngắm cảnh ở đâu và đề nghị giúp."
+          },
+          "vocabRefs": [
+            "voc_di_choi_0f2bd9f4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi thăm: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tiếng Việt. Hỏi thăm, nhận trợ giúp và diễn đạt trải nghiệm tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Hỏi thăm: lắp câu tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị có thể giúp em ngắm cảnh."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chi Mai đề nghị giúp Alex ngắm cảnh. Chọn câu phù hợp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị có thể giúp em ngắm cảnh."
+              },
+              {
+                "id": "o2",
+                "textVi": "có thể giúp em ngắm cảnh. Chị"
+              },
+              {
+                "id": "o3",
+                "textVi": "cảnh. ngắm em giúp thể có Chị"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chị có thể giúp em ngắm cảnh.",
+            "feedbackVi": "Câu đúng là “Chị có thể giúp em ngắm cảnh.”; trật tự này nêu đúng ý của phiên."
+          },
+          "vocabRefs": [
+            "voc_ngam_84e7822e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Hỏi thăm: Đổi tình huống",
+          "learningOutcome": "Chuyển cách nói sang một tình huống mới. Hỏi thăm, nhận trợ giúp và diễn đạt trải nghiệm tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Hỏi thăm: đổi tình huống tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị có thể giúp em tìm đường không ạ?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex không biết lối đi và muốn nhờ người hướng dẫn. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị có thể giúp em tìm đường không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị có thể đóng cửa nhà cổ không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị bán đèn màu nào ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chị có thể giúp em tìm đường không ạ?",
+            "feedbackVi": "Câu hỏi nêu đúng yêu cầu trợ giúp trong tình huống mới."
+          },
+          "vocabRefs": [
+            "voc_ngam_canh_5421d6be"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_ha_l1_ancient_town/P005",
+      "theme": "Cảm thán và sở thích",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện quà tặng, lời chúc và vật phẩm tại điểm tham quan.",
+      "newVocabIds": [
+        "voc_qua_6ae07a71",
+        "voc_qua_tang_0d77554d",
+        "voc_chuc_b8961b2d",
+        "voc_ao_dai_1a52eeba",
+        "voc_non_la_59587197",
+        "voc_chua_a69e4d9c",
+        "voc_den_e53e2d0b",
+        "voc_cau_go_cfb069c0"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cảm thán và sở thích: Gặp trong cảnh",
+          "learningOutcome": "Theo dõi bối cảnh và vai giao tiếp. Nhận diện quà tặng, lời chúc và vật phẩm tại điểm tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Cảm thán và sở thích: gặp trong cảnh tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn mua quà tặng cho gia đình."
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Em có thể chọn áo dài hoặc nón lá."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Chùa và đền ở gần cây cầu gỗ phải không chị?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Đúng rồi. Chúc em có chuyến đi vui vẻ!"
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_qua_6ae07a71",
+            "voc_den_e53e2d0b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cảm thán và sở thích: Đọc lượt lời",
+          "learningOutcome": "Nghe hoặc đọc lượt đáp để hiểu điều vừa xảy ra. Nhận diện quà tặng, lời chúc và vật phẩm tại điểm tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Cảm thán và sở thích: đọc lượt lời tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn mua quà tặng cho gia đình."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Em muốn mua quà tặng cho gia đình.”, câu đáp nào xuất hiện trong cảnh “Cảm thán và sở thích”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em có thể chọn áo dài hoặc nón lá."
+              },
+              {
+                "id": "o2",
+                "textVi": "h"
+              },
+              {
+                "id": "o3",
+                "textVi": "ú"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em có thể chọn áo dài hoặc nón lá.",
+            "feedbackVi": "chị Mai đáp: “Em có thể chọn áo dài hoặc nón lá.”. Câu này tiếp nối trực tiếp lượt lời trước."
+          },
+          "vocabRefs": [
+            "voc_qua_tang_0d77554d",
+            "voc_cau_go_cfb069c0"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cảm thán và sở thích: Tìm từ khóa",
+          "learningOutcome": "Nhận ra từ mới xuất hiện trong câu cụ thể. Nhận diện quà tặng, lời chúc và vật phẩm tại điểm tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Cảm thán và sở thích: tìm từ khóa tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em mua quà tặng cho gia đình."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Em mua quà tặng cho gia đình.”, từ/cụm nào thuộc nhóm mục từ mới của phiên “Cảm thán và sở thích” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "quà"
+              },
+              {
+                "id": "o2",
+                "textVi": "quà tặng"
+              },
+              {
+                "id": "o3",
+                "textVi": "chúc"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "quà",
+            "feedbackVi": "Cụm “quà” xuất hiện nguyên văn trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_chuc_b8961b2d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Cảm thán và sở thích: Hiểu chi tiết",
+          "learningOutcome": "Suy ra chi tiết từ lời nói trong cảnh. Nhận diện quà tặng, lời chúc và vật phẩm tại điểm tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Cảm thán và sở thích: hiểu chi tiết tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chùa và đền ở gần cây cầu gỗ phải không chị?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Dựa vào lượt “Đúng rồi. Chúc em có chuyến đi vui vẻ!”, kết luận nào khớp với cảnh “Cảm thán và sở thích”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chi Mai gợi ý áo dài hoặc nón lá; các địa điểm kia gần cầu gỗ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chi Mai chỉ bán đồ uống."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chùa và đền ở rất xa."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chi Mai gợi ý áo dài hoặc nón lá; các địa điểm kia gần cầu gỗ.",
+            "feedbackVi": "Lời đáp xác nhận lựa chọn quà và vị trí địa điểm gần cầu gỗ."
+          },
+          "vocabRefs": [
+            "voc_ao_dai_1a52eeba"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cảm thán và sở thích: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tiếng Việt. Nhận diện quà tặng, lời chúc và vật phẩm tại điểm tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Cảm thán và sở thích: lắp câu tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chúc em có chuyến đi vui vẻ!"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chi Mai chúc Alex có chuyến đi vui. Chọn lời chúc phù hợp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chúc em có chuyến đi vui vẻ!"
+              },
+              {
+                "id": "o2",
+                "textVi": "em có chuyến đi vui vẻ! Chúc"
+              },
+              {
+                "id": "o3",
+                "textVi": "vẻ! vui đi chuyến có em Chúc"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chúc em có chuyến đi vui vẻ!",
+            "feedbackVi": "Câu đúng là “Chúc em có chuyến đi vui vẻ!”; trật tự này nêu đúng ý của phiên."
+          },
+          "vocabRefs": [
+            "voc_non_la_59587197"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Cảm thán và sở thích: Đổi tình huống",
+          "learningOutcome": "Chuyển cách nói sang một tình huống mới. Nhận diện quà tặng, lời chúc và vật phẩm tại điểm tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Cảm thán và sở thích: đổi tình huống tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em mua quà lưu niệm nhé. Chúc bạn có chuyến đi vui vẻ!"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn mua quà cho bạn và chúc chuyến đi vui vẻ. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em mua quà lưu niệm nhé. Chúc bạn có chuyến đi vui vẻ!"
+              },
+              {
+                "id": "o2",
+                "textVi": "Em mua giờ làm việc nhé. Chúc bạn đóng cửa!"
+              },
+              {
+                "id": "o3",
+                "textVi": "Em xin phép chụp ảnh quà rồi đi ngủ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em mua quà lưu niệm nhé. Chúc bạn có chuyến đi vui vẻ!",
+            "feedbackVi": "Câu kết hợp lựa chọn quà lưu niệm và lời chúc tự nhiên."
+          },
+          "vocabRefs": [
+            "voc_chua_a69e4d9c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_ha_l1_ancient_town/P006",
+      "theme": "Cảm thán và sở thích",
+      "mode": "Tái tạo",
+      "learningOutcome": "Miêu tả nhà cổ, đèn và màu sắc bằng câu cảm thán ngắn.",
+      "newVocabIds": [
+        "voc_nha_co_36c1e2df",
+        "voc_den_b8809616",
+        "voc_mau_dfdde407",
+        "voc_mau_do_184092a9",
+        "voc_mau_vang_0cf48068",
+        "voc_mau_xanh_c5a28374",
+        "voc_mau_trang_c9f4021b",
+        "voc_mau_den_114ccd8f",
+        "voc_troi_6dbe82e9"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cảm thán và sở thích: Gặp trong cảnh",
+          "learningOutcome": "Theo dõi bối cảnh và vai giao tiếp. Miêu tả nhà cổ, đèn và màu sắc bằng câu cảm thán ngắn.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Cảm thán và sở thích: gặp trong cảnh tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Nhà cổ này có đèn màu đỏ và màu vàng."
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Đèn màu xanh và màu trắng cũng được treo ở đây."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Màu đen của mái nhà làm ánh đèn nổi bật."
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Trời tối rồi, mình cùng ngắm đèn nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nha_co_36c1e2df",
+            "voc_mau_trang_c9f4021b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cảm thán và sở thích: Đọc lượt lời",
+          "learningOutcome": "Nghe hoặc đọc lượt đáp để hiểu điều vừa xảy ra. Miêu tả nhà cổ, đèn và màu sắc bằng câu cảm thán ngắn.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Cảm thán và sở thích: đọc lượt lời tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Nhà cổ này có đèn màu đỏ và màu vàng."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Nhà cổ này có đèn màu đỏ và màu vàng.”, câu đáp nào xuất hiện trong cảnh “Cảm thán và sở thích”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đèn màu xanh và màu trắng cũng được treo ở đây."
+              },
+              {
+                "id": "o2",
+                "textVi": "à"
+              },
+              {
+                "id": "o3",
+                "textVi": "r"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đèn màu xanh và màu trắng cũng được treo ở đây.",
+            "feedbackVi": "chị Mai đáp: “Đèn màu xanh và màu trắng cũng được treo ở đây.”. Câu này tiếp nối trực tiếp lượt lời trước."
+          },
+          "vocabRefs": [
+            "voc_den_b8809616",
+            "voc_mau_den_114ccd8f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cảm thán và sở thích: Tìm từ khóa",
+          "learningOutcome": "Nhận ra từ mới xuất hiện trong câu cụ thể. Miêu tả nhà cổ, đèn và màu sắc bằng câu cảm thán ngắn.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Cảm thán và sở thích: tìm từ khóa tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Nhà cổ này có đèn màu đỏ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Nhà cổ này có đèn màu đỏ.”, từ/cụm nào thuộc nhóm mục từ mới của phiên “Cảm thán và sở thích” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "nhà cổ"
+              },
+              {
+                "id": "o2",
+                "textVi": "đèn"
+              },
+              {
+                "id": "o3",
+                "textVi": "màu"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "nhà cổ",
+            "feedbackVi": "Cụm “nhà cổ” xuất hiện nguyên văn trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_mau_dfdde407",
+            "voc_troi_6dbe82e9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Cảm thán và sở thích: Hiểu chi tiết",
+          "learningOutcome": "Suy ra chi tiết từ lời nói trong cảnh. Miêu tả nhà cổ, đèn và màu sắc bằng câu cảm thán ngắn.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Cảm thán và sở thích: hiểu chi tiết tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Màu đen của mái nhà làm ánh đèn nổi bật."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Dựa vào lượt “Trời tối rồi, mình cùng ngắm đèn nhé.”, kết luận nào khớp với cảnh “Cảm thán và sở thích”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ánh đèn màu nổi bật trên mái nhà khi trời tối."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhà không có đèn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mọi đèn đều tắt vào ban đêm."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ánh đèn màu nổi bật trên mái nhà khi trời tối.",
+            "feedbackVi": "Alex nhắc các màu đèn; Chi Mai rủ cùng ngắm khi trời tối."
+          },
+          "vocabRefs": [
+            "voc_mau_do_184092a9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cảm thán và sở thích: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tiếng Việt. Miêu tả nhà cổ, đèn và màu sắc bằng câu cảm thán ngắn.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Cảm thán và sở thích: lắp câu tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Nhà cổ có đèn màu vàng."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex miêu tả chiếc đèn ở nhà cổ. Chọn câu đúng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhà cổ có đèn màu vàng."
+              },
+              {
+                "id": "o2",
+                "textVi": "cổ có đèn màu vàng. Nhà"
+              },
+              {
+                "id": "o3",
+                "textVi": "vàng. màu đèn có cổ Nhà"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nhà cổ có đèn màu vàng.",
+            "feedbackVi": "Câu đúng là “Nhà cổ có đèn màu vàng.”; trật tự này nêu đúng ý của phiên."
+          },
+          "vocabRefs": [
+            "voc_mau_vang_0cf48068"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Cảm thán và sở thích: Đổi tình huống",
+          "learningOutcome": "Chuyển cách nói sang một tình huống mới. Miêu tả nhà cổ, đèn và màu sắc bằng câu cảm thán ngắn.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Cảm thán và sở thích: đổi tình huống tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Đèn màu đỏ sáng quá!"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ở ngôi nhà khác, Alex muốn miêu tả chiếc đèn. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đèn màu đỏ sáng quá!"
+              },
+              {
+                "id": "o2",
+                "textVi": "Đèn màu đỏ thứ hai."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đèn màu đỏ ở đâu tuổi?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đèn màu đỏ sáng quá!",
+            "feedbackVi": "Câu dùng màu sắc cùng cảm thán “sáng quá”."
+          },
+          "vocabRefs": [
+            "voc_mau_xanh_c5a28374"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_ha_l1_ancient_town/P007",
+      "theme": "Xin chụp ảnh hoặc giúp đỡ",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Kết nối thời tiết với cảm nhận về không gian tham quan.",
+      "newVocabIds": [
+        "voc_nang_e79195c1",
+        "voc_mua_e9da4f3b",
+        "voc_gio_d929faca",
+        "voc_mat_e4e02a7d",
+        "voc_am_ap_1b427f24",
+        "voc_sach_d3bb1892",
+        "voc_yen_tinh_a14877d5",
+        "voc_on_ff568224"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Xin chụp ảnh hoặc giúp đỡ: Gặp trong cảnh",
+          "learningOutcome": "Theo dõi bối cảnh và vai giao tiếp. Kết nối thời tiết với cảm nhận về không gian tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Xin chụp ảnh hoặc giúp đỡ: gặp trong cảnh tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Hôm nay có nắng và gió mát. Em chụp ảnh trong sân này được không ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Được. Ngoài phố hơi ồn, trong sân yên tĩnh hơn."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nếu mưa, chị giúp em tìm chỗ trú nhé?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Được, nhà cổ bên kia sạch và ấm áp."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nang_e79195c1",
+            "voc_yen_tinh_a14877d5"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Xin chụp ảnh hoặc giúp đỡ: Đọc lượt lời",
+          "learningOutcome": "Nghe hoặc đọc lượt đáp để hiểu điều vừa xảy ra. Kết nối thời tiết với cảm nhận về không gian tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Xin chụp ảnh hoặc giúp đỡ: đọc lượt lời tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Hôm nay có nắng và gió mát. Em chụp ảnh trong sân này được không ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Được. Ngoài phố hơi ồn, trong sân yên tĩnh hơn."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chi Mai cho phép Alex chụp ảnh ở đâu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trong sân"
+              },
+              {
+                "id": "o2",
+                "textVi": "Giữa đường xe chạy"
+              },
+              {
+                "id": "o3",
+                "textVi": "Trong nhà riêng chưa xin phép"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Trong sân",
+            "feedbackVi": "Chi Mai đồng ý chụp trong sân."
+          },
+          "vocabRefs": [
+            "voc_mua_e9da4f3b",
+            "voc_on_ff568224"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Xin chụp ảnh hoặc giúp đỡ: Tìm từ khóa",
+          "learningOutcome": "Nhận ra từ mới xuất hiện trong câu cụ thể. Kết nối thời tiết với cảm nhận về không gian tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Xin chụp ảnh hoặc giúp đỡ: tìm từ khóa tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Hôm nay có nắng, gió mát."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Hôm nay có nắng, gió mát.”, từ/cụm nào thuộc nhóm mục từ mới của phiên “Xin chụp ảnh hoặc giúp đỡ” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "nắng"
+              },
+              {
+                "id": "o2",
+                "textVi": "mưa"
+              },
+              {
+                "id": "o3",
+                "textVi": "gió"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "nắng",
+            "feedbackVi": "Cụm “nắng” xuất hiện nguyên văn trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_gio_d929faca"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Xin chụp ảnh hoặc giúp đỡ: Hiểu chi tiết",
+          "learningOutcome": "Suy ra chi tiết từ lời nói trong cảnh. Kết nối thời tiết với cảm nhận về không gian tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Xin chụp ảnh hoặc giúp đỡ: hiểu chi tiết tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Được, nhà cổ bên kia sạch và ấm áp."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khi trời mưa, Chi Mai gợi ý nơi nào để trú?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhà cổ bên kia"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bờ sông"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bãi biển"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nhà cổ bên kia",
+            "feedbackVi": "Chi Mai chỉ nhà cổ sạch và ấm áp."
+          },
+          "vocabRefs": [
+            "voc_mat_e4e02a7d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xin chụp ảnh hoặc giúp đỡ: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tiếng Việt. Kết nối thời tiết với cảm nhận về không gian tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Xin chụp ảnh hoặc giúp đỡ: lắp câu tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Hôm nay có nắng và gió mát."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex mô tả thời tiết trước khi chụp ảnh. Chọn câu đúng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hôm nay có nắng và gió mát."
+              },
+              {
+                "id": "o2",
+                "textVi": "nay có nắng và gió mát. Hôm"
+              },
+              {
+                "id": "o3",
+                "textVi": "mát. gió và nắng có nay Hôm"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Hôm nay có nắng và gió mát.",
+            "feedbackVi": "Câu đúng là “Hôm nay có nắng và gió mát.”; trật tự này nêu đúng ý của phiên."
+          },
+          "vocabRefs": [
+            "voc_am_ap_1b427f24"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Xin chụp ảnh hoặc giúp đỡ: Đổi tình huống",
+          "learningOutcome": "Chuyển cách nói sang một tình huống mới. Kết nối thời tiết với cảm nhận về không gian tham quan.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Xin chụp ảnh hoặc giúp đỡ: đổi tình huống tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Hôm nay có gió, sân trong yên tĩnh."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trời đổi gió, Alex muốn mô tả thời tiết và nơi yên tĩnh. Câu nào đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hôm nay có gió, sân trong yên tĩnh."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hôm nay có lịch, sân mở cửa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hôm nay có đèn, gió đóng cửa."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Hôm nay có gió, sân trong yên tĩnh.",
+            "feedbackVi": "Câu nêu thời tiết có gió và cảm nhận yên tĩnh về sân."
+          },
+          "vocabRefs": [
+            "voc_sach_d3bb1892"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_ha_l1_ancient_town/P008",
+      "theme": "Xin chụp ảnh hoặc giúp đỡ",
+      "mode": "Tái tạo",
+      "learningOutcome": "Hỏi xin phép hoặc trợ giúp tại một điểm tham quan mới.",
+      "newVocabIds": [
+        "voc_sang_4bbadd76",
+        "voc_toi_82c254cd",
+        "voc_moi_e8ee92d0",
+        "voc_cu_602b33e1",
+        "voc_mo_f23229e5",
+        "voc_dong_b24bff6a",
+        "voc_co_le_10090006",
+        "voc_dung_roi_45596f83",
+        "voc_khong_sao_ce3e68f8"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Xin chụp ảnh hoặc giúp đỡ: Gặp trong cảnh",
+          "learningOutcome": "Theo dõi bối cảnh và vai giao tiếp. Hỏi xin phép hoặc trợ giúp tại một điểm tham quan mới.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Xin chụp ảnh hoặc giúp đỡ: gặp trong cảnh tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Đèn nhà này sáng quá. Chị giúp em chụp ảnh ở đây được không ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Được, cửa hàng mới còn mở; mình đứng cạnh đó nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nhà kia tối rồi, có lẽ em quay lại sau."
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Không sao, mình còn thời gian."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_sang_4bbadd76",
+            "voc_co_le_10090006"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Xin chụp ảnh hoặc giúp đỡ: Đọc lượt lời",
+          "learningOutcome": "Nghe hoặc đọc lượt đáp để hiểu điều vừa xảy ra. Hỏi xin phép hoặc trợ giúp tại một điểm tham quan mới.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Xin chụp ảnh hoặc giúp đỡ: đọc lượt lời tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Đèn nhà này sáng quá. Chị giúp em chụp ảnh ở đây được không ạ?"
+            },
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Được, cửa hàng mới còn mở; mình đứng cạnh đó nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chi Mai đề nghị đứng chụp cạnh nơi nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cửa hàng còn mở"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhà đã tắt đèn"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bến thuyền ở xa"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cửa hàng còn mở",
+            "feedbackVi": "Chi Mai chỉ cửa hàng còn mở làm vị trí chụp."
+          },
+          "vocabRefs": [
+            "voc_toi_82c254cd",
+            "voc_dung_roi_45596f83"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Xin chụp ảnh hoặc giúp đỡ: Tìm từ khóa",
+          "learningOutcome": "Nhận ra từ mới xuất hiện trong câu cụ thể. Hỏi xin phép hoặc trợ giúp tại một điểm tham quan mới.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Xin chụp ảnh hoặc giúp đỡ: tìm từ khóa tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Nhà này sáng quá, nhà kia đã tối."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Nhà này sáng quá, nhà kia đã tối.”, từ/cụm nào thuộc nhóm mục từ mới của phiên “Xin chụp ảnh hoặc giúp đỡ” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "sáng"
+              },
+              {
+                "id": "o2",
+                "textVi": "tối"
+              },
+              {
+                "id": "o3",
+                "textVi": "mới"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "sáng",
+            "feedbackVi": "Cụm “sáng” xuất hiện nguyên văn trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_moi_e8ee92d0",
+            "voc_khong_sao_ce3e68f8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Xin chụp ảnh hoặc giúp đỡ: Hiểu chi tiết",
+          "learningOutcome": "Suy ra chi tiết từ lời nói trong cảnh. Hỏi xin phép hoặc trợ giúp tại một điểm tham quan mới.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Xin chụp ảnh hoặc giúp đỡ: hiểu chi tiết tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_mai",
+              "textVi": "Không sao, mình còn thời gian."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Tại sao hai người có thể quay lại sau?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vẫn còn thời gian"
+              },
+              {
+                "id": "o2",
+                "textVi": "Đã hết giờ tham quan"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cửa hàng cũ vừa mở"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Vẫn còn thời gian",
+            "feedbackVi": "Chi Mai nói họ vẫn còn thời gian."
+          },
+          "vocabRefs": [
+            "voc_cu_602b33e1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xin chụp ảnh hoặc giúp đỡ: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tiếng Việt. Hỏi xin phép hoặc trợ giúp tại một điểm tham quan mới.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Xin chụp ảnh hoặc giúp đỡ: lắp câu tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cửa hàng mới còn mở."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex nhìn cửa hàng còn mở. Chọn câu miêu tả đúng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cửa hàng mới còn mở."
+              },
+              {
+                "id": "o2",
+                "textVi": "hàng mới còn mở. Cửa"
+              },
+              {
+                "id": "o3",
+                "textVi": "mở. còn mới hàng Cửa"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cửa hàng mới còn mở.",
+            "feedbackVi": "Câu đúng là “Cửa hàng mới còn mở.”; trật tự này nêu đúng ý của phiên."
+          },
+          "vocabRefs": [
+            "voc_mo_f23229e5",
+            "voc_dong_b24bff6a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết node: Hội An",
+          "learningOutcome": "Ghi nhận cuối node; kết quả học tập cần được tính từ dữ liệu runtime đã xác minh.",
+          "visual": {
+            "sceneAssetId": "scene_hoian_river",
+            "description": "Xin chụp ảnh hoặc giúp đỡ: đổi tình huống tại khu vực tham quan ven sông ở Hội An; dựng vị trí nhân vật và đạo cụ theo lời thoại, specification only.",
+            "characters": [
+              {
+                "id": "chi_mai",
+                "role": "người hỗ trợ du lịch"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [
+              "prop_lantern",
+              "prop_boat"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "scorePct": null,
+          "actualScore": null,
+          "passed": null,
+          "messageVi": "Chưa có kết quả chấm runtime; không kết luận đạt hay chưa đạt."
+        }
+      ]
+    }
+  ]
+}

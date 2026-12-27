@@ -1,0 +1,3728 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_hn_l2_order_pho",
+    "arcId": "arc_hanoi_pho",
+    "parentId": "node_hn_l1_old_quarter",
+    "layer": 2,
+    "cefrLevel": "A1",
+    "accessTier": "PRO",
+    "passThresholdPct": 75,
+    "titleVi": "Gọi tô phở bò chuẩn vị",
+    "plannedSessions": 9,
+    "plannedSlides": 54,
+    "plannedNewVocabulary": 76,
+    "sceneAssetId": "scene_pho_stall",
+    "characterAssetIds": [
+      "ba_ban_pho",
+      "alex"
+    ],
+    "propAssetIds": [
+      "prop_pho_bowl",
+      "prop_chopsticks",
+      "prop_lime"
+    ]
+  },
+  "authoringNotes": {
+    "audio": "Deferred; no audio media or URLs are included.",
+    "visuals": "Specifications only; asset IDs are references from the curriculum matrix, not claims that assets exist or are reviewed.",
+    "vocabulary": "Uses only vocabulary catalog IDs assigned to this node and session. Catalog lexical senses remain pending and are not paraphrased as reviewed definitions.",
+    "translation": "Vietnamese source strings only; no translations are authored.",
+    "assessment": "Six distinct contextual, recognition, choice, sentence practice, confirmation, and transfer activities per session. Scores remain provisional draft authoring fields.",
+    "runtimeAlignment": "Interactions are authoring data; runtime mapping and specialist review remain pending."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_hn_l2_order_pho/P001",
+      "theme": "Nhận diện thực đơn",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nghe tên món và nhận ra các lựa chọn phở trong quán.",
+      "newVocabIds": [
+        "voc_pho_c04d36ae",
+        "voc_pho_bo_42421dfe",
+        "voc_pho_ga_4e4efcd5",
+        "voc_pho_tai_11f43c18",
+        "voc_pho_chin_139829f6",
+        "voc_pho_nam_fdeb67ae",
+        "voc_pho_gau_085a53ff",
+        "voc_banh_pho_c4a49b9b"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Quan sát lượt gọi món",
+          "learningOutcome": "Theo dõi hai lượt lời và xác định mục đích giao tiếp.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Tên đồ uống”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em phở bò ạ."
+            },
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Dạ. Hôm nay có phở gà và phở chín nữa em nhé."
+            }
+          ],
+          "vocabRefs": [
+            "voc_pho_c04d36ae",
+            "voc_pho_bo_42421dfe"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "interaction": null,
+          "authoringActivityType": "scene_context_with_listening_focus"
+        },
+        {
+          "id": "P001-S02",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Quan sát dấu thanh",
+          "learningOutcome": "Quan sát dấu thanh mục tiêu bằng hình ảnh; không có phát âm đính kèm.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Tên đồ uống”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại. Thẻ chữ mục tiêu: “phở”; dấu thanh được quan sát bằng hình ảnh, không có audio.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em hãy quan sát từ “phở” trên thẻ chữ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, tiếng đầu có thanh hỏi."
+            }
+          ],
+          "vocabRefs": [
+            "voc_pho_ga_4e4efcd5",
+            "voc_pho_tai_11f43c18"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Trong tiếng đầu của “phở”, dấu thanh nào được viết?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "thanh ngang"
+              },
+              {
+                "id": "o2",
+                "textVi": "thanh huyền"
+              },
+              {
+                "id": "o3",
+                "textVi": "thanh sắc"
+              },
+              {
+                "id": "o4",
+                "textVi": "thanh hỏi"
+              },
+              {
+                "id": "o5",
+                "textVi": "thanh ngã"
+              },
+              {
+                "id": "o6",
+                "textVi": "thanh nặng"
+              }
+            ],
+            "correctOptionId": "o4",
+            "answerVi": "thanh hỏi",
+            "feedbackVi": "Từ “phở” có mẫu thanh HOI; đây là nhận diện dấu trên chữ, không phải đánh giá phát âm."
+          },
+          "answer": {
+            "textVi": "thanh hỏi"
+          },
+          "authoringActivityType": "visual_tone_mark_identification",
+          "phoneticsFocus": "Thanh hỏi (?) và thanh ngã (~): quan sát dấu trên chữ, chưa có âm thanh."
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện thông tin trong cảnh",
+          "learningOutcome": "Lấy đúng thông tin từ thực đơn hoặc lời người bán.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Tên đồ uống”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Trên thực đơn có phở gà, phở bò và bánh phở."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "À, em thấy phở gà rồi ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_pho_chin_139829f6",
+            "voc_pho_nam_fdeb67ae"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Trong thực đơn, món nào có chữ “gà”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "phở gà"
+              },
+              {
+                "id": "o2",
+                "textVi": "phở bò"
+              },
+              {
+                "id": "o3",
+                "textVi": "bánh phở"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "phở gà",
+            "feedbackVi": "“Phở gà” là món có chữ “gà” trong tên."
+          },
+          "answer": {
+            "textVi": "phở gà"
+          },
+          "authoringActivityType": "scene_detail_recognition"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tạo câu theo mục tiêu",
+          "learningOutcome": "Tạo câu ngắn phù hợp với mục tiêu giao tiếp của phiên.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Tên đồ uống”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em muốn gọi món nào?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em phở bò ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_pho_gau_085a53ff",
+            "voc_banh_pho_c4a49b9b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách nói “Cho em phở bò ạ.” Mục nào được gọi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "phở bò"
+              },
+              {
+                "id": "o2",
+                "textVi": "phở gà"
+              },
+              {
+                "id": "o3",
+                "textVi": "phở chín"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "phở bò",
+            "feedbackVi": "Khách gọi món phở bò."
+          },
+          "answer": {
+            "textVi": "phở bò"
+          },
+          "authoringActivityType": "goal_specific_sentence_assembly"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xác nhận hoặc sửa yêu cầu",
+          "learningOutcome": "Xác nhận hoặc điều chỉnh lựa chọn sau khi người bán hỏi lại.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Tên đồ uống”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em chọn phở gà hay phở bò?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em chọn phở gà ạ."
+            }
+          ],
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Cô hỏi khách chọn món để làm gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Biết khách muốn món nào"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hỏi khách đi đâu"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chào khách lần nữa"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Biết khách muốn món nào",
+            "feedbackVi": "Người bán hỏi để ghi đúng món khách chọn."
+          },
+          "answer": {
+            "textVi": "Biết khách muốn món nào"
+          },
+          "authoringActivityType": "order_confirmation_or_repair"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chuyển giao sang lựa chọn mới",
+          "learningOutcome": "Vận dụng mẫu đã học khi thay đổi một chi tiết của đơn.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Tên đồ uống”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Nếu đổi món, em gọi thế nào?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em phở chín ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_pho_tai_11f43c18",
+            "voc_banh_pho_c4a49b9b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Nếu đổi sang món khác trong thực đơn, khách nói câu nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cho em phở chín ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em là phở chín."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phở chín ở đâu?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cho em phở chín ạ.",
+            "feedbackVi": "“Cho em…” nêu món muốn gọi một cách lịch sự."
+          },
+          "answer": {
+            "textVi": "Cho em phở chín ạ."
+          },
+          "authoringActivityType": "transfer_with_changed_order_detail"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_hn_l2_order_pho/P002",
+      "theme": "Nhận diện thực đơn",
+      "mode": "Tái tạo",
+      "learningOutcome": "Gọi lại tên món và dùng bát hoặc tô khi gọi phở.",
+      "newVocabIds": [
+        "voc_bat_6f7a3f28",
+        "voc_to_cd448ff5",
+        "voc_nuoc_dung_5f38cf3b",
+        "voc_thit_bo_a3b5f57e",
+        "voc_thit_ga_afc2d455",
+        "voc_thit_nac_fa0fb6bc",
+        "voc_thit_mo_8a92808c",
+        "voc_gan_3d4bf4a6"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Quan sát lượt gọi món",
+          "learningOutcome": "Theo dõi hai lượt lời và xác định mục đích giao tiếp.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Tên đồ uống”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em một bát phở bò nhé."
+            },
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em dùng bát hay tô?"
+            }
+          ],
+          "vocabRefs": [
+            "voc_bat_6f7a3f28",
+            "voc_to_cd448ff5"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "interaction": null,
+          "authoringActivityType": "scene_context_with_listening_focus"
+        },
+        {
+          "id": "P002-S02",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Phân biệt dấu hỏi và dấu ngã",
+          "learningOutcome": "Quan sát dấu thanh mục tiêu bằng hình ảnh; không có phát âm đính kèm.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Thẻ thịt mỡ phóng lớn dấu chính tả; so sánh hình dấu hỏi và ngã. Brief, chưa có asset.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Trong cụm “thịt mỡ”, tiếng nào mang dấu ngã?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "mỡ"
+            }
+          ],
+          "vocabRefs": [
+            "voc_nuoc_dung_5f38cf3b",
+            "voc_thit_bo_a3b5f57e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Trong cụm “thịt mỡ”, tiếng nào mang dấu ngã?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "thịt"
+              },
+              {
+                "id": "o2",
+                "textVi": "mỡ"
+              },
+              {
+                "id": "o3",
+                "textVi": "tô"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "mỡ",
+            "feedbackVi": "mỡ mang dấu ngã; thịt mang dấu nặng."
+          },
+          "answer": {
+            "textVi": "thanh sắc"
+          },
+          "authoringActivityType": "visual_tone_mark_identification",
+          "phoneticsFocus": "Thanh hỏi (?) và thanh ngã (~): quan sát dấu trên chữ, chưa có âm thanh."
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện thông tin trong cảnh",
+          "learningOutcome": "Lấy đúng thông tin từ thực đơn hoặc lời người bán.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Tên đồ uống”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em gọi món với bát hay tô?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em một bát phở bò ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_thit_ga_afc2d455",
+            "voc_thit_nac_fa0fb6bc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Trong câu gọi món, từ nào dùng để đếm vật đựng phở?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "bát"
+              },
+              {
+                "id": "o2",
+                "textVi": "gân"
+              },
+              {
+                "id": "o3",
+                "textVi": "thịt bò"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "bát",
+            "feedbackVi": "“Bát” đứng sau số lượng để gọi vật đựng món."
+          },
+          "answer": {
+            "textVi": "bát"
+          },
+          "authoringActivityType": "scene_detail_recognition"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tạo câu theo mục tiêu",
+          "learningOutcome": "Tạo câu ngắn phù hợp với mục tiêu giao tiếp của phiên.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Tên đồ uống”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em muốn gọi phở bò bằng cách nào?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em một tô phở bò ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_thit_mo_8a92808c",
+            "voc_gan_3d4bf4a6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Chọn câu dùng “tô” tự nhiên khi gọi món.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cho em một tô phở bò."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cho em một gân phở bò."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một thịt bò."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cho em một tô phở bò.",
+            "feedbackVi": "“Một tô phở bò” dùng từ chỉ vật đựng trước tên món."
+          },
+          "answer": {
+            "textVi": "Cho em một tô phở bò."
+          },
+          "authoringActivityType": "goal_specific_sentence_assembly"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xác nhận hoặc sửa yêu cầu",
+          "learningOutcome": "Xác nhận hoặc điều chỉnh lựa chọn sau khi người bán hỏi lại.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Tên đồ uống”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em dùng bát hay tô?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em một tô ạ."
+            }
+          ],
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Cô hỏi “Em dùng bát hay tô?” Khách cần chọn gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cách gọi vật đựng món"
+              },
+              {
+                "id": "o2",
+                "textVi": "Loại rau ăn kèm"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cách nêm gia vị"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cách gọi vật đựng món",
+            "feedbackVi": "“Bát” và “tô” đều là cách gọi vật đựng món trong ngữ cảnh này."
+          },
+          "answer": {
+            "textVi": "Cách gọi vật đựng món"
+          },
+          "authoringActivityType": "order_confirmation_or_repair"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chuyển giao sang lựa chọn mới",
+          "learningOutcome": "Vận dụng mẫu đã học khi thay đổi một chi tiết của đơn.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Tên đồ uống”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em đổi cách gọi vật đựng nhé?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cho em một tô phở ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_thit_bo_a3b5f57e",
+            "voc_gan_3d4bf4a6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Đổi từ “bát” sang “tô”, câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cho em một tô phở."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em là một tô phở."
+              },
+              {
+                "id": "o3",
+                "textVi": "Một tô ở đâu?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cho em một tô phở.",
+            "feedbackVi": "Câu giữ nguyên mẫu gọi món và đổi từ chỉ vật đựng."
+          },
+          "answer": {
+            "textVi": "Cho em một tô phở."
+          },
+          "authoringActivityType": "transfer_with_changed_order_detail"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_hn_l2_order_pho/P003",
+      "theme": "Nhận diện thực đơn",
+      "mode": "Biến đổi",
+      "learningOutcome": "Chọn phần thịt và rau đi kèm theo yêu cầu.",
+      "newVocabIds": [
+        "voc_nam_16665be7",
+        "voc_gau_74414872",
+        "voc_tai_a2ba0b1d",
+        "voc_chin_ky_1176a42f",
+        "voc_hanh_la_372b71d2",
+        "voc_hanh_tay_5622a07a",
+        "voc_rau_thom_6bde9fa3",
+        "voc_rau_mui_0d4557da",
+        "voc_ngo_939ebbb0"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Quan sát lượt gọi món",
+          "learningOutcome": "Theo dõi hai lượt lời và xác định mục đích giao tiếp.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Chọn phần thịt và rau thơm”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em phở tái, thêm rau mùi nhé."
+            },
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em muốn nạm hay gầu?"
+            }
+          ],
+          "vocabRefs": [
+            "voc_nam_16665be7",
+            "voc_gau_74414872"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "interaction": null,
+          "authoringActivityType": "scene_context_with_listening_focus"
+        },
+        {
+          "id": "P003-S02",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Phân biệt dấu hỏi và dấu ngã",
+          "learningOutcome": "Quan sát dấu thanh mục tiêu bằng hình ảnh; không có phát âm đính kèm.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Thẻ chín kỹ phóng lớn dấu chính tả; so sánh hình dấu hỏi và ngã. Brief, chưa có asset.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Trong cụm “chín kỹ”, tiếng nào mang dấu ngã?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "kỹ"
+            }
+          ],
+          "vocabRefs": [
+            "voc_tai_a2ba0b1d",
+            "voc_chin_ky_1176a42f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Trong cụm “chín kỹ”, tiếng nào mang dấu ngã?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "chín"
+              },
+              {
+                "id": "o2",
+                "textVi": "kỹ"
+              },
+              {
+                "id": "o3",
+                "textVi": "nạm"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "kỹ",
+            "feedbackVi": "kỹ mang dấu ngã; chín mang dấu sắc."
+          },
+          "answer": {
+            "textVi": "thanh nặng"
+          },
+          "authoringActivityType": "visual_tone_mark_identification",
+          "phoneticsFocus": "Thanh hỏi (?) và thanh ngã (~): quan sát dấu trên chữ, chưa có âm thanh."
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện thông tin trong cảnh",
+          "learningOutcome": "Lấy đúng thông tin từ thực đơn hoặc lời người bán.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Chọn phần thịt và rau thơm”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em muốn chọn nạm hay gầu?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em nạm ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_hanh_la_372b71d2",
+            "voc_hanh_tay_5622a07a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách nói “Em muốn nạm hay gầu?” Hai từ này chỉ lựa chọn nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Loại thịt trong món"
+              },
+              {
+                "id": "o2",
+                "textVi": "Loại vật đựng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Loại rau ăn kèm"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Loại thịt trong món",
+            "feedbackVi": "Nạm và gầu là những lựa chọn về thịt trong món phở."
+          },
+          "answer": {
+            "textVi": "Loại thịt trong món"
+          },
+          "authoringActivityType": "scene_detail_recognition"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tạo câu theo mục tiêu",
+          "learningOutcome": "Tạo câu ngắn phù hợp với mục tiêu giao tiếp của phiên.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Chọn phần thịt và rau thơm”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em muốn thịt chín thế nào?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em phở bò chín kỹ ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_rau_thom_6bde9fa3",
+            "voc_rau_mui_0d4557da"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách muốn thịt phở bò được nấu kỹ. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cho em phở bò chín kỹ ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cho em một hành tây."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em một khay."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cho em phở bò chín kỹ ạ.",
+            "feedbackVi": "Câu gọi món nêu rõ món phở bò và mức chín của thịt."
+          },
+          "answer": {
+            "textVi": "Cho em chín kỹ ạ."
+          },
+          "authoringActivityType": "goal_specific_sentence_assembly"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xác nhận hoặc sửa yêu cầu",
+          "learningOutcome": "Xác nhận hoặc điều chỉnh lựa chọn sau khi người bán hỏi lại.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Chọn phần thịt và rau thơm”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em muốn thêm rau nào?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em rau mùi ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_ngo_939ebbb0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Trong câu “Cho em phở tái, thêm rau mùi nhé”, khách gọi rau nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "rau mùi"
+              },
+              {
+                "id": "o2",
+                "textVi": "hành tây"
+              },
+              {
+                "id": "o3",
+                "textVi": "ngò"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "rau mùi",
+            "feedbackVi": "Khách đề nghị thêm rau mùi."
+          },
+          "answer": {
+            "textVi": "rau mùi"
+          },
+          "authoringActivityType": "order_confirmation_or_repair"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chuyển giao sang lựa chọn mới",
+          "learningOutcome": "Vận dụng mẫu đã học khi thay đổi một chi tiết của đơn.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Chọn phần thịt và rau thơm”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em muốn đổi lựa chọn thế nào?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, đổi sang nạm ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_chin_ky_1176a42f",
+            "voc_rau_mui_0d4557da"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách đổi lựa chọn từ tái sang nạm. Câu nào xác nhận rõ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đổi sang nạm ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đổi sang một cái tăm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đổi sang một đĩa."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đổi sang nạm ạ.",
+            "feedbackVi": "“Đổi sang nạm” nói rõ lựa chọn mới."
+          },
+          "answer": {
+            "textVi": "Đổi sang nạm ạ."
+          },
+          "authoringActivityType": "transfer_with_changed_order_detail"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_hn_l2_order_pho/P004",
+      "theme": "Bát/tô và loại phở",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận ra rau ăn kèm và cách đề nghị thêm vị tươi.",
+      "newVocabIds": [
+        "voc_gia_do_67a506e0",
+        "voc_hung_que_bb4f28fb",
+        "voc_quay_7f47f86d",
+        "voc_chanh_3cb22c93",
+        "voc_ot_196a32ca",
+        "voc_tieu_6c01bf2b",
+        "voc_tuong_ot_1b343322",
+        "voc_tuong_den_137a6cf7"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Quan sát lượt gọi món",
+          "learningOutcome": "Theo dõi hai lượt lời và xác định mục đích giao tiếp.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Rau ăn kèm”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô cho em thêm rau ăn kèm nhé."
+            },
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Có giá đỗ, húng quế và chanh."
+            }
+          ],
+          "vocabRefs": [
+            "voc_gia_do_67a506e0",
+            "voc_hung_que_bb4f28fb"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "interaction": null,
+          "authoringActivityType": "scene_context_with_listening_focus"
+        },
+        {
+          "id": "P004-S02",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Phân biệt dấu hỏi và dấu ngã",
+          "learningOutcome": "Quan sát dấu thanh mục tiêu bằng hình ảnh; không có phát âm đính kèm.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Thẻ quẩy/đỗ phóng lớn dấu chính tả; so sánh hình dấu hỏi và ngã. Brief, chưa có asset.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Trong cặp “quẩy / đỗ”, từ nào mang dấu hỏi?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "quẩy"
+            }
+          ],
+          "vocabRefs": [
+            "voc_quay_7f47f86d",
+            "voc_chanh_3cb22c93"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Trong cặp “quẩy / đỗ”, từ nào mang dấu hỏi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "quẩy"
+              },
+              {
+                "id": "o2",
+                "textVi": "đỗ"
+              },
+              {
+                "id": "o3",
+                "textVi": "chanh"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "quẩy",
+            "feedbackVi": "quẩy mang dấu hỏi; đỗ mang dấu ngã."
+          },
+          "answer": {
+            "textVi": "thanh sắc"
+          },
+          "authoringActivityType": "visual_tone_mark_identification",
+          "phoneticsFocus": "Thanh hỏi (?) và thanh ngã (~): quan sát dấu trên chữ, chưa có âm thanh."
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện thông tin trong cảnh",
+          "learningOutcome": "Lấy đúng thông tin từ thực đơn hoặc lời người bán.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Rau ăn kèm”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em có thể chọn thêm giá đỗ, húng quế hoặc chanh."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em muốn xem các món ăn kèm ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_ot_196a32ca",
+            "voc_tieu_6c01bf2b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Cô kể giá đỗ, húng quế và chanh. Cô đang nêu gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Các món ăn kèm"
+              },
+              {
+                "id": "o2",
+                "textVi": "Các cách thanh toán"
+              },
+              {
+                "id": "o3",
+                "textVi": "Các vật đựng"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Các món ăn kèm",
+            "feedbackVi": "Giá đỗ, húng quế và chanh được nêu như món ăn kèm."
+          },
+          "answer": {
+            "textVi": "Các món ăn kèm"
+          },
+          "authoringActivityType": "scene_detail_recognition"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tạo câu theo mục tiêu",
+          "learningOutcome": "Tạo câu ngắn phù hợp với mục tiêu giao tiếp của phiên.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Rau ăn kèm”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em muốn thêm vị tươi nào?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em chanh ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_tuong_ot_1b343322",
+            "voc_tuong_den_137a6cf7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Muốn thêm vị chua vào món, khách chọn gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "chanh"
+              },
+              {
+                "id": "o2",
+                "textVi": "quẩy"
+              },
+              {
+                "id": "o3",
+                "textVi": "tương đen"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "chanh",
+            "feedbackVi": "Chanh là lựa chọn có thể vắt vào món."
+          },
+          "answer": {
+            "textVi": "chanh"
+          },
+          "authoringActivityType": "goal_specific_sentence_assembly"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xác nhận hoặc sửa yêu cầu",
+          "learningOutcome": "Xác nhận hoặc điều chỉnh lựa chọn sau khi người bán hỏi lại.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Rau ăn kèm”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em muốn thêm món kèm nào?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cô cho em thêm giá đỗ nhé."
+            }
+          ],
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách muốn thêm rau. Câu nào là lời đề nghị rõ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô cho em thêm giá đỗ nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô là giá đỗ nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Giá đỗ ở đâu là cô?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô cho em thêm giá đỗ nhé.",
+            "feedbackVi": "“Cô cho em thêm…” nêu yêu cầu lịch sự và rõ ràng."
+          },
+          "answer": {
+            "textVi": "Cô cho em thêm giá đỗ nhé."
+          },
+          "authoringActivityType": "order_confirmation_or_repair"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chuyển giao sang lựa chọn mới",
+          "learningOutcome": "Vận dụng mẫu đã học khi thay đổi một chi tiết của đơn.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Rau ăn kèm”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em muốn thêm loại rau nào?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cô cho em thêm húng quế ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_chanh_3cb22c93",
+            "voc_tuong_den_137a6cf7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách muốn có thêm húng quế. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô cho em thêm húng quế ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô là húng quế ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Húng quế ở đâu là?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô cho em thêm húng quế ạ.",
+            "feedbackVi": "Câu dùng “cho em thêm” để đề nghị thêm món kèm."
+          },
+          "answer": {
+            "textVi": "Cô cho em thêm húng quế ạ."
+          },
+          "authoringActivityType": "transfer_with_changed_order_detail"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_hn_l2_order_pho/P005",
+      "theme": "Bát/tô và loại phở",
+      "mode": "Tái tạo",
+      "learningOutcome": "Hỏi và chọn gia vị phù hợp với bát phở.",
+      "newVocabIds": [
+        "voc_nuoc_mam_52e62926",
+        "voc_giam_c9e810bf",
+        "voc_toi_5eb4a497",
+        "voc_gia_vi_581dd08f",
+        "voc_muoi_caa562e1",
+        "voc_sa_te_a7c1c686",
+        "voc_nuoc_tuong_4973b3f1",
+        "voc_xi_dau_638999a9",
+        "voc_them_hanh_f38f6e22"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Quan sát lượt gọi món",
+          "learningOutcome": "Theo dõi hai lượt lời và xác định mục đích giao tiếp.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Gia vị trên bàn”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Trên bàn có những gia vị nào ạ?"
+            },
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Có nước mắm, giấm, tỏi và sa tế."
+            }
+          ],
+          "vocabRefs": [
+            "voc_nuoc_mam_52e62926",
+            "voc_giam_c9e810bf"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "interaction": null,
+          "authoringActivityType": "scene_context_with_listening_focus"
+        },
+        {
+          "id": "P005-S02",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Quan sát dấu thanh",
+          "learningOutcome": "Quan sát dấu thanh mục tiêu bằng hình ảnh; không có phát âm đính kèm.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Gia vị trên bàn”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại. Thẻ chữ mục tiêu: “nước mắm”; dấu thanh được quan sát bằng hình ảnh, không có audio.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em hãy quan sát từ “nước mắm” trên thẻ chữ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, tiếng đầu có thanh sắc."
+            }
+          ],
+          "vocabRefs": [
+            "voc_toi_5eb4a497",
+            "voc_gia_vi_581dd08f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Trong tiếng đầu của “nước mắm”, dấu thanh nào được viết?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "thanh ngang"
+              },
+              {
+                "id": "o2",
+                "textVi": "thanh huyền"
+              },
+              {
+                "id": "o3",
+                "textVi": "thanh sắc"
+              },
+              {
+                "id": "o4",
+                "textVi": "thanh hỏi"
+              },
+              {
+                "id": "o5",
+                "textVi": "thanh ngã"
+              },
+              {
+                "id": "o6",
+                "textVi": "thanh nặng"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "thanh sắc",
+            "feedbackVi": "Từ “nước mắm” có mẫu thanh SAC; đây là nhận diện dấu trên chữ, không phải đánh giá phát âm."
+          },
+          "answer": {
+            "textVi": "thanh sắc"
+          },
+          "authoringActivityType": "visual_tone_mark_identification",
+          "phoneticsFocus": "Thanh hỏi (?) và thanh ngã (~): quan sát dấu trên chữ, chưa có âm thanh."
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện thông tin trong cảnh",
+          "learningOutcome": "Lấy đúng thông tin từ thực đơn hoặc lời người bán.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Gia vị trên bàn”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Trên bàn có nước mắm, giấm, tỏi và sa tế."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em thấy các gia vị rồi ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_muoi_caa562e1",
+            "voc_sa_te_a7c1c686"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Cô nêu nước mắm, giấm, tỏi và sa tế. Đây là nhóm gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "gia vị"
+              },
+              {
+                "id": "o2",
+                "textVi": "vật đựng"
+              },
+              {
+                "id": "o3",
+                "textVi": "cỡ món"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "gia vị",
+            "feedbackVi": "Nước mắm, giấm, tỏi và sa tế đều là gia vị."
+          },
+          "answer": {
+            "textVi": "gia vị"
+          },
+          "authoringActivityType": "scene_detail_recognition"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tạo câu theo mục tiêu",
+          "learningOutcome": "Tạo câu ngắn phù hợp với mục tiêu giao tiếp của phiên.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Gia vị trên bàn”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em muốn xin thêm gì?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cô cho em xin thêm muối được không ạ?"
+            }
+          ],
+          "vocabRefs": [
+            "voc_nuoc_tuong_4973b3f1",
+            "voc_xi_dau_638999a9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách muốn xin muối một cách lịch sự. Chọn câu phù hợp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô cho em xin thêm muối được không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô muối ở đâu là?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Em là muối được không?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô cho em xin thêm muối được không ạ?",
+            "feedbackVi": "“Cho em xin… được không ạ?” là cách hỏi lịch sự."
+          },
+          "answer": {
+            "textVi": "Cô cho em xin thêm muối được không ạ?"
+          },
+          "authoringActivityType": "goal_specific_sentence_assembly"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xác nhận hoặc sửa yêu cầu",
+          "learningOutcome": "Xác nhận hoặc điều chỉnh lựa chọn sau khi người bán hỏi lại.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Gia vị trên bàn”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Trên bàn có những gia vị nào ạ?"
+            },
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Có nước mắm, giấm, tỏi và sa tế."
+            }
+          ],
+          "vocabRefs": [
+            "voc_them_hanh_f38f6e22"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách hỏi “Trên bàn có những gia vị nào?” Khách muốn biết gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Có gia vị gì"
+              },
+              {
+                "id": "o2",
+                "textVi": "Có mấy cái bát"
+              },
+              {
+                "id": "o3",
+                "textVi": "Có ai ở quán"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Có gia vị gì",
+            "feedbackVi": "Câu hỏi yêu cầu kể tên các gia vị trên bàn."
+          },
+          "answer": {
+            "textVi": "Có gia vị gì"
+          },
+          "authoringActivityType": "order_confirmation_or_repair"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chuyển giao sang lựa chọn mới",
+          "learningOutcome": "Vận dụng mẫu đã học khi thay đổi một chi tiết của đơn.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Gia vị trên bàn”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em muốn xin thêm gia vị nào?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em chút nước tương ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_gia_vi_581dd08f",
+            "voc_xi_dau_638999a9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Muốn xin nước tương, khách nói câu nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cho em chút nước tương ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em là nước tương ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nước tương đi đâu ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cho em chút nước tương ạ.",
+            "feedbackVi": "Câu nêu rõ gia vị muốn xin và giữ lời nói lịch sự."
+          },
+          "answer": {
+            "textVi": "Cho em chút nước tương ạ."
+          },
+          "authoringActivityType": "transfer_with_changed_order_detail"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_hn_l2_order_pho/P006",
+      "theme": "Gia vị, thêm/bớt",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Mô tả khẩu vị và phản hồi về độ cay, mặn, thơm.",
+      "newVocabIds": [
+        "voc_khong_hanh_64d8dd79",
+        "voc_it_cay_b12836d7",
+        "voc_khong_cay_13f6f10a",
+        "voc_cay_f9744790",
+        "voc_man_f05ad1c9",
+        "voc_thom_e4b7be47",
+        "voc_ngon_419c3e5b",
+        "voc_ngon_mieng_3bd061c7"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Quan sát lượt gọi món",
+          "learningOutcome": "Theo dõi hai lượt lời và xác định mục đích giao tiếp.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Đường, đá và khẩu vị”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em ăn cay được, nhưng xin ít cay thôi ạ."
+            },
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Vâng. Nước dùng thơm, không mặn."
+            }
+          ],
+          "vocabRefs": [
+            "voc_khong_hanh_64d8dd79",
+            "voc_it_cay_b12836d7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "interaction": null,
+          "authoringActivityType": "scene_context_with_listening_focus"
+        },
+        {
+          "id": "P006-S02",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Quan sát dấu thanh",
+          "learningOutcome": "Quan sát dấu thanh mục tiêu bằng hình ảnh; không có phát âm đính kèm.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Đường, đá và khẩu vị”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại. Thẻ chữ mục tiêu: “không hành”; dấu thanh được quan sát bằng hình ảnh, không có audio. Thẻ chữ mục tiêu: “ít cay”; dấu thanh được quan sát bằng hình ảnh, không có audio.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em hãy quan sát từ “ít cay” trên thẻ chữ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, tiếng đầu có thanh sắc."
+            }
+          ],
+          "vocabRefs": [
+            "voc_khong_cay_13f6f10a",
+            "voc_cay_f9744790"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Trong tiếng đầu của “ít cay”, dấu thanh nào được viết?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "thanh ngang"
+              },
+              {
+                "id": "o2",
+                "textVi": "thanh huyền"
+              },
+              {
+                "id": "o3",
+                "textVi": "thanh sắc"
+              },
+              {
+                "id": "o4",
+                "textVi": "thanh hỏi"
+              },
+              {
+                "id": "o5",
+                "textVi": "thanh ngã"
+              },
+              {
+                "id": "o6",
+                "textVi": "thanh nặng"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "thanh sắc",
+            "feedbackVi": "Từ “ít cay” có mẫu thanh SAC; đây là nhận diện dấu trên chữ, không phải đánh giá phát âm."
+          },
+          "answer": {
+            "textVi": "thanh sắc"
+          },
+          "authoringActivityType": "visual_tone_mark_identification",
+          "phoneticsFocus": "Thanh hỏi (?) và thanh ngã (~): quan sát dấu trên chữ, chưa có âm thanh."
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện thông tin trong cảnh",
+          "learningOutcome": "Lấy đúng thông tin từ thực đơn hoặc lời người bán.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Đường, đá và khẩu vị”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em ăn cay mức nào?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em ít cay thôi ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_man_f05ad1c9",
+            "voc_thom_e4b7be47"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách nói “xin ít cay thôi”. Mức cay nào được yêu cầu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "ít cay"
+              },
+              {
+                "id": "o2",
+                "textVi": "không cay"
+              },
+              {
+                "id": "o3",
+                "textVi": "cay"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "ít cay",
+            "feedbackVi": "“Ít cay” nghĩa là khách muốn món chỉ cay nhẹ."
+          },
+          "answer": {
+            "textVi": "ít cay"
+          },
+          "authoringActivityType": "scene_detail_recognition"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tạo câu theo mục tiêu",
+          "learningOutcome": "Tạo câu ngắn phù hợp với mục tiêu giao tiếp của phiên.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Đường, đá và khẩu vị”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Nước dùng hôm nay thơm, không mặn."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em hiểu vị nước dùng rồi ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_ngon_419c3e5b",
+            "voc_ngon_mieng_3bd061c7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Cô nói nước dùng “thơm, không mặn”. Cô đang mô tả gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mùi và vị"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cỡ bát"
+              },
+              {
+                "id": "o3",
+                "textVi": "Tên món"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mùi và vị",
+            "feedbackVi": "“Thơm” và “không mặn” mô tả đặc điểm của nước dùng."
+          },
+          "answer": {
+            "textVi": "Mùi và vị"
+          },
+          "authoringActivityType": "goal_specific_sentence_assembly"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xác nhận hoặc sửa yêu cầu",
+          "learningOutcome": "Xác nhận hoặc điều chỉnh lựa chọn sau khi người bán hỏi lại.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Đường, đá và khẩu vị”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Chúc em ăn ngon miệng nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em cảm ơn cô."
+            }
+          ],
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Người bán muốn chúc khách ăn ngon. Câu nào tự nhiên?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chúc em ăn ngon miệng nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Món này là cái bát."
+              },
+              {
+                "id": "o3",
+                "textVi": "Món này đi ăn."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chúc em ăn ngon miệng nhé.",
+            "feedbackVi": "“Ăn ngon miệng” là lời chúc phù hợp trước bữa ăn."
+          },
+          "answer": {
+            "textVi": "Món này ngon miệng."
+          },
+          "authoringActivityType": "order_confirmation_or_repair"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chuyển giao sang lựa chọn mới",
+          "learningOutcome": "Vận dụng mẫu đã học khi thay đổi một chi tiết của đơn.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Đường, đá và khẩu vị”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em có muốn cay không?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em món không cay ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_cay_f9744790",
+            "voc_ngon_mieng_3bd061c7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Muốn món không cay, khách nói câu nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cho em món không cay ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cho em món là gân ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em món ở bàn ạ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cho em món không cay ạ.",
+            "feedbackVi": "“Không cay” nêu rõ yêu cầu về mức cay."
+          },
+          "answer": {
+            "textVi": "Cho em món không cay ạ."
+          },
+          "authoringActivityType": "transfer_with_changed_order_detail"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_hn_l2_order_pho/P007",
+      "theme": "Gia vị, thêm/bớt",
+      "mode": "Tái tạo",
+      "learningOutcome": "Diễn đạt cảm giác đói, no và cách ăn món.",
+      "newVocabIds": [
+        "voc_no_62366ffa",
+        "voc_doi_bb73cedc",
+        "voc_khat_5af7e7a3",
+        "voc_khau_vi_b53e3103",
+        "voc_gap_815677a1",
+        "voc_hup_f9e4fc65",
+        "voc_nhai_6f0f8a25",
+        "voc_nuot_b2d7a969",
+        "voc_chan_ac4c0969"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Quan sát lượt gọi món",
+          "learningOutcome": "Theo dõi hai lượt lời và xác định mục đích giao tiếp.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Ăn tại quán”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em đói rồi, cho em ăn thử nhé."
+            },
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em cứ húp nước dùng rồi gắp thịt, nhai chậm thôi."
+            }
+          ],
+          "vocabRefs": [
+            "voc_no_62366ffa",
+            "voc_doi_bb73cedc"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "interaction": null,
+          "authoringActivityType": "scene_context_with_listening_focus"
+        },
+        {
+          "id": "P007-S02",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Quan sát dấu thanh",
+          "learningOutcome": "Quan sát dấu thanh mục tiêu bằng hình ảnh; không có phát âm đính kèm.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Ăn tại quán”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại. Thẻ chữ mục tiêu: “no”; dấu thanh được quan sát bằng hình ảnh, không có audio.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em hãy quan sát từ “no” trên thẻ chữ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, tiếng đầu có thanh ngang."
+            }
+          ],
+          "vocabRefs": [
+            "voc_khat_5af7e7a3",
+            "voc_khau_vi_b53e3103"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Trong tiếng đầu của “no”, dấu thanh nào được viết?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "thanh ngang"
+              },
+              {
+                "id": "o2",
+                "textVi": "thanh huyền"
+              },
+              {
+                "id": "o3",
+                "textVi": "thanh sắc"
+              },
+              {
+                "id": "o4",
+                "textVi": "thanh hỏi"
+              },
+              {
+                "id": "o5",
+                "textVi": "thanh ngã"
+              },
+              {
+                "id": "o6",
+                "textVi": "thanh nặng"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "thanh ngang",
+            "feedbackVi": "Từ “no” có mẫu thanh NGANG; đây là nhận diện dấu trên chữ, không phải đánh giá phát âm."
+          },
+          "answer": {
+            "textVi": "thanh ngang"
+          },
+          "authoringActivityType": "visual_tone_mark_identification",
+          "phoneticsFocus": "Thanh hỏi (?) và thanh ngã (~): quan sát dấu trên chữ, chưa có âm thanh."
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện thông tin trong cảnh",
+          "learningOutcome": "Lấy đúng thông tin từ thực đơn hoặc lời người bán.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Ăn tại quán”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em thấy thế nào, Alex?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em đói rồi ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_gap_815677a1",
+            "voc_hup_f9e4fc65"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Alex nói “Em đói rồi”. Alex đang cảm thấy thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "đói"
+              },
+              {
+                "id": "o2",
+                "textVi": "no"
+              },
+              {
+                "id": "o3",
+                "textVi": "khát"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "đói",
+            "feedbackVi": "“Đói” diễn tả cảm giác muốn ăn."
+          },
+          "answer": {
+            "textVi": "đói"
+          },
+          "authoringActivityType": "scene_detail_recognition"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tạo câu theo mục tiêu",
+          "learningOutcome": "Tạo câu ngắn phù hợp với mục tiêu giao tiếp của phiên.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Ăn tại quán”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em cứ húp nước dùng trước nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em húp nước dùng ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_nhai_6f0f8a25",
+            "voc_nuot_b2d7a969"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Cô khuyên khách làm gì trước?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Húp nước dùng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đặt một cái tăm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chọn một cái khay."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Húp nước dùng.",
+            "feedbackVi": "Cô bảo khách húp nước dùng trước rồi mới ăn tiếp."
+          },
+          "answer": {
+            "textVi": "Húp nước dùng."
+          },
+          "authoringActivityType": "goal_specific_sentence_assembly"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xác nhận hoặc sửa yêu cầu",
+          "learningOutcome": "Xác nhận hoặc điều chỉnh lựa chọn sau khi người bán hỏi lại.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Ăn tại quán”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Với nước dùng, em làm gì?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em húp một chút ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_chan_ac4c0969"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Chọn động từ chỉ cách dùng món nước.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "húp"
+              },
+              {
+                "id": "o2",
+                "textVi": "gắp"
+              },
+              {
+                "id": "o3",
+                "textVi": "nhai"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "húp",
+            "feedbackVi": "“Húp” diễn tả cách dùng món có nước."
+          },
+          "answer": {
+            "textVi": "húp"
+          },
+          "authoringActivityType": "order_confirmation_or_repair"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chuyển giao sang lựa chọn mới",
+          "learningOutcome": "Vận dụng mẫu đã học khi thay đổi một chi tiết của đơn.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Ăn tại quán”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em cứ ăn chậm và nhai kỹ nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em sẽ nhai chậm ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_khau_vi_b53e3103",
+            "voc_nuot_b2d7a969"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Cô dặn khách ăn như thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "nhai chậm"
+              },
+              {
+                "id": "o2",
+                "textVi": "gọi thêm một đĩa"
+              },
+              {
+                "id": "o3",
+                "textVi": "đổi tên món"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "nhai chậm",
+            "feedbackVi": "Cô dặn khách nhai chậm."
+          },
+          "answer": {
+            "textVi": "nhai chậm"
+          },
+          "authoringActivityType": "transfer_with_changed_order_detail"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_hn_l2_order_pho/P008",
+      "theme": "Xác nhận món ăn",
+      "mode": "Biến đổi",
+      "learningOutcome": "Thực hiện thao tác nêm, trộn, nếm và chọn cỡ bát.",
+      "newVocabIds": [
+        "voc_rac_65473d57",
+        "voc_vat_c9dbd812",
+        "voc_tron_4eb557c0",
+        "voc_cham_60c5c194",
+        "voc_nem_fa61b2a5",
+        "voc_muc_c5a7a11f",
+        "voc_bat_nho_0d53af03",
+        "voc_bat_lon_800c2bb1"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Quan sát lượt gọi món",
+          "learningOutcome": "Theo dõi hai lượt lời và xác định mục đích giao tiếp.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Gọi món và xác nhận đơn”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em vắt chanh rồi trộn rau vào bát nhé."
+            },
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em muốn bát nhỏ hay bát lớn?"
+            }
+          ],
+          "vocabRefs": [
+            "voc_rac_65473d57",
+            "voc_vat_c9dbd812"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "interaction": null,
+          "authoringActivityType": "scene_context_with_listening_focus"
+        },
+        {
+          "id": "P008-S02",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Quan sát dấu thanh",
+          "learningOutcome": "Quan sát dấu thanh mục tiêu bằng hình ảnh; không có phát âm đính kèm.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Gọi món và xác nhận đơn”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại. Thẻ chữ mục tiêu: “rắc”; dấu thanh được quan sát bằng hình ảnh, không có audio.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em hãy quan sát từ “rắc” trên thẻ chữ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, tiếng đầu có thanh sắc."
+            }
+          ],
+          "vocabRefs": [
+            "voc_tron_4eb557c0",
+            "voc_cham_60c5c194"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Trong tiếng đầu của “rắc”, dấu thanh nào được viết?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "thanh ngang"
+              },
+              {
+                "id": "o2",
+                "textVi": "thanh huyền"
+              },
+              {
+                "id": "o3",
+                "textVi": "thanh sắc"
+              },
+              {
+                "id": "o4",
+                "textVi": "thanh hỏi"
+              },
+              {
+                "id": "o5",
+                "textVi": "thanh ngã"
+              },
+              {
+                "id": "o6",
+                "textVi": "thanh nặng"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "thanh sắc",
+            "feedbackVi": "Từ “rắc” có mẫu thanh SAC; đây là nhận diện dấu trên chữ, không phải đánh giá phát âm."
+          },
+          "answer": {
+            "textVi": "thanh sắc"
+          },
+          "authoringActivityType": "visual_tone_mark_identification",
+          "phoneticsFocus": "Thanh hỏi (?) và thanh ngã (~): quan sát dấu trên chữ, chưa có âm thanh."
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện thông tin trong cảnh",
+          "learningOutcome": "Lấy đúng thông tin từ thực đơn hoặc lời người bán.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Gọi món và xác nhận đơn”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em sẽ làm gì với quả chanh?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em vắt chanh vào bát ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_nem_fa61b2a5",
+            "voc_muc_c5a7a11f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Alex nói “Em vắt chanh”. Alex làm gì với chanh?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "vắt"
+              },
+              {
+                "id": "o2",
+                "textVi": "múc"
+              },
+              {
+                "id": "o3",
+                "textVi": "chan"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "vắt",
+            "feedbackVi": "“Vắt chanh” là thao tác Alex vừa nói."
+          },
+          "answer": {
+            "textVi": "vắt"
+          },
+          "authoringActivityType": "scene_detail_recognition"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tạo câu theo mục tiêu",
+          "learningOutcome": "Tạo câu ngắn phù hợp với mục tiêu giao tiếp của phiên.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Gọi món và xác nhận đơn”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em nếm thử trước nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em nếm một chút ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_bat_nho_0d53af03",
+            "voc_bat_lon_800c2bb1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Trước khi ăn tiếp, cô khuyên khách làm gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "nếm"
+              },
+              {
+                "id": "o2",
+                "textVi": "trộn"
+              },
+              {
+                "id": "o3",
+                "textVi": "rắc"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "nếm",
+            "feedbackVi": "Nếm trước giúp khách thử vị món ăn."
+          },
+          "answer": {
+            "textVi": "nếm"
+          },
+          "authoringActivityType": "goal_specific_sentence_assembly"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xác nhận hoặc sửa yêu cầu",
+          "learningOutcome": "Xác nhận hoặc điều chỉnh lựa chọn sau khi người bán hỏi lại.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Gọi món và xác nhận đơn”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Muốn thêm một ít tiêu lên trên thì em làm gì?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em rắc tiêu ạ."
+            }
+          ],
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Chọn động từ cho thao tác rải một ít lên món.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "rắc"
+              },
+              {
+                "id": "o2",
+                "textVi": "chấm"
+              },
+              {
+                "id": "o3",
+                "textVi": "vắt"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "rắc",
+            "feedbackVi": "“Rắc” dùng khi thêm một lượng nhỏ lên món."
+          },
+          "answer": {
+            "textVi": "rắc"
+          },
+          "authoringActivityType": "order_confirmation_or_repair"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chuyển giao sang lựa chọn mới",
+          "learningOutcome": "Vận dụng mẫu đã học khi thay đổi một chi tiết của đơn.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Gọi món và xác nhận đơn”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em muốn bát nhỏ hay bát lớn?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em một bát nhỏ ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_cham_60c5c194",
+            "voc_bat_lon_800c2bb1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách muốn cỡ bát nhỏ. Câu nào tự nhiên?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cho em một bát nhỏ ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cho em một nhỏ bát ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em bát nhỏ cho ạ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cho em một bát nhỏ ạ.",
+            "feedbackVi": "Trật tự tự nhiên là số lượng, từ chỉ vật đựng, rồi đến tính từ."
+          },
+          "answer": {
+            "textVi": "Cho em một bát nhỏ ạ."
+          },
+          "authoringActivityType": "transfer_with_changed_order_detail"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_hn_l2_order_pho/P009",
+      "theme": "Xác nhận món ăn",
+      "mode": "Tái tạo",
+      "learningOutcome": "Gọi một phần phở, xác nhận món kèm và kiểm tra đơn.",
+      "newVocabIds": [
+        "voc_phan_7902e738",
+        "voc_suat_6de24dac",
+        "voc_dia_a5a7b4aa",
+        "voc_dia_df7c69dd",
+        "voc_chan_43c116bf",
+        "voc_thit_thai_lat_c7e8c1b5",
+        "voc_khay_67352d74",
+        "voc_tam_99289af7",
+        "voc_hanh_aaf04c6b"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Quan sát lượt gọi món",
+          "learningOutcome": "Theo dõi hai lượt lời và xác định mục đích giao tiếp.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Gọi món và xác nhận đơn”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em một suất phở bò ạ."
+            },
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Cô để thêm một đĩa rau nhé. Em cần tăm không?"
+            }
+          ],
+          "vocabRefs": [
+            "voc_phan_7902e738",
+            "voc_suat_6de24dac"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "interaction": null,
+          "authoringActivityType": "scene_context_with_listening_focus"
+        },
+        {
+          "id": "P009-S02",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Phân biệt dấu hỏi và dấu ngã",
+          "learningOutcome": "Quan sát dấu thanh mục tiêu bằng hình ảnh; không có phát âm đính kèm.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Thẻ đĩa phóng lớn dấu chính tả; so sánh hình dấu hỏi và ngã. Brief, chưa có asset.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Từ “đĩa” mang dấu thanh nào?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "thanh ngã"
+            }
+          ],
+          "vocabRefs": [
+            "voc_dia_a5a7b4aa",
+            "voc_dia_df7c69dd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Từ “đĩa” mang dấu thanh nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "thanh ngã"
+              },
+              {
+                "id": "o2",
+                "textVi": "thanh hỏi"
+              },
+              {
+                "id": "o3",
+                "textVi": "thanh sắc"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "thanh ngã",
+            "feedbackVi": "đĩa mang dấu ngã trên i."
+          },
+          "answer": {
+            "textVi": "thanh huyền"
+          },
+          "authoringActivityType": "visual_tone_mark_identification",
+          "phoneticsFocus": "Thanh hỏi (?) và thanh ngã (~): quan sát dấu trên chữ, chưa có âm thanh."
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện thông tin trong cảnh",
+          "learningOutcome": "Lấy đúng thông tin từ thực đơn hoặc lời người bán.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Gọi món và xác nhận đơn”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em gọi bao nhiêu suất?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em một suất phở bò ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_chan_43c116bf",
+            "voc_thit_thai_lat_c7e8c1b5"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách gọi “một suất phở bò”. Khách gọi bao nhiêu phần?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "một suất"
+              },
+              {
+                "id": "o2",
+                "textVi": "một khay"
+              },
+              {
+                "id": "o3",
+                "textVi": "một cái tăm"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "một suất",
+            "feedbackVi": "“Một suất” là một phần món khách gọi."
+          },
+          "answer": {
+            "textVi": "một suất"
+          },
+          "authoringActivityType": "scene_detail_recognition"
+        },
+        {
+          "id": "P009-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tạo câu theo mục tiêu",
+          "learningOutcome": "Tạo câu ngắn phù hợp với mục tiêu giao tiếp của phiên.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Gọi món và xác nhận đơn”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em có cần thêm tăm không?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cho em một cái tăm ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_khay_67352d74",
+            "voc_tam_99289af7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Cô hỏi “cần thêm tăm không?” Cô hỏi khách có cần gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "tăm"
+              },
+              {
+                "id": "o2",
+                "textVi": "thịt thái lát"
+              },
+              {
+                "id": "o3",
+                "textVi": "nước dùng"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "tăm",
+            "feedbackVi": "Cô hỏi khách có cần thêm tăm hay không."
+          },
+          "answer": {
+            "textVi": "tăm"
+          },
+          "authoringActivityType": "goal_specific_sentence_assembly"
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xác nhận hoặc sửa yêu cầu",
+          "learningOutcome": "Xác nhận hoặc điều chỉnh lựa chọn sau khi người bán hỏi lại.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Gọi món và xác nhận đơn”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Cô ghi một suất phở bò nhé?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, một suất phở bò ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_hanh_aaf04c6b",
+            "voc_dia_df7c69dd",
+            "voc_tam_99289af7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Cô nhắc lại đơn. Chọn lời xác nhận đúng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dạ, một suất phở bò ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dạ, em là suất phở bò ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dạ, suất phở bò ở đâu ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dạ, một suất phở bò ạ.",
+            "feedbackVi": "Câu nhắc lại món và số lượng để xác nhận đơn."
+          },
+          "answer": {
+            "textVi": "Dạ, một suất phở bò ạ."
+          },
+          "authoringActivityType": "order_confirmation_or_repair",
+          "secondaryCheck": {
+            "promptVi": "Cô chuẩn bị món gì đi kèm?",
+            "optionsVi": [
+              "một đĩa rau",
+              "một cái bát",
+              "một cái tăm"
+            ],
+            "answerVi": "một đĩa rau",
+            "feedbackVi": "Cô nói sẽ chuẩn bị một đĩa rau kèm theo.",
+            "status": "non_scored_extension"
+          }
+        },
+        {
+          "id": "P009-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết node gọi phở",
+          "learningOutcome": "Xem điểm từ các hoạt động đã chấm và hướng ôn tiếp.",
+          "visual": {
+            "sceneAssetId": "scene_pho_stall",
+            "description": "Bối cảnh quán phở Hà Nội trong hoạt động “Gọi món và xác nhận đơn”. Minh họa đúng lượt gọi món giữa khách và người bán; đây là mô tả sản xuất, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách gọi món"
+              },
+              {
+                "id": "ba_ban_pho",
+                "role": "người bán phở"
+              }
+            ],
+            "props": [
+              "prop_pho_bowl",
+              "prop_chopsticks",
+              "prop_lime"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ba_ban_pho",
+              "textVi": "Em xem lại những câu gọi món và yêu cầu gia vị nhé."
+            }
+          ],
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "interaction": null,
+          "answer": {
+            "textVi": "một đĩa rau"
+          },
+          "authoringActivityType": "transfer_with_changed_order_detail",
+          "summarySpec": {
+            "scoreStatus": "pending_learning_engine",
+            "passStatus": "pending_learning_engine",
+            "maxPointsSource": "sum_of_scored_slides"
+          }
+        }
+      ]
+    }
+  ]
+}

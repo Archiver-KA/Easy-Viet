@@ -1,0 +1,3386 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_sg_l2_order_coffee",
+    "arcId": "arc_coffee_journey",
+    "parentId": "node_sg_l1_cafe_intro",
+    "layer": 2,
+    "cefrLevel": "A1",
+    "accessTier": "PRO",
+    "passThresholdPct": 75,
+    "titleVi": "Gọi cà phê & Từ chỉ loại",
+    "plannedSessions": 9,
+    "plannedSlides": 54,
+    "plannedNewVocabulary": 76,
+    "sceneAssetId": "scene_coffee_closeup",
+    "characterAssetIds": [
+      "co_lan",
+      "alex"
+    ],
+    "propAssetIds": [
+      "prop_caphe_suada",
+      "prop_ice",
+      "prop_menu"
+    ]
+  },
+  "authoringNotes": {
+    "audio": "Audio chưa có. Đối chiếu thanh ngã/sắc là đặc tả hình chữ; bài nghe chỉ kích hoạt sau khi có mẫu âm thanh đã xác minh.",
+    "visuals": "Visual entries are production briefs using matrix IDs; asset presence and review are not asserted.",
+    "vocabulary": "Each newVocabIds list follows catalog session assignments; all are draft references, not vocabulary approval.",
+    "assessment": "Six distinct jobs per session: scene, contextual reading, attention to form, contextual choice, sentence construction, and transfer. Choice prompts and answer feedback vary by session.",
+    "runtimeAlignment": "Slide type labels follow the project schema; interaction data remains authoring payload and runtime mapping needs review. No computed score or pass claim is included."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_sg_l2_order_coffee/P001",
+      "theme": "Tên đồ uống",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Chào Lan và nhận ra tên các thức uống trên bảng.",
+      "newVocabIds": [
+        "voc_ca_phe_coffee",
+        "voc_sua_milk",
+        "voc_da_ice",
+        "voc_uong_drink",
+        "voc_nuoc_water",
+        "voc_tra_tea",
+        "voc_tra_da_iced_tea",
+        "voc_ca_phe_den_black_coffee"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên đồ uống: Gặp trong cảnh",
+          "learningOutcome": "Quan sát lượt lời và bối cảnh. Chào Lan và nhận ra tên các thức uống trên bảng.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Tên đồ uống: gặp trong cảnh trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chào cô Lan. Hôm nay cháu muốn uống cà phê."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu muốn cà phê hay trà?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho cháu cà phê đen ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ca_phe_coffee"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên đồ uống: Đọc để hiểu",
+          "learningOutcome": "Suy ra mục đích từ câu đáp. Chào Lan và nhận ra tên các thức uống trên bảng.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Tên đồ uống: đọc để hiểu trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chào cô Lan. Hôm nay cháu muốn uống cà phê."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu muốn cà phê hay trà?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cô Lan hỏi Alex chọn giữa những đồ uống nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cà phê và trà"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cà phê và bánh mì"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nước cam và sinh tố"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cà phê và trà",
+            "feedbackVi": "Cô Lan nêu hai lựa chọn cà phê và trà."
+          },
+          "vocabRefs": [
+            "voc_sua_milk"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên đồ uống: Chú ý từ khóa",
+          "learningOutcome": "Liên hệ từ mới với vật hoặc thông tin. Chào Lan và nhận ra tên các thức uống trên bảng.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Tên đồ uống: chú ý từ khóa trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Hôm nay cháu muốn uống cà phê."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Hôm nay cháu muốn uống cà phê.”, từ/cụm nào thuộc nhóm từ mới của phiên “Tên đồ uống” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "cà phê"
+              },
+              {
+                "id": "o2",
+                "textVi": "sữa"
+              },
+              {
+                "id": "o3",
+                "textVi": "đá"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "cà phê",
+            "feedbackVi": "Cụm “cà phê” xuất hiện nguyên văn trong câu; hai lựa chọn còn lại không có trong câu này."
+          },
+          "vocabRefs": [
+            "voc_da_ice",
+            "voc_uong_drink"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Tên đồ uống: Chọn theo ngữ cảnh",
+          "learningOutcome": "Phân biệt phương án phù hợp. Chào Lan và nhận ra tên các thức uống trên bảng.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Tên đồ uống: chọn theo ngữ cảnh trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho cháu cà phê đen ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex chọn món gì sau khi nghe hai lựa chọn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cà phê đen"
+              },
+              {
+                "id": "o2",
+                "textVi": "Trà đá"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nước lọc"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cà phê đen",
+            "feedbackVi": "Alex gọi cà phê đen."
+          },
+          "vocabRefs": [
+            "voc_nuoc_water"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tên đồ uống: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tự nhiên. Chào Lan và nhận ra tên các thức uống trên bảng.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Tên đồ uống: lắp câu trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho cháu cà phê đen ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex quyết định gọi cà phê đen. Chọn câu có trật tự đúng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cho cháu cà phê đen ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "ạ. đen phê cà cháu Cho"
+              },
+              {
+                "id": "o3",
+                "textVi": "cháu cà phê đen ạ. Cho"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cho cháu cà phê đen ạ.",
+            "feedbackVi": "Câu “Cho cháu cà phê đen ạ.” giữ trật tự tự nhiên và thực hiện đúng mục đích giao tiếp của phiên."
+          },
+          "vocabRefs": [
+            "voc_tra_tea"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Tên đồ uống: Đổi tình huống",
+          "learningOutcome": "Chuyển mẫu sang lựa chọn khác. Chào Lan và nhận ra tên các thức uống trên bảng.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Tên đồ uống: đổi tình huống trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Hôm nay cháu muốn uống trà ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khách đổi sang trà, vẫn chào lịch sự. Câu nào dùng để gọi món?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "“Hôm nay cháu muốn uống trà ạ.”"
+              },
+              {
+                "id": "o2",
+                "textVi": "“Hôm nay cháu muốn uống khách sạn.”"
+              },
+              {
+                "id": "o3",
+                "textVi": "“Hôm nay cháu muốn uống số điện thoại.”"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "“Hôm nay cháu muốn uống trà ạ.”",
+            "feedbackVi": "Trong tình huống mới, Alex thay cà phê bằng trà và giữ mẫu “muốn uống …”."
+          },
+          "vocabRefs": [
+            "voc_tra_da_iced_tea",
+            "voc_ca_phe_den_black_coffee"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_sg_l2_order_coffee/P002",
+      "theme": "Tên đồ uống",
+      "mode": "Tái tạo",
+      "learningOutcome": "Gọi lại tên thức uống và ghép lựa chọn vào lời gọi món.",
+      "newVocabIds": [
+        "voc_ca_phe_den_da_iced_black_coffee",
+        "voc_ca_phe_sua_milk_coffee",
+        "voc_sua_dac_condensed_milk",
+        "voc_sua_tuoi_fresh_milk",
+        "voc_bac_xiu_bac_xiu",
+        "voc_nuoc_loc_drinking_water",
+        "voc_nuoc_suoi_bottled_water",
+        "voc_nuoc_cam_orange_juice"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên đồ uống: Gặp trong cảnh",
+          "learningOutcome": "Quan sát lượt lời và bối cảnh. Gọi lại tên thức uống và ghép lựa chọn vào lời gọi món.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Tên đồ uống: gặp trong cảnh trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô Lan ơi, cháu muốn cà phê sữa ạ."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu muốn sữa đặc hay sữa tươi?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho cháu dùng sữa đặc ạ. Bạn cháu chọn nước cam."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ca_phe_den_da_iced_black_coffee"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên đồ uống: Đọc để hiểu",
+          "learningOutcome": "Suy ra mục đích từ câu đáp. Gọi lại tên thức uống và ghép lựa chọn vào lời gọi món.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Tên đồ uống: đọc để hiểu trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô Lan ơi, cháu muốn cà phê sữa ạ."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu muốn sữa đặc hay sữa tươi?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cô Lan hỏi Alex chọn loại sữa nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Sữa đặc hay sữa tươi"
+              },
+              {
+                "id": "o2",
+                "textVi": "Sữa hay đá"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nước lọc hay nước suối"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Sữa đặc hay sữa tươi",
+            "feedbackVi": "Cô Lan hỏi về hai loại sữa."
+          },
+          "vocabRefs": [
+            "voc_ca_phe_sua_milk_coffee"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên đồ uống: Chú ý từ khóa",
+          "learningOutcome": "Liên hệ từ mới với vật hoặc thông tin. Gọi lại tên thức uống và ghép lựa chọn vào lời gọi món.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Tên đồ uống: chú ý từ khóa trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho cháu cà phê đen đá nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Cho cháu cà phê đen đá nhé.”, từ/cụm nào thuộc nhóm từ mới của phiên “Tên đồ uống” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "cà phê đen đá"
+              },
+              {
+                "id": "o2",
+                "textVi": "cà phê sữa"
+              },
+              {
+                "id": "o3",
+                "textVi": "sữa đặc"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "cà phê đen đá",
+            "feedbackVi": "Cụm “cà phê đen đá” xuất hiện nguyên văn trong câu; hai lựa chọn còn lại không có trong câu này."
+          },
+          "vocabRefs": [
+            "voc_sua_dac_condensed_milk",
+            "voc_sua_tuoi_fresh_milk"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "toneContrastSpec": {
+            "promptVi": "Trong hai từ “sữa / đá”, từ nào mang dấu ngã và từ nào mang dấu sắc?",
+            "answerVi": "sữa: dấu ngã; đá: dấu sắc",
+            "status": "visual_authoring_only",
+            "plannedListeningStatus": "awaiting_verified_audio"
+          }
+        },
+        {
+          "id": "P002-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Tên đồ uống: Chọn theo ngữ cảnh",
+          "learningOutcome": "Phân biệt phương án phù hợp. Gọi lại tên thức uống và ghép lựa chọn vào lời gọi món.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Tên đồ uống: chọn theo ngữ cảnh trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho cháu dùng sữa đặc ạ. Bạn cháu chọn nước cam."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex chọn loại sữa nào cho mình?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Sữa đặc"
+              },
+              {
+                "id": "o2",
+                "textVi": "Sữa tươi"
+              },
+              {
+                "id": "o3",
+                "textVi": "Không dùng sữa"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Sữa đặc",
+            "feedbackVi": "Alex nói rõ mình dùng sữa đặc."
+          },
+          "vocabRefs": [
+            "voc_bac_xiu_bac_xiu"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tên đồ uống: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tự nhiên. Gọi lại tên thức uống và ghép lựa chọn vào lời gọi món.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Tên đồ uống: lắp câu trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho cháu một bạc xỉu ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn một bạc xỉu. Chọn câu gọi món lịch sự.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cho cháu một bạc xỉu ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "ạ. xỉu bạc một cháu Cho"
+              },
+              {
+                "id": "o3",
+                "textVi": "cháu một bạc xỉu ạ. Cho"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cho cháu một bạc xỉu ạ.",
+            "feedbackVi": "Câu “Cho cháu một bạc xỉu ạ.” giữ trật tự tự nhiên và thực hiện đúng mục đích giao tiếp của phiên."
+          },
+          "vocabRefs": [
+            "voc_nuoc_loc_drinking_water"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Tên đồ uống: Đổi tình huống",
+          "learningOutcome": "Chuyển mẫu sang lựa chọn khác. Gọi lại tên thức uống và ghép lựa chọn vào lời gọi món.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Tên đồ uống: đổi tình huống trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho cháu cà phê sữa ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khách muốn chọn món có sữa thay vì bạc xỉu. Câu nào tự nhiên?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "“Cho cháu cà phê sữa ạ.”"
+              },
+              {
+                "id": "o2",
+                "textVi": "“Cho cháu một ly nước suối ạ.”"
+              },
+              {
+                "id": "o3",
+                "textVi": "“Cho cháu một ly nước cam ạ.”"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "“Cho cháu cà phê sữa ạ.”",
+            "feedbackVi": "Câu chọn cà phê sữa đáp ứng yêu cầu đổi sang món có sữa."
+          },
+          "vocabRefs": [
+            "voc_nuoc_suoi_bottled_water",
+            "voc_nuoc_cam_orange_juice"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_sg_l2_order_coffee/P003",
+      "theme": "Tên đồ uống",
+      "mode": "Biến đổi",
+      "learningOutcome": "Đổi loại đồ uống, nhiệt độ và yêu cầu trong cùng tình huống.",
+      "newVocabIds": [
+        "voc_nuoc_chanh_lemon_lime_drink",
+        "voc_sinh_to_smoothie",
+        "voc_ca_cao_cocoa_drink",
+        "voc_banh_cake_pastry",
+        "voc_banh_mi_bread",
+        "voc_an_eat",
+        "voc_nong_hot",
+        "voc_lanh_cold",
+        "voc_am_warm"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên đồ uống: Gặp trong cảnh",
+          "learningOutcome": "Quan sát lượt lời và bối cảnh. Đổi loại đồ uống, nhiệt độ và yêu cầu trong cùng tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Tên đồ uống: gặp trong cảnh trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Trời nóng, cháu muốn uống gì?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho cháu nước chanh, không quá lạnh ạ."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô có sinh tố và ca cao nữa."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cho cháu sinh tố; lát nữa cháu ăn bánh mì."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nuoc_chanh_lemon_lime_drink"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên đồ uống: Đọc để hiểu",
+          "learningOutcome": "Suy ra mục đích từ câu đáp. Đổi loại đồ uống, nhiệt độ và yêu cầu trong cùng tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Tên đồ uống: đọc để hiểu trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Trời nóng, cháu muốn uống gì?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho cháu nước chanh, không quá lạnh ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn nước chanh ở nhiệt độ nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Không quá lạnh"
+              },
+              {
+                "id": "o2",
+                "textVi": "Thật nóng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Có thật nhiều đá"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Không quá lạnh",
+            "feedbackVi": "Alex yêu cầu nước chanh không quá lạnh."
+          },
+          "vocabRefs": [
+            "voc_sinh_to_smoothie",
+            "voc_ca_cao_cocoa_drink"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên đồ uống: Chú ý từ khóa",
+          "learningOutcome": "Liên hệ từ mới với vật hoặc thông tin. Đổi loại đồ uống, nhiệt độ và yêu cầu trong cùng tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Tên đồ uống: chú ý từ khóa trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho cháu nước chanh ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Cho cháu nước chanh ạ.”, từ/cụm nào thuộc nhóm từ mới của phiên “Tên đồ uống” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "nước chanh"
+              },
+              {
+                "id": "o2",
+                "textVi": "sinh tố"
+              },
+              {
+                "id": "o3",
+                "textVi": "ca cao"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "nước chanh",
+            "feedbackVi": "Cụm “nước chanh” xuất hiện nguyên văn trong câu; hai lựa chọn còn lại không có trong câu này."
+          },
+          "vocabRefs": [
+            "voc_banh_cake_pastry"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Tên đồ uống: Chọn theo ngữ cảnh",
+          "learningOutcome": "Phân biệt phương án phù hợp. Đổi loại đồ uống, nhiệt độ và yêu cầu trong cùng tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Tên đồ uống: chọn theo ngữ cảnh trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cho cháu sinh tố; lát nữa cháu ăn bánh mì."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau khi cô gợi ý, Alex đổi sang đồ uống nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Sinh tố"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ca cao"
+              },
+              {
+                "id": "o3",
+                "textVi": "Trà đá"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Sinh tố",
+            "feedbackVi": "Alex đổi lựa chọn sang sinh tố."
+          },
+          "vocabRefs": [
+            "voc_banh_mi_bread",
+            "voc_an_eat"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tên đồ uống: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tự nhiên. Đổi loại đồ uống, nhiệt độ và yêu cầu trong cùng tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Tên đồ uống: lắp câu trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho cháu nước chanh ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex chọn nước chanh thay cho sinh tố. Chọn câu gọi món đúng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cho cháu nước chanh ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "ạ. chanh nước cháu Cho"
+              },
+              {
+                "id": "o3",
+                "textVi": "cháu nước chanh ạ. Cho"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cho cháu nước chanh ạ.",
+            "feedbackVi": "Câu “Cho cháu nước chanh ạ.” giữ trật tự tự nhiên và thực hiện đúng mục đích giao tiếp của phiên."
+          },
+          "vocabRefs": [
+            "voc_nong_hot"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Tên đồ uống: Đổi tình huống",
+          "learningOutcome": "Chuyển mẫu sang lựa chọn khác. Đổi loại đồ uống, nhiệt độ và yêu cầu trong cùng tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Tên đồ uống: đổi tình huống trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho cháu nước cam, không quá lạnh ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khách muốn chọn món cam và không uống lạnh. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "“Cho cháu nước cam, không quá lạnh ạ.”"
+              },
+              {
+                "id": "o2",
+                "textVi": "“Cho cháu nước chanh, thật nóng ạ.”"
+              },
+              {
+                "id": "o3",
+                "textVi": "“Cho cháu bánh mì, không lạnh ạ.”"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "“Cho cháu nước cam, không quá lạnh ạ.”",
+            "feedbackVi": "Câu trả lời giữ đúng hai điều kiện mới: nước cam và không quá lạnh."
+          },
+          "vocabRefs": [
+            "voc_lanh_cold",
+            "voc_am_warm"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_sg_l2_order_coffee/P004",
+      "theme": "Đơn vị đếm ly/cốc",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt đơn vị đựng đồ uống qua vật thể và câu nói.",
+      "newVocabIds": [
+        "voc_ly_drinking_glass",
+        "voc_coc_cup",
+        "voc_chai_bottle",
+        "voc_lon_can",
+        "voc_tach_cup_with_handle",
+        "voc_binh_jug_container",
+        "voc_o_loaf_classifier",
+        "voc_mieng_piece_classifier"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đơn vị đếm ly/cốc: Gặp trong cảnh",
+          "learningOutcome": "Quan sát lượt lời và bối cảnh. Phân biệt đơn vị đựng đồ uống qua vật thể và câu nói.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đơn vị đếm ly/cốc: gặp trong cảnh trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô cho cháu một ly nước lọc nhé."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Được. Cô rót vào cốc này."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Còn nước suối thì đựng trong chai phải không ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Đúng rồi. Trà nóng có thể dùng tách; nếu cần nhiều nước thì dùng bình."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ly_drinking_glass"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đơn vị đếm ly/cốc: Đọc để hiểu",
+          "learningOutcome": "Suy ra mục đích từ câu đáp. Phân biệt đơn vị đựng đồ uống qua vật thể và câu nói.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đơn vị đếm ly/cốc: đọc để hiểu trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô cho cháu một ly nước lọc nhé."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Được. Cô rót vào cốc này."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cô Lan rót nước lọc vào vật nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cốc"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ổ"
+              },
+              {
+                "id": "o3",
+                "textVi": "Miếng"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cốc",
+            "feedbackVi": "Cô Lan nói sẽ rót nước vào cốc."
+          },
+          "vocabRefs": [
+            "voc_coc_cup"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đơn vị đếm ly/cốc: Chú ý từ khóa",
+          "learningOutcome": "Liên hệ từ mới với vật hoặc thông tin. Phân biệt đơn vị đựng đồ uống qua vật thể và câu nói.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đơn vị đếm ly/cốc: chú ý từ khóa trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô có ly không ạ?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Cô có ly không ạ?”, từ/cụm nào thuộc nhóm từ mới của phiên “Đơn vị đếm ly/cốc” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "ly"
+              },
+              {
+                "id": "o2",
+                "textVi": "cốc"
+              },
+              {
+                "id": "o3",
+                "textVi": "chai"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "ly",
+            "feedbackVi": "Cụm “ly” xuất hiện nguyên văn trong câu; hai lựa chọn còn lại không có trong câu này."
+          },
+          "vocabRefs": [
+            "voc_chai_bottle",
+            "voc_lon_can"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Đơn vị đếm ly/cốc: Chọn theo ngữ cảnh",
+          "learningOutcome": "Phân biệt phương án phù hợp. Phân biệt đơn vị đựng đồ uống qua vật thể và câu nói.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đơn vị đếm ly/cốc: chọn theo ngữ cảnh trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Đúng rồi. Trà nóng có thể dùng tách; nếu cần nhiều nước thì dùng bình."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trà nóng có thể dùng vật đựng nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tách"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ổ bánh"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chai nước suối"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tách",
+            "feedbackVi": "Cô Lan nêu tách là vật đựng có thể dùng cho trà nóng."
+          },
+          "vocabRefs": [
+            "voc_tach_cup_with_handle"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đơn vị đếm ly/cốc: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tự nhiên. Phân biệt đơn vị đựng đồ uống qua vật thể và câu nói.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đơn vị đếm ly/cốc: lắp câu trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô cho cháu một ly nước lọc nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex xin một ly nước lọc. Chọn câu nói đúng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô cho cháu một ly nước lọc nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "nhé. lọc nước ly một cháu cho Cô"
+              },
+              {
+                "id": "o3",
+                "textVi": "cho cháu một ly nước lọc nhé. Cô"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô cho cháu một ly nước lọc nhé.",
+            "feedbackVi": "Câu “Cô cho cháu một ly nước lọc nhé.” giữ trật tự tự nhiên và thực hiện đúng mục đích giao tiếp của phiên."
+          },
+          "vocabRefs": [
+            "voc_binh_jug_container"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Đơn vị đếm ly/cốc: Đổi tình huống",
+          "learningOutcome": "Chuyển mẫu sang lựa chọn khác. Phân biệt đơn vị đựng đồ uống qua vật thể và câu nói.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đơn vị đếm ly/cốc: đổi tình huống trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô có cái cốc này không ạ?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khách muốn dùng một vật đựng có quai cầm. Câu nào hỏi đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "“Cô có cái cốc này không ạ?”"
+              },
+              {
+                "id": "o2",
+                "textVi": "“Cô có ổ nước này không ạ?”"
+              },
+              {
+                "id": "o3",
+                "textVi": "“Cô có miếng chai này không ạ.”"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "“Cô có cái cốc này không ạ?”",
+            "feedbackVi": "“Cốc” là vật đựng phù hợp trong câu hỏi; các kết hợp còn lại không tự nhiên."
+          },
+          "vocabRefs": [
+            "voc_o_loaf_classifier",
+            "voc_mieng_piece_classifier"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_sg_l2_order_coffee/P005",
+      "theme": "Đơn vị đếm ly/cốc",
+      "mode": "Tái tạo",
+      "learningOutcome": "Dùng số đếm cùng đơn vị phù hợp khi gọi nhiều món.",
+      "newVocabIds": [
+        "voc_mot_one",
+        "voc_hai_two",
+        "voc_bon_four",
+        "voc_nam_five",
+        "voc_sau_six",
+        "voc_bay_seven",
+        "voc_tam_eight",
+        "voc_chin_nine",
+        "voc_muoi_ten"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đơn vị đếm ly/cốc: Gặp trong cảnh",
+          "learningOutcome": "Quan sát lượt lời và bối cảnh. Dùng số đếm cùng đơn vị phù hợp khi gọi nhiều món.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đơn vị đếm ly/cốc: gặp trong cảnh trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho nhóm cháu hai ly trà đá và bốn chai nước ạ."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô ghi hai ly trà đá và bốn chai nước nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "À, thêm một ly trà nóng nữa ạ."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô ghi lại số lượng từng món."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_mot_one"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đơn vị đếm ly/cốc: Đọc để hiểu",
+          "learningOutcome": "Suy ra mục đích từ câu đáp. Dùng số đếm cùng đơn vị phù hợp khi gọi nhiều món.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đơn vị đếm ly/cốc: đọc để hiểu trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho nhóm cháu hai ly trà đá và bốn chai nước ạ."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô ghi hai ly trà đá và bốn chai nước nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cô Lan ghi bao nhiêu chai nước?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bốn chai"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai chai"
+              },
+              {
+                "id": "o3",
+                "textVi": "Sáu chai"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bốn chai",
+            "feedbackVi": "Cô nhắc lại bốn chai nước."
+          },
+          "vocabRefs": [
+            "voc_hai_two",
+            "voc_bon_four"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đơn vị đếm ly/cốc: Chú ý từ khóa",
+          "learningOutcome": "Liên hệ từ mới với vật hoặc thông tin. Dùng số đếm cùng đơn vị phù hợp khi gọi nhiều món.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đơn vị đếm ly/cốc: chú ý từ khóa trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho cháu một ly trà nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Cho cháu một ly trà nhé.”, từ/cụm nào thuộc nhóm từ mới của phiên “Đơn vị đếm ly/cốc” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "một"
+              },
+              {
+                "id": "o2",
+                "textVi": "hai"
+              },
+              {
+                "id": "o3",
+                "textVi": "bốn"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "một",
+            "feedbackVi": "Cụm “một” xuất hiện nguyên văn trong câu; hai lựa chọn còn lại không có trong câu này."
+          },
+          "vocabRefs": [
+            "voc_nam_five"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Đơn vị đếm ly/cốc: Chọn theo ngữ cảnh",
+          "learningOutcome": "Phân biệt phương án phù hợp. Dùng số đếm cùng đơn vị phù hợp khi gọi nhiều món.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đơn vị đếm ly/cốc: chọn theo ngữ cảnh trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô ghi lại số lượng từng món."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex gọi thêm món gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một ly trà nóng"
+              },
+              {
+                "id": "o2",
+                "textVi": "Một ổ bánh mì"
+              },
+              {
+                "id": "o3",
+                "textVi": "Một chai nước cam"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Một ly trà nóng",
+            "feedbackVi": "Alex gọi thêm một ly trà nóng sau đơn đầu."
+          },
+          "vocabRefs": [
+            "voc_sau_six",
+            "voc_bay_seven"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đơn vị đếm ly/cốc: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tự nhiên. Dùng số đếm cùng đơn vị phù hợp khi gọi nhiều món.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đơn vị đếm ly/cốc: lắp câu trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho cháu hai ly trà đá ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex gọi hai ly trà đá cho nhóm. Chọn câu nêu đúng số lượng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cho cháu hai ly trà đá ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "ạ. đá trà ly hai cháu Cho"
+              },
+              {
+                "id": "o3",
+                "textVi": "cháu hai ly trà đá ạ. Cho"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cho cháu hai ly trà đá ạ.",
+            "feedbackVi": "Câu “Cho cháu hai ly trà đá ạ.” giữ trật tự tự nhiên và thực hiện đúng mục đích giao tiếp của phiên."
+          },
+          "vocabRefs": [
+            "voc_tam_eight"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Đơn vị đếm ly/cốc: Đổi tình huống",
+          "learningOutcome": "Chuyển mẫu sang lựa chọn khác. Dùng số đếm cùng đơn vị phù hợp khi gọi nhiều món.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đơn vị đếm ly/cốc: đổi tình huống trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho cháu hai ly trà đá ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khách gọi thêm hai phần nước uống. Câu nào nêu đúng số lượng và đơn vị?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "“Cho cháu hai ly trà đá ạ.”"
+              },
+              {
+                "id": "o2",
+                "textVi": "“Cho cháu năm ổ trà đá ạ.”"
+              },
+              {
+                "id": "o3",
+                "textVi": "“Cho cháu chín miếng trà đá ạ.”"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "“Cho cháu hai ly trà đá ạ.”",
+            "feedbackVi": "Câu mẫu ghép số “hai” với đơn vị “ly” và tên đồ uống."
+          },
+          "vocabRefs": [
+            "voc_chin_nine",
+            "voc_muoi_ten"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_sg_l2_order_coffee/P006",
+      "theme": "Đường, đá và khẩu vị",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận ra mức đường, đá và vị được yêu cầu.",
+      "newVocabIds": [
+        "voc_duong_sugar",
+        "voc_it_little_quantity",
+        "voc_nhieu_much_many",
+        "voc_vua_moderate",
+        "voc_du_enough",
+        "voc_them_add",
+        "voc_bot_reduce",
+        "voc_ngot_sweet"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đường, đá và khẩu vị: Gặp trong cảnh",
+          "learningOutcome": "Quan sát lượt lời và bối cảnh. Nhận ra mức đường, đá và vị được yêu cầu.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đường, đá và khẩu vị: gặp trong cảnh trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cà phê này hơi ngọt. Cô thêm ít đá được không ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu muốn thêm hay bớt đường?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Bớt một chút đường, cho vừa thôi ạ."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô sẽ thêm đá và bớt đường."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_duong_sugar"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đường, đá và khẩu vị: Đọc để hiểu",
+          "learningOutcome": "Suy ra mục đích từ câu đáp. Nhận ra mức đường, đá và vị được yêu cầu.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đường, đá và khẩu vị: đọc để hiểu trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cà phê này hơi ngọt. Cô thêm ít đá được không ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu muốn thêm hay bớt đường?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cô Lan hỏi Alex muốn điều chỉnh gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thêm hay bớt đường"
+              },
+              {
+                "id": "o2",
+                "textVi": "Đổi sang phở"
+              },
+              {
+                "id": "o3",
+                "textVi": "Thêm một chiếc ly"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thêm hay bớt đường",
+            "feedbackVi": "Cô Lan hỏi về lượng đường."
+          },
+          "vocabRefs": [
+            "voc_it_little_quantity"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đường, đá và khẩu vị: Chú ý từ khóa",
+          "learningOutcome": "Liên hệ từ mới với vật hoặc thông tin. Nhận ra mức đường, đá và vị được yêu cầu.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đường, đá và khẩu vị: chú ý từ khóa trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu muốn ít đường thôi ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Cháu muốn ít đường thôi ạ.”, từ/cụm nào thuộc nhóm từ mới của phiên “Đường, đá và khẩu vị” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "đường"
+              },
+              {
+                "id": "o2",
+                "textVi": "ít"
+              },
+              {
+                "id": "o3",
+                "textVi": "nhiều"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "đường",
+            "feedbackVi": "Cụm “đường” xuất hiện nguyên văn trong câu; hai lựa chọn còn lại không có trong câu này."
+          },
+          "vocabRefs": [
+            "voc_nhieu_much_many",
+            "voc_vua_moderate"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Đường, đá và khẩu vị: Chọn theo ngữ cảnh",
+          "learningOutcome": "Phân biệt phương án phù hợp. Nhận ra mức đường, đá và vị được yêu cầu.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đường, đá và khẩu vị: chọn theo ngữ cảnh trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô sẽ thêm đá và bớt đường."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cuối cùng cô Lan điều chỉnh ly thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thêm đá và bớt đường"
+              },
+              {
+                "id": "o2",
+                "textVi": "Thêm nhiều đường và bỏ đá"
+              },
+              {
+                "id": "o3",
+                "textVi": "Không thay đổi gì"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thêm đá và bớt đường",
+            "feedbackVi": "Cô xác nhận hai thay đổi: thêm đá, bớt đường."
+          },
+          "vocabRefs": [
+            "voc_du_enough"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đường, đá và khẩu vị: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tự nhiên. Nhận ra mức đường, đá và vị được yêu cầu.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đường, đá và khẩu vị: lắp câu trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Bớt đường một chút nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ly quá ngọt. Alex muốn bớt đường. Chọn lời nhờ đúng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bớt đường một chút nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "nhé. chút một đường Bớt"
+              },
+              {
+                "id": "o3",
+                "textVi": "đường một chút nhé. Bớt"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bớt đường một chút nhé.",
+            "feedbackVi": "Câu “Bớt đường một chút nhé.” giữ trật tự tự nhiên và thực hiện đúng mục đích giao tiếp của phiên."
+          },
+          "vocabRefs": [
+            "voc_them_add"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Đường, đá và khẩu vị: Đổi tình huống",
+          "learningOutcome": "Chuyển mẫu sang lựa chọn khác. Nhận ra mức đường, đá và vị được yêu cầu.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đường, đá và khẩu vị: đổi tình huống trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho cháu ít đường thôi ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khách không muốn đồ uống quá ngọt. Câu nào thể hiện yêu cầu rõ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "“Cho cháu ít đường thôi ạ.”"
+              },
+              {
+                "id": "o2",
+                "textVi": "“Cho cháu nhiều đường nhé.”"
+              },
+              {
+                "id": "o3",
+                "textVi": "“Cho cháu đường thật ngọt ạ.”"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "“Cho cháu ít đường thôi ạ.”",
+            "feedbackVi": "“Ít đường thôi” giới hạn lượng đường theo yêu cầu."
+          },
+          "vocabRefs": [
+            "voc_bot_reduce",
+            "voc_ngot_sweet"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_sg_l2_order_coffee/P007",
+      "theme": "Đường, đá và khẩu vị",
+      "mode": "Tái tạo",
+      "learningOutcome": "Lắp ghép yêu cầu khẩu vị thành câu gọi món tự nhiên.",
+      "newVocabIds": [
+        "voc_dang_bitter",
+        "voc_chua_sour",
+        "voc_beo_rich_fatty",
+        "voc_dam_strong_flavor",
+        "voc_nhat_mild_flavor",
+        "voc_lon_large",
+        "voc_nho_small",
+        "voc_khong_duong_no_sugar",
+        "voc_it_duong_less_sugar"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đường, đá và khẩu vị: Gặp trong cảnh",
+          "learningOutcome": "Quan sát lượt lời và bối cảnh. Lắp ghép yêu cầu khẩu vị thành câu gọi món tự nhiên.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đường, đá và khẩu vị: gặp trong cảnh trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Ly này đậm và hơi đắng."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu muốn vị nhạt hay béo hơn?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho cháu một ly nhỏ không đường; ly của bạn thêm ít đường ạ."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô ghi hai yêu cầu riêng cho hai ly nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dang_bitter"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đường, đá và khẩu vị: Đọc để hiểu",
+          "learningOutcome": "Suy ra mục đích từ câu đáp. Lắp ghép yêu cầu khẩu vị thành câu gọi món tự nhiên.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đường, đá và khẩu vị: đọc để hiểu trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Ly này đậm và hơi đắng."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu muốn vị nhạt hay béo hơn?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cô Lan gợi ý Alex chọn vị nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhạt hoặc béo hơn"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chua hoặc mặn hơn"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nóng hoặc lạnh hơn"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nhạt hoặc béo hơn",
+            "feedbackVi": "Cô Lan hỏi về hai hướng điều chỉnh vị."
+          },
+          "vocabRefs": [
+            "voc_chua_sour",
+            "voc_beo_rich_fatty"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đường, đá và khẩu vị: Chú ý từ khóa",
+          "learningOutcome": "Liên hệ từ mới với vật hoặc thông tin. Lắp ghép yêu cầu khẩu vị thành câu gọi món tự nhiên.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đường, đá và khẩu vị: chú ý từ khóa trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Ly này hơi đắng."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Ly này hơi đắng.”, từ/cụm nào thuộc nhóm từ mới của phiên “Đường, đá và khẩu vị” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "đắng"
+              },
+              {
+                "id": "o2",
+                "textVi": "chua"
+              },
+              {
+                "id": "o3",
+                "textVi": "béo"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "đắng",
+            "feedbackVi": "Cụm “đắng” xuất hiện nguyên văn trong câu; hai lựa chọn còn lại không có trong câu này."
+          },
+          "vocabRefs": [
+            "voc_dam_strong_flavor"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Đường, đá và khẩu vị: Chọn theo ngữ cảnh",
+          "learningOutcome": "Phân biệt phương án phù hợp. Lắp ghép yêu cầu khẩu vị thành câu gọi món tự nhiên.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đường, đá và khẩu vị: chọn theo ngữ cảnh trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô ghi hai yêu cầu riêng cho hai ly nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Hai ly có yêu cầu đường khác nhau thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một ly không đường, một ly ít đường"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả hai ly nhiều đường"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả hai ly không đường"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Một ly không đường, một ly ít đường",
+            "feedbackVi": "Alex nói rõ yêu cầu riêng cho mình và bạn."
+          },
+          "vocabRefs": [
+            "voc_nhat_mild_flavor",
+            "voc_lon_large"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đường, đá và khẩu vị: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tự nhiên. Lắp ghép yêu cầu khẩu vị thành câu gọi món tự nhiên.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đường, đá và khẩu vị: lắp câu trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Ly này hơi đắng."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex nhận xét vị đắng của ly vừa uống. Chọn câu miêu tả đúng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ly này hơi đắng."
+              },
+              {
+                "id": "o2",
+                "textVi": "đắng. hơi này Ly"
+              },
+              {
+                "id": "o3",
+                "textVi": "này hơi đắng. Ly"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ly này hơi đắng.",
+            "feedbackVi": "Câu “Ly này hơi đắng.” giữ trật tự tự nhiên và thực hiện đúng mục đích giao tiếp của phiên."
+          },
+          "vocabRefs": [
+            "voc_nho_small"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Đường, đá và khẩu vị: Đổi tình huống",
+          "learningOutcome": "Chuyển mẫu sang lựa chọn khác. Lắp ghép yêu cầu khẩu vị thành câu gọi món tự nhiên.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Đường, đá và khẩu vị: đổi tình huống trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho cháu cà phê đậm, không đường ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khách muốn vị cà phê rõ, không thêm đường. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "“Cho cháu cà phê đậm, không đường ạ.”"
+              },
+              {
+                "id": "o2",
+                "textVi": "“Cho cháu cà phê nhạt, nhiều đường ạ.”"
+              },
+              {
+                "id": "o3",
+                "textVi": "“Cho cháu nước chanh, thêm đường ạ.”"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "“Cho cháu cà phê đậm, không đường ạ.”",
+            "feedbackVi": "Lựa chọn giữ đúng hai thuộc tính: vị đậm và không đường."
+          },
+          "vocabRefs": [
+            "voc_khong_duong_no_sugar",
+            "voc_it_duong_less_sugar"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_sg_l2_order_coffee/P008",
+      "theme": "Gọi món và xác nhận đơn",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Theo dõi lượt gọi món và xác nhận cách dùng tại quán.",
+      "newVocabIds": [
+        "voc_mang_di_takeaway",
+        "voc_uong_tai_cho_drink_in",
+        "voc_an_tai_cho_eat_in",
+        "voc_khong_da_no_ice",
+        "voc_it_da_less_ice",
+        "voc_thuc_don_menu",
+        "voc_mon_menu_item",
+        "voc_goi_mon_order_food_drink"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Gọi món và xác nhận đơn: Gặp trong cảnh",
+          "learningOutcome": "Quan sát lượt lời và bối cảnh. Theo dõi lượt gọi món và xác nhận cách dùng tại quán.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Gọi món và xác nhận đơn: gặp trong cảnh trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu xem thực đơn rồi, cho cháu gọi món ạ."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu uống tại chỗ hay mang đi?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cà phê không đá mang đi; bánh mì ăn tại chỗ ạ."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô xác nhận: cà phê mang đi, bánh mì ăn ở quán nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_mang_di_takeaway"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Gọi món và xác nhận đơn: Đọc để hiểu",
+          "learningOutcome": "Suy ra mục đích từ câu đáp. Theo dõi lượt gọi món và xác nhận cách dùng tại quán.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Gọi món và xác nhận đơn: đọc để hiểu trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu xem thực đơn rồi, cho cháu gọi món ạ."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu uống tại chỗ hay mang đi?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cô Lan hỏi Alex chọn cách dùng món nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Uống tại chỗ hay mang đi"
+              },
+              {
+                "id": "o2",
+                "textVi": "Thêm đường hay bớt đường"
+              },
+              {
+                "id": "o3",
+                "textVi": "Uống nóng hay lạnh"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Uống tại chỗ hay mang đi",
+            "feedbackVi": "Cô Lan hỏi cách dùng đồ uống."
+          },
+          "vocabRefs": [
+            "voc_uong_tai_cho_drink_in"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Gọi món và xác nhận đơn: Chú ý từ khóa",
+          "learningOutcome": "Liên hệ từ mới với vật hoặc thông tin. Theo dõi lượt gọi món và xác nhận cách dùng tại quán.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Gọi món và xác nhận đơn: chú ý từ khóa trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu muốn mang đi ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Cháu muốn mang đi ạ.”, từ/cụm nào thuộc nhóm từ mới của phiên “Gọi món và xác nhận đơn” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "mang đi"
+              },
+              {
+                "id": "o2",
+                "textVi": "uống tại chỗ"
+              },
+              {
+                "id": "o3",
+                "textVi": "ăn tại chỗ"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "mang đi",
+            "feedbackVi": "Cụm “mang đi” xuất hiện nguyên văn trong câu; hai lựa chọn còn lại không có trong câu này."
+          },
+          "vocabRefs": [
+            "voc_an_tai_cho_eat_in",
+            "voc_khong_da_no_ice"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Gọi món và xác nhận đơn: Chọn theo ngữ cảnh",
+          "learningOutcome": "Phân biệt phương án phù hợp. Theo dõi lượt gọi món và xác nhận cách dùng tại quán.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Gọi món và xác nhận đơn: chọn theo ngữ cảnh trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô xác nhận: cà phê mang đi, bánh mì ăn ở quán nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Món nào Alex muốn mang đi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cà phê không đá"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bánh mì"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả hai món"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cà phê không đá",
+            "feedbackVi": "Alex phân biệt cà phê mang đi và bánh mì ăn tại chỗ."
+          },
+          "vocabRefs": [
+            "voc_it_da_less_ice"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gọi món và xác nhận đơn: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tự nhiên. Theo dõi lượt gọi món và xác nhận cách dùng tại quán.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Gọi món và xác nhận đơn: lắp câu trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu ăn tại chỗ nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex dùng đồ ăn tại quán. Chọn câu xác nhận đúng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu ăn tại chỗ nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "nhé. chỗ tại ăn Cháu"
+              },
+              {
+                "id": "o3",
+                "textVi": "ăn tại chỗ nhé. Cháu"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cháu ăn tại chỗ nhé.",
+            "feedbackVi": "Câu “Cháu ăn tại chỗ nhé.” giữ trật tự tự nhiên và thực hiện đúng mục đích giao tiếp của phiên."
+          },
+          "vocabRefs": [
+            "voc_thuc_don_menu"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Gọi món và xác nhận đơn: Đổi tình huống",
+          "learningOutcome": "Chuyển mẫu sang lựa chọn khác. Theo dõi lượt gọi món và xác nhận cách dùng tại quán.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Gọi món và xác nhận đơn: đổi tình huống trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu gọi món để mang đi ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khách muốn rời quán cùng đồ uống. Câu nào xác nhận đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "“Cháu gọi món để mang đi ạ.”"
+              },
+              {
+                "id": "o2",
+                "textVi": "“Cháu ăn tại chỗ và để món lại ạ.”"
+              },
+              {
+                "id": "o3",
+                "textVi": "“Cháu muốn uống tại chỗ rồi mang bàn đi.”"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "“Cháu gọi món để mang đi ạ.”",
+            "feedbackVi": "“Mang đi” chỉ cách dùng món bên ngoài quán."
+          },
+          "vocabRefs": [
+            "voc_mon_menu_item",
+            "voc_goi_mon_order_food_drink"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_sg_l2_order_coffee/P009",
+      "theme": "Gọi món và xác nhận đơn",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tự hoàn chỉnh một đơn hàng có thay đổi và xác nhận lại.",
+      "newVocabIds": [
+        "voc_dat_mon_place_order",
+        "voc_don_hang_order_record",
+        "voc_chon_choose",
+        "voc_het_sold_out",
+        "voc_con_remain",
+        "voc_ong_hut_straw",
+        "voc_thia_spoon",
+        "voc_muong_spoon_southern",
+        "voc_khan_giay_tissue"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Gọi món và xác nhận đơn: Gặp trong cảnh",
+          "learningOutcome": "Quan sát lượt lời và bối cảnh. Tự hoàn chỉnh một đơn hàng có thay đổi và xác nhận lại.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Gọi món và xác nhận đơn: gặp trong cảnh trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu muốn đặt món này ạ."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Món đó hết rồi, nhưng trà vẫn còn."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cho cháu trà mang đi. Cô cho cháu ống hút và khăn giấy nhé."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Được, cô ghi đơn hàng rồi chuẩn bị."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dat_mon_place_order"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Gọi món và xác nhận đơn: Đọc để hiểu",
+          "learningOutcome": "Suy ra mục đích từ câu đáp. Tự hoàn chỉnh một đơn hàng có thay đổi và xác nhận lại.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Gọi món và xác nhận đơn: đọc để hiểu trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu muốn đặt món này ạ."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Món đó hết rồi, nhưng trà vẫn còn."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cô Lan báo tình trạng món thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Món đầu hết, trà còn"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả hai món đều hết"
+              },
+              {
+                "id": "o3",
+                "textVi": "Trà đã hết, món đầu còn"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Món đầu hết, trà còn",
+            "feedbackVi": "Cô Lan nói món khách chọn đã hết và trà còn."
+          },
+          "vocabRefs": [
+            "voc_don_hang_order_record",
+            "voc_chon_choose"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Gọi món và xác nhận đơn: Chú ý từ khóa",
+          "learningOutcome": "Liên hệ từ mới với vật hoặc thông tin. Tự hoàn chỉnh một đơn hàng có thay đổi và xác nhận lại.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Gọi món và xác nhận đơn: chú ý từ khóa trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu muốn đặt món ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Cháu muốn đặt món ạ.”, từ/cụm nào thuộc nhóm từ mới của phiên “Gọi món và xác nhận đơn” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "đặt món"
+              },
+              {
+                "id": "o2",
+                "textVi": "đơn hàng"
+              },
+              {
+                "id": "o3",
+                "textVi": "chọn"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "đặt món",
+            "feedbackVi": "Cụm “đặt món” xuất hiện nguyên văn trong câu; hai lựa chọn còn lại không có trong câu này."
+          },
+          "vocabRefs": [
+            "voc_het_sold_out"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Gọi món và xác nhận đơn: Chọn theo ngữ cảnh",
+          "learningOutcome": "Phân biệt phương án phù hợp. Tự hoàn chỉnh một đơn hàng có thay đổi và xác nhận lại.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Gọi món và xác nhận đơn: chọn theo ngữ cảnh trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Được, cô ghi đơn hàng rồi chuẩn bị."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex đổi sang món nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trà mang đi"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cà phê đen đá"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nước lọc tại chỗ"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Trà mang đi",
+            "feedbackVi": "Alex đổi sang trà mang đi vì món đầu đã hết."
+          },
+          "vocabRefs": [
+            "voc_con_remain",
+            "voc_ong_hut_straw"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gọi món và xác nhận đơn: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tự nhiên. Tự hoàn chỉnh một đơn hàng có thay đổi và xác nhận lại.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Gọi món và xác nhận đơn: lắp câu trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Món đó hết rồi ạ?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex hỏi lại món vừa hết. Chọn câu hỏi đúng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Món đó hết rồi ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "ạ? rồi hết đó Món"
+              },
+              {
+                "id": "o3",
+                "textVi": "đó hết rồi ạ? Món"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Món đó hết rồi ạ?",
+            "feedbackVi": "Câu “Món đó hết rồi ạ?” giữ trật tự tự nhiên và thực hiện đúng mục đích giao tiếp của phiên."
+          },
+          "vocabRefs": [
+            "voc_thia_spoon",
+            "voc_muong_spoon_southern",
+            "voc_khan_giay_tissue"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "secondaryCheck": {
+            "promptVi": "Món khách chọn đã hết, khách muốn hỏi lựa chọn khác. Câu nào phù hợp?",
+            "optionsVi": [
+              "“Trà còn không ạ? Nếu hết, cháu chọn nước lọc.”",
+              "“Món hết rồi thì cháu gọi món đã hết.”",
+              "“Cháu chọn món không có trong thực đơn.”"
+            ],
+            "answerVi": "“Trà còn không ạ? Nếu hết, cháu chọn nước lọc.”",
+            "feedbackVi": "Câu hỏi kiểm tra món còn hay không rồi nêu phương án thay thế.",
+            "status": "non_scored_extension"
+          }
+        },
+        {
+          "id": "P009-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết node gọi cà phê",
+          "learningOutcome": "Xem điểm từ các hoạt động đã chấm và hướng ôn tiếp.",
+          "visual": {
+            "sceneAssetId": "scene_coffee_closeup",
+            "description": "Gọi món và xác nhận đơn: đổi tình huống trong bối cảnh quán cà phê Sài Gòn; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_caphe_suada",
+              "prop_ice",
+              "prop_menu"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu xem lại cách gọi đồ uống, số lượng và lựa chọn mang đi nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "summarySpec": {
+            "scoreStatus": "pending_learning_engine",
+            "passStatus": "pending_learning_engine",
+            "maxPointsSource": "sum_of_scored_slides"
+          }
+        }
+      ]
+    }
+  ]
+}

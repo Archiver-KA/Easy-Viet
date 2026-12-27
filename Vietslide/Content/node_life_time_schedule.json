@@ -1,0 +1,3093 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "draft_unreviewed",
+  "node": {
+    "id": "node_life_time_schedule",
+    "arcId": "arc_urban_living",
+    "parentId": null,
+    "layer": 1,
+    "cefrLevel": "A1",
+    "accessTier": "FREE",
+    "passThresholdPct": 75,
+    "titleVi": "Thời gian, Thứ ngày & Hẹn gặp",
+    "plannedSessions": 9,
+    "plannedSlides": 54,
+    "plannedNewVocabulary": 76,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Chưa có audio. Các câu đọc giờ trong bản thảo là văn bản; bài nghe thời gian chỉ kích hoạt khi có mẫu tiếng Việt đã xác minh.",
+    "visuals": "Descriptions are briefs only. Existing matrix IDs are referenced only for Hội An; the schedule node has no scene/character/prop asset IDs because the matrix does not specify them.",
+    "vocabulary": "New IDs follow the catalog assignments for this node and session; all remain draft references.",
+    "assessment": "Every session uses scene, response recognition, lexical retrieval, scene-specific inference, sentence construction, and contextual transfer. The final node slide is a report-only SummaryScoreSlide with null score fields pending runtime evidence.",
+    "runtimeAlignment": "Interaction payloads are draft authoring data; runtime mapping and language review remain pending."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_life_time_schedule/P001",
+      "theme": "Số và đồng hồ",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đọc giờ trên đồng hồ và xác định thời gian trong ngày.",
+      "newVocabIds": [
+        "voc_thoi_gian_6182603e",
+        "voc_gio_eb595120",
+        "voc_phut_8309cadb",
+        "voc_giay_94408f1c",
+        "voc_dong_ho_930c2903",
+        "voc_lich_3c2de9e3",
+        "voc_hom_nay_79a7c16c",
+        "voc_hom_qua_a7234a6d"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Số và đồng hồ: Gặp trong cảnh",
+          "learningOutcome": "Theo dõi bối cảnh và vai giao tiếp. Đọc giờ trên đồng hồ và xác định thời gian trong ngày.",
+          "visual": {
+            "description": "Số và đồng hồ: gặp trong cảnh trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Bây giờ là mấy giờ?"
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Tám giờ mười phút."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Mình còn thời gian xem lịch không?"
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Có, cuộc hẹn bắt đầu lúc chín giờ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_thoi_gian_6182603e",
+            "voc_hom_nay_79a7c16c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Số và đồng hồ: Đọc lượt lời",
+          "learningOutcome": "Nghe hoặc đọc lượt đáp để hiểu điều vừa xảy ra. Đọc giờ trên đồng hồ và xác định thời gian trong ngày.",
+          "visual": {
+            "description": "Số và đồng hồ: đọc lượt lời trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Bây giờ là mấy giờ?"
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Tám giờ mười phút."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Bạn đọc đồng hồ là mấy giờ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tám giờ mười phút"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chín giờ mười phút"
+              },
+              {
+                "id": "o3",
+                "textVi": "Tám giờ năm phút"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tám giờ mười phút",
+            "feedbackVi": "Bạn đọc thời điểm tám giờ mười phút."
+          },
+          "vocabRefs": [
+            "voc_gio_eb595120",
+            "voc_hom_qua_a7234a6d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Số và đồng hồ: Tìm từ khóa",
+          "learningOutcome": "Nhận ra từ mới xuất hiện trong câu cụ thể. Đọc giờ trên đồng hồ và xác định thời gian trong ngày.",
+          "visual": {
+            "description": "Số và đồng hồ: tìm từ khóa trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mình có thời gian xem lịch không?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Mình có thời gian xem lịch không?”, từ/cụm nào thuộc nhóm mục từ mới của phiên “Số và đồng hồ” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "thời gian"
+              },
+              {
+                "id": "o2",
+                "textVi": "giờ"
+              },
+              {
+                "id": "o3",
+                "textVi": "phút"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "thời gian",
+            "feedbackVi": "Cụm “thời gian” xuất hiện nguyên văn trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_phut_8309cadb"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Số và đồng hồ: Hiểu chi tiết",
+          "learningOutcome": "Suy ra chi tiết từ lời nói trong cảnh. Đọc giờ trên đồng hồ và xác định thời gian trong ngày.",
+          "visual": {
+            "description": "Số và đồng hồ: hiểu chi tiết trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ban",
+              "textVi": "Có, cuộc hẹn bắt đầu lúc chín giờ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cuộc hẹn bắt đầu lúc nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chín giờ"
+              },
+              {
+                "id": "o2",
+                "textVi": "Tám giờ mười phút"
+              },
+              {
+                "id": "o3",
+                "textVi": "Mười giờ"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chín giờ",
+            "feedbackVi": "Bạn nói cuộc hẹn bắt đầu lúc chín giờ."
+          },
+          "vocabRefs": [
+            "voc_giay_94408f1c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Số và đồng hồ: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tiếng Việt. Đọc giờ trên đồng hồ và xác định thời gian trong ngày.",
+          "visual": {
+            "description": "Số và đồng hồ: lắp câu trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Đồng hồ chỉ tám giờ mười phút."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong tình huống đồng hồ hiển thị 8:10, chọn câu có trật tự tự nhiên.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đồng hồ chỉ tám giờ mười phút."
+              },
+              {
+                "id": "o2",
+                "textVi": "hồ chỉ tám giờ mười phút. Đồng"
+              },
+              {
+                "id": "o3",
+                "textVi": "phút. mười giờ tám chỉ hồ Đồng"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đồng hồ chỉ tám giờ mười phút.",
+            "feedbackVi": "Câu đúng là “Đồng hồ chỉ tám giờ mười phút.”; trật tự này nêu đúng ý của phiên."
+          },
+          "vocabRefs": [
+            "voc_dong_ho_930c2903"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Số và đồng hồ: Đổi tình huống",
+          "learningOutcome": "Chuyển cách nói sang một tình huống mới. Đọc giờ trên đồng hồ và xác định thời gian trong ngày.",
+          "visual": {
+            "description": "Số và đồng hồ: đổi tình huống trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Bây giờ là mấy giờ?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn hỏi giờ hiện tại. Câu nào tự nhiên?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bây giờ là mấy giờ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bây giờ là ai?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đồng hồ là ngày nào?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bây giờ là mấy giờ?",
+            "feedbackVi": "“Bây giờ là mấy giờ?” hỏi thời điểm hiện tại."
+          },
+          "vocabRefs": [
+            "voc_lich_3c2de9e3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_life_time_schedule/P002",
+      "theme": "Số và đồng hồ",
+      "mode": "Tái tạo",
+      "learningOutcome": "Đặt sự kiện vào hôm qua, hôm nay hoặc ngày tới trong lịch.",
+      "newVocabIds": [
+        "voc_ngay_mai_d86a4c7c",
+        "voc_ngay_kia_8dadc232",
+        "voc_hom_kia_92aed837",
+        "voc_ngay_37bf1e0d",
+        "voc_tuan_6fe07063",
+        "voc_thang_aefff347",
+        "voc_nam_nay_076aa351",
+        "voc_nam_ngoai_5f137687"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Số và đồng hồ: Gặp trong cảnh",
+          "learningOutcome": "Theo dõi bối cảnh và vai giao tiếp. Đặt sự kiện vào hôm qua, hôm nay hoặc ngày tới trong lịch.",
+          "visual": {
+            "description": "Số và đồng hồ: gặp trong cảnh trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Ngày mai mình gặp nhé?"
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Ngày mai mình bận; ngày kia được."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Được, mình ghi vào lịch tuần này."
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Vậy hẹn gặp ngày kia."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ngay_mai_d86a4c7c",
+            "voc_nam_nay_076aa351"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Số và đồng hồ: Đọc lượt lời",
+          "learningOutcome": "Nghe hoặc đọc lượt đáp để hiểu điều vừa xảy ra. Đặt sự kiện vào hôm qua, hôm nay hoặc ngày tới trong lịch.",
+          "visual": {
+            "description": "Số và đồng hồ: đọc lượt lời trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Ngày mai mình gặp nhé?"
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Ngày mai mình bận; ngày kia được."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Bạn rảnh vào ngày nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ngày kia"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ngày mai"
+              },
+              {
+                "id": "o3",
+                "textVi": "Hôm qua"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ngày kia",
+            "feedbackVi": "Bạn nói ngày mai bận và ngày kia được."
+          },
+          "vocabRefs": [
+            "voc_ngay_kia_8dadc232",
+            "voc_nam_ngoai_5f137687"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Số và đồng hồ: Tìm từ khóa",
+          "learningOutcome": "Nhận ra từ mới xuất hiện trong câu cụ thể. Đặt sự kiện vào hôm qua, hôm nay hoặc ngày tới trong lịch.",
+          "visual": {
+            "description": "Số và đồng hồ: tìm từ khóa trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Ngày mai mình gặp nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Ngày mai mình gặp nhé.”, từ/cụm nào thuộc nhóm mục từ mới của phiên “Số và đồng hồ” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "ngày mai"
+              },
+              {
+                "id": "o2",
+                "textVi": "ngày kia"
+              },
+              {
+                "id": "o3",
+                "textVi": "hôm kia"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "ngày mai",
+            "feedbackVi": "Cụm “ngày mai” xuất hiện nguyên văn trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_hom_kia_92aed837"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Số và đồng hồ: Hiểu chi tiết",
+          "learningOutcome": "Suy ra chi tiết từ lời nói trong cảnh. Đặt sự kiện vào hôm qua, hôm nay hoặc ngày tới trong lịch.",
+          "visual": {
+            "description": "Số và đồng hồ: hiểu chi tiết trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ban",
+              "textVi": "Vậy hẹn gặp ngày kia."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Hai người chốt gặp khi nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ngày kia"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hôm kia"
+              },
+              {
+                "id": "o3",
+                "textVi": "Tuần sau"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ngày kia",
+            "feedbackVi": "Lượt cuối xác nhận ngày kia."
+          },
+          "vocabRefs": [
+            "voc_ngay_37bf1e0d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Số và đồng hồ: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tiếng Việt. Đặt sự kiện vào hôm qua, hôm nay hoặc ngày tới trong lịch.",
+          "visual": {
+            "description": "Số và đồng hồ: lắp câu trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Ngày mai mình gặp nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong tình huống dời cuộc gặp từ ngày mai sang ngày kia, chọn câu có trật tự tự nhiên.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ngày mai mình gặp nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "mai mình gặp nhé. Ngày"
+              },
+              {
+                "id": "o3",
+                "textVi": "nhé. gặp mình mai Ngày"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ngày mai mình gặp nhé.",
+            "feedbackVi": "Câu đúng là “Ngày mai mình gặp nhé.”; trật tự này nêu đúng ý của phiên."
+          },
+          "vocabRefs": [
+            "voc_tuan_6fe07063"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Số và đồng hồ: Đổi tình huống",
+          "learningOutcome": "Chuyển cách nói sang một tình huống mới. Đặt sự kiện vào hôm qua, hôm nay hoặc ngày tới trong lịch.",
+          "visual": {
+            "description": "Số và đồng hồ: đổi tình huống trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mình đổi lịch: gặp nhau ngày kia nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cuộc gặp đổi từ ngày mai sang ngày kia. Câu nào báo đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình đổi lịch: gặp nhau ngày kia nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mình gặp hôm kia vào ngày mai nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình đổi giờ thành năm ngoái nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mình đổi lịch: gặp nhau ngày kia nhé.",
+            "feedbackVi": "Câu chuyển hẹn sang ngày kia, một ngày sau ngày mai."
+          },
+          "vocabRefs": [
+            "voc_thang_aefff347"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_life_time_schedule/P003",
+      "theme": "Số và đồng hồ",
+      "mode": "Biến đổi",
+      "learningOutcome": "Đổi ngày trong tuần và điều chỉnh mốc hẹn theo lịch.",
+      "newVocabIds": [
+        "voc_nam_sau_adebd972",
+        "voc_thu_382a44e8",
+        "voc_thu_hai_adff9b3e",
+        "voc_thu_ba_aadf757d",
+        "voc_thu_tu_65be099c",
+        "voc_thu_nam_60f0905a",
+        "voc_thu_sau_9617a3df",
+        "voc_thu_bay_e2712faa",
+        "voc_chu_nhat_b398e046"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Số và đồng hồ: Gặp trong cảnh",
+          "learningOutcome": "Theo dõi bối cảnh và vai giao tiếp. Đổi ngày trong tuần và điều chỉnh mốc hẹn theo lịch.",
+          "visual": {
+            "description": "Số và đồng hồ: gặp trong cảnh trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tuần tới mình gặp vào thứ mấy?"
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Thứ hai mình bận; thứ ba được."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Thứ tư thì sao?"
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Thứ tư mình cũng rảnh."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nam_sau_adebd972",
+            "voc_thu_sau_9617a3df"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Số và đồng hồ: Đọc lượt lời",
+          "learningOutcome": "Nghe hoặc đọc lượt đáp để hiểu điều vừa xảy ra. Đổi ngày trong tuần và điều chỉnh mốc hẹn theo lịch.",
+          "visual": {
+            "description": "Số và đồng hồ: đọc lượt lời trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tuần tới mình gặp vào thứ mấy?"
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Thứ hai mình bận; thứ ba được."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ngày nào bạn nói mình bận?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thứ hai"
+              },
+              {
+                "id": "o2",
+                "textVi": "Thứ ba"
+              },
+              {
+                "id": "o3",
+                "textVi": "Thứ tư"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thứ hai",
+            "feedbackVi": "Bạn nói thứ hai bận."
+          },
+          "vocabRefs": [
+            "voc_thu_382a44e8",
+            "voc_thu_bay_e2712faa"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Số và đồng hồ: Tìm từ khóa",
+          "learningOutcome": "Nhận ra từ mới xuất hiện trong câu cụ thể. Đổi ngày trong tuần và điều chỉnh mốc hẹn theo lịch.",
+          "visual": {
+            "description": "Số và đồng hồ: tìm từ khóa trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Năm sau mình học vào thứ hai."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Năm sau mình học vào thứ hai.”, từ/cụm nào thuộc nhóm mục từ mới của phiên “Số và đồng hồ” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "năm sau"
+              },
+              {
+                "id": "o2",
+                "textVi": "thứ"
+              },
+              {
+                "id": "o3",
+                "textVi": "thứ hai"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "năm sau",
+            "feedbackVi": "Cụm “năm sau” xuất hiện nguyên văn trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_thu_hai_adff9b3e",
+            "voc_chu_nhat_b398e046"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Số và đồng hồ: Hiểu chi tiết",
+          "learningOutcome": "Suy ra chi tiết từ lời nói trong cảnh. Đổi ngày trong tuần và điều chỉnh mốc hẹn theo lịch.",
+          "visual": {
+            "description": "Số và đồng hồ: hiểu chi tiết trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ban",
+              "textVi": "Thứ tư mình cũng rảnh."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ngoài thứ ba, bạn còn rảnh thứ mấy?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thứ tư"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chủ nhật"
+              },
+              {
+                "id": "o3",
+                "textVi": "Thứ hai"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thứ tư",
+            "feedbackVi": "Bạn xác nhận thêm thứ tư."
+          },
+          "vocabRefs": [
+            "voc_thu_ba_aadf757d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Số và đồng hồ: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tiếng Việt. Đổi ngày trong tuần và điều chỉnh mốc hẹn theo lịch.",
+          "visual": {
+            "description": "Số và đồng hồ: lắp câu trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mình hẹn vào thứ hai."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong tình huống chọn thứ trong tuần, chọn câu có trật tự tự nhiên.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình hẹn vào thứ hai."
+              },
+              {
+                "id": "o2",
+                "textVi": "hẹn vào thứ hai. Mình"
+              },
+              {
+                "id": "o3",
+                "textVi": "hai. thứ vào hẹn Mình"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mình hẹn vào thứ hai.",
+            "feedbackVi": "Câu đúng là “Mình hẹn vào thứ hai.”; trật tự này nêu đúng ý của phiên."
+          },
+          "vocabRefs": [
+            "voc_thu_tu_65be099c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Số và đồng hồ: Đổi tình huống",
+          "learningOutcome": "Chuyển cách nói sang một tình huống mới. Đổi ngày trong tuần và điều chỉnh mốc hẹn theo lịch.",
+          "visual": {
+            "description": "Số và đồng hồ: đổi tình huống trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Thứ hai mình bận; mình hẹn vào thứ tư nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex không thể gặp thứ hai, muốn chọn thứ tư. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thứ hai mình bận; mình hẹn vào thứ tư nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Thứ hai mình bận; mình hẹn vào thứ hai nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Thứ tư là hôm qua nên mình không gặp."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thứ hai mình bận; mình hẹn vào thứ tư nhé.",
+            "feedbackVi": "Câu nêu ngày bận rồi đề nghị ngày khác trong tuần."
+          },
+          "vocabRefs": [
+            "voc_thu_nam_60f0905a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_life_time_schedule/P004",
+      "theme": "Ngày thứ và lịch",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận ra buổi trong ngày khi nghe lịch trình.",
+      "newVocabIds": [
+        "voc_buoi_sang_1a5e96b1",
+        "voc_buoi_trua_adc7fc6f",
+        "voc_buoi_chieu_cc8fd4ee",
+        "voc_buoi_toi_7c55a144",
+        "voc_ban_dem_a1a0edcc",
+        "voc_nua_dem_9797d7e5",
+        "voc_trua_58c39c78",
+        "voc_chieu_0ae8661b"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ngày thứ và lịch: Gặp trong cảnh",
+          "learningOutcome": "Theo dõi bối cảnh và vai giao tiếp. Nhận ra buổi trong ngày khi nghe lịch trình.",
+          "visual": {
+            "description": "Ngày thứ và lịch: gặp trong cảnh trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Buổi sáng mình học, buổi chiều mình rảnh."
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Vậy mình gặp lúc ba giờ chiều nhé?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Được. Buổi tối mình bận."
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Mình xác nhận: ba giờ chiều."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_buoi_sang_1a5e96b1",
+            "voc_trua_58c39c78"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ngày thứ và lịch: Đọc lượt lời",
+          "learningOutcome": "Nghe hoặc đọc lượt đáp để hiểu điều vừa xảy ra. Nhận ra buổi trong ngày khi nghe lịch trình.",
+          "visual": {
+            "description": "Ngày thứ và lịch: đọc lượt lời trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Buổi sáng mình học, buổi chiều mình rảnh."
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Vậy mình gặp lúc ba giờ chiều nhé?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Bạn đề nghị gặp vào buổi nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Buổi chiều"
+              },
+              {
+                "id": "o2",
+                "textVi": "Buổi sáng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nửa đêm"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Buổi chiều",
+            "feedbackVi": "Bạn đề nghị ba giờ chiều."
+          },
+          "vocabRefs": [
+            "voc_buoi_trua_adc7fc6f",
+            "voc_chieu_0ae8661b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ngày thứ và lịch: Tìm từ khóa",
+          "learningOutcome": "Nhận ra từ mới xuất hiện trong câu cụ thể. Nhận ra buổi trong ngày khi nghe lịch trình.",
+          "visual": {
+            "description": "Ngày thứ và lịch: tìm từ khóa trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Buổi sáng mình học, buổi trưa mình nghỉ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Buổi sáng mình học, buổi trưa mình nghỉ.”, từ/cụm nào thuộc nhóm mục từ mới của phiên “Ngày thứ và lịch” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "buổi sáng"
+              },
+              {
+                "id": "o2",
+                "textVi": "buổi trưa"
+              },
+              {
+                "id": "o3",
+                "textVi": "buổi chiều"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "buổi sáng",
+            "feedbackVi": "Cụm “buổi sáng” xuất hiện nguyên văn trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_buoi_chieu_cc8fd4ee"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Ngày thứ và lịch: Hiểu chi tiết",
+          "learningOutcome": "Suy ra chi tiết từ lời nói trong cảnh. Nhận ra buổi trong ngày khi nghe lịch trình.",
+          "visual": {
+            "description": "Ngày thứ và lịch: hiểu chi tiết trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ban",
+              "textVi": "Mình xác nhận: ba giờ chiều."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Giờ hẹn được xác nhận là lúc nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ba giờ chiều"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ba giờ sáng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Tám giờ tối"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ba giờ chiều",
+            "feedbackVi": "Lượt cuối nhắc lại ba giờ chiều."
+          },
+          "vocabRefs": [
+            "voc_buoi_toi_7c55a144"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ngày thứ và lịch: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tiếng Việt. Nhận ra buổi trong ngày khi nghe lịch trình.",
+          "visual": {
+            "description": "Ngày thứ và lịch: lắp câu trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Buổi chiều mình có thời gian."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong tình huống hẹn vào buổi chiều, chọn câu có trật tự tự nhiên.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Buổi chiều mình có thời gian."
+              },
+              {
+                "id": "o2",
+                "textVi": "chiều mình có thời gian. Buổi"
+              },
+              {
+                "id": "o3",
+                "textVi": "gian. thời có mình chiều Buổi"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Buổi chiều mình có thời gian.",
+            "feedbackVi": "Câu đúng là “Buổi chiều mình có thời gian.”; trật tự này nêu đúng ý của phiên."
+          },
+          "vocabRefs": [
+            "voc_ban_dem_a1a0edcc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Ngày thứ và lịch: Đổi tình huống",
+          "learningOutcome": "Chuyển cách nói sang một tình huống mới. Nhận ra buổi trong ngày khi nghe lịch trình.",
+          "visual": {
+            "description": "Ngày thứ và lịch: đổi tình huống trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Buổi tối mình rảnh, buổi sáng mình bận."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex chỉ rảnh vào buổi tối. Câu nào xác nhận thời điểm?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Buổi tối mình rảnh, buổi sáng mình bận."
+              },
+              {
+                "id": "o2",
+                "textVi": "Buổi tối là thứ ba, buổi sáng là năm nay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ban đêm lúc nửa đêm mình chắc chắn rảnh."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Buổi tối mình rảnh, buổi sáng mình bận.",
+            "feedbackVi": "Câu phân biệt hai buổi trong ngày và xác nhận thời gian rảnh."
+          },
+          "vocabRefs": [
+            "voc_nua_dem_9797d7e5"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_life_time_schedule/P005",
+      "theme": "Ngày thứ và lịch",
+      "mode": "Tái tạo",
+      "learningOutcome": "Diễn đạt giờ đến, sớm/trễ và thời điểm cụ thể.",
+      "newVocabIds": [
+        "voc_dem_9b84e59d",
+        "voc_sang_som_b7872cbf",
+        "voc_giua_trua_30cccf6e",
+        "voc_dung_gio_0e98b93e",
+        "voc_tre_f81b01b2",
+        "voc_muon_abb8b9cc",
+        "voc_som_164c70c2",
+        "voc_bay_gio_4690097f",
+        "voc_luc_2caeba00"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ngày thứ và lịch: Gặp trong cảnh",
+          "learningOutcome": "Theo dõi bối cảnh và vai giao tiếp. Diễn đạt giờ đến, sớm/trễ và thời điểm cụ thể.",
+          "visual": {
+            "description": "Ngày thứ và lịch: gặp trong cảnh trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Bây giờ là tám giờ. Mình đến đúng giờ không?"
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Đúng rồi, cuộc hẹn bắt đầu lúc tám giờ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Lần trước mình đã đến trễ."
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Lần sau mình nên đến sớm hơn một chút."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dem_9b84e59d",
+            "voc_som_164c70c2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ngày thứ và lịch: Đọc lượt lời",
+          "learningOutcome": "Nghe hoặc đọc lượt đáp để hiểu điều vừa xảy ra. Diễn đạt giờ đến, sớm/trễ và thời điểm cụ thể.",
+          "visual": {
+            "description": "Ngày thứ và lịch: đọc lượt lời trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Bây giờ là tám giờ. Mình đến đúng giờ không?"
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Đúng rồi, cuộc hẹn bắt đầu lúc tám giờ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cuộc hẹn bắt đầu lúc mấy giờ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tám giờ"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chín giờ"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bảy giờ"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tám giờ",
+            "feedbackVi": "Bạn nói cuộc hẹn bắt đầu lúc tám giờ."
+          },
+          "vocabRefs": [
+            "voc_sang_som_b7872cbf",
+            "voc_bay_gio_4690097f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ngày thứ và lịch: Tìm từ khóa",
+          "learningOutcome": "Nhận ra từ mới xuất hiện trong câu cụ thể. Diễn đạt giờ đến, sớm/trễ và thời điểm cụ thể.",
+          "visual": {
+            "description": "Ngày thứ và lịch: tìm từ khóa trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Đêm nay mình sẽ đến sớm."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Đêm nay mình sẽ đến sớm.”, từ/cụm nào thuộc nhóm mục từ mới của phiên “Ngày thứ và lịch” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "đêm"
+              },
+              {
+                "id": "o2",
+                "textVi": "sáng sớm"
+              },
+              {
+                "id": "o3",
+                "textVi": "giữa trưa"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "đêm",
+            "feedbackVi": "Cụm “đêm” xuất hiện nguyên văn trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_giua_trua_30cccf6e",
+            "voc_luc_2caeba00"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Ngày thứ và lịch: Hiểu chi tiết",
+          "learningOutcome": "Suy ra chi tiết từ lời nói trong cảnh. Diễn đạt giờ đến, sớm/trễ và thời điểm cụ thể.",
+          "visual": {
+            "description": "Ngày thứ và lịch: hiểu chi tiết trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ban",
+              "textVi": "Lần sau mình nên đến sớm hơn một chút."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Bạn khuyên lần sau nên đến thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Sớm hơn một chút"
+              },
+              {
+                "id": "o2",
+                "textVi": "Trễ hơn một giờ"
+              },
+              {
+                "id": "o3",
+                "textVi": "Vào nửa đêm"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Sớm hơn một chút",
+            "feedbackVi": "Đến sớm giúp tránh trễ hẹn."
+          },
+          "vocabRefs": [
+            "voc_dung_gio_0e98b93e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ngày thứ và lịch: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tiếng Việt. Diễn đạt giờ đến, sớm/trễ và thời điểm cụ thể.",
+          "visual": {
+            "description": "Ngày thứ và lịch: lắp câu trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Bây giờ là tám giờ, mình không đến trễ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong tình huống đến đúng giờ, chọn câu có trật tự tự nhiên.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bây giờ là tám giờ, mình không đến trễ."
+              },
+              {
+                "id": "o2",
+                "textVi": "giờ là tám giờ, mình không đến trễ. Bây"
+              },
+              {
+                "id": "o3",
+                "textVi": "trễ. đến không mình giờ, tám là giờ Bây"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bây giờ là tám giờ, mình không đến trễ.",
+            "feedbackVi": "Câu đúng là “Bây giờ là tám giờ, mình không đến trễ.”; trật tự này nêu đúng ý của phiên."
+          },
+          "vocabRefs": [
+            "voc_tre_f81b01b2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Ngày thứ và lịch: Đổi tình huống",
+          "learningOutcome": "Chuyển cách nói sang một tình huống mới. Diễn đạt giờ đến, sớm/trễ và thời điểm cụ thể.",
+          "visual": {
+            "description": "Ngày thứ và lịch: đổi tình huống trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mình sẽ đến sớm hơn một chút."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn tránh trễ hẹn lần sau. Câu nào tự nhiên?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình sẽ đến sớm hơn một chút."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mình sẽ đến trễ hơn một giờ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình đến sau khi cửa hàng đóng."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mình sẽ đến sớm hơn một chút.",
+            "feedbackVi": "Đến sớm một chút giúp tránh trễ hẹn."
+          },
+          "vocabRefs": [
+            "voc_muon_abb8b9cc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_life_time_schedule/P006",
+      "theme": "Hỏi giờ/hẹn gặp",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Hỏi giờ, phút và thời điểm thích hợp để gặp.",
+      "newVocabIds": [
+        "voc_khi_5bf561dd",
+        "voc_may_gio_553541e1",
+        "voc_bao_gio_c0b539ae",
+        "voc_luc_nao_e42da323",
+        "voc_hang_ngay_1188285a",
+        "voc_moi_ngay_3a131218",
+        "voc_hang_tuan_848524cc",
+        "voc_cuoi_tuan_353aa00b"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi giờ/hẹn gặp: Gặp trong cảnh",
+          "learningOutcome": "Theo dõi bối cảnh và vai giao tiếp. Hỏi giờ, phút và thời điểm thích hợp để gặp.",
+          "visual": {
+            "description": "Hỏi giờ/hẹn gặp: gặp trong cảnh trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cuối tuần này mình gặp lúc mấy giờ?"
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Lúc tám giờ mười lăm phút."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Mình gặp ở đâu?"
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Ở cổng trường, lúc tám giờ mười lăm."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_khi_5bf561dd",
+            "voc_hang_tuan_848524cc"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi giờ/hẹn gặp: Đọc lượt lời",
+          "learningOutcome": "Nghe hoặc đọc lượt đáp để hiểu điều vừa xảy ra. Hỏi giờ, phút và thời điểm thích hợp để gặp.",
+          "visual": {
+            "description": "Hỏi giờ/hẹn gặp: đọc lượt lời trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cuối tuần này mình gặp lúc mấy giờ?"
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Lúc tám giờ mười lăm phút."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Bạn đề nghị thời điểm nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tám giờ mười lăm phút"
+              },
+              {
+                "id": "o2",
+                "textVi": "Tám giờ năm phút"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chín giờ mười lăm phút"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tám giờ mười lăm phút",
+            "feedbackVi": "Lời đáp nêu rõ giờ và phút."
+          },
+          "vocabRefs": [
+            "voc_may_gio_553541e1",
+            "voc_cuoi_tuan_353aa00b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi giờ/hẹn gặp: Tìm từ khóa",
+          "learningOutcome": "Nhận ra từ mới xuất hiện trong câu cụ thể. Hỏi giờ, phút và thời điểm thích hợp để gặp.",
+          "visual": {
+            "description": "Hỏi giờ/hẹn gặp: tìm từ khóa trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Khi nào mình gặp? Lúc tám giờ mười lăm nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Khi nào mình gặp? Lúc tám giờ mười lăm nhé.”, từ/cụm nào thuộc nhóm mục từ mới của phiên “Hỏi giờ/hẹn gặp” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "khi"
+              },
+              {
+                "id": "o2",
+                "textVi": "mấy giờ"
+              },
+              {
+                "id": "o3",
+                "textVi": "bao giờ"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "khi",
+            "feedbackVi": "Cụm “khi” xuất hiện nguyên văn trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_bao_gio_c0b539ae"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Hỏi giờ/hẹn gặp: Hiểu chi tiết",
+          "learningOutcome": "Suy ra chi tiết từ lời nói trong cảnh. Hỏi giờ, phút và thời điểm thích hợp để gặp.",
+          "visual": {
+            "description": "Hỏi giờ/hẹn gặp: hiểu chi tiết trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ban",
+              "textVi": "Ở cổng trường, lúc tám giờ mười lăm."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Hai người gặp ở đâu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cổng trường"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cửa hàng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bến xe"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cổng trường",
+            "feedbackVi": "Bạn nhắc địa điểm cổng trường."
+          },
+          "vocabRefs": [
+            "voc_luc_nao_e42da323"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi giờ/hẹn gặp: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tiếng Việt. Hỏi giờ, phút và thời điểm thích hợp để gặp.",
+          "visual": {
+            "description": "Hỏi giờ/hẹn gặp: lắp câu trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mấy giờ mình gặp nhau?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong tình huống hỏi giờ hẹn 8:15, chọn câu có trật tự tự nhiên.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mấy giờ mình gặp nhau?"
+              },
+              {
+                "id": "o2",
+                "textVi": "giờ mình gặp nhau? Mấy"
+              },
+              {
+                "id": "o3",
+                "textVi": "nhau? gặp mình giờ Mấy"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mấy giờ mình gặp nhau?",
+            "feedbackVi": "Câu đúng là “Mấy giờ mình gặp nhau?”; trật tự này nêu đúng ý của phiên."
+          },
+          "vocabRefs": [
+            "voc_hang_ngay_1188285a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Hỏi giờ/hẹn gặp: Đổi tình huống",
+          "learningOutcome": "Chuyển cách nói sang một tình huống mới. Hỏi giờ, phút và thời điểm thích hợp để gặp.",
+          "visual": {
+            "description": "Hỏi giờ/hẹn gặp: đổi tình huống trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Bạn rảnh lúc tám giờ mười lăm phút không?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn hẹn vào 8:15 và hỏi bạn có rảnh không. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bạn rảnh lúc tám giờ mười lăm phút không?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bạn bận vào thứ năm phút nào?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bạn rảnh hôm qua lúc ngày mai không?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bạn rảnh lúc tám giờ mười lăm phút không?",
+            "feedbackVi": "Câu hỏi kết hợp giờ và phút của mốc hẹn."
+          },
+          "vocabRefs": [
+            "voc_moi_ngay_3a131218"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_life_time_schedule/P007",
+      "theme": "Hỏi giờ/hẹn gặp",
+      "mode": "Tái tạo",
+      "learningOutcome": "Sắp xếp lịch làm việc, ngày nghỉ và giờ mở cửa.",
+      "newVocabIds": [
+        "voc_dau_tuan_091326c2",
+        "voc_cuoi_thang_cb376b4f",
+        "voc_dau_thang_dbd86d58",
+        "voc_ngay_nghi_e4952407",
+        "voc_ngay_le_145caa2c",
+        "voc_ngay_thuong_dcaecfc3",
+        "voc_gio_lam_viec_b8b29bf6",
+        "voc_gio_nghi_958c530c",
+        "voc_gio_mo_cua_a5a08e0f"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi giờ/hẹn gặp: Gặp trong cảnh",
+          "learningOutcome": "Theo dõi bối cảnh và vai giao tiếp. Sắp xếp lịch làm việc, ngày nghỉ và giờ mở cửa.",
+          "visual": {
+            "description": "Hỏi giờ/hẹn gặp: gặp trong cảnh trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cuối tuần cửa hàng mở cửa đến mấy giờ?"
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Thứ bảy cửa hàng mở đến năm giờ chiều."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Còn ngày lễ thì sao?"
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Ngày lễ cửa hàng đóng cửa."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dau_tuan_091326c2",
+            "voc_gio_lam_viec_b8b29bf6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi giờ/hẹn gặp: Đọc lượt lời",
+          "learningOutcome": "Nghe hoặc đọc lượt đáp để hiểu điều vừa xảy ra. Sắp xếp lịch làm việc, ngày nghỉ và giờ mở cửa.",
+          "visual": {
+            "description": "Hỏi giờ/hẹn gặp: đọc lượt lời trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cuối tuần cửa hàng mở cửa đến mấy giờ?"
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Thứ bảy cửa hàng mở đến năm giờ chiều."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Thứ bảy cửa hàng mở đến khi nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Năm giờ chiều"
+              },
+              {
+                "id": "o2",
+                "textVi": "Năm giờ sáng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Sáu giờ tối"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Năm giờ chiều",
+            "feedbackVi": "Bạn nêu giờ đóng cửa vào thứ bảy."
+          },
+          "vocabRefs": [
+            "voc_cuoi_thang_cb376b4f",
+            "voc_gio_nghi_958c530c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi giờ/hẹn gặp: Tìm từ khóa",
+          "learningOutcome": "Nhận ra từ mới xuất hiện trong câu cụ thể. Sắp xếp lịch làm việc, ngày nghỉ và giờ mở cửa.",
+          "visual": {
+            "description": "Hỏi giờ/hẹn gặp: tìm từ khóa trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Đầu tuần mình làm việc trong giờ làm việc."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Đầu tuần mình làm việc trong giờ làm việc.”, từ/cụm nào thuộc nhóm mục từ mới của phiên “Hỏi giờ/hẹn gặp” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "đầu tuần"
+              },
+              {
+                "id": "o2",
+                "textVi": "cuối tháng"
+              },
+              {
+                "id": "o3",
+                "textVi": "đầu tháng"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "đầu tuần",
+            "feedbackVi": "Cụm “đầu tuần” xuất hiện nguyên văn trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_dau_thang_dbd86d58",
+            "voc_gio_mo_cua_a5a08e0f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Hỏi giờ/hẹn gặp: Hiểu chi tiết",
+          "learningOutcome": "Suy ra chi tiết từ lời nói trong cảnh. Sắp xếp lịch làm việc, ngày nghỉ và giờ mở cửa.",
+          "visual": {
+            "description": "Hỏi giờ/hẹn gặp: hiểu chi tiết trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ban",
+              "textVi": "Ngày lễ cửa hàng đóng cửa."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ngày lễ cửa hàng hoạt động thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đóng cửa"
+              },
+              {
+                "id": "o2",
+                "textVi": "Mở cả ngày"
+              },
+              {
+                "id": "o3",
+                "textVi": "Mở đến nửa đêm"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đóng cửa",
+            "feedbackVi": "Bạn nói cửa hàng đóng cửa vào ngày lễ."
+          },
+          "vocabRefs": [
+            "voc_ngay_nghi_e4952407"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi giờ/hẹn gặp: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tiếng Việt. Sắp xếp lịch làm việc, ngày nghỉ và giờ mở cửa.",
+          "visual": {
+            "description": "Hỏi giờ/hẹn gặp: lắp câu trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cuối tuần mình được nghỉ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong tình huống hỏi lịch cuối tuần, chọn câu có trật tự tự nhiên.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cuối tuần mình được nghỉ."
+              },
+              {
+                "id": "o2",
+                "textVi": "tuần mình được nghỉ. Cuối"
+              },
+              {
+                "id": "o3",
+                "textVi": "nghỉ. được mình tuần Cuối"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cuối tuần mình được nghỉ.",
+            "feedbackVi": "Câu đúng là “Cuối tuần mình được nghỉ.”; trật tự này nêu đúng ý của phiên."
+          },
+          "vocabRefs": [
+            "voc_ngay_le_145caa2c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Hỏi giờ/hẹn gặp: Đổi tình huống",
+          "learningOutcome": "Chuyển cách nói sang một tình huống mới. Sắp xếp lịch làm việc, ngày nghỉ và giờ mở cửa.",
+          "visual": {
+            "description": "Hỏi giờ/hẹn gặp: đổi tình huống trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Thứ bảy cửa hàng đóng lúc mấy giờ?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn biết giờ đóng cửa thứ bảy. Câu nào hỏi rõ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thứ bảy cửa hàng đóng lúc mấy giờ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Thứ bảy là cửa hàng nào?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cửa hàng đóng ở đâu thứ bảy?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thứ bảy cửa hàng đóng lúc mấy giờ?",
+            "feedbackVi": "Câu hỏi nhắm đúng giờ mở cửa vào cuối tuần."
+          },
+          "vocabRefs": [
+            "voc_ngay_thuong_dcaecfc3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_life_time_schedule/P008",
+      "theme": "Đổi lịch và xác nhận",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đọc lịch hẹn và nhận ra cách thay đổi lịch.",
+      "newVocabIds": [
+        "voc_gio_dong_cua_7bb141c4",
+        "voc_cuoc_hen_1e2f880e",
+        "voc_hen_gap_87bf8fee",
+        "voc_lich_hen_71ecc8a0",
+        "voc_hen_c7d4c78c",
+        "voc_lich_hoc_75e138cb",
+        "voc_dat_lich_215512fb",
+        "voc_doi_lich_5971b0d8"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi lịch và xác nhận: Gặp trong cảnh",
+          "learningOutcome": "Theo dõi bối cảnh và vai giao tiếp. Đọc lịch hẹn và nhận ra cách thay đổi lịch.",
+          "visual": {
+            "description": "Đổi lịch và xác nhận: gặp trong cảnh trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cuộc hẹn thứ ba trùng lịch học của mình."
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Vậy mình đổi sang thứ tư nhé?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Thứ tư mình rảnh. Mấy giờ gặp?"
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Cửa hàng đóng lúc sáu giờ; mình hẹn lúc bốn giờ nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_gio_dong_cua_7bb141c4",
+            "voc_dat_lich_215512fb"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi lịch và xác nhận: Đọc lượt lời",
+          "learningOutcome": "Nghe hoặc đọc lượt đáp để hiểu điều vừa xảy ra. Đọc lịch hẹn và nhận ra cách thay đổi lịch.",
+          "visual": {
+            "description": "Đổi lịch và xác nhận: đọc lượt lời trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cuộc hẹn thứ ba trùng lịch học của mình."
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Vậy mình đổi sang thứ tư nhé?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Bạn đề nghị đổi cuộc hẹn sang ngày nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thứ tư"
+              },
+              {
+                "id": "o2",
+                "textVi": "Thứ ba"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chủ nhật"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thứ tư",
+            "feedbackVi": "Bạn đề nghị thứ tư thay cho thứ ba."
+          },
+          "vocabRefs": [
+            "voc_cuoc_hen_1e2f880e",
+            "voc_doi_lich_5971b0d8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi lịch và xác nhận: Tìm từ khóa",
+          "learningOutcome": "Nhận ra từ mới xuất hiện trong câu cụ thể. Đọc lịch hẹn và nhận ra cách thay đổi lịch.",
+          "visual": {
+            "description": "Đổi lịch và xác nhận: tìm từ khóa trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Giờ đóng cửa là sáu giờ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Giờ đóng cửa là sáu giờ.”, từ/cụm nào thuộc nhóm mục từ mới của phiên “Đổi lịch và xác nhận” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "giờ đóng cửa"
+              },
+              {
+                "id": "o2",
+                "textVi": "cuộc hẹn"
+              },
+              {
+                "id": "o3",
+                "textVi": "hẹn gặp"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "giờ đóng cửa",
+            "feedbackVi": "Cụm “giờ đóng cửa” xuất hiện nguyên văn trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_hen_gap_87bf8fee"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Đổi lịch và xác nhận: Hiểu chi tiết",
+          "learningOutcome": "Suy ra chi tiết từ lời nói trong cảnh. Đọc lịch hẹn và nhận ra cách thay đổi lịch.",
+          "visual": {
+            "description": "Đổi lịch và xác nhận: hiểu chi tiết trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ban",
+              "textVi": "Cửa hàng đóng lúc sáu giờ; mình hẹn lúc bốn giờ nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Giờ hẹn mới được đề xuất là lúc nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bốn giờ"
+              },
+              {
+                "id": "o2",
+                "textVi": "Sáu giờ"
+              },
+              {
+                "id": "o3",
+                "textVi": "Tám giờ"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bốn giờ",
+            "feedbackVi": "Cửa hàng đóng sáu giờ, hai người dự định gặp bốn giờ."
+          },
+          "vocabRefs": [
+            "voc_lich_hen_71ecc8a0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi lịch và xác nhận: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tiếng Việt. Đọc lịch hẹn và nhận ra cách thay đổi lịch.",
+          "visual": {
+            "description": "Đổi lịch và xác nhận: lắp câu trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mình đặt lịch hẹn vào thứ ba."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong tình huống đổi hẹn sang thứ tư, chọn câu có trật tự tự nhiên.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình đặt lịch hẹn vào thứ ba."
+              },
+              {
+                "id": "o2",
+                "textVi": "đặt lịch hẹn vào thứ ba. Mình"
+              },
+              {
+                "id": "o3",
+                "textVi": "ba. thứ vào hẹn lịch đặt Mình"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mình đặt lịch hẹn vào thứ ba.",
+            "feedbackVi": "Câu đúng là “Mình đặt lịch hẹn vào thứ ba.”; trật tự này nêu đúng ý của phiên."
+          },
+          "vocabRefs": [
+            "voc_hen_c7d4c78c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Đổi lịch và xác nhận: Đổi tình huống",
+          "learningOutcome": "Chuyển cách nói sang một tình huống mới. Đọc lịch hẹn và nhận ra cách thay đổi lịch.",
+          "visual": {
+            "description": "Đổi lịch và xác nhận: đổi tình huống trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mình đổi lịch hẹn sang thứ tư được không?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex cần thay lịch hẹn vì trùng lịch học. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình đổi lịch hẹn sang thứ tư được không?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Mình giữ nguyên lịch dù bị trùng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình hủy giờ làm việc của cửa hàng."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mình đổi lịch hẹn sang thứ tư được không?",
+            "feedbackVi": "Câu lịch sự đề nghị đổi lịch hẹn và đưa ra ngày thay thế."
+          },
+          "vocabRefs": [
+            "voc_lich_hoc_75e138cb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_life_time_schedule/P009",
+      "theme": "Đổi lịch và xác nhận",
+      "mode": "Tái tạo",
+      "learningOutcome": "Đề nghị dời hoặc hủy hẹn theo tình trạng rảnh/bận.",
+      "newVocabIds": [
+        "voc_huy_lich_95361d37",
+        "voc_doi_lich_f906e4c9",
+        "voc_hoan_cb14f36d",
+        "voc_ban_89012302",
+        "voc_ranh_d5e3dd84",
+        "voc_ranh_roi_15979d1a",
+        "voc_co_hen_8f69c710",
+        "voc_cho_6156fa69",
+        "voc_doi_e5f48cec"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi lịch và xác nhận: Gặp trong cảnh",
+          "learningOutcome": "Theo dõi bối cảnh và vai giao tiếp. Đề nghị dời hoặc hủy hẹn theo tình trạng rảnh/bận.",
+          "visual": {
+            "description": "Đổi lịch và xác nhận: gặp trong cảnh trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mình bận, có thể dời lịch không?"
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Được. Bạn muốn hoãn sang ngày nào?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Ngày mai mình rảnh."
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Vậy hẹn ngày mai nhé, mình xác nhận lại."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_huy_lich_95361d37",
+            "voc_co_hen_8f69c710"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi lịch và xác nhận: Đọc lượt lời",
+          "learningOutcome": "Nghe hoặc đọc lượt đáp để hiểu điều vừa xảy ra. Đề nghị dời hoặc hủy hẹn theo tình trạng rảnh/bận.",
+          "visual": {
+            "description": "Đổi lịch và xác nhận: đọc lượt lời trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mình bận, có thể dời lịch không?"
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Được. Bạn muốn hoãn sang ngày nào?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Bạn đồng ý điều gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dời lịch"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hủy vĩnh viễn"
+              },
+              {
+                "id": "o3",
+                "textVi": "Giữ giờ cũ"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dời lịch",
+            "feedbackVi": "Bạn chấp nhận dời lịch và hỏi ngày mới."
+          },
+          "vocabRefs": [
+            "voc_doi_lich_f906e4c9",
+            "voc_cho_6156fa69"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi lịch và xác nhận: Tìm từ khóa",
+          "learningOutcome": "Nhận ra từ mới xuất hiện trong câu cụ thể. Đề nghị dời hoặc hủy hẹn theo tình trạng rảnh/bận.",
+          "visual": {
+            "description": "Đổi lịch và xác nhận: tìm từ khóa trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mình muốn hủy lịch vì hôm nay bận."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Mình muốn hủy lịch vì hôm nay bận.”, từ/cụm nào thuộc nhóm mục từ mới của phiên “Đổi lịch và xác nhận” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "hủy lịch"
+              },
+              {
+                "id": "o2",
+                "textVi": "dời lịch"
+              },
+              {
+                "id": "o3",
+                "textVi": "hoãn"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "hủy lịch",
+            "feedbackVi": "Cụm “hủy lịch” xuất hiện nguyên văn trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_hoan_cb14f36d",
+            "voc_doi_e5f48cec"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Đổi lịch và xác nhận: Hiểu chi tiết",
+          "learningOutcome": "Suy ra chi tiết từ lời nói trong cảnh. Đề nghị dời hoặc hủy hẹn theo tình trạng rảnh/bận.",
+          "visual": {
+            "description": "Đổi lịch và xác nhận: hiểu chi tiết trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "ban",
+              "textVi": "Vậy hẹn ngày mai nhé, mình xác nhận lại."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ngày mới được xác nhận là khi nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ngày mai"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hôm qua"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ngày kia"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ngày mai",
+            "feedbackVi": "Cả hai chốt ngày mai."
+          },
+          "vocabRefs": [
+            "voc_ban_89012302"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi lịch và xác nhận: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tiếng Việt. Đề nghị dời hoặc hủy hẹn theo tình trạng rảnh/bận.",
+          "visual": {
+            "description": "Đổi lịch và xác nhận: lắp câu trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mình bận, xin dời lịch."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong tình huống xin dời lịch vì bận, chọn câu có trật tự tự nhiên.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình bận, xin dời lịch."
+              },
+              {
+                "id": "o2",
+                "textVi": "bận, xin dời lịch. Mình"
+              },
+              {
+                "id": "o3",
+                "textVi": "lịch. dời xin bận, Mình"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mình bận, xin dời lịch.",
+            "feedbackVi": "Câu đúng là “Mình bận, xin dời lịch.”; trật tự này nêu đúng ý của phiên."
+          },
+          "vocabRefs": [
+            "voc_ranh_d5e3dd84",
+            "voc_ranh_roi_15979d1a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết node: Lịch và cuộc hẹn",
+          "learningOutcome": "Ghi nhận cuối node; kết quả học tập cần được tính từ dữ liệu runtime đã xác minh.",
+          "visual": {
+            "description": "Đổi lịch và xác nhận: đổi tình huống trong cuộc hẹn hằng ngày; bố cục gợi đồng hồ/lịch ở các cảnh cần thiết, không gắn asset ID chưa được xác định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người hẹn gặp"
+              },
+              {
+                "id": "ban",
+                "role": "bạn của Alex"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "scorePct": null,
+          "actualScore": null,
+          "passed": null,
+          "messageVi": "Chưa có kết quả chấm runtime; không kết luận đạt hay chưa đạt."
+        }
+      ]
+    }
+  ]
+}
