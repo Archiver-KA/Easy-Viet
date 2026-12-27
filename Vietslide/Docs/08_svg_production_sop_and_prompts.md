@@ -60,3 +60,8 @@ Dùng cho công cụ tạo ảnh (Flux / Midjourney / Imagen) trước khi đưa
 - [ ] Đã gán đúng `id="hotspot_..."` khớp với cột `hotspotsJson` trong `MapNode`.
 - [ ] Dung lượng sau khi chạy `SVGO` đạt ngưỡng: `< 30 KB` cho `prop`/`character`, `< 150 KB` cho `scene`.
 - [ ] Đã kiểm tra zoom `3x` trên trình duyệt không bị rách mảng màu hoặc lộ khoảng hở giữa các lớp.
+
+
+## Cross-platform documentation draft — audited for merge; implementation gates open
+
+SVG remains canonical; generated textures and authored overscan/depth/focus metadata must conform to 17/19/37. Overscan does not extend hotspot bounds.

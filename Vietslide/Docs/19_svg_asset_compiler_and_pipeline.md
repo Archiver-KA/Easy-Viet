@@ -84,3 +84,8 @@ Build fails on malformed XML, forbidden active content, unresolved local referen
 This document specifies the SVG compiler only. The existing architecture also permits authored Rive assets (document 01). Rive files are not parsed, sanitized, converted, or compiled by this SVG pipeline. They remain a distinct approved runtime asset format and must be referenced by the same immutable asset-manifest identity/version mechanism, with an explicit media type and runtime compatibility declaration.
 
 The SVG compiler owns SVG security validation, deterministic SVG output, and SVG hotspot geometry extraction. This document does not define Rive state-machine inputs, Rive interaction semantics, Rive hotspot hit testing, or a Rive-to-SVG conversion. Rive content must not be used as a substitute for the canonical MapNode.hotspotsJson contract. If a Rive asset is interactive, its interaction contract must be specified separately before implementation; until then it is presentation-only and cannot emit curriculum navigation intents.
+
+
+## Cross-platform documentation draft — audited for merge; implementation gates open
+
+Canonical SVG and generated textures; validate authored depth/focus/bounds and overscan according to 17. Preserve geometry identity and existing sanitization. Overscan cannot enlarge hotspot bounds. Cache identity per 25. Exact metadata schema and compiler validation fixtures remain implementation gates.

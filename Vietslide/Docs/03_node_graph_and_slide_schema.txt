@@ -213,3 +213,8 @@ export const SAMPLE_SAIGON_NODE: MapNodeSchema = {
     }
   ]
 };
+
+
+// Cross-platform target: preserve curriculum and SlideType semantics.
+// VectorHotspot targets MapNode only; focus is a separate runtime intent, not a
+// persisted hotspot target. Scene projection is owned by document 17.

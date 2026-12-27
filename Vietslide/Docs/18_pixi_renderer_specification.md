@@ -45,13 +45,13 @@ Keep the scene world under a single camera/world root. Keep screen-space overlay
 
 SVG remains the authored source of truth. The build pipeline sanitizes and validates SVG, then emits a manifest and, where beneficial, scale-appropriate raster textures. Keep characters modular when outfit/expression changes are required. Avoid rasterizing text, critical line/shape details, or content that must scale beyond the validated texture resolution.
 
-Texture cache keys include asset ID, asset version, and rasterization scale. Shared textures use reference counting or an equivalent ownership mechanism. A scene disposal releases only resources it owns; it must not destroy shared cached resources still referenced by another scene.
+Texture cache identity follows document 25: asset ID, version, content hash and variant (including rasterization scale). Private assets remain user scoped. Shared textures use reference counting or an equivalent ownership mechanism. A scene disposal releases only resources it owns; it must not destroy shared cached resources still referenced by another scene.
 
 ## 5. Camera contract
 
 Camera state is domain data held by the SceneManager, not inferred from Pixi display-object transforms. The renderer receives camera state and applies it to the world root.
 
-Camera state includes position, zoom, and optional rotation. Clamp zoom and translation to scene-defined bounds. Convert pointer coordinates through the inverse camera transform before hit testing. Resize updates the viewport mapping without changing the logical scene coordinate system.
+Camera state includes position, zoom, and optional rotation. SceneManager clamps zoom and translation to scene-defined bounds before passing camera state to the renderer. Convert pointer coordinates through the inverse of the full viewport, camera, group-parallax and world transform from document 17 before hit testing. Resize updates the viewport mapping without changing the logical scene coordinate system.
 
 ## 6. Input contract
 
@@ -92,3 +92,8 @@ Before adoption, benchmark representative low-end mobile and desktop scenes agai
 The RendererOptions, ViewportState, and CameraState names in the adapter are defined by document 17, section 10.4 and the renderer's mount options contract. Document 17's logical scene coordinate system and transform order are normative for rendering and hit testing.
 
 A call to loadScene is permitted only with a resolved, immutable scene manifest. A call to setCamera updates the renderer projection only; SceneManager remains the authoritative owner of camera state. The renderer must not commit a navigation request or treat OPEN_MAP_NODE as an authorization result. The application performs the backend gate defined in documents 01, 10, and 16 before committing a curriculum child MapNode.
+
+
+## Cross-platform documentation draft — audited for merge; implementation gates open
+
+PixiJS remains candidate pending same-fixture comparison with SVG/DOM on web/iOS/Android. Renderer consumes projection defined in 17; no independent camera or hit-test transform. Shared React overlays remain screen-space and may anchor to projected world objects. Existing adapter lifecycle and disposal contracts remain mandatory; exact interface changes pending schema audit.

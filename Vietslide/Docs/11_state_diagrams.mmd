@@ -42,24 +42,19 @@ stateDiagram-v2
     end note
 
 %% ---------------------------------------------------------------------------
-%% 2. State Transition — Monthly Node Quota (SubscriptionEntitlement cycle)
+%% 2. Legacy Creem monthly node quota; target multi-provider rules are in 10
 %% ---------------------------------------------------------------------------
 stateDiagram-v2
     [*] --> ACTIVE_CYCLE : Tạo SubscriptionEntitlement
     ACTIVE_CYCLE --> ACTIVE_CYCLE : Mở node mới (nodesUnlockedThisCycle += 1)
-    ACTIVE_CYCLE --> ACTIVE_NEW_CYCLE : Webhook subscription.paid (cycle mới)
-    ACTIVE_NEW_CYCLE --> ACTIVE_CYCLE : nodesUnlockedThisCycle = 0
+    ACTIVE_CYCLE --> ACTIVE_CYCLE : Verified new Creem cycle / atomic quota reset
     ACTIVE_CYCLE --> PAST_DUE : Subscription hết hạn / hủy / quá hạn
-    ACTIVE_NEW_CYCLE --> PAST_DUE : Subscription hết hạn / hủy / quá hạn
 
     note right of ACTIVE_CYCLE
         nodesUnlockedThisCycle <= monthlyNodeQuota
         (hoặc monthlyNodeQuota = -1 unlimited)
-    end note
-
-    note right of ACTIVE_NEW_CYCLE
-        Chỉ reset quota khi currentPeriodStart/End
-        thực sự thay đổi (idempotency evt_id)
+        Chỉ reset quota cùng transaction khi kỳ đã xác minh thay đổi.
+        evt_id chặn xử lý trùng; processedAt không xếp thứ tự sự kiện.
     end note
 
 %% ---------------------------------------------------------------------------
@@ -70,12 +65,8 @@ flowchart TD
     B -->|Sai| C([Từ chối 401])
     B -->|Đúng| D[Kiểm tra idempotency<br/>evt_id đã xử lý?]
     D -->|Có| E([Bỏ qua, không làm gì])
-    D -->|Chưa| F[Transaction atomic:<br/>Ghi PaymentEvent(id=evt_id)<br/>+ Cập nhật SubscriptionEntitlement]
-    F --> G[currentPeriodStart/End<br/>thay đổi?]
-    G -->|Có| H[Reset nodesUnlockedThisCycle = 0<br/>Cycle mới]
-    G -->|Không| I[Giữ nguyên nodesUnlockedThisCycle]
-    H --> J([Hoàn tất])
-    I --> J
+    D -->|Chưa| F[Transaction atomic:<br/>kiểm tra kỳ hiệu lực đã xác minh<br/>ghi PaymentEvent + cập nhật entitlement<br/>reset quota chỉ nếu kỳ mới]
+    F --> J([Hoàn tất])
 
     style A fill:#e1f5fe,stroke:#01579b
     style C fill:#ffebee,stroke:#b71c1c
@@ -93,7 +84,7 @@ flowchart TD
     D -->|Không| E([Chặn: chưa có quyền truy cập])
     D -->|Có| F[3. Monthly Quota (nếu gói hạn mức)<br/>trong cùng transaction atomic]
     F -->|Vượt quota| G([Chặn: đã hết quota tháng])
-    F -->|Hợp lệ| H[Tạo UserNodeProgress (NEW)<br/>nodesUnlockedThisCycle += 1]
+    F -->|Hợp lệ| H[Tạo UserNodeProgress (NEW)<br/>chỉ tăng quota nếu gói hạn mức]
     H --> I([Mở khóa Node N thành công])
 
     style A fill:#e1f5fe,stroke:#01579b
@@ -134,3 +125,4 @@ erDiagram
 %% ---------------------------------------------------------------------------
 %% Kết thúc
 %% ---------------------------------------------------------------------------
+%% Cross-platform documentation draft — audited for merge; implementation gates open: Legacy Creem diagrams remain historical for web adapter. Multi-provider transitions must be audited against document 10 before billing implementation.

@@ -261,3 +261,12 @@ model PaymentEvent {
   payloadJson Json
   processedAt DateTime @default(now())
 }
+
+
+// Cross-platform target requirements (I1/I3/L3), not part of this legacy Prisma schema:
+// Retain legacy Creem identifiers and links; identify purchases uniquely within a
+// provider; bind each purchase to one account; deduplicate events by provider and
+// eventId; separate verified provider subscriptions from one effective entitlement.
+// No parallel entitlement authority. A reviewed migration and matching runtime
+// types are required before enabling multi-provider billing. Document 10 owns
+// transitions; plan ordering and cycle semantics remain implementation gates.

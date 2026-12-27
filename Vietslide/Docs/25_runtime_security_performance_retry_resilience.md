@@ -365,3 +365,8 @@ A proposed policy with TBD limits is not a passing implementation. Numeric value
 - [ ] Logs and metrics redact credentials and sensitive payloads.
 - [ ] Acceptance tests in this document and document 24 pass.
 - [ ] Document 23 benchmark evidence exists for any performance gate claimed as validated.
+
+
+## Cross-platform documentation draft — audited for merge; implementation gates open
+
+Online-first asset-only cache (J4); no offline learning mutation or unlock. Cache identity asset ID + version + hash + variant, private assets user scoped (J5); existing integrity, disposal, bounded retry and authorization rules remain authoritative. Native session and platform boundaries in 38; multi-provider event verification and entitlement invariants in 10. Platform callbacks, cached content and renderer intents never confer authorization. Numeric cache/runtime limits remain benchmark gates.

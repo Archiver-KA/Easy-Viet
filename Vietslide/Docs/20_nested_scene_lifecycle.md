@@ -66,7 +66,7 @@ Do not push the parent snapshot before successful preparation. Otherwise a faile
 6. Release child-owned resources after the parent is active.
 7. Preserve shared cached resources still referenced elsewhere.
 
-A close action must not reset the parent camera to defaults. It restores the exact committed snapshot unless the scene definition version is no longer compatible. In that case, apply an explicit migration or a safe default and record the fallback.
+A close action must not reset the parent camera to defaults. It restores the committed scene-space snapshot, clamped to current valid camera bounds after a viewport change, and recomputes projection. If the scene definition version is no longer compatible, apply an explicit migration or a safe default and record the fallback.
 
 ## 5. Concurrency and stale operations
 
@@ -122,3 +122,8 @@ The implementation may use more granular internal states, but externally observa
 During resolving and preparing, parent scene input is disabled as specified in step 4. Therefore the parent camera cannot be panned by ordinary user input during that interval. The stale-parent guard protects against external state replacement, viewport/camera updates from the application shell, another authorized SceneManager command, or a superseding request—not against a user pan that the disabled input contract forbids.
 
 A test for stale parent state must inject a versioned external SceneManager update or superseding request while preparation is pending. It must not ask a user to pan the parent while input is disabled. Parent snapshot creation remains after successful preparation and before the atomic child commit.
+
+
+## Cross-platform documentation draft — audited for merge; implementation gates open
+
+Back restores scene-space camera snapshot, clamps if necessary for valid bounds, recomputes derived projection; this qualifies exact restoration when viewport changes. Resize retains transition owner and stale-state checks; no second transition or camera owner. Background/resume policy in 38. Invalid focus falls back to valid overview without learning mutation. Preserve existing stack, resource ownership, authorization and stale completion invariants.

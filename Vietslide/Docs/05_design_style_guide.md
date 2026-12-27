@@ -47,3 +47,8 @@ Tài liệu này quy định chuẩn mực đồ họa Vector cho toàn bộ 15+
 > *2. Replace hardcoded dark colors near black with `#1E1B4B` and consolidate repeated colors into `<defs>` `<linearGradient>` tokens.*
 > *3. Group interactive elements into semantic `<g>` layers matching our schema: `hotspot_coffee_glass`, `char_co_lan`, `bg_sky`, `fg_table`.*
 > *4. Set responsive `viewBox="0 0 800 450"` and output clean, valid SVG/TSX."*
+
+
+## Cross-platform documentation draft — audited for merge; implementation gates open
+
+Logical scene 800 × 450; adaptive viewport and accessibility policy owned by 37. No forced rotation or reflow of authored scene components.
