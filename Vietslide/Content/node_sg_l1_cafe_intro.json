@@ -1,0 +1,3221 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_sg_l1_cafe_intro",
+    "arcId": "arc_coffee_journey",
+    "parentId": null,
+    "layer": 1,
+    "cefrLevel": "A1",
+    "accessTier": "FREE",
+    "passThresholdPct": 75,
+    "titleVi": "Sài Gòn: Chào hỏi quán vỉa hè",
+    "plannedSessions": 8,
+    "plannedSlides": 48,
+    "plannedNewVocabulary": 68,
+    "sceneAssetId": "scene_sg_sidewalk_cafe",
+    "characterAssetIds": [
+      "co_lan",
+      "alex"
+    ],
+    "propAssetIds": [
+      "prop_table",
+      "prop_chair"
+    ]
+  },
+  "authoringNotes": {
+    "audio": "Deferred by vocabulary catalog instructions; no URLs or generated audio are included.",
+    "visuals": "Specifications only; IDs are from the asset matrix and are not claims that assets exist or are reviewed.",
+    "vocabulary": "References existing catalog IDs by session plan. Catalog IPA and review states are not copied as approved content.",
+    "translation": "Vietnamese source strings only; translations require specialist review before release.",
+    "assessment": "The six-slide progression follows retrieval, scene, contextual recognition, form choice/building, constrained practice, and transfer. Session 8 is a node-end recap activity; no computed score or pass claim is authored.",
+    "runtimeAlignment": "The selected slide type labels come from the existing enum, but interaction payloads are authoring data. Multiple-choice checks are not claimed to implement the SentenceBuilder wordBank/correctOrder runtime contract. Runtime mapping remains pending. P008 final SummaryScoreSlide is a non-scored report-only placeholder; score fields are null pending valid Learning Engine results."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_sg_l1_cafe_intro/P001",
+      "theme": "Chào cô/chị/anh",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Chào và đáp lời chào phù hợp; nhận ra cách xưng hô theo quan hệ và ngữ cảnh.",
+      "newVocabIds": [
+        "voc_chao_greet",
+        "voc_xin_chao_hello",
+        "voc_khoe_healthy",
+        "voc_vui_happy",
+        "voc_co_female_senior_address",
+        "voc_chau_junior_self",
+        "voc_da_polite_response",
+        "voc_a_polite_ending"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Lần đầu gặp cô Lan",
+          "learningOutcome": "Quan sát lời chào và vai giao tiếp trong đoạn hội thoại.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: lần đầu gặp cô lan; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chào cô ạ."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Chào cháu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_chao_greet",
+            "voc_co_female_senior_address",
+            "voc_chau_junior_self"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nghe lời chào trong ngữ cảnh",
+          "learningOutcome": "Đọc hai cách chào và để ý lời nào mở đầu cuộc gặp.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: nghe lời chào trong ngữ cảnh; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Xin chào cô."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Chào cháu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_xin_chao_hello",
+            "voc_chao_greet"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi thăm sức khỏe",
+          "learningOutcome": "Đọc câu hỏi thăm và câu đáp; nhận ra từ nói về trạng thái.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: hỏi thăm sức khỏe; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu khỏe không?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu khỏe. Cháu vui vì gặp cô."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_khoe_healthy",
+            "voc_vui_happy",
+            "voc_da_polite_response"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Chọn cặp xưng hô phù hợp",
+          "learningOutcome": "Xác định cách Alex tự xưng và gọi cô Lan trong bối cảnh này.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: chọn cặp xưng hô phù hợp; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chào cô ạ. Cháu khỏe."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Chào cháu."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex là khách trẻ, cô Lan là người bán lớn tuổi hơn. Cặp xưng hô nào phù hợp trong cuộc gặp này?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Alex gọi “cô”, tự xưng “cháu”."
+              },
+              {
+                "id": "o2",
+                "textVi": "Alex gọi “cháu”, tự xưng “cô”."
+              },
+              {
+                "id": "o3",
+                "textVi": "Alex gọi “ông”, tự xưng “mình”."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Alex gọi “cô”, tự xưng “cháu”.",
+            "feedbackVi": "Trong bối cảnh này, Alex gọi cô Lan là “cô” và tự xưng “cháu”. Cách xưng hô còn tùy quan hệ và ngữ cảnh."
+          },
+          "vocabRefs": [
+            "voc_co_female_senior_address",
+            "voc_chau_junior_self"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép lời chào lịch sự",
+          "learningOutcome": "Sắp xếp lời chào ngắn phù hợp khi Alex gặp cô Lan.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: ghép lời chào lịch sự; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chào cô ạ."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Chào cháu."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chọn lời chào đúng thứ tự: lời chào + người được chào + tiểu từ lịch sự.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô ạ chào."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chào cô ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ạ cô chào."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chào cô ạ.",
+            "feedbackVi": "“Chào cô ạ” là lời chào tự nhiên trong tình huống này; “ạ” đứng cuối câu để thể hiện sự lễ phép."
+          },
+          "vocabRefs": [
+            "voc_chao_greet",
+            "voc_da_polite_response",
+            "voc_a_polite_ending"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi vai người chào",
+          "learningOutcome": "Cô Lan chào Alex trước; chọn lời đáp của Alex rồi đổi vai trong hội thoại.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: đổi vai người chào; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Chào cháu."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu chào cô ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cô Lan nói “Chào cháu.” Alex đáp thế nào cho phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tạm biệt cô."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô khỏe."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dạ, cháu chào cô ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Dạ, cháu chào cô ạ.",
+            "feedbackVi": "Alex có thể đáp “Dạ, cháu chào cô ạ.” Câu trả lời giữ đúng vai xưng hô và lời đáp lịch sự."
+          },
+          "vocabRefs": [
+            "voc_chao_greet",
+            "voc_xin_chao_hello",
+            "voc_da_polite_response",
+            "voc_a_polite_ending"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ],
+      "transferTask": "Repeat the exchange with roles changed between customer and staff; use only the prompted vocabulary and forms."
+    },
+    {
+      "id": "P002",
+      "planId": "node_sg_l1_cafe_intro/P002",
+      "theme": "Chào cô/chị/anh",
+      "mode": "Tái tạo",
+      "learningOutcome": "Chọn cách gọi và tự xưng phù hợp khi chào người ở vai khác nhau.",
+      "newVocabIds": [
+        "voc_anh_male_senior_address",
+        "voc_chi_female_senior_address",
+        "voc_em_junior_address",
+        "voc_chu_male_elder_address",
+        "voc_bac_senior_address",
+        "voc_ong_elder_male_address",
+        "voc_ban_peer_address",
+        "voc_toi_neutral_self",
+        "voc_minh_informal_self"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ôn lời chào",
+          "learningOutcome": "Dùng lời chào và cách xưng hô đã gặp ở phiên trước.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: ôn lời chào; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chào cô ạ."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Chào cháu."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Đây là chị Mai, chú Ba và ông Nam."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Chào mọi người ạ. Tôi là Alex."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex gặp lại cô Lan. Chọn câu chào phù hợp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chào cô ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tạm biệt cô."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chào cháu ạ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chào cô ạ.",
+            "feedbackVi": "Alex gọi người bán lớn tuổi hơn là “cô”; “cháu” là cách Alex tự xưng trong bối cảnh này."
+          },
+          "vocabRefs": [
+            "voc_chao_greet",
+            "voc_co_female_senior_address",
+            "voc_chau_junior_self",
+            "voc_da_polite_response",
+            "voc_a_polite_ending"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Gặp người mới trong quán",
+          "learningOutcome": "Quan sát tuổi tương đối và quan hệ trước khi chọn cách gọi.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: gặp người mới trong quán; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chào cô ạ."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Chào cháu. Đây là anh Nam, người làm cùng quán."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_anh_male_senior_address",
+            "voc_chi_female_senior_address",
+            "voc_em_junior_address"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Các cách gọi trong lời thoại",
+          "learningOutcome": "Đọc lời giới thiệu và chú ý “chị”, “anh”, “em” thay đổi theo vai.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: các cách gọi trong lời thoại; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu chào bác nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu chào bác ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_chu_male_elder_address",
+            "voc_bac_senior_address",
+            "voc_ong_elder_male_address"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Chọn cách gọi theo vai",
+          "learningOutcome": "Nối người nói với người nghe bằng cách xưng hô phù hợp với tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: chọn cách gọi theo vai; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu gọi anh Nam là anh ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Đúng rồi, cháu gọi anh Nam là anh."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex nhỏ tuổi hơn anh Nam. Alex nên gọi anh Nam thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "em"
+              },
+              {
+                "id": "o2",
+                "textVi": "anh"
+              },
+              {
+                "id": "o3",
+                "textVi": "bạn"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "anh",
+            "feedbackVi": "Trong tình huống này Alex gọi Nam là “anh”. Cách gọi phụ thuộc tuổi tương đối, quan hệ và hoàn cảnh."
+          },
+          "vocabRefs": [
+            "voc_anh_male_senior_address",
+            "voc_chi_female_senior_address",
+            "voc_em_junior_address",
+            "voc_chu_male_elder_address",
+            "voc_bac_senior_address",
+            "voc_ong_elder_male_address",
+            "voc_ban_peer_address"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn đại từ tự xưng",
+          "learningOutcome": "Chọn lời giới thiệu phù hợp khi Alex nói với người bán lớn tuổi.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: chọn đại từ tự xưng; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu khỏe ạ."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô cũng khỏe."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cô Lan hỏi thăm Alex. Alex nên tự xưng thế nào trong lời đáp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dạ, cô khỏe ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dạ, anh khỏe ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dạ, cháu khỏe ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Dạ, cháu khỏe ạ.",
+            "feedbackVi": "Trong quan hệ đang học, Alex tự xưng “cháu” khi đáp cô Lan."
+          },
+          "vocabRefs": [
+            "voc_toi_neutral_self",
+            "voc_minh_informal_self",
+            "voc_chau_junior_self"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chuyển sang người ngang vai",
+          "learningOutcome": "Đổi tình huống: Alex gặp một người bạn cùng vai và chọn cách xưng hô thân mật.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: chuyển sang người ngang vai; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu có thể chào bạn: “Chào bạn, mình là Alex” không ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Được, nếu hai bạn ngang vai và hoàn cảnh phù hợp."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex gặp một người bạn ngang vai. Chọn lời giới thiệu phù hợp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chào bạn, mình là Alex."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chào bác, cháu là Alex."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chào cô, em là Alex."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chào bạn, mình là Alex.",
+            "feedbackVi": "“Bạn” và “mình” có thể dùng giữa những người ngang vai trong một số ngữ cảnh thân mật."
+          },
+          "vocabRefs": [
+            "voc_ban_peer_address",
+            "voc_toi_neutral_self",
+            "voc_minh_informal_self"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ],
+      "transferTask": "Repeat the exchange with roles changed between customer and staff; use only the prompted vocabulary and forms."
+    },
+    {
+      "id": "P003",
+      "planId": "node_sg_l1_cafe_intro/P003",
+      "theme": "Hỏi thăm và giới thiệu",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Hỏi và trả lời tên; nhận ra một số từ hỏi cơ bản trong hội thoại ngắn.",
+      "newVocabIds": [
+        "voc_ten_name",
+        "voc_la_copula",
+        "voc_gi_what",
+        "voc_ai_who",
+        "voc_dau_where",
+        "voc_sao_how_why",
+        "voc_co_exist_possess",
+        "voc_khong_negative"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ôn cách xưng hô",
+          "learningOutcome": "Nhớ lại cách gọi người nghe trước khi bắt đầu hỏi tên.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: ôn cách xưng hô; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu chào cô ạ."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Chào cháu."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cô khỏe không ạ? Còn chị Mai thì sao ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô khỏe, cảm ơn cháu. Chị ấy cũng khỏe."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex nói với cô Lan. Chọn câu mở đầu phù hợp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô chào cháu ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cháu chào cô ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tạm biệt anh."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cháu chào cô ạ.",
+            "feedbackVi": "Alex tự xưng “cháu” và gọi người bán lớn tuổi là “cô” trong bối cảnh này."
+          },
+          "vocabRefs": [
+            "voc_co_female_senior_address",
+            "voc_chau_junior_self",
+            "voc_anh_male_senior_address",
+            "voc_chi_female_senior_address"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nghe câu hỏi về tên",
+          "learningOutcome": "Đọc đoạn hội thoại và nhận ra lúc nào người bán hỏi tên khách.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: nghe câu hỏi về tên; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu tên gì?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu tên là Alex."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ten_name",
+            "voc_la_copula"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhận diện từ để hỏi",
+          "learningOutcome": "So sánh câu hỏi về người, tên và nơi chốn trong ngữ cảnh quán.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: nhận diện từ để hỏi; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu tên gì?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu tên là Alex. Cháu có một người bạn ở đây."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Vậy à?"
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_gi_what",
+            "voc_ai_who",
+            "voc_dau_where",
+            "voc_sao_how_why",
+            "voc_co_exist_possess"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn từ để hỏi",
+          "learningOutcome": "Xác định từ phù hợp để hỏi tên của khách.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: chọn từ để hỏi; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu tên gì?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu tên là Alex."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Muốn hỏi tên Alex, điền từ nào: “Cháu tên ___?”",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "ai"
+              },
+              {
+                "id": "o2",
+                "textVi": "đâu"
+              },
+              {
+                "id": "o3",
+                "textVi": "gì"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "gì",
+            "feedbackVi": "“Cháu tên gì?” hỏi tên của người nghe. “Ai” hỏi về người; “đâu” hỏi về địa điểm."
+          },
+          "vocabRefs": [
+            "voc_ten_name",
+            "voc_gi_what",
+            "voc_ai_who"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép câu trả lời",
+          "learningOutcome": "Sắp xếp lời Alex để trả lời câu hỏi về tên.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: ghép câu trả lời; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu tên gì?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu tên là Alex."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chọn câu trả lời đầy đủ cho “Cháu tên gì?”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu tên là Alex."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cháu ở Alex."
+              },
+              {
+                "id": "o3",
+                "textVi": "Alex tên gì?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cháu tên là Alex.",
+            "feedbackVi": "Mẫu “Cháu tên là Alex” nêu tên của người nói; “là” nối chủ thể với thông tin danh tính."
+          },
+          "vocabRefs": [
+            "voc_ten_name",
+            "voc_la_copula",
+            "voc_chau_junior_self"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi thăm và xác nhận",
+          "learningOutcome": "Chuyển từ hỏi tên sang hỏi thăm; chọn câu hỏi thăm phù hợp.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: hỏi thăm và xác nhận; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô khỏe không ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô khỏe, cảm ơn cháu."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn hỏi thăm sức khỏe cô Lan. Chọn câu hỏi phù hợp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô tên gì ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô khỏe không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô ở đâu ạ?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cô khỏe không ạ?",
+            "feedbackVi": "“Cô khỏe không ạ?” là câu hỏi thăm sức khỏe; “không” tạo câu hỏi có/không trong mẫu này."
+          },
+          "vocabRefs": [
+            "voc_sao_how_why",
+            "voc_khoe_healthy",
+            "voc_khong_negative",
+            "voc_da_polite_response"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ],
+      "transferTask": "Repeat the exchange with roles changed between customer and staff; use only the prompted vocabulary and forms."
+    },
+    {
+      "id": "P004",
+      "planId": "node_sg_l1_cafe_intro/P004",
+      "theme": "Hỏi thăm và giới thiệu",
+      "mode": "Tái tạo",
+      "learningOutcome": "Dùng từ chỉ vị trí và lời mời đơn giản để chỉ chỗ ngồi trong quán.",
+      "newVocabIds": [
+        "voc_nay_proximal",
+        "voc_kia_distal",
+        "voc_day_here",
+        "voc_do_there",
+        "voc_o_location",
+        "voc_ngoi_sit",
+        "voc_dung_stand",
+        "voc_moi_invite",
+        "voc_duoc_permitted"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ôn câu hỏi tên",
+          "learningOutcome": "Nhớ lại câu hỏi tên và câu trả lời trước khi dùng thêm từ chỉ vị trí.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: ôn câu hỏi tên; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu tên gì?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu tên là Alex."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cô Lan hỏi tên. Chọn câu trả lời của Alex.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu ở đây."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chào bác."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cháu tên là Alex."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cháu tên là Alex.",
+            "feedbackVi": "“Cháu tên là Alex” trả lời trực tiếp câu hỏi “Cháu tên gì?”."
+          },
+          "vocabRefs": [
+            "voc_ten_name",
+            "voc_la_copula",
+            "voc_gi_what",
+            "voc_chau_junior_self"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chỉ vị trí trong quán",
+          "learningOutcome": "Quan sát lời mời và nhận ra các từ chỉ nơi gần hoặc xa.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: chỉ vị trí trong quán; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Chỗ này còn trống."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu ngồi ở đây được không ạ?"
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nay_proximal",
+            "voc_kia_distal",
+            "voc_day_here",
+            "voc_do_there"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ngồi và đứng",
+          "learningOutcome": "Đọc lời hướng dẫn trong quán; chú ý động từ chỉ tư thế.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: ngồi và đứng; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu ngồi ở đây nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu ngồi ở đây."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_o_location",
+            "voc_ngoi_sit",
+            "voc_dung_stand"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt gần và xa",
+          "learningOutcome": "Chọn từ chỉ chỗ gần người đang nói.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: phân biệt gần và xa; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Chỗ này còn trống."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu ngồi ở đây ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cô Lan chỉ chiếc bàn ngay cạnh mình. Cô nói “Chỗ ___ còn trống.”",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "này"
+              },
+              {
+                "id": "o2",
+                "textVi": "kia"
+              },
+              {
+                "id": "o3",
+                "textVi": "đó"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "này",
+            "feedbackVi": "“Này” chỉ người hoặc vật ở gần hay đang được nói đến; “kia” thường chỉ vị trí xa hơn."
+          },
+          "vocabRefs": [
+            "voc_nay_proximal",
+            "voc_kia_distal",
+            "voc_day_here",
+            "voc_do_there"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép lời mời ngồi",
+          "learningOutcome": "Chọn lời mời lịch sự để mời khách dùng chỗ ngồi.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: ghép lời mời ngồi; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Mời cháu ngồi ở đây."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu cảm ơn cô."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cô Lan muốn mời Alex ngồi tại chỗ gần cô. Chọn câu phù hợp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu đứng ở kia."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mời cháu ngồi ở đây."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chỗ đó tên gì?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mời cháu ngồi ở đây.",
+            "feedbackVi": "“Mời” mở đầu lời đề nghị lịch sự; “ngồi ở đây” nêu hành động và vị trí."
+          },
+          "vocabRefs": [
+            "voc_moi_invite",
+            "voc_ngoi_sit",
+            "voc_o_location",
+            "voc_day_here"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chuyển vị trí trong hội thoại",
+          "learningOutcome": "Đổi từ chỗ gần sang chỗ xa hơn và chọn câu mô tả đúng vị trí.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh quán vỉa hè: chuyển vị trí trong hội thoại; thể hiện đúng vai của Alex và cô Lan, không khẳng định asset đã tồn tại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Bàn kia còn trống."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu đứng ở đó chờ cô nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex đứng xa cô Lan, cạnh chiếc bàn đã được nhắc đến. Chọn câu phù hợp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu ngồi ở đây."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mời cô đứng này."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cháu đứng ở đó."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cháu đứng ở đó.",
+            "feedbackVi": "“Đó” có thể chỉ vị trí đã được nhắc đến; “đứng” nêu tư thế của Alex."
+          },
+          "vocabRefs": [
+            "voc_kia_distal",
+            "voc_do_there",
+            "voc_dung_stand",
+            "voc_duoc_permitted"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ],
+      "transferTask": "Repeat the exchange with roles changed between customer and staff; use only the prompted vocabulary and forms."
+    },
+    {
+      "id": "P005",
+      "planId": "node_sg_l1_cafe_intro/P005",
+      "theme": "Xin nhờ giúp đỡ",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện lời nhờ giúp và yêu cầu chỗ ngồi đơn giản, lịch sự.",
+      "newVocabIds": [
+        "voc_cho_give",
+        "voc_giup_help",
+        "voc_can_need",
+        "voc_muon_want",
+        "voc_biet_know",
+        "voc_hieu_understand",
+        "voc_noi_speak",
+        "voc_hoi_ask"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ôn cách nói đã học",
+          "learningOutcome": "Nhớ lại cách nói đã học trước phiên này.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Alex pauses at the busy sidewalk café; cô Lan gestures toward the seating area. Focus on a courteous request, not ordering.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu ngồi ở đây được không ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Được, mời cháu ngồi."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cô cho cháu hỏi: chỗ cô vừa mời cháu ngồi ở đâu trên sơ đồ ạ? Cháu chưa hiểu sơ đồ chỗ ngồi."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô chỉ cho cháu nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex xin phép ngồi ở vị trí gần cô Lan. Chọn câu đã học.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu ngồi ở đây được không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cháu đứng ở đó."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cháu tên là Alex."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cháu ngồi ở đây được không ạ?",
+            "feedbackVi": "Câu hỏi xin phép dùng “được không ạ” và chỉ rõ vị trí ngồi."
+          },
+          "vocabRefs": [
+            "voc_cho_give",
+            "voc_noi_speak"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "answer": {
+            "textVi": "Em cần một chỗ ngồi."
+          },
+          "authoringActivityType": "guided_choice_or_sentence_assembly"
+        },
+        {
+          "id": "P005-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nghe hội thoại trong cảnh",
+          "learningOutcome": "Hiểu lời thoại và mục đích giao tiếp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Alex pauses at the busy sidewalk café; cô Lan gestures toward the seating area. Focus on a courteous request, not ordering.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô giúp cháu với."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Được, cô giúp cháu."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn nhờ cô Lan giúp. Chọn câu nhờ giúp phù hợp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô là người bán."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô giúp cháu với."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cháu khỏe không?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cô giúp cháu với.",
+            "feedbackVi": "“Giúp ... với” diễn đạt lời nhờ giúp; xưng hô phải phù hợp vai."
+          },
+          "vocabRefs": [
+            "voc_giup_help",
+            "voc_hoi_ask"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "answer": {
+            "textVi": "Cô giúp cháu với."
+          },
+          "authoringActivityType": "scene_context_with_comprehension_check"
+        },
+        {
+          "id": "P005-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhận diện lời nói trong cảnh",
+          "learningOutcome": "Nhận diện cách dùng từ trong lời thoại.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Alex pauses at the busy sidewalk café; cô Lan gestures toward the seating area. Focus on a courteous request, not ordering.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu muốn làm gì?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu muốn ngồi ở đây."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cô Lan hỏi Alex muốn làm gì. Chọn câu trả lời đúng với cảnh Alex muốn ngồi.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu biết cô."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cháu hỏi một câu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cháu muốn ngồi ở đây."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cháu muốn ngồi ở đây.",
+            "feedbackVi": "Muốn + động từ nêu mong muốn; ngồi ở đây trả lời đúng tình huống."
+          },
+          "vocabRefs": [
+            "voc_can_need"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "answer": {
+            "textVi": "Cháu muốn ngồi ở đây."
+          },
+          "authoringActivityType": "scene_context_with_comprehension_check"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn cách diễn đạt",
+          "learningOutcome": "Chọn cách diễn đạt phù hợp với vai và tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Alex pauses at the busy sidewalk café; cô Lan gestures toward the seating area. Focus on a courteous request, not ordering.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, cháu hỏi cô một câu được không ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Được, cháu hỏi đi."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn xin phép hỏi cô Lan một câu. Chọn lời mở đầu phù hợp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô ơi, cháu hỏi cô một câu được không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô ơi, cháu cảm ơn cô nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô ơi, cháu tạm biệt cô nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô ơi, cháu hỏi cô một câu được không ạ?",
+            "feedbackVi": "“Được không ạ” biến lời mở đầu thành câu xin phép lịch sự."
+          },
+          "vocabRefs": [
+            "voc_hoi_ask",
+            "voc_duoc_permitted"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "answer": {
+            "textVi": "Cô ơi, cháu hỏi cô một câu nhé?"
+          },
+          "authoringActivityType": "guided_choice_or_sentence_assembly"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Luyện đáp lời",
+          "learningOutcome": "Đáp lời phù hợp khi tình huống thay đổi.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Alex pauses at the busy sidewalk café; cô Lan gestures toward the seating area. Focus on a courteous request, not ordering.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu muốn biết anh Nam ở đâu ạ."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Anh Nam ở kia."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn biết anh Nam đang ở đâu. Chọn câu nói rõ điều Alex cần biết.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu muốn ngồi ở đây."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cháu muốn biết anh Nam ở đâu ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cháu tên là anh Nam."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cháu muốn biết anh Nam ở đâu ạ.",
+            "feedbackVi": "“Muốn biết ... ở đâu” nêu thông tin Alex đang tìm."
+          },
+          "vocabRefs": [
+            "voc_muon_want",
+            "voc_biet_know",
+            "voc_dau_where"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "answer": {
+            "textVi": "Cháu không biết chỗ ngồi ở đâu."
+          },
+          "authoringActivityType": "guided_choice_or_sentence_assembly"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi vai và vận dụng",
+          "learningOutcome": "Vận dụng cách nói khi đổi vai hoặc bối cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cảnh đóng vai: Alex là người bán, cô Lan là khách lớn tuổi muốn tìm chỗ ngồi. Giữ biểu cảm lịch sự và vai nói rõ ràng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô cần giúp gì ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô cần tìm chỗ ngồi."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Đổi vai: Alex là người bán, cô Lan là khách. Khách cần trợ giúp tìm chỗ ngồi. Chọn lời mời hỗ trợ của Alex.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô tên gì?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô tạm biệt gì?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô cần giúp gì ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cô cần giúp gì ạ?",
+            "feedbackVi": "Câu hỏi lịch sự hỏi nhu cầu của khách; đại từ đổi theo vai và quan hệ."
+          },
+          "vocabRefs": [
+            "voc_hieu_understand"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "answer": {
+            "textVi": "Cô cần giúp gì ạ?"
+          },
+          "authoringActivityType": "guided_choice_or_sentence_assembly"
+        }
+      ],
+      "transferTask": "Repeat the exchange with roles changed between customer and staff; use only the prompted vocabulary and forms."
+    },
+    {
+      "id": "P006",
+      "planId": "node_sg_l1_cafe_intro/P006",
+      "theme": "Xin nhờ giúp đỡ",
+      "mode": "Tái tạo",
+      "learningOutcome": "Nhờ người khác nói chậm hoặc nhắc lại, rồi xác nhận đã hiểu.",
+      "newVocabIds": [
+        "voc_tra_loi_answer",
+        "voc_cham_slow",
+        "voc_nhanh_fast",
+        "voc_lai_again",
+        "voc_mot_chut_a_little",
+        "voc_rat_very",
+        "voc_qua_very_excessive",
+        "voc_roi_already",
+        "voc_chua_not_yet"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ôn cách nói đã học",
+          "learningOutcome": "Nhớ lại cách nói đã học trước phiên này.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Show Alex unable to hear over street noise, then cô Lan leaning in to listen; keep the request natural and short.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô giúp cháu với."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Được, cô giúp cháu."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu hỏi thêm một chút được không ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Được, cô sẽ trả lời."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu rất vui vì đã tìm được chỗ ngồi. Cảm ơn cô ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex cần cô Lan giúp tìm chỗ ngồi. Chọn lời nhờ đã học.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô giúp cháu với."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô đứng ở đó."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô tên là Alex."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô giúp cháu với.",
+            "feedbackVi": "Lời nhờ nói rõ người được nhờ và việc cần giúp."
+          },
+          "vocabRefs": [
+            "voc_tra_loi_answer",
+            "voc_qua_very_excessive"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "answer": {
+            "textVi": "Cô nói chậm một chút."
+          },
+          "authoringActivityType": "guided_choice_or_sentence_assembly",
+          "interactionMode": "multiple_choice_comprehension_check"
+        },
+        {
+          "id": "P006-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nghe hội thoại trong cảnh",
+          "learningOutcome": "Hiểu lời thoại và mục đích giao tiếp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Show Alex unable to hear over street noise, then cô Lan leaning in to listen; keep the request natural and short.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô nói chậm lại giúp cháu được không ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Được, cô nói lại chậm hơn nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex chưa nghe rõ vì cô Lan nói nhanh. Chọn lời nhờ phù hợp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô nói nhanh hơn được không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô nói chậm lại giúp cháu được không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô tạm biệt cháu được không ạ?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cô nói chậm lại giúp cháu được không ạ?",
+            "feedbackVi": "“Chậm lại” yêu cầu giảm tốc độ nói; “được không ạ” làm lời nhờ lịch sự."
+          },
+          "vocabRefs": [
+            "voc_cham_slow",
+            "voc_roi_already",
+            "voc_lai_again"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "answer": {
+            "textVi": "Cô nói lại giúp cháu được không?"
+          },
+          "authoringActivityType": "scene_context_with_comprehension_check",
+          "interactionMode": "multiple_choice_comprehension_check"
+        },
+        {
+          "id": "P006-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhận diện lời nói trong cảnh",
+          "learningOutcome": "Nhận diện cách dùng từ trong lời thoại.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Show Alex unable to hear over street noise, then cô Lan leaning in to listen; keep the request natural and short.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô nói nhanh quá. Cháu hiểu chưa?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu hiểu rồi."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cô Lan hỏi Alex đã hiểu chưa. Alex đã hiểu. Chọn câu đáp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dạ, cháu chưa hiểu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dạ, cháu hỏi lại."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dạ, cháu hiểu rồi."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Dạ, cháu hiểu rồi.",
+            "feedbackVi": "Rồi đánh dấu trạng thái đã đạt được trong câu này."
+          },
+          "vocabRefs": [
+            "voc_nhanh_fast",
+            "voc_chua_not_yet"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "answer": {
+            "textVi": "Dạ, cháu hiểu rồi."
+          },
+          "authoringActivityType": "scene_context_with_comprehension_check",
+          "interactionMode": "multiple_choice_comprehension_check"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn cách diễn đạt",
+          "learningOutcome": "Chọn cách diễn đạt phù hợp với vai và tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Show Alex unable to hear over street noise, then cô Lan leaning in to listen; keep the request natural and short.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu hiểu chưa?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu chưa hiểu ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex vẫn chưa hiểu lời cô Lan. Chọn câu đáp phù hợp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dạ, cháu chưa hiểu ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dạ, cháu hiểu rồi ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dạ, cô chưa hiểu ạ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dạ, cháu chưa hiểu ạ.",
+            "feedbackVi": "“Chưa hiểu” nêu rõ Alex cần nghe giải thích thêm."
+          },
+          "vocabRefs": [
+            "voc_chua_not_yet",
+            "voc_hieu_understand"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "answer": {
+            "textVi": "Cháu chưa biết tên quán."
+          },
+          "authoringActivityType": "guided_choice_or_sentence_assembly",
+          "interactionMode": "multiple_choice_comprehension_check"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Luyện đáp lời",
+          "learningOutcome": "Đáp lời phù hợp khi tình huống thay đổi.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Show Alex unable to hear over street noise, then cô Lan leaning in to listen; keep the request natural and short.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô nói lại chậm nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu nghe rõ rồi ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cô Lan đã nói lại chậm hơn. Alex nghe rõ. Chọn câu xác nhận phù hợp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu chưa nghe rõ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dạ, cháu nghe rõ rồi ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô chưa nói."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Dạ, cháu nghe rõ rồi ạ.",
+            "feedbackVi": "“Nghe rõ rồi” xác nhận đã nhận được lời nói sau khi cô nhắc lại."
+          },
+          "vocabRefs": [
+            "voc_mot_chut_a_little"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "answer": {
+            "textVi": "Dạ, cháu hiểu rồi."
+          },
+          "authoringActivityType": "guided_choice_or_sentence_assembly",
+          "interactionMode": "multiple_choice_comprehension_check"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi vai và vận dụng",
+          "learningOutcome": "Vận dụng cách nói khi đổi vai hoặc bối cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Cô Lan nghe Alex nói quá nhanh và đề nghị nói lại; Alex nhận lời. Thể hiện người nói và người nghe rõ ràng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu nói nhanh quá."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu nói lại chậm hơn ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Đổi vai: cô Lan nghe Alex nói quá nhanh. Alex nên đáp thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô nói nhanh hơn ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cháu chưa biết tên quán."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dạ, cháu nói lại chậm hơn ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Dạ, cháu nói lại chậm hơn ạ.",
+            "feedbackVi": "Alex nhận lời và hứa nói lại chậm hơn để cô nghe rõ."
+          },
+          "vocabRefs": [
+            "voc_rat_very"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "answer": {
+            "textVi": "Anh nói chậm lại một chút được không?"
+          },
+          "authoringActivityType": "guided_choice_or_sentence_assembly",
+          "interactionMode": "multiple_choice_comprehension_check"
+        }
+      ],
+      "transferTask": "Repeat the exchange with roles changed between customer and staff; use only the prompted vocabulary and forms."
+    },
+    {
+      "id": "P007",
+      "planId": "node_sg_l1_cafe_intro/P007",
+      "theme": "Cảm ơn, xin lỗi và tạm biệt",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Chọn lời cảm ơn, xin lỗi và tạm biệt phù hợp với tình huống.",
+      "newVocabIds": [
+        "voc_cam_on_thank",
+        "voc_xin_loi_apologize",
+        "voc_tam_biet_goodbye",
+        "voc_hen_gap_lai_see_you_again",
+        "voc_vang_polite_yes",
+        "voc_nhe_friendly_ending",
+        "voc_quan_small_shop",
+        "voc_quan_ca_phe_cafe"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ôn cách nói đã học",
+          "learningOutcome": "Nhớ lại cách nói đã học trước phiên này.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Alex accidentally blocks the walkway, moves aside, thanks cô Lan for helping, and leaves; separate each speech turn visually.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô nói lại giúp cháu được không ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Được, cô nói lại."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu thích quán cà phê này. Cảm ơn cô ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex chưa nghe rõ lời cô Lan. Chọn lời nhờ đã học.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô nói lại giúp cháu được không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cháu ngồi ở đó."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô tên là gì?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô nói lại giúp cháu được không ạ?",
+            "feedbackVi": "Câu hỏi xin cô nhắc lại lời nói một cách lịch sự."
+          },
+          "vocabRefs": [
+            "voc_cam_on_thank",
+            "voc_quan_small_shop"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "answer": {
+            "textVi": "Cảm ơn cô."
+          },
+          "authoringActivityType": "guided_choice_or_sentence_assembly"
+        },
+        {
+          "id": "P007-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nghe hội thoại trong cảnh",
+          "learningOutcome": "Hiểu lời thoại và mục đích giao tiếp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Alex accidentally blocks the walkway, moves aside, thanks cô Lan for helping, and leaves; separate each speech turn visually.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Xin lỗi cô, cháu đến muộn."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Không sao."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex đến muộn và muốn xin lỗi cô Lan. Chọn câu phù hợp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cảm ơn cô, cháu đến muộn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Xin lỗi cô, cháu đến muộn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hẹn gặp lại cô, cháu đến muộn."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Xin lỗi cô, cháu đến muộn.",
+            "feedbackVi": "Xin lỗi dùng để bày tỏ tiếc vì gây phiền hoặc sai sót."
+          },
+          "vocabRefs": [
+            "voc_xin_loi_apologize",
+            "voc_quan_ca_phe_cafe"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "answer": {
+            "textVi": "Xin lỗi cô, cháu đến muộn."
+          },
+          "authoringActivityType": "scene_context_with_comprehension_check"
+        },
+        {
+          "id": "P007-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhận diện lời nói trong cảnh",
+          "learningOutcome": "Nhận diện cách dùng từ trong lời thoại.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Alex accidentally blocks the walkway, moves aside, thanks cô Lan for helping, and leaves; separate each speech turn visually.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô giúp cháu nhé?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vâng ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cô Lan đề nghị giúp. Alex đồng ý lễ phép. Chọn lời đáp phù hợp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đâu ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Quá ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vâng ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Vâng ạ.",
+            "feedbackVi": "“Vâng ạ” là lời nhận lời lịch sự trong tình huống này."
+          },
+          "vocabRefs": [
+            "voc_vang_polite_yes",
+            "voc_nhe_friendly_ending"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "answer": {
+            "textVi": "Vâng."
+          },
+          "authoringActivityType": "scene_context_with_comprehension_check"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn cách diễn đạt",
+          "learningOutcome": "Chọn cách diễn đạt phù hợp với vai và tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Alex accidentally blocks the walkway, moves aside, thanks cô Lan for helping, and leaves; separate each speech turn visually.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Hẹn gặp lại cô nhé."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Vâng, hẹn gặp lại."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex sắp rời quán và mong gặp lại cô Lan. Chọn lời kết.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hẹn gặp lại cô nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô tên gì nhé?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô cần gì nhé?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Hẹn gặp lại cô nhé.",
+            "feedbackVi": "Hẹn gặp lại là lời chia tay hướng tới lần gặp sau."
+          },
+          "vocabRefs": [
+            "voc_hen_gap_lai_see_you_again",
+            "voc_tam_biet_goodbye",
+            "voc_nhe_friendly_ending"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "answer": {
+            "textVi": "Hẹn gặp lại cô nhé."
+          },
+          "authoringActivityType": "guided_choice_or_sentence_assembly"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Luyện đáp lời",
+          "learningOutcome": "Đáp lời phù hợp khi tình huống thay đổi.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Alex accidentally blocks the walkway, moves aside, thanks cô Lan for helping, and leaves; separate each speech turn visually.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Xin lỗi cô."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Không sao."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex vô ý làm phiền cô Lan. Chọn lời mở đầu để xin lỗi.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tạm biệt bạn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Xin lỗi cô."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cháu muốn ngồi."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Xin lỗi cô.",
+            "feedbackVi": "“Xin lỗi cô” phù hợp khi Alex vô ý làm phiền cô Lan."
+          },
+          "vocabRefs": [
+            "voc_xin_loi_apologize"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "answer": {
+            "textVi": "Xin lỗi chị."
+          },
+          "authoringActivityType": "guided_choice_or_sentence_assembly"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi vai và vận dụng",
+          "learningOutcome": "Vận dụng cách nói khi đổi vai hoặc bối cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "Alex accidentally blocks the walkway, moves aside, thanks cô Lan for helping, and leaves; separate each speech turn visually.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cảm ơn cháu nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, vâng ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Nghe cô Lan nói “Cảm ơn cháu nhé.” Alex đáp thế nào cho lịch sự?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Xin lỗi ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tạm biệt ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dạ, vâng ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Dạ, vâng ạ.",
+            "feedbackVi": "Alex xác nhận lời cô bằng lời đáp lễ phép. Trong giao tiếp thực tế, câu “Dạ, có gì đâu ạ” cũng phù hợp."
+          },
+          "vocabRefs": [
+            "voc_nhe_friendly_ending"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "answer": {
+            "textVi": "Vâng ạ."
+          },
+          "authoringActivityType": "guided_choice_or_sentence_assembly"
+        }
+      ],
+      "transferTask": "Repeat the exchange with roles changed between customer and staff; use only the prompted vocabulary and forms."
+    },
+    {
+      "id": "P008",
+      "planId": "node_sg_l1_cafe_intro/P008",
+      "theme": "Cảm ơn, xin lỗi và tạm biệt",
+      "mode": "Tái tạo",
+      "learningOutcome": "Phân biệt vai khách, người bán, nhân viên và khép lại cuộc gặp lịch sự.",
+      "newVocabIds": [
+        "voc_khach_customer_guest",
+        "voc_nguoi_ban_seller",
+        "voc_nhan_vien_staff",
+        "voc_ban_table",
+        "voc_cho_ngoi_seat",
+        "voc_trong_vacant",
+        "voc_dong_crowded",
+        "voc_vui_ve_cheerful",
+        "voc_caphe_suada"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ôn cách nói đã học",
+          "learningOutcome": "Nhớ lại cách nói đã học trước phiên này.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "End the visit at the café; include the sign, table, seller, and customer. Reuse greeting/request context as retrieval, then close the exchange.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cảm ơn cô. Cháu xin phép về ạ."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Tạm biệt cháu."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vâng, lần sau cháu sẽ gọi cà phê sữa đá ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex rời quán sau khi được giúp. Chọn lời kết đã học.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tạm biệt cô ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cháu tên gì?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô ở đâu?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tạm biệt cô ạ.",
+            "feedbackVi": "Lời tạm biệt lịch sự khép lại cuộc gặp."
+          },
+          "vocabRefs": [
+            "voc_khach_customer_guest",
+            "voc_dong_crowded"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "answer": {
+            "textVi": "Người đến dùng dịch vụ"
+          },
+          "authoringActivityType": "guided_choice_or_sentence_assembly"
+        },
+        {
+          "id": "P008-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nghe hội thoại trong cảnh",
+          "learningOutcome": "Hiểu lời thoại và mục đích giao tiếp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "End the visit at the café; include the sign, table, seller, and customer. Reuse greeting/request context as retrieval, then close the exchange.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô lúc nào cũng vui vẻ ạ."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô là người bán ở quán này."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cô Lan đang bán hàng ở quán. Từ nào gọi vai trò của cô trong cảnh?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "chỗ ngồi"
+              },
+              {
+                "id": "o2",
+                "textVi": "người bán"
+              },
+              {
+                "id": "o3",
+                "textVi": "bàn"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "người bán",
+            "feedbackVi": "Người bán là người cung cấp hàng hoặc dịch vụ."
+          },
+          "vocabRefs": [
+            "voc_nguoi_ban_seller",
+            "voc_vui_ve_cheerful"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "answer": {
+            "textVi": "người bán"
+          },
+          "authoringActivityType": "scene_context_with_comprehension_check"
+        },
+        {
+          "id": "P008-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhận diện lời nói trong cảnh",
+          "learningOutcome": "Nhận diện cách dùng từ trong lời thoại.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "End the visit at the café; include the sign, table, seller, and customer. Reuse greeting/request context as retrieval, then close the exchange. Trên biển quán có chữ “cà phê sữa đá” để người học nhận diện tên đồ uống trong bối cảnh, không luyện gọi món.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Nhân viên mới đang chào khách."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu thấy rồi ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong cảnh này, từ nào chỉ người làm việc cho quán?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "khách"
+              },
+              {
+                "id": "o2",
+                "textVi": "bàn"
+              },
+              {
+                "id": "o3",
+                "textVi": "nhân viên"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "nhân viên",
+            "feedbackVi": "Nhân viên là người làm việc cho quán; Alex là khách."
+          },
+          "vocabRefs": [
+            "voc_nhan_vien_staff",
+            "voc_caphe_suada"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "answer": {
+            "textVi": "nhân viên"
+          },
+          "authoringActivityType": "scene_context_with_comprehension_check"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn cách diễn đạt",
+          "learningOutcome": "Chọn cách diễn đạt phù hợp với vai và tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "End the visit at the café; include the sign, table, seller, and customer. Reuse greeting/request context as retrieval, then close the exchange.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Bàn kia còn trống không?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Bàn kia còn trống."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex hỏi “Bàn kia còn trống không?” Chọn đáp án phù hợp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bàn kia còn trống."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bàn kia rất vui."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bàn kia xin lỗi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bàn kia còn trống.",
+            "feedbackVi": "Trống mô tả vị trí chưa có người hoặc vật chiếm."
+          },
+          "vocabRefs": [
+            "voc_ban_table"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "answer": {
+            "textVi": "Bàn kia còn trống."
+          },
+          "authoringActivityType": "guided_choice_or_sentence_assembly"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Luyện đáp lời",
+          "learningOutcome": "Đáp lời phù hợp khi tình huống thay đổi.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "End the visit at the café; include the sign, table, seller, and customer. Reuse greeting/request context as retrieval, then close the exchange.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Quán đông khách, chỗ ngồi gần cửa đã kín."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu ngồi ở đây ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Quán có nhiều người. Chọn câu miêu tả đúng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Quán trống khách."
+              },
+              {
+                "id": "o2",
+                "textVi": "Quán đông khách."
+              },
+              {
+                "id": "o3",
+                "textVi": "Quán chậm khách."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Quán đông khách.",
+            "feedbackVi": "Đông khách diễn tả có nhiều người trong quán."
+          },
+          "vocabRefs": [
+            "voc_dong_crowded",
+            "voc_khach_customer_guest",
+            "voc_cho_ngoi_seat"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "answer": {
+            "textVi": "Quán đông khách."
+          },
+          "authoringActivityType": "guided_choice_or_sentence_assembly"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết node",
+          "learningOutcome": "Xem kết quả các hoạt động đã chấm điểm của node.",
+          "visual": {
+            "sceneAssetId": "scene_sg_sidewalk_cafe",
+            "description": "End the visit at the sidewalk café; show customer and seller exchanging a farewell, with a drink visible only as contextual scene detail.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách trẻ"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán lớn tuổi"
+              }
+            ],
+            "props": [
+              "prop_table",
+              "prop_chair"
+            ],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cảm ơn cô, cháu xin phép về."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Vâng, tạm biệt cháu. Hẹn gặp lại nhé."
+            }
+          ],
+          "vocabRefs": [
+            "voc_trong_vacant"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "summary_score_report_only",
+          "summary": {
+            "messageVi": "Bạn đã gặp và thực hành lời chào, cách xưng hô, hỏi thăm, nhờ giúp đỡ, cảm ơn, xin lỗi và tạm biệt trong bối cảnh quán. Kết quả điểm chỉ được hiển thị sau khi Learning Engine cung cấp dữ liệu hợp lệ.",
+            "actualScore": null,
+            "maxScore": null,
+            "scorePct": null,
+            "passed": null,
+            "maxPoints": 0
+          }
+        }
+      ],
+      "transferTask": "Repeat the exchange with roles changed between customer and staff; use only the prompted vocabulary and forms."
+    }
+  ]
+}

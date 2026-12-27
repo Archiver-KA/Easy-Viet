@@ -1,0 +1,4647 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_cul_l1_tet_holiday",
+    "arcId": "arc_culture_literature",
+    "parentId": null,
+    "layer": 1,
+    "cefrLevel": "B2",
+    "accessTier": "FREE",
+    "passThresholdPct": 75,
+    "titleVi": "Tết Nguyên Đán & Phong tục gia đình",
+    "plannedSessions": 15,
+    "plannedSlides": 90,
+    "plannedNewVocabulary": 117,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Hoãn bản thu. Hội thoại được đọc từ văn bản; phần luyện nhịp dùng dấu ngắt gợi ý.",
+    "visuals": "Mô tả cảnh và vai thoại dùng để biên soạn. Chưa gắn asset.",
+    "translation": "Bản nháp bằng tiếng Việt.",
+    "assessment": "Câu có đáp án định sẵn có điểm dự kiến. Bài thực hành mở có mẫu và tiêu chí tự kiểm; trang kết quả không cộng điểm.",
+    "runtimeAlignment": "Đã duyệt bản biên soạn tiếng Việt ở cấp node. Còn chờ ánh xạ runtime và kiểm thử tích hợp.",
+    "scope": "Các gia đình và cuộc gặp trong cảnh là hư cấu. Cách xưng hô, lời chúc và phong tục tùy vào ngữ cảnh từng gia đình.",
+    "vocabulary": "Danh sách dùng mã mục từ theo phiên của catalog. Một số mục được gặp sớm trong ngữ cảnh tiếp nhận."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_cul_l1_tet_holiday/P001",
+      "theme": "Tết và lịch sinh hoạt",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt hai dịp năm mới khi gửi lời mời.",
+      "newVocabIds": [
+        "voc_tet_60ee3620",
+        "voc_tet_nguyen_dan_be3843c1",
+        "voc_tet_am_lich_e45a5041",
+        "voc_tet_duong_lich_a8af76f2",
+        "voc_nam_moi_7e33396e",
+        "voc_mung_nam_moi_4a5c5fef",
+        "voc_giao_thua_1269a62f"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai cách nói về năm mới",
+          "learningOutcome": "Phân biệt hai dịp năm mới khi gửi lời mời.",
+          "visual": {
+            "description": "Minh và Linh đối chiếu hai lời hẹn trên lịch.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Minh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Linh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Trong tin nhắn gửi cho nhà mình, “Tết” ở đây là Tết Nguyên Đán, còn gọi là Tết âm lịch."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Còn lời mời của cơ quan ghi rõ Tết Dương lịch. Vậy câu “mừng năm mới” có thể dùng cho cả hai dịp ư?"
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Ừ, lời chúc năm mới dùng được cho cả hai. Còn nếu hẹn gặp vào giao thừa thì nên nói rõ đang nói đến đêm nào."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tet_60ee3620",
+            "voc_tet_nguyen_dan_be3843c1",
+            "voc_tet_am_lich_e45a5041",
+            "voc_tet_duong_lich_a8af76f2",
+            "voc_nam_moi_7e33396e",
+            "voc_mung_nam_moi_4a5c5fef",
+            "voc_giao_thua_1269a62f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Lời hẹn của gia đình",
+          "learningOutcome": "Nhận diện dịp lễ qua cách gọi trong gia đình.",
+          "visual": {
+            "description": "Minh và Linh đối chiếu hai lời hẹn trên lịch.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Minh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Linh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Trong tin nhắn gửi cho nhà mình, “Tết” ở đây là Tết Nguyên Đán, còn gọi là Tết âm lịch."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Còn lời mời của cơ quan ghi rõ Tết Dương lịch. Vậy câu “mừng năm mới” có thể dùng cho cả hai dịp ư?"
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Ừ, lời chúc năm mới dùng được cho cả hai. Còn nếu hẹn gặp vào giao thừa thì nên nói rõ đang nói đến đêm nào."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khi Minh nhắn về Tết, Linh nên đánh dấu dịp nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tết Nguyên Đán."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tết Dương lịch."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả hai dịp."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tết Nguyên Đán.",
+            "feedbackVi": "Minh đã xác định cách gọi “Tết” trong chính tin nhắn đó."
+          },
+          "vocabRefs": [
+            "voc_tet_60ee3620",
+            "voc_tet_nguyen_dan_be3843c1",
+            "voc_tet_duong_lich_a8af76f2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Một lời chúc, hai dịp",
+          "learningOutcome": "Giải thích vì sao cần hỏi thêm ngữ cảnh.",
+          "visual": {
+            "description": "Minh và Linh đối chiếu hai lời hẹn trên lịch.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Minh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Linh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bạn chỉ nhận được câu “Mừng năm mới!”. Có thể xác định ngay dịp nào không?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Có, vì “năm mới” luôn chỉ tháng Giêng âm lịch."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chưa, vì lời chúc dùng được cho cả hai dịp."
+              },
+              {
+                "id": "o3",
+                "textVi": "Có, vì “mừng” chỉ dùng cho dịp 1 tháng 1."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chưa, vì lời chúc dùng được cho cả hai dịp.",
+            "feedbackVi": "Cụm này không nêu hệ lịch hay ngày cụ thể."
+          },
+          "vocabRefs": [
+            "voc_nam_moi_7e33396e",
+            "voc_mung_nam_moi_4a5c5fef"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đặt câu hỏi cho đúng",
+          "learningOutcome": "Xác nhận mốc giao thừa bằng câu hỏi ngắn.",
+          "visual": {
+            "description": "Minh và Linh đối chiếu hai lời hẹn trên lịch.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Minh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Linh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một người bạn rủ “Gặp nhau đêm giao thừa nhé!”. Hỏi lại thế nào để xác nhận đúng dịp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bạn định mừng năm mới với ai?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bạn chọn gặp ở nhà hay ở quán?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bạn nói giao thừa Tết âm lịch hay dịp 1 tháng 1?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bạn nói giao thừa Tết âm lịch hay dịp 1 tháng 1?",
+            "feedbackVi": "Câu hỏi nêu hai mốc có thể bị nhầm."
+          },
+          "vocabRefs": [
+            "voc_tet_60ee3620",
+            "voc_tet_am_lich_e45a5041",
+            "voc_nam_moi_7e33396e",
+            "voc_mung_nam_moi_4a5c5fef",
+            "voc_giao_thua_1269a62f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P001-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đối chiếu hai tên dịp lễ",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Minh và Linh đối chiếu hai lời hẹn trên lịch. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Minh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Linh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tet_60ee3620",
+            "voc_tet_nguyen_dan_be3843c1",
+            "voc_tet_duong_lich_a8af76f2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Đọc hai cụm “Tết Nguyên Đán” và “Tết Dương lịch”. Khi nghe một tên rút gọn, hãy dựa vào lịch, ngày hẹn hoặc cách gọi đã thống nhất giữa hai bên."
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tin nhắn xác nhận",
+          "learningOutcome": "Xác nhận lịch bằng ngày hoặc dịp cụ thể.",
+          "visual": {
+            "description": "Minh và Linh đối chiếu hai lời hẹn trên lịch.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Minh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Linh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết tin nhắn xác nhận một cuộc hẹn giao thừa Tết Nguyên Đán.",
+            "sampleResponseVi": "Mình hẹn nhau tối giao thừa Tết Nguyên Đán nhé. Mai bạn gửi mình giờ cụ thể được không?",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Gọi tên đúng dịp.",
+              "Nêu thông tin còn cần xác nhận."
+            ]
+          },
+          "vocabRefs": [
+            "voc_tet_60ee3620",
+            "voc_tet_nguyen_dan_be3843c1",
+            "voc_giao_thua_1269a62f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_cul_l1_tet_holiday/P002",
+      "theme": "Tết và lịch sinh hoạt",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo lời hẹn về quê và giải thích ý nghĩa của cuộc sum họp.",
+      "newVocabIds": [
+        "voc_dem_giao_thua_26444669",
+        "voc_don_nam_moi_ebbb9b4c",
+        "voc_don_tet_b4c14f06",
+        "voc_an_tet_87326363",
+        "voc_ve_que_103514c0",
+        "voc_sum_hop_7f976ff5",
+        "voc_doan_tu_ab83411a",
+        "voc_doan_vien_b74dde68"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Về nhà trước giao thừa",
+          "learningOutcome": "Tái tạo lời hẹn về quê và giải thích ý nghĩa của cuộc sum họp.",
+          "visual": {
+            "description": "Hai chị em tính giờ về quê. Anh Hai chỉ về được vào sáng hôm sau.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Mai"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Hà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Đêm giao thừa em mới về quê được. Chị báo với mẹ là em vẫn kịp đón năm mới cùng cả nhà nhé."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Được. Anh Hai sáng hôm sau mới về ăn Tết, nên đến trưa nhà mình mới sum họp đông đủ."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Vậy tối mình cứ đón Tết với mẹ. Mẹ gọi bữa trưa mai là bữa cơm đoàn viên vì lâu lắm rồi anh em mình mới đoàn tụ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dem_giao_thua_26444669",
+            "voc_don_nam_moi_ebbb9b4c",
+            "voc_don_tet_b4c14f06",
+            "voc_an_tet_87326363",
+            "voc_ve_que_103514c0",
+            "voc_sum_hop_7f976ff5",
+            "voc_doan_tu_ab83411a",
+            "voc_doan_vien_b74dde68"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P002-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chốt giờ gặp",
+          "learningOutcome": "Xác định khi nào gia đình có mặt đông đủ.",
+          "visual": {
+            "description": "Hai chị em tính giờ về quê. Anh Hai chỉ về được vào sáng hôm sau.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Mai"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Hà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Đêm giao thừa em mới về quê được. Chị báo với mẹ là em vẫn kịp đón năm mới cùng cả nhà nhé."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Được. Anh Hai sáng hôm sau mới về ăn Tết, nên đến trưa nhà mình mới sum họp đông đủ."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Vậy tối mình cứ đón Tết với mẹ. Mẹ gọi bữa trưa mai là bữa cơm đoàn viên vì lâu lắm rồi anh em mình mới đoàn tụ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Theo lời Hà, khi nào cả nhà mới có thể sum họp đông đủ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trưa hôm sau."
+              },
+              {
+                "id": "o2",
+                "textVi": "Trước đêm giao thừa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ngay khi Mai về."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Trưa hôm sau.",
+            "feedbackVi": "Anh Hai chỉ về sáng hôm sau, và bữa cơm chung được xếp vào buổi trưa."
+          },
+          "vocabRefs": [
+            "voc_dem_giao_thua_26444669",
+            "voc_sum_hop_7f976ff5"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhớ cụm từ",
+          "learningOutcome": "Tái tạo cụm diễn tả việc trở lại nơi quê nhà.",
+          "visual": {
+            "description": "Hai chị em tính giờ về quê. Anh Hai chỉ về được vào sáng hôm sau.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Mai"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Hà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hoàn thành lời báo với mẹ: “Tối nay con mới ___ được, nhưng con vẫn kịp đón giao thừa với mẹ.”",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "đoàn tụ đông đủ"
+              },
+              {
+                "id": "o2",
+                "textVi": "về quê"
+              },
+              {
+                "id": "o3",
+                "textVi": "mừng tuổi"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "về quê",
+            "feedbackVi": "Người nói báo về chuyến đi của mình, còn người thân có thể về vào các giờ khác nhau."
+          },
+          "vocabRefs": [
+            "voc_ve_que_103514c0",
+            "voc_doan_tu_ab83411a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Từ lịch hẹn đến ý nghĩa",
+          "learningOutcome": "Giải thích vì sao gia đình gọi đó là bữa cơm đoàn viên.",
+          "visual": {
+            "description": "Hai chị em tính giờ về quê. Anh Hai chỉ về được vào sáng hôm sau.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Mai"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Hà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Vì sao mẹ chọn cụm “bữa cơm đoàn viên” cho bữa trưa?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vì bữa cơm diễn ra đúng lúc giao thừa."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vì mọi người cùng ở lại quê suốt cả năm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vì người thân lâu ngày mới có dịp gặp đông đủ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Vì người thân lâu ngày mới có dịp gặp đông đủ.",
+            "feedbackVi": "Từ “đoàn viên” nhấn mạnh việc gặp lại và sum họp."
+          },
+          "vocabRefs": [
+            "voc_sum_hop_7f976ff5",
+            "voc_doan_vien_b74dde68"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P002-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Bữa cơm và việc gặp lại",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Hai chị em tính giờ về quê. Anh Hai chỉ về được vào sáng hôm sau. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Mai"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Hà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_sum_hop_7f976ff5",
+            "voc_doan_tu_ab83411a",
+            "voc_doan_vien_b74dde68"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Đọc cặp “sum họp” và “đoàn tụ”. Trong cảnh này, cả hai cụm nói đến việc người thân gặp lại, còn “đoàn viên” trong “bữa cơm đoàn viên” đặt trọng tâm vào ý nghĩa của bữa ăn."
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Báo thay đổi giờ về",
+          "learningOutcome": "Tái tạo lời báo giờ và phân biệt hai cuộc gặp.",
+          "visual": {
+            "description": "Hai chị em tính giờ về quê. Anh Hai chỉ về được vào sáng hôm sau.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Mai"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Hà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhắn cho mẹ nếu em chỉ về được vào trưa hôm sau, khi cả nhà ăn cơm.",
+            "sampleResponseVi": "Mẹ ơi, tối nay con không về kịp đón giao thừa. Trưa mai con về ăn cơm sum họp với cả nhà ạ.",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Nêu rõ không dự giao thừa.",
+              "Giữ cuộc hẹn trưa hôm sau."
+            ]
+          },
+          "vocabRefs": [
+            "voc_sum_hop_7f976ff5"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_cul_l1_tet_holiday/P003",
+      "theme": "Tết và lịch sinh hoạt",
+      "mode": "Biến đổi",
+      "learningOutcome": "Đổi lời nhắn từ dịp cuối năm sang lời chúc đầu năm.",
+      "newVocabIds": [
+        "voc_van_su_nhu_y_d07578ef",
+        "voc_tat_nien_65a4448f",
+        "voc_an_khang_thinh_vuong_fc92c32c",
+        "voc_bua_com_tat_nien_18a63ed4",
+        "voc_tan_nien_98857498",
+        "voc_dau_nam_42e1fd0e",
+        "voc_cuoi_nam_12012fe9",
+        "voc_thang_chap_e35a8e17"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Từ tất niên sang tân niên",
+          "learningOutcome": "Đổi lời nhắn từ dịp cuối năm sang lời chúc đầu năm.",
+          "visual": {
+            "description": "Thu giúp bà chuẩn bị hai tấm thiệp khác nhau.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Thu"
+              },
+              {
+                "id": "speaker_two",
+                "role": "bà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Tháng Chạp nhà mình có bữa cơm tất niên. Cuối năm con ghi giờ mời họ hàng vào tấm thiệp xanh nhé."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Còn thiệp đỏ để gửi đầu năm, mở lời chúc tân niên phải không bà?"
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Ừ. Con có thể viết “An khang thịnh vượng, vạn sự như ý”. Thiệp đỏ là lời chúc, còn thiệp tất niên ghi nơi và giờ ăn."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_van_su_nhu_y_d07578ef",
+            "voc_tat_nien_65a4448f",
+            "voc_an_khang_thinh_vuong_fc92c32c",
+            "voc_bua_com_tat_nien_18a63ed4",
+            "voc_tan_nien_98857498",
+            "voc_dau_nam_42e1fd0e",
+            "voc_cuoi_nam_12012fe9",
+            "voc_thang_chap_e35a8e17"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn tấm thiệp",
+          "learningOutcome": "Phân biệt mục đích giao tiếp của hai tấm thiệp.",
+          "visual": {
+            "description": "Thu giúp bà chuẩn bị hai tấm thiệp khác nhau.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Thu"
+              },
+              {
+                "id": "speaker_two",
+                "role": "bà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Tháng Chạp nhà mình có bữa cơm tất niên. Cuối năm con ghi giờ mời họ hàng vào tấm thiệp xanh nhé."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Còn thiệp đỏ để gửi đầu năm, mở lời chúc tân niên phải không bà?"
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Ừ. Con có thể viết “An khang thịnh vượng, vạn sự như ý”. Thiệp đỏ là lời chúc, còn thiệp tất niên ghi nơi và giờ ăn."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Bà nhờ Thu thêm địa chỉ và giờ ăn vào thiệp nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thiệp xanh mời dự bữa cơm tất niên."
+              },
+              {
+                "id": "o2",
+                "textVi": "Thiệp đỏ gửi lời chúc tân niên."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả hai tấm thiệp."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thiệp xanh mời dự bữa cơm tất niên.",
+            "feedbackVi": "Chỉ thiệp xanh dùng để mời họ hàng dự bữa cơm."
+          },
+          "vocabRefs": [
+            "voc_tat_nien_65a4448f",
+            "voc_bua_com_tat_nien_18a63ed4",
+            "voc_tan_nien_98857498"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận ra thành tố",
+          "learningOutcome": "Suy ra nghĩa của tân niên qua cặp diễn đạt.",
+          "visual": {
+            "description": "Thu giúp bà chuẩn bị hai tấm thiệp khác nhau.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Thu"
+              },
+              {
+                "id": "speaker_two",
+                "role": "bà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu “niên” gợi nghĩa “năm”, từ nào trong “tân niên” gợi ý “mới”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "niên"
+              },
+              {
+                "id": "o2",
+                "textVi": "tân"
+              },
+              {
+                "id": "o3",
+                "textVi": "tất"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "tân",
+            "feedbackVi": "“Tân” là thành tố chỉ cái mới trong cụm này."
+          },
+          "vocabRefs": [
+            "voc_tan_nien_98857498"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi người nhận",
+          "learningOutcome": "Điều chỉnh lời chúc đầu năm cho người nhận cụ thể.",
+          "visual": {
+            "description": "Thu giúp bà chuẩn bị hai tấm thiệp khác nhau.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Thu"
+              },
+              {
+                "id": "speaker_two",
+                "role": "bà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thiệp đỏ dành riêng cho bà đang hồi phục sau một đợt ốm. Lời nào nêu đúng điều Thu muốn chúc?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Con mời bà tối nay ăn cơm tất niên ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Con chúc bà năm mới buôn may bán đắt ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Con chúc bà năm mới mạnh khỏe, bình an ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Con chúc bà năm mới mạnh khỏe, bình an ạ.",
+            "feedbackVi": "Lời chúc nhắm vào sức khỏe và giữ cách xưng hô kính trọng."
+          },
+          "vocabRefs": [
+            "voc_tat_nien_65a4448f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P003-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc lời chúc theo từng cặp",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Thu giúp bà chuẩn bị hai tấm thiệp khác nhau. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Thu"
+              },
+              {
+                "id": "speaker_two",
+                "role": "bà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_an_khang_thinh_vuong_fc92c32c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Chia lời chúc thành hai cụm “an khang / thịnh vượng”. Cụm đầu gợi bình an và khỏe mạnh, cụm sau gợi sự phát đạt. Khi chuyển sang lời chúc trực tiếp, có thể chọn điều phù hợp nhất với người nghe."
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi một câu từ cuối năm sang đầu năm",
+          "learningOutcome": "Chuyển một lời mời tất niên thành lời chúc.",
+          "visual": {
+            "description": "Thu giúp bà chuẩn bị hai tấm thiệp khác nhau.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Thu"
+              },
+              {
+                "id": "speaker_two",
+                "role": "bà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đổi tin nhắn “Mai cháu mời ông bà qua ăn cơm tất niên ạ” thành lời chúc đầu năm cho chính ông bà.",
+            "sampleResponseVi": "Đầu năm, cháu chúc ông bà luôn mạnh khỏe và vui vẻ ạ.",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Bỏ nội dung mời dự bữa cơm.",
+              "Giữ cách xưng hô cháu–ông bà."
+            ]
+          },
+          "vocabRefs": [
+            "voc_tat_nien_65a4448f",
+            "voc_dau_nam_42e1fd0e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_cul_l1_tet_holiday/P004",
+      "theme": "Tết và lịch sinh hoạt",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Giải quyết nhầm lịch khi hẹn gia đình dịp Tết.",
+      "newVocabIds": [
+        "voc_thang_gieng_7b1c8272",
+        "voc_mung_mot_5fac595a",
+        "voc_mung_hai_67e24f36",
+        "voc_mung_ba_51ea9da5",
+        "voc_mung_bon_0a8c2401",
+        "voc_mung_nam_d7b912d2",
+        "voc_am_lich_3881cc4e",
+        "voc_duong_lich_672acecb"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ghi cả hai hệ lịch",
+          "learningOutcome": "Giải quyết nhầm lịch khi hẹn gia đình dịp Tết.",
+          "visual": {
+            "description": "An đọc lịch Tết giả định của gia đình và nhắn cho cô Hương.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "An"
+              },
+              {
+                "id": "speaker_two",
+                "role": "cô Hương"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Nhà mình nghỉ ở quê từ mùng một đến mùng năm tháng Giêng âm lịch. Mùng hai nhà bác Tư mời cơm, mùng ba cô đi xa, mùng bốn nhà mình mới rảnh cả ngày."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Cháu sẽ ghi “mùng bốn Tết” rồi tra ngày tương ứng trên dương lịch. Cháu không muốn chú đọc nhầm thành ngày 4 tháng 1."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Ừ, mùng một Tết trong lịch này cũng không phải ngày 1 tháng 1 dương lịch. Tra đúng năm rồi hãy gửi nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_thang_gieng_7b1c8272",
+            "voc_mung_mot_5fac595a",
+            "voc_mung_hai_67e24f36",
+            "voc_mung_ba_51ea9da5",
+            "voc_mung_bon_0a8c2401",
+            "voc_mung_nam_d7b912d2",
+            "voc_am_lich_3881cc4e",
+            "voc_duong_lich_672acecb"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P004-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ngày còn trống",
+          "learningOutcome": "Chọn ngày hẹn từ nhiều ràng buộc.",
+          "visual": {
+            "description": "An đọc lịch Tết giả định của gia đình và nhắn cho cô Hương.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "An"
+              },
+              {
+                "id": "speaker_two",
+                "role": "cô Hương"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Nhà mình nghỉ ở quê từ mùng một đến mùng năm tháng Giêng âm lịch. Mùng hai nhà bác Tư mời cơm, mùng ba cô đi xa, mùng bốn nhà mình mới rảnh cả ngày."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Cháu sẽ ghi “mùng bốn Tết” rồi tra ngày tương ứng trên dương lịch. Cháu không muốn chú đọc nhầm thành ngày 4 tháng 1."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Ừ, mùng một Tết trong lịch này cũng không phải ngày 1 tháng 1 dương lịch. Tra đúng năm rồi hãy gửi nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ngày nào trong lịch gia đình cả nhà rảnh cả ngày?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mùng bốn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mùng hai."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mùng ba."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mùng bốn.",
+            "feedbackVi": "Mùng hai đã có lời mời ăn cơm và mùng ba cô Hương đi xa."
+          },
+          "vocabRefs": [
+            "voc_mung_hai_67e24f36",
+            "voc_mung_ba_51ea9da5",
+            "voc_mung_bon_0a8c2401"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sửa cách ghi ngày",
+          "learningOutcome": "Phân biệt ngày Tết với ngày dương lịch.",
+          "visual": {
+            "description": "An đọc lịch Tết giả định của gia đình và nhắn cho cô Hương.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "An"
+              },
+              {
+                "id": "speaker_two",
+                "role": "cô Hương"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chú đọc “mùng bốn Tết” là ngày 4 tháng 1. An cần giải thích điều gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mùng bốn luôn trùng ngày 4 tháng 1 dương lịch."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mùng bốn ở đây là ngày thứ tư tháng Giêng âm lịch."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mùng bốn ở đây là ngày thứ tư trong tuần."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mùng bốn ở đây là ngày thứ tư tháng Giêng âm lịch.",
+            "feedbackVi": "Lịch của gia đình ghi các ngày nghỉ theo âm lịch."
+          },
+          "vocabRefs": [
+            "voc_thang_gieng_7b1c8272",
+            "voc_mung_bon_0a8c2401",
+            "voc_am_lich_3881cc4e",
+            "voc_duong_lich_672acecb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hẹn lại ngoài lịch cũ",
+          "learningOutcome": "Xử lý ngày dương lịch khi chưa biết năm.",
+          "visual": {
+            "description": "An đọc lịch Tết giả định của gia đình và nhắn cho cô Hương.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "An"
+              },
+              {
+                "id": "speaker_two",
+                "role": "cô Hương"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chú chỉ biết ngày dương lịch nhưng An chưa biết năm của tờ lịch. An nên làm gì trước khi điền ngày tương ứng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Điền ngày 4 tháng 1 theo thứ tự ngày."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ước chừng một tuần sau ngày 1 tháng 1."
+              },
+              {
+                "id": "o3",
+                "textVi": "Xác nhận năm rồi đối chiếu hai hệ lịch."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Xác nhận năm rồi đối chiếu hai hệ lịch.",
+            "feedbackVi": "Chỉ có ngày và tháng âm lịch thì chưa đủ để chọn ngày dương lịch tương ứng."
+          },
+          "vocabRefs": [
+            "voc_am_lich_3881cc4e",
+            "voc_duong_lich_672acecb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P004-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Quy đổi trên đúng tờ lịch",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "An đọc lịch Tết giả định của gia đình và nhắn cho cô Hương. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "An"
+              },
+              {
+                "id": "speaker_two",
+                "role": "cô Hương"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_am_lich_3881cc4e",
+            "voc_duong_lich_672acecb"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Tự chỉ lên hai cột “âm lịch” và “dương lịch” khi đọc. Để gửi một ngày quy đổi, người hẹn cần biết cả năm của ngày được nhắc tới."
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gửi lời mời khi thiếu ngày quy đổi",
+          "learningOutcome": "Viết lời mời mà vẫn công khai thông tin chưa chắc chắn.",
+          "visual": {
+            "description": "An đọc lịch Tết giả định của gia đình và nhắn cho cô Hương.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "An"
+              },
+              {
+                "id": "speaker_two",
+                "role": "cô Hương"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mời chú đến nhà ngày mùng bốn và hẹn gửi ngày dương lịch sau.",
+            "sampleResponseVi": "Cháu mời chú qua nhà cháu vào mùng bốn Tết ạ. Cháu tra lại lịch năm nay rồi gửi chú ngày dương lịch tương ứng.",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Nêu rõ ngày âm lịch đã biết.",
+              "Hẹn xác nhận ngày dương lịch."
+            ]
+          },
+          "vocabRefs": [
+            "voc_mung_bon_0a8c2401",
+            "voc_duong_lich_672acecb"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_cul_l1_tet_holiday/P005",
+      "theme": "Lời chúc",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận ra lời chúc về làm ăn mà không suy diễn từ con giáp.",
+      "newVocabIds": [
+        "voc_lich_am_6ff35684",
+        "voc_lich_duong_b8050123",
+        "voc_can_chi_acdde707",
+        "voc_con_giap_ecce6a60",
+        "voc_tuoi_con_giap_e43461f5",
+        "voc_nam_tuoi_1bb3dac2",
+        "voc_tan_tai_tan_loc_b2833ac4",
+        "voc_phong_tuc_dea556dd"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chúc người mở cửa hàng",
+          "learningOutcome": "Nhận ra lời chúc về làm ăn mà không suy diễn từ con giáp.",
+          "visual": {
+            "description": "Khoa xem hai tấm thiệp ở bàn làm việc trước Tết.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Khoa"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Vy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Lịch âm có ghi can chi và con giáp; tờ lịch dương trên bàn chỉ đánh dấu ngày hẹn của cửa hàng."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Chú mình bảo năm nay là năm tuổi của chú, nghĩa là con giáp của năm trùng với con giáp năm sinh của chú. Nhà chú có vài phong tục riêng, nhưng mình chưa hỏi chi tiết."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Với lời chúc, mình dựa vào chuyện chú sắp mở cửa hàng. Thiệp ghi “Tấn tài tấn lộc”, nghe hợp với dịp chúc việc làm ăn."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_lich_am_6ff35684",
+            "voc_lich_duong_b8050123",
+            "voc_can_chi_acdde707",
+            "voc_con_giap_ecce6a60",
+            "voc_tuoi_con_giap_e43461f5",
+            "voc_nam_tuoi_1bb3dac2",
+            "voc_tan_tai_tan_loc_b2833ac4",
+            "voc_phong_tuc_dea556dd"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P005-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn thiệp theo dịp",
+          "learningOutcome": "Nhận diện mục đích của lời chúc.",
+          "visual": {
+            "description": "Khoa xem hai tấm thiệp ở bàn làm việc trước Tết.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Khoa"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Vy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Lịch âm có ghi can chi và con giáp; tờ lịch dương trên bàn chỉ đánh dấu ngày hẹn của cửa hàng."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Chú mình bảo năm nay là năm tuổi của chú, tức là con giáp của năm trùng với tuổi con giáp của chú. Nhà chú có vài phong tục riêng, nhưng mình chưa hỏi chi tiết."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Với lời chúc, mình dựa vào chuyện chú sắp mở cửa hàng. Thiệp ghi “Tấn tài tấn lộc”, nghe hợp với dịp chúc việc làm ăn."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Vì sao Vy chọn câu “Tấn tài tấn lộc”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vì chú sắp mở cửa hàng và Vy muốn chúc việc làm ăn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vì mọi người cùng con giáp đều phải nhận câu đó."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vì thiệp dùng để giải thích cách tính can chi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Vì chú sắp mở cửa hàng và Vy muốn chúc việc làm ăn.",
+            "feedbackVi": "Căn cứ được nêu trong cuộc trò chuyện là dịp mở cửa hàng."
+          },
+          "vocabRefs": [
+            "voc_can_chi_acdde707",
+            "voc_con_giap_ecce6a60",
+            "voc_tan_tai_tan_loc_b2833ac4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mốc lịch và sở thích",
+          "learningOutcome": "Phân biệt thông tin lịch với lựa chọn cá nhân.",
+          "visual": {
+            "description": "Khoa xem hai tấm thiệp ở bàn làm việc trước Tết.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Khoa"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Vy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Từ thông tin “năm tuổi”, Khoa có thể biết gì về chú?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chú chắc chắn muốn tổ chức một nghi lễ lớn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Con giáp của năm trùng với tuổi con giáp của chú."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chú xem mọi lời chúc giống nhau."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Con giáp của năm trùng với tuổi con giáp của chú.",
+            "feedbackVi": "Thông tin này không cho biết chú thực hành phong tục nào."
+          },
+          "vocabRefs": [
+            "voc_con_giap_ecce6a60",
+            "voc_tuoi_con_giap_e43461f5",
+            "voc_nam_tuoi_1bb3dac2",
+            "voc_phong_tuc_dea556dd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Lời chúc theo người nhận",
+          "learningOutcome": "Chọn lời chúc hướng đến điều người nhận mong muốn.",
+          "visual": {
+            "description": "Khoa xem hai tấm thiệp ở bàn làm việc trước Tết.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Khoa"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Vy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người nhận mới nói họ muốn nghỉ ngơi và dành thời gian cho gia đình. Chọn lời chúc phù hợp nhất.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chúc cô mở thêm nhiều cửa hàng và tăng doanh thu ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chúc cô năm nay chăm làm hơn và luôn bận rộn ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chúc cô năm mới bình an, có nhiều ngày vui bên gia đình ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chúc cô năm mới bình an, có nhiều ngày vui bên gia đình ạ.",
+            "feedbackVi": "Lời chúc bình an và thời gian bên gia đình phù hợp với mong muốn đã nói."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P005-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc lời chúc làm ăn",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Khoa xem hai tấm thiệp ở bàn làm việc trước Tết. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Khoa"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Vy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tan_tai_tan_loc_b2833ac4"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Trong “tấn tài tấn lộc”, hai vế cùng mở bằng “tấn”. Đọc theo nhóm “tấn tài / tấn lộc”, rồi xác định hoàn cảnh khiến lời chúc về tài lộc trở nên phù hợp."
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giải thích lựa chọn",
+          "learningOutcome": "Nêu một căn cứ cụ thể để chọn lời chúc.",
+          "visual": {
+            "description": "Khoa xem hai tấm thiệp ở bàn làm việc trước Tết.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Khoa"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Vy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết câu trả lời khi bạn hỏi vì sao em không chọn lời chúc theo con giáp.",
+            "sampleResponseVi": "Mình chọn lời chúc theo điều cô mong lúc này, là được nghỉ ngơi và ở bên gia đình.",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Dựa vào mong muốn người nhận đã nêu.",
+              "Không quy tính cách hoặc sở thích cho con giáp."
+            ]
+          },
+          "vocabRefs": [
+            "voc_con_giap_ecce6a60"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_cul_l1_tet_holiday/P006",
+      "theme": "Lời chúc",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo lời chúc và phân biệt hai cách diễn đạt về sức khỏe.",
+      "newVocabIds": [
+        "voc_tham_hoi_678288b9",
+        "voc_chuc_tet_59b80972",
+        "voc_loi_chuc_f45aef5f",
+        "voc_loi_chuc_tet_91853ec8",
+        "voc_manh_khoe_cf975944",
+        "voc_suc_khoe_1f34e045",
+        "voc_an_khang_488317df"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chúc sức khỏe khi thăm ông bà",
+          "learningOutcome": "Tái tạo lời chúc và phân biệt hai cách diễn đạt về sức khỏe.",
+          "visual": {
+            "description": "Lan tập nói trước khi theo mẹ đến thăm ông bà.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Lan"
+              },
+              {
+                "id": "speaker_two",
+                "role": "mẹ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Mình đến thăm hỏi ông bà rồi chúc Tết. Con đã nghĩ ra lời chúc Tết nào chưa?"
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Con định nói: “Cháu chúc ông bà năm mới mạnh khỏe ạ.” Dùng “sức khỏe” thì con sẽ nói “có nhiều sức khỏe”, đúng không mẹ?"
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Ừ. Trên thiệp con có thể viết lời chúc “an khang”; nói trực tiếp thì “mạnh khỏe” nghe gần gũi với ông bà mình."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tham_hoi_678288b9",
+            "voc_chuc_tet_59b80972",
+            "voc_loi_chuc_f45aef5f",
+            "voc_loi_chuc_tet_91853ec8",
+            "voc_manh_khoe_cf975944",
+            "voc_suc_khoe_1f34e045",
+            "voc_an_khang_488317df"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P006-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ đúng cặp xưng hô",
+          "learningOutcome": "Chọn đại từ và tiểu từ đúng khi cháu chúc ông bà.",
+          "visual": {
+            "description": "Lan tập nói trước khi theo mẹ đến thăm ông bà.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Lan"
+              },
+              {
+                "id": "speaker_two",
+                "role": "mẹ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Mình đến thăm hỏi ông bà rồi chúc Tết. Con đã nghĩ ra lời chúc Tết nào chưa?"
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Con định nói: “Cháu chúc ông bà năm mới mạnh khỏe ạ.” Dùng “sức khỏe” thì con sẽ nói “có nhiều sức khỏe”, đúng không mẹ?"
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Ừ. Trên thiệp con có thể viết lời chúc “an khang”; nói trực tiếp thì “mạnh khỏe” nghe gần gũi với ông bà mình."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Lan tự xưng thế nào trong lời chúc trực tiếp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Con của mẹ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tôi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cháu.",
+            "feedbackVi": "Lời chúc hướng trực tiếp đến ông bà nên Lan xưng “cháu”."
+          },
+          "vocabRefs": [
+            "voc_loi_chuc_f45aef5f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép lời chúc",
+          "learningOutcome": "Tái tạo kết hợp từ với danh từ sức khỏe.",
+          "visual": {
+            "description": "Lan tập nói trước khi theo mẹ đến thăm ông bà.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Lan"
+              },
+              {
+                "id": "speaker_two",
+                "role": "mẹ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Điền phần sau “Cháu chúc ông bà năm mới…” khi muốn dùng danh từ “sức khỏe”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "thật sức khỏe ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "có nhiều sức khỏe ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "luôn sức khỏe ạ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "có nhiều sức khỏe ạ.",
+            "feedbackVi": "“Có nhiều sức khỏe” ghép động từ “có” với danh từ “sức khỏe”."
+          },
+          "vocabRefs": [
+            "voc_suc_khoe_1f34e045"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Từ thiệp sang lời nói",
+          "learningOutcome": "Chuyển cụm an khang sang cách chúc gần gũi.",
+          "visual": {
+            "description": "Lan tập nói trước khi theo mẹ đến thăm ông bà.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Lan"
+              },
+              {
+                "id": "speaker_two",
+                "role": "mẹ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Giữ ý “an khang” nhưng nói tự nhiên với ông bà theo gợi ý của mẹ. Chọn lời nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu mong ông bà bán được thật nhiều hàng ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cháu chúc ông bà có thêm một chuyến công tác ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cháu chúc ông bà luôn mạnh khỏe, bình an ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cháu chúc ông bà luôn mạnh khỏe, bình an ạ.",
+            "feedbackVi": "“Mạnh khỏe, bình an” diễn đạt gần nghĩa với “an khang” trong lời chúc."
+          },
+          "vocabRefs": [
+            "voc_loi_chuc_f45aef5f",
+            "voc_manh_khoe_cf975944",
+            "voc_an_khang_488317df"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P006-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Lời nói và lời viết",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Lan tập nói trước khi theo mẹ đến thăm ông bà. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Lan"
+              },
+              {
+                "id": "speaker_two",
+                "role": "mẹ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_manh_khoe_cf975944",
+            "voc_an_khang_488317df"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Thử đọc hai câu “Cháu chúc ông bà mạnh khỏe ạ” và “Kính chúc ông bà an khang”. Gạch dưới phần xưng hô và khoanh phần chúc trong mỗi câu. “An khang” cũng có thể dùng khi nói, tùy mức trang trọng người nói muốn tạo."
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tập lời thăm hỏi",
+          "learningOutcome": "Kết hợp một câu hỏi thăm với một lời chúc.",
+          "visual": {
+            "description": "Lan tập nói trước khi theo mẹ đến thăm ông bà.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Lan"
+              },
+              {
+                "id": "speaker_two",
+                "role": "mẹ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tập nói hai câu khi vừa đến nhà ông bà.",
+            "sampleResponseVi": "Dạo này ông bà có khỏe không ạ? Cháu chúc ông bà năm mới luôn mạnh khỏe và vui vẻ ạ.",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Câu đầu hỏi thăm.",
+              "Câu sau có lời chúc và cách xưng hô phù hợp."
+            ]
+          },
+          "vocabRefs": [
+            "voc_manh_khoe_cf975944"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_cul_l1_tet_holiday/P007",
+      "theme": "Lời chúc",
+      "mode": "Biến đổi",
+      "learningOutcome": "Đổi lời chúc theo mục đích cuộc gặp và quan hệ.",
+      "newVocabIds": [
+        "voc_thinh_vuong_f86595c4",
+        "voc_mung_tho_189e63f9",
+        "voc_tu_hop_ba19c35f",
+        "voc_tinh_than_7e4e6e39",
+        "voc_phuc_loc_244813ba",
+        "voc_phuc_loc_tho_dc359c2d",
+        "voc_may_man_2d5c7bd8",
+        "voc_tai_loc_2f684d7c"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chọn lời chúc cho buổi tụ họp",
+          "learningOutcome": "Đổi lời chúc theo mục đích cuộc gặp và quan hệ.",
+          "visual": {
+            "description": "Tú chuẩn bị thiệp cho hai cuộc gặp khác nhau.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Tú"
+              },
+              {
+                "id": "speaker_two",
+                "role": "chị Ngân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Cuối tuần cả nhà tụ họp mừng thọ cụ. Em muốn ghi “phúc lộc thọ” lên thiệp, rồi nói thêm một câu về tình thân."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Được. Còn ở buổi khai tiệm của anh Phong, lời chúc về tài lộc hay việc làm ăn thịnh vượng hợp hơn."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Vậy em dành lời chúc về phúc lộc cho thiệp của cụ, còn với anh Phong em chúc nhiều may mắn khi bắt đầu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_thinh_vuong_f86595c4",
+            "voc_mung_tho_189e63f9",
+            "voc_tu_hop_ba19c35f",
+            "voc_tinh_than_7e4e6e39",
+            "voc_phuc_loc_244813ba",
+            "voc_phuc_loc_tho_dc359c2d",
+            "voc_may_man_2d5c7bd8",
+            "voc_tai_loc_2f684d7c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P007-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mừng thọ hay khai tiệm",
+          "learningOutcome": "Xác định điều muốn nhấn mạnh ở từng dịp.",
+          "visual": {
+            "description": "Tú chuẩn bị thiệp cho hai cuộc gặp khác nhau.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Tú"
+              },
+              {
+                "id": "speaker_two",
+                "role": "chị Ngân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Cuối tuần cả nhà tụ họp mừng thọ cụ. Em muốn ghi “phúc lộc thọ” lên thiệp, rồi nói thêm một câu về tình thân."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Được. Còn ở buổi khai tiệm của anh Phong, lời chúc về tài lộc hay việc làm ăn thịnh vượng hợp hơn."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Vậy em dành lời chúc về phúc lộc cho thiệp của cụ, còn với anh Phong em chúc nhiều may mắn khi bắt đầu."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong lời chúc mừng thọ, Tú muốn nói thêm về điều gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tình thân trong dịp cả nhà tụ họp."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mục tiêu tăng doanh thu của cửa hàng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Việc chọn ngày mở cửa hàng."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tình thân trong dịp cả nhà tụ họp.",
+            "feedbackVi": "Tú nói rõ muốn thêm một câu về tình thân."
+          },
+          "vocabRefs": [
+            "voc_mung_tho_189e63f9",
+            "voc_tu_hop_ba19c35f",
+            "voc_tinh_than_7e4e6e39"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc thành tố thọ",
+          "learningOutcome": "Hiểu một thành tố Hán–Việt qua mừng thọ.",
+          "visual": {
+            "description": "Tú chuẩn bị thiệp cho hai cuộc gặp khác nhau.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Tú"
+              },
+              {
+                "id": "speaker_two",
+                "role": "chị Ngân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong lời “phúc lộc thọ” trên thiệp của cụ, “thọ” gợi ý điều gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Buôn bán thuận lợi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Sống lâu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bắt đầu một việc mới."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Sống lâu.",
+            "feedbackVi": "“Thọ” cũng xuất hiện trong “mừng thọ”, dịp mừng tuổi cao của cụ."
+          },
+          "vocabRefs": [
+            "voc_mung_tho_189e63f9",
+            "voc_phuc_loc_244813ba",
+            "voc_phuc_loc_tho_dc359c2d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi người nhận",
+          "learningOutcome": "Chuyển lời chúc từ cụ sang người bắt đầu kinh doanh.",
+          "visual": {
+            "description": "Tú chuẩn bị thiệp cho hai cuộc gặp khác nhau.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Tú"
+              },
+              {
+                "id": "speaker_two",
+                "role": "chị Ngân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu đang đứng trước anh Phong ở buổi khai tiệm, Tú nên nói gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu chúc cụ sống lâu và vui bên con cháu ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em mời anh về quê dự mừng thọ cụ ngay bây giờ ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em chúc anh khai tiệm thuận lợi, làm ăn phát đạt ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Em chúc anh khai tiệm thuận lợi, làm ăn phát đạt ạ.",
+            "feedbackVi": "Câu chúc hợp dịp khai tiệm và chuyển xưng hô sang em–anh."
+          },
+          "vocabRefs": [
+            "voc_mung_tho_189e63f9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P007-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ba điều trong lời chúc",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Tú chuẩn bị thiệp cho hai cuộc gặp khác nhau. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Tú"
+              },
+              {
+                "id": "speaker_two",
+                "role": "chị Ngân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_phuc_loc_244813ba",
+            "voc_phuc_loc_tho_dc359c2d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Đọc “phúc / lộc / thọ”: phúc gợi điều tốt lành, lộc gợi của cải hay phần may, thọ gợi sống lâu. Chọn phần phù hợp với dịp cụ thể rồi diễn đạt tự nhiên bằng một câu."
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gửi cho bạn thân",
+          "learningOutcome": "Điều chỉnh lời chúc khi người nhận là bạn cùng tuổi.",
+          "visual": {
+            "description": "Tú chuẩn bị thiệp cho hai cuộc gặp khác nhau.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Tú"
+              },
+              {
+                "id": "speaker_two",
+                "role": "chị Ngân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bạn thân mở một lớp vẽ đầu xuân. Chúc bạn một câu khác lời chúc mừng thọ.",
+            "sampleResponseVi": "Chúc cậu mở lớp suôn sẻ, gặp được nhiều học viên yêu vẽ nhé!",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Có lời chúc gắn với việc mở lớp.",
+              "Dùng giọng thân mật phù hợp với bạn."
+            ]
+          },
+          "vocabRefs": [
+            "voc_mung_tho_189e63f9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_cul_l1_tet_holiday/P008",
+      "theme": "Lời chúc",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Điều chỉnh lời chúc trang trọng và lời cảm ơn khi được mừng tuổi.",
+      "newVocabIds": [
+        "voc_loi_chuc_trang_trong_5b8dbbb3",
+        "voc_binh_an_579e74ac",
+        "voc_thanh_dat_c63723e7",
+        "voc_vui_xuan_c3eb5496",
+        "voc_mung_tuoi_3284cf3b",
+        "voc_li_xi_346a31ab",
+        "voc_bao_li_xi_87339355",
+        "voc_phong_bao_2a30fef7"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Lời chúc qua hai kênh",
+          "learningOutcome": "Điều chỉnh lời chúc trang trọng và lời cảm ơn khi được mừng tuổi.",
+          "visual": {
+            "description": "Uyên đi thăm cô giáo cùng em trai dịp Tết.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Uyên"
+              },
+              {
+                "id": "speaker_two",
+                "role": "cô Trâm"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Em gửi cô một lời chúc trang trọng qua thư của lớp: “Chúng em kính chúc cô năm mới bình an, vui xuân cùng gia đình.”"
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Cô cảm ơn cả lớp. Còn đây là bao lì xì cô mừng tuổi em trai em; cô chúc em ấy học được điều mình thích."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Em sẽ nhắc em ấy cảm ơn cô. Nhà em cũng gọi thế này là phong bao. Với anh mới đi làm, em định chúc anh mạnh khỏe và thành đạt."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_loi_chuc_trang_trong_5b8dbbb3",
+            "voc_binh_an_579e74ac",
+            "voc_thanh_dat_c63723e7",
+            "voc_vui_xuan_c3eb5496",
+            "voc_mung_tuoi_3284cf3b",
+            "voc_li_xi_346a31ab",
+            "voc_bao_li_xi_87339355",
+            "voc_phong_bao_2a30fef7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P008-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Người nhận lời chúc",
+          "learningOutcome": "Xác định người nhận và giọng điệu trong thư tập thể.",
+          "visual": {
+            "description": "Uyên đi thăm cô giáo cùng em trai dịp Tết.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Uyên"
+              },
+              {
+                "id": "speaker_two",
+                "role": "cô Trâm"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Em gửi cô một lời chúc trang trọng qua thư của lớp: “Chúng em kính chúc cô năm mới bình an, vui xuân cùng gia đình.”"
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Cô cảm ơn cả lớp. Còn đây là bao lì xì cô mừng tuổi em trai em; cô chúc em ấy học được điều mình thích."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Em sẽ nhắc em ấy cảm ơn cô. Nhà em cũng gọi thế này là phong bao. Với anh mới đi làm, em định chúc anh mạnh khỏe và thành đạt."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Vì sao Uyên dùng “chúng em kính chúc cô” trong thư?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vì Uyên thay lời cả lớp viết cho cô giáo."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vì Uyên thay em trai nhận phong bao."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vì cô giáo đang viết thư gửi cả lớp."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Vì Uyên thay lời cả lớp viết cho cô giáo.",
+            "feedbackVi": "“Chúng em” chỉ cả lớp và “kính chúc” đánh dấu sự trang trọng."
+          },
+          "vocabRefs": [
+            "voc_phong_bao_2a30fef7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt vật và hành động",
+          "learningOutcome": "Hiểu cụm từ dùng để gọi vật đựng.",
+          "visual": {
+            "description": "Uyên đi thăm cô giáo cùng em trai dịp Tết.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Uyên"
+              },
+              {
+                "id": "speaker_two",
+                "role": "cô Trâm"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "“Phong bao” trong cảnh chỉ điều gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lời cảm ơn của người nhận."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chiếc bao đựng tiền mừng tuổi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Việc thăm cô giáo đầu năm."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chiếc bao đựng tiền mừng tuổi.",
+            "feedbackVi": "Uyên dùng “phong bao” như một cách gọi chiếc bao lì xì."
+          },
+          "vocabRefs": [
+            "voc_mung_tuoi_3284cf3b",
+            "voc_li_xi_346a31ab",
+            "voc_bao_li_xi_87339355",
+            "voc_phong_bao_2a30fef7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ứng đáp tại chỗ",
+          "learningOutcome": "Chọn câu đáp ngắn theo quan hệ với người tặng.",
+          "visual": {
+            "description": "Uyên đi thăm cô giáo cùng em trai dịp Tết.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Uyên"
+              },
+              {
+                "id": "speaker_two",
+                "role": "cô Trâm"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Em trai là học sinh của cô Trâm. Khi nhận lì xì trực tiếp, em có thể nói gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chúng tôi đã nhận phong bao của quý cơ quan."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em chúc anh mới đi làm sớm thành đạt ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em cảm ơn cô ạ. Em chúc cô năm mới mạnh khỏe!"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Em cảm ơn cô ạ. Em chúc cô năm mới mạnh khỏe!",
+            "feedbackVi": "Câu đáp cảm ơn và giữ đúng quan hệ cô–trò."
+          },
+          "vocabRefs": [
+            "voc_thanh_dat_c63723e7",
+            "voc_li_xi_346a31ab",
+            "voc_phong_bao_2a30fef7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P008-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi từ thư tập thể sang tin nhắn riêng",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Uyên đi thăm cô giáo cùng em trai dịp Tết. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Uyên"
+              },
+              {
+                "id": "speaker_two",
+                "role": "cô Trâm"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_binh_an_579e74ac"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Khi đổi từ cô giáo sang đồng nghiệp đã xưng hô ngang vai, đổi cả đại từ lẫn cách mở lời. Có thể giữ cùng một ý chúc bình an nếu phù hợp với cả hai người nhận."
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chuyển lời chúc sang đồng nghiệp",
+          "learningOutcome": "Viết một lời chúc cho người ngoài quan hệ gia đình.",
+          "visual": {
+            "description": "Uyên đi thăm cô giáo cùng em trai dịp Tết.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Uyên"
+              },
+              {
+                "id": "speaker_two",
+                "role": "cô Trâm"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhắn riêng cho một đồng nghiệp cùng vai vừa đổi nhóm, dùng cách xưng “mình–bạn”.",
+            "sampleResponseVi": "Mình chúc bạn năm mới bình an và làm việc thật suôn sẻ với nhóm mới nhé!",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Giữ cách xưng hô đã cho.",
+              "Gắn lời chúc với hoàn cảnh nhóm mới."
+            ]
+          },
+          "vocabRefs": [
+            "voc_binh_an_579e74ac"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_cul_l1_tet_holiday/P009",
+      "theme": "Quan hệ gia đình",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Hiểu xông đất theo cách gia đình trong cảnh định nghĩa.",
+      "newVocabIds": [
+        "voc_tien_mung_tuoi_05be31d1",
+        "voc_don_khach_bf7c12e0",
+        "voc_tham_nha_ffebc267",
+        "voc_khai_xuan_0a00f7df",
+        "voc_xong_dat_72e6fc00",
+        "voc_xong_nha_1ec5a3fc",
+        "voc_xuat_hanh_595a5deb",
+        "voc_hai_loc_2d0a839d"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Một lời hẹn trước khi thăm nhà",
+          "learningOutcome": "Hiểu xông đất theo cách gia đình trong cảnh định nghĩa.",
+          "visual": {
+            "description": "Duy hỏi trước khi ghé nhà bác mùng một.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Duy"
+              },
+              {
+                "id": "speaker_two",
+                "role": "bác Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Nhà bác thường hẹn một người xông đất, cũng gọi là xông nhà, để đón khách đầu tiên sau giao thừa. Sáng đó con trai bác sang trước rồi cả nhà mới đón khách khác."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Vậy cháu xin phép thăm nhà bác vào buổi trưa. Cháu mang phong bao đựng tiền mừng tuổi cho hai em nhỏ được không ạ?"
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Được. Nhà cháu định xuất hành sớm để khai xuân thì cứ đi theo lịch đã hẹn. Nếu qua chùa và muốn hái lộc, nhớ hỏi ở đó có lộc được chuẩn bị sẵn không nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tien_mung_tuoi_05be31d1",
+            "voc_don_khach_bf7c12e0",
+            "voc_tham_nha_ffebc267",
+            "voc_khai_xuan_0a00f7df",
+            "voc_xong_dat_72e6fc00",
+            "voc_xong_nha_1ec5a3fc",
+            "voc_xuat_hanh_595a5deb",
+            "voc_hai_loc_2d0a839d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P009-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khách đầu tiên",
+          "learningOutcome": "Xác định quy ước của gia đình trong cảnh.",
+          "visual": {
+            "description": "Duy hỏi trước khi ghé nhà bác mùng một.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Duy"
+              },
+              {
+                "id": "speaker_two",
+                "role": "bác Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Nhà bác thường hẹn một người xông đất, cũng gọi là xông nhà, để đón khách đầu tiên sau giao thừa. Sáng đó con trai bác sang trước rồi cả nhà mới đón khách khác."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Vậy cháu xin phép thăm nhà bác vào buổi trưa. Cháu mang phong bao đựng tiền mừng tuổi cho hai em nhỏ được không ạ?"
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Được. Nhà cháu định xuất hành sớm để khai xuân thì cứ đi theo lịch đã hẹn. Nếu qua chùa, nhớ hỏi xem nơi đó có cách hái lộc riêng hay không."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ai được hẹn sang đầu tiên ở nhà bác Mai?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Con trai bác Mai."
+              },
+              {
+                "id": "o2",
+                "textVi": "Duy."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai em nhỏ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Con trai bác Mai.",
+            "feedbackVi": "Bác đã hẹn con trai sang trước rồi mới đón các khách khác."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Quan hệ và phép lịch sự",
+          "learningOutcome": "Phân biệt cách hỏi lịch với áp dụng phong tục cho mọi nhà.",
+          "visual": {
+            "description": "Duy hỏi trước khi ghé nhà bác mùng một.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Duy"
+              },
+              {
+                "id": "speaker_two",
+                "role": "bác Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Vì sao Duy xin phép sang buổi trưa?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vì khách đến trước trưa đều phải mừng tuổi chủ nhà."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vì Duy đã nghe giờ nhà bác dành cho người ghé đầu tiên."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vì đi thăm nhà dịp Tết chỉ được thực hiện vào buổi trưa."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Vì Duy đã nghe giờ nhà bác dành cho người ghé đầu tiên.",
+            "feedbackVi": "Duy điều chỉnh theo lịch riêng bác vừa cho biết."
+          },
+          "vocabRefs": [
+            "voc_tham_nha_ffebc267"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P009-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Trường hợp chưa có lịch",
+          "learningOutcome": "Chọn cách hỏi khi chưa biết quy ước của nhà khác.",
+          "visual": {
+            "description": "Duy hỏi trước khi ghé nhà bác mùng một.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Duy"
+              },
+              {
+                "id": "speaker_two",
+                "role": "bác Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một bạn mời Duy sang sáng mùng một nhưng chưa nói rõ giờ đón khách. Duy muốn hỏi lịch nhà bạn mà không giả định có lệ xông đất. Nhắn thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình sẽ đến ngay đầu giờ để xông đất cho nhà bạn nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhà bạn có lệ xông đất nên mình sẽ không ghé mùng một."
+              },
+              {
+                "id": "o3",
+                "textVi": "Sáng mùng một nhà bạn tiện đón khách lúc mấy giờ? Mình có thể ghé muộn hơn nếu cần."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Sáng mùng một nhà bạn tiện đón khách lúc mấy giờ? Mình có thể ghé muộn hơn nếu cần.",
+            "feedbackVi": "Câu đúng hỏi giờ thuận tiện và chừa lựa chọn, không quyết định thay gia đình bạn."
+          },
+          "vocabRefs": [
+            "voc_don_khach_bf7c12e0",
+            "voc_xong_dat_72e6fc00",
+            "voc_xong_nha_1ec5a3fc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P009-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi lịch trước khi ghé",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Duy hỏi trước khi ghé nhà bác mùng một. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Duy"
+              },
+              {
+                "id": "speaker_two",
+                "role": "bác Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Đọc “Nhà bác thường hẹn…” và gạch dưới “nhà bác”. Khi kể lại, giữ chủ thể đó để không biến lời bác Mai thành lời mô tả tất cả gia đình."
+        },
+        {
+          "id": "P009-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi bác trước khi dẫn bạn đến",
+          "learningOutcome": "Giữ cách xưng hô và kiểm tra lịch gia đình.",
+          "visual": {
+            "description": "Duy hỏi trước khi ghé nhà bác mùng một.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Duy"
+              },
+              {
+                "id": "speaker_two",
+                "role": "bác Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Xin phép bác Mai cho một người bạn đi cùng vào buổi trưa.",
+            "sampleResponseVi": "Bác ơi, trưa mùng một cháu dẫn thêm một bạn sang thăm bác có tiện không ạ?",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Giữ mốc buổi trưa.",
+              "Hỏi rõ việc dẫn thêm bạn."
+            ]
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "planId": "node_cul_l1_tet_holiday/P010",
+      "theme": "Quan hệ gia đình",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo lời xác nhận về lịch và vai trò khi dự lễ cùng gia đình.",
+      "newVocabIds": [
+        "voc_khai_truong_78783e4e",
+        "voc_di_le_fb1438b2",
+        "voc_le_chua_8f9d1517",
+        "voc_le_to_tien_763bafdc",
+        "voc_cung_4dc7e81f",
+        "voc_mam_cung_cabddc1d",
+        "voc_ban_tho_3e935df0",
+        "voc_huong_07d4eb33"
+      ],
+      "slides": [
+        {
+          "id": "P010-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đi lễ và việc trong nhà",
+          "learningOutcome": "Tái tạo lời xác nhận về lịch và vai trò khi dự lễ cùng gia đình.",
+          "visual": {
+            "description": "Hạnh hỏi dì về các việc đã hẹn trong ngày Tết.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Hạnh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "dì Vân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Sáng nay dì ở nhà chuẩn bị lễ tổ tiên. Mâm cúng để cạnh bàn thờ; cậu con sẽ thắp hương khi cả nhà có mặt."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Vậy con về trước giờ mình cúng. Chị Thảo rủ con đi lễ, nhưng con chưa biết chị nói lễ chùa hay buổi khai trương đầu năm ở cửa hàng."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Con hỏi lại chị cho rõ. Nhà mình hẹn làm lễ ở nhà trước, còn đi đâu sau đó thì tùy mỗi người."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_khai_truong_78783e4e",
+            "voc_di_le_fb1438b2",
+            "voc_le_chua_8f9d1517",
+            "voc_le_to_tien_763bafdc",
+            "voc_cung_4dc7e81f",
+            "voc_mam_cung_cabddc1d",
+            "voc_ban_tho_3e935df0",
+            "voc_huong_07d4eb33"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P010-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Việc đã hẹn",
+          "learningOutcome": "Nhắc lại việc dì làm vào buổi sáng.",
+          "visual": {
+            "description": "Hạnh hỏi dì về các việc đã hẹn trong ngày Tết.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Hạnh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "dì Vân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Sáng nay dì ở nhà chuẩn bị lễ tổ tiên. Mâm cúng để cạnh bàn thờ; cậu con sẽ thắp hương khi cả nhà có mặt."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Vậy con về trước giờ mình cúng. Chị Thảo rủ con đi lễ, nhưng con chưa biết chị nói lễ chùa hay buổi khai trương đầu năm ở cửa hàng."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Con hỏi lại chị cho rõ. Nhà mình hẹn làm lễ ở nhà trước, còn đi đâu sau đó thì tùy mỗi người."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Dì Vân ở nhà buổi sáng để làm gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chuẩn bị lễ tổ tiên."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mở cửa hàng đón khách."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dẫn cả nhà đi lễ chùa."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chuẩn bị lễ tổ tiên.",
+            "feedbackVi": "Dì nói sẽ chuẩn bị lễ trong nhà rồi cậu mới thắp hương."
+          },
+          "vocabRefs": [
+            "voc_di_le_fb1438b2",
+            "voc_le_chua_8f9d1517",
+            "voc_le_to_tien_763bafdc",
+            "voc_huong_07d4eb33"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P010-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hoàn thành lời xác nhận",
+          "learningOutcome": "Tái tạo thành ngữ chỉ vật trong cảnh.",
+          "visual": {
+            "description": "Hạnh hỏi dì về các việc đã hẹn trong ngày Tết.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Hạnh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "dì Vân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Điền cụm chỉ mâm đồ bày để làm lễ: “Dì ơi, con đặt ___ cạnh bàn thờ phải không ạ?”",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "lễ chùa"
+              },
+              {
+                "id": "o2",
+                "textVi": "mâm cúng"
+              },
+              {
+                "id": "o3",
+                "textVi": "khai trương"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "mâm cúng",
+            "feedbackVi": "“Mâm cúng” chỉ mâm đồ bày cho lễ; hai lựa chọn kia là dịp hoặc hoạt động."
+          },
+          "vocabRefs": [
+            "voc_khai_truong_78783e4e",
+            "voc_le_chua_8f9d1517",
+            "voc_cung_4dc7e81f",
+            "voc_mam_cung_cabddc1d",
+            "voc_ban_tho_3e935df0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P010-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi để rõ địa điểm",
+          "learningOutcome": "Xác nhận hoạt động và địa điểm trước khi nhận lời.",
+          "visual": {
+            "description": "Hạnh hỏi dì về các việc đã hẹn trong ngày Tết.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Hạnh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "dì Vân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hạnh nên hỏi chị Thảo thế nào để phân biệt hai lời rủ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị muốn em đặt mâm cúng ở phía nào của bàn thờ ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị muốn rủ người khác đi cùng em không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị định đi lễ ở chùa hay tới cửa hàng dự khai trương ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chị định đi lễ ở chùa hay tới cửa hàng dự khai trương ạ?",
+            "feedbackVi": "Câu hỏi phân biệt hai hoạt động mà Hạnh còn đang băn khoăn."
+          },
+          "vocabRefs": [
+            "voc_khai_truong_78783e4e",
+            "voc_di_le_fb1438b2",
+            "voc_cung_4dc7e81f",
+            "voc_mam_cung_cabddc1d",
+            "voc_ban_tho_3e935df0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P010-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tách nghi lễ và địa điểm",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Hạnh hỏi dì về các việc đã hẹn trong ngày Tết. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Hạnh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "dì Vân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_le_chua_8f9d1517",
+            "voc_le_to_tien_763bafdc"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Đọc “lễ tổ tiên” và “lễ chùa” thành hai cụm nguyên vẹn. Trong cảnh này, cụm đầu gắn với việc gia đình làm tại nhà, cụm sau gắn với nơi chị Thảo có thể định đến."
+        },
+        {
+          "id": "P010-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhắc lại lịch với người vắng mặt",
+          "learningOutcome": "Tái tạo lịch mà không biến lựa chọn riêng thành yêu cầu chung.",
+          "visual": {
+            "description": "Hạnh hỏi dì về các việc đã hẹn trong ngày Tết.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Hạnh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "dì Vân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhắn cho anh trai biết gia đình hẹn làm lễ trước, còn việc đi chùa tùy mỗi người.",
+            "sampleResponseVi": "Anh về kịp buổi lễ ở nhà nhé. Sau đó ai muốn đi chùa thì tự hẹn nhau ạ.",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Tách hai hoạt động.",
+              "Nêu rõ việc đi chùa là lựa chọn."
+            ]
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "planId": "node_cul_l1_tet_holiday/P011",
+      "theme": "Quan hệ gia đình",
+      "mode": "Biến đổi",
+      "learningOutcome": "Điều chỉnh lời chúc và hiểu các cách gọi trong gia đình bạn.",
+      "newVocabIds": [
+        "voc_nhang_17655cc5",
+        "voc_thap_huong_ebcc9206",
+        "voc_thap_nhang_ccdde344",
+        "voc_le_vat_251f9ee1",
+        "voc_mam_ngu_qua_be9101dc",
+        "voc_loi_chuc_than_mat_f382ee57",
+        "voc_cau_doi_4b35a6c2"
+      ],
+      "slides": [
+        {
+          "id": "P011-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Thay cách nói khi theo bạn về nhà",
+          "learningOutcome": "Điều chỉnh lời chúc và hiểu các cách gọi trong gia đình bạn.",
+          "visual": {
+            "description": "Yến cùng Phương bày hoa quả. Phương giới thiệu cách gọi của hai nhà.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Yến"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Phương"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Bà tớ gọi là “nhang”, nhà cậu gọi là “hương”. Khi bà nhờ thắp nhang thì cũng là việc thắp hương như cậu vừa nói."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Tớ để mâm ngũ quả ở đây nhé. Lúc nãy bà bảo để riêng mâm này với các lễ vật khác, dưới chỗ treo câu đối."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Ừ. Sau đó cậu chúc bà một câu lịch sự. Lời chúc thân mật mà cậu nhắn tớ hôm qua hợp hơn khi nói riêng với tớ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nhang_17655cc5",
+            "voc_thap_huong_ebcc9206",
+            "voc_thap_nhang_ccdde344",
+            "voc_le_vat_251f9ee1",
+            "voc_mam_ngu_qua_be9101dc",
+            "voc_loi_chuc_than_mat_f382ee57",
+            "voc_cau_doi_4b35a6c2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P011-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hiểu chỉ dẫn của chủ nhà",
+          "learningOutcome": "Nhận ra hai cách gọi cùng chỉ một việc trong cảnh.",
+          "visual": {
+            "description": "Yến cùng Phương bày hoa quả. Phương giới thiệu cách gọi của hai nhà.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Yến"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Phương"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Bà tớ gọi là “nhang”, nhà cậu gọi là “hương”. Khi bà nhờ thắp nhang thì cũng là việc thắp hương như cậu vừa nói."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Tớ để mâm ngũ quả ở đây nhé. Lúc nãy bà bảo để riêng mâm này với các lễ vật khác, dưới chỗ treo câu đối."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Ừ. Sau đó cậu chúc bà một câu lịch sự. Lời chúc thân mật mà cậu nhắn tớ hôm qua hợp hơn khi nói riêng với tớ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khi bà nhờ “thắp nhang”, Phương giải thích thế nào cho Yến?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đó là việc Yến gọi là thắp hương."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bà muốn nhờ treo câu đối."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bà muốn nhờ dọn mâm trái cây."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đó là việc Yến gọi là thắp hương.",
+            "feedbackVi": "Hai gia đình dùng cách gọi khác nhau cho việc đang nói tới."
+          },
+          "vocabRefs": [
+            "voc_nhang_17655cc5",
+            "voc_thap_huong_ebcc9206",
+            "voc_thap_nhang_ccdde344",
+            "voc_cau_doi_4b35a6c2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P011-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận nghĩa qua cụm từ",
+          "learningOutcome": "Suy ra ý nghĩa thành tố ngũ trong mâm ngũ quả.",
+          "visual": {
+            "description": "Yến cùng Phương bày hoa quả. Phương giới thiệu cách gọi của hai nhà.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Yến"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Phương"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong “mâm ngũ quả”, thành tố nào gợi nghĩa “năm”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "quả"
+              },
+              {
+                "id": "o2",
+                "textVi": "ngũ"
+              },
+              {
+                "id": "o3",
+                "textVi": "mâm"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "ngũ",
+            "feedbackVi": "“Ngũ” là thành tố chỉ số năm, còn “quả” chỉ trái cây."
+          },
+          "vocabRefs": [
+            "voc_mam_ngu_qua_be9101dc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P011-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sửa lời chúc theo người nghe",
+          "learningOutcome": "Đổi cách xưng hô từ bạn thân sang bà của bạn.",
+          "visual": {
+            "description": "Yến cùng Phương bày hoa quả. Phương giới thiệu cách gọi của hai nhà.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Yến"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Phương"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Yến sang nhà Phương và bà đồng ý cho Yến xưng cháu. Lời nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tớ chúc cậu năm mới vui hết cỡ nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị chúc em năm mới khỏe nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cháu chúc bà năm mới mạnh khỏe ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cháu chúc bà năm mới mạnh khỏe ạ.",
+            "feedbackVi": "“Cháu–bà” theo cách hai người đã xác lập và “ạ” làm câu lễ phép."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P011-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhận ra thành tố trong lời chỉ dẫn",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Yến cùng Phương bày hoa quả. Phương giới thiệu cách gọi của hai nhà. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Yến"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Phương"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_le_vat_251f9ee1",
+            "voc_mam_ngu_qua_be9101dc"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Đọc “lễ vật” cùng câu của Yến. “Lễ vật” chỉ đồ dùng để dâng trong lễ, còn “mâm ngũ quả” gọi tên một cách bày trái cây; trong cảnh này bà dặn xếp mâm riêng với các lễ vật khác."
+        },
+        {
+          "id": "P011-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nói lại với bạn thân",
+          "learningOutcome": "Chuyển ý chúc sức khỏe từ người lớn tuổi sang bạn.",
+          "visual": {
+            "description": "Yến cùng Phương bày hoa quả. Phương giới thiệu cách gọi của hai nhà.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Yến"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Phương"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Giữ ý chúc sức khỏe nhưng nói với Phương sau khi ra khỏi nhà bà.",
+            "sampleResponseVi": "Tớ chúc cậu năm mới thật khỏe và gặp nhiều niềm vui nhé!",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Giữ ý chúc sức khỏe.",
+              "Đổi vai xưng hô sang tớ–cậu."
+            ]
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "planId": "node_cul_l1_tet_holiday/P012",
+      "theme": "Quan hệ gia đình",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Giải thích lời trang trí và hỏi cách gọi ở nhà bạn.",
+      "newVocabIds": [
+        "voc_cau_doi_do_002734ce",
+        "voc_canh_dao_990a9942",
+        "voc_hoa_dao_0ddb7b5d",
+        "voc_hoa_mai_ed8792d2",
+        "voc_mai_vang_5512318b",
+        "voc_cay_quat_485d3d7e",
+        "voc_cay_tac_c155e949",
+        "voc_hoa_cuc_9fee9485"
+      ],
+      "slides": [
+        {
+          "id": "P012-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai vế câu đối và góc hoa",
+          "learningOutcome": "Giải thích lời trang trí và hỏi cách gọi ở nhà bạn.",
+          "visual": {
+            "description": "Nhi đón Quân đến thăm. Bên cửa có câu đối và ảnh hoa Tết của hai nhà.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Nhi"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Quân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Nhà tớ treo câu đối đỏ với hai vế “Xuân sang nhà thêm ấm / Tết đến khách thêm vui”. Bên cạnh là cành đào; hoa đào năm nay nở sớm."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Trong ảnh nhà bà tớ có hoa mai. Bà chọn mai vàng, rồi kê một cây tắc cạnh chậu hoa cúc."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "À, thứ bà cậu gọi là cây tắc thì trong nhà tớ hay gọi là cây quất. Cậu cứ gọi theo cách nhà cậu quen dùng."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cau_doi_do_002734ce",
+            "voc_canh_dao_990a9942",
+            "voc_hoa_dao_0ddb7b5d",
+            "voc_hoa_mai_ed8792d2",
+            "voc_mai_vang_5512318b",
+            "voc_cay_quat_485d3d7e",
+            "voc_cay_tac_c155e949",
+            "voc_hoa_cuc_9fee9485"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P012-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc hai vế song song",
+          "learningOutcome": "Nhận diện các cặp từ được đặt ở vị trí tương ứng.",
+          "visual": {
+            "description": "Nhi đón Quân đến thăm. Bên cửa có câu đối và ảnh hoa Tết của hai nhà.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Nhi"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Quân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Nhà tớ treo câu đối đỏ với hai vế “Xuân sang nhà thêm ấm / Tết đến khách thêm vui”. Bên cạnh là cành đào; hoa đào năm nay nở sớm."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Trong ảnh nhà bà tớ có hoa mai. Bà chọn mai vàng, rồi kê một cây tắc cạnh chậu hoa cúc."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "À, thứ bà cậu gọi là cây tắc thì trong nhà tớ hay gọi là cây quất. Cậu cứ gọi theo cách nhà cậu quen dùng."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu đối ở cửa, cụm nào ở đầu vế thứ hai tương ứng với “Xuân sang”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tết đến."
+              },
+              {
+                "id": "o2",
+                "textVi": "Khách thêm vui."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhà thêm ấm."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tết đến.",
+            "feedbackVi": "Cả hai vế mở bằng thời điểm đến rồi nêu cảnh trong nhà hoặc người đến thăm."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P012-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gọi hoa theo cảnh",
+          "learningOutcome": "Xác định vật thể qua lời giới thiệu thay vì địa phương.",
+          "visual": {
+            "description": "Nhi đón Quân đến thăm. Bên cửa có câu đối và ảnh hoa Tết của hai nhà.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Nhi"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Quân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Quân nhận ra mai vàng ở đâu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trên cành đào nhà Nhi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Trong ảnh nhà bà Quân."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bên ngoài ảnh, cạnh cửa nhà Nhi."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Trong ảnh nhà bà Quân.",
+            "feedbackVi": "Quân chỉ vào ảnh để nói về hoa mai của bà."
+          },
+          "vocabRefs": [
+            "voc_canh_dao_990a9942",
+            "voc_hoa_mai_ed8792d2",
+            "voc_mai_vang_5512318b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P012-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi người nhà cách gọi",
+          "learningOutcome": "Ứng xử khi nghe một từ gia đình khác dùng.",
+          "visual": {
+            "description": "Nhi đón Quân đến thăm. Bên cửa có câu đối và ảnh hoa Tết của hai nhà.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Nhi"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Quân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bà Quân hỏi “Cháu thấy cây tắc thế nào?”. Nhi muốn xác nhận đang nói đến cùng một cây. Câu nào hợp lý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dạ, bà nên đổi tên cây thành cây quất ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dạ, cây nào gọi là cây tắc cũng phải có hoa vàng ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dạ, bà đang nói cây ở cạnh chậu hoa cúc phải không ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Dạ, bà đang nói cây ở cạnh chậu hoa cúc phải không ạ?",
+            "feedbackVi": "Câu hỏi dùng vật bên cạnh để xác định cây, đồng thời tôn trọng cách gọi của bà."
+          },
+          "vocabRefs": [
+            "voc_cay_quat_485d3d7e",
+            "voc_cay_tac_c155e949",
+            "voc_hoa_cuc_9fee9485"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P012-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tìm nhịp song song",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Nhi đón Quân đến thăm. Bên cửa có câu đối và ảnh hoa Tết của hai nhà. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Nhi"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Quân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Đọc “Xuân sang / nhà thêm ấm” rồi “Tết đến / khách thêm vui”. So vị trí của hai cụm chỉ thời điểm và hai cụm mô tả cảnh."
+        },
+        {
+          "id": "P012-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Soạn hai vế mới",
+          "learningOutcome": "Tạo hai vế ngắn có cấu trúc song song cho lần thăm nhà.",
+          "visual": {
+            "description": "Nhi đón Quân đến thăm. Bên cửa có câu đối và ảnh hoa Tết của hai nhà.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Nhi"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Quân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết hai vế trang trí cho một người bạn thích cây và hoa, dùng cùng số tiếng mỗi vế.",
+            "sampleResponseVi": "Xuân về hoa thêm sắc / Tết đến nhà thêm vui.",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Hai vế có cùng số tiếng.",
+              "Giữ vị trí tương ứng cho các nhóm từ."
+            ]
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P013",
+      "planId": "node_cul_l1_tet_holiday/P013",
+      "theme": "So sánh phong tục có điều kiện",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đọc hai cách chuẩn bị mà không khái quát cho mọi gia đình.",
+      "newVocabIds": [
+        "voc_hoa_van_tho_c2c332b9",
+        "voc_trang_hoang_e55c0e49",
+        "voc_don_dep_339c4741",
+        "voc_don_nha_a8e300d6",
+        "voc_sam_tet_0524c871",
+        "voc_cho_tet_89727570",
+        "voc_cho_hoa_8d476a9b",
+        "voc_mua_sam_a0c110b7"
+      ],
+      "slides": [
+        {
+          "id": "P013-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai lịch chuẩn bị Tết",
+          "learningOutcome": "Đọc hai cách chuẩn bị mà không khái quát cho mọi gia đình.",
+          "visual": {
+            "description": "Hai đồng nghiệp chia sẻ ảnh đi chợ và kế hoạch dọn nhà.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Bảo"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Liên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Nhà mình dọn dẹp xong mới đi chợ Tết sắm Tết. Năm nay mẹ muốn ghé chợ hoa chọn hoa vạn thọ để trang hoàng hiên nhà."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Nhà mình thì mua sắm theo danh sách từ đầu tuần. Cuối tuần anh em mình mới dọn nhà, nên thứ tự khác với nhà bạn."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Vậy khi kể lại, mình nên nói rõ đó là lịch của từng nhà trong năm nay."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_hoa_van_tho_c2c332b9",
+            "voc_trang_hoang_e55c0e49",
+            "voc_don_dep_339c4741",
+            "voc_don_nha_a8e300d6",
+            "voc_sam_tet_0524c871",
+            "voc_cho_tet_89727570",
+            "voc_cho_hoa_8d476a9b",
+            "voc_mua_sam_a0c110b7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P013-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "So thứ tự của hai nhà",
+          "learningOutcome": "Xác định khác biệt trong trình tự chuẩn bị.",
+          "visual": {
+            "description": "Hai đồng nghiệp chia sẻ ảnh đi chợ và kế hoạch dọn nhà.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Bảo"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Liên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Nhà mình dọn dẹp xong mới đi chợ Tết sắm Tết. Năm nay mẹ muốn ghé chợ hoa chọn hoa vạn thọ để trang hoàng hiên nhà."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Nhà mình thì mua sắm theo danh sách từ đầu tuần. Cuối tuần anh em mình mới dọn nhà, nên thứ tự khác với nhà bạn."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Vậy khi kể lại, mình nên nói rõ đó là lịch của từng nhà trong năm nay."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Hoạt động nào diễn ra trước ở nhà Bảo nhưng sau ở nhà Liên?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dọn nhà."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mua sắm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chọn hoa vạn thọ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dọn nhà.",
+            "feedbackVi": "Nhà Bảo dọn xong mới đi chợ, nhà Liên mua sắm trước."
+          },
+          "vocabRefs": [
+            "voc_hoa_van_tho_c2c332b9",
+            "voc_don_nha_a8e300d6",
+            "voc_mua_sam_a0c110b7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P013-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc phạm vi so sánh",
+          "learningOutcome": "Chọn câu tóm tắt trong phạm vi dữ kiện.",
+          "visual": {
+            "description": "Hai đồng nghiệp chia sẻ ảnh đi chợ và kế hoạch dọn nhà.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Bảo"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Liên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào có thể dùng để chú thích hai bức ảnh?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mọi nhà đều phải đi chợ hoa trước khi dọn nhà."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai nhà sắp xếp việc chuẩn bị theo thứ tự khác nhau năm nay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Thứ tự chuẩn bị ở hai địa phương luôn trái ngược nhau."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Hai nhà sắp xếp việc chuẩn bị theo thứ tự khác nhau năm nay.",
+            "feedbackVi": "Hai người chỉ mô tả lịch của gia đình mình trong năm nay."
+          },
+          "vocabRefs": [
+            "voc_don_nha_a8e300d6",
+            "voc_cho_hoa_8d476a9b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P013-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn chợ theo mục đích",
+          "learningOutcome": "Đọc lại ý định cụ thể của người đi chợ.",
+          "visual": {
+            "description": "Hai đồng nghiệp chia sẻ ảnh đi chợ và kế hoạch dọn nhà.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Bảo"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Liên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu Bảo cần tìm đúng nơi mẹ muốn chọn hoa vạn thọ, Bảo nên đi đâu theo lời hẹn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Điểm hẹn dọn nhà."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nơi Liên mua đồ theo danh sách."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chợ hoa."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chợ hoa.",
+            "feedbackVi": "Mẹ Bảo chọn chợ hoa vì muốn tìm hoa vạn thọ."
+          },
+          "vocabRefs": [
+            "voc_hoa_van_tho_c2c332b9",
+            "voc_don_nha_a8e300d6",
+            "voc_cho_hoa_8d476a9b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P013-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Từ so sánh đến giới hạn",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Hai đồng nghiệp chia sẻ ảnh đi chợ và kế hoạch dọn nhà. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Bảo"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Liên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Thêm “năm nay” vào đầu lời so sánh, rồi thử kể lại cùng nội dung bằng “nhà Bảo… còn nhà Liên…”. Kiểm tra mỗi mệnh đề đều giữ đúng gia đình và thứ tự."
+        },
+        {
+          "id": "P013-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết chú thích hai ảnh",
+          "learningOutcome": "Nêu điểm khác nhau bằng cách giới hạn nhận xét vào hai gia đình.",
+          "visual": {
+            "description": "Hai đồng nghiệp chia sẻ ảnh đi chợ và kế hoạch dọn nhà.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Bảo"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Liên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết hai câu giới thiệu lịch chuẩn bị của hai nhà với nhóm bạn.",
+            "sampleResponseVi": "Năm nay nhà Bảo dọn nhà trước khi ra chợ. Nhà Liên lại mua sắm trước rồi mới dọn vào cuối tuần.",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Nêu đúng thứ tự từng nhà.",
+              "Giới hạn nhận xét vào năm nay."
+            ]
+          },
+          "vocabRefs": [
+            "voc_don_nha_a8e300d6",
+            "voc_mua_sam_a0c110b7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P014",
+      "planId": "node_cul_l1_tet_holiday/P014",
+      "theme": "So sánh phong tục có điều kiện",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo đối chiếu từ hai bữa cơm, không gắn món với quy tắc vùng miền.",
+      "newVocabIds": [
+        "voc_qua_tet_dfe8ca9e",
+        "voc_gio_qua_87b0149c",
+        "voc_mam_com_36dd0b32",
+        "voc_bua_com_9f05211e",
+        "voc_banh_chung_12ed9ed4",
+        "voc_banh_tet_a8d297d3",
+        "voc_dua_hanh_2ffdcb56",
+        "voc_cu_kieu_b0b4ea55"
+      ],
+      "slides": [
+        {
+          "id": "P014-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Quà mang sang và món trên mâm",
+          "learningOutcome": "Tái tạo đối chiếu từ hai bữa cơm, không gắn món với quy tắc vùng miền.",
+          "visual": {
+            "description": "Trang và Mỹ kể về hai bữa cơm Tết mà họ đã dự.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Trang"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Mỹ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Hôm qua mình mang giỏ quà làm quà Tết sang nhà ông. Trên mâm cơm có bánh chưng và dưa hành; ông bảo năm nay ông chỉ chuẩn bị hai món ấy với vài món dễ nấu."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Bữa cơm nhà mình có bánh tét và củ kiệu. Nhưng năm ngoái nhà mình ăn bánh chưng vì được bác gửi biếu."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Thế thì khi kể cho bạn nghe, mình nói món đã ăn ở từng nhà, năm nào ra năm đó."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_qua_tet_dfe8ca9e",
+            "voc_gio_qua_87b0149c",
+            "voc_mam_com_36dd0b32",
+            "voc_bua_com_9f05211e",
+            "voc_banh_chung_12ed9ed4",
+            "voc_banh_tet_a8d297d3",
+            "voc_dua_hanh_2ffdcb56",
+            "voc_cu_kieu_b0b4ea55"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P014-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách quà và món ăn",
+          "learningOutcome": "Phân biệt vật mang đến với món bày trên mâm.",
+          "visual": {
+            "description": "Trang và Mỹ kể về hai bữa cơm Tết mà họ đã dự.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Trang"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Mỹ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Hôm qua mình mang giỏ quà làm quà Tết sang nhà ông. Trên mâm cơm có bánh chưng và dưa hành; ông bảo năm nay ông chỉ chuẩn bị hai món ấy với vài món dễ nấu."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Bữa cơm nhà mình có bánh tét và củ kiệu. Nhưng năm ngoái nhà mình ăn bánh chưng vì được bác gửi biếu."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Thế thì khi kể cho bạn nghe, mình nói món đã ăn ở từng nhà, năm nào ra năm đó."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trang đã mang gì sang biếu ông?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một giỏ quà."
+              },
+              {
+                "id": "o2",
+                "textVi": "Một đĩa dưa hành."
+              },
+              {
+                "id": "o3",
+                "textVi": "Một đòn bánh tét."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Một giỏ quà.",
+            "feedbackVi": "Trang nhắc giỏ quà trước khi mô tả món đã có sẵn trên mâm."
+          },
+          "vocabRefs": [
+            "voc_gio_qua_87b0149c",
+            "voc_banh_tet_a8d297d3",
+            "voc_dua_hanh_2ffdcb56"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P014-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tái tạo cặp món",
+          "learningOutcome": "Ghép món đúng theo cảnh và năm.",
+          "visual": {
+            "description": "Trang và Mỹ kể về hai bữa cơm Tết mà họ đã dự.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Trang"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Mỹ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hoàn thành câu kể về nhà Mỹ năm nay: “Nhà Mỹ dọn ___ trong bữa cơm.”",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "bánh chưng và dưa hành"
+              },
+              {
+                "id": "o2",
+                "textVi": "bánh tét và củ kiệu"
+              },
+              {
+                "id": "o3",
+                "textVi": "giỏ quà và dưa hành"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "bánh tét và củ kiệu",
+            "feedbackVi": "Mỹ phân biệt bữa cơm năm nay với bánh chưng được biếu năm ngoái."
+          },
+          "vocabRefs": [
+            "voc_gio_qua_87b0149c",
+            "voc_bua_com_9f05211e",
+            "voc_banh_chung_12ed9ed4",
+            "voc_banh_tet_a8d297d3",
+            "voc_dua_hanh_2ffdcb56",
+            "voc_cu_kieu_b0b4ea55"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P014-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi điều kiện theo năm",
+          "learningOutcome": "Giải thích vì sao một thực đơn có thể thay đổi.",
+          "visual": {
+            "description": "Trang và Mỹ kể về hai bữa cơm Tết mà họ đã dự.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Trang"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Mỹ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mỹ nói nhà mình năm nay ăn bánh tét, năm ngoái ăn bánh chưng do bác biếu. Một bạn biết cả hai món thường có mặt dịp Tết và định viết “Nhà Mỹ luôn ăn bánh tét”. Nên sửa thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhà Mỹ đổi phong tục hẳn sang bánh tét sau khi được bác biếu bánh chưng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhà Mỹ luôn ăn cả bánh chưng lẫn bánh tét vì cả hai đều là món Tết."
+              },
+              {
+                "id": "o3",
+                "textVi": "Năm nay nhà Mỹ ăn bánh tét. Năm ngoái nhà Mỹ dùng bánh chưng được bác biếu."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Năm nay nhà Mỹ ăn bánh tét. Năm ngoái nhà Mỹ dùng bánh chưng được bác biếu.",
+            "feedbackVi": "Lời kể nêu hai bữa cơm riêng, chưa đủ để kết luận gia đình có lệ cố định."
+          },
+          "vocabRefs": [
+            "voc_banh_chung_12ed9ed4",
+            "voc_banh_tet_a8d297d3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P014-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Giải thích thay đổi bằng mẫu có điều kiện",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Trang và Mỹ kể về hai bữa cơm Tết mà họ đã dự. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Trang"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Mỹ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Thử nói “Ở nhà Mỹ năm nay…, còn năm ngoái… vì…”. Mẫu này giữ nhận xét trong phạm vi hai bữa ăn đã kể."
+        },
+        {
+          "id": "P014-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kể lại thực đơn có điều kiện",
+          "learningOutcome": "Tóm tắt món theo nơi và năm, không suy diễn món chưa biết.",
+          "visual": {
+            "description": "Trang và Mỹ kể về hai bữa cơm Tết mà họ đã dự.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Trang"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Mỹ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Kể về bánh ở nhà Mỹ cho người không dự bữa cơm.",
+            "sampleResponseVi": "Năm nay nhà Mỹ ăn bánh tét. Năm ngoái nhà ấy ăn bánh chưng do bác gửi biếu.",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Giữ đúng món và năm.",
+              "Không điền thêm các món năm ngoái chưa được nêu."
+            ]
+          },
+          "vocabRefs": [
+            "voc_bua_com_9f05211e",
+            "voc_banh_chung_12ed9ed4",
+            "voc_banh_tet_a8d297d3"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P015",
+      "planId": "node_cul_l1_tet_holiday/P015",
+      "theme": "So sánh phong tục có điều kiện",
+      "mode": "Biến đổi",
+      "learningOutcome": "Đối chiếu cách gọi và đổi lời nhắn theo nhu cầu của khách.",
+      "newVocabIds": [
+        "voc_dua_mon_5054716e",
+        "voc_thit_kho_af9629ea",
+        "voc_thit_kho_trung_fb96f434",
+        "voc_gio_da29fc5d",
+        "voc_cha_bb578817",
+        "voc_cha_lua_72cf5341",
+        "voc_gio_lua_a1f8f5e7",
+        "voc_mut_d9c15b95"
+      ],
+      "slides": [
+        {
+          "id": "P015-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc tên món từ hai mâm Tết",
+          "learningOutcome": "Đối chiếu cách gọi và đổi lời nhắn theo nhu cầu của khách.",
+          "visual": {
+            "description": "Hai nhà chuẩn bị ghi tên món để một người bạn dễ hỏi trước khi dùng.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Kiên"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Hòa"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Tấm thẻ này mình ghi “thịt kho trứng”, cụ thể hơn “thịt kho”. Đĩa bên cạnh là dưa món, còn hộp nhỏ để mứt."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Nhà mình gọi món trong lá là chả lụa; nhà bác bạn ghi giò lụa cho món ấy. Nếu chỉ nghe “giò” hay “chả” thì cứ hỏi thêm, có thể người nói đang nói tới món khác."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Ừ. Bạn Linh muốn hỏi món nào có trứng, mình nói ngay món đã biết. Món nào chưa rõ thì hỏi người nấu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dua_mon_5054716e",
+            "voc_thit_kho_af9629ea",
+            "voc_thit_kho_trung_fb96f434",
+            "voc_gio_da29fc5d",
+            "voc_cha_bb578817",
+            "voc_cha_lua_72cf5341",
+            "voc_gio_lua_a1f8f5e7",
+            "voc_mut_d9c15b95"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P015-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhãn có trứng",
+          "learningOutcome": "Dùng nhãn món ăn để trả lời một câu hỏi cụ thể.",
+          "visual": {
+            "description": "Hai nhà chuẩn bị ghi tên món để một người bạn dễ hỏi trước khi dùng.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Kiên"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Hòa"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Tấm thẻ này mình ghi “thịt kho trứng”, cụ thể hơn “thịt kho”. Đĩa bên cạnh là dưa món, còn hộp nhỏ để mứt."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Nhà mình gọi món trong lá là chả lụa; nhà bác bạn ghi giò lụa cho món ấy. Nếu chỉ nghe “giò” hay “chả” thì cứ hỏi thêm, có thể người nói đang nói tới món khác."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Ừ. Bạn Linh muốn hỏi món nào có trứng, mình nói ngay món đã biết. Món nào chưa rõ thì hỏi người nấu."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Món nào trong cảnh được ghi rõ là có trứng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thịt kho trứng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dưa món."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mứt."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thịt kho trứng.",
+            "feedbackVi": "Nhãn “thịt kho trứng” nêu trực tiếp nguyên liệu mà Linh hỏi."
+          },
+          "vocabRefs": [
+            "voc_dua_mon_5054716e",
+            "voc_thit_kho_af9629ea",
+            "voc_thit_kho_trung_fb96f434",
+            "voc_mut_d9c15b95"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P015-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi cách gọi theo nhà",
+          "learningOutcome": "Giải thích hai cách gọi theo món trong cảnh.",
+          "visual": {
+            "description": "Hai nhà chuẩn bị ghi tên món để một người bạn dễ hỏi trước khi dùng.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Kiên"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Hòa"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhà bác dùng tên gì cho món mà Hòa gọi là chả lụa?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thịt kho."
+              },
+              {
+                "id": "o2",
+                "textVi": "Giò lụa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dưa món."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Giò lụa.",
+            "feedbackVi": "Hai gia đình dùng hai tên cho đúng món đang được nhắc tới, còn từ “giò” và “chả” riêng lẻ có thể chỉ món khác."
+          },
+          "vocabRefs": [
+            "voc_dua_mon_5054716e",
+            "voc_thit_kho_af9629ea",
+            "voc_gio_da29fc5d",
+            "voc_cha_bb578817",
+            "voc_cha_lua_72cf5341",
+            "voc_gio_lua_a1f8f5e7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P015-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giới hạn điều đã biết",
+          "learningOutcome": "Chọn câu trả lời khi khách hỏi về một món chưa rõ.",
+          "visual": {
+            "description": "Hai nhà chuẩn bị ghi tên món để một người bạn dễ hỏi trước khi dùng.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Kiên"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Hòa"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Linh hỏi hộp mứt có nguyên liệu nào mà Kiên chưa kiểm tra. Kiên nên đáp thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mứt nào cũng có nguyên liệu như nhau, bạn cứ ăn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vì nhãn chỉ ghi mứt nên chắc chắn không có nguyên liệu bạn hỏi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hộp này là mứt. Mình chưa rõ nguyên liệu, để mình hỏi người làm nhé."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Hộp này là mứt. Mình chưa rõ nguyên liệu, để mình hỏi người làm nhé.",
+            "feedbackVi": "Tên món chưa đủ để trả lời chắc chắn về mọi nguyên liệu."
+          },
+          "vocabRefs": [
+            "voc_mut_d9c15b95"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P015-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Lời chúc trước khi dùng bữa",
+          "learningOutcome": "Chuyển lời chúc sang giọng phù hợp với người nhận trong cùng cảnh.",
+          "visual": {
+            "description": "Hai nhà chuẩn bị ghi tên món để một người bạn dễ hỏi trước khi dùng.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Kiên"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Hòa"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trước bữa cơm Tết, chúc ông bà một câu rồi chúc riêng Linh, bạn cùng tuổi vừa bắt đầu giữ liên lạc với một nhóm bạn ở xa, một câu khác. Giải thích một lựa chọn về xưng hô hoặc nội dung lời chúc.",
+            "sampleResponseVi": "Cháu chúc ông bà năm mới mạnh khỏe ạ. Linh ơi, chúc cậu năm mới bình an, có nhiều dịp gặp lại bạn bè nhé! Với ông bà em dùng “cháu” và “ạ”; lời gửi Linh nhắc đến điều Linh đang quan tâm.",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Giữ xưng hô cháu–ông bà và giọng lễ phép ở câu đầu.",
+              "Đổi giọng và đại từ khi nói với bạn.",
+              "Chọn một nội dung dựa trên hoàn cảnh và giải thích được lựa chọn."
+            ]
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P015-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Xem lại kết quả của node",
+          "learningOutcome": "Xem lại các câu đã chấm và tự đối chiếu bài thực hành với tiêu chí.",
+          "visual": {
+            "description": "Hai nhà chuẩn bị ghi tên món để một người bạn dễ hỏi trước khi dùng.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "Kiên"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Hòa"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "score_summary"
+        }
+      ]
+    }
+  ]
+}

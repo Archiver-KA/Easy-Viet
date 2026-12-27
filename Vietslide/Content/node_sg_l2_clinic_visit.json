@@ -1,0 +1,4308 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_sg_l2_clinic_visit",
+    "arcId": "arc_urban_living",
+    "parentId": null,
+    "layer": 1,
+    "cefrLevel": "B1",
+    "accessTier": "FREE",
+    "passThresholdPct": 75,
+    "titleVi": "Đời sống đô thị: Đi khám bệnh & Nhà thuốc",
+    "plannedSessions": 13,
+    "plannedSlides": 78,
+    "plannedNewVocabulary": 104,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Audio deferred. Tasks use written prompts and dialogue.",
+    "visuals": "Asset references are unverified briefs. Non-asset characters are dialogue roles.",
+    "translation": "Vietnamese only. No translations are included.",
+    "assessment": "Selected responses may be scored. Open responses use a rubric for self-check or review. The last slide is a report with zero available points.",
+    "runtimeAlignment": "Đã rà soát giáo án tiếng Việt. Chưa kiểm định tích hợp runtime, hình ảnh, âm thanh hay bản dịch.",
+    "scope": "Hội thoại hư cấu để luyện cách mô tả và hỏi lại thông tin. Bài tập không đưa chẩn đoán, chỉ định điều trị hay liều thuốc.",
+    "vocabulary": "Tám mục mỗi phiên theo catalog. Tất cả xuất hiện trong hội thoại mở đầu và có thể được dùng lại trong bài tập."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_sg_l2_clinic_visit/P001",
+      "theme": "Bộ phận cơ thể",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt lý do đến và nơi làm thủ tục khi đi khám.",
+      "newVocabIds": [
+        "voc_di_kham_eab02920",
+        "voc_kham_benh_f69d3385",
+        "voc_kham_suc_khoe_79297f68",
+        "voc_phong_kham_97ca2f7b",
+        "voc_tram_y_te_a9cf15df",
+        "voc_tai_kham_b9fa1d56",
+        "voc_y_te_f4518525",
+        "voc_benh_nhan_68dd5e76"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chọn nơi đi khám",
+          "learningOutcome": "Phân biệt lý do đến và nơi làm thủ tục khi đi khám.",
+          "visual": {
+            "description": "Bảng hướng dẫn ở sảnh một cơ sở y tế hư cấu.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên hướng dẫn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Hôm nay em muốn đi khám vì thấy không khỏe. Đây là lần đầu em đến phòng khám này ạ."
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Em qua quầy bên trái làm thủ tục nhé. Quầy bên phải nhận người đến khám sức khỏe theo hẹn."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em thấy giấy của trạm y tế có dòng “cho bệnh nhân mang theo khi tái khám”. Em chưa từng đến cơ sở này, vẫn đưa giấy cho quầy bên trái ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Được em. Nhân viên y tế có thể xem giấy đó khi làm thủ tục."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_di_kham_eab02920",
+            "voc_kham_benh_f69d3385",
+            "voc_kham_suc_khoe_79297f68",
+            "voc_phong_kham_97ca2f7b",
+            "voc_tram_y_te_a9cf15df",
+            "voc_tai_kham_b9fa1d56",
+            "voc_y_te_f4518525",
+            "voc_benh_nhan_68dd5e76"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc biển ở sảnh",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Cả hai lối đều có bàn hướng dẫn.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên hướng dẫn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo lời hướng dẫn, Alex đến quầy bên nào để làm thủ tục khám bệnh?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ra khỏi sảnh."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bên trái."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bên phải."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bên trái.",
+            "feedbackVi": "Lối bên trái nhận người đến vì thấy không khỏe."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Một lần nữa",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Tờ giấy được in từ lần làm việc trước ở cơ sở khác.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên hướng dẫn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Từ nào chỉ việc trở lại khám sau một lần trước đó?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tái khám"
+              },
+              {
+                "id": "o2",
+                "textVi": "Khám sức khỏe"
+              },
+              {
+                "id": "o3",
+                "textVi": "Trạm y tế"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tái khám",
+            "feedbackVi": "“Tái” chỉ sự lặp lại; “tái khám” là khám lại."
+          },
+          "vocabRefs": [
+            "voc_kham_suc_khoe_79297f68",
+            "voc_tram_y_te_a9cf15df",
+            "voc_tai_kham_b9fa1d56",
+            "voc_y_te_f4518525"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nêu lý do đến",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex chuẩn bị nói với người ở quầy.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên hướng dẫn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “vì thấy không khỏe”, “hôm nay” và “em đến khám” thành câu nêu rõ lý do của Alex.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hôm nay em đi cùng bạn đến khám sức khỏe theo hẹn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hôm nay em đến lấy giấy tái khám cho bạn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hôm nay em đến khám vì thấy không khỏe."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Hôm nay em đến khám vì thấy không khỏe.",
+            "feedbackVi": "Alex kể lý do mình đi khám là thấy không khỏe."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn thông tin để đưa",
+          "learningOutcome": "Dựa vào nội dung cảnh để xử lý một chi tiết cụ thể.",
+          "visual": {
+            "description": "Alex có hai tờ giấy, một của trạm y tế và một phiếu gửi xe.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên hướng dẫn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex có giấy của trạm y tế và phiếu gửi xe. Nhân viên nói có thể xem giấy nào khi làm thủ tục?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cả hai tờ đều được yêu cầu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Giấy của trạm y tế."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phiếu gửi xe."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Giấy của trạm y tế.",
+            "feedbackVi": "Lời đáp của nhân viên nói đến tờ giấy Alex vừa hỏi."
+          },
+          "vocabRefs": [
+            "voc_tram_y_te_a9cf15df",
+            "voc_y_te_f4518525"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi mục đích đến",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Bạn Alex khỏe và có lịch kiểm tra sức khỏe theo hẹn trong cùng sảnh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên hướng dẫn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bạn của Alex đến khám sức khỏe theo hẹn trong cùng sảnh. Bạn ấy nên mở lời thế nào để được chỉ đúng lối?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em đến theo hẹn để khám sức khỏe ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em thấy không khỏe nên muốn khám bệnh ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em muốn trở lại tái khám theo giấy lần trước ạ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em đến theo hẹn để khám sức khỏe ạ.",
+            "feedbackVi": "Lời đầu khớp với cả việc có hẹn và mục đích của lượt đến."
+          },
+          "vocabRefs": [
+            "voc_kham_benh_f69d3385",
+            "voc_kham_suc_khoe_79297f68",
+            "voc_tai_kham_b9fa1d56"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_sg_l2_clinic_visit/P002",
+      "theme": "Bộ phận cơ thể",
+      "mode": "Tái tạo",
+      "learningOutcome": "Hỏi đúng người và đúng quầy khi đăng ký.",
+      "newVocabIds": [
+        "voc_nguoi_benh_722276d5",
+        "voc_dieu_duong_ce386685",
+        "voc_y_ta_c64e16bb",
+        "voc_le_tan_c143fcae",
+        "voc_tiep_nhan_91144e82",
+        "voc_quay_dang_ky_2ef44226",
+        "voc_dang_ky_kham_75100cef",
+        "voc_lich_kham_cec2cfa4"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Quầy tiếp nhận",
+          "learningOutcome": "Hỏi đúng người và đúng quầy khi đăng ký.",
+          "visual": {
+            "description": "Lễ tân đang hướng dẫn Alex; một điều dưỡng đang làm việc phía trong.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "lễ tân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn đăng ký khám. Em hỏi điều dưỡng đang làm việc trong phòng được không chị?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Chị là lễ tân ở quầy đăng ký, chị tiếp nhận thông tin trước. Lịch khám hiện còn một giờ vào buổi chiều."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy y tá trong phòng chưa cần gặp em lúc này ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Đúng, người bệnh đăng ký ở đây trước. Sau đó người trong phòng sẽ gọi khi đến lượt."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nguoi_benh_722276d5",
+            "voc_dieu_duong_ce386685",
+            "voc_y_ta_c64e16bb",
+            "voc_le_tan_c143fcae",
+            "voc_tiep_nhan_91144e82",
+            "voc_quay_dang_ky_2ef44226",
+            "voc_dang_ky_kham_75100cef",
+            "voc_lich_kham_cec2cfa4"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P002-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ai nghe trước?",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Alex vừa tới, chưa ghi tên.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "lễ tân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ở lượt đầu, Alex cung cấp thông tin cho ai?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lễ tân."
+              },
+              {
+                "id": "o2",
+                "textVi": "Điều dưỡng trong phòng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người bệnh đang chờ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Lễ tân.",
+            "feedbackVi": "Người ở quầy nói mình phụ trách nhận thông tin trước."
+          },
+          "vocabRefs": [
+            "voc_nguoi_benh_722276d5",
+            "voc_dieu_duong_ce386685",
+            "voc_le_tan_c143fcae"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tên của bảng giờ",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Bảng trên quầy ghi những giờ còn trống.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "lễ tân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào chỉ bảng những khung giờ cơ sở nhận khám?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Quầy đăng ký"
+              },
+              {
+                "id": "o2",
+                "textVi": "Tiếp nhận"
+              },
+              {
+                "id": "o3",
+                "textVi": "Lịch khám"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Lịch khám",
+            "feedbackVi": "“Lịch khám” nêu các giờ; quầy là địa điểm."
+          },
+          "vocabRefs": [
+            "voc_tiep_nhan_91144e82",
+            "voc_quay_dang_ky_2ef44226",
+            "voc_lich_kham_cec2cfa4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi một giờ còn trống",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex chỉ đến được sau buổi trưa.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "lễ tân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “buổi chiều”, “còn giờ nào”, “chị cho em hỏi” để tạo câu hỏi lịch sự.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị còn buổi chiều nào hỏi em giờ ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị cho em hỏi buổi chiều còn giờ nào ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Buổi chiều cho em hỏi chị còn giờ nào em ạ?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chị cho em hỏi buổi chiều còn giờ nào ạ?",
+            "feedbackVi": "Câu mở lời lịch sự rồi hỏi thời điểm cần kiểm tra."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Việc của từng vị trí",
+          "learningOutcome": "Dựa vào nội dung cảnh để xử lý một chi tiết cụ thể.",
+          "visual": {
+            "description": "Quầy và phòng trong có biển khác nhau.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "lễ tân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu chỉ cần báo họ tên, Alex nên đến chỗ nào theo lời lễ tân?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phòng trong nơi điều dưỡng đang làm việc."
+              },
+              {
+                "id": "o2",
+                "textVi": "Quầy đăng ký của lễ tân."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phòng khám trước khi được gọi tên."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Quầy đăng ký của lễ tân.",
+            "feedbackVi": "Lễ tân tiếp nhận thông tin ở quầy đăng ký trước."
+          },
+          "vocabRefs": [
+            "voc_nguoi_benh_722276d5",
+            "voc_tiep_nhan_91144e82"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi sang buổi sáng",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Giờ chiều đã kín, nhưng Alex có thể trở lại sáng ngày kia.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "lễ tân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Lịch chiều đã kín và Alex chỉ rảnh sáng ngày kia. Alex hỏi thế nào để kiểm tra còn lịch không?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị cho em giờ chiều hôm nay như cũ nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị gọi y tá ra đăng ký cho em ngay được không?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ngày kia buổi sáng có giờ nào còn trống không chị?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ngày kia buổi sáng có giờ nào còn trống không chị?",
+            "feedbackVi": "Câu hỏi nêu cả ngày và buổi mới để tránh nhầm lịch."
+          },
+          "vocabRefs": [
+            "voc_y_ta_c64e16bb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_sg_l2_clinic_visit/P003",
+      "theme": "Bộ phận cơ thể",
+      "mode": "Biến đổi",
+      "learningOutcome": "Phân biệt giấy tờ và trình bày thứ tự di chuyển trong cơ sở.",
+      "newVocabIds": [
+        "voc_phieu_kham_bba1ff95",
+        "voc_so_kham_9805d08e",
+        "voc_ho_so_benh_8de9e031",
+        "voc_don_thuoc_d273e460",
+        "voc_the_bao_hiem_47e40eb1",
+        "voc_phong_cho_5f0f6f48",
+        "voc_phong_kham_benh_1a74087c",
+        "voc_khoa_5b3997be"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Từ quầy đến phòng chờ",
+          "learningOutcome": "Phân biệt giấy tờ và trình bày thứ tự di chuyển trong cơ sở.",
+          "visual": {
+            "description": "Phiếu mẫu và biển hai khoa được trình bày bằng chữ.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Anh cho chị xem thẻ bảo hiểm và sổ khám cũ để đối chiếu hồ sơ bệnh nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em có đơn thuốc lần trước. Tờ nào cho biết hôm nay em khám ở khoa nào ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Phiếu khám mới có số phòng khám bệnh và tên khoa. Anh nhận phiếu rồi qua phòng chờ cạnh phòng số ba."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_phieu_kham_bba1ff95",
+            "voc_so_kham_9805d08e",
+            "voc_ho_so_benh_8de9e031",
+            "voc_don_thuoc_d273e460",
+            "voc_the_bao_hiem_47e40eb1",
+            "voc_phong_cho_5f0f6f48",
+            "voc_phong_kham_benh_1a74087c",
+            "voc_khoa_5b3997be"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Vị trí chờ",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Hành lang mẫu gồm ba phòng và một chỗ ngồi cạnh phòng số ba.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo lời hướng dẫn, Alex nên chờ ở đâu sau khi nhận phiếu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trong phòng số một."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ngay tại quầy để xin thêm phiếu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Khu ngồi cạnh phòng số ba."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Khu ngồi cạnh phòng số ba.",
+            "feedbackVi": "Nhân viên đã chỉ phòng chờ ở cạnh phòng số ba."
+          },
+          "vocabRefs": [
+            "voc_phong_cho_5f0f6f48"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giấy chỉ vị trí",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Alex cần chứng từ ghi tên khoa và số phòng của lượt hôm nay.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex cần tên khoa và số phòng khám hôm nay. Alex cần xem tờ nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thẻ bảo hiểm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phiếu khám mới."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đơn thuốc lần trước."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Phiếu khám mới.",
+            "feedbackVi": "Thông tin của lượt hôm nay nằm trên phiếu mới."
+          },
+          "vocabRefs": [
+            "voc_phieu_kham_bba1ff95",
+            "voc_don_thuoc_d273e460",
+            "voc_the_bao_hiem_47e40eb1",
+            "voc_khoa_5b3997be"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhắc lại thứ tự",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex nhắn cho người đi cùng về hai bước ở sảnh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “qua phòng chờ”, “nhận phiếu”, “rồi” theo lời nhân viên.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhận phiếu rồi qua phòng chờ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Qua phòng chờ rồi mới nhận phiếu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đến phòng chờ rồi nhận thẻ bảo hiểm mới."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nhận phiếu rồi qua phòng chờ.",
+            "feedbackVi": "Theo quầy, người bệnh lấy phiếu trước."
+          },
+          "vocabRefs": [
+            "voc_the_bao_hiem_47e40eb1",
+            "voc_phong_cho_5f0f6f48"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xác định mục đích đưa giấy",
+          "learningOutcome": "Dựa vào nội dung cảnh để xử lý một chi tiết cụ thể.",
+          "visual": {
+            "description": "Nhân viên xin xem thẻ và sổ trước khi cấp phiếu.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhân viên muốn làm gì với hai giấy này?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ghi hướng dùng của thuốc cũ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chỉ đường ra bến xe."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đối chiếu thông tin đã có."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Đối chiếu thông tin đã có.",
+            "feedbackVi": "Nhân viên nói cần xem để đối chiếu hồ sơ."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi phòng chờ",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Tin mới báo phòng chờ cạnh số ba tạm đóng, chuyển sang đối diện phòng số năm.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phòng chờ cạnh phòng số ba tạm đóng. Nhân viên hướng dẫn sang khu ngồi đối diện phòng số năm. Alex nhắn gì cho người đi cùng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bạn vào thẳng phòng số năm thay mình nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mình chờ đối diện phòng số năm nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình vẫn chờ cạnh phòng số ba nhé."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mình chờ đối diện phòng số năm nhé.",
+            "feedbackVi": "“Đối diện” nêu vị trí chờ; số năm dùng để làm mốc."
+          },
+          "vocabRefs": [
+            "voc_phong_cho_5f0f6f48"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_sg_l2_clinic_visit/P004",
+      "theme": "Bộ phận cơ thể",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Chỉ chính xác bộ phận cơ thể và hỏi lại nơi cần đến.",
+      "newVocabIds": [
+        "voc_chuyen_khoa_37d53edf",
+        "voc_thuoc_ke_don_0f3ec4dd",
+        "voc_co_the_59842094",
+        "voc_dau_e94c351c",
+        "voc_mat_e65ac20b",
+        "voc_mat_d66e3093",
+        "voc_tai_a3f73f9d",
+        "voc_mui_c414d79e"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chỉ vào sơ đồ",
+          "learningOutcome": "Chỉ chính xác bộ phận cơ thể và hỏi lại nơi cần đến.",
+          "visual": {
+            "description": "Sơ đồ đầu và mặt tại bàn hướng dẫn. Tờ nhắc riêng về các loại giấy nằm bên cạnh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên hướng dẫn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Trên sơ đồ cơ thể, em chỉ vào khoảng giữa mắt và tai, bên phải mặt. Chỗ đó gần bên đầu, không phải mũi."
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Anh có thể nói lại như vậy khi vào phòng. Nếu chưa biết chuyên khoa nào, anh hỏi người ở bàn hướng dẫn."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em còn có tờ ghi “thuốc kê đơn”. Em có cần đưa cả tờ đó không ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Anh có thể cho nhân viên xem tờ giấy và hỏi họ cần thông tin gì."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_chuyen_khoa_37d53edf",
+            "voc_thuoc_ke_don_0f3ec4dd",
+            "voc_co_the_59842094",
+            "voc_dau_e94c351c",
+            "voc_mat_e65ac20b",
+            "voc_mat_d66e3093",
+            "voc_tai_a3f73f9d",
+            "voc_mui_c414d79e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P004-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khoanh vùng vị trí",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Sơ đồ có mốc mắt, tai, mũi ở hai phía.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên hướng dẫn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex chỉ vào vị trí nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cả hai tai cùng lúc."
+              },
+              {
+                "id": "o2",
+                "textVi": "Một vùng bên phải, giữa mắt và tai."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vùng ngay ở đầu mũi."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Một vùng bên phải, giữa mắt và tai.",
+            "feedbackVi": "Alex mô tả vùng nằm giữa hai mốc ở cùng một bên."
+          },
+          "vocabRefs": [
+            "voc_dau_e94c351c",
+            "voc_mat_d66e3093",
+            "voc_tai_a3f73f9d",
+            "voc_mui_c414d79e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tên loại thông tin",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Sơ đồ ở quầy và bảng phân nhóm phòng được đặt cạnh nhau.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên hướng dẫn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Từ nào chỉ lĩnh vực khám theo nhóm chuyên môn, thay vì tên một bộ phận?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chuyên khoa"
+              },
+              {
+                "id": "o2",
+                "textVi": "Mũi"
+              },
+              {
+                "id": "o3",
+                "textVi": "Mặt"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chuyên khoa",
+            "feedbackVi": "“Chuyên khoa” dùng để hỏi về nhóm chuyên môn ở cơ sở."
+          },
+          "vocabRefs": [
+            "voc_chuyen_khoa_37d53edf",
+            "voc_mat_e65ac20b",
+            "voc_mui_c414d79e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P004-S04",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Phân biệt tiếng viết",
+          "learningOutcome": "Phân biệt cách ghi tiếng trong từ ngữ dùng ở cảnh.",
+          "visual": {
+            "description": "Hai thẻ “mắt” và “mặt” nằm cạnh sơ đồ.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên hướng dẫn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đọc hai thẻ “mắt” và “mặt”. Tiếng nào có dấu sắc?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "mặt"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả hai đều có dấu sắc."
+              },
+              {
+                "id": "o3",
+                "textVi": "mắt"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "mắt",
+            "feedbackVi": "“Mắt” có dấu sắc; “mặt” có dấu nặng."
+          },
+          "vocabRefs": [
+            "voc_mat_e65ac20b",
+            "voc_mat_d66e3093"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "written_form_identification"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép mô tả vị trí",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex muốn dùng “bên phải” và hai mốc để tránh nhầm.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên hướng dẫn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sắp các ý “ở bên phải mặt”, “chỗ em muốn chỉ”, “giữa mắt và tai”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mắt và tai ở giữa chỗ em chỉ bên phải mũi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chỗ em muốn chỉ ở bên phải mặt, giữa mắt và tai."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chỗ em muốn chỉ ở bên trái mặt, giữa mắt và tai."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chỗ em muốn chỉ ở bên phải mặt, giữa mắt và tai.",
+            "feedbackVi": "Câu nêu bên trước rồi thu hẹp vị trí bằng hai mốc."
+          },
+          "vocabRefs": [
+            "voc_mat_e65ac20b",
+            "voc_mat_d66e3093",
+            "voc_tai_a3f73f9d",
+            "voc_mui_c414d79e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi sang tai trái",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Lần này nhân vật chỉ ngay tai trái; người ở bàn hỏi muốn nói vị trí nào.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên hướng dẫn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Lần này Alex chỉ ngay tai trái. Khi được hỏi vị trí, Alex nói gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em muốn chỉ vào tai trái ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn chỉ mắt trái ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em muốn chỉ tai phải ạ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em muốn chỉ vào tai trái ạ.",
+            "feedbackVi": "Lời đáp giữ được đặc điểm mới ở cả hai phần."
+          },
+          "vocabRefs": [
+            "voc_mat_d66e3093",
+            "voc_tai_a3f73f9d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_sg_l2_clinic_visit/P005",
+      "theme": "Triệu chứng và thời điểm",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Gắn từ chỉ bộ phận với cảm giác và chia thông tin theo thời điểm.",
+      "newVocabIds": [
+        "voc_mieng_61faea33",
+        "voc_hong_b1f2e725",
+        "voc_co_ac338a85",
+        "voc_bung_824cc137",
+        "voc_lung_0edc648e",
+        "voc_tay_b3f758cd",
+        "voc_chan_8b824c9e",
+        "voc_ban_tay_deac3a81"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Mô tả từng chỗ",
+          "learningOutcome": "Gắn từ chỉ bộ phận với cảm giác và chia thông tin theo thời điểm.",
+          "visual": {
+            "description": "Sơ đồ thân người để Alex chỉ chỗ đang thấy khó chịu.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "bác sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Anh chỉ giúp tôi từng chỗ trên hình. Miệng và họng có khó chịu không?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em thấy khó chịu ở họng từ tối qua, còn miệng thì bình thường. Sáng nay em mới thấy cổ và lưng cứng."
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Còn bụng, tay, chân thì sao?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Bụng và chân bình thường. Bàn tay phải khó chịu khi em cầm túi, nhưng chỗ còn lại của tay thì không."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_mieng_61faea33",
+            "voc_hong_b1f2e725",
+            "voc_co_ac338a85",
+            "voc_bung_824cc137",
+            "voc_lung_0edc648e",
+            "voc_tay_b3f758cd",
+            "voc_chan_8b824c9e",
+            "voc_ban_tay_deac3a81"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P005-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mốc tối qua",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Phiếu có cột “tối qua” và “sáng nay”.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "bác sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khó chịu ở đâu được Alex kể từ mốc sớm hơn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ở họng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ở cổ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ở lưng."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ở họng.",
+            "feedbackVi": "Alex dùng “từ tối qua” cho họng, còn cổ và lưng được nhắc từ sáng."
+          },
+          "vocabRefs": [
+            "voc_hong_b1f2e725",
+            "voc_co_ac338a85",
+            "voc_lung_0edc648e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tay hay bàn tay?",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Alex đang cầm quai túi và chỉ đúng phần chạm quai.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "bác sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào khoanh vùng hẹp hơn so với nói cả tay?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lưng"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chân"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bàn tay"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bàn tay",
+            "feedbackVi": "Bàn tay là một phần của tay; dùng cụm này thì vị trí cụ thể hơn."
+          },
+          "vocabRefs": [
+            "voc_lung_0edc648e",
+            "voc_tay_b3f758cd",
+            "voc_chan_8b824c9e",
+            "voc_ban_tay_deac3a81"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đặt mốc thời gian",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex muốn nói lại về cổ và lưng trong một câu.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "bác sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “cổ và lưng”, “từ sáng nay”, “em thấy cứng ở”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em thấy cứng ở bụng và chân từ tối qua."
+              },
+              {
+                "id": "o2",
+                "textVi": "Từ sáng nay, em thấy cứng ở cổ và lưng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em thấy từ cổ và lưng, sáng nay ở cứng."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Từ sáng nay, em thấy cứng ở cổ và lưng.",
+            "feedbackVi": "Câu giữ đúng vị trí và mốc thời gian của lượt kể."
+          },
+          "vocabRefs": [
+            "voc_co_ac338a85",
+            "voc_bung_824cc137",
+            "voc_lung_0edc648e",
+            "voc_chan_8b824c9e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách thông tin bình thường",
+          "learningOutcome": "Dựa vào nội dung cảnh để xử lý một chi tiết cụ thể.",
+          "visual": {
+            "description": "Bác sĩ đánh dấu những chỗ Alex nói không khó chịu.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "bác sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cặp nào được Alex nói rõ là bình thường trong câu trả lời cuối?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bụng và chân."
+              },
+              {
+                "id": "o2",
+                "textVi": "Họng và lưng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bàn tay và cổ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bụng và chân.",
+            "feedbackVi": "Alex đối chiếu bụng và chân với bàn tay phải."
+          },
+          "vocabRefs": [
+            "voc_hong_b1f2e725",
+            "voc_co_ac338a85",
+            "voc_bung_824cc137",
+            "voc_lung_0edc648e",
+            "voc_tay_b3f758cd",
+            "voc_chan_8b824c9e",
+            "voc_ban_tay_deac3a81"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi thời điểm và bên",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Bạn đi cùng muốn kể về chính mình: bàn tay trái chỉ khó chịu từ trưa nay.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "bác sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người đi cùng thấy khó chịu ở bàn tay trái từ trưa nay. Người ấy báo với bác sĩ thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Từ tối qua, em thấy khó chịu ở bàn tay trái."
+              },
+              {
+                "id": "o2",
+                "textVi": "Từ trưa nay, em thấy khó chịu ở bàn tay phải."
+              },
+              {
+                "id": "o3",
+                "textVi": "Từ trưa nay, em thấy khó chịu ở bàn tay trái."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Từ trưa nay, em thấy khó chịu ở bàn tay trái.",
+            "feedbackVi": "Cần sửa cả thời điểm và bên, giữ cách diễn đạt vị trí."
+          },
+          "vocabRefs": [
+            "voc_tay_b3f758cd",
+            "voc_ban_tay_deac3a81"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_sg_l2_clinic_visit/P006",
+      "theme": "Triệu chứng và thời điểm",
+      "mode": "Tái tạo",
+      "learningOutcome": "Phân biệt vùng cơ thể gần nhau và diễn đạt khi nào cảm giác xuất hiện.",
+      "newVocabIds": [
+        "voc_ban_chan_0fccfbba",
+        "voc_canh_tay_825d381d",
+        "voc_dau_goi_0890c853",
+        "voc_khop_4ab5a615",
+        "voc_rang_9cc63079",
+        "voc_ham_08feabe8",
+        "voc_da_581cc856",
+        "voc_tim_c00af369"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chỉ vị trí khi cử động",
+          "learningOutcome": "Phân biệt vùng cơ thể gần nhau và diễn đạt khi nào cảm giác xuất hiện.",
+          "visual": {
+            "description": "Thẻ hình chân, tay và khuôn mặt ở bàn trao đổi.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "bác sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Trên hình, anh đánh dấu bàn chân hay đầu gối? Có thấy khó chịu ở khớp khi cử động không?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Đầu gối ạ, nhất là lúc lên cầu thang. Em từng đánh dấu cánh tay và một chỗ trên da ở phiếu cũ, nhưng hôm nay chỉ muốn nói về đầu gối."
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Vậy tôi ghi theo phiếu mới. Các thẻ răng, hàm và tim ở khay khác, anh không cần chọn thêm nếu không muốn báo gì ở đó."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ban_chan_0fccfbba",
+            "voc_canh_tay_825d381d",
+            "voc_dau_goi_0890c853",
+            "voc_khop_4ab5a615",
+            "voc_rang_9cc63079",
+            "voc_ham_08feabe8",
+            "voc_da_581cc856",
+            "voc_tim_c00af369"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P006-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phiếu mới ghi gì?",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Phiếu cũ và mới đặt cạnh nhau.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "bác sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hôm nay Alex muốn tập trung nói về vùng nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cánh tay."
+              },
+              {
+                "id": "o2",
+                "textVi": "Một chỗ trên da."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đầu gối."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Đầu gối.",
+            "feedbackVi": "Alex nói hai vị trí sau thuộc phiếu cũ."
+          },
+          "vocabRefs": [
+            "voc_canh_tay_825d381d",
+            "voc_dau_goi_0890c853",
+            "voc_da_581cc856"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hai từ gần nghĩa về vị trí",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Hai hình tách phần dưới chân chạm đất và khớp ở giữa chân.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "bác sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Từ nào gọi phần chân chạm mặt đất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cánh tay"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bàn chân"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đầu gối"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bàn chân",
+            "feedbackVi": "Bàn chân là phần cuối của chân, khác khớp ở giữa chân."
+          },
+          "vocabRefs": [
+            "voc_ban_chan_0fccfbba",
+            "voc_canh_tay_825d381d",
+            "voc_dau_goi_0890c853",
+            "voc_khop_4ab5a615"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nêu hoàn cảnh xuất hiện",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex muốn câu trả lời có phần “nhất là”.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "bác sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “ở đầu gối”, “lúc lên cầu thang” và “em thấy khó chịu”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em thấy khó chịu ở đầu gối, nhất là lúc lên cầu thang."
+              },
+              {
+                "id": "o2",
+                "textVi": "Lúc lên cầu thang ở đầu gối, em thấy khó chịu nhất là."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em thấy khó chịu ở cánh tay, nhất là lúc leo cầu thang."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em thấy khó chịu ở đầu gối, nhất là lúc lên cầu thang.",
+            "feedbackVi": "Câu gắn đúng cảm giác với địa điểm trên cơ thể và hoạt động."
+          },
+          "vocabRefs": [
+            "voc_canh_tay_825d381d",
+            "voc_dau_goi_0890c853"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghi đúng dấu trên phiếu",
+          "learningOutcome": "Dựa vào nội dung cảnh để xử lý một chi tiết cụ thể.",
+          "visual": {
+            "description": "Có một ô cho lần cũ và một ô cho hôm nay.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "bác sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ở ô hôm nay, Alex nên bỏ những dấu cũ nào để phiếu khớp lời kể?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đầu gối và bàn chân."
+              },
+              {
+                "id": "o2",
+                "textVi": "Răng và hàm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cánh tay và vùng da."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cánh tay và vùng da.",
+            "feedbackVi": "Cánh tay và vùng da thuộc phiếu trước, không phải trọng tâm hôm nay."
+          },
+          "vocabRefs": [
+            "voc_ban_chan_0fccfbba",
+            "voc_canh_tay_825d381d",
+            "voc_dau_goi_0890c853",
+            "voc_khop_4ab5a615",
+            "voc_rang_9cc63079",
+            "voc_ham_08feabe8",
+            "voc_da_581cc856"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi sang lúc nhai",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Một người khác chỉ hàm và nói chỉ thấy khó chịu khi nhai.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "bác sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một người khác thấy khó chịu ở hàm khi nhai. Người ấy nói thế nào để nêu rõ cả vị trí và hoàn cảnh?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em thấy khó chịu ở răng cả ngày."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em thấy khó chịu ở hàm, nhất là khi nhai."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em khó chịu ở đầu gối khi lên cầu thang."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Em thấy khó chịu ở hàm, nhất là khi nhai.",
+            "feedbackVi": "Câu theo mẫu “ở đâu, nhất là khi nào” và dùng đúng dữ kiện mới."
+          },
+          "vocabRefs": [
+            "voc_dau_goi_0890c853",
+            "voc_rang_9cc63079",
+            "voc_ham_08feabe8"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_sg_l2_clinic_visit/P007",
+      "theme": "Triệu chứng và thời điểm",
+      "mode": "Biến đổi",
+      "learningOutcome": "Tách lời kể về triệu chứng khỏi phỏng đoán về cơ quan.",
+      "newVocabIds": [
+        "voc_phoi_9473c2db",
+        "voc_da_day_0e6f711d",
+        "voc_xuong_song_d029c72a",
+        "voc_trieu_chung_7a0dc383",
+        "voc_dau_hieu_71b0a344",
+        "voc_dau_a4d36fd6",
+        "voc_dau_dau_859daced",
+        "voc_dau_bung_d4677f0c"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc phiếu mô tả",
+          "learningOutcome": "Tách lời kể về triệu chứng khỏi phỏng đoán về cơ quan.",
+          "visual": {
+            "description": "Phiếu hư cấu có ô ghi cảm giác và sơ đồ cơ quan.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "bác sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em bị đau đầu từ sáng, còn đau bụng thì mới xuất hiện sau bữa trưa. Hai triệu chứng này em ghi vào đâu ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Anh ghi ở ô mô tả cảm giác. Anh chỉ cần nói chỗ đau, chưa cần tự đoán do dạ dày, phổi hay xương sống."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy cụm “dấu hiệu quan sát được” ở mục bên cạnh là phần khác phải không ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Đúng, phần anh đang điền chỉ cần ghi điều anh cảm thấy và thời điểm."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_phoi_9473c2db",
+            "voc_da_day_0e6f711d",
+            "voc_xuong_song_d029c72a",
+            "voc_trieu_chung_7a0dc383",
+            "voc_dau_hieu_71b0a344",
+            "voc_dau_a4d36fd6",
+            "voc_dau_dau_859daced",
+            "voc_dau_bung_d4677f0c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P007-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cảm giác đến sau",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Mốc sáng và sau bữa trưa được ghi riêng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "bác sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo lời Alex, cảm giác nào bắt đầu muộn hơn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cả hai bắt đầu cùng lúc."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đau bụng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đau đầu."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Đau bụng.",
+            "feedbackVi": "Alex nói đau đầu từ sáng, đau bụng mới sau bữa trưa."
+          },
+          "vocabRefs": [
+            "voc_dau_a4d36fd6",
+            "voc_dau_dau_859daced",
+            "voc_dau_bung_d4677f0c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tên ô cần điền",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Phiếu có mục tên cơ quan và mục ghi điều người bệnh cảm thấy.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "bác sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu kể hai cảm giác mình đang có, mục nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Triệu chứng"
+              },
+              {
+                "id": "o2",
+                "textVi": "Tên cơ quan"
+              },
+              {
+                "id": "o3",
+                "textVi": "Số phòng"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Triệu chứng",
+            "feedbackVi": "Nhân vật được hướng dẫn điền điều cảm thấy vào phần mô tả."
+          },
+          "vocabRefs": [
+            "voc_trieu_chung_7a0dc383"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối hai mốc",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex muốn một câu phân biệt thời điểm xuất hiện của hai cảm giác.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "bác sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chọn câu dùng “còn” để giữ đúng đối chiếu trên phiếu.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em đau bụng từ sáng, còn đau đầu thì sau bữa trưa mới bắt đầu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em đau đầu và đau bụng cùng một lúc sau bữa trưa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em đau đầu từ sáng, còn đau bụng thì sau bữa trưa mới bắt đầu."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Em đau đầu từ sáng, còn đau bụng thì sau bữa trưa mới bắt đầu.",
+            "feedbackVi": "“Còn” chuyển sang cảm giác thứ hai mà không trộn hai mốc."
+          },
+          "vocabRefs": [
+            "voc_dau_a4d36fd6",
+            "voc_dau_dau_859daced",
+            "voc_dau_bung_d4677f0c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tóm tắt điều đã biết",
+          "learningOutcome": "Dựa vào nội dung cảnh để xử lý một chi tiết cụ thể.",
+          "visual": {
+            "description": "Bạn Alex định ghi “do dạ dày” vào phiếu thay bạn.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "bác sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo yêu cầu của người tiếp nhận, phần này nên giữ chi tiết nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Kết luận cho cả hai cảm giác."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chỗ đau và thời điểm xuất hiện."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tên cơ quan được đoán là nguyên nhân."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chỗ đau và thời điểm xuất hiện.",
+            "feedbackVi": "Phiếu đang thu thập mô tả, còn nguyên nhân chưa có trong cảnh."
+          },
+          "vocabRefs": [
+            "voc_da_day_0e6f711d",
+            "voc_dau_a4d36fd6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi người và đổi mốc",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Bạn đi cùng chỉ đau đầu từ tối qua, không nói có đau bụng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "bác sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người đi cùng chỉ đau đầu từ tối qua. Người ấy điền câu nào vào mục triệu chứng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em bị đau đầu từ tối qua ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Alex đau đầu và đau bụng từ sáng ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em bị đau bụng sau bữa trưa ạ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em bị đau đầu từ tối qua ạ.",
+            "feedbackVi": "Thông tin mới cần giữ đúng người, cảm giác và mốc đã cho."
+          },
+          "vocabRefs": [
+            "voc_dau_a4d36fd6",
+            "voc_dau_dau_859daced",
+            "voc_dau_bung_d4677f0c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_sg_l2_clinic_visit/P008",
+      "theme": "Đăng ký khám",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đọc câu hỏi lúc đăng ký và xác nhận thông tin đau, sốt đã ghi.",
+      "newVocabIds": [
+        "voc_dau_hong_330c1c06",
+        "voc_dau_rang_81879846",
+        "voc_dau_lung_39eec4e5",
+        "voc_dau_nguc_3b5a6e41",
+        "voc_dau_tai_63ffb310",
+        "voc_dau_khop_c67be7e2",
+        "voc_sot_0b3d54e7",
+        "voc_sot_cao_3de6da52"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Lý do đăng ký",
+          "learningOutcome": "Đọc câu hỏi lúc đăng ký và xác nhận thông tin đau, sốt đã ghi.",
+          "visual": {
+            "description": "Quầy có thẻ minh họa các cụm thường bị đọc nhầm.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Phiếu hôm nay có mục đau họng, đau răng, đau lưng, đau ngực, đau tai và đau khớp. Anh muốn ghi mục nào?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em ghi đau họng từ tối hôm qua. Sáng nay em có sốt, nhưng em chưa nói là sốt cao."
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Vậy chị ghi hai điều anh đã kể và giữ nguyên mốc cho từng điều."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dau_hong_330c1c06",
+            "voc_dau_rang_81879846",
+            "voc_dau_lung_39eec4e5",
+            "voc_dau_nguc_3b5a6e41",
+            "voc_dau_tai_63ffb310",
+            "voc_dau_khop_c67be7e2",
+            "voc_sot_0b3d54e7",
+            "voc_sot_cao_3de6da52"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P008-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tìm cặp đã kể",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Hai ô trên phiếu đang chờ đánh dấu.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ngoài việc sốt, Alex đã báo vị trí đau nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Họng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Răng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tai."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Họng.",
+            "feedbackVi": "Alex nói đau họng từ tối hôm qua."
+          },
+          "vocabRefs": [
+            "voc_dau_hong_330c1c06",
+            "voc_sot_0b3d54e7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mức độ đã xác nhận",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Trên phiếu có hai ô tách riêng mô tả chung và mức độ cao.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cách ghi nào phù hợp với mức độ Alex đã thực sự nêu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Có sốt cao."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chưa từng sốt."
+              },
+              {
+                "id": "o3",
+                "textVi": "Có sốt."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Có sốt.",
+            "feedbackVi": "Alex báo sốt và nói rõ chưa xác nhận mức độ cao."
+          },
+          "vocabRefs": [
+            "voc_sot_0b3d54e7",
+            "voc_sot_cao_3de6da52"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối thông tin thành một câu",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Nhân viên muốn đọc lại hai mốc trước khi lưu.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “từ tối hôm qua”, “sáng nay”, “đau họng” và “có sốt”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Anh sốt cao và đau răng tối hôm qua, đúng không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Anh đau họng từ tối hôm qua và có sốt sáng nay, đúng không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Anh sốt từ tối hôm qua và đau họng sáng nay, đúng không ạ?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Anh đau họng từ tối hôm qua và có sốt sáng nay, đúng không ạ?",
+            "feedbackVi": "Câu hỏi giữ mốc của từng điều và xin xác nhận lại."
+          },
+          "vocabRefs": [
+            "voc_dau_hong_330c1c06",
+            "voc_dau_rang_81879846",
+            "voc_sot_0b3d54e7",
+            "voc_sot_cao_3de6da52"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P008-S05",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Đọc chữ dễ nhầm",
+          "learningOutcome": "Phân biệt cách ghi tiếng trong từ ngữ dùng ở cảnh.",
+          "visual": {
+            "description": "Thẻ có cặp “đau tai” và “đau tay”.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đọc hai cụm “đau tai” và “đau tay”. Tiếng nào viết với i ở cuối và gọi bộ phận dùng để nghe?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "tai"
+              },
+              {
+                "id": "o2",
+                "textVi": "tay"
+              },
+              {
+                "id": "o3",
+                "textVi": "đau"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "tai",
+            "feedbackVi": "“Tai” kết thúc bằng i, khác “tay” kết thúc bằng y."
+          },
+          "vocabRefs": [
+            "voc_dau_tai_63ffb310"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "written_form_identification"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thay đổi câu trả lời",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Người đến sau báo đau tai từ sáng và nói mình không sốt.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người đến sau nói mình đau tai từ sáng và không sốt. Nhân viên xác nhận thế nào để giữ đúng cả hai chi tiết?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Anh đau họng từ tối qua và sốt sáng nay, đúng không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Anh đau tai và sốt cao từ sáng, đúng không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Anh đau tai từ sáng và không sốt, đúng không ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Anh đau tai từ sáng và không sốt, đúng không ạ?",
+            "feedbackVi": "Câu hỏi lặp đúng vị trí, mốc và tình trạng sốt của lượt mới."
+          },
+          "vocabRefs": [
+            "voc_dau_hong_330c1c06",
+            "voc_dau_tai_63ffb310",
+            "voc_sot_0b3d54e7",
+            "voc_sot_cao_3de6da52"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_sg_l2_clinic_visit/P009",
+      "theme": "Đăng ký khám",
+      "mode": "Tái tạo",
+      "learningOutcome": "Chọn từ mô tả rõ kiểu ho và các cảm giác đi kèm.",
+      "newVocabIds": [
+        "voc_ho_623aed28",
+        "voc_ho_khan_162d3ee8",
+        "voc_ho_co_dom_1a467223",
+        "voc_hat_hoi_6092166a",
+        "voc_so_mui_cff43e3c",
+        "voc_nghet_mui_41d96712",
+        "voc_chong_mat_42ea6d88",
+        "voc_buon_non_9297d611"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc từng lựa chọn",
+          "learningOutcome": "Chọn từ mô tả rõ kiểu ho và các cảm giác đi kèm.",
+          "visual": {
+            "description": "Nhân viên đọc các mục trên phiếu để Alex chọn điều mình đã trải qua.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Mục ho có hai cách ghi: ho khan hoặc ho có đờm. Anh thấy cách nào đúng với mình?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em ho khan từ hôm qua, sáng nay mới hắt hơi. Em nghẹt mũi, nhưng không sổ mũi."
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Chị ghi vậy nhé. Còn hai ô chóng mặt và buồn nôn, anh có muốn bổ sung gì không?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Không ạ, cả hai ô đó em để trống."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ho_623aed28",
+            "voc_ho_khan_162d3ee8",
+            "voc_ho_co_dom_1a467223",
+            "voc_hat_hoi_6092166a",
+            "voc_so_mui_cff43e3c",
+            "voc_nghet_mui_41d96712",
+            "voc_chong_mat_42ea6d88",
+            "voc_buon_non_9297d611"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P009-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chuyện mới sáng nay",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Phiếu chia mốc hôm qua và sáng nay.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Việc nào Alex nói chỉ mới xuất hiện sáng nay?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ho khan."
+              },
+              {
+                "id": "o2",
+                "textVi": "Sổ mũi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hắt hơi."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Hắt hơi.",
+            "feedbackVi": "Ho khan bắt đầu trước; Alex phủ nhận sổ mũi."
+          },
+          "vocabRefs": [
+            "voc_ho_623aed28",
+            "voc_ho_khan_162d3ee8",
+            "voc_hat_hoi_6092166a",
+            "voc_so_mui_cff43e3c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xác định kiểu ho",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Hai ô cho kiểu ho không có đờm và kiểu có đờm.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào mô tả kiểu ho không có đờm mà Alex đã chọn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nghẹt mũi"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ho khan"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ho có đờm"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ho khan",
+            "feedbackVi": "Trong phiếu, “ho khan” đối lập với “ho có đờm”."
+          },
+          "vocabRefs": [
+            "voc_ho_623aed28",
+            "voc_ho_khan_162d3ee8",
+            "voc_ho_co_dom_1a467223",
+            "voc_nghet_mui_41d96712"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P009-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nêu sự phân biệt",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex muốn ghép hai từ về mũi vào cùng một câu.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “em nghẹt mũi”, “nhưng không” và “sổ mũi”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em nghẹt mũi nhưng không sổ mũi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em sổ mũi nhưng không nghẹt mũi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em không nghẹt mũi và cũng không sổ mũi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em nghẹt mũi nhưng không sổ mũi.",
+            "feedbackVi": "Câu giữ một điều có và một điều không có."
+          },
+          "vocabRefs": [
+            "voc_so_mui_cff43e3c",
+            "voc_nghet_mui_41d96712"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Không tự điền thêm",
+          "learningOutcome": "Dựa vào nội dung cảnh để xử lý một chi tiết cụ thể.",
+          "visual": {
+            "description": "Hai ô cuối chưa được đánh dấu.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhân viên nên để trống hai mục nào theo lời Alex?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ho và hắt hơi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nghẹt mũi và ho khan."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chóng mặt và buồn nôn."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chóng mặt và buồn nôn.",
+            "feedbackVi": "Alex trả lời trực tiếp rằng không thêm hai mục cuối."
+          },
+          "vocabRefs": [
+            "voc_ho_623aed28",
+            "voc_ho_khan_162d3ee8",
+            "voc_hat_hoi_6092166a",
+            "voc_nghet_mui_41d96712",
+            "voc_chong_mat_42ea6d88",
+            "voc_buon_non_9297d611"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi kiểu ho",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Người khác báo ho có đờm và sổ mũi; nhân viên không nghe rõ phần đầu.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một người khác bị ho có đờm và sổ mũi. Nhân viên không nghe rõ, người đó nhắc lại câu nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em buồn nôn và chóng mặt ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em ho có đờm và bị sổ mũi ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em ho khan và chỉ nghẹt mũi ạ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Em ho có đờm và bị sổ mũi ạ.",
+            "feedbackVi": "Câu nhắc lại giữ nguyên cả kiểu ho và biểu hiện ở mũi."
+          },
+          "vocabRefs": [
+            "voc_ho_623aed28",
+            "voc_ho_khan_162d3ee8",
+            "voc_ho_co_dom_1a467223",
+            "voc_so_mui_cff43e3c",
+            "voc_nghet_mui_41d96712",
+            "voc_chong_mat_42ea6d88",
+            "voc_buon_non_9297d611"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "planId": "node_sg_l2_clinic_visit/P010",
+      "theme": "Đăng ký khám",
+      "mode": "Biến đổi",
+      "learningOutcome": "Đọc các ô đăng ký và sửa bản ghi thêm nhầm triệu chứng.",
+      "newVocabIds": [
+        "voc_non_32b207e3",
+        "voc_met_moi_23c68508",
+        "voc_kho_tho_e918a512",
+        "voc_kho_ngu_0365b957",
+        "voc_mat_ngu_2ab947dd",
+        "voc_chan_an_a77cfbe2",
+        "voc_tieu_chay_cb51b5c6",
+        "voc_tao_bon_1a33a360"
+      ],
+      "slides": [
+        {
+          "id": "P010-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Kiểm tra bản ghi",
+          "learningOutcome": "Đọc các ô đăng ký và sửa bản ghi thêm nhầm triệu chứng.",
+          "visual": {
+            "description": "Phiếu hư cấu chia cảm giác toàn thân, giấc ngủ và tiêu hóa.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Ở cột này có mệt mỏi, khó thở, khó ngủ, mất ngủ và chán ăn. Anh thấy ô nào cần đánh dấu?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Mệt mỏi và khó ngủ ạ. Em vẫn ngủ được, chỉ mất nhiều thời gian mới ngủ. Em không khó thở."
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Cột sau có nôn, tiêu chảy và táo bón. Có mục nào anh muốn thêm không?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Không ạ. Em chỉ cần hai mục ở cột đầu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_non_32b207e3",
+            "voc_met_moi_23c68508",
+            "voc_kho_tho_e918a512",
+            "voc_kho_ngu_0365b957",
+            "voc_mat_ngu_2ab947dd",
+            "voc_chan_an_a77cfbe2",
+            "voc_tieu_chay_cb51b5c6",
+            "voc_tao_bon_1a33a360"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P010-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đếm mục đã chọn",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Alex rà lại trước khi nộp.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo lời Alex, phiếu phải có bao nhiêu dấu chọn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Năm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ba."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Hai.",
+            "feedbackVi": "Alex chọn mệt mỏi và khó ngủ, không thêm mục cột sau."
+          },
+          "vocabRefs": [
+            "voc_met_moi_23c68508",
+            "voc_kho_ngu_0365b957"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P010-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Diễn đạt giấc ngủ",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Alex vẫn ngủ được nhưng phải nằm lâu mới ngủ.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào khớp với cách Alex mô tả và chọn trên phiếu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khó ngủ"
+              },
+              {
+                "id": "o2",
+                "textVi": "Khó thở"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chán ăn"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Khó ngủ",
+            "feedbackVi": "Việc mất thời gian mới ngủ được là thông tin Alex gắn với “khó ngủ” trong lượt này."
+          },
+          "vocabRefs": [
+            "voc_kho_tho_e918a512",
+            "voc_kho_ngu_0365b957",
+            "voc_chan_an_a77cfbe2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P010-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sửa câu phủ định",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Bản ghi nhầm sang một ô về hô hấp.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “em có”, “khó ngủ”, “chứ không phải khó thở” để Alex đính chính.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em có khó thở, chứ không phải khó ngủ ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em có cả khó ngủ và khó thở ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em có khó ngủ, chứ không phải khó thở ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Em có khó ngủ, chứ không phải khó thở ạ.",
+            "feedbackVi": "Cấu trúc đính chính giữ mục đầu và bác mục bị chép nhầm."
+          },
+          "vocabRefs": [
+            "voc_kho_tho_e918a512",
+            "voc_kho_ngu_0365b957"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P010-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại nhóm tiêu hóa",
+          "learningOutcome": "Dựa vào nội dung cảnh để xử lý một chi tiết cụ thể.",
+          "visual": {
+            "description": "Người nhập bản ghi đánh dấu “nôn” sau câu hỏi cuối.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người nhập lại phiếu đánh dấu nhầm mục “nôn”. Câu nào giúp Alex sửa bản ghi đúng lời khai ban đầu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em chỉ muốn đổi nôn thành táo bón."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em không chọn mục nôn ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đúng rồi, em muốn thêm cả tiêu chảy."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Em không chọn mục nôn ạ.",
+            "feedbackVi": "Alex đã trả lời không thêm mục nào ở cột sau."
+          },
+          "vocabRefs": [
+            "voc_non_32b207e3",
+            "voc_tieu_chay_cb51b5c6",
+            "voc_tao_bon_1a33a360"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P010-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi sang người đi cùng",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Bạn Alex nói mình chán ăn, không mệt mỏi, và muốn báo đúng một mục.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên tiếp nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bạn của Alex chán ăn, không mệt mỏi và chỉ muốn đánh dấu một mục. Bạn ấy nói sao?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em chỉ muốn ghi chán ăn ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn ghi mệt mỏi và chán ăn ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em chỉ muốn ghi khó ngủ ạ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em chỉ muốn ghi chán ăn ạ.",
+            "feedbackVi": "“Chỉ” giới hạn thông tin còn đúng một mục."
+          },
+          "vocabRefs": [
+            "voc_met_moi_23c68508",
+            "voc_kho_ngu_0365b957",
+            "voc_chan_an_a77cfbe2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "planId": "node_sg_l2_clinic_visit/P011",
+      "theme": "Hỏi lại thông tin được cung cấp",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Hỏi lại nghĩa của một từ mô tả bề mặt da.",
+      "newVocabIds": [
+        "voc_ngua_74438810",
+        "voc_phat_ban_e9a26dc9",
+        "voc_sung_7d87d4bd",
+        "voc_bam_6bf1ead1",
+        "voc_chay_mau_a2340457",
+        "voc_vet_thuong_366dd05a",
+        "voc_vet_cat_99bc8acc",
+        "voc_dau_nhuc_5fb04bdc"
+      ],
+      "slides": [
+        {
+          "id": "P011-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai mục trên tờ hướng dẫn",
+          "learningOutcome": "Hỏi lại nghĩa của một từ mô tả bề mặt da.",
+          "visual": {
+            "description": "Alex đang đọc ví dụ viết trên thẻ, không yêu cầu xử trí.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên hướng dẫn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Ở mục ngoài da, em thấy các từ ngứa, phát ban, sưng, bầm. Em muốn hỏi từ “bầm” nghĩa là gì trong ví dụ này ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Thẻ dùng “bầm” cho vùng da đổi màu sau khi va vào cạnh bàn. Thẻ bên cạnh có vết thương, vết cắt, chảy máu và đau nhức."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy khi em chỉ nhìn thấy một vùng đổi màu trong hình, em có thể hỏi lại để chắc mình dùng từ đúng ạ?"
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ngua_74438810",
+            "voc_phat_ban_e9a26dc9",
+            "voc_sung_7d87d4bd",
+            "voc_bam_6bf1ead1",
+            "voc_chay_mau_a2340457",
+            "voc_vet_thuong_366dd05a",
+            "voc_vet_cat_99bc8acc",
+            "voc_dau_nhuc_5fb04bdc"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P011-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mục đích của Alex",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Alex chỉ một từ được gạch dưới trên thẻ.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên hướng dẫn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex cần người ở quầy giúp việc gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Giải thích cách hiểu của một từ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Xác nhận giờ làm thủ tục."
+              },
+              {
+                "id": "o3",
+                "textVi": "Thêm một mục vào phiếu khai."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Giải thích cách hiểu của một từ.",
+            "feedbackVi": "Alex hỏi nghĩa trong ví dụ đang đọc."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P011-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Từ trên thẻ mẫu",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Hình chỉ có vùng da đổi màu sau một cú va, không tả cảm giác ngứa.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên hướng dẫn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo cách dùng được giải thích ở quầy, từ nào khớp với hình?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ngứa"
+              },
+              {
+                "id": "o2",
+                "textVi": "Đau nhức"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bầm"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bầm",
+            "feedbackVi": "Trong ví dụ, nhân viên dùng “bầm” cho vùng da đổi màu."
+          },
+          "vocabRefs": [
+            "voc_ngua_74438810",
+            "voc_bam_6bf1ead1",
+            "voc_dau_nhuc_5fb04bdc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P011-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhờ nói bằng từ dễ hơn",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex nghe được từ nhưng chưa chắc về nghĩa.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên hướng dẫn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “từ này”, “giải thích”, “chị có thể” thành lời hỏi lịch sự cho tình huống đó.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị có thể bỏ hẳn từ này khỏi thẻ không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị có thể giải thích từ này bằng từ dễ hơn không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị có thể chép lại từ này mà không giải thích không ạ?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chị có thể giải thích từ này bằng từ dễ hơn không ạ?",
+            "feedbackVi": "Câu hỏi yêu cầu giải thích bằng cách diễn đạt dễ hơn."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P011-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhắc lại để xác nhận",
+          "learningOutcome": "Dựa vào nội dung cảnh để xử lý một chi tiết cụ thể.",
+          "visual": {
+            "description": "Alex thử diễn đạt lại lời hướng dẫn.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên hướng dẫn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào kiểm tra nghĩa đúng của từ đang học?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị dùng từ đó cho chỗ da đổi màu sau khi va, phải không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị dùng từ đó cho cảm giác muốn gãi, phải không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị dùng từ đó cho vết cắt đang chảy máu, phải không ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chị dùng từ đó cho chỗ da đổi màu sau khi va, phải không ạ?",
+            "feedbackVi": "Phần nhắc lại khớp ví dụ về va vào cạnh bàn."
+          },
+          "vocabRefs": [
+            "voc_chay_mau_a2340457",
+            "voc_vet_cat_99bc8acc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P011-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi mục chưa hiểu",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Qua thẻ mới, Alex hiểu hình nhưng chưa hiểu cụm “đau nhức”.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên hướng dẫn"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trên thẻ khác, Alex hiểu hình nhưng chưa hiểu cụm “đau nhức”. Alex hỏi thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị giải thích lại “bầm”, em chưa cần xem thẻ mới ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị đọc lại cả tờ để em chép số phòng được không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị giải thích giúp em “đau nhức” nghĩa là gì trong thẻ này được không ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chị giải thích giúp em “đau nhức” nghĩa là gì trong thẻ này được không ạ?",
+            "feedbackVi": "Nêu đúng cụm chưa hiểu giúp người trả lời tập trung vào mục mới."
+          },
+          "vocabRefs": [
+            "voc_bam_6bf1ead1",
+            "voc_dau_nhuc_5fb04bdc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "planId": "node_sg_l2_clinic_visit/P012",
+      "theme": "Hỏi lại thông tin được cung cấp",
+      "mode": "Tái tạo",
+      "learningOutcome": "Đọc hướng dẫn và hỏi lại về tần suất, thời gian kéo dài.",
+      "newVocabIds": [
+        "voc_thong_tin_y_te_6f824e5d",
+        "voc_dat_lich_kham_582a021c",
+        "voc_dau_nhe_d9f4dc47",
+        "voc_bao_hiem_y_te_570d56f2",
+        "voc_doc_huong_dan_e506a86f",
+        "voc_kham_51f7d978",
+        "voc_keo_dai_34c657c1",
+        "voc_thuong_xuyen_c138ff13"
+      ],
+      "slides": [
+        {
+          "id": "P012-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc hai dòng trên phiếu",
+          "learningOutcome": "Đọc hướng dẫn và hỏi lại về tần suất, thời gian kéo dài.",
+          "visual": {
+            "description": "Tờ hướng dẫn hư cấu cho người đặt lịch, chỉ tập trung vào việc đọc.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "lễ tân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Trước khi khám, anh đọc hướng dẫn ở cuối phiếu đặt lịch khám. Phần thông tin y tế và phần bảo hiểm y tế ở hai trang khác nhau."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Trong ô thông tin y tế, em đã ghi “đau nhẹ”. Hai câu sau hỏi điều đó thường xuyên xảy ra không và mỗi lần kéo dài bao lâu, đúng không chị?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Đúng rồi, một câu hỏi số lần, một câu hỏi thời gian của mỗi lần."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_thong_tin_y_te_6f824e5d",
+            "voc_dat_lich_kham_582a021c",
+            "voc_dau_nhe_d9f4dc47",
+            "voc_bao_hiem_y_te_570d56f2",
+            "voc_doc_huong_dan_e506a86f",
+            "voc_kham_51f7d978",
+            "voc_keo_dai_34c657c1",
+            "voc_thuong_xuyen_c138ff13"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P012-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tìm đúng trang",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Phiếu mẫu có một trang thông tin và một trang về bảo hiểm.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "lễ tân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex đã ghi “đau nhẹ” ở phần nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bảo hiểm y tế."
+              },
+              {
+                "id": "o2",
+                "textVi": "Trang ghi phí."
+              },
+              {
+                "id": "o3",
+                "textVi": "Thông tin y tế."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Thông tin y tế.",
+            "feedbackVi": "Alex trực tiếp nêu tên ô nơi đã ghi."
+          },
+          "vocabRefs": [
+            "voc_thong_tin_y_te_6f824e5d",
+            "voc_dau_nhe_d9f4dc47",
+            "voc_bao_hiem_y_te_570d56f2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P012-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách thời lượng và tần suất",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Hai ô trống có câu hỏi khác nhau.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "lễ tân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào hỏi mỗi lần mất bao lâu mới hết?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Anh đặt lịch vào ngày nào?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Mỗi lần kéo dài bao lâu?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Có thường xuyên không?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mỗi lần kéo dài bao lâu?",
+            "feedbackVi": "“Kéo dài bao lâu” nhắm vào khoảng thời gian, không đếm số lần."
+          },
+          "vocabRefs": [
+            "voc_keo_dai_34c657c1",
+            "voc_thuong_xuyen_c138ff13"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P012-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Điền hai ý khác nhau",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex ghi mỗi lần khoảng mười phút và không xảy ra thường xuyên.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "lễ tân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex ghi mỗi lần khoảng mười phút và chỉ xảy ra đôi lúc. Chọn câu giữ đúng cả thời lượng và tần suất.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mỗi lần kéo dài khoảng mười phút, nhưng không xảy ra thường xuyên."
+              },
+              {
+                "id": "o2",
+                "textVi": "Việc này xảy ra đúng mười lần và mỗi lần rất lâu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mỗi lần kéo dài khoảng mười phút và lần nào cũng lặp liên tục."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mỗi lần kéo dài khoảng mười phút, nhưng không xảy ra thường xuyên.",
+            "feedbackVi": "Câu đầu ghép độ dài một lần với tần suất thấp."
+          },
+          "vocabRefs": [
+            "voc_keo_dai_34c657c1",
+            "voc_thuong_xuyen_c138ff13"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P012-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhờ chỉ vị trí đọc",
+          "learningOutcome": "Dựa vào nội dung cảnh để xử lý một chi tiết cụ thể.",
+          "visual": {
+            "description": "Bạn đi cùng không tìm thấy chỉ dẫn trước buổi hẹn.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "lễ tân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo lời lễ tân, nên lật đến đâu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trang có sơ đồ đường về."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mặt sau thẻ gửi xe."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cuối phiếu dùng để đặt lịch."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cuối phiếu dùng để đặt lịch.",
+            "feedbackVi": "Lễ tân đã nêu phần hướng dẫn nằm ở cuối phiếu."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P012-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi lại khi nghe không rõ",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Ở lượt mới, người nói dùng một từ Alex chưa hiểu trong phần về bảo hiểm.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "lễ tân"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ở nhà thuốc, dược sĩ dùng một từ Alex chưa hiểu khi đọc một dòng hướng dẫn in trên hộp. Alex nhờ giải thích lại thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị giải thích từ ở dòng này bằng lời đơn giản giúp em được không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị chọn thuốc thay em mà không cần đọc dòng này nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị cho em đổi thông tin trong ô bảo hiểm y tế ạ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chị giải thích từ ở dòng này bằng lời đơn giản giúp em được không ạ?",
+            "feedbackVi": "Alex chỉ đúng phần chưa hiểu và yêu cầu diễn đạt lại."
+          },
+          "vocabRefs": [
+            "voc_dau_nhe_d9f4dc47",
+            "voc_bao_hiem_y_te_570d56f2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P013",
+      "planId": "node_sg_l2_clinic_visit/P013",
+      "theme": "Hỏi lại thông tin được cung cấp",
+      "mode": "Biến đổi",
+      "learningOutcome": "Mô tả tần suất và mức độ biến đổi rồi yêu cầu xác nhận.",
+      "newVocabIds": [
+        "voc_thinh_thoang_0a9e4faf",
+        "voc_lien_tuc_b806501a",
+        "voc_dot_ngot_e181adad",
+        "voc_giam_dau_91f7109c",
+        "voc_tang_len_a0722857",
+        "voc_giam_xuong_eadaaeb0",
+        "voc_nang_hon_7c451df2",
+        "voc_nhe_hon_e8877d29"
+      ],
+      "slides": [
+        {
+          "id": "P013-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Kiểm tra ý nghĩa của từ",
+          "learningOutcome": "Mô tả tần suất và mức độ biến đổi rồi yêu cầu xác nhận.",
+          "visual": {
+            "description": "Alex đọc phiếu minh họa hai bản mô tả có mức độ thay đổi.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "dược sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em ghi là cảm giác đau chỉ thỉnh thoảng mới xuất hiện, không liên tục. Hôm qua nó đột ngột tăng lên, hôm nay thì giảm xuống."
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Vậy hôm qua nặng hơn, hôm nay nhẹ hơn. Anh còn muốn hỏi cụm “giảm đau” trên thẻ ví dụ phải không?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Đúng ạ. Em chỉ muốn hiểu từ đó và nhờ chị nói chậm hơn."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_thinh_thoang_0a9e4faf",
+            "voc_lien_tuc_b806501a",
+            "voc_dot_ngot_e181adad",
+            "voc_giam_dau_91f7109c",
+            "voc_tang_len_a0722857",
+            "voc_giam_xuong_eadaaeb0",
+            "voc_nang_hon_7c451df2",
+            "voc_nhe_hon_e8877d29"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P013-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Diễn biến hôm qua",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Phiếu chia hôm qua và hôm nay thành hai dòng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "dược sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mức độ thay đổi thế nào ở dòng hôm qua?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Giữ nguyên cả ngày."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tăng lên đột ngột."
+              },
+              {
+                "id": "o3",
+                "textVi": "Giảm xuống từ từ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Tăng lên đột ngột.",
+            "feedbackVi": "Alex kể tăng lên đột ngột ở mốc hôm qua."
+          },
+          "vocabRefs": [
+            "voc_dot_ngot_e181adad",
+            "voc_tang_len_a0722857",
+            "voc_giam_xuong_eadaaeb0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P013-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc tần suất",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Hai nhãn đối chiếu một việc lúc có lúc không với một việc không ngắt quãng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "dược sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Từ nào hợp với điều Alex nói lúc mở đầu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thỉnh thoảng"
+              },
+              {
+                "id": "o2",
+                "textVi": "Liên tục"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đột ngột"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thỉnh thoảng",
+            "feedbackVi": "“Thỉnh thoảng” mô tả việc chỉ xảy ra đôi lúc."
+          },
+          "vocabRefs": [
+            "voc_thinh_thoang_0a9e4faf",
+            "voc_lien_tuc_b806501a",
+            "voc_dot_ngot_e181adad"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P013-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép câu so sánh",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex cần đọc lại thay đổi theo ngày, không thêm nguyên nhân.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "dược sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nối “hôm qua”, “hôm nay”, “nặng hơn” và “nhẹ hơn” theo phiếu.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hôm qua nhẹ hơn, còn hôm nay nặng hơn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hôm qua và hôm nay đều nặng hơn như nhau."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hôm qua nặng hơn, còn hôm nay nhẹ hơn."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Hôm qua nặng hơn, còn hôm nay nhẹ hơn.",
+            "feedbackVi": "Câu giữ đúng hướng thay đổi ở mỗi mốc."
+          },
+          "vocabRefs": [
+            "voc_nang_hon_7c451df2",
+            "voc_nhe_hon_e8877d29"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P013-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi sang phiếu khác",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Một nhân vật khác ghi khó chịu xảy ra cả buổi không ngắt quãng và hôm nay tăng lên.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "dược sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một người khác ghi rằng cảm giác khó chịu kéo dài không ngắt quãng cả buổi và nặng hơn hôm nay. Người đó nói lại thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em thấy khó chịu liên tục cả buổi và hôm nay nặng hơn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em chỉ khó chịu đôi lúc và hôm nay nhẹ hơn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em thấy dễ chịu cả buổi và hôm nay đỡ hơn."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em thấy khó chịu liên tục cả buổi và hôm nay nặng hơn.",
+            "feedbackVi": "“Liên tục” giữ thông tin không ngắt quãng; “nặng hơn” giữ hướng thay đổi."
+          },
+          "vocabRefs": [
+            "voc_thinh_thoang_0a9e4faf",
+            "voc_lien_tuc_b806501a",
+            "voc_tang_len_a0722857",
+            "voc_nang_hon_7c451df2",
+            "voc_nhe_hon_e8877d29"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        },
+        {
+          "id": "P013-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tự kiểm cuối buổi",
+          "learningOutcome": "Tự kiểm tra cách diễn đạt trong một yêu cầu mới.",
+          "visual": {
+            "description": "Phiếu luyện nói và viết, không điền thông tin cá nhân thật.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người đi khám"
+              },
+              {
+                "id": "scene_partner",
+                "role": "dược sĩ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nhe_hon_e8877d29"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "summary_score_report_only",
+          "selfAssessment": {
+            "promptVi": "Dựa vào thẻ hư cấu “đau họng từ tối qua, đôi lúc ho khan, sáng nay đau họng nhẹ hơn”, hãy trình bày lại cho người tiếp nhận. Sau đó viết một câu nhờ giải thích chậm hơn một từ chưa rõ.",
+            "rubricVi": [
+              "Nêu đúng vị trí và mốc bắt đầu",
+              "Giữ đúng tần suất của cơn ho",
+              "Nêu hướng thay đổi vào sáng nay",
+              "Hỏi lại lịch sự và nói rõ điều muốn được giải thích"
+            ],
+            "scoring": "unscored"
+          }
+        }
+      ]
+    }
+  ]
+}

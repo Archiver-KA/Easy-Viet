@@ -1,0 +1,350 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_boss_b1_b2_checkpoint",
+    "arcId": "arc_milestone",
+    "parentId": "node_boss_a2_checkpoint",
+    "layer": 4,
+    "cefrLevel": "B2",
+    "accessTier": "PRO",
+    "passThresholdPct": 80,
+    "titleVi": "Tổng kiểm tra Trung cấp B1-B2",
+    "plannedSessions": 1,
+    "plannedSlides": 6,
+    "plannedNewVocabulary": 0,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "vocabulary": "Checkpoint ôn từ đã có; không giới thiệu mục từ mới.",
+    "assessment": "Dữ kiện hư cấu cho bài kiểm tra ngôn ngữ. Không tự chấm nghe đa giọng khi thiếu audio đã xác minh; nói/viết đánh giá riêng theo rubric, không xem điểm node là chứng nhận B1/B2.",
+    "audio": "Chưa tạo hoặc liên kết file audio.",
+    "visuals": "Brief văn bản giả định, chưa có asset đã nghiệm thu.",
+    "translation": "Chưa có bản dịch đã duyệt.",
+    "runtimeAlignment": "Dữ liệu biên soạn tiếng Việt. Các lựa chọn và SummaryScore cần ánh xạ runtime; điểm chỉ được hiển thị khi có kết quả hợp lệ từ Learning Engine."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_boss_b1_b2_checkpoint/P001",
+      "theme": "Nghe và tóm tắt; Đọc, xác định luận điểm; Sắp xếp lập luận; Trình bày và viết theo rubric",
+      "mode": "Kiểm tra tích hợp",
+      "learningOutcome": "Tích hợp trình tự, điều kiện và lập luận B1–B2 trên tư liệu giả định; không khẳng định chứng nhận cấp độ.",
+      "newVocabIds": [],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc tư liệu giả định",
+          "learningOutcome": "Xác định thời hạn và điều kiện của hai cách làm.",
+          "visual": {
+            "description": "Tư liệu giả định: mẻ cà phê cần hoàn tất trong 5 giờ. Cách A phơi ngoài trời 3 giờ nếu không mưa; cách B sấy trong nhà 4 giờ. Dự báo mẫu ghi có thể mưa sau 1 giờ. Đây là dữ liệu bài tập, không phải khuyến nghị sản xuất thực tế.",
+            "characters": [
+              {
+                "id": "linh",
+                "role": "người điều phối buổi thực hành"
+              },
+              {
+                "id": "minh",
+                "role": "người học/đồng nghiệp"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "linh",
+              "textVi": "Mẻ cà phê cần hoàn tất trong năm giờ. Cách A phơi ngoài trời, mất ba giờ nếu không mưa. Cách B sấy trong nhà, mất bốn giờ."
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Dự báo trong bài ghi có thể mưa lác đác sau một giờ. Bảng thời gian chưa có số liệu về chi phí."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_thoi_gian_6182603e",
+            "voc_phoi_6aae8a1f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "sourceStatus": "fictional_task_data",
+          "plannedListeningTask": {
+            "status": "awaiting_verified_audio",
+            "promptVi": "Nghe cùng tư liệu bằng các giọng vùng đã được kiểm và tóm tắt điều kiện của hai cách làm.",
+            "scoreOnlyAfterAudioQA": true
+          }
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn theo dữ kiện",
+          "learningOutcome": "Chọn cách đáp ứng thời hạn khi có nguy cơ mưa.",
+          "visual": {
+            "description": "Tư liệu giả định: mẻ cà phê cần hoàn tất trong 5 giờ. Cách A phơi ngoài trời 3 giờ nếu không mưa; cách B sấy trong nhà 4 giờ. Dự báo mẫu ghi có thể mưa sau 1 giờ. Đây là dữ liệu bài tập, không phải khuyến nghị sản xuất thực tế.",
+            "characters": [
+              {
+                "id": "linh",
+                "role": "người điều phối buổi thực hành"
+              },
+              {
+                "id": "minh",
+                "role": "người học/đồng nghiệp"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "linh",
+              "textVi": "Mẻ cà phê cần hoàn tất trong năm giờ. Cách A phơi ngoài trời, mất ba giờ nếu không mưa. Cách B sấy trong nhà, mất bốn giờ."
+            },
+            {
+              "speakerId": "minh",
+              "textVi": "Dự báo trong bài ghi có thể mưa lác đác sau một giờ. Bảng thời gian chưa có số liệu về chi phí."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Mẻ cần hoàn tất trong năm giờ. Phơi ngoài trời cần ba giờ nếu không mưa, còn sấy trong nhà cần bốn giờ. Dự báo ghi “có thể mưa lác đác sau một giờ”. Cách nào có thời lượng dưới hạn mà không phụ thuộc việc trời có mưa?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cách A, vì luôn mất ba giờ dù mưa."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cách B, vì mất bốn giờ trong nhà."
+              },
+              {
+                "id": "o3",
+                "textVi": "Không cách nào, vì cả hai đều cần sáu giờ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cách B, vì mất bốn giờ trong nhà.",
+            "feedbackVi": "B không phụ thuộc điều kiện không mưa và hoàn tất trong bốn giờ, trước hạn năm giờ."
+          },
+          "vocabRefs": [
+            "voc_vi_c148fa3f",
+            "voc_thoi_gian_6182603e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "evidence_based_choice"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sắp trình tự",
+          "learningOutcome": "Dùng liên kết thời gian để mô tả hai bước.",
+          "visual": {
+            "description": "Tư liệu giả định: mẻ cà phê cần hoàn tất trong 5 giờ. Cách A phơi ngoài trời 3 giờ nếu không mưa; cách B sấy trong nhà 4 giờ. Dự báo mẫu ghi có thể mưa sau 1 giờ. Đây là dữ liệu bài tập, không phải khuyến nghị sản xuất thực tế.",
+            "characters": [
+              {
+                "id": "linh",
+                "role": "người điều phối buổi thực hành"
+              },
+              {
+                "id": "minh",
+                "role": "người học/đồng nghiệp"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người phụ trách cần đọc thời gian của mỗi cách trước khi quyết định. Câu nào trình bày các bước theo đúng thứ tự thực hiện và dùng từ nối tự nhiên?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trước tiên chọn cách làm, sau đó kiểm tra bảng thời gian."
+              },
+              {
+                "id": "o2",
+                "textVi": "Trước tiên kiểm tra bảng thời gian, sau đó chọn cách làm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Kiểm tra bảng thời gian vì chọn cách làm trước tiên."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Trước tiên kiểm tra bảng thời gian, sau đó chọn cách làm.",
+            "feedbackVi": "“Trước tiên” đặt bước đọc dữ kiện trước; “sau đó” dẫn tới quyết định."
+          },
+          "vocabRefs": [
+            "voc_truoc_tien_948b631e",
+            "voc_sau_do_368326dc",
+            "voc_quy_trinh_507f0592"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sequence_reasoning"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nêu điều kiện",
+          "learningOutcome": "Giải thích giới hạn của cách A bằng câu điều kiện.",
+          "visual": {
+            "description": "Tư liệu giả định: mẻ cà phê cần hoàn tất trong 5 giờ. Cách A phơi ngoài trời 3 giờ nếu không mưa; cách B sấy trong nhà 4 giờ. Dự báo mẫu ghi có thể mưa sau 1 giờ. Đây là dữ liệu bài tập, không phải khuyến nghị sản xuất thực tế.",
+            "characters": [
+              {
+                "id": "linh",
+                "role": "người điều phối buổi thực hành"
+              },
+              {
+                "id": "minh",
+                "role": "người học/đồng nghiệp"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bảng ghi “A: phơi ngoài trời, ba giờ trong điều kiện không mưa”. Câu nào diễn đạt lại đúng điều kiện để A hoàn tất trong ba giờ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu trời không mưa thì cách A có thể xong trong ba giờ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu trời mưa thì cách A chắc chắn xong trong ba giờ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cách A luôn xong trong ba giờ, không cần điều kiện."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nếu trời không mưa thì cách A có thể xong trong ba giờ.",
+            "feedbackVi": "Bảng chỉ ghi thời gian ba giờ cho A khi không mưa; không thể bỏ điều kiện đó."
+          },
+          "vocabRefs": [
+            "voc_neu_1261d86d",
+            "voc_thi_3d0df6c7",
+            "voc_phoi_6aae8a1f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "conditional_reasoning"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Lập luận có nhượng bộ",
+          "learningOutcome": "Chọn kết luận dựa vào thời hạn và thông tin còn thiếu.",
+          "visual": {
+            "description": "Tư liệu giả định: mẻ cà phê cần hoàn tất trong 5 giờ. Cách A phơi ngoài trời 3 giờ nếu không mưa; cách B sấy trong nhà 4 giờ. Dự báo mẫu ghi có thể mưa sau 1 giờ. Đây là dữ liệu bài tập, không phải khuyến nghị sản xuất thực tế.",
+            "characters": [
+              {
+                "id": "linh",
+                "role": "người điều phối buổi thực hành"
+              },
+              {
+                "id": "minh",
+                "role": "người học/đồng nghiệp"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mẻ phải xong trong năm giờ và B mất bốn giờ trong nhà. Bảng chưa ghi chi phí của A hoặc B. Kết luận nào vừa nêu lý do chọn B, vừa giữ rõ phần thông tin còn thiếu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mặc dù chưa biết chi phí, em chọn B vì bốn giờ vẫn kịp hạn năm giờ."
+              },
+              {
+                "id": "o2",
+                "textVi": "B chắc chắn rẻ hơn A và không cần kiểm tra thêm."
+              },
+              {
+                "id": "o3",
+                "textVi": "A chắc chắn đúng hạn ngay cả khi mưa."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mặc dù chưa biết chi phí, em chọn B vì bốn giờ vẫn kịp hạn năm giờ.",
+            "feedbackVi": "Lựa chọn dựa trên bốn giờ so với hạn năm giờ, đồng thời ghi nhận chi phí vẫn chưa có."
+          },
+          "vocabRefs": [
+            "voc_mac_du_d34625a5",
+            "voc_chi_phi_0a139a86",
+            "voc_thoi_gian_6182603e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "evidence_and_uncertainty",
+          "externalRubric": {
+            "spokenWrittenResponse": "Ghi riêng độ rõ, tính hợp lý và cách dùng liên kết; không tự chấm nói/viết hoặc tuyên bố đạt B1/B2."
+          }
+        },
+        {
+          "id": "P001-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết checkpoint",
+          "learningOutcome": "Hiển thị điểm hợp lệ của các hoạt động đã chấm, không chứng nhận CEFR.",
+          "visual": {
+            "description": "Tư liệu giả định: mẻ cà phê cần hoàn tất trong 5 giờ. Cách A phơi ngoài trời 3 giờ nếu không mưa; cách B sấy trong nhà 4 giờ. Dự báo mẫu ghi có thể mưa sau 1 giờ. Đây là dữ liệu bài tập, không phải khuyến nghị sản xuất thực tế.",
+            "characters": [
+              {
+                "id": "linh",
+                "role": "người điều phối buổi thực hành"
+              },
+              {
+                "id": "minh",
+                "role": "người học/đồng nghiệp"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_quy_trinh_507f0592",
+            "voc_neu_1261d86d",
+            "voc_mac_du_d34625a5"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "summary_score_report_only",
+          "actualScore": null,
+          "scorePct": null,
+          "passed": null,
+          "selfAssessment": {
+            "promptVi": "Dữ liệu mới ghi cách A mất hai giờ nếu trời khô, cách B mất ba giờ trong nhà. Hạn là bốn giờ, trời có thể mưa lác đác từ giữa buổi và chưa có số liệu chi phí. Nói hai bước kiểm tra rồi chọn phương án. Viết lời giải thích có điều kiện hoặc nhượng bộ và nêu thông tin còn thiếu.",
+            "rubricVi": [
+              "B1: Nêu hai bước theo đúng thứ tự và dùng đúng từ nối trình tự.",
+              "B1: Thuật lại đúng điều kiện thời tiết và hai mốc thời gian.",
+              "B2: Chọn phương án dựa trên thời hạn và giải thích vì sao khả năng mưa ảnh hưởng tới A.",
+              "B2: Nêu giới hạn của kết luận về chi phí; dùng câu điều kiện hoặc nhượng bộ đúng nghĩa."
+            ],
+            "scoring": "unscored"
+          }
+        }
+      ]
+    }
+  ]
+}

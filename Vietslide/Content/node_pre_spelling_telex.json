@@ -1,0 +1,1025 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_pre_spelling_telex",
+    "arcId": "arc_foundation",
+    "parentId": "node_pre_alphabet_tones",
+    "layer": 0,
+    "cefrLevel": "PRE_A1",
+    "accessTier": "FREE",
+    "passThresholdPct": 75,
+    "titleVi": "Nhập môn 2: Quy tắc chính tả & Gõ Telex",
+    "plannedSessions": 3,
+    "plannedSlides": 18,
+    "plannedNewVocabulary": 17
+  },
+  "authoringNotes": {
+    "audio": "Không có file audio. Bài này đánh giá chính tả và chuỗi phím Telex; phát âm chỉ được thêm khi có mẫu đã xác minh.",
+    "visuals": "Visual descriptions are briefs only. No scene, character, prop, audio, or IPA asset is claimed to exist or be reviewed.",
+    "vocabulary": "vocabRefs and newVocabIds use the assigned catalog IDs; catalog IPA and review states are not presented as approved content.",
+    "translation": "Vietnamese source strings only. No translations supplied.",
+    "assessment": "Mỗi slide có nhiệm vụ nhận diện chữ hoặc Telex riêng; điểm chỉ là bản thảo hoạt động. Bài nghe đòi audio thật ở bước sản xuất, chưa giả định có file hoặc chấm nghe.",
+    "runtimeAlignment": "Các nhãn slide là định hướng sản xuất; tương tác chọn đáp án là payload biên soạn, chưa khẳng định khớp contract SentenceBuilder/ToneVisualizer runtime."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_pre_spelling_telex/P001",
+      "theme": "c/k/q và g/gh; ng/ngh và dấu nguyên âm",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện c, k, q và g, gh trong các từ mẫu; dùng đúng chữ theo từ đã cho.",
+      "newVocabIds": [
+        "voc_ca_mug",
+        "voc_kem_ice_cream",
+        "voc_qua_cross",
+        "voc_ga_station",
+        "voc_ghe_chair"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhìn quy tắc c, k, q và g, gh",
+          "learningOutcome": "Trước a/o/u thường dùng c và g; trước e/ê/i thường dùng k và gh; q đi cùng u trong các ví dụ.",
+          "visual": {
+            "description": "Bảng ví dụ ca kem qua ga ghế; tô chữ đầu c k qu g gh, không gộp chữ và dấu thanh. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Trước a/o/u thường dùng c và g; trước e/ê/i thường dùng k và gh; q đi cùng u trong các ví dụ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_ca_mug",
+            "voc_kem_ice_cream",
+            "voc_qua_cross",
+            "voc_ga_station",
+            "voc_ghe_chair"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chữ đầu của ca",
+          "learningOutcome": "ca được viết c + a.",
+          "visual": {
+            "description": "Thẻ ca cùng hình cái ca; c và a là hai ô riêng. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Từ “ca” bắt đầu bằng chữ nào?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Từ “ca” bắt đầu bằng chữ nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "c"
+              },
+              {
+                "id": "o2",
+                "textVi": "k"
+              },
+              {
+                "id": "o3",
+                "textVi": "q"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "c",
+            "feedbackVi": "ca được viết c + a."
+          },
+          "vocabRefs": [
+            "voc_ca_mug"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chữ đầu của kem",
+          "learningOutcome": "kem dùng k trước e.",
+          "visual": {
+            "description": "Thẻ kem cùng hình kem; k và e là hai ô riêng. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Từ “kem” bắt đầu bằng chữ nào?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Từ “kem” bắt đầu bằng chữ nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "c"
+              },
+              {
+                "id": "o2",
+                "textVi": "k"
+              },
+              {
+                "id": "o3",
+                "textVi": "q"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "k",
+            "feedbackVi": "kem dùng k trước e."
+          },
+          "vocabRefs": [
+            "voc_kem_ice_cream"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện qu trong qua",
+          "learningOutcome": "qua bắt đầu bằng qu; q đi cùng u trong mẫu này.",
+          "visual": {
+            "description": "Thẻ qua phóng lớn qu, hình người đi qua lối đi. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Từ “qua” có hai chữ nào ở đầu?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Từ “qua” có hai chữ nào ở đầu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "cu"
+              },
+              {
+                "id": "o2",
+                "textVi": "ku"
+              },
+              {
+                "id": "o3",
+                "textVi": "qu"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "qu",
+            "feedbackVi": "qua bắt đầu bằng qu; q đi cùng u trong mẫu này."
+          },
+          "vocabRefs": [
+            "voc_qua_cross"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn cách viết ga",
+          "learningOutcome": "ga dùng g trước a; gh không đứng trước a trong mẫu này.",
+          "visual": {
+            "description": "Hình nhà ga và ba thẻ ga gha ka; ghế không hiển thị. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Từ chỉ nơi tàu dừng được viết thế nào?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Từ chỉ nơi tàu dừng được viết thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "ga"
+              },
+              {
+                "id": "o2",
+                "textVi": "gha"
+              },
+              {
+                "id": "o3",
+                "textVi": "ka"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "ga",
+            "feedbackVi": "ga dùng g trước a; gh không đứng trước a trong mẫu này."
+          },
+          "vocabRefs": [
+            "voc_ga_station"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn cách viết ghế",
+          "learningOutcome": "ghế dùng gh trước ê và mang dấu sắc.",
+          "visual": {
+            "description": "Hình chiếc ghế và ba thẻ ghế gế kế, làm rõ gh và ê. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Từ chỉ đồ để ngồi được viết thế nào?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Từ chỉ đồ để ngồi được viết thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "gế"
+              },
+              {
+                "id": "o2",
+                "textVi": "ghế"
+              },
+              {
+                "id": "o3",
+                "textVi": "kế"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "ghế",
+            "feedbackVi": "ghế dùng gh trước ê và mang dấu sắc."
+          },
+          "vocabRefs": [
+            "voc_ghe_chair"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ],
+      "transferTask": "Tự gõ một từ ngắn bằng Telex, rồi đối chiếu kết quả chữ có dấu và quy tắc phụ âm đầu."
+    },
+    {
+      "id": "P002",
+      "planId": "node_pre_spelling_telex/P002",
+      "theme": "Phím Telex dấu thanh",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận ra ng/ngh trong từ mẫu; giải mã chuỗi Telex thành chữ có dấu theo từng bước.",
+      "newVocabIds": [
+        "voc_ga_chicken",
+        "voc_nga_ivory",
+        "voc_nghe_listen",
+        "voc_nghi_rest",
+        "voc_nghe_buffalo_calf",
+        "voc_co_flag"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ng/ngh và bảng phím dấu Telex",
+          "learningOutcome": "Trước a/o/u dùng ng; trước e/ê/i dùng ngh. Phím Telex: s sắc, f huyền, r hỏi, x ngã, j nặng; w tạo một số chữ có móc.",
+          "visual": {
+            "description": "Hai cột ng/ ngh với ngà, nghe, nghỉ, nghé; bảng phím s f r x j, ghi đây là chuỗi phím nháp, chưa thao tác trên IME. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Trước a/o/u dùng ng; trước e/ê/i dùng ngh. Phím Telex: s sắc, f huyền, r hỏi, x ngã, j nặng; w tạo một số chữ có móc."
+            }
+          ],
+          "vocabRefs": [
+            "voc_ga_chicken",
+            "voc_nga_ivory",
+            "voc_nghe_listen",
+            "voc_nghi_rest",
+            "voc_nghe_buffalo_calf",
+            "voc_co_flag"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "telexKeyReference": {
+            "aa": "â",
+            "aw": "ă",
+            "ee": "ê",
+            "ow": "ơ",
+            "uw": "ư",
+            "dd": "đ",
+            "s": "sắc",
+            "f": "huyền",
+            "r": "hỏi",
+            "x": "ngã",
+            "j": "nặng"
+          }
+        },
+        {
+          "id": "P002-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gõ dấu huyền cho gà",
+          "learningOutcome": "a + f tạo à; ga + f thành gà.",
+          "visual": {
+            "description": "Hình con gà và ô phím ga + f → gà. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Theo Telex, chuỗi phím nào tạo “gà”?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Theo Telex, chuỗi phím nào tạo “gà”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "gas"
+              },
+              {
+                "id": "o2",
+                "textVi": "gar"
+              },
+              {
+                "id": "o3",
+                "textVi": "gaf"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "gaf",
+            "feedbackVi": "a + f tạo à; ga + f thành gà."
+          },
+          "vocabRefs": [
+            "voc_ga_chicken"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn ng trước a",
+          "learningOutcome": "ngà dùng ng trước a.",
+          "visual": {
+            "description": "Thẻ ngà với ng được tô màu; hình ngà voi chỉ minh họa nghĩa. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Từ “ngà” dùng chữ đầu nào?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Từ “ngà” dùng chữ đầu nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "ng"
+              },
+              {
+                "id": "o2",
+                "textVi": "ngh"
+              },
+              {
+                "id": "o3",
+                "textVi": "n"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "ng",
+            "feedbackVi": "ngà dùng ng trước a."
+          },
+          "vocabRefs": [
+            "voc_nga_ivory"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn ngh trước e",
+          "learningOutcome": "nghe dùng ngh trước e.",
+          "visual": {
+            "description": "Thẻ nghe, tô ngh và e thành hai nhóm. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Từ “nghe” dùng chữ đầu nào?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Từ “nghe” dùng chữ đầu nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "ng"
+              },
+              {
+                "id": "o2",
+                "textVi": "ngh"
+              },
+              {
+                "id": "o3",
+                "textVi": "gh"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "ngh",
+            "feedbackVi": "nghe dùng ngh trước e."
+          },
+          "vocabRefs": [
+            "voc_nghe_listen"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gõ dấu hỏi cho nghỉ",
+          "learningOutcome": "ngh + i + r tạo nghỉ; r là phím dấu hỏi.",
+          "visual": {
+            "description": "Ô gõ nghir → nghỉ; đối chiếu phím r với dấu hỏi. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Theo Telex, chuỗi phím nào tạo “nghỉ”?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Theo Telex, chuỗi phím nào tạo “nghỉ”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "nghis"
+              },
+              {
+                "id": "o2",
+                "textVi": "nghif"
+              },
+              {
+                "id": "o3",
+                "textVi": "nghir"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "nghir",
+            "feedbackVi": "ngh + i + r tạo nghỉ; r là phím dấu hỏi."
+          },
+          "vocabRefs": [
+            "voc_nghi_rest"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gõ cờ và nhận diện nghé",
+          "learningOutcome": "o + w tạo ơ; f thêm dấu huyền thành cờ. “nghé” giữ ngh trước é.",
+          "visual": {
+            "description": "Hai thẻ cờ và nghé; ô phím co + w + f → cờ; nghé dùng ngh trước ê. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Trong Telex, chuỗi nào tạo “cờ”?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong Telex, chuỗi nào tạo “cờ”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "cowf"
+              },
+              {
+                "id": "o2",
+                "textVi": "cof"
+              },
+              {
+                "id": "o3",
+                "textVi": "cows"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "cowf",
+            "feedbackVi": "o + w tạo ơ; f thêm dấu huyền thành cờ. “nghé” giữ ngh trước é."
+          },
+          "vocabRefs": [
+            "voc_nghe_buffalo_calf",
+            "voc_co_flag"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "secondaryCheck": {
+            "promptVi": "Trong “nghé”, chữ đầu viết là ng hay ngh?",
+            "optionsVi": [
+              "ng",
+              "ngh"
+            ],
+            "answerVi": "ngh",
+            "feedbackVi": "nghé dùng ngh trước ê."
+          }
+        }
+      ],
+      "transferTask": "Tự gõ một từ ngắn bằng Telex, rồi đối chiếu kết quả chữ có dấu và quy tắc phụ âm đầu."
+    },
+    {
+      "id": "P003",
+      "planId": "node_pre_spelling_telex/P003",
+      "theme": "Gõ, sửa lỗi và đối chiếu",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Sửa chuỗi Telex và kiểm tra dạng chữ cuối cùng; phân biệt phần gõ dấu với quy tắc chọn phụ âm đầu.",
+      "newVocabIds": [
+        "voc_qua_fruit",
+        "voc_cua_crab",
+        "voc_cua_door",
+        "voc_dua_chopsticks",
+        "voc_sach_book",
+        "voc_chu_written_character"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đối chiếu từ và chuỗi phím",
+          "learningOutcome": "quả, cua, cửa, đũa, sách, chữ có những chữ đầu và dấu khác nhau; xem chữ kết quả trước khi chọn chuỗi Telex.",
+          "visual": {
+            "description": "Sáu thẻ quả cua cửa đũa sách chữ; đặt chuỗi phím bên dưới nhưng che đáp án ở bài sau. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "quả, cua, cửa, đũa, sách, chữ có những chữ đầu và dấu khác nhau; xem chữ kết quả trước khi chọn chuỗi Telex."
+            }
+          ],
+          "vocabRefs": [
+            "voc_qua_fruit",
+            "voc_cua_crab",
+            "voc_cua_door",
+            "voc_dua_chopsticks",
+            "voc_sach_book",
+            "voc_chu_written_character"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gõ dấu hỏi trong quả",
+          "learningOutcome": "qua + r tạo quả; r là phím dấu hỏi.",
+          "visual": {
+            "description": "Thẻ quả với hình trái cây; ô phím qua + r. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Theo Telex, chuỗi nào tạo “quả”?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Theo Telex, chuỗi nào tạo “quả”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "quas"
+              },
+              {
+                "id": "o2",
+                "textVi": "quar"
+              },
+              {
+                "id": "o3",
+                "textVi": "quaf"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "quar",
+            "feedbackVi": "qua + r tạo quả; r là phím dấu hỏi."
+          },
+          "vocabRefs": [
+            "voc_qua_fruit"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt cua và cửa",
+          "learningOutcome": "cua không mang dấu thanh; cửa có chữ ư và dấu hỏi.",
+          "visual": {
+            "description": "Hình con cua và cánh cửa; thẻ chữ cách xa hình để tránh đoán bằng vị trí. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Trong cặp “cua / cửa”, từ nào không có dấu thanh?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong cặp “cua / cửa”, từ nào không có dấu thanh?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "cửa"
+              },
+              {
+                "id": "o2",
+                "textVi": "quả"
+              },
+              {
+                "id": "o3",
+                "textVi": "cua"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "cua",
+            "feedbackVi": "cua không mang dấu thanh; cửa có chữ ư và dấu hỏi."
+          },
+          "vocabRefs": [
+            "voc_cua_crab",
+            "voc_cua_door"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gõ chữ ư trong cửa",
+          "learningOutcome": "u + w tạo ư; r đặt dấu hỏi: c + uw + a + r → cửa. cuar tạo “của”.",
+          "visual": {
+            "description": "Ô phím c + uw + a + r → cửa; so sánh với cua và của. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Theo Telex, chuỗi nào tạo “cửa”?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Theo Telex, chuỗi nào tạo “cửa”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "cuwar"
+              },
+              {
+                "id": "o2",
+                "textVi": "cuar"
+              },
+              {
+                "id": "o3",
+                "textVi": "cuwas"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "cuwar",
+            "feedbackVi": "u + w tạo ư; r đặt dấu hỏi: c + uw + a + r → cửa. cuar tạo “của”."
+          },
+          "vocabRefs": [
+            "voc_cua_door"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gõ chữ đ và dấu ngã",
+          "learningOutcome": "dd tạo đ; x đặt dấu ngã: dd + ua + x → đũa.",
+          "visual": {
+            "description": "Hình đôi đũa và ô phím dd + ua + x; không dùng hình sách ở đây. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Theo Telex, chuỗi nào tạo “đũa”?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Theo Telex, chuỗi nào tạo “đũa”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "duax"
+              },
+              {
+                "id": "o2",
+                "textVi": "dduax"
+              },
+              {
+                "id": "o3",
+                "textVi": "dduas"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "dduax",
+            "feedbackVi": "dd tạo đ; x đặt dấu ngã: dd + ua + x → đũa."
+          },
+          "vocabRefs": [
+            "voc_dua_chopsticks",
+            "voc_sach_book",
+            "voc_chu_written_character"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "secondaryCheck": {
+            "promptVi": "Trong hai chuỗi, chuỗi nào tạo từ “chữ”?",
+            "optionsVi": [
+              "chuwx",
+              "sachs",
+              "chuwr"
+            ],
+            "answerVi": "chuwx",
+            "feedbackVi": "ch + uw + x tạo chữ; sachs tạo sách và dùng phím s cho dấu sắc.",
+            "status": "non_scored_extension"
+          }
+        },
+        {
+          "id": "P003-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết node nhập môn",
+          "learningOutcome": "Xem kết quả từ các slide đã chấm điểm và hướng ôn tiếp.",
+          "visual": {
+            "description": "Thẻ sách và chữ cạnh hai chuỗi sachs/chuwx; che phần kết quả đến khi người học chọn. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Em xem kết quả và những chữ cần ôn lại nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "offRendererPractice": {
+            "inputKeys": "tieengs Vieetj",
+            "expectedTextVi": "tiếng Việt",
+            "instructionVi": "Gõ bằng bàn phím Telex bên ngoài bài học và tự đối chiếu văn bản hiện ra.",
+            "status": "not_scored_in_renderer"
+          },
+          "secondaryCheck": {
+            "promptVi": "Theo Telex, chuỗi nào tạo “sách”?",
+            "optionsVi": [
+              "sachs",
+              "sachf",
+              "sachr"
+            ],
+            "answerVi": "sachs",
+            "feedbackVi": "s đặt dấu sắc cho sách."
+          },
+          "summarySpec": {
+            "scoreStatus": "pending_learning_engine",
+            "passStatus": "pending_learning_engine",
+            "maxPointsSource": "sum_of_scored_slides"
+          }
+        }
+      ],
+      "transferTask": "Tự gõ một từ ngắn bằng Telex, rồi đối chiếu kết quả chữ có dấu và quy tắc phụ âm đầu."
+    }
+  ]
+}

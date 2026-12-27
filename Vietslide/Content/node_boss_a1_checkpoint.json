@@ -1,0 +1,399 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_boss_a1_checkpoint",
+    "arcId": "arc_milestone",
+    "parentId": null,
+    "layer": 1,
+    "cefrLevel": "A1",
+    "accessTier": "FREE",
+    "passThresholdPct": 80,
+    "titleVi": "Tổng kiểm tra Bậc A1 (Milestone Boss)",
+    "plannedSessions": 1,
+    "plannedSlides": 6,
+    "plannedNewVocabulary": 0,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "No audio is authored or linked. The tone activity is visual only.",
+    "visuals": "The matrix has no approved scene, character, or prop asset IDs. Visual descriptions refer only to text-based prompts, not existing assets.",
+    "vocabulary": "No new vocabulary is introduced. Every vocabRef points to a catalog ID from a previously planned A1 or PRE_A1 node.",
+    "translation": "No translations are authored.",
+    "assessment": "Bài kiểm tra ôn tình huống A1, không phải chứng nhận CEFR. Bài nghe sáu thanh và Telex chỉ kích hoạt sau khi có mẫu audio đã xác minh và renderer phù hợp; nói/viết tự do không được tự nhận đã chấm.",
+    "runtimeAlignment": "Scores remain null until valid Learning Engine results are supplied."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_boss_a1_checkpoint/P001",
+      "theme": "Nghe nhận diện; Xưng hô và gọi món; Đọc thông tin và ghép câu; Tự diễn đạt và viết theo rubric",
+      "mode": "Kiểm tra tích hợp",
+      "learningOutcome": "Tích hợp chào hỏi, gọi món, giờ và mẫu câu A1 đã học.",
+      "newVocabIds": [],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Bắt đầu cuộc gặp",
+          "learningOutcome": "Theo dõi một lời chào và lời đáp phù hợp.",
+          "visual": {
+            "description": "Cảnh hội thoại giả lập giữa khách quen và người bán; đây là mô tả văn bản, không dùng asset hình ảnh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người học/khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người đối thoại"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chào cô ạ."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Chào cháu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_chao_greet",
+            "voc_co_female_senior_address"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "integrated_scene_recognition"
+        },
+        {
+          "id": "P001-S02",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Nhận diện dấu thanh",
+          "learningOutcome": "Nhận diện dấu thanh trên chữ viết bằng hình ảnh.",
+          "visual": {
+            "description": "Thẻ chữ “mả” cùng biểu tượng dấu thanh in; không phát âm thanh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người học/khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người đối thoại"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Hãy quan sát chữ “mả” trên thẻ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, chữ có dấu hỏi."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trên thẻ chữ “mả”, dấu thanh nào xuất hiện?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "dấu hỏi"
+              },
+              {
+                "id": "o2",
+                "textVi": "dấu sắc"
+              },
+              {
+                "id": "o3",
+                "textVi": "dấu nặng"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "dấu hỏi",
+            "feedbackVi": "“Mả” có dấu hỏi; đây là nhận diện bằng chữ, không phải bài nghe."
+          },
+          "vocabRefs": [
+            "voc_ma_grave"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "visual_tone_mark_identification",
+          "answer": {
+            "textVi": "dấu hỏi"
+          },
+          "plannedListeningTask": {
+            "targetsTextVi": [
+              "ma",
+              "mà",
+              "má",
+              "mả",
+              "mã",
+              "mạ"
+            ],
+            "promptVi": "Nghe mẫu đã xác minh và chọn cách viết tương ứng.",
+            "status": "awaiting_verified_audio",
+            "scoreOnlyAfterAudioQA": true
+          }
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gọi món có lựa chọn",
+          "learningOutcome": "Dùng cách gọi món và từ chỉ loại đã học.",
+          "visual": {
+            "description": "Thực đơn chữ giả lập có dòng “cà phê sữa đá”; không phải ảnh menu thật.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người học/khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người đối thoại"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu muốn uống gì?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho cháu một ly cà phê sữa đá ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khách muốn gọi một ly cà phê sữa đá. Chọn câu phù hợp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cho cháu một ly cà phê sữa đá ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em là một ly cà phê sữa đá."
+              },
+              {
+                "id": "o3",
+                "textVi": "Một ly ở đâu ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cho cháu một ly cà phê sữa đá ạ.",
+            "feedbackVi": "Câu gọi món giữ cách xưng cháu với cô Lan và nêu rõ số lượng, đồ uống, lựa chọn."
+          },
+          "vocabRefs": [
+            "voc_ca_phe_coffee",
+            "voc_sua_milk",
+            "voc_da_ice",
+            "voc_ly_drinking_glass"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "integrated_ordering_choice",
+          "answer": {
+            "textVi": "Cho em một ly cà phê sữa đá ạ."
+          }
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và xác nhận giờ hẹn",
+          "learningOutcome": "Đọc thông tin ngày, giờ và xác nhận cuộc hẹn.",
+          "visual": {
+            "description": "Lịch chữ giả lập ghi “ngày mai, tám giờ”; không phải ảnh lịch thật.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người học/khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người đối thoại"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Ngày mai cháu đến lúc tám giờ nhé?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, ngày mai lúc tám giờ ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Lịch hẹn ghi “ngày mai, tám giờ”. Khi nào hai người gặp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ngày mai lúc tám giờ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hôm nay lúc tám giờ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ngày mai lúc tám phút."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ngày mai lúc tám giờ.",
+            "feedbackVi": "Cụm “ngày mai, tám giờ” nêu ngày và giờ hẹn."
+          },
+          "vocabRefs": [
+            "voc_ngay_mai_d86a4c7c",
+            "voc_gio_eb595120",
+            "voc_hen_c7d4c78c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_schedule_and_confirm",
+          "answer": {
+            "textVi": "Ngày mai lúc tám giờ."
+          }
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tích hợp lời đáp lịch sự",
+          "learningOutcome": "Kết hợp xưng hô lịch sự với một lựa chọn đã học.",
+          "visual": {
+            "description": "Khung hội thoại giả lập hiển thị lựa chọn ít đường.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người học/khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người đối thoại"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu muốn ít đường không?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cho cháu ít đường ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cô hỏi “Cháu muốn ít đường không?” Alex đồng ý. Chọn câu đáp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dạ, cho cháu ít đường ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dạ, cháu là đường ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dạ, đường ở đâu ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dạ, cho cháu ít đường ạ.",
+            "feedbackVi": "Câu đáp xác nhận lựa chọn đường và giữ cách xưng hô phù hợp."
+          },
+          "vocabRefs": [
+            "voc_da_polite_response",
+            "voc_duong_sugar",
+            "voc_chau_junior_self"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "integrated_transfer_choice",
+          "answer": {
+            "textVi": "Dạ, cho cháu ít đường ạ."
+          }
+        },
+        {
+          "id": "P001-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết kiểm tra A1",
+          "learningOutcome": "Xem kết quả các hoạt động có đáp án của điểm kiểm tra.",
+          "visual": {
+            "description": "Thẻ kết quả văn bản tổng hợp các hoạt động; không mô tả asset tồn tại hoặc kết quả thực tế.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người học"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán trong tình huống ôn tập"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu đã hoàn thành các hoạt động chào hỏi, gọi món và hẹn giờ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_chao_greet",
+            "voc_ca_phe_coffee",
+            "voc_gio_eb595120"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "summary_score_report_only",
+          "summary": {
+            "messageVi": "Đây là điểm kiểm tra tổng hợp các câu hỏi có đáp án. Phần nói/viết tự do cần được đánh giá bằng minh chứng riêng; điểm node không phải chứng nhận A1.",
+            "actualScore": null,
+            "maxScore": null,
+            "scorePct": null,
+            "passed": null,
+            "maxPoints": 0
+          },
+          "telexPractice": {
+            "inputKeys": "tieengs Vieetj",
+            "expectedTextVi": "tiếng Việt",
+            "status": "not_scored_in_renderer",
+            "instructionVi": "Tự gõ bằng bộ gõ Telex và đối chiếu kết quả ngoài bài kiểm tra."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3025 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_hn_l1_old_quarter",
+    "arcId": "arc_hanoi_pho",
+    "parentId": null,
+    "layer": 1,
+    "cefrLevel": "A1",
+    "accessTier": "FREE",
+    "passThresholdPct": 75,
+    "titleVi": "Hà Nội: Làm quen phố cổ",
+    "plannedSessions": 8,
+    "plannedSlides": 48,
+    "plannedNewVocabulary": 68,
+    "sceneAssetId": "scene_hn_old_quarter",
+    "characterAssetIds": [
+      "anh_hung",
+      "alex"
+    ],
+    "propAssetIds": [
+      "prop_street_sign",
+      "prop_cyclo"
+    ]
+  },
+  "authoringNotes": {
+    "audio": "Audio chưa có. Đối chiếu kh/nh là đặc tả hình chữ; bài nghe chỉ kích hoạt sau khi có mẫu âm thanh đã xác minh.",
+    "visuals": "Visual entries are production briefs using matrix IDs; asset presence and review are not asserted.",
+    "vocabulary": "Each newVocabIds list follows catalog session assignments; all are draft references, not vocabulary approval.",
+    "assessment": "Six distinct jobs per session: scene, contextual reading, attention to form, contextual choice, sentence construction, and transfer. Choice prompts and answer feedback vary by session.",
+    "runtimeAlignment": "Slide type labels follow the project schema; interaction data remains authoring payload and runtime mapping needs review. No computed score or pass claim is included."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_hn_l1_old_quarter/P001",
+      "theme": "Chào hỏi người lạ",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Theo dõi cuộc làm quen ngắn giữa Alex và anh Hùng.",
+      "newVocabIds": [
+        "voc_di_dao_26bd1bf3",
+        "voc_ho_c4257d6e",
+        "voc_so_dien_thoai_9bc518cb",
+        "voc_que_60e06ab3",
+        "voc_que_huong_cc20064f",
+        "voc_quoc_tich_4ea13b1b",
+        "voc_dat_nuoc_a74901b7",
+        "voc_nguoi_5905bce8"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chào hỏi người lạ: Gặp trong cảnh",
+          "learningOutcome": "Quan sát lượt lời và bối cảnh. Theo dõi cuộc làm quen ngắn giữa Alex và anh Hùng.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Chào hỏi người lạ: gặp trong cảnh trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chào bạn, tôi đang đi dạo quanh phố cổ."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Chào bạn. Bạn đi một mình à?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vâng, tôi đi một mình."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Quê bạn ở đâu?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi lớn lên ở Nhật Bản. Mẫu này hỏi quê hương, quốc tịch và tên đất nước; tôi nên ghi thế nào?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Bạn ghi quê hương là nơi mình lớn lên; quốc tịch thì ghi theo giấy tờ của bạn."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_di_dao_26bd1bf3"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chào hỏi người lạ: Đọc để hiểu",
+          "learningOutcome": "Suy ra mục đích từ câu đáp. Theo dõi cuộc làm quen ngắn giữa Alex và anh Hùng.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Chào hỏi người lạ: đọc để hiểu trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chào bạn, tôi đang đi dạo quanh phố cổ."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Chào bạn. Bạn đi một mình à?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lời chào của Alex, Hùng hỏi điều gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bạn đi một mình à?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bạn muốn gọi phở à?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bạn đã về khách sạn à?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bạn đi một mình à?",
+            "feedbackVi": "Hùng hỏi Alex có đi dạo một mình không."
+          },
+          "vocabRefs": [
+            "voc_ho_c4257d6e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chào hỏi người lạ: Chú ý từ khóa",
+          "learningOutcome": "Liên hệ từ mới với vật hoặc thông tin. Theo dõi cuộc làm quen ngắn giữa Alex và anh Hùng.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Chào hỏi người lạ: chú ý từ khóa trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi đang đi dạo quanh phố."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Tôi đang đi dạo quanh phố.”, từ/cụm nào thuộc nhóm từ mới của phiên “Chào hỏi người lạ” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "họ"
+              },
+              {
+                "id": "o2",
+                "textVi": "đi dạo"
+              },
+              {
+                "id": "o3",
+                "textVi": "số điện thoại"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "đi dạo",
+            "feedbackVi": "Cụm “đi dạo” xuất hiện nguyên văn trong câu; hai lựa chọn còn lại không có trong câu này."
+          },
+          "vocabRefs": [
+            "voc_so_dien_thoai_9bc518cb",
+            "voc_que_60e06ab3"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Chào hỏi người lạ: Chọn theo ngữ cảnh",
+          "learningOutcome": "Phân biệt phương án phù hợp. Theo dõi cuộc làm quen ngắn giữa Alex và anh Hùng.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Chào hỏi người lạ: chọn theo ngữ cảnh trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Quê bạn ở đâu?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Câu “Quê bạn ở đâu?” hỏi thông tin nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Giá một bát phở"
+              },
+              {
+                "id": "o2",
+                "textVi": "Giờ đóng cửa"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nơi Alex xuất thân"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nơi Alex xuất thân",
+            "feedbackVi": "Quê là nơi một người xuất thân hoặc gắn bó."
+          },
+          "vocabRefs": [
+            "voc_que_huong_cc20064f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chào hỏi người lạ: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tự nhiên. Theo dõi cuộc làm quen ngắn giữa Alex và anh Hùng.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Chào hỏi người lạ: lắp câu trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chào anh, em đang đi dạo quanh đây."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn chào người lớn tuổi hơn và nói mình đang đi dạo. Câu nào đúng ý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chào anh, em đang đi dạo quanh đây."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chào anh, anh đang đi dạo quanh đây à?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chào em, anh đang đi dạo quanh đây."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chào anh, em đang đi dạo quanh đây.",
+            "feedbackVi": "Phương án đúng giữ đúng thông tin và ý định Alex muốn diễn đạt."
+          },
+          "vocabRefs": [
+            "voc_quoc_tich_4ea13b1b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Chào hỏi người lạ: Đổi tình huống",
+          "learningOutcome": "Chuyển mẫu sang lựa chọn khác. Theo dõi cuộc làm quen ngắn giữa Alex và anh Hùng.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Chào hỏi người lạ: đổi tình huống trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chào anh. Anh cũng đang đi dạo à?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Gặp một người địa phương khác, Alex muốn mở đầu rồi hỏi thăm. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "“Chào anh. Cho tôi một ly cà phê.”"
+              },
+              {
+                "id": "o2",
+                "textVi": "“Chào anh. Anh cũng đang đi dạo à?”"
+              },
+              {
+                "id": "o3",
+                "textVi": "“Chào anh. Hóa đơn bao nhiêu?”"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "“Chào anh. Anh cũng đang đi dạo à?”",
+            "feedbackVi": "Câu mở đầu bằng lời chào rồi hỏi về hoạt động đang diễn ra."
+          },
+          "vocabRefs": [
+            "voc_dat_nuoc_a74901b7",
+            "voc_nguoi_5905bce8"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_hn_l1_old_quarter/P002",
+      "theme": "Chào hỏi người lạ",
+      "mode": "Tái tạo",
+      "learningOutcome": "Dùng lời chào và hỏi thông tin cơ bản khi gặp người mới.",
+      "newVocabIds": [
+        "voc_nguoi_viet_dffa87ea",
+        "voc_viet_nam_d7d9bce3",
+        "voc_han_quoc_db7227b1",
+        "voc_trung_quoc_db749759",
+        "voc_nhat_ban_c8756a89",
+        "voc_my_cc31ee13",
+        "voc_tieng_viet_069f6502",
+        "voc_tieng_han_a20c1e12",
+        "voc_tieng_trung_caee5e1a"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chào hỏi người lạ: Gặp trong cảnh",
+          "learningOutcome": "Quan sát lượt lời và bối cảnh. Dùng lời chào và hỏi thông tin cơ bản khi gặp người mới.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Chào hỏi người lạ: gặp trong cảnh trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Bạn là người nước nào?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi là người Nhật Bản."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Tôi là người Việt Nam. Bạn có học tiếng Việt không?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Ngoài Nhật Bản, bạn đã đến Trung Quốc hoặc Mỹ chưa? Bạn có học tiếng Trung không?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi chưa đến hai nước đó và mới học tiếng Việt thôi."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nguoi_viet_dffa87ea"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chào hỏi người lạ: Đọc để hiểu",
+          "learningOutcome": "Suy ra mục đích từ câu đáp. Dùng lời chào và hỏi thông tin cơ bản khi gặp người mới.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Chào hỏi người lạ: đọc để hiểu trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Bạn là người nước nào?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi là người Nhật Bản."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex trả lời mình là người nước nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Việt Nam"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hàn Quốc"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhật Bản"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nhật Bản",
+            "feedbackVi": "Alex nói mình là người Nhật Bản."
+          },
+          "vocabRefs": [
+            "voc_viet_nam_d7d9bce3",
+            "voc_han_quoc_db7227b1"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chào hỏi người lạ: Chú ý từ khóa",
+          "learningOutcome": "Liên hệ từ mới với vật hoặc thông tin. Dùng lời chào và hỏi thông tin cơ bản khi gặp người mới.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Chào hỏi người lạ: chú ý từ khóa trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Tôi là người Việt."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Tôi là người Việt.”, từ/cụm nào thuộc nhóm từ mới của phiên “Chào hỏi người lạ” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "người Việt"
+              },
+              {
+                "id": "o2",
+                "textVi": "Việt Nam"
+              },
+              {
+                "id": "o3",
+                "textVi": "Hàn Quốc"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "người Việt",
+            "feedbackVi": "Cụm “người Việt” xuất hiện nguyên văn trong câu; hai lựa chọn còn lại không có trong câu này."
+          },
+          "vocabRefs": [
+            "voc_trung_quoc_db749759"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Chào hỏi người lạ: Chọn theo ngữ cảnh",
+          "learningOutcome": "Phân biệt phương án phù hợp. Dùng lời chào và hỏi thông tin cơ bản khi gặp người mới.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Chào hỏi người lạ: chọn theo ngữ cảnh trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Tôi là người Việt Nam. Bạn có học tiếng Việt không?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Hùng hỏi thêm điều gì sau khi giới thiệu mình?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Alex muốn ăn món gì"
+              },
+              {
+                "id": "o2",
+                "textVi": "Alex có học tiếng Việt không"
+              },
+              {
+                "id": "o3",
+                "textVi": "Alex cần một chiếc xe không"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Alex có học tiếng Việt không",
+            "feedbackVi": "Câu cuối hỏi về việc học tiếng Việt."
+          },
+          "vocabRefs": [
+            "voc_nhat_ban_c8756a89",
+            "voc_my_cc31ee13"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chào hỏi người lạ: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tự nhiên. Dùng lời chào và hỏi thông tin cơ bản khi gặp người mới.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Chào hỏi người lạ: lắp câu trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi là người Nhật Bản."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn giới thiệu quốc tịch Nhật Bản. Câu nào đúng ý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tôi là người Hàn Quốc."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi đang học tiếng Nhật."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tôi là người Nhật Bản."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Tôi là người Nhật Bản.",
+            "feedbackVi": "Phương án đúng giữ đúng thông tin và ý định Alex muốn diễn đạt."
+          },
+          "vocabRefs": [
+            "voc_tieng_viet_069f6502"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Chào hỏi người lạ: Đổi tình huống",
+          "learningOutcome": "Chuyển mẫu sang lựa chọn khác. Dùng lời chào và hỏi thông tin cơ bản khi gặp người mới.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Chào hỏi người lạ: đổi tình huống trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi là người Hàn Quốc; còn bạn?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex đổi quốc tịch trong phần tự giới thiệu. Câu nào nói đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "“Tôi là người Hàn Quốc; còn bạn?”"
+              },
+              {
+                "id": "o2",
+                "textVi": "“Tôi là người Nhật Bản; còn bạn?”"
+              },
+              {
+                "id": "o3",
+                "textVi": "“Tôi là tiếng Hàn; còn bạn?”"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "“Tôi là người Hàn Quốc; còn bạn?”",
+            "feedbackVi": "Câu mới nêu một quốc tịch khác bằng cấu trúc “Tôi là người …”."
+          },
+          "vocabRefs": [
+            "voc_tieng_han_a20c1e12",
+            "voc_tieng_trung_caee5e1a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_hn_l1_old_quarter/P003",
+      "theme": "Tên và quốc tịch",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Ghép lời giới thiệu với hồ sơ quốc tịch tương ứng.",
+      "newVocabIds": [
+        "voc_tieng_nhat_c12691ff",
+        "voc_tieng_anh_b112151d",
+        "voc_den_tu_375fad3e",
+        "voc_song_3155eb86",
+        "voc_song_o_e4c115f7",
+        "voc_nha_b7a74321",
+        "voc_thanh_pho_7a71fc92",
+        "voc_thu_do_ec22f013"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên và quốc tịch: Gặp trong cảnh",
+          "learningOutcome": "Quan sát lượt lời và bối cảnh. Ghép lời giới thiệu với hồ sơ quốc tịch tương ứng.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Tên và quốc tịch: gặp trong cảnh trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi đến từ Nhật Bản và học tiếng Nhật."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Tôi sống ở Hà Nội."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi cũng học tiếng Anh."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Bạn có biết tiếng Hàn hoặc tiếng Trung không?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi chỉ biết một ít tiếng Trung. Nhà tôi ở một thành phố nhỏ; Hà Nội là thủ đô của Việt Nam phải không?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Đúng rồi, Hà Nội là thủ đô. Thành phố nơi bạn sống có đông không?"
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tieng_nhat_c12691ff"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên và quốc tịch: Đọc để hiểu",
+          "learningOutcome": "Suy ra mục đích từ câu đáp. Ghép lời giới thiệu với hồ sơ quốc tịch tương ứng.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Tên và quốc tịch: đọc để hiểu trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi đến từ Nhật Bản và học tiếng Nhật."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Tôi sống ở Hà Nội."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Hùng sống ở đâu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhật Bản"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hà Nội"
+              },
+              {
+                "id": "o3",
+                "textVi": "Hàn Quốc"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Hà Nội",
+            "feedbackVi": "Hùng nói “Tôi sống ở Hà Nội.”"
+          },
+          "vocabRefs": [
+            "voc_tieng_anh_b112151d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên và quốc tịch: Chú ý từ khóa",
+          "learningOutcome": "Liên hệ từ mới với vật hoặc thông tin. Ghép lời giới thiệu với hồ sơ quốc tịch tương ứng.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Tên và quốc tịch: chú ý từ khóa trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi học tiếng Nhật."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Tôi học tiếng Nhật.”, từ/cụm nào thuộc nhóm từ mới của phiên “Tên và quốc tịch” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "tiếng Anh"
+              },
+              {
+                "id": "o2",
+                "textVi": "đến từ"
+              },
+              {
+                "id": "o3",
+                "textVi": "tiếng Nhật"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "tiếng Nhật",
+            "feedbackVi": "Cụm “tiếng Nhật” xuất hiện nguyên văn trong câu; hai lựa chọn còn lại không có trong câu này."
+          },
+          "vocabRefs": [
+            "voc_den_tu_375fad3e",
+            "voc_song_3155eb86"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Tên và quốc tịch: Chọn theo ngữ cảnh",
+          "learningOutcome": "Phân biệt phương án phù hợp. Ghép lời giới thiệu với hồ sơ quốc tịch tương ứng.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Tên và quốc tịch: chọn theo ngữ cảnh trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Bạn có biết tiếng Hàn hoặc tiếng Trung không?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Câu cuối hỏi về điều gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khả năng biết tiếng Hàn hoặc tiếng Trung"
+              },
+              {
+                "id": "o2",
+                "textVi": "Địa chỉ khách sạn"
+              },
+              {
+                "id": "o3",
+                "textVi": "Giá của món ăn"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Khả năng biết tiếng Hàn hoặc tiếng Trung",
+            "feedbackVi": "Hùng hỏi Alex biết những ngôn ngữ nào."
+          },
+          "vocabRefs": [
+            "voc_song_o_e4c115f7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tên và quốc tịch: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tự nhiên. Ghép lời giới thiệu với hồ sơ quốc tịch tương ứng.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Tên và quốc tịch: lắp câu trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi đến từ Nhật Bản."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn nói mình đến từ Nhật Bản. Câu nào đúng ý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tôi đang học tiếng Nhật."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi đến từ Nhật Bản."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tôi sẽ đến Nhật Bản."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Tôi đến từ Nhật Bản.",
+            "feedbackVi": "Phương án đúng giữ đúng thông tin và ý định Alex muốn diễn đạt."
+          },
+          "vocabRefs": [
+            "voc_nha_b7a74321"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Tên và quốc tịch: Đổi tình huống",
+          "learningOutcome": "Chuyển mẫu sang lựa chọn khác. Ghép lời giới thiệu với hồ sơ quốc tịch tương ứng.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Tên và quốc tịch: đổi tình huống trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi đến từ Nhật Bản, còn bạn đến từ đâu?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn hỏi lại nguồn gốc của người đối thoại. Câu nào dùng đúng mẫu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "“Tôi sống ở Nhật Bản, còn bạn đến ở đâu?”"
+              },
+              {
+                "id": "o2",
+                "textVi": "“Tôi tên Nhật Bản, còn bạn đến từ đâu?”"
+              },
+              {
+                "id": "o3",
+                "textVi": "“Tôi đến từ Nhật Bản, còn bạn đến từ đâu?”"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "“Tôi đến từ Nhật Bản, còn bạn đến từ đâu?”",
+            "feedbackVi": "“Đến từ đâu” hỏi nguồn gốc; câu trả lời mẫu nêu Nhật Bản."
+          },
+          "vocabRefs": [
+            "voc_thanh_pho_7a71fc92",
+            "voc_thu_do_ec22f013"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_hn_l1_old_quarter/P004",
+      "theme": "Tên và quốc tịch",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tự giới thiệu tên, nơi đến và ngôn ngữ quen thuộc.",
+      "newVocabIds": [
+        "voc_ha_noi_436fe135",
+        "voc_pho_ba4d2d3c",
+        "voc_pho_co_b834a780",
+        "voc_duong_pho_a684fc83",
+        "voc_ngo_9a9ec6b5",
+        "voc_hem_c6d048cb",
+        "voc_dia_chi_4b4f912a",
+        "voc_khu_pho_7f6e84ae",
+        "voc_khach_san_64268de0"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên và quốc tịch: Gặp trong cảnh",
+          "learningOutcome": "Quan sát lượt lời và bối cảnh. Tự giới thiệu tên, nơi đến và ngôn ngữ quen thuộc.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Tên và quốc tịch: gặp trong cảnh trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi đang ở Hà Nội, muốn tìm phố cổ."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Phố cổ ở phía trước; bạn đi qua ngõ này."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Địa chỉ khách sạn của tôi ở khu phố nào?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Bạn đưa bản đồ đây, tôi chỉ cho."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Đường phố ở đây đông quá; hẻm nhỏ này có dẫn tới phố cổ không?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Có, nhưng bạn cứ xem bản đồ trước khi rẽ vào hẻm."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ha_noi_436fe135"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên và quốc tịch: Đọc để hiểu",
+          "learningOutcome": "Suy ra mục đích từ câu đáp. Tự giới thiệu tên, nơi đến và ngôn ngữ quen thuộc.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Tên và quốc tịch: đọc để hiểu trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi đang ở Hà Nội, muốn tìm phố cổ."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Phố cổ ở phía trước; bạn đi qua ngõ này."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Hùng chỉ Alex đi qua đâu để tới phố cổ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Qua ngõ này"
+              },
+              {
+                "id": "o2",
+                "textVi": "Qua nhà ga"
+              },
+              {
+                "id": "o3",
+                "textVi": "Qua sân bay"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Qua ngõ này",
+            "feedbackVi": "Hùng chỉ con ngõ ngay trong cảnh."
+          },
+          "vocabRefs": [
+            "voc_pho_ba4d2d3c",
+            "voc_pho_co_b834a780"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên và quốc tịch: Chú ý từ khóa",
+          "learningOutcome": "Liên hệ từ mới với vật hoặc thông tin. Tự giới thiệu tên, nơi đến và ngôn ngữ quen thuộc.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Tên và quốc tịch: chú ý từ khóa trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi đang ở Hà Nội."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Tôi đang ở Hà Nội.”, từ/cụm nào thuộc nhóm từ mới của phiên “Tên và quốc tịch” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "phố"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hà Nội"
+              },
+              {
+                "id": "o3",
+                "textVi": "phố cổ"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Hà Nội",
+            "feedbackVi": "Cụm “Hà Nội” xuất hiện nguyên văn trong câu; hai lựa chọn còn lại không có trong câu này."
+          },
+          "vocabRefs": [
+            "voc_duong_pho_a684fc83"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "phoneticContrastSpec": {
+            "promptVi": "Trong “nhà / khách sạn”, nhóm chữ đầu nào là nh và nhóm nào là kh?",
+            "answerVi": "nh trong nhà; kh trong khách sạn",
+            "status": "visual_authoring_only",
+            "plannedListeningStatus": "awaiting_verified_audio"
+          }
+        },
+        {
+          "id": "P004-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Tên và quốc tịch: Chọn theo ngữ cảnh",
+          "learningOutcome": "Phân biệt phương án phù hợp. Tự giới thiệu tên, nơi đến và ngôn ngữ quen thuộc.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Tên và quốc tịch: chọn theo ngữ cảnh trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Bạn đưa bản đồ đây, tôi chỉ cho."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Hùng đề nghị dùng gì để chỉ vị trí?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thực đơn"
+              },
+              {
+                "id": "o2",
+                "textVi": "Số điện thoại"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bản đồ"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bản đồ",
+            "feedbackVi": "Hùng xin bản đồ để chỉ vị trí khách sạn."
+          },
+          "vocabRefs": [
+            "voc_ngo_9a9ec6b5",
+            "voc_hem_c6d048cb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tên và quốc tịch: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tự nhiên. Tự giới thiệu tên, nơi đến và ngôn ngữ quen thuộc.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Tên và quốc tịch: lắp câu trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi đang ở Hà Nội."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn nói hiện mình ở Hà Nội. Câu nào đúng ý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tôi đang ở Hà Nội."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi đã rời Hà Nội."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tôi muốn đến Hà Nội."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tôi đang ở Hà Nội.",
+            "feedbackVi": "Phương án đúng giữ đúng thông tin và ý định Alex muốn diễn đạt."
+          },
+          "vocabRefs": [
+            "voc_dia_chi_4b4f912a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Tên và quốc tịch: Đổi tình huống",
+          "learningOutcome": "Chuyển mẫu sang lựa chọn khác. Tự giới thiệu tên, nơi đến và ngôn ngữ quen thuộc.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Tên và quốc tịch: đổi tình huống trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi đang ở phố cổ Hà Nội."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex mô tả vị trí của mình trong thành phố. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "“Tôi đang ở tiếng Nhật.”"
+              },
+              {
+                "id": "o2",
+                "textVi": "“Tôi đang ở phố cổ Hà Nội.”"
+              },
+              {
+                "id": "o3",
+                "textVi": "“Tôi đang ở số điện thoại.”"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "“Tôi đang ở phố cổ Hà Nội.”",
+            "feedbackVi": "Câu đặt người nói ở một địa điểm cụ thể: phố cổ Hà Nội."
+          },
+          "vocabRefs": [
+            "voc_khu_pho_7f6e84ae",
+            "voc_khach_san_64268de0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_hn_l1_old_quarter/P005",
+      "theme": "Nơi ở và nơi đến",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt nơi ở, quê quán và điểm đến trong hội thoại.",
+      "newVocabIds": [
+        "voc_thong_tin_ca_nhan_73a25fd9",
+        "voc_dia_diem_b6e79aba",
+        "voc_cua_hang_710de9db",
+        "voc_di_bo_12f1acbc",
+        "voc_di_6221824f",
+        "voc_den_04103575",
+        "voc_ve_a4780698",
+        "voc_lam_quen_2b4d9815"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nơi ở và nơi đến: Gặp trong cảnh",
+          "learningOutcome": "Quan sát lượt lời và bối cảnh. Phân biệt nơi ở, quê quán và điểm đến trong hội thoại.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Nơi ở và nơi đến: gặp trong cảnh trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi đang điền thông tin cá nhân ở khách sạn."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Bạn ở khách sạn nào?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Khách sạn gần cửa hàng ở đầu phố. Tôi đi bộ đến đó."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "À, tôi biết địa điểm ấy."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi muốn về khách sạn trước, rồi làm quen với người ở quầy lễ tân."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Bạn cứ về cất đồ rồi quay lại phố nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_thong_tin_ca_nhan_73a25fd9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nơi ở và nơi đến: Đọc để hiểu",
+          "learningOutcome": "Suy ra mục đích từ câu đáp. Phân biệt nơi ở, quê quán và điểm đến trong hội thoại.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Nơi ở và nơi đến: đọc để hiểu trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi đang điền thông tin cá nhân ở khách sạn."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Bạn ở khách sạn nào?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Hùng hỏi Alex thông tin nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Món Alex gọi"
+              },
+              {
+                "id": "o2",
+                "textVi": "Trường Alex học"
+              },
+              {
+                "id": "o3",
+                "textVi": "Khách sạn Alex ở"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Khách sạn Alex ở",
+            "feedbackVi": "Hùng hỏi tên hoặc vị trí khách sạn."
+          },
+          "vocabRefs": [
+            "voc_dia_diem_b6e79aba"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nơi ở và nơi đến: Chú ý từ khóa",
+          "learningOutcome": "Liên hệ từ mới với vật hoặc thông tin. Phân biệt nơi ở, quê quán và điểm đến trong hội thoại.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Nơi ở và nơi đến: chú ý từ khóa trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Đây là thông tin cá nhân của tôi."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Đây là thông tin cá nhân của tôi.”, từ/cụm nào thuộc nhóm từ mới của phiên “Nơi ở và nơi đến” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "thông tin cá nhân"
+              },
+              {
+                "id": "o2",
+                "textVi": "địa điểm"
+              },
+              {
+                "id": "o3",
+                "textVi": "cửa hàng"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "thông tin cá nhân",
+            "feedbackVi": "Cụm “thông tin cá nhân” xuất hiện nguyên văn trong câu; hai lựa chọn còn lại không có trong câu này."
+          },
+          "vocabRefs": [
+            "voc_cua_hang_710de9db",
+            "voc_di_bo_12f1acbc"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Nơi ở và nơi đến: Chọn theo ngữ cảnh",
+          "learningOutcome": "Phân biệt phương án phù hợp. Phân biệt nơi ở, quê quán và điểm đến trong hội thoại.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Nơi ở và nơi đến: chọn theo ngữ cảnh trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "anh_hung",
+              "textVi": "À, tôi biết địa điểm ấy."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Qua câu cuối, Hùng đã biết điều gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tuổi của Alex"
+              },
+              {
+                "id": "o2",
+                "textVi": "Địa điểm khách sạn Alex nhắc tới"
+              },
+              {
+                "id": "o3",
+                "textVi": "Giá phòng khách sạn"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Địa điểm khách sạn Alex nhắc tới",
+            "feedbackVi": "Hùng nói mình biết địa điểm ấy."
+          },
+          "vocabRefs": [
+            "voc_di_6221824f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nơi ở và nơi đến: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tự nhiên. Phân biệt nơi ở, quê quán và điểm đến trong hội thoại.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Nơi ở và nơi đến: lắp câu trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi đi bộ đến cửa hàng."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn nói mình đi bộ tới cửa hàng. Câu nào đúng ý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tôi đi xe máy đến cửa hàng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi đi bộ về khách sạn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tôi đi bộ đến cửa hàng."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Tôi đi bộ đến cửa hàng.",
+            "feedbackVi": "Phương án đúng giữ đúng thông tin và ý định Alex muốn diễn đạt."
+          },
+          "vocabRefs": [
+            "voc_den_04103575"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Nơi ở và nơi đến: Đổi tình huống",
+          "learningOutcome": "Chuyển mẫu sang lựa chọn khác. Phân biệt nơi ở, quê quán và điểm đến trong hội thoại.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Nơi ở và nơi đến: đổi tình huống trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi đi bộ đến khách sạn."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex hỏi cách đến nơi lưu trú. Câu nào nói một tuyến đi bộ hợp lý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "“Tôi đi bộ đến khách sạn.”"
+              },
+              {
+                "id": "o2",
+                "textVi": "“Tôi đi bộ đến tuổi.”"
+              },
+              {
+                "id": "o3",
+                "textVi": "“Tôi đi bộ đến quốc tịch.”"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "“Tôi đi bộ đến khách sạn.”",
+            "feedbackVi": "“Khách sạn” là địa điểm có thể đi đến; hai lựa chọn kia không phải nơi chốn."
+          },
+          "vocabRefs": [
+            "voc_ve_a4780698",
+            "voc_lam_quen_2b4d9815"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_hn_l1_old_quarter/P006",
+      "theme": "Nơi ở và nơi đến",
+      "mode": "Tái tạo",
+      "learningOutcome": "Hỏi và trả lời về chỗ ở, hành trình quanh phố.",
+      "newVocabIds": [
+        "voc_gioi_thieu_d7facbf6",
+        "voc_gap_7169e629",
+        "voc_nguoi_nuoc_ngoai_e04ccc97",
+        "voc_lan_dau_62a90c95",
+        "voc_ban_be_927a8528",
+        "voc_nguoi_quen_da727479",
+        "voc_ban_do_ebaa122c",
+        "voc_du_khach_c9255787",
+        "voc_hoc_sinh_ba00ac4f"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nơi ở và nơi đến: Gặp trong cảnh",
+          "learningOutcome": "Quan sát lượt lời và bối cảnh. Hỏi và trả lời về chỗ ở, hành trình quanh phố.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Nơi ở và nơi đến: gặp trong cảnh trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Xin giới thiệu, tôi là Alex. Rất vui được gặp bạn."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Tôi là Hùng. Rất vui được gặp bạn."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi là du khách và đây là lần đầu tôi đến Hà Nội."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Nếu cần, tôi có bản đồ khu phố."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cảm ơn bạn. Có người quen nào của bạn là học sinh ở gần đây không? Tôi muốn làm quen với bạn bè của bạn."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Có một người quen đang học ở trường gần phố cổ; tôi sẽ giới thiệu khi bạn ấy rảnh."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_gioi_thieu_d7facbf6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nơi ở và nơi đến: Đọc để hiểu",
+          "learningOutcome": "Suy ra mục đích từ câu đáp. Hỏi và trả lời về chỗ ở, hành trình quanh phố.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Nơi ở và nơi đến: đọc để hiểu trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Xin giới thiệu, tôi là Alex. Rất vui được gặp bạn."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Tôi là Hùng. Rất vui được gặp bạn."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Hùng đáp lời giới thiệu như thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tôi là bác sĩ ở đây."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi là Hùng. Rất vui được gặp bạn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tôi không muốn gặp bạn."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Tôi là Hùng. Rất vui được gặp bạn.",
+            "feedbackVi": "Hùng tự giới thiệu tên và đáp lời chào."
+          },
+          "vocabRefs": [
+            "voc_gap_7169e629",
+            "voc_nguoi_nuoc_ngoai_e04ccc97"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nơi ở và nơi đến: Chú ý từ khóa",
+          "learningOutcome": "Liên hệ từ mới với vật hoặc thông tin. Hỏi và trả lời về chỗ ở, hành trình quanh phố.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Nơi ở và nơi đến: chú ý từ khóa trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi muốn giới thiệu Hà Nội với bạn."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Tôi muốn giới thiệu Hà Nội với bạn.”, từ nào nói về việc trình bày thông tin cho người khác?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "gặp"
+              },
+              {
+                "id": "o2",
+                "textVi": "người nước ngoài"
+              },
+              {
+                "id": "o3",
+                "textVi": "giới thiệu"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "giới thiệu",
+            "feedbackVi": "“Giới thiệu” là nói để người khác biết về người hoặc nơi."
+          },
+          "vocabRefs": [
+            "voc_lan_dau_62a90c95"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Nơi ở và nơi đến: Chọn theo ngữ cảnh",
+          "learningOutcome": "Phân biệt phương án phù hợp. Hỏi và trả lời về chỗ ở, hành trình quanh phố.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Nơi ở và nơi đến: chọn theo ngữ cảnh trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Nếu cần, tôi có bản đồ khu phố."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Hùng có thể giúp Alex bằng vật gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bản đồ khu phố"
+              },
+              {
+                "id": "o2",
+                "textVi": "Một bát phở"
+              },
+              {
+                "id": "o3",
+                "textVi": "Một ly cà phê"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bản đồ khu phố",
+            "feedbackVi": "Hùng nói mình có bản đồ khu phố."
+          },
+          "vocabRefs": [
+            "voc_ban_be_927a8528",
+            "voc_nguoi_quen_da727479"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nơi ở và nơi đến: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tự nhiên. Hỏi và trả lời về chỗ ở, hành trình quanh phố.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Nơi ở và nơi đến: lắp câu trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi muốn làm quen với bạn."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn nói mình muốn làm quen với bạn. Câu nào đúng ý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tôi đã quen bạn từ lâu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi muốn làm quen với bạn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tôi không muốn nói chuyện với bạn."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Tôi muốn làm quen với bạn.",
+            "feedbackVi": "Phương án đúng giữ đúng thông tin và ý định Alex muốn diễn đạt."
+          },
+          "vocabRefs": [
+            "voc_ban_do_ebaa122c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Nơi ở và nơi đến: Đổi tình huống",
+          "learningOutcome": "Chuyển mẫu sang lựa chọn khác. Hỏi và trả lời về chỗ ở, hành trình quanh phố.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Nơi ở và nơi đến: đổi tình huống trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chào bạn, mình làm quen nhé?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex bắt chuyện với một du khách ngang vai. Câu nào tự nhiên?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tôi làm quen với địa chỉ mới."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bạn là bản đồ mới à?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chào bạn, mình làm quen nhé?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chào bạn, mình làm quen nhé?",
+            "feedbackVi": "Lời chào và đề nghị làm quen phù hợp khi hai người ngang vai."
+          },
+          "vocabRefs": [
+            "voc_du_khach_c9255787",
+            "voc_hoc_sinh_ba00ac4f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_hn_l1_old_quarter/P007",
+      "theme": "Hỏi lại thông tin cá nhân",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận ra thông tin nghề nghiệp, tuổi và câu hỏi lại.",
+      "newVocabIds": [
+        "voc_sinh_vien_993334c8",
+        "voc_giao_vien_7c6240c2",
+        "voc_ky_su_c7ce2fe8",
+        "voc_bac_si_68b5574f",
+        "voc_nghe_nghiep_a4b83590",
+        "voc_lam_viec_6465d4ef",
+        "voc_hoc_d403db77",
+        "voc_tham_quan_d94c04b0"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi lại thông tin cá nhân: Gặp trong cảnh",
+          "learningOutcome": "Quan sát lượt lời và bối cảnh. Nhận ra thông tin nghề nghiệp, tuổi và câu hỏi lại.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Hỏi lại thông tin cá nhân: gặp trong cảnh trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Bạn là sinh viên hay học sinh?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi là sinh viên. Bạn tôi là giáo viên."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Chị tôi là kỹ sư, anh tôi là bác sĩ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi đang học tiếng Việt và muốn tham quan thành phố."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_sinh_vien_993334c8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi lại thông tin cá nhân: Đọc để hiểu",
+          "learningOutcome": "Suy ra mục đích từ câu đáp. Nhận ra thông tin nghề nghiệp, tuổi và câu hỏi lại.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Hỏi lại thông tin cá nhân: đọc để hiểu trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Bạn là sinh viên hay học sinh?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi là sinh viên. Bạn tôi là giáo viên."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex giới thiệu nghề của bạn mình là gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Giáo viên"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bác sĩ"
+              },
+              {
+                "id": "o3",
+                "textVi": "Kỹ sư"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Giáo viên",
+            "feedbackVi": "Alex nói bạn mình là giáo viên."
+          },
+          "vocabRefs": [
+            "voc_giao_vien_7c6240c2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi lại thông tin cá nhân: Chú ý từ khóa",
+          "learningOutcome": "Liên hệ từ mới với vật hoặc thông tin. Nhận ra thông tin nghề nghiệp, tuổi và câu hỏi lại.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Hỏi lại thông tin cá nhân: chú ý từ khóa trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi là sinh viên."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Tôi là sinh viên.”, từ/cụm nào thuộc nhóm từ mới của phiên “Hỏi lại thông tin cá nhân” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "giáo viên"
+              },
+              {
+                "id": "o2",
+                "textVi": "sinh viên"
+              },
+              {
+                "id": "o3",
+                "textVi": "kỹ sư"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "sinh viên",
+            "feedbackVi": "Cụm “sinh viên” xuất hiện nguyên văn trong câu; hai lựa chọn còn lại không có trong câu này."
+          },
+          "vocabRefs": [
+            "voc_ky_su_c7ce2fe8",
+            "voc_bac_si_68b5574f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Hỏi lại thông tin cá nhân: Chọn theo ngữ cảnh",
+          "learningOutcome": "Phân biệt phương án phù hợp. Nhận ra thông tin nghề nghiệp, tuổi và câu hỏi lại.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Hỏi lại thông tin cá nhân: chọn theo ngữ cảnh trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi đang học tiếng Việt và muốn tham quan thành phố."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn làm gì ở Hà Nội?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Làm việc ở khách sạn"
+              },
+              {
+                "id": "o2",
+                "textVi": "Mua một chiếc bản đồ"
+              },
+              {
+                "id": "o3",
+                "textVi": "Tham quan thành phố"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Tham quan thành phố",
+            "feedbackVi": "Alex nói muốn tham quan thành phố."
+          },
+          "vocabRefs": [
+            "voc_nghe_nghiep_a4b83590"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi lại thông tin cá nhân: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tự nhiên. Nhận ra thông tin nghề nghiệp, tuổi và câu hỏi lại.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Hỏi lại thông tin cá nhân: lắp câu trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi là sinh viên."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn giới thiệu mình là sinh viên. Câu nào đúng ý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tôi là sinh viên."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi là giáo viên."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tôi làm việc ở trường đại học."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tôi là sinh viên.",
+            "feedbackVi": "Phương án đúng giữ đúng thông tin và ý định Alex muốn diễn đạt."
+          },
+          "vocabRefs": [
+            "voc_lam_viec_6465d4ef"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Hỏi lại thông tin cá nhân: Đổi tình huống",
+          "learningOutcome": "Chuyển mẫu sang lựa chọn khác. Nhận ra thông tin nghề nghiệp, tuổi và câu hỏi lại.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Hỏi lại thông tin cá nhân: đổi tình huống trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi là giáo viên; nghề nghiệp của bạn là gì?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex đổi vai trò khi giới thiệu mình. Câu nào đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "“Tôi là bản đồ; nghề nghiệp của bạn là gì?”"
+              },
+              {
+                "id": "o2",
+                "textVi": "“Tôi là giáo viên; nghề nghiệp của bạn là gì?”"
+              },
+              {
+                "id": "o3",
+                "textVi": "“Tôi là phố cổ; nghề nghiệp của bạn là gì?”"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "“Tôi là giáo viên; nghề nghiệp của bạn là gì?”",
+            "feedbackVi": "Câu mới dùng tên nghề nghiệp trong cấu trúc giới thiệu “Tôi là …”."
+          },
+          "vocabRefs": [
+            "voc_hoc_d403db77",
+            "voc_tham_quan_d94c04b0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_hn_l1_old_quarter/P008",
+      "theme": "Hỏi lại thông tin cá nhân",
+      "mode": "Tái tạo",
+      "learningOutcome": "Duy trì cuộc làm quen bằng câu hỏi phù hợp và đáp lại.",
+      "newVocabIds": [
+        "voc_truong_fc202e23",
+        "voc_cong_ty_0a529f5c",
+        "voc_bao_tuoi_3320721a",
+        "voc_tuoi_70bddfb4",
+        "voc_nam_2e8f1227",
+        "voc_nu_e2277b7a",
+        "voc_chup_anh_49bb92a8",
+        "voc_vui_long_da3ca878",
+        "voc_o_dau_04142c84"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi lại thông tin cá nhân: Gặp trong cảnh",
+          "learningOutcome": "Quan sát lượt lời và bối cảnh. Duy trì cuộc làm quen bằng câu hỏi phù hợp và đáp lại.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Hỏi lại thông tin cá nhân: gặp trong cảnh trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Trong mẫu thông tin có ô tuổi, nơi ở và nghề nghiệp."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Đúng rồi. Bạn ghi thông tin của mình vào đây nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi học ở trường tại Nhật Bản. Còn công ty bạn ở đâu?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Công ty tôi ở gần đây. Bạn vui lòng chụp ảnh tấm bản đồ này nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cảm ơn bạn. Tôi chụp ảnh bản đồ rồi. Trong mẫu này còn có ô giới tính nam hoặc nữ; tôi điền theo giấy tờ của mình phải không?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Bạn đọc hướng dẫn của mẫu và ghi theo thông tin của mình nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_truong_fc202e23"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi lại thông tin cá nhân: Đọc để hiểu",
+          "learningOutcome": "Suy ra mục đích từ câu đáp. Duy trì cuộc làm quen bằng câu hỏi phù hợp và đáp lại.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Hỏi lại thông tin cá nhân: đọc để hiểu trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Trong mẫu thông tin có ô tuổi, nơi ở và nghề nghiệp."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Đúng rồi. Bạn ghi thông tin của mình vào đây nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Hùng muốn Alex làm gì với mẫu thông tin?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chọn một món ăn"
+              },
+              {
+                "id": "o2",
+                "textVi": "Đặt một chiếc xe"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghi thông tin của mình"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ghi thông tin của mình",
+            "feedbackVi": "Hùng đề nghị Alex điền mẫu."
+          },
+          "vocabRefs": [
+            "voc_cong_ty_0a529f5c",
+            "voc_bao_tuoi_3320721a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi lại thông tin cá nhân: Chú ý từ khóa",
+          "learningOutcome": "Liên hệ từ mới với vật hoặc thông tin. Duy trì cuộc làm quen bằng câu hỏi phù hợp và đáp lại.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Hỏi lại thông tin cá nhân: chú ý từ khóa trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Trường của bạn ở đâu?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Trường của bạn ở đâu?”, từ/cụm nào thuộc nhóm từ mới của phiên “Hỏi lại thông tin cá nhân” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "trường"
+              },
+              {
+                "id": "o2",
+                "textVi": "công ty"
+              },
+              {
+                "id": "o3",
+                "textVi": "bao tuổi"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "trường",
+            "feedbackVi": "Cụm “trường” xuất hiện nguyên văn trong câu; hai lựa chọn còn lại không có trong câu này."
+          },
+          "vocabRefs": [
+            "voc_tuoi_70bddfb4"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Hỏi lại thông tin cá nhân: Chọn theo ngữ cảnh",
+          "learningOutcome": "Phân biệt phương án phù hợp. Duy trì cuộc làm quen bằng câu hỏi phù hợp và đáp lại.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Hỏi lại thông tin cá nhân: chọn theo ngữ cảnh trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Công ty tôi ở gần đây. Bạn vui lòng chụp ảnh tấm bản đồ này nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Hùng yêu cầu Alex giúp việc gì ở lượt cuối?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Gọi món phở"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chụp ảnh tấm bản đồ"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đọc số điện thoại"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chụp ảnh tấm bản đồ",
+            "feedbackVi": "Cụm “vui lòng chụp ảnh” là lời nhờ lịch sự."
+          },
+          "vocabRefs": [
+            "voc_nam_2e8f1227",
+            "voc_nu_e2277b7a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi lại thông tin cá nhân: Lắp câu",
+          "learningOutcome": "Tạo câu theo trật tự tự nhiên. Duy trì cuộc làm quen bằng câu hỏi phù hợp và đáp lại.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Hỏi lại thông tin cá nhân: lắp câu trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Trường của bạn ở đâu?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn hỏi trường của người đối thoại ở đâu. Câu nào đúng ý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trường của tôi ở đâu?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bạn học trường nào?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Trường của bạn ở đâu?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Trường của bạn ở đâu?",
+            "feedbackVi": "Phương án đúng giữ đúng thông tin và ý định Alex muốn diễn đạt."
+          },
+          "vocabRefs": [
+            "voc_chup_anh_49bb92a8",
+            "voc_vui_long_da3ca878",
+            "voc_o_dau_04142c84"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "secondaryCheck": {
+            "promptVi": "Alex muốn biết người đối thoại học ở trường nào. Câu nào phù hợp?",
+            "optionsVi": [
+              "“Bạn học ở trường nào?”",
+              "“Bạn học ở công ty nào?”",
+              "“Bạn học ở số điện thoại nào?”"
+            ],
+            "answerVi": "“Bạn học ở trường nào?”",
+            "feedbackVi": "Câu hỏi dùng “trường nào” để hỏi nơi học.",
+            "status": "non_scored_extension"
+          }
+        },
+        {
+          "id": "P008-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết node làm quen phố cổ",
+          "learningOutcome": "Xem điểm từ các hoạt động đã chấm và hướng ôn tiếp.",
+          "visual": {
+            "sceneAssetId": "scene_hn_old_quarter",
+            "description": "Hỏi lại thông tin cá nhân: đổi tình huống trong bối cảnh phố cổ Hà Nội; bố cục tập trung vào vật/nhân vật nêu trong hội thoại, đây là brief chứ không khẳng định asset tồn tại.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_street_sign",
+              "prop_cyclo"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Bạn xem lại cách giới thiệu tên, nơi ở và quốc tịch nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "summarySpec": {
+            "scoreStatus": "pending_learning_engine",
+            "passStatus": "pending_learning_engine",
+            "maxPointsSource": "sum_of_scored_slides"
+          }
+        }
+      ]
+    }
+  ]
+}

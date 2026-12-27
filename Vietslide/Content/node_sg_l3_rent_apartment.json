@@ -1,0 +1,4622 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_sg_l3_rent_apartment",
+    "arcId": "arc_urban_living",
+    "parentId": "node_sg_l2_clinic_visit",
+    "layer": 3,
+    "cefrLevel": "B1",
+    "accessTier": "PRO",
+    "passThresholdPct": 75,
+    "titleVi": "Thuê căn hộ & Đọc điều khoản cơ bản",
+    "plannedSessions": 14,
+    "plannedSlides": 84,
+    "plannedNewVocabulary": 112,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Audio deferred. Tasks use written prompts and dialogue.",
+    "visuals": "Asset references are unverified briefs. Non-asset characters are dialogue roles.",
+    "translation": "Vietnamese only. No translations are included.",
+    "assessment": "Selected responses may be scored. Open responses use a rubric for self-check or review. The last slide is a report with zero available points.",
+    "runtimeAlignment": "Đã rà soát giáo án tiếng Việt. Chưa kiểm định tích hợp runtime, hình ảnh, âm thanh hay bản dịch.",
+    "scope": "Các tin, số tiền, hợp đồng và điều khoản đều là mẫu hư cấu để luyện đọc và trao đổi. Không suy diễn thành quy định pháp luật.",
+    "vocabulary": "Tám mục mỗi phiên theo catalog. Tất cả xuất hiện trong hội thoại mở đầu và có thể được dùng lại trong bài tập."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_sg_l3_rent_apartment/P001",
+      "theme": "Loại nhà và tiện ích",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt các loại chỗ ở và hỏi về mức độ riêng tư.",
+      "newVocabIds": [
+        "voc_can_ho_28aa8bba",
+        "voc_chung_cu_0f1b0501",
+        "voc_nha_tro_82fd4aa8",
+        "voc_phong_tro_59d36c43",
+        "voc_phong_rieng_4184ca9c",
+        "voc_phong_chung_9a475387",
+        "voc_nha_nguyen_can_1494b48e",
+        "voc_can_phong_a5ca3fe2"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ba tin cho thuê",
+          "learningOutcome": "Phân biệt các loại chỗ ở và hỏi về mức độ riêng tư.",
+          "visual": {
+            "description": "Bảng tin có căn trong tòa cao tầng, chỗ ở ghép và nhà cho thuê cả căn.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "người đăng tin"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tin thứ nhất ghi “căn hộ trong chung cư”. Còn tin nhà trọ có phải là thuê cả nhà không chị?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Không, ở tin này mình chỉ thuê một phòng trọ. Có phòng riêng để ngủ và phòng chung để sinh hoạt. Tin cuối mới ghi nhà nguyên căn."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy nếu em muốn có phòng ngủ riêng, em hỏi thêm về tin thứ hai được không ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Căn phòng trong tin thứ hai là phòng riêng của em; bếp và phòng khách thì dùng chung."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_can_ho_28aa8bba",
+            "voc_chung_cu_0f1b0501",
+            "voc_nha_tro_82fd4aa8",
+            "voc_phong_tro_59d36c43",
+            "voc_phong_rieng_4184ca9c",
+            "voc_phong_chung_9a475387",
+            "voc_nha_nguyen_can_1494b48e",
+            "voc_can_phong_a5ca3fe2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tìm tin đúng",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Alex đang dò ba mẫu quảng cáo.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "người đăng tin"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tin nào trong cảnh nói đến chỗ ngủ riêng nhưng chia sẻ một không gian khác?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tin căn hộ trong chung cư."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tin nhà trọ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tin nhà nguyên căn."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Tin nhà trọ.",
+            "feedbackVi": "Người đăng tin mô tả rõ phòng riêng và phòng chung ở tin thứ hai."
+          },
+          "vocabRefs": [
+            "voc_can_ho_28aa8bba",
+            "voc_chung_cu_0f1b0501",
+            "voc_nha_tro_82fd4aa8",
+            "voc_phong_rieng_4184ca9c",
+            "voc_phong_chung_9a475387",
+            "voc_nha_nguyen_can_1494b48e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cả nhà hay một phần",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Mỗi dòng trên bảng có một cụm chỉ loại chỗ ở.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "người đăng tin"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào dùng khi căn nhà được cho thuê toàn bộ trong tin mẫu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhà nguyên căn"
+              },
+              {
+                "id": "o2",
+                "textVi": "Phòng chung"
+              },
+              {
+                "id": "o3",
+                "textVi": "Phòng trọ"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nhà nguyên căn",
+            "feedbackVi": "“Nguyên căn” nói đến toàn bộ căn nhà."
+          },
+          "vocabRefs": [
+            "voc_phong_tro_59d36c43",
+            "voc_phong_chung_9a475387",
+            "voc_nha_nguyen_can_1494b48e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi về quyền sử dụng",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex muốn biết mình có phải chia sẻ chỗ ngủ không.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "người đăng tin"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “phòng ngủ này”, “em dùng riêng”, “hay dùng chung”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phòng chung em dùng riêng này hay phòng ngủ ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Em dùng chung hay riêng cả tòa nhà cho mọi người ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Phòng ngủ này em dùng riêng hay dùng chung ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Phòng ngủ này em dùng riêng hay dùng chung ạ?",
+            "feedbackVi": "Câu đặt chỗ cần hỏi trước, rồi nêu hai lựa chọn."
+          },
+          "vocabRefs": [
+            "voc_phong_chung_9a475387"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận ra đơn vị cho thuê",
+          "learningOutcome": "Dựa vào nội dung cảnh để xử lý một chi tiết cụ thể.",
+          "visual": {
+            "description": "Tin đầu ghi “căn hộ trong chung cư”.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "người đăng tin"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong tin đầu, người xem thuê phần nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một chỗ ngủ trong phòng chung."
+              },
+              {
+                "id": "o2",
+                "textVi": "Một căn trong tòa nhà."
+              },
+              {
+                "id": "o3",
+                "textVi": "Toàn bộ tòa nhà."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Một căn trong tòa nhà.",
+            "feedbackVi": "Căn hộ là đơn vị được nêu trong tin; chung cư chỉ tòa nhà."
+          },
+          "vocabRefs": [
+            "voc_can_ho_28aa8bba",
+            "voc_chung_cu_0f1b0501",
+            "voc_phong_chung_9a475387"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi nhu cầu",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Hai bạn chuyển sang muốn thuê cả một nhà để không chia không gian ở với khách khác.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "người đăng tin"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hai bạn đổi ý, muốn thuê cả một nhà để không chia sẻ không gian ở. Họ hỏi về tin nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị cho em hỏi tin nhà nguyên căn còn trống không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị cho em hỏi còn một giường trong phòng chung không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị cho em xin thêm chỗ ngồi trong nhà trọ ạ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chị cho em hỏi tin nhà nguyên căn còn trống không ạ?",
+            "feedbackVi": "Họ cần xem mục thuê cả căn nhà."
+          },
+          "vocabRefs": [
+            "voc_nha_tro_82fd4aa8",
+            "voc_phong_chung_9a475387",
+            "voc_nha_nguyen_can_1494b48e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_sg_l3_rent_apartment/P002",
+      "theme": "Loại nhà và tiện ích",
+      "mode": "Tái tạo",
+      "learningOutcome": "Xác định vai trò của các bên và hỏi đúng người về việc gia hạn.",
+      "newVocabIds": [
+        "voc_can_nha_b08f0351",
+        "voc_chu_nha_4ea76fcd",
+        "voc_nguoi_thue_63c6faeb",
+        "voc_moi_gioi_726a5e31",
+        "voc_nguoi_moi_gioi_f7c59c64",
+        "voc_thue_nha_50f84a20",
+        "voc_cho_thue_9b7aa296",
+        "voc_gia_han_2946bbcb"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ai trả lời việc gì?",
+          "learningOutcome": "Xác định vai trò của các bên và hỏi đúng người về việc gia hạn.",
+          "visual": {
+            "description": "Tin mẫu có tên người đăng và người có quyền xác nhận thời gian thuê.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "người môi giới"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn thuê nhà. Chị là chủ nhà của căn nhà này hay là người môi giới ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Chị làm môi giới và có thể sắp giờ xem. Người cho thuê là chủ nhà, còn em sẽ là người thuê nếu đồng ý."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nếu sau này em muốn gia hạn, em hỏi trực tiếp ai ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Trong mẫu này, em hỏi chủ nhà để xác nhận việc thuê thêm."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_can_nha_b08f0351",
+            "voc_chu_nha_4ea76fcd",
+            "voc_nguoi_thue_63c6faeb",
+            "voc_moi_gioi_726a5e31",
+            "voc_nguoi_moi_gioi_f7c59c64",
+            "voc_thue_nha_50f84a20",
+            "voc_cho_thue_9b7aa296",
+            "voc_gia_han_2946bbcb"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P002-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Người sắp giờ",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Alex muốn đặt một giờ xem trước.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "người môi giới"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong cuộc trao đổi này, ai có thể sắp giờ xem?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Người môi giới."
+              },
+              {
+                "id": "o2",
+                "textVi": "Một người thuê khác."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhân viên giữ xe."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Người môi giới.",
+            "feedbackVi": "Người đang nói chuyện với Alex tự giới thiệu có thể sắp giờ."
+          },
+          "vocabRefs": [
+            "voc_nguoi_thue_63c6faeb",
+            "voc_moi_gioi_726a5e31",
+            "voc_nguoi_moi_gioi_f7c59c64"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tiếp tục sau hạn cũ",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Trên bản mẫu có mục hỏi thêm thời gian thuê.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "người môi giới"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Động từ nào chỉ việc kéo dài thời gian thuê đã thỏa thuận?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cho thuê"
+              },
+              {
+                "id": "o2",
+                "textVi": "Xem nhà"
+              },
+              {
+                "id": "o3",
+                "textVi": "Gia hạn"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Gia hạn",
+            "feedbackVi": "“Gia hạn” thêm thời gian vào thỏa thuận hiện có."
+          },
+          "vocabRefs": [
+            "voc_cho_thue_9b7aa296",
+            "voc_gia_han_2946bbcb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi đúng vai",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex cần ghép một câu hỏi và điều kiện.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "người môi giới"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “nếu muốn thuê thêm”, “em hỏi” và “chủ nhà”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu muốn thuê thêm, em hỏi người thuê trước, đúng không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu muốn thuê thêm, em hỏi chủ nhà, đúng không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chủ nhà hỏi em nếu muốn cho em xem nhà, đúng không ạ?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nếu muốn thuê thêm, em hỏi chủ nhà, đúng không ạ?",
+            "feedbackVi": "Theo lời người môi giới, chủ nhà là người xác nhận việc thuê thêm."
+          },
+          "vocabRefs": [
+            "voc_chu_nha_4ea76fcd",
+            "voc_nguoi_thue_63c6faeb",
+            "voc_moi_gioi_726a5e31",
+            "voc_nguoi_moi_gioi_f7c59c64"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi chủ ngữ của câu",
+          "learningOutcome": "Dựa vào nội dung cảnh để xử lý một chi tiết cụ thể.",
+          "visual": {
+            "description": "Alex định ghi hai vai vào bảng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "người môi giới"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong câu mô tả Alex là bên tìm chỗ ở, động từ nào đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thuê nhà."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cho thuê."
+              },
+              {
+                "id": "o3",
+                "textVi": "Làm môi giới."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thuê nhà.",
+            "feedbackVi": "Alex là người muốn thuê, không phải người cung cấp chỗ ở."
+          },
+          "vocabRefs": [
+            "voc_moi_gioi_726a5e31",
+            "voc_thue_nha_50f84a20",
+            "voc_cho_thue_9b7aa296"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi cách liên hệ",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Tin mới do chủ nhà đăng trực tiếp, không có môi giới. Alex cần cả giờ xem và cách hỏi khi muốn ở thêm.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "người môi giới"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tin mới do chủ nhà đăng trực tiếp. Alex cần biết giờ xem và cách hỏi nếu muốn ở thêm. Lời nào nêu đủ hai nhu cầu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị cho em xin số môi giới vì em chỉ được hỏi qua môi giới ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị chuyển lời cho người thuê khác để người đó đồng ý gia hạn giúp em ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị cho em xin giờ xem và cho em hỏi muốn thuê thêm thì liên hệ thế nào ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chị cho em xin giờ xem và cho em hỏi muốn thuê thêm thì liên hệ thế nào ạ?",
+            "feedbackVi": "Tin trực tiếp cho phép Alex hỏi người đăng cả hai việc."
+          },
+          "vocabRefs": [
+            "voc_chu_nha_4ea76fcd",
+            "voc_nguoi_thue_63c6faeb",
+            "voc_moi_gioi_726a5e31",
+            "voc_gia_han_2946bbcb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_sg_l3_rent_apartment/P003",
+      "theme": "Loại nhà và tiện ích",
+      "mode": "Biến đổi",
+      "learningOutcome": "Đọc tin về giá thuê, khoản cọc và yêu cầu xác nhận cách hoàn cọc.",
+      "newVocabIds": [
+        "voc_tim_nha_b4277262",
+        "voc_xem_nha_84d45fb7",
+        "voc_di_xem_nha_4602d19f",
+        "voc_tien_nha_82a05f3f",
+        "voc_tien_phong_b41dc848",
+        "voc_tien_coc_871560d4",
+        "voc_dat_coc_6988d372",
+        "voc_hoan_coc_cb4e334f"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hẹn xem phòng",
+          "learningOutcome": "Đọc tin về giá thuê, khoản cọc và yêu cầu xác nhận cách hoàn cọc.",
+          "visual": {
+            "description": "Tin A ghi tiền theo tháng và số tiền cọc riêng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em đang tìm nhà, muốn đi xem nhà chiều mai. Tin này ghi tiền phòng ba triệu một tháng, còn tiền cọc một triệu, đúng không ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Đúng. Khi đến xem nhà, em có thể hỏi rõ lúc nào phải đặt cọc và mẫu đang ghi điều kiện hoàn cọc ra sao."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ hỏi lại để phân biệt khoản tiền nhà mỗi tháng với khoản trả lúc đặt chỗ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tim_nha_b4277262",
+            "voc_xem_nha_84d45fb7",
+            "voc_di_xem_nha_4602d19f",
+            "voc_tien_nha_82a05f3f",
+            "voc_tien_phong_b41dc848",
+            "voc_tien_coc_871560d4",
+            "voc_dat_coc_6988d372",
+            "voc_hoan_coc_cb4e334f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc hai dòng giá",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Tin có một dòng theo tháng, một dòng ghi cọc.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khoản phải đọc như giá theo tháng là bao nhiêu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một triệu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bốn triệu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ba triệu."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ba triệu.",
+            "feedbackVi": "Ba triệu là tiền phòng theo tháng, còn một triệu nằm ở dòng cọc."
+          },
+          "vocabRefs": [
+            "voc_tien_phong_b41dc848"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nói về khoản trả lại",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Alex muốn biết việc trả lại khoản đã giữ được gọi là gì.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào dùng cho hành động trả lại khoản cọc?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tiền phòng"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hoàn cọc"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đặt cọc"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Hoàn cọc",
+            "feedbackVi": "“Hoàn cọc” là trả lại khoản, còn “đặt cọc” là nộp khoản đó."
+          },
+          "vocabRefs": [
+            "voc_tien_phong_b41dc848",
+            "voc_dat_coc_6988d372",
+            "voc_hoan_coc_cb4e334f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép câu điều kiện khi hỏi",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex chưa quyết định, muốn đặt câu hỏi với giả định chọn phòng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “nếu em thuê phòng này”, “đặt cọc”, “khi nào”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu em thuê phòng này thì khi nào em cần đặt cọc ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Khi nào nhà thuê em nếu chị đặt cọc phòng này ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nếu em đặt phòng này cho chị thuê, chị cọc khi nào ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nếu em thuê phòng này thì khi nào em cần đặt cọc ạ?",
+            "feedbackVi": "Câu nêu giả định rồi hỏi mốc của hành động."
+          },
+          "vocabRefs": [
+            "voc_dat_coc_6988d372"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách khoản và mốc",
+          "learningOutcome": "Dựa vào nội dung cảnh để xử lý một chi tiết cụ thể.",
+          "visual": {
+            "description": "Bản ghi của Alex nhầm một triệu thành phí tháng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex ghi nhầm một triệu vào dòng tiền phòng mỗi tháng. Đọc lại tin ban đầu và sửa cách ghi.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đổi ba triệu thành tiền cọc."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ghi một triệu ở cả hai dòng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chuyển một triệu sang dòng tiền cọc."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chuyển một triệu sang dòng tiền cọc.",
+            "feedbackVi": "Một triệu thuộc khoản cọc trong tin A."
+          },
+          "vocabRefs": [
+            "voc_tien_coc_871560d4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi sang tin B",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Tin B ghi giá bốn triệu và có chỗ để chữ “cọc”, nhưng chưa ghi số.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tin B ghi giá bốn triệu một tháng nhưng để trống số tiền cọc. Alex hỏi thế nào để xác nhận đúng khoản còn thiếu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em có thể xem phòng B khi nào ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu em thuê phòng B thì tiền cọc là bao nhiêu ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Phòng B có đúng giá ba triệu như tin A không ạ?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nếu em thuê phòng B thì tiền cọc là bao nhiêu ạ?",
+            "feedbackVi": "Số tiền cọc chưa có trong tin B, còn giá thuê đã ghi."
+          },
+          "vocabRefs": [
+            "voc_tien_coc_871560d4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_sg_l3_rent_apartment/P004",
+      "theme": "Loại nhà và tiện ích",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Đọc bảng phí và phân biệt khoản cố định với khoản tính theo sử dụng.",
+      "newVocabIds": [
+        "voc_phi_quan_ly_8b10a60a",
+        "voc_phi_dich_vu_7340d89b",
+        "voc_tien_dien_def2f888",
+        "voc_tien_nuoc_553d7d53",
+        "voc_phi_gui_xe_9df5ae1a",
+        "voc_tien_mang_a46bc376",
+        "voc_chi_phi_sinh_hoat_ce1f7b00",
+        "voc_chi_phi_co_dinh_a924aa50"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Bảng phí của căn A",
+          "learningOutcome": "Đọc bảng phí và phân biệt khoản cố định với khoản tính theo sử dụng.",
+          "visual": {
+            "description": "Bảng mẫu: thuê 6 triệu/tháng; quản lý 400.000/tháng; gửi xe 100.000/tháng nếu dùng; điện và nước theo sử dụng; mạng tự đăng ký.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Trong chi phí sinh hoạt, em muốn biết những khoản nào là chi phí cố định mỗi tháng."
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Tiền thuê và phí quản lý là hai khoản cố định trong bảng. Phí gửi xe chỉ có nếu em gửi xe; tiền điện và tiền nước tính theo mức dùng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy tiền mạng em tự đăng ký, còn dòng “phí dịch vụ” trong tin cũ chính là phí quản lý của bảng này ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Đúng, ở mẫu này hai cách gọi đang chỉ cùng một dòng."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_phi_quan_ly_8b10a60a",
+            "voc_phi_dich_vu_7340d89b",
+            "voc_tien_dien_def2f888",
+            "voc_tien_nuoc_553d7d53",
+            "voc_phi_gui_xe_9df5ae1a",
+            "voc_tien_mang_a46bc376",
+            "voc_chi_phi_sinh_hoat_ce1f7b00",
+            "voc_chi_phi_co_dinh_a924aa50"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P004-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khoản chắc chắn trong mẫu",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Alex không có xe.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ngoài tiền thuê, mẫu A nêu khoản cố định bắt buộc nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tiền điện theo mức dùng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phí quản lý."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phí gửi xe."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Phí quản lý.",
+            "feedbackVi": "Phí quản lý có mức tháng cố định; gửi xe phụ thuộc việc sử dụng."
+          },
+          "vocabRefs": [
+            "voc_phi_quan_ly_8b10a60a",
+            "voc_tien_dien_def2f888",
+            "voc_phi_gui_xe_9df5ae1a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cụm chỉ khoản đều đặn",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Bảng chia khoản trả theo tháng và khoản biến động.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào mô tả khoản không đổi mỗi tháng theo bảng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chi phí cố định"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chi phí sinh hoạt"
+              },
+              {
+                "id": "o3",
+                "textVi": "Tiền nước theo mức dùng"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chi phí cố định",
+            "feedbackVi": "“Chi phí sinh hoạt” là nhóm chung, còn “cố định” chỉ khoản có mức ổn định."
+          },
+          "vocabRefs": [
+            "voc_tien_nuoc_553d7d53",
+            "voc_chi_phi_sinh_hoat_ce1f7b00",
+            "voc_chi_phi_co_dinh_a924aa50"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi điều kiện gửi xe",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex muốn nhắc lại điều xảy ra nếu không sử dụng chỗ gửi.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “nếu em không gửi xe”, “em có phải trả”, “khoản này không”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu em trả khoản này thì em phải gửi xe mỗi ngày không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu em dùng điện thì em có phải gửi xe không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nếu em không gửi xe thì em có phải trả khoản này không ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nếu em không gửi xe thì em có phải trả khoản này không ạ?",
+            "feedbackVi": "Câu hỏi nối đúng điều kiện với khoản đang xét."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gộp đúng hai tên gọi",
+          "learningOutcome": "Dựa vào nội dung cảnh để xử lý một chi tiết cụ thể.",
+          "visual": {
+            "description": "Bản tin cũ và bảng mới đặt cạnh nhau.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mẫu A có dòng 400.000 đồng mà tin cũ gọi là “phí dịch vụ”. Theo lời xác nhận, tên nào trong bảng mới chỉ cùng khoản đó?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phí quản lý."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phí gửi xe."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tiền mạng."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Phí quản lý.",
+            "feedbackVi": "Trong mẫu A, phí dịch vụ trên tin và phí quản lý trong bảng cùng chỉ khoản 400.000 đồng."
+          },
+          "vocabRefs": [
+            "voc_phi_quan_ly_8b10a60a",
+            "voc_phi_dich_vu_7340d89b",
+            "voc_tien_dien_def2f888",
+            "voc_tien_nuoc_553d7d53",
+            "voc_phi_gui_xe_9df5ae1a",
+            "voc_tien_mang_a46bc376"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi sang bảng phí khác",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Căn B đã gồm phí quản lý nhưng thu 150.000 mỗi tháng cho mạng nếu đăng ký.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Căn B đã gồm phí quản lý nhưng thu 150.000 đồng mỗi tháng cho mạng nếu đăng ký. Alex xác nhận thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu em đăng ký mạng tại căn B thì em trả thêm 150.000 mỗi tháng, đúng không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu thuê căn B thì em phải trả thêm 400.000 phí quản lý như căn A, đúng không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Căn B không có mạng và luôn thu phí gửi xe, đúng không ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nếu em đăng ký mạng tại căn B thì em trả thêm 150.000 mỗi tháng, đúng không ạ?",
+            "feedbackVi": "Điều kiện ở bảng mới là có đăng ký mạng."
+          },
+          "vocabRefs": [
+            "voc_phi_quan_ly_8b10a60a",
+            "voc_phi_gui_xe_9df5ae1a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_sg_l3_rent_apartment/P005",
+      "theme": "Giá, cọc và thời hạn",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Xác nhận các mục điện, nước và mạng trước khi tính chi phí thuê.",
+      "newVocabIds": [
+        "voc_xac_nhan_dieu_khoan_ebfc6311",
+        "voc_dien_0b7297c2",
+        "voc_nuoc_may_42cc8a08",
+        "voc_nuoc_sinh_hoat_83a4839b",
+        "voc_mang_4f4285d8",
+        "voc_mang_khong_day_0511a45f",
+        "voc_ket_noi_mang_7eeaaa5e",
+        "voc_dong_ho_dien_072071e6"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ba dòng tiện ích",
+          "learningOutcome": "Xác nhận các mục điện, nước và mạng trước khi tính chi phí thuê.",
+          "visual": {
+            "description": "Mẫu C ghi mạng không dây kèm trong giá; điện đọc theo đồng hồ riêng; nước máy tính gộp 100.000 đồng/tháng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn xác nhận điều khoản về điện, nước và mạng trước khi tính tổng tiền."
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Căn này có nước máy dùng làm nước sinh hoạt. Mỗi tháng ghi một khoản nước cố định. Điện thì đo bằng đồng hồ điện riêng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Còn mạng không dây ạ? Em có cần trả tiền để kết nối mạng của tòa nhà không?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Mục mạng đã nằm trong giá của mẫu C."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_xac_nhan_dieu_khoan_ebfc6311",
+            "voc_dien_0b7297c2",
+            "voc_nuoc_may_42cc8a08",
+            "voc_nuoc_sinh_hoat_83a4839b",
+            "voc_mang_4f4285d8",
+            "voc_mang_khong_day_0511a45f",
+            "voc_ket_noi_mang_7eeaaa5e",
+            "voc_dong_ho_dien_072071e6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P005-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xác định mục đã gồm",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Bảng có ba hàng điện, nước, mạng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hàng nào được xác nhận đã nằm trong giá thuê mẫu C?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mạng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Điện."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả điện lẫn nước."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mạng.",
+            "feedbackVi": "Lời cuối chỉ xác nhận mục mạng đã gồm trong giá."
+          },
+          "vocabRefs": [
+            "voc_dien_0b7297c2",
+            "voc_mang_4f4285d8"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tên vật để đọc",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Alex muốn xin xem thiết bị theo dõi lượng điện.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex muốn xem thiết bị đo lượng điện đã dùng. Tên nào gọi đúng thiết bị?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mạng không dây"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nước máy"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đồng hồ điện"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Đồng hồ điện",
+            "feedbackVi": "Đồng hồ điện theo dõi lượng điện sử dụng."
+          },
+          "vocabRefs": [
+            "voc_dien_0b7297c2",
+            "voc_nuoc_may_42cc8a08",
+            "voc_mang_4f4285d8",
+            "voc_mang_khong_day_0511a45f",
+            "voc_dong_ho_dien_072071e6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép câu hỏi chi phí",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex muốn hỏi lại việc kết nối mạng mà không lặp ý.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “khi kết nối mạng”, “em có phải trả”, “phí riêng không”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em có phải trả mạng khi nước máy kết nối không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Khi kết nối mạng, em có phải trả phí riêng không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Khi trả phí riêng, mạng có phải trả cho em không ạ?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Khi kết nối mạng, em có phải trả phí riêng không ạ?",
+            "feedbackVi": "Câu tập trung vào khoản có thể phát sinh cho người thuê."
+          },
+          "vocabRefs": [
+            "voc_nuoc_may_42cc8a08",
+            "voc_mang_4f4285d8",
+            "voc_ket_noi_mang_7eeaaa5e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Dò số tiền nước",
+          "learningOutcome": "Dựa vào nội dung cảnh để xử lý một chi tiết cụ thể.",
+          "visual": {
+            "description": "Dòng nước trên mẫu C ghi “100.000/tháng”.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mẫu C ghi nước 100.000 đồng mỗi tháng, không theo chỉ số. Tóm tắt dòng này thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mẫu C tính nước theo khoản tháng cố định."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mẫu C tính nước theo đồng hồ điện."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mẫu C ghi nước nằm trong giá thuê."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mẫu C tính nước theo khoản tháng cố định.",
+            "feedbackVi": "Số cố định nằm ở dòng nước, khác dòng mạng đã gồm."
+          },
+          "vocabRefs": [
+            "voc_dien_0b7297c2",
+            "voc_mang_4f4285d8",
+            "voc_dong_ho_dien_072071e6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi mẫu có giá thấp hơn",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Mẫu D rẻ hơn nhưng ghi người thuê phải tự ký dịch vụ mạng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mẫu D ghi người thuê tự đăng ký mạng. Alex cần mạng ngay hôm dọn vào. Alex hỏi gì để xác nhận lúc cần đăng ký?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu em muốn có mạng ngay thì phí đó đã gồm trong tiền nước, đúng không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu em muốn có mạng ngay thì em dùng đồng hồ điện nào ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nếu em muốn có mạng ngay ngày dọn vào thì em nên đăng ký trước bao lâu ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nếu em muốn có mạng ngay ngày dọn vào thì em nên đăng ký trước bao lâu ạ?",
+            "feedbackVi": "Alex hỏi về thời gian làm thủ tục, theo điều kiện tự đăng ký nêu trong tin."
+          },
+          "vocabRefs": [
+            "voc_dien_0b7297c2",
+            "voc_mang_4f4285d8",
+            "voc_dong_ho_dien_072071e6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_sg_l3_rent_apartment/P006",
+      "theme": "Giá, cọc và thời hạn",
+      "mode": "Tái tạo",
+      "learningOutcome": "Đọc điều kiện thuê liên quan đến số đo và hóa đơn.",
+      "newVocabIds": [
+        "voc_dong_ho_nuoc_78df685d",
+        "voc_chi_so_dien_aa9103da",
+        "voc_chi_so_nuoc_72abd0f9",
+        "voc_hoa_don_dien_ed38296e",
+        "voc_hoa_don_nuoc_f1b94945",
+        "voc_dieu_kien_thue_eff0a30d",
+        "voc_dieu_hoa_47b8eb64",
+        "voc_may_lanh_7b42d0af"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ngày ghi số đầu",
+          "learningOutcome": "Đọc điều kiện thuê liên quan đến số đo và hóa đơn.",
+          "visual": {
+            "description": "Phiếu hư cấu có hai ô số và ô ghi thiết bị trong nhà.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Điều kiện thuê trong mẫu này ghi ngày đầu mình cùng đọc chỉ số điện và chỉ số nước. Sau đó hóa đơn điện và hóa đơn nước sẽ đối chiếu với số ghi."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Đồng hồ nước ở ngoài cửa, còn đồng hồ điện ở ngay sảnh, đúng không ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Đúng. Em cũng có thể thử điều hòa, hay gọi là máy lạnh, trước khi ghi tình trạng thiết bị."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dong_ho_nuoc_78df685d",
+            "voc_chi_so_dien_aa9103da",
+            "voc_chi_so_nuoc_72abd0f9",
+            "voc_hoa_don_dien_ed38296e",
+            "voc_hoa_don_nuoc_f1b94945",
+            "voc_dieu_kien_thue_eff0a30d",
+            "voc_dieu_hoa_47b8eb64",
+            "voc_may_lanh_7b42d0af"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P006-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hai số lúc đầu",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Phiếu đã điền tên nhưng chưa có số đo.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo mẫu, cần điền cặp thông tin nào vào ngày đầu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hai tháng tiền thuê và tiền cọc."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai mã kiểu điều hòa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chỉ số điện và chỉ số nước."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chỉ số điện và chỉ số nước.",
+            "feedbackVi": "Trong mẫu, hai chỉ số là dữ liệu để đối chiếu về sau."
+          },
+          "vocabRefs": [
+            "voc_chi_so_dien_aa9103da",
+            "voc_chi_so_nuoc_72abd0f9",
+            "voc_dieu_hoa_47b8eb64"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hai cách gọi",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Chủ nhà vừa dùng hai tên cho một thiết bị.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cặp nào được dùng cho cùng thiết bị trong cảnh?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đồng hồ nước và hóa đơn nước."
+              },
+              {
+                "id": "o2",
+                "textVi": "Điều hòa và máy lạnh."
+              },
+              {
+                "id": "o3",
+                "textVi": "Máy lạnh và đồng hồ điện."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Điều hòa và máy lạnh.",
+            "feedbackVi": "Người nói giới thiệu “máy lạnh” như cách gọi khác của điều hòa."
+          },
+          "vocabRefs": [
+            "voc_dong_ho_nuoc_78df685d",
+            "voc_hoa_don_nuoc_f1b94945",
+            "voc_dieu_hoa_47b8eb64",
+            "voc_may_lanh_7b42d0af"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nêu việc trước và sau",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex nhắn với bạn cùng thuê về mốc đọc số.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “ghi số vào ngày đầu” với “đối chiếu hóa đơn khi có”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình ghi số vào ngày đầu, rồi đối chiếu khi có hóa đơn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mình đối chiếu hóa đơn trước, rồi lùi ngày ghi số về ngày đầu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình thử điều hòa để thay cho việc đọc chỉ số."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mình ghi số vào ngày đầu, rồi đối chiếu khi có hóa đơn.",
+            "feedbackVi": "Ghi số lúc nhận nhà cung cấp mốc dùng để xem hóa đơn sau."
+          },
+          "vocabRefs": [
+            "voc_dieu_hoa_47b8eb64"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tìm đúng vị trí",
+          "learningOutcome": "Dựa vào nội dung cảnh để xử lý một chi tiết cụ thể.",
+          "visual": {
+            "description": "Alex cần nước, bạn cần điện.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex nên ra đâu để nhìn thiết bị đo nước?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trong sảnh theo vị trí đồng hồ điện."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dưới máy lạnh."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ngay ngoài cửa."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ngay ngoài cửa.",
+            "feedbackVi": "Alex xác nhận vị trí ngoài cửa cho đồng hồ nước và được đồng ý."
+          },
+          "vocabRefs": [
+            "voc_dong_ho_nuoc_78df685d",
+            "voc_may_lanh_7b42d0af"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi thời điểm có hóa đơn",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Mẫu khác có hóa đơn nước theo hai tháng. Alex cần hỏi nên lưu ảnh số lúc nhận nhà tới khi nào.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mẫu khác gửi hóa đơn nước sau mỗi hai tháng. Alex chụp chỉ số nước khi nhận nhà. Alex xác nhận thế nào để biết khi nào cần đối chiếu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em giữ ảnh chỉ số nước ngày nhận nhà để đối chiếu khi có hóa đơn đầu tiên, đúng không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Em xóa ảnh chỉ số nước trước khi có hóa đơn đầu tiên, đúng không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Em lấy chỉ số điện để đối chiếu với hóa đơn nước, đúng không ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em giữ ảnh chỉ số nước ngày nhận nhà để đối chiếu khi có hóa đơn đầu tiên, đúng không ạ?",
+            "feedbackVi": "Ảnh là số đo nước lúc bàn giao, dùng để đối chiếu với hóa đơn nước khi có."
+          },
+          "vocabRefs": [
+            "voc_chi_so_nuoc_72abd0f9",
+            "voc_hoa_don_dien_ed38296e",
+            "voc_hoa_don_nuoc_f1b94945",
+            "voc_dieu_hoa_47b8eb64"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_sg_l3_rent_apartment/P007",
+      "theme": "Giá, cọc và thời hạn",
+      "mode": "Biến đổi",
+      "learningOutcome": "So sánh thiết bị đi kèm và hỏi khoản thuê khi danh sách khác đi.",
+      "newVocabIds": [
+        "voc_quat_825b84de",
+        "voc_may_giat_401892f1",
+        "voc_tu_lanh_4d1398c5",
+        "voc_bep_dien_c19346ed",
+        "voc_bep_tu_c745171f",
+        "voc_bon_rua_c90953bc",
+        "voc_voi_nuoc_de3ea72c",
+        "voc_may_nuoc_nong_eef572de"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Kiểm kê bếp và chỗ giặt",
+          "learningOutcome": "So sánh thiết bị đi kèm và hỏi khoản thuê khi danh sách khác đi.",
+          "visual": {
+            "description": "Phòng E có danh sách thiết bị, phòng F chưa chốt đầy đủ.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em thấy quạt, máy giặt và tủ lạnh trong ảnh. Ba món đó đều nằm trong giá phòng E ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Đúng. Bếp điện trong danh sách là bếp từ. Bồn rửa và vòi nước đã lắp, còn máy nước nóng chỉ có ở phòng F."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nếu em chuyển sang F để có nước nóng thì tiền thuê có đổi không ạ?"
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_quat_825b84de",
+            "voc_may_giat_401892f1",
+            "voc_tu_lanh_4d1398c5",
+            "voc_bep_dien_c19346ed",
+            "voc_bep_tu_c745171f",
+            "voc_bon_rua_c90953bc",
+            "voc_voi_nuoc_de3ea72c",
+            "voc_may_nuoc_nong_eef572de"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P007-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thiết bị chỉ có ở F",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Alex đánh dấu món E thiếu.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thiết bị nào trong danh sách không thuộc phòng E?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Máy giặt."
+              },
+              {
+                "id": "o2",
+                "textVi": "Máy nước nóng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tủ lạnh."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Máy nước nóng.",
+            "feedbackVi": "Chủ nhà xác nhận máy nước nóng chỉ có bên F."
+          },
+          "vocabRefs": [
+            "voc_may_giat_401892f1",
+            "voc_tu_lanh_4d1398c5",
+            "voc_may_nuoc_nong_eef572de"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Bộ phận nước chảy",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Một hình cho thấy chậu hứng nước và bộ phận mở cho nước chảy.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Từ nào chỉ bộ phận Alex vặn để lấy nước?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vòi nước"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bồn rửa"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bếp từ"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Vòi nước",
+            "feedbackVi": "Vòi cho nước chảy xuống; bồn dùng để hứng và rửa."
+          },
+          "vocabRefs": [
+            "voc_bep_tu_c745171f",
+            "voc_bon_rua_c90953bc",
+            "voc_voi_nuoc_de3ea72c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nêu điều kiện đổi phòng",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex cần xác nhận giá nếu chuyển để lấy thiết bị còn thiếu.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sắp “nếu em chọn phòng F”, “tiền thuê”, “có thay đổi không”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu tiền thuê chọn phòng F thì em có thay đổi không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu em chọn phòng E thì vòi nước có phải là giá thuê không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nếu em chọn phòng F thì tiền thuê có thay đổi không ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nếu em chọn phòng F thì tiền thuê có thay đổi không ạ?",
+            "feedbackVi": "Câu đưa lựa chọn phòng vào vế nếu và chi phí vào vế hỏi."
+          },
+          "vocabRefs": [
+            "voc_voi_nuoc_de3ea72c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc tên chung và tên cụ thể",
+          "learningOutcome": "Dựa vào nội dung cảnh để xử lý một chi tiết cụ thể.",
+          "visual": {
+            "description": "Danh sách chỉ có một thiết bị nấu nhưng dùng hai tên.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ở đây, tên nào xác định rõ loại bếp điện được nhắc?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tủ lạnh."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bếp từ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Máy nước nóng."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bếp từ.",
+            "feedbackVi": "Chủ nhà nói bếp điện trong danh sách cụ thể là bếp từ."
+          },
+          "vocabRefs": [
+            "voc_tu_lanh_4d1398c5",
+            "voc_bep_dien_c19346ed",
+            "voc_bep_tu_c745171f",
+            "voc_may_nuoc_nong_eef572de"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi yêu cầu giặt",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Phòng G thiếu máy giặt, nhưng có quạt, tủ lạnh và nước nóng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phòng G không có máy giặt riêng. Alex cần chỗ giặt. Câu nào hỏi đúng phần còn thiếu trong tin?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu thuê G thì có chỗ giặt chung cho người thuê không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu thuê G thì em có cần tự mua quạt không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nếu thuê G thì máy nước nóng nằm ở đâu ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nếu thuê G thì có chỗ giặt chung cho người thuê không ạ?",
+            "feedbackVi": "Lời hỏi giữ đúng yêu cầu về giặt và tránh hỏi lại đồ đã có."
+          },
+          "vocabRefs": [
+            "voc_quat_825b84de",
+            "voc_may_giat_401892f1",
+            "voc_tu_lanh_4d1398c5",
+            "voc_may_nuoc_nong_eef572de"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_sg_l3_rent_apartment/P008",
+      "theme": "Điều kiện giả định",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Kiểm tra nội dung tin nội thất bằng điều kiện mình cần.",
+      "newVocabIds": [
+        "voc_binh_nong_lanh_ba2a5778",
+        "voc_giuong_dc82d115",
+        "voc_nem_fb62bcfd",
+        "voc_day_du_noi_that_77ea4119",
+        "voc_tu_quan_ao_93bc18d1",
+        "voc_ban_lam_viec_51f862c3",
+        "voc_ke_ea2018d7",
+        "voc_rem_cua_53f373f9"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Kiểm tra tin đã có đồ",
+          "learningOutcome": "Kiểm tra nội dung tin nội thất bằng điều kiện mình cần.",
+          "visual": {
+            "description": "Mẫu H ghi “đầy đủ nội thất” và liệt kê đồ; chỗ làm việc vẫn chưa rõ.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em thấy tin ghi đầy đủ nội thất. Giường, nệm và tủ quần áo có sẵn ở phòng này ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Có cả ba. Gần cửa có kệ và rèm cửa, chỗ tắm có bình nóng lạnh. Riêng bàn làm việc thì mẫu chưa gồm."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nếu em làm việc ở nhà và cần bàn, em có thể xin thêm vào danh sách được không ạ?"
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_binh_nong_lanh_ba2a5778",
+            "voc_giuong_dc82d115",
+            "voc_nem_fb62bcfd",
+            "voc_day_du_noi_that_77ea4119",
+            "voc_tu_quan_ao_93bc18d1",
+            "voc_ban_lam_viec_51f862c3",
+            "voc_ke_ea2018d7",
+            "voc_rem_cua_53f373f9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P008-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Món chưa có",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Alex đọc lại danh mục trước khi phản hồi.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Món nào hiện không nằm trong mẫu H?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bàn làm việc."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nệm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tủ quần áo."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bàn làm việc.",
+            "feedbackVi": "Chủ nhà tách riêng bàn làm việc và nói chưa gồm."
+          },
+          "vocabRefs": [
+            "voc_nem_fb62bcfd",
+            "voc_tu_quan_ao_93bc18d1",
+            "voc_ban_lam_viec_51f862c3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đồ che cửa",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Alex muốn hỏi đồ kéo lại để che ánh sáng ở cửa.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex muốn hỏi về tấm vải có thể kéo lại để che ánh sáng ở cửa sổ. Dùng cụm nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Kệ"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nệm"
+              },
+              {
+                "id": "o3",
+                "textVi": "Rèm cửa"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Rèm cửa",
+            "feedbackVi": "Rèm che cửa, khác đồ kê và đồ nằm."
+          },
+          "vocabRefs": [
+            "voc_nem_fb62bcfd",
+            "voc_ke_ea2018d7",
+            "voc_rem_cua_53f373f9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Dùng giả định để hỏi thêm",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex chưa quyết định thuê và cần bàn.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “nếu em thuê”, “có thể thêm”, “một bàn làm việc”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu có kệ rồi thì em không cần hỏi chuyện bàn nữa ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu em thuê thì chị có thể thêm một bàn làm việc không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nếu chị thuê bàn thì em có thể thêm người làm việc không ạ?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nếu em thuê thì chị có thể thêm một bàn làm việc không ạ?",
+            "feedbackVi": "Câu hỏi giữ giả định và nêu món muốn thỏa thuận."
+          },
+          "vocabRefs": [
+            "voc_ban_lam_viec_51f862c3",
+            "voc_ke_ea2018d7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách nhãn và danh sách",
+          "learningOutcome": "Dựa vào nội dung cảnh để xử lý một chi tiết cụ thể.",
+          "visual": {
+            "description": "Tin có dòng lớn “đầy đủ nội thất” nhưng bên dưới lại có ghi chú.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex nên dựa dữ liệu nào để biết chắc có bàn không?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Danh sách từng món và lời xác nhận."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chỉ dòng giới thiệu ở đầu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Số lượt người xem tin."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Danh sách từng món và lời xác nhận.",
+            "feedbackVi": "Mục chi tiết và lời đáp nêu rõ món chưa gồm."
+          },
+          "vocabRefs": [
+            "voc_day_du_noi_that_77ea4119"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi ưu tiên",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Căn K có bàn nhưng không ghi có nệm, còn giường đã có.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Căn K có giường nhưng không ghi có nệm. Alex cần ngủ ở đó ngay tối đầu tiên. Câu nào hỏi đúng món chưa được xác nhận?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bàn ở căn K đã có chưa ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Căn K có quảng cáo hay không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Giường ở căn K đã kèm nệm chưa ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Giường ở căn K đã kèm nệm chưa ạ?",
+            "feedbackVi": "Câu hỏi tách giường đã biết với nệm chưa được xác nhận."
+          },
+          "vocabRefs": [
+            "voc_giuong_dc82d115",
+            "voc_nem_fb62bcfd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_sg_l3_rent_apartment/P009",
+      "theme": "Điều kiện giả định",
+      "mode": "Tái tạo",
+      "learningOutcome": "Xác nhận lối đi và chỗ để xe khi có yêu cầu riêng.",
+      "newVocabIds": [
+        "voc_cua_so_a74d2468",
+        "voc_ban_cong_4ade9492",
+        "voc_hanh_lang_32d64ae9",
+        "voc_cau_thang_5ea97812",
+        "voc_thang_may_d1488766",
+        "voc_cho_de_xe_805e94a4",
+        "voc_bai_xe_717807dc",
+        "voc_bai_do_xe_0b9a5ea2"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đi từ sảnh lên căn",
+          "learningOutcome": "Xác nhận lối đi và chỗ để xe khi có yêu cầu riêng.",
+          "visual": {
+            "description": "Sơ đồ chữ cho thấy thang máy gần cửa trước, cầu thang ở cuối hành lang và chỗ gửi xe ở cổng sau.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Phòng có cửa sổ mở ra phố và ban công nhỏ. Từ sảnh anh đi thang máy; cầu thang ở cuối hành lang."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nếu em có xe máy thì chỗ để xe ở đâu ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Bên cổng sau có bãi xe. Tờ sơ đồ gọi đó là bãi đỗ xe, cùng một chỗ trong tin này."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cua_so_a74d2468",
+            "voc_ban_cong_4ade9492",
+            "voc_hanh_lang_32d64ae9",
+            "voc_cau_thang_5ea97812",
+            "voc_thang_may_d1488766",
+            "voc_cho_de_xe_805e94a4",
+            "voc_bai_xe_717807dc",
+            "voc_bai_do_xe_0b9a5ea2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P009-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hai lối đi lên",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Alex đang đứng ở đầu hành lang.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong sơ đồ, muốn đi cầu thang phải tìm ở đâu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ngay cổng sau cùng bãi xe."
+              },
+              {
+                "id": "o2",
+                "textVi": "Trên ban công."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ở cuối hành lang."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ở cuối hành lang.",
+            "feedbackVi": "Chủ nhà đặt cầu thang ở cuối hành lang."
+          },
+          "vocabRefs": [
+            "voc_ban_cong_4ade9492",
+            "voc_hanh_lang_32d64ae9",
+            "voc_cau_thang_5ea97812",
+            "voc_bai_xe_717807dc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hai tên cho chỗ đỗ",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Tờ sơ đồ dùng từ dài hơn tên trên tin.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào cùng chỉ “bãi xe” trong lời xác nhận?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hành lang"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bãi đỗ xe"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ban công"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bãi đỗ xe",
+            "feedbackVi": "Hai cụm chỉ một vị trí ở cổng sau."
+          },
+          "vocabRefs": [
+            "voc_ban_cong_4ade9492",
+            "voc_hanh_lang_32d64ae9",
+            "voc_bai_xe_717807dc",
+            "voc_bai_do_xe_0b9a5ea2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P009-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi cách đi khi có điều kiện",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex muốn biết đường trong trường hợp không dùng được thang máy.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “nếu thang máy không dùng được”, “em đi”, “cầu thang ở cuối hành lang”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu thang máy không dùng được thì em đi cầu thang ở cuối hành lang, đúng không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu cầu thang ở cuối hành lang thì em dùng bãi xe để lên, đúng không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nếu cửa sổ không mở được thì em đi lên ban công bằng xe, đúng không ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nếu thang máy không dùng được thì em đi cầu thang ở cuối hành lang, đúng không ạ?",
+            "feedbackVi": "Câu nêu vấn đề thật và dùng lối thay thế có trong sơ đồ."
+          },
+          "vocabRefs": [
+            "voc_cua_so_a74d2468",
+            "voc_ban_cong_4ade9492",
+            "voc_hanh_lang_32d64ae9",
+            "voc_cau_thang_5ea97812",
+            "voc_thang_may_d1488766",
+            "voc_bai_xe_717807dc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhìn ra phố",
+          "learningOutcome": "Dựa vào nội dung cảnh để xử lý một chi tiết cụ thể.",
+          "visual": {
+            "description": "Alex cần biết từ đâu nhìn ra đường.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bộ phận nào được nói rõ mở về phía phố?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chỗ để xe."
+              },
+              {
+                "id": "o2",
+                "textVi": "Thang máy."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cửa sổ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cửa sổ.",
+            "feedbackVi": "Lời đầu mô tả hướng của cửa sổ, không nói hướng của ban công."
+          },
+          "vocabRefs": [
+            "voc_cua_so_a74d2468",
+            "voc_ban_cong_4ade9492",
+            "voc_thang_may_d1488766",
+            "voc_cho_de_xe_805e94a4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi phương tiện",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Bãi ở mẫu L chỉ ghi xe máy. Người thuê mới có xe đạp gấp.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bãi xe chỉ ghi nhận xe máy. Alex có xe đạp gấp. Alex hỏi thế nào về việc gửi xe?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em có được mở cửa sổ ở bãi xe không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu em đi xe đạp gấp thì có được để ở bãi này không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Xe máy không được gửi ở đây, đúng không ạ?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nếu em đi xe đạp gấp thì có được để ở bãi này không ạ?",
+            "feedbackVi": "Câu hỏi giữ địa điểm nhưng đổi loại phương tiện cần xác nhận."
+          },
+          "vocabRefs": [
+            "voc_cua_so_a74d2468",
+            "voc_bai_xe_717807dc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "planId": "node_sg_l3_rent_apartment/P010",
+      "theme": "Điều kiện giả định",
+      "mode": "Biến đổi",
+      "learningOutcome": "Đọc biên bản mẫu và hỏi lại việc giao chìa khóa khi đổi ngày.",
+      "newVocabIds": [
+        "voc_nha_de_xe_9241007e",
+        "voc_cham_dut_hop_dong_ea80e165",
+        "voc_an_ninh_471eb119",
+        "voc_khoa_621a84ea",
+        "voc_o_khoa_e7350fab",
+        "voc_chia_khoa_9779cb94",
+        "voc_bien_ban_ban_giao_33a9a765",
+        "voc_nha_ve_sinh_e4a1204e"
+      ],
+      "slides": [
+        {
+          "id": "P010-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Kiểm tra buổi giao",
+          "learningOutcome": "Đọc biên bản mẫu và hỏi lại việc giao chìa khóa khi đổi ngày.",
+          "visual": {
+            "description": "Biên bản mẫu có cột chìa khóa, thiết bị và phần ghi chú cuối kỳ.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Trong biên bản bàn giao, mình ghi hai chìa khóa căn hộ và một chìa khóa nhà để xe. Nhà vệ sinh có ổ khóa riêng, anh thử khóa trước khi ký nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Mục an ninh ghi có người trực vào ban đêm. Còn ghi chú “chấm dứt hợp đồng” trong bản mẫu có yêu cầu trả đủ ba chìa khóa ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Đúng, đó là số chìa trong bản mẫu này."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nha_de_xe_9241007e",
+            "voc_cham_dut_hop_dong_ea80e165",
+            "voc_an_ninh_471eb119",
+            "voc_khoa_621a84ea",
+            "voc_o_khoa_e7350fab",
+            "voc_chia_khoa_9779cb94",
+            "voc_bien_ban_ban_giao_33a9a765",
+            "voc_nha_ve_sinh_e4a1204e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P010-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc số chìa",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Một ô ghi căn hộ, một ô ghi chỗ để xe.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo mẫu, tổng số chìa lúc nhận là bao nhiêu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bốn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ba."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ba.",
+            "feedbackVi": "Hai chìa căn hộ cộng một chìa nhà để xe."
+          },
+          "vocabRefs": [
+            "voc_nha_de_xe_9241007e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P010-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tên tài liệu ghi nhận",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Alex muốn tìm đúng trang ghi hiện trạng và số chìa.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tên nào gọi đúng trang đang đọc?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Biên bản bàn giao"
+              },
+              {
+                "id": "o2",
+                "textVi": "Lịch trực an ninh"
+              },
+              {
+                "id": "o3",
+                "textVi": "Hóa đơn nước"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Biên bản bàn giao",
+            "feedbackVi": "Biên bản trong cảnh liệt kê những gì được giao khi nhận."
+          },
+          "vocabRefs": [
+            "voc_an_ninh_471eb119",
+            "voc_bien_ban_ban_giao_33a9a765"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P010-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi khi đổi giờ",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex cần lịch giao mới và muốn giữ việc kiểm tra khóa.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “nếu mình đổi sang buổi sáng”, “em vẫn được thử khóa”, “trước khi ký”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu ký xong thì mình thử khóa trước buổi sáng chứ ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu ổ khóa đổi sang buổi sáng thì em ký chìa mới chứ ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nếu mình đổi sang buổi sáng thì em vẫn được thử khóa trước khi ký chứ ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nếu mình đổi sang buổi sáng thì em vẫn được thử khóa trước khi ký chứ ạ?",
+            "feedbackVi": "Câu hỏi tách thời gian mới với thứ tự kiểm tra rồi ký."
+          },
+          "vocabRefs": [
+            "voc_khoa_621a84ea",
+            "voc_o_khoa_e7350fab"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P010-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc mục an ninh",
+          "learningOutcome": "Dựa vào nội dung cảnh để xử lý một chi tiết cụ thể.",
+          "visual": {
+            "description": "Có thông tin về người trực và các ổ khóa.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo lời Alex đọc, giờ trực được nêu là khi nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cả ngày lẫn đêm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ban đêm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chỉ buổi trưa."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ban đêm.",
+            "feedbackVi": "Bản mẫu đích danh nêu ban đêm."
+          },
+          "vocabRefs": [
+            "voc_an_ninh_471eb119",
+            "voc_khoa_621a84ea",
+            "voc_o_khoa_e7350fab"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P010-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi số chìa thực nhận",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Đến ngày giao, Alex nhận hai chìa căn hộ nhưng chưa nhận chìa nhà để xe.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ngày giao nhà, Alex đã nhận hai chìa căn hộ nhưng chưa nhận chìa nhà để xe. Alex hỏi lại thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em đã nhận hai chìa căn hộ; chìa nhà để xe mình giao lúc nào ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Em đã nhận đủ ba chìa, không cần ghi thêm ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em chưa nhận chìa căn hộ nào, nhưng có chìa nhà xe ạ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em đã nhận hai chìa căn hộ; chìa nhà để xe mình giao lúc nào ạ?",
+            "feedbackVi": "Lời nói giữ đúng số đã nhận và chỉ rõ chìa còn thiếu."
+          },
+          "vocabRefs": [
+            "voc_nha_de_xe_9241007e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "planId": "node_sg_l3_rent_apartment/P011",
+      "theme": "Điều kiện giả định",
+      "mode": "Chuyển giao",
+      "learningOutcome": "So sánh diện tích và tiện ích bằng dữ kiện ở hai sơ đồ.",
+      "newVocabIds": [
+        "voc_phong_tam_ffae69d2",
+        "voc_phong_ngu_deb75f0e",
+        "voc_phong_khach_0a43a407",
+        "voc_phong_bep_c50666cb",
+        "voc_san_bcd87cca",
+        "voc_san_thuong_77eff13c",
+        "voc_dien_tich_phong_a9fcfe90",
+        "voc_met_vuong_40592241"
+      ],
+      "slides": [
+        {
+          "id": "P011-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc hai sơ đồ",
+          "learningOutcome": "So sánh diện tích và tiện ích bằng dữ kiện ở hai sơ đồ.",
+          "visual": {
+            "description": "Mẫu M: phòng ngủ 12 m², có sân. Mẫu N: phòng ngủ 9 m², có sân thượng dùng chung.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn so diện tích phòng ngủ. M có mười hai mét vuông, N có chín. Phòng khách và phòng bếp ở cả hai mẫu nằm cạnh nhau, đúng không chị?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Đúng. Phòng tắm của M gần phòng ngủ. M có sân dưới đất, còn N có sân thượng dùng chung."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nếu em cần chỗ để bàn trong phòng ngủ thì em sẽ hỏi kích thước từng cạnh, không chỉ nhìn tổng diện tích."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_phong_tam_ffae69d2",
+            "voc_phong_ngu_deb75f0e",
+            "voc_phong_khach_0a43a407",
+            "voc_phong_bep_c50666cb",
+            "voc_san_bcd87cca",
+            "voc_san_thuong_77eff13c",
+            "voc_dien_tich_phong_a9fcfe90",
+            "voc_met_vuong_40592241"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P011-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phòng ngủ rộng hơn",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Hai con số ghi bên tên phòng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mẫu nào có số mét vuông của phòng ngủ lớn hơn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "M."
+              },
+              {
+                "id": "o2",
+                "textVi": "N."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai mẫu bằng nhau."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "M.",
+            "feedbackVi": "M có 12 m², N có 9 m²."
+          },
+          "vocabRefs": [
+            "voc_phong_ngu_deb75f0e",
+            "voc_met_vuong_40592241"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P011-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chỗ ngoài trời trên cao",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Alex nhìn phần dùng chung trên nóc tòa N.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Từ nào chỉ phần ngoài trời trên tầng cao nhất trong mẫu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Sân dưới đất"
+              },
+              {
+                "id": "o2",
+                "textVi": "Phòng khách"
+              },
+              {
+                "id": "o3",
+                "textVi": "Sân thượng"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Sân thượng",
+            "feedbackVi": "Sân thượng ở trên cao, khác sân dưới đất được nêu ở M."
+          },
+          "vocabRefs": [
+            "voc_phong_khach_0a43a407",
+            "voc_san_bcd87cca",
+            "voc_san_thuong_77eff13c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P011-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nói điều phải hỏi thêm",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Chỉ biết diện tích chưa chắc bàn dài đặt vừa.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “nếu em cần đặt bàn”, “em muốn biết”, “chiều dài và chiều rộng”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu biết số mét vuông thì không cần hỏi kích thước nào nữa."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu em cần đặt bàn thì em muốn biết chiều dài và chiều rộng phòng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nếu phòng có sân thượng thì em chắc chắn đặt bàn vừa."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nếu em cần đặt bàn thì em muốn biết chiều dài và chiều rộng phòng.",
+            "feedbackVi": "Hai kích thước giúp xem hình dạng khoảng trống để kê bàn."
+          },
+          "vocabRefs": [
+            "voc_san_bcd87cca",
+            "voc_san_thuong_77eff13c",
+            "voc_met_vuong_40592241"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P011-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc vị trí phòng tắm",
+          "learningOutcome": "Dựa vào nội dung cảnh để xử lý một chi tiết cụ thể.",
+          "visual": {
+            "description": "Alex mở sơ đồ M, không muốn nhầm sang N.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ở M, phòng tắm được mô tả ở gần phòng nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phòng ngủ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phòng bếp."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phòng khách."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Phòng ngủ.",
+            "feedbackVi": "Chủ nhà nêu phòng ngủ là mốc cho phòng tắm của M."
+          },
+          "vocabRefs": [
+            "voc_phong_tam_ffae69d2",
+            "voc_phong_ngu_deb75f0e",
+            "voc_phong_khach_0a43a407",
+            "voc_phong_bep_c50666cb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P011-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi tiêu chí chọn",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Người xem mới ưu tiên sân dưới đất và không cần sân thượng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người thuê mới muốn có sân dưới đất và không cần sân thượng. Lời đề nghị nào nêu đúng lựa chọn và lý do?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em muốn xem N trước vì sân thượng nằm ngay dưới đất."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em chọn N vì có phòng ngủ rộng hơn M."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em muốn xem M trước vì mẫu này có sân dưới đất."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Em muốn xem M trước vì mẫu này có sân dưới đất.",
+            "feedbackVi": "M đúng với nhu cầu về sân và lý do dựa trên sơ đồ."
+          },
+          "vocabRefs": [
+            "voc_phong_ngu_deb75f0e",
+            "voc_san_bcd87cca",
+            "voc_san_thuong_77eff13c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "planId": "node_sg_l3_rent_apartment/P012",
+      "theme": "Hỏi và xác nhận điều khoản",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Hỏi về tiện nghi đi kèm khi ký một kỳ hạn thuê cụ thể.",
+      "newVocabIds": [
+        "voc_noi_that_09ef6044",
+        "voc_ban_giao_f30e96d5",
+        "voc_khong_noi_that_773d6a52",
+        "voc_tien_ich_b1d27993",
+        "voc_tien_nghi_62bff3bd",
+        "voc_ky_han_e3aac7b0",
+        "voc_gan_trung_tam_7f810480",
+        "voc_xa_trung_tam_ec015c2d"
+      ],
+      "slides": [
+        {
+          "id": "P012-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai căn khác vị trí",
+          "learningOutcome": "Hỏi về tiện nghi đi kèm khi ký một kỳ hạn thuê cụ thể.",
+          "visual": {
+            "description": "Mẫu P gần trung tâm, sáu tháng, không nội thất. Mẫu Q xa trung tâm, chín tháng, có đồ ghi trong danh sách.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Tiện ích quanh căn P nhiều vì gần trung tâm. Mẫu P ghi “không nội thất” và kỳ hạn sáu tháng. Căn Q xa trung tâm, kỳ hạn chín tháng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em lại cần một số tiện nghi có sẵn. Với căn Q, khi bàn giao mình xác nhận nội thất theo danh sách riêng chị gửi, đúng không ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Đúng, em kiểm tra danh sách đó trước nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_noi_that_09ef6044",
+            "voc_ban_giao_f30e96d5",
+            "voc_khong_noi_that_773d6a52",
+            "voc_tien_ich_b1d27993",
+            "voc_tien_nghi_62bff3bd",
+            "voc_ky_han_e3aac7b0",
+            "voc_gan_trung_tam_7f810480",
+            "voc_xa_trung_tam_ec015c2d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P012-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kỳ hạn của P",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Hai tin cùng ghi thời gian theo tháng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Căn nào có thời gian thuê ngắn hơn theo tin?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Căn Q."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai căn cùng thời hạn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Căn P."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Căn P.",
+            "feedbackVi": "P ghi sáu tháng, ngắn hơn chín tháng ở Q."
+          },
+          "vocabRefs": [
+            "voc_ky_han_e3aac7b0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P012-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hiểu cụm trong tin",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Alex phải tự sắp xếp đồ nếu chọn P.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào nói trực tiếp việc căn được giao mà không kèm đồ đạc?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Kỳ hạn sáu tháng"
+              },
+              {
+                "id": "o2",
+                "textVi": "Không nội thất"
+              },
+              {
+                "id": "o3",
+                "textVi": "Gần trung tâm"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Không nội thất",
+            "feedbackVi": "“Không nội thất” nói về đồ đạc đi kèm."
+          },
+          "vocabRefs": [
+            "voc_noi_that_09ef6044",
+            "voc_khong_noi_that_773d6a52",
+            "voc_ky_han_e3aac7b0",
+            "voc_gan_trung_tam_7f810480"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P012-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi nối kỳ hạn và đồ",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex dự định hỏi mẫu Q có thể thuê ngắn hơn không.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mẫu Q ghi chín tháng. Alex chỉ cần sáu tháng và muốn giữ nguyên danh sách đồ đã gửi. Hỏi sao để xác nhận cả kỳ hạn và đồ đạc?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu em thuê chín tháng thì tiền cọc của căn P có đổi không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu em chỉ thuê sáu tháng thay vì chín tháng thì có được không, và danh sách đồ có giữ nguyên không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nếu em thuê sáu tháng thì em bỏ hết đồ của căn Q nhé."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nếu em chỉ thuê sáu tháng thay vì chín tháng thì có được không, và danh sách đồ có giữ nguyên không ạ?",
+            "feedbackVi": "Câu hỏi giữ đúng căn Q, nêu kỳ hạn mong muốn và hỏi việc giữ danh sách."
+          },
+          "vocabRefs": [
+            "voc_ky_han_e3aac7b0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P012-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nơi đối chiếu khi nhận",
+          "learningOutcome": "Dựa vào nội dung cảnh để xử lý một chi tiết cụ thể.",
+          "visual": {
+            "description": "Alex nhìn ảnh Q thấy thêm đồ trang trí.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nguồn nào chủ nhà bảo Alex dùng để kiểm tra đồ khi nhận?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mọi vật trong ảnh."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tin về căn P."
+              },
+              {
+                "id": "o3",
+                "textVi": "Danh sách riêng đã gửi."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Danh sách riêng đã gửi.",
+            "feedbackVi": "Chủ nhà xác nhận dùng danh sách của Q."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P012-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi nhu cầu",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Người thuê khác đã có đủ đồ và chỉ muốn ở gần trung tâm trong sáu tháng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người thuê khác đã có đồ riêng, muốn ở gần trung tâm trong sáu tháng. Lời đề nghị nào chọn đúng mẫu theo hai yêu cầu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em muốn xem P vì P đã có đủ đồ đi kèm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn xem P vì vị trí gần trung tâm và kỳ hạn sáu tháng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em muốn xem Q vì Q gần trung tâm và thuê sáu tháng."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Em muốn xem P vì vị trí gần trung tâm và kỳ hạn sáu tháng.",
+            "feedbackVi": "Hai dữ kiện về vị trí và thời hạn đều đúng với P."
+          },
+          "vocabRefs": [
+            "voc_ky_han_e3aac7b0",
+            "voc_gan_trung_tam_7f810480"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P013",
+      "planId": "node_sg_l3_rent_apartment/P013",
+      "theme": "Hỏi và xác nhận điều khoản",
+      "mode": "Tái tạo",
+      "learningOutcome": "Ghi nhận điều quan sát được và hỏi điều kiện liên quan khi xem nhà.",
+      "newVocabIds": [
+        "voc_khu_dan_cu_73fa2c08",
+        "voc_hang_xom_34978102",
+        "voc_tieng_on_be601ac5",
+        "voc_yen_lang_13c5209a",
+        "voc_thong_thoang_d19fcaf3",
+        "voc_am_thap_55f7b720",
+        "voc_ro_ri_f6c6d43a",
+        "voc_tham_nuoc_c56293bd"
+      ],
+      "slides": [
+        {
+          "id": "P013-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Lần xem vào buổi tối",
+          "learningOutcome": "Ghi nhận điều quan sát được và hỏi điều kiện liên quan khi xem nhà.",
+          "visual": {
+            "description": "Phiếu xem nhà tách điều thấy rõ và thông tin còn cần hỏi.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn xem khu dân cư buổi tối để biết tiếng ồn. Ban ngày ở đây yên lặng, nhưng em chưa gặp hàng xóm."
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Căn trước mặt khá thông thoáng. Căn sau từng bị ẩm thấp, có vết thấm nước trên tường; chị chưa xác nhận ống nước có rò rỉ không."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy em sẽ ghi thấy vết trên tường, còn nguyên nhân em để vào mục cần hỏi."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_khu_dan_cu_73fa2c08",
+            "voc_hang_xom_34978102",
+            "voc_tieng_on_be601ac5",
+            "voc_yen_lang_13c5209a",
+            "voc_thong_thoang_d19fcaf3",
+            "voc_am_thap_55f7b720",
+            "voc_ro_ri_f6c6d43a",
+            "voc_tham_nuoc_c56293bd"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P013-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc dữ kiện về buổi tối",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Alex vừa đến vào ban ngày.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Điều nào Alex vẫn chưa biết qua lần xem này?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Căn sau có vết trên tường."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mức ồn vào buổi tối."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ban ngày hiện khá yên lặng."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mức ồn vào buổi tối.",
+            "feedbackVi": "Alex muốn đến tối mới kiểm tra được mức ồn."
+          },
+          "vocabRefs": [
+            "voc_yen_lang_13c5209a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P013-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn từ cho quan sát",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Alex thấy một vệt ẩm trên tường nhưng chưa thấy nước chảy từ ống.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào dùng để ghi dấu vết trên tường đã được nêu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vết thấm nước"
+              },
+              {
+                "id": "o2",
+                "textVi": "Rò rỉ đã xác nhận"
+              },
+              {
+                "id": "o3",
+                "textVi": "Tiếng ồn"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Vết thấm nước",
+            "feedbackVi": "Cảnh đã xác nhận có vết thấm, chưa xác nhận ống rò."
+          },
+          "vocabRefs": [
+            "voc_tieng_on_be601ac5",
+            "voc_ro_ri_f6c6d43a",
+            "voc_tham_nuoc_c56293bd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P013-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách quan sát và suy đoán",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Phiếu cần một câu với “nhưng chưa”.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “em thấy vết ẩm”, “nhưng chưa”, “biết nguyên nhân”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em chưa thấy vết ẩm nhưng biết chắc nguyên nhân."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em thấy hàng xóm nên biết chắc tường bị ẩm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em thấy vết ẩm nhưng chưa biết nguyên nhân."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Em thấy vết ẩm nhưng chưa biết nguyên nhân.",
+            "feedbackVi": "Câu báo đúng phần đã thấy và giới hạn điều chưa biết."
+          },
+          "vocabRefs": [
+            "voc_hang_xom_34978102"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P013-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghi điểm mạnh của căn trước",
+          "learningOutcome": "Dựa vào nội dung cảnh để xử lý một chi tiết cụ thể.",
+          "visual": {
+            "description": "Alex đang so hai căn khác nhau.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người đăng tin mô tả căn trước bằng đặc điểm nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Có vết thấm rõ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Thông thoáng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ẩm thấp."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Thông thoáng.",
+            "feedbackVi": "Hai nhận xét về ẩm và vết thấm nói tới căn sau."
+          },
+          "vocabRefs": [
+            "voc_thong_thoang_d19fcaf3",
+            "voc_am_thap_55f7b720"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P013-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi thời gian xem",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Tối nay Alex bận; người thuê cùng chỉ rảnh sáng cuối tuần nhưng muốn biết mức ồn ban đêm.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người đi cùng chỉ rảnh để xem nhà vào ban ngày, nhưng muốn biết mức ồn vào ban đêm. Alex thay bạn hỏi gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị cho em hỏi ban đêm ở đây có hay ồn không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Sáng nay căn trước có cửa mở không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ban ngày đã yên thì ban đêm chắc chắn giống vậy, đúng không ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chị cho em hỏi ban đêm ở đây có hay ồn không ạ?",
+            "feedbackVi": "Câu hỏi về tiếng ồn vào đúng khoảng thời gian chưa quan sát."
+          },
+          "vocabRefs": [
+            "voc_tieng_on_be601ac5"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P014",
+      "planId": "node_sg_l3_rent_apartment/P014",
+      "theme": "Hỏi và xác nhận điều khoản",
+      "mode": "Biến đổi",
+      "learningOutcome": "Tóm tắt hợp đồng thuê mẫu và đối chiếu cách báo sự cố.",
+      "newVocabIds": [
+        "voc_mat_dien_d484b0f8",
+        "voc_mat_nuoc_4e185ce3",
+        "voc_hong_hoc_2a5b2955",
+        "voc_sua_chua_nha_8f1f1885",
+        "voc_bao_tri_1d93053d",
+        "voc_bao_duong_17454b6f",
+        "voc_hop_dong_c184c923",
+        "voc_hop_dong_thue_4362a326"
+      ],
+      "slides": [
+        {
+          "id": "P014-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai cách liên hệ",
+          "learningOutcome": "Tóm tắt hợp đồng thuê mẫu và đối chiếu cách báo sự cố.",
+          "visual": {
+            "description": "Hai bản hợp đồng hư cấu có mục sự cố và người nhận báo tin khác nhau.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Hợp đồng thuê A ghi báo cho lễ tân nếu mất điện hoặc mất nước. Khi có hỏng hóc trong căn, mục sửa chữa nhà ghi gửi ảnh cho chủ nhà."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Còn hợp đồng B gom tất cả sự cố vào một số điện thoại bảo trì, đúng không chị?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Đúng. B còn ghi lịch bảo dưỡng định kỳ vào thứ bảy, còn A không có dòng này."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_mat_dien_d484b0f8",
+            "voc_mat_nuoc_4e185ce3",
+            "voc_hong_hoc_2a5b2955",
+            "voc_sua_chua_nha_8f1f1885",
+            "voc_bao_tri_1d93053d",
+            "voc_bao_duong_17454b6f",
+            "voc_hop_dong_c184c923",
+            "voc_hop_dong_thue_4362a326"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P014-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Báo mất nước ở A",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Alex đang đọc riêng trang của mẫu A.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo trang đó, mất nước thì báo cho ai?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lễ tân."
+              },
+              {
+                "id": "o2",
+                "textVi": "Số bảo trì ghi trong mẫu B."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người thuê ở căn bên cạnh."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Lễ tân.",
+            "feedbackVi": "Mẫu A chia đầu mối theo nhóm sự cố; mất nước báo lễ tân."
+          },
+          "vocabRefs": [
+            "voc_mat_nuoc_4e185ce3",
+            "voc_bao_tri_1d93053d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P014-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt việc theo lịch",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Mẫu B có một dòng thứ bảy lặp lại ngay cả khi chưa hỏng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào chỉ việc chăm sóc thiết bị theo lịch này?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mất điện"
+              },
+              {
+                "id": "o2",
+                "textVi": "Sửa chữa nhà sau sự cố"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bảo dưỡng định kỳ"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bảo dưỡng định kỳ",
+            "feedbackVi": "Từ “định kỳ” nói đến việc lặp theo lịch, khác sửa khi hỏng."
+          },
+          "vocabRefs": [
+            "voc_mat_dien_d484b0f8",
+            "voc_sua_chua_nha_8f1f1885",
+            "voc_bao_duong_17454b6f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P014-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép quy tắc trong mẫu",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex muốn ghi câu điều kiện cho trường hợp thiết bị trong căn A hỏng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “nếu có hỏng hóc trong căn A”, “gửi ảnh”, “cho chủ nhà”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu mất nước ở A thì gửi ảnh chủ nhà thay vì báo lễ tân."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu có hỏng hóc trong căn A thì gửi ảnh cho chủ nhà."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nếu có hỏng hóc trong căn A thì gọi số của B cho mọi việc."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nếu có hỏng hóc trong căn A thì gửi ảnh cho chủ nhà.",
+            "feedbackVi": "Câu giữ đúng loại sự cố, mẫu đang xét và đầu mối."
+          },
+          "vocabRefs": [
+            "voc_mat_nuoc_4e185ce3",
+            "voc_hong_hoc_2a5b2955"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P014-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi sang mẫu B",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Alex thuê theo B và thấy vòi không hoạt động. Cần chọn lời xác nhận theo bản B.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Căn B có cọc hai triệu trong hợp đồng mẫu. Alex muốn đề nghị trả một triệu lúc ký và một triệu lúc nhận nhà, vẫn giữ tổng tiền cọc. Alex nói thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu thuê căn B thì em xin đổi tổng tiền cọc còn một triệu và không trả thêm ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu tổng tiền cọc vẫn là hai triệu thì em có thể trả một triệu lúc ký và một triệu lúc nhận nhà không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nếu nhận nhà thì chị chuyển toàn bộ tiền thuê sang tiền cọc cho em nhé."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nếu tổng tiền cọc vẫn là hai triệu thì em có thể trả một triệu lúc ký và một triệu lúc nhận nhà không ạ?",
+            "feedbackVi": "Câu đúng đề nghị thay thời điểm trả và giữ tổng cọc hai triệu."
+          },
+          "vocabRefs": [
+            "voc_mat_nuoc_4e185ce3",
+            "voc_bao_tri_1d93053d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        },
+        {
+          "id": "P014-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "So sánh và tự hỏi lại",
+          "learningOutcome": "Tự kiểm tra cách diễn đạt trong một yêu cầu mới.",
+          "visual": {
+            "description": "Hai bảng mẫu giữ nguyên dữ kiện sự cố; mẫu mới thêm giá thuê và số cọc để luyện tóm tắt.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "người tìm nhà"
+              },
+              {
+                "id": "scene_partner",
+                "role": "chủ nhà"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "summary_score_report_only",
+          "selfAssessment": {
+            "promptVi": "Mẫu A ghi giá sáu triệu một tháng, cọc một triệu. Mẫu B ghi giá bảy triệu một tháng, cọc hai triệu. Nêu một điểm khác nhau về báo sự cố, ghi đúng giá và cọc từng mẫu, rồi hỏi bằng “Nếu em thuê…” để đề nghị một mốc trả hoặc hoàn cọc cụ thể.",
+            "rubricVi": [
+              "Nêu đúng một khác biệt dựa trên hai mẫu",
+              "Giữ chính xác hai cặp số và tên khoản",
+              "Dùng câu điều kiện để hỏi thông tin cụ thể",
+              "Gắn mọi nhận xét với mẫu đang đọc"
+            ],
+            "scoring": "unscored"
+          }
+        }
+      ]
+    }
+  ]
+}

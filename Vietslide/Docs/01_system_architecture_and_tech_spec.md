@@ -22,7 +22,7 @@ Easy Việt biến việc học tiếng Việt thành một hành trình khám p
 | **Authentication** | Better Auth (Google OAuth 2.0) | Đăng nhập một chạm bằng Google, đồng bộ `userId` với Creem qua `@creem_io/better-auth`. |
 | **Payment (MoR)** | Creem (`@creem_io/nextjs`, Webhook HMAC-SHA256) | Thu phí gói tháng (Subscription) và mở khóa lẻ từng tuyến (One-time), tự động xử lý thuế quốc tế. |
 | **Spaced Repetition** | `ts-fsrs` | Lập lịch ôn tập từ vựng/thanh điệu cá nhân hóa theo kết quả làm bài. |
-| **Audio & CDN** | Azure Neural TTS (pre-generated `.mp3`) + Cloudflare R2 | Tiền tạo giọng Bắc chuẩn cho toàn bộ câu thoại trong Slide (0đ chi phí phát lại). |
+| **Audio & CDN** | API TTS NVIDIA (tạo trước, chuẩn hóa tệp âm thanh) + Cloudflare R2 | Tạo giọng đọc cho cụm hội thoại và từng câu theo manifest; chọn và kiểm tra giọng Bắc trước khi sản xuất, phát lại từ CDN. |
 
 ---
 

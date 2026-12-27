@@ -1,0 +1,3719 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_biz_l4_startup_pitch",
+    "arcId": "arc_business_vietnam",
+    "parentId": "node_biz_l3_negotiation",
+    "layer": 4,
+    "cefrLevel": "C1",
+    "accessTier": "PRO",
+    "passThresholdPct": 80,
+    "titleVi": "Thuyết trình gọi vốn & Hệ sinh thái Việt Nam",
+    "plannedSessions": 13,
+    "plannedSlides": 78,
+    "plannedNewVocabulary": 103,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Hoãn bản thu; bài đọc dùng văn bản và dấu ngắt gợi ý.",
+    "visuals": "Mô tả cảnh và vai thoại dùng để biên soạn. Chưa gắn asset.",
+    "translation": "Bản nháp tiếng Việt.",
+    "assessment": "Câu có đáp án định sẵn có điểm dự kiến. Bài thực hành mở dùng tiêu chí tự kiểm. Trang kết quả không cộng điểm.",
+    "runtimeAlignment": "Đã duyệt bản biên soạn tiếng Việt ở cấp node. Còn chờ ánh xạ runtime và kiểm thử tích hợp.",
+    "scope": "Dự án thư viện, các mức giá và số liệu đều là mô phỏng dùng để luyện trình bày.",
+    "vocabulary": "Danh sách dùng mã mục từ theo phiên của catalog. Một số mục có thể được gặp sớm ở mức tiếp nhận."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_biz_l4_startup_pitch/P001",
+      "theme": "Vấn đề và giải pháp",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Tách việc đội ngũ làm được khỏi tuyên bố chưa có căn cứ.",
+      "newVocabIds": [
+        "voc_khoi_nghiep_f741b051",
+        "voc_doanh_nghiep_76127114",
+        "voc_doanh_nghiep_khoi_nghiep_57ba955e",
+        "voc_nha_sang_lap_e0c52ea1",
+        "voc_dong_sang_lap_d03e33a8",
+        "voc_nguoi_sang_lap_a0090886",
+        "voc_doi_ngu_0ee91e0c"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Giới thiệu đội ngũ và việc đang thử",
+          "learningOutcome": "Tách việc đội ngũ làm được khỏi tuyên bố chưa có căn cứ.",
+          "visual": {
+            "description": "Buổi tập thuyết trình hư cấu về ứng dụng điều phối giao sách cho thư viện.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Đội ngũ gồm tôi, nhà sáng lập phụ trách vận hành, và Thu, đồng sáng lập phụ trách sản phẩm. Chúng tôi khởi nghiệp với một công cụ cho thư viện nhỏ."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Là người sáng lập, anh nên phân biệt doanh nghiệp khởi nghiệp này với các doanh nghiệp giao hàng đại trà. Báo rõ đội đã làm bản mẫu, còn thư viện mới cử hai người xem thử."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_khoi_nghiep_f741b051",
+            "voc_doanh_nghiep_76127114",
+            "voc_doanh_nghiep_khoi_nghiep_57ba955e",
+            "voc_nha_sang_lap_e0c52ea1",
+            "voc_dong_sang_lap_d03e33a8",
+            "voc_nguoi_sang_lap_a0090886",
+            "voc_doi_ngu_0ee91e0c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giới hạn đích thử",
+          "learningOutcome": "Giới hạn đích thử.",
+          "visual": {
+            "description": "Buổi tập thuyết trình hư cấu về ứng dụng điều phối giao sách cho thư viện.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Đội ngũ gồm tôi, nhà sáng lập phụ trách vận hành, và Thu, đồng sáng lập phụ trách sản phẩm. Chúng tôi khởi nghiệp với một công cụ cho thư viện nhỏ."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Là người sáng lập, anh nên phân biệt doanh nghiệp khởi nghiệp này với các doanh nghiệp giao hàng đại trà. Báo rõ đội đã làm bản mẫu, còn thư viện mới cử hai người xem thử."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Hai người xem thử cho phép nói gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đã có hai người xem bản mẫu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Có hai thư viện đã ký mua."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mô hình chắc chắn phù hợp mọi thư viện."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đã có hai người xem bản mẫu.",
+            "feedbackVi": "Người xem chưa phải khách trả tiền; số người không phải số thư viện."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách năng lực của từng người",
+          "learningOutcome": "Tách năng lực của từng người.",
+          "visual": {
+            "description": "Buổi tập thuyết trình hư cấu về ứng dụng điều phối giao sách cho thư viện.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào giới thiệu đúng trách nhiệm của Thu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thu phụ trách toàn bộ vận hành."
+              },
+              {
+                "id": "o2",
+                "textVi": "Thu phụ trách sản phẩm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Thu là người xem thử của thư viện."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Thu phụ trách sản phẩm.",
+            "feedbackVi": "Vai Thu đã được nêu rõ trong lời giới thiệu."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P001-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tự hỏi bằng chứng",
+          "learningOutcome": "Tự hỏi bằng chứng.",
+          "visual": {
+            "description": "Buổi tập thuyết trình hư cấu về ứng dụng điều phối giao sách cho thư viện.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nguoi_sang_lap_a0090886"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc hai vế giới thiệu trách nhiệm của hai người sáng lập cùng một nhịp. Sau đó hỏi “Ai đã xem bản mẫu?” và trả lời chỉ bằng dữ kiện trên phiếu."
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giới thiệu trong hai vế",
+          "learningOutcome": "Giới thiệu trong hai vế.",
+          "visual": {
+            "description": "Buổi tập thuyết trình hư cấu về ứng dụng điều phối giao sách cho thư viện.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nêu hai vai cùng cấu trúc rồi nói một giới hạn của lần thử.",
+            "sampleResponseVi": "Tôi phụ trách vận hành, Thu phụ trách sản phẩm. Hiện bản mẫu mới được hai người ở thư viện xem thử.",
+            "rubricVi": [
+              "Dùng hai vế song song.",
+              "Giữ đúng mức độ hoàn thành."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Tách việc đội ngũ làm được khỏi tuyên bố chưa có căn cứ.",
+          "visual": {
+            "description": "Buổi tập thuyết trình hư cấu về ứng dụng điều phối giao sách cho thư viện.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một người nghe nói đội đã thử sản phẩm với hai thư viện. Viết câu hiệu chỉnh và nêu một bước kiểm tra tiếp theo.",
+            "rubricVi": [
+              "Giữ đúng đơn vị đếm là người xem.",
+              "Nêu dữ liệu cần có trước khi mô tả thử nghiệm."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Mới có hai người ở thư viện xem bản mẫu; bài chưa xác nhận có hai đơn vị tham gia hay họ đã thực hiện tác vụ. Ở lần sau, chúng tôi sẽ ghi đơn vị, vai trò và kết quả dùng thử."
+          },
+          "vocabRefs": [
+            "voc_khoi_nghiep_f741b051",
+            "voc_nha_sang_lap_e0c52ea1",
+            "voc_dong_sang_lap_d03e33a8",
+            "voc_doi_ngu_0ee91e0c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_biz_l4_startup_pitch/P002",
+      "theme": "Vấn đề và giải pháp",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo câu trả lời phân biệt người dùng với người trả tiền.",
+      "newVocabIds": [
+        "voc_doi_ngu_sang_lap_a2d92b22",
+        "voc_hoi_dap_53ca0081",
+        "voc_mo_hinh_kinh_doanh_1bd4f6ce",
+        "voc_y_tuong_kinh_doanh_7b14ccde",
+        "voc_y_tuong_c2d88656",
+        "voc_nhu_cau_4378fbef",
+        "voc_nhu_cau_thi_truong_8adacc84",
+        "voc_nhu_cau_khach_hang_6ccf0831"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhu cầu người dùng và mô hình",
+          "learningOutcome": "Tái tạo câu trả lời phân biệt người dùng với người trả tiền.",
+          "visual": {
+            "description": "Hai phiếu hỏi đáp ghi thủ thư muốn giảm việc nhập lại dữ liệu, ban quản lý chưa bàn giá.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Đội ngũ sáng lập lên ý tưởng kinh doanh từ nhu cầu khách hàng: thủ thư muốn bớt nhập lại thông tin mượn sách. Ý tưởng của chúng tôi là nhập một lần rồi theo dõi trên cùng bảng."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Trong phần hỏi đáp, hãy nói rõ mô hình kinh doanh vẫn là bản giả định. Nhu cầu của hai người được phỏng vấn chưa cho phép suy ra nhu cầu thị trường hay bên nào sẽ trả tiền."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_doi_ngu_sang_lap_a2d92b22",
+            "voc_hoi_dap_53ca0081",
+            "voc_mo_hinh_kinh_doanh_1bd4f6ce",
+            "voc_y_tuong_kinh_doanh_7b14ccde",
+            "voc_y_tuong_c2d88656",
+            "voc_nhu_cau_4378fbef",
+            "voc_nhu_cau_thi_truong_8adacc84",
+            "voc_nhu_cau_khach_hang_6ccf0831"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P002-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhắc lại nhu cầu",
+          "learningOutcome": "Nhắc lại nhu cầu.",
+          "visual": {
+            "description": "Hai phiếu hỏi đáp ghi thủ thư muốn giảm việc nhập lại dữ liệu, ban quản lý chưa bàn giá.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Đội ngũ sáng lập lên ý tưởng kinh doanh từ nhu cầu khách hàng: thủ thư muốn bớt nhập lại thông tin mượn sách. Ý tưởng của chúng tôi là nhập một lần rồi theo dõi trên cùng bảng."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Trong phần hỏi đáp, hãy nói rõ mô hình kinh doanh vẫn là bản giả định. Nhu cầu của hai người được phỏng vấn chưa cho phép suy ra nhu cầu thị trường hay bên nào sẽ trả tiền."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Người dùng nói muốn giảm việc gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tăng số quảng cáo trên bảng theo dõi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Thay toàn bộ sách giấy bằng sách số."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhập đi nhập lại thông tin mượn sách."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nhập đi nhập lại thông tin mượn sách.",
+            "feedbackVi": "Chi tiết được hai phiếu phỏng vấn ghi nhận là nhập lại dữ liệu."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách hai người ra quyết định",
+          "learningOutcome": "Tách hai người ra quyết định.",
+          "visual": {
+            "description": "Hai phiếu hỏi đáp ghi thủ thư muốn giảm việc nhập lại dữ liệu, ban quản lý chưa bàn giá.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khi hỏi ai trả tiền, câu trả lời nào sát dữ kiện?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chưa xác nhận; phải trao đổi với người duyệt chi của thư viện."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chắc chắn là từng thủ thư vì họ dùng bảng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chắc chắn là mọi bạn đọc vì họ mượn sách."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chưa xác nhận; phải trao đổi với người duyệt chi của thư viện.",
+            "feedbackVi": "Phỏng vấn người dùng không xác nhận cơ chế chi trả."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P002-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đáp lời người hỏi giá",
+          "learningOutcome": "Đáp lời người hỏi giá.",
+          "visual": {
+            "description": "Hai phiếu hỏi đáp ghi thủ thư muốn giảm việc nhập lại dữ liệu, ban quản lý chưa bàn giá.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Thử trả lời trong hai nhịp: “người dùng nói muốn giảm nhập trùng / người duyệt chi chưa được hỏi”."
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Trả lời hỏi đáp",
+          "learningOutcome": "Trả lời hỏi đáp.",
+          "visual": {
+            "description": "Hai phiếu hỏi đáp ghi thủ thư muốn giảm việc nhập lại dữ liệu, ban quản lý chưa bàn giá.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nêu một điều đã nghe và một giả định cần hỏi lại.",
+            "sampleResponseVi": "Hai thủ thư đề cập việc nhập trùng. Chúng tôi sẽ hỏi ban quản lý xem họ có sẵn sàng chi ngân sách để giảm công việc đó không.",
+            "rubricVi": [
+              "Tách lời phản hồi khỏi giả định.",
+              "Nêu người cần hỏi."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Tái tạo câu trả lời phân biệt người dùng với người trả tiền.",
+          "visual": {
+            "description": "Hai phiếu hỏi đáp ghi thủ thư muốn giảm việc nhập lại dữ liệu, ban quản lý chưa bàn giá.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hai thủ thư muốn giảm nhập liệu, còn người duyệt ngân sách chưa tham gia phỏng vấn. Hãy đáp câu hỏi “Ai sẽ trả tiền?” bằng hai vế song song.",
+            "rubricVi": [
+              "Phân biệt người dùng và người chi trả.",
+              "Dùng cấu trúc song song và giữ mức chắc chắn."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Về người sử dụng, hai thủ thư đã nêu nhu cầu giảm nhập liệu; về người chi trả, chúng tôi còn phải xác nhận quyết định ngân sách với bên quản lý."
+          },
+          "vocabRefs": [
+            "voc_hoi_dap_53ca0081",
+            "voc_mo_hinh_kinh_doanh_1bd4f6ce",
+            "voc_nhu_cau_4378fbef",
+            "voc_nhu_cau_thi_truong_8adacc84"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_biz_l4_startup_pitch/P003",
+      "theme": "Vấn đề và giải pháp",
+      "mode": "Biến đổi",
+      "learningOutcome": "Điều chỉnh giải pháp theo người dùng và bằng chứng.",
+      "newVocabIds": [
+        "voc_van_de_khach_hang_85e97d04",
+        "voc_diem_dau_6ce74272",
+        "voc_giai_phap_e713686a",
+        "voc_giai_phap_cong_nghe_4d5f1bbc",
+        "voc_gia_tri_6dac1b6f",
+        "voc_gia_tri_cot_loi_52f34c41",
+        "voc_gia_tri_de_xuat_3877ea3f",
+        "voc_loi_the_canh_tranh_15816cff"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi điểm đau thì đổi đề xuất",
+          "learningOutcome": "Điều chỉnh giải pháp theo người dùng và bằng chứng.",
+          "visual": {
+            "description": "Một nhóm thư viện có hai khó khăn khác nhau: trùng dữ liệu và kết nối mạng thất thường.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người phụ trách nghiên cứu"
+              },
+              {
+                "id": "role_two",
+                "role": "người thuyết trình"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Vấn đề khách hàng ở điểm thử thứ nhất là nhập trùng. Điểm đau ở điểm thử thứ hai là mạng chập chờn, nên họ cần ghi tạm khi mất mạng."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Vậy giá trị đề xuất và giải pháp công nghệ phải nói riêng cho mỗi nơi. Giá trị cốt lõi là giảm công thao tác; lợi thế cạnh tranh còn cần so giải pháp của mình với cách làm hiện tại."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_van_de_khach_hang_85e97d04",
+            "voc_diem_dau_6ce74272",
+            "voc_giai_phap_e713686a",
+            "voc_giai_phap_cong_nghe_4d5f1bbc",
+            "voc_gia_tri_6dac1b6f",
+            "voc_gia_tri_cot_loi_52f34c41",
+            "voc_gia_tri_de_xuat_3877ea3f",
+            "voc_loi_the_canh_tranh_15816cff"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép tính năng với vấn đề",
+          "learningOutcome": "Ghép tính năng với vấn đề.",
+          "visual": {
+            "description": "Một nhóm thư viện có hai khó khăn khác nhau: trùng dữ liệu và kết nối mạng thất thường.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người phụ trách nghiên cứu"
+              },
+              {
+                "id": "role_two",
+                "role": "người thuyết trình"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Vấn đề khách hàng ở điểm thử thứ nhất là nhập trùng. Điểm đau ở điểm thử thứ hai là mạng chập chờn, nên họ cần ghi tạm khi mất mạng."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Vậy giá trị đề xuất và giải pháp công nghệ phải nói riêng cho mỗi nơi. Giá trị cốt lõi là giảm công thao tác; lợi thế cạnh tranh còn cần so giải pháp của mình với cách làm hiện tại."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Điểm thử mạng chập chờn cần kiểm tra khả năng nào trước?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chỉ đổi màu màn hình nhập sách."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ghi tạm khi mất kết nối rồi đồng bộ sau."
+              },
+              {
+                "id": "o3",
+                "textVi": "Thêm một báo cáo về lượt mở quảng cáo."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ghi tạm khi mất kết nối rồi đồng bộ sau.",
+            "feedbackVi": "Khả năng ghi tạm giải quyết đúng gián đoạn mạng."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giới hạn tuyên bố lợi thế",
+          "learningOutcome": "Giới hạn tuyên bố lợi thế.",
+          "visual": {
+            "description": "Một nhóm thư viện có hai khó khăn khác nhau: trùng dữ liệu và kết nối mạng thất thường.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người phụ trách nghiên cứu"
+              },
+              {
+                "id": "role_two",
+                "role": "người thuyết trình"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Điều gì còn thiếu để nói công cụ nhanh hơn cách đang dùng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chọn logo được nhiều người khen nhất."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tăng số trang trình bày về sản phẩm."
+              },
+              {
+                "id": "o3",
+                "textVi": "So thời gian làm cùng công việc trong điều kiện tương đương."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "So thời gian làm cùng công việc trong điều kiện tương đương.",
+            "feedbackVi": "Lợi thế cần một phép so phù hợp với công việc và điều kiện thử."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P003-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đặt hai vấn đề song song",
+          "learningOutcome": "Đặt hai vấn đề song song.",
+          "visual": {
+            "description": "Một nhóm thư viện có hai khó khăn khác nhau: trùng dữ liệu và kết nối mạng thất thường.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người phụ trách nghiên cứu"
+              },
+              {
+                "id": "role_two",
+                "role": "người thuyết trình"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “điểm một cần giảm nhập trùng / điểm hai cần làm việc khi mất mạng”. Bắt đầu mỗi vế bằng địa điểm để khán giả dễ theo."
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi người nghe",
+          "learningOutcome": "Đổi người nghe.",
+          "visual": {
+            "description": "Một nhóm thư viện có hai khó khăn khác nhau: trùng dữ liệu và kết nối mạng thất thường.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người phụ trách nghiên cứu"
+              },
+              {
+                "id": "role_two",
+                "role": "người thuyết trình"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nói giá trị cho thủ thư ở điểm mất mạng, tránh khẳng định lợi thế chưa đo.",
+            "sampleResponseVi": "Chúng tôi muốn giúp anh chị ghi tạm yêu cầu khi mất mạng. Lần thử tới sẽ đo xem việc đó có giảm thao tác nhập lại hay không.",
+            "rubricVi": [
+              "Nối tính năng với trở ngại.",
+              "Nêu việc cần kiểm chứng."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [
+            "voc_gia_tri_6dac1b6f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Điều chỉnh giải pháp theo người dùng và bằng chứng.",
+          "visual": {
+            "description": "Một nhóm thư viện có hai khó khăn khác nhau: trùng dữ liệu và kết nối mạng thất thường.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người phụ trách nghiên cứu"
+              },
+              {
+                "id": "role_two",
+                "role": "người thuyết trình"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mất mạng xảy ra ở điểm B, còn điểm A chủ yếu nhập trùng. Viết một trang chiếu gồm hai tiêu chí thử tương ứng.",
+            "rubricVi": [
+              "Ghép đúng vấn đề với thước đo.",
+              "Giữ cấu trúc song song và nêu hành vi đo được."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Ở A, đo số lần phải nhập cùng thông tin. Ở B, đo số yêu cầu ghi tạm được lưu và đồng bộ sau khi có mạng."
+          },
+          "vocabRefs": [
+            "voc_van_de_khach_hang_85e97d04",
+            "voc_diem_dau_6ce74272"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_biz_l4_startup_pitch/P004",
+      "theme": "Vấn đề và giải pháp",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Chuyển tiêu chí sang một đối thủ khác trong kịch bản.",
+      "newVocabIds": [
+        "voc_nang_luc_canh_tranh_a70df6be",
+        "voc_doi_thu_268368af",
+        "voc_doi_thu_canh_tranh_324aadb8",
+        "voc_san_pham_cot_loi_697dc3a5",
+        "voc_dich_vu_0d6c98d0",
+        "voc_san_pham_mau_8e8a6208",
+        "voc_mau_thu_nghiem_f5f39481",
+        "voc_thu_nghiem_4a8fdeb0"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chọn thử nghiệm công bằng",
+          "learningOutcome": "Chuyển tiêu chí sang một đối thủ khác trong kịch bản.",
+          "visual": {
+            "description": "Nhóm diễn tập so bản mẫu với bảng tính đã có của thư viện.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Sản phẩm cốt lõi của nhóm là bảng theo dõi mượn sách. Dịch vụ hướng dẫn có thể bán riêng; sản phẩm mẫu hiện chỉ chạy được luồng ghi mượn."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Trong lần thử bản mẫu, hãy so với bảng tính mà thư viện đang dùng. Muốn đánh giá năng lực cạnh tranh, cần cho người dùng thực hiện cùng một tác vụ trên cả hai công cụ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nang_luc_canh_tranh_a70df6be",
+            "voc_doi_thu_268368af",
+            "voc_doi_thu_canh_tranh_324aadb8",
+            "voc_san_pham_cot_loi_697dc3a5",
+            "voc_dich_vu_0d6c98d0",
+            "voc_san_pham_mau_8e8a6208",
+            "voc_mau_thu_nghiem_f5f39481",
+            "voc_thu_nghiem_4a8fdeb0"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P004-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "So đúng phạm vi",
+          "learningOutcome": "So đúng phạm vi.",
+          "visual": {
+            "description": "Nhóm diễn tập so bản mẫu với bảng tính đã có của thư viện.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Sản phẩm cốt lõi của nhóm là bảng theo dõi mượn sách. Dịch vụ hướng dẫn có thể bán riêng; sản phẩm mẫu hiện chỉ chạy được luồng ghi mượn."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Trong thử nghiệm với mẫu thử nghiệm này, hãy coi bảng tính là một đối thủ cạnh tranh thực tế. Muốn nói về năng lực cạnh tranh, phải cho cả đối thủ và bản mẫu cùng một tác vụ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Tác vụ nào hợp để thử cả hai công cụ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ghi cùng một lượt mượn sách và đối chiếu bản ghi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chấm màu giao diện sau khi xóa dữ liệu bảng tính."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đo dịch vụ hướng dẫn mà bản mẫu chưa cung cấp."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ghi cùng một lượt mượn sách và đối chiếu bản ghi.",
+            "feedbackVi": "Luồng ghi mượn là chức năng bản mẫu đang có và có thể đối chiếu."
+          },
+          "vocabRefs": [
+            "voc_dich_vu_0d6c98d0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi công cụ đối chiếu",
+          "learningOutcome": "Đổi công cụ đối chiếu.",
+          "visual": {
+            "description": "Nhóm diễn tập so bản mẫu với bảng tính đã có của thư viện.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu thư viện thay bảng tính bằng sổ giấy, nên đổi gì trong phép thử?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Gán thời gian của bảng tính cho sổ giấy."
+              },
+              {
+                "id": "o2",
+                "textVi": "Thử cùng lượt mượn với sổ giấy, giữ bối cảnh tương đương."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bỏ cách làm cũ và tự tuyên bố hiệu quả."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Thử cùng lượt mượn với sổ giấy, giữ bối cảnh tương đương.",
+            "feedbackVi": "Dùng đúng quy trình hiện tại làm đối chiếu trong cùng tác vụ."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P004-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Xác nhận tác vụ trước phép so",
+          "learningOutcome": "Xác nhận tác vụ trước phép so.",
+          "visual": {
+            "description": "Nhóm diễn tập so bản mẫu với bảng tính đã có của thư viện.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Tự hỏi “Hai công cụ đang làm cùng việc không?”. Dùng việc ghi cùng một lượt mượn làm căn cứ cho câu trả lời."
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mô tả khảo nghiệm mới",
+          "learningOutcome": "Mô tả khảo nghiệm mới.",
+          "visual": {
+            "description": "Nhóm diễn tập so bản mẫu với bảng tính đã có của thư viện.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đề xuất một thước đo khi so với sổ giấy.",
+            "sampleResponseVi": "Cho cùng người dùng ghi cùng một nhóm lượt mượn trên hai phương tiện, rồi đo thời gian hoàn tất và số bản ghi sai.",
+            "rubricVi": [
+              "Nêu việc giống nhau trên hai phương tiện.",
+              "Nêu ít nhất một thước đo."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Chuyển tiêu chí sang một đối thủ khác trong kịch bản.",
+          "visual": {
+            "description": "Nhóm diễn tập so bản mẫu với bảng tính đã có của thư viện.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản mẫu làm xong tác vụ nhanh hơn nhưng có nhiều bản ghi sai hơn bảng tính. Đáp lại đề nghị quảng bá “hiệu quả hơn ở mọi mặt”.",
+            "rubricVi": [
+              "Nêu đánh đổi theo hai thước đo.",
+              "Không biến thử một tác vụ thành kết luận tổng quát."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Bản mẫu có lợi thế về thời gian trong lần thử này nhưng tỷ lệ sai cao hơn. Chúng tôi cần thử lại sau khi sửa lỗi và công bố cả hai thước đo."
+          },
+          "vocabRefs": [
+            "voc_nang_luc_canh_tranh_a70df6be",
+            "voc_doi_thu_268368af",
+            "voc_doi_thu_canh_tranh_324aadb8",
+            "voc_mau_thu_nghiem_f5f39481",
+            "voc_thu_nghiem_4a8fdeb0"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_biz_l4_startup_pitch/P005",
+      "theme": "Mô hình và số liệu mẫu",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đọc giới hạn của một nhóm thử ở hệ sinh thái giả định.",
+      "newVocabIds": [
+        "voc_kiem_chung_gia_thuyet_7644be1a",
+        "voc_kiem_chung_thi_truong_d2241b41",
+        "voc_thi_truong_muc_tieu_70da5b57",
+        "voc_khach_hang_muc_tieu_9f162f30",
+        "voc_phan_khuc_e9706987",
+        "voc_phan_khuc_khach_hang_43e62c29",
+        "voc_tep_khach_hang_61afc0b0",
+        "voc_he_sinh_thai_khoi_nghiep_812dda06"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Khoanh thị trường mục tiêu",
+          "learningOutcome": "Đọc giới hạn của một nhóm thử ở hệ sinh thái giả định.",
+          "visual": {
+            "description": "Bản kế hoạch cho thử công cụ ở ba thư viện tư nhỏ, chưa có kết quả.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Để kiểm chứng giả thuyết, chúng tôi chọn phân khúc thư viện tư nhỏ. Phân khúc khách hàng này chưa đại diện cho tất cả thư viện trong hệ sinh thái khởi nghiệp quanh trường."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Vậy khi nói về kiểm chứng thị trường, hãy ghi rõ thị trường mục tiêu và khách hàng mục tiêu. Tệp khách hàng thử gồm ba điểm tự nguyện, chưa cho biết cả phân khúc sẽ mua."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_kiem_chung_gia_thuyet_7644be1a",
+            "voc_kiem_chung_thi_truong_d2241b41",
+            "voc_thi_truong_muc_tieu_70da5b57",
+            "voc_khach_hang_muc_tieu_9f162f30",
+            "voc_phan_khuc_e9706987",
+            "voc_phan_khuc_khach_hang_43e62c29",
+            "voc_tep_khach_hang_61afc0b0",
+            "voc_he_sinh_thai_khoi_nghiep_812dda06"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P005-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phạm vi nguồn dữ kiện",
+          "learningOutcome": "Phạm vi nguồn dữ kiện.",
+          "visual": {
+            "description": "Bản kế hoạch cho thử công cụ ở ba thư viện tư nhỏ, chưa có kết quả.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Để kiểm chứng giả thuyết, chúng tôi chọn phân khúc thư viện tư nhỏ. Phân khúc khách hàng này chưa đại diện cho tất cả thư viện trong hệ sinh thái khởi nghiệp quanh trường."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Vậy khi nói về kiểm chứng thị trường, hãy ghi rõ thị trường mục tiêu và khách hàng mục tiêu. Tệp khách hàng thử gồm ba điểm tự nguyện, chưa cho biết cả phân khúc sẽ mua."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ba điểm được chọn đại diện chắc chắn cho điều gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tất cả thư viện tư nhỏ tại Việt Nam."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mọi thư viện có thể trả phí."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chỉ là ba điểm tự nguyện tham gia thử."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chỉ là ba điểm tự nguyện tham gia thử.",
+            "feedbackVi": "Cách tuyển không cho phép suy rộng tỷ lệ mua toàn phân khúc."
+          },
+          "vocabRefs": [
+            "voc_phan_khuc_e9706987"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách dùng thử và mua",
+          "learningOutcome": "Tách dùng thử và mua.",
+          "visual": {
+            "description": "Bản kế hoạch cho thử công cụ ở ba thư viện tư nhỏ, chưa có kết quả.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dữ liệu nào phù hợp để kiểm tra giả thuyết sẵn sàng trả?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lựa chọn mua khi có mức giá và quyền duyệt thực tế."
+              },
+              {
+                "id": "o2",
+                "textVi": "Số lượt bấm vào tiêu đề buổi giới thiệu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lời nhận xét về màu của tờ rơi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Lựa chọn mua khi có mức giá và quyền duyệt thực tế.",
+            "feedbackVi": "Sẵn sàng trả cần bằng chứng liên quan đến quyết định và giá."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P005-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc số và mẫu",
+          "learningOutcome": "Đọc số và mẫu.",
+          "visual": {
+            "description": "Bản kế hoạch cho thử công cụ ở ba thư viện tư nhỏ, chưa có kết quả.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_phan_khuc_e9706987"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “ba điểm tự nguyện / thuộc phân khúc thư viện tư nhỏ”. Hãy xác định câu nào là thông tin tuyển chọn, câu nào là phạm vi muốn tìm hiểu."
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nói giới hạn mẫu",
+          "learningOutcome": "Nói giới hạn mẫu.",
+          "visual": {
+            "description": "Bản kế hoạch cho thử công cụ ở ba thư viện tư nhỏ, chưa có kết quả.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tóm tắt kế hoạch thử cho người hỏi quy mô thị trường.",
+            "sampleResponseVi": "Ba điểm tự nguyện giúp chúng tôi quan sát cách dùng ban đầu. Chúng tôi chưa dùng nhóm đó để ước tính toàn bộ thị trường mục tiêu.",
+            "rubricVi": [
+              "Nêu ba điểm thử.",
+              "Giữ riêng câu hỏi quy mô thị trường."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [
+            "voc_thi_truong_muc_tieu_70da5b57"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Đọc giới hạn của một nhóm thử ở hệ sinh thái giả định.",
+          "visual": {
+            "description": "Bản kế hoạch cho thử công cụ ở ba thư viện tư nhỏ, chưa có kết quả.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ba thư viện tự nguyện đều gần trường và biết đội sáng lập. Chọn một nhóm bổ sung và giải thích giới hạn mẫu hiện tại.",
+            "rubricVi": [
+              "Nêu thiên lệch hợp lý từ cách tuyển.",
+              "Đề xuất nhóm bổ sung và phép thử có thể đối chiếu."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Mẫu hiện tại có thể thiên về nhóm quen đội và thuận tiện đi lại. Chúng tôi sẽ mời thêm thư viện ngoài mạng lưới đó cùng làm một tác vụ theo cùng tiêu chí."
+          },
+          "vocabRefs": [
+            "voc_kiem_chung_gia_thuyet_7644be1a",
+            "voc_phan_khuc_e9706987",
+            "voc_phan_khuc_khach_hang_43e62c29",
+            "voc_he_sinh_thai_khoi_nghiep_812dda06"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_biz_l4_startup_pitch/P006",
+      "theme": "Mô hình và số liệu mẫu",
+      "mode": "Tái tạo",
+      "learningOutcome": "Khôi phục các tỷ lệ trên bảng số liệu mẫu.",
+      "newVocabIds": [
+        "voc_quy_mo_thi_truong_6e5e84f0",
+        "voc_tiem_nang_thi_truong_7a472281",
+        "voc_tang_truong_doanh_thu_3f480880",
+        "voc_tang_truong_khach_hang_9b7834af",
+        "voc_tiep_can_thi_truong_6d68c178",
+        "voc_kenh_phan_phoi_5397917c",
+        "voc_kenh_ban_hang_4ad290c2",
+        "voc_kenh_tiep_thi_9d356257"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Khách tăng nhưng không đồng nghĩa doanh thu tăng",
+          "learningOutcome": "Khôi phục các tỷ lệ trên bảng số liệu mẫu.",
+          "visual": {
+            "description": "Bài tập ghi đợt đầu 10 khách trả phí, đợt sau 12; doanh thu hai đợt đều 2 triệu đồng.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người đọc số liệu"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Dữ liệu mô phỏng cho thấy tăng trưởng khách hàng nhưng không có tăng trưởng doanh thu giữa hai đợt. Điều này chưa cho biết quy mô thị trường hay tiềm năng thị trường."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Khi nói về tiếp cận thị trường, ghi rõ kênh tiếp thị là hội thảo, kênh bán hàng là trang đăng ký trả phí, còn kênh phân phối là tài khoản truy cập trực tuyến."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_quy_mo_thi_truong_6e5e84f0",
+            "voc_tiem_nang_thi_truong_7a472281",
+            "voc_tang_truong_doanh_thu_3f480880",
+            "voc_tang_truong_khach_hang_9b7834af",
+            "voc_tiep_can_thi_truong_6d68c178",
+            "voc_kenh_phan_phoi_5397917c",
+            "voc_kenh_ban_hang_4ad290c2",
+            "voc_kenh_tiep_thi_9d356257"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P006-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tính thay đổi khách hàng",
+          "learningOutcome": "Tính thay đổi khách hàng.",
+          "visual": {
+            "description": "Bài tập ghi đợt đầu 10 khách trả phí, đợt sau 12; doanh thu hai đợt đều 2 triệu đồng.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người đọc số liệu"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Dữ liệu mô phỏng cho thấy tăng trưởng khách hàng nhưng không có tăng trưởng doanh thu giữa hai đợt. Điều này chưa cho biết quy mô thị trường hay tiềm năng thị trường."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Khi nói về tiếp cận thị trường, ghi rõ kênh tiếp thị là hội thảo, kênh bán hàng là trang đăng ký trả phí, còn kênh phân phối là tài khoản truy cập trực tuyến."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Từ 10 lên 12 là tăng bao nhiêu phần trăm?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "2 phần trăm."
+              },
+              {
+                "id": "o2",
+                "textVi": "20 phần trăm."
+              },
+              {
+                "id": "o3",
+                "textVi": "12 phần trăm."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "20 phần trăm.",
+            "feedbackVi": "Mức tăng hai khách chia cho mốc ban đầu là 10."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt hai cột",
+          "learningOutcome": "Phân biệt hai cột.",
+          "visual": {
+            "description": "Bài tập ghi đợt đầu 10 khách trả phí, đợt sau 12; doanh thu hai đợt đều 2 triệu đồng.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người đọc số liệu"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào đọc đúng kết quả doanh thu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Doanh thu tăng 20 phần trăm cùng khách."
+              },
+              {
+                "id": "o2",
+                "textVi": "Doanh thu giảm từ 12 xuống 10."
+              },
+              {
+                "id": "o3",
+                "textVi": "Doanh thu không đổi, đều là 2 triệu đồng."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Doanh thu không đổi, đều là 2 triệu đồng.",
+            "feedbackVi": "Tỷ lệ 20 phần trăm áp dụng cho số khách; cột doanh thu giữ nguyên."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P006-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc đúng đơn vị",
+          "learningOutcome": "Đọc đúng đơn vị.",
+          "visual": {
+            "description": "Bài tập ghi đợt đầu 10 khách trả phí, đợt sau 12; doanh thu hai đợt đều 2 triệu đồng.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người đọc số liệu"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “tăng từ mười lên mười hai khách / doanh thu vẫn hai triệu đồng”. Giữ đơn vị liền với số ở cả hai vế."
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tái tạo lời báo cáo",
+          "learningOutcome": "Tái tạo lời báo cáo.",
+          "visual": {
+            "description": "Bài tập ghi đợt đầu 10 khách trả phí, đợt sau 12; doanh thu hai đợt đều 2 triệu đồng.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người đọc số liệu"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đọc kết quả bằng hai vế song song rồi thêm giới hạn.",
+            "sampleResponseVi": "Số khách tăng từ 10 lên 12, doanh thu giữ ở 2 triệu đồng. Đây là số liệu mẫu, chưa dùng để suy ra quy mô thị trường.",
+            "rubricVi": [
+              "Nêu hai chỉ số riêng.",
+              "Nêu giới hạn dữ liệu mô phỏng."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [
+            "voc_quy_mo_thi_truong_6e5e84f0"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Khôi phục các tỷ lệ trên bảng số liệu mẫu.",
+          "visual": {
+            "description": "Bài tập ghi đợt đầu 10 khách trả phí, đợt sau 12; doanh thu hai đợt đều 2 triệu đồng.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người đọc số liệu"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Số người trả tiền tăng từ 10 lên 12, doanh thu giữ 2 triệu. Một nhà đầu tư hỏi vì sao. Nêu một kết luận và một giả thuyết có thể kiểm tra.",
+            "rubricVi": [
+              "Nêu kết quả tính từ dữ kiện.",
+              "Giữ phần nguyên nhân ở mức giả thuyết và nêu dữ liệu cần xem."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Số người trả tiền tăng nhưng doanh thu không đổi, tức doanh thu bình quân trên mỗi khách giảm. Một khả năng là cơ cấu gói thay đổi; cần xem đơn hàng theo gói trước khi kết luận."
+          },
+          "vocabRefs": [
+            "voc_tiep_can_thi_truong_6d68c178",
+            "voc_kenh_phan_phoi_5397917c",
+            "voc_kenh_ban_hang_4ad290c2",
+            "voc_kenh_tiep_thi_9d356257"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_biz_l4_startup_pitch/P007",
+      "theme": "Mô hình và số liệu mẫu",
+      "mode": "Biến đổi",
+      "learningOutcome": "Điều chỉnh kế hoạch tiếp thị dựa trên thước đo.",
+      "newVocabIds": [
+        "voc_tiep_thi_55f401ac",
+        "voc_quang_ba_a3c60b74",
+        "voc_quang_cao_815cf8fa",
+        "voc_thuong_hieu_ad6d6cbc",
+        "voc_dinh_vi_850f7b6a",
+        "voc_dinh_vi_thuong_hieu_e46a812d",
+        "voc_gia_tri_thuong_hieu_e12df424",
+        "voc_doanh_thu_f63e7ca6"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi kênh và điều chỉnh định vị",
+          "learningOutcome": "Điều chỉnh kế hoạch tiếp thị dựa trên thước đo.",
+          "visual": {
+            "description": "Hai kênh mẫu: quảng cáo có 100 lượt truy cập và 2 đăng ký; hội thảo có 20 lượt truy cập và 3 đăng ký.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Quảng cáo giúp quảng bá thương hiệu, nhưng trong bài thử, lượt truy cập chưa cho biết doanh thu. Để chọn cách tiếp thị, tôi muốn so tỷ lệ chuyển thành đăng ký."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Định vị thương hiệu nên nói về công việc thủ thư cần làm. Chúng ta chưa có thước đo để gán giá trị thương hiệu hay suy ra định vị hiệu quả từ một đợt."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tiep_thi_55f401ac",
+            "voc_quang_ba_a3c60b74",
+            "voc_quang_cao_815cf8fa",
+            "voc_thuong_hieu_ad6d6cbc",
+            "voc_dinh_vi_850f7b6a",
+            "voc_dinh_vi_thuong_hieu_e46a812d",
+            "voc_gia_tri_thuong_hieu_e12df424",
+            "voc_doanh_thu_f63e7ca6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P007-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn theo tỷ lệ chứ không theo lượt",
+          "learningOutcome": "Chọn theo tỷ lệ chứ không theo lượt.",
+          "visual": {
+            "description": "Hai kênh mẫu: quảng cáo có 100 lượt truy cập và 2 đăng ký; hội thảo có 20 lượt truy cập và 3 đăng ký.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Quảng cáo giúp quảng bá thương hiệu, nhưng trong bài thử, lượt truy cập chưa cho biết doanh thu. Để chọn cách tiếp thị, tôi muốn so tỷ lệ chuyển thành đăng ký."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Định vị thương hiệu nên nói về công việc thủ thư cần làm. Chúng ta chưa có thước đo để gán giá trị thương hiệu hay suy ra định vị hiệu quả từ một đợt."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Kênh nào có tỷ lệ đăng ký cao hơn trong mẫu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hội thảo, 3 trên 20."
+              },
+              {
+                "id": "o2",
+                "textVi": "Quảng cáo, 2 trên 100."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai kênh bằng nhau vì chênh một đăng ký."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Hội thảo, 3 trên 20.",
+            "feedbackVi": "3/20 là 15 phần trăm, còn 2/100 là 2 phần trăm."
+          },
+          "vocabRefs": [
+            "voc_quang_cao_815cf8fa"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi câu hỏi sang doanh thu",
+          "learningOutcome": "Đổi câu hỏi sang doanh thu.",
+          "visual": {
+            "description": "Hai kênh mẫu: quảng cáo có 100 lượt truy cập và 2 đăng ký; hội thảo có 20 lượt truy cập và 3 đăng ký.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu quản lý hỏi kênh nào đem nhiều tiền hơn, đáp thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hội thảo chắc chắn đem doanh thu cao hơn vì tỷ lệ đăng ký cao."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chưa đủ dữ kiện, cần số khách trả tiền và mức chi theo kênh."
+              },
+              {
+                "id": "o3",
+                "textVi": "Quảng cáo chắc chắn đem nhiều tiền hơn vì có 100 lượt."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chưa đủ dữ kiện, cần số khách trả tiền và mức chi theo kênh.",
+            "feedbackVi": "Đăng ký và trả tiền là hai sự kiện khác nhau."
+          },
+          "vocabRefs": [
+            "voc_quang_cao_815cf8fa",
+            "voc_doanh_thu_f63e7ca6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P007-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tách lượt truy cập với đăng ký",
+          "learningOutcome": "Tách lượt truy cập với đăng ký.",
+          "visual": {
+            "description": "Hai kênh mẫu: quảng cáo có 100 lượt truy cập và 2 đăng ký; hội thảo có 20 lượt truy cập và 3 đăng ký.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Trả lời “Kênh nào thu hút nhiều lượt hơn, kênh nào có tỷ lệ đăng ký cao hơn?”. Đọc tên kênh và mẫu số trong mỗi vế."
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giới thiệu kết quả có phạm vi",
+          "learningOutcome": "Giới thiệu kết quả có phạm vi.",
+          "visual": {
+            "description": "Hai kênh mẫu: quảng cáo có 100 lượt truy cập và 2 đăng ký; hội thảo có 20 lượt truy cập và 3 đăng ký.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trình bày bằng hai vế đối chiếu kênh và việc cần đo sau đó.",
+            "sampleResponseVi": "Quảng cáo có nhiều lượt truy cập hơn, hội thảo có tỷ lệ đăng ký cao hơn trong lần thử. Cần theo dõi chuyển đổi trả phí trước khi so doanh thu.",
+            "rubricVi": [
+              "Giữ chiều so sánh chính xác.",
+              "Nói thước đo tiếp theo."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [
+            "voc_quang_cao_815cf8fa",
+            "voc_doanh_thu_f63e7ca6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Điều chỉnh kế hoạch tiếp thị dựa trên thước đo.",
+          "visual": {
+            "description": "Hai kênh mẫu: quảng cáo có 100 lượt truy cập và 2 đăng ký; hội thảo có 20 lượt truy cập và 3 đăng ký.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Quảng cáo ghi 2/100 đăng ký, hội thảo 3/20. Trình bày tỷ lệ, rồi trả lời vì sao chưa dừng kênh quảng cáo ngay.",
+            "rubricVi": [
+              "Tính đúng cả hai tỷ lệ với mẫu số tương ứng.",
+              "Phân biệt kết quả một đợt với quyết định phân bổ."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Tỷ lệ đăng ký là 2 phần trăm qua quảng cáo và 15 phần trăm qua hội thảo. Mẫu hội thảo nhỏ; còn cần chi phí theo kênh và chất lượng người đăng ký trước khi quyết định."
+          },
+          "vocabRefs": [
+            "voc_tiep_thi_55f401ac",
+            "voc_quang_ba_a3c60b74",
+            "voc_quang_cao_815cf8fa",
+            "voc_thuong_hieu_ad6d6cbc",
+            "voc_doanh_thu_f63e7ca6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_biz_l4_startup_pitch/P008",
+      "theme": "Lợi thế và rủi ro",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đọc rủi ro khi trình bày lợi nhuận từ bảng giả định.",
+      "newVocabIds": [
+        "voc_thu_nhap_doanh_nghiep_e14038c4",
+        "voc_loi_nhuan_1bee1cfd",
+        "voc_loi_nhuan_gop_dd4f6471",
+        "voc_loi_nhuan_rong_64ddb904",
+        "voc_chi_phi_van_hanh_a066abcb",
+        "voc_chi_phi_san_xuat_180d2e4c",
+        "voc_chi_phi_bien_doi_83c80517",
+        "voc_chi_phi_tiep_thi_6cf93c37"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chi phí nào làm đổi kết luận",
+          "learningOutcome": "Đọc rủi ro khi trình bày lợi nhuận từ bảng giả định.",
+          "visual": {
+            "description": "Bảng mẫu cho 10 triệu doanh thu, 4 triệu giá vốn và 5 triệu chi phí vận hành.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người phụ trách tài chính"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Thu nhập doanh nghiệp trong bảng còn cần ghi rõ đang nói về doanh thu hay lợi nhuận. Với giả định này, lợi nhuận gộp là 6 triệu trước chi phí vận hành."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Trong 5 triệu chi phí vận hành có chi phí tiếp thị. Bảng phân loại một số chi phí sản xuất vào giá vốn và theo dõi chi phí biến đổi riêng. Lợi nhuận ròng ước tính là 1 triệu nếu không có khoản khác."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_thu_nhap_doanh_nghiep_e14038c4",
+            "voc_loi_nhuan_1bee1cfd",
+            "voc_loi_nhuan_gop_dd4f6471",
+            "voc_loi_nhuan_rong_64ddb904",
+            "voc_chi_phi_van_hanh_a066abcb",
+            "voc_chi_phi_san_xuat_180d2e4c",
+            "voc_chi_phi_bien_doi_83c80517",
+            "voc_chi_phi_tiep_thi_6cf93c37"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P008-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tính lợi nhuận theo tầng",
+          "learningOutcome": "Tính lợi nhuận theo tầng.",
+          "visual": {
+            "description": "Bảng mẫu cho 10 triệu doanh thu, 4 triệu giá vốn và 5 triệu chi phí vận hành.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người phụ trách tài chính"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Thu nhập doanh nghiệp trong bảng còn cần ghi rõ đang nói về doanh thu hay lợi nhuận. Với giả định này, lợi nhuận gộp là 6 triệu trước chi phí vận hành."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Trong 5 triệu chi phí vận hành có chi phí tiếp thị. Bảng phân loại một số chi phí sản xuất vào giá vốn và theo dõi chi phí biến đổi riêng. Lợi nhuận ròng ước tính là 1 triệu nếu không có khoản khác."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau khoản giá vốn nhưng trước chi phí vận hành còn bao nhiêu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "1 triệu đồng."
+              },
+              {
+                "id": "o2",
+                "textVi": "5 triệu đồng."
+              },
+              {
+                "id": "o3",
+                "textVi": "6 triệu đồng."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "6 triệu đồng.",
+            "feedbackVi": "10 triệu trừ 4 triệu giá vốn cho mức 6 triệu."
+          },
+          "vocabRefs": [
+            "voc_chi_phi_van_hanh_a066abcb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi chi phí",
+          "learningOutcome": "Đổi chi phí.",
+          "visual": {
+            "description": "Bảng mẫu cho 10 triệu doanh thu, 4 triệu giá vốn và 5 triệu chi phí vận hành.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người phụ trách tài chính"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu chi phí vận hành tăng 2 triệu và các giả định khác giữ nguyên, kết quả ròng là gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lỗ 1 triệu đồng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Lãi 3 triệu đồng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lãi 1 triệu đồng."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Lỗ 1 triệu đồng.",
+            "feedbackVi": "6 triệu lợi nhuận gộp trừ 7 triệu chi phí vận hành cho kết quả âm 1 triệu."
+          },
+          "vocabRefs": [
+            "voc_loi_nhuan_1bee1cfd",
+            "voc_loi_nhuan_gop_dd4f6471",
+            "voc_chi_phi_van_hanh_a066abcb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P008-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đáp nhanh câu hỏi chi phí",
+          "learningOutcome": "Đáp nhanh câu hỏi chi phí.",
+          "visual": {
+            "description": "Bảng mẫu cho 10 triệu doanh thu, 4 triệu giá vốn và 5 triệu chi phí vận hành.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người phụ trách tài chính"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_chi_phi_van_hanh_a066abcb"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Thử nói “trừ giá vốn còn sáu triệu / trừ thêm chi phí vận hành còn một triệu”. Đặt dấu ngắt trước thao tác thứ hai."
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Trình bày rủi ro chi phí",
+          "learningOutcome": "Trình bày rủi ro chi phí.",
+          "visual": {
+            "description": "Bảng mẫu cho 10 triệu doanh thu, 4 triệu giá vốn và 5 triệu chi phí vận hành.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người phụ trách tài chính"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết một câu giải thích vì sao không dùng lợi nhuận gộp làm lợi nhuận ròng.",
+            "sampleResponseVi": "Mức 6 triệu là trước chi phí vận hành. Sau khi trừ chi phí vận hành theo giả định ban đầu, kết quả ròng còn 1 triệu.",
+            "rubricVi": [
+              "Phân biệt hai mức.",
+              "Nêu giả định đang dùng."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [
+            "voc_loi_nhuan_1bee1cfd",
+            "voc_loi_nhuan_gop_dd4f6471",
+            "voc_loi_nhuan_rong_64ddb904",
+            "voc_chi_phi_van_hanh_a066abcb"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Đọc rủi ro khi trình bày lợi nhuận từ bảng giả định.",
+          "visual": {
+            "description": "Bảng mẫu cho 10 triệu doanh thu, 4 triệu giá vốn và 5 triệu chi phí vận hành.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người phụ trách tài chính"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chi phí tiếp thị vừa tăng thêm 0,5 triệu, ngoài 5 triệu vận hành ban đầu; các khoản khác giữ nguyên. Sửa phần hỏi đáp về lợi nhuận.",
+            "rubricVi": [
+              "Phân biệt lợi nhuận gộp và ròng.",
+              "Giữ đúng thay đổi và điều kiện của phép tính."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Lợi nhuận gộp vẫn là 6 triệu, vì doanh thu và giá vốn không đổi. Chi phí vận hành thành 5,5 triệu, nên kết quả ròng ước tính còn 0,5 triệu theo giả định."
+          },
+          "vocabRefs": [
+            "voc_loi_nhuan_1bee1cfd",
+            "voc_loi_nhuan_rong_64ddb904",
+            "voc_chi_phi_van_hanh_a066abcb",
+            "voc_chi_phi_san_xuat_180d2e4c",
+            "voc_chi_phi_bien_doi_83c80517",
+            "voc_chi_phi_tiep_thi_6cf93c37"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_biz_l4_startup_pitch/P009",
+      "theme": "Lợi thế và rủi ro",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo lợi thế và rủi ro theo thời điểm thu chi.",
+      "newVocabIds": [
+        "voc_gia_von_7f7f9b89",
+        "voc_loi_the_1c9d3216",
+        "voc_dong_tien_3b31f74c",
+        "voc_dong_tien_vao_73359d37",
+        "voc_dong_tien_ra_88c65299",
+        "voc_ngan_sach_658e72a1",
+        "voc_ke_hoach_tai_chinh_7520dcbf",
+        "voc_du_bao_bb955284"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Dòng tiền và lịch chi",
+          "learningOutcome": "Tái tạo lợi thế và rủi ro theo thời điểm thu chi.",
+          "visual": {
+            "description": "Bảng tiền giả định ghi đầu kỳ 2 triệu, trả giá vốn 4 triệu tuần 1, thu 6 triệu tuần 2.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người phụ trách tài chính"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Theo bảng giả định, tuần đầu chỉ có khoản chi 4 triệu, nên dòng tiền thuần là âm 4 triệu. Với số dư đầu kỳ 2 triệu, nhóm thiếu 2 triệu vào cuối tuần 1. Dự báo cuối tuần 2 mới dương sau khoản thu 6 triệu."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Lợi thế của gói mới là khách có thể trả sớm, nhưng chưa có cam kết. Trong kế hoạch tài chính, hãy ghi mức thiếu theo tuần và một kịch bản khác thay vì chỉ báo số cuối kỳ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_gia_von_7f7f9b89",
+            "voc_loi_the_1c9d3216",
+            "voc_dong_tien_3b31f74c",
+            "voc_dong_tien_vao_73359d37",
+            "voc_dong_tien_ra_88c65299",
+            "voc_ngan_sach_658e72a1",
+            "voc_ke_hoach_tai_chinh_7520dcbf",
+            "voc_du_bao_bb955284"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P009-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tính thiếu hụt ở tuần đầu",
+          "learningOutcome": "Tính thiếu hụt ở tuần đầu.",
+          "visual": {
+            "description": "Bảng tiền giả định ghi đầu kỳ 2 triệu, trả giá vốn 4 triệu tuần 1, thu 6 triệu tuần 2.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người phụ trách tài chính"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Dự báo cuối hai tuần dương, nhưng dòng tiền tuần 1 âm nếu chỉ tính dòng tiền vào, dòng tiền ra và ngân sách mở đầu. Giá vốn cần trả trước."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Lợi thế của gói mới là khách có thể trả sớm, nhưng chưa có cam kết. Trong kế hoạch tài chính, hãy ghi mức thiếu theo tuần và một kịch bản khác thay vì chỉ báo số cuối kỳ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trước khi có khoản thu tuần 2, tuần 1 thiếu bao nhiêu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "4 triệu đồng."
+              },
+              {
+                "id": "o2",
+                "textVi": "2 triệu đồng."
+              },
+              {
+                "id": "o3",
+                "textVi": "6 triệu đồng."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "2 triệu đồng.",
+            "feedbackVi": "Có 2 triệu đầu kỳ và cần trả 4 triệu, thiếu 2 triệu nếu không có khoản thu thêm."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi lịch thu",
+          "learningOutcome": "Đổi lịch thu.",
+          "visual": {
+            "description": "Bảng tiền giả định ghi đầu kỳ 2 triệu, trả giá vốn 4 triệu tuần 1, thu 6 triệu tuần 2.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người phụ trách tài chính"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu khách trả trước 2 triệu ngay tuần 1, còn thiếu bao nhiêu trong tuần đó theo bảng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thiếu 4 triệu vì trả trước không tính vào dòng tiền."
+              },
+              {
+                "id": "o2",
+                "textVi": "Còn dư 2 triệu sau khi trả."
+              },
+              {
+                "id": "o3",
+                "textVi": "Không thiếu; số dư sau khi trả là 0."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Không thiếu; số dư sau khi trả là 0.",
+            "feedbackVi": "2 triệu đầu kỳ cộng 2 triệu thu sớm vừa đủ trả 4 triệu."
+          },
+          "vocabRefs": [
+            "voc_dong_tien_3b31f74c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P009-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Giữ mốc tuần khi đọc số",
+          "learningOutcome": "Giữ mốc tuần khi đọc số.",
+          "visual": {
+            "description": "Bảng tiền giả định ghi đầu kỳ 2 triệu, trả giá vốn 4 triệu tuần 1, thu 6 triệu tuần 2.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người phụ trách tài chính"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “chi bốn triệu tuần một / thu sáu triệu tuần hai”. Quan sát xem đổi mốc thu ảnh hưởng thiếu hụt ở tuần nào."
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Trả lời câu hỏi về lợi thế",
+          "learningOutcome": "Trả lời câu hỏi về lợi thế.",
+          "visual": {
+            "description": "Bảng tiền giả định ghi đầu kỳ 2 triệu, trả giá vốn 4 triệu tuần 1, thu 6 triệu tuần 2.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người phụ trách tài chính"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nói vì sao thu sớm có ích nhưng không được đưa vào cột đã xác nhận.",
+            "sampleResponseVi": "Thu sớm có thể bù thiếu hụt tuần đầu. Hiện khách chưa cam kết, nên khoản đó chỉ nằm trong kịch bản thay thế.",
+            "rubricVi": [
+              "Nêu tác động theo tuần.",
+              "Đánh dấu giả định chưa xác nhận."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Tái tạo lợi thế và rủi ro theo thời điểm thu chi.",
+          "visual": {
+            "description": "Bảng tiền giả định ghi đầu kỳ 2 triệu, trả giá vốn 4 triệu tuần 1, thu 6 triệu tuần 2.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người phụ trách tài chính"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Với số dư đầu kỳ 2 triệu, chi tuần 1 là 4 triệu và thu tuần 2 là 6 triệu. Đáp nhà đầu tư hỏi vì sao cuối kỳ dương mà vẫn cần phương án tài chính.",
+            "rubricVi": [
+              "Phân biệt số dư từng tuần với tổng cuối kỳ.",
+              "Gắn phương án vào các khoản chưa xác nhận."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Cuối tuần 2 dự kiến còn 4 triệu, nhưng cuối tuần 1 thiếu 2 triệu trước khi có khoản thu. Chúng tôi sẽ xác nhận khả năng lùi khoản chi hoặc thu trước; chưa đưa các khoản đó vào số đã cam kết."
+          },
+          "vocabRefs": [
+            "voc_gia_von_7f7f9b89",
+            "voc_dong_tien_3b31f74c",
+            "voc_dong_tien_vao_73359d37",
+            "voc_dong_tien_ra_88c65299",
+            "voc_ngan_sach_658e72a1",
+            "voc_du_bao_bb955284"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "planId": "node_biz_l4_startup_pitch/P010",
+      "theme": "Lợi thế và rủi ro",
+      "mode": "Biến đổi",
+      "learningOutcome": "Biến đổi dự báo hòa vốn theo giả định từng đơn vị.",
+      "newVocabIds": [
+        "voc_du_bao_doanh_thu_26f3d305",
+        "voc_du_bao_chi_phi_2440a7d9",
+        "voc_uoc_luong_doanh_thu_5d3e2036",
+        "voc_gia_dinh_tai_chinh_b8a19ef3",
+        "voc_diem_hoa_von_4c0e4153",
+        "voc_hoa_von_5059a6af",
+        "voc_ty_suat_loi_nhuan_d526c6eb",
+        "voc_bien_loi_nhuan_14f65f5e"
+      ],
+      "slides": [
+        {
+          "id": "P010-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Khi đơn giá hoặc chi phí đổi",
+          "learningOutcome": "Biến đổi dự báo hòa vốn theo giả định từng đơn vị.",
+          "visual": {
+            "description": "Mô hình đơn giản có chi phí cố định 1 triệu, phí 100.000 đồng mỗi đơn và chi phí biến đổi 50.000 đồng mỗi đơn.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người đọc dự báo"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Dự báo doanh thu và dự báo chi phí dùng chung giả định tài chính về số đơn. Ước lượng doanh thu bằng số đơn nhân phí."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Điểm hòa vốn đến khi phần còn lại mỗi đơn bù được chi phí cố định. Tỷ suất lợi nhuận và biên lợi nhuận phải có tử số và mẫu số rõ; hòa vốn chỉ nêu mốc tổng thu bằng tổng chi trong mô hình này."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_du_bao_doanh_thu_26f3d305",
+            "voc_du_bao_chi_phi_2440a7d9",
+            "voc_uoc_luong_doanh_thu_5d3e2036",
+            "voc_gia_dinh_tai_chinh_b8a19ef3",
+            "voc_diem_hoa_von_4c0e4153",
+            "voc_hoa_von_5059a6af",
+            "voc_ty_suat_loi_nhuan_d526c6eb",
+            "voc_bien_loi_nhuan_14f65f5e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P010-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tính mốc gốc",
+          "learningOutcome": "Tính mốc gốc.",
+          "visual": {
+            "description": "Mô hình đơn giản có chi phí cố định 1 triệu, phí 100.000 đồng mỗi đơn và chi phí biến đổi 50.000 đồng mỗi đơn.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người đọc dự báo"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Dự báo doanh thu và dự báo chi phí dùng chung giả định tài chính về số đơn. Ước lượng doanh thu bằng số đơn nhân phí."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Điểm hòa vốn đến khi phần còn lại mỗi đơn bù được chi phí cố định. Tỷ suất lợi nhuận và biên lợi nhuận phải có tử số và mẫu số rõ; hòa vốn chỉ nêu mốc tổng thu bằng tổng chi trong mô hình này."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cần bao nhiêu đơn để hòa vốn theo dữ kiện ban đầu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "20 đơn."
+              },
+              {
+                "id": "o2",
+                "textVi": "10 đơn."
+              },
+              {
+                "id": "o3",
+                "textVi": "50 đơn."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "20 đơn.",
+            "feedbackVi": "Phần bù chi phí cố định là 50.000 đồng mỗi đơn; 1 triệu chia 50.000 bằng 20."
+          },
+          "vocabRefs": [
+            "voc_hoa_von_5059a6af"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P010-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tính lại sau thay đổi giá",
+          "learningOutcome": "Tính lại sau thay đổi giá.",
+          "visual": {
+            "description": "Mô hình đơn giản có chi phí cố định 1 triệu, phí 100.000 đồng mỗi đơn và chi phí biến đổi 50.000 đồng mỗi đơn.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người đọc dự báo"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu phí giảm còn 90.000 đồng, chi phí không đổi, mốc là bao nhiêu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "20 đơn."
+              },
+              {
+                "id": "o2",
+                "textVi": "25 đơn."
+              },
+              {
+                "id": "o3",
+                "textVi": "10 đơn."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "25 đơn.",
+            "feedbackVi": "Phần còn lại mỗi đơn giảm còn 40.000, cần 25 đơn."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P010-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc giả định trước kết quả",
+          "learningOutcome": "Đọc giả định trước kết quả.",
+          "visual": {
+            "description": "Mô hình đơn giản có chi phí cố định 1 triệu, phí 100.000 đồng mỗi đơn và chi phí biến đổi 50.000 đồng mỗi đơn.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người đọc dự báo"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Thử nói “nếu phí còn chín mươi nghìn / và chi phí không đổi / mốc là hai mươi lăm đơn”. Nhấn điều kiện giữ chi phí."
+        },
+        {
+          "id": "P010-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Trình bày một câu có điều kiện",
+          "learningOutcome": "Trình bày một câu có điều kiện.",
+          "visual": {
+            "description": "Mô hình đơn giản có chi phí cố định 1 triệu, phí 100.000 đồng mỗi đơn và chi phí biến đổi 50.000 đồng mỗi đơn.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người đọc dự báo"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nói cho người phản biện biết giả định nào khiến điểm hòa vốn dịch chuyển.",
+            "sampleResponseVi": "Nếu phí giảm còn 90.000 và chi phí mỗi đơn vẫn là 50.000, mốc hòa vốn tăng từ 20 lên 25 đơn vì phần bù mỗi đơn nhỏ hơn.",
+            "rubricVi": [
+              "Đọc đúng hai con số.",
+              "Ràng kết luận với các giả định giữ nguyên."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [
+            "voc_diem_hoa_von_4c0e4153",
+            "voc_hoa_von_5059a6af"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P010-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Biến đổi dự báo hòa vốn theo giả định từng đơn vị.",
+          "visual": {
+            "description": "Mô hình đơn giản có chi phí cố định 1 triệu, phí 100.000 đồng mỗi đơn và chi phí biến đổi 50.000 đồng mỗi đơn.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người đọc dự báo"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong kịch bản phí 90.000 đồng, chi phí biến đổi tăng lên 60.000 đồng một đơn và chi phí cố định giữ 1 triệu. Hỏi đáp: 33 đơn đã hòa vốn chưa?",
+            "rubricVi": [
+              "Tính đúng phần đóng góp và tổng của 33 đơn.",
+              "Phân biệt hòa vốn lý thuyết với số đơn nguyên tối thiểu để không lỗ."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Chưa. Mỗi đơn đóng góp 30.000 đồng; 33 đơn chỉ bù 990.000 đồng chi phí cố định. Cần ít nhất 34 đơn để không lỗ theo mô hình này."
+          },
+          "vocabRefs": [
+            "voc_diem_hoa_von_4c0e4153",
+            "voc_hoa_von_5059a6af",
+            "voc_ty_suat_loi_nhuan_d526c6eb",
+            "voc_bien_loi_nhuan_14f65f5e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "planId": "node_biz_l4_startup_pitch/P011",
+      "theme": "Hỏi đáp và kết luận",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Giải thích khác biệt giữa chuyển đổi và giữ chân.",
+      "newVocabIds": [
+        "voc_toc_do_tang_truong_e4196c89",
+        "voc_ty_le_chuyen_doi_1baf829a",
+        "voc_ty_le_giu_chan_eb7d3253",
+        "voc_gia_dinh_97c90614",
+        "voc_khach_hang_tiem_nang_b39dd00a",
+        "voc_khach_hang_hien_tai_5762861f",
+        "voc_khach_hang_trung_thanh_4ebbfec5",
+        "voc_phan_hoi_khach_hang_6e13ecd8"
+      ],
+      "slides": [
+        {
+          "id": "P011-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc đúng mẫu số khi hỏi đáp",
+          "learningOutcome": "Giải thích khác biệt giữa chuyển đổi và giữ chân.",
+          "visual": {
+            "description": "Bảng giả định ghi 40 người quan tâm, 8 người mua lần đầu; một nhóm khác gồm 20 người đến kỳ gia hạn, 15 người tiếp tục.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người thuyết trình"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Tỷ lệ chuyển đổi lấy số người mua lần đầu chia cho khách hàng tiềm năng. Tỷ lệ giữ chân trong bài lấy số tiếp tục chia số khách hàng hiện tại đến kỳ."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Tốc độ tăng trưởng cần dữ liệu theo thời gian, còn khách hàng trung thành là cách gọi cần tiêu chí rõ. Phản hồi khách hàng giúp đặt giả định tiếp theo về lý do ở lại."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_toc_do_tang_truong_e4196c89",
+            "voc_ty_le_chuyen_doi_1baf829a",
+            "voc_ty_le_giu_chan_eb7d3253",
+            "voc_gia_dinh_97c90614",
+            "voc_khach_hang_tiem_nang_b39dd00a",
+            "voc_khach_hang_hien_tai_5762861f",
+            "voc_khach_hang_trung_thanh_4ebbfec5",
+            "voc_phan_hoi_khach_hang_6e13ecd8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P011-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn đúng mẫu số",
+          "learningOutcome": "Chọn đúng mẫu số.",
+          "visual": {
+            "description": "Bảng giả định ghi 40 người quan tâm, 8 người mua lần đầu; một nhóm khác gồm 20 người đến kỳ gia hạn, 15 người tiếp tục.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người thuyết trình"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Tỷ lệ chuyển đổi lấy số người mua lần đầu chia cho khách hàng tiềm năng. Tỷ lệ giữ chân trong bài lấy số tiếp tục chia số khách hàng hiện tại đến kỳ."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Tốc độ tăng trưởng cần dữ liệu theo thời gian, còn khách hàng trung thành là cách gọi cần tiêu chí rõ. Phản hồi khách hàng giúp đặt giả định tiếp theo về lý do ở lại."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Tỷ lệ giữ chân trong bảng là bao nhiêu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "37,5 phần trăm, từ 15 trên 40."
+              },
+              {
+                "id": "o2",
+                "textVi": "20 phần trăm, từ 8 trên 40."
+              },
+              {
+                "id": "o3",
+                "textVi": "75 phần trăm, từ 15 trên 20."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "75 phần trăm, từ 15 trên 20.",
+            "feedbackVi": "Mẫu số chỉ gồm người đã đến kỳ gia hạn."
+          },
+          "vocabRefs": [
+            "voc_ty_le_giu_chan_eb7d3253"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P011-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc giới hạn nguyên nhân",
+          "learningOutcome": "Đọc giới hạn nguyên nhân.",
+          "visual": {
+            "description": "Bảng giả định ghi 40 người quan tâm, 8 người mua lần đầu; một nhóm khác gồm 20 người đến kỳ gia hạn, 15 người tiếp tục.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người thuyết trình"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Có thể suy ra vì sao năm người không gia hạn không?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chưa, cần hỏi về lý do hoặc tìm dữ kiện phù hợp."
+              },
+              {
+                "id": "o2",
+                "textVi": "Có, tất cả do giá."
+              },
+              {
+                "id": "o3",
+                "textVi": "Có, tất cả vì không biết đến sản phẩm."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chưa, cần hỏi về lý do hoặc tìm dữ kiện phù hợp.",
+            "feedbackVi": "Tỷ lệ mô tả kết quả, không xác định nguyên nhân."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P011-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Trả lời bằng tử và mẫu",
+          "learningOutcome": "Trả lời bằng tử và mẫu.",
+          "visual": {
+            "description": "Bảng giả định ghi 40 người quan tâm, 8 người mua lần đầu; một nhóm khác gồm 20 người đến kỳ gia hạn, 15 người tiếp tục.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người thuyết trình"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “mười lăm người tiếp tục / trong hai mươi người đến kỳ”. Sau đó ngắt một nhịp để người nghe phân biệt tử số và mẫu số."
+        },
+        {
+          "id": "P011-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Trả lời nhanh theo ba nhịp",
+          "learningOutcome": "Trả lời nhanh theo ba nhịp.",
+          "visual": {
+            "description": "Bảng giả định ghi 40 người quan tâm, 8 người mua lần đầu; một nhóm khác gồm 20 người đến kỳ gia hạn, 15 người tiếp tục.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người thuyết trình"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nêu số, mẫu số và một điều chưa biết về giữ chân.",
+            "sampleResponseVi": "Mười lăm trong hai mươi người đến kỳ gia hạn tiếp tục, tức 75 phần trăm. Chúng tôi chưa biết lý do của năm người còn lại.",
+            "rubricVi": [
+              "Đọc đúng nhóm mẫu số.",
+              "Nêu khoảng trống bằng chứng."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P011-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Giải thích khác biệt giữa chuyển đổi và giữ chân.",
+          "visual": {
+            "description": "Bảng giả định ghi 40 người quan tâm, 8 người mua lần đầu; một nhóm khác gồm 20 người đến kỳ gia hạn, 15 người tiếp tục.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người thuyết trình"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một trang gọi 75 phần trăm là “tỷ lệ mua lần đầu”. Viết chú thích thay thế có cả hai chỉ số.",
+            "rubricVi": [
+              "Gắn tỷ lệ với đúng hành vi và mẫu số.",
+              "Không so như thể cùng một tập khách hàng."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Tỷ lệ mua lần đầu là 8/40, tức 20 phần trăm. Tỷ lệ tiếp tục trong nhóm đến kỳ gia hạn là 15/20, tức 75 phần trăm; hai nhóm có mẫu số khác nhau."
+          },
+          "vocabRefs": [
+            "voc_ty_le_chuyen_doi_1baf829a",
+            "voc_ty_le_giu_chan_eb7d3253",
+            "voc_khach_hang_tiem_nang_b39dd00a",
+            "voc_khach_hang_hien_tai_5762861f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "planId": "node_biz_l4_startup_pitch/P012",
+      "theme": "Hỏi đáp và kết luận",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo câu trả lời khi số liệu minh họa bị hiểu là khảo sát thật.",
+      "newVocabIds": [
+        "voc_khao_sat_khach_hang_75754af0",
+        "voc_du_lieu_thi_truong_ec7fb248",
+        "voc_so_lieu_78bebfa4",
+        "voc_so_lieu_minh_hoa_745ddb82",
+        "voc_tinh_kha_thi_fd9733ab",
+        "voc_lo_trinh_phat_trien_13bacf4f",
+        "voc_thuoc_do_bb65310b",
+        "voc_trinh_bay_so_lieu_bd0223b5"
+      ],
+      "slides": [
+        {
+          "id": "P012-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Trình bày dữ liệu có nhãn nguồn",
+          "learningOutcome": "Tái tạo câu trả lời khi số liệu minh họa bị hiểu là khảo sát thật.",
+          "visual": {
+            "description": "Trang chiếu luyện tập ghi 12 trên 30 lượt dùng thử hoàn thành thao tác; ô khảo sát để trống.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người duyệt trang chiếu"
+              },
+              {
+                "id": "role_two",
+                "role": "người phụ trách thử nghiệm"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Khi trình bày số liệu, hãy ghi rõ 12 trên 30 là số liệu minh họa, không phải kết quả khảo sát khách hàng hay dữ liệu thị trường đã thu thập."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Để đánh giá tính khả thi, lộ trình phát triển nên đặt thước đo hoàn thành thao tác trong lần thử thực. Số liệu trong bài chỉ giúp tập giải thích cách đọc thước đo."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_khao_sat_khach_hang_75754af0",
+            "voc_du_lieu_thi_truong_ec7fb248",
+            "voc_so_lieu_78bebfa4",
+            "voc_so_lieu_minh_hoa_745ddb82",
+            "voc_tinh_kha_thi_fd9733ab",
+            "voc_lo_trinh_phat_trien_13bacf4f",
+            "voc_thuoc_do_bb65310b",
+            "voc_trinh_bay_so_lieu_bd0223b5"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P012-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện loại số liệu",
+          "learningOutcome": "Nhận diện loại số liệu.",
+          "visual": {
+            "description": "Trang chiếu luyện tập ghi 12 trên 30 lượt dùng thử hoàn thành thao tác; ô khảo sát để trống.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người duyệt trang chiếu"
+              },
+              {
+                "id": "role_two",
+                "role": "người phụ trách thử nghiệm"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Khi trình bày số liệu, hãy ghi rõ 12 trên 30 là số liệu minh họa, không phải kết quả khảo sát khách hàng hay dữ liệu thị trường đã thu thập."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Để đánh giá tính khả thi, lộ trình phát triển nên đặt thước đo hoàn thành thao tác trong lần thử thực. Số liệu trong bài chỉ giúp tập giải thích cách đọc thước đo."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chú thích nào đúng ở chân trang chiếu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khảo sát đã xác nhận tỷ lệ của toàn thị trường."
+              },
+              {
+                "id": "o2",
+                "textVi": "Số liệu minh họa để giải thích cách tính thước đo."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mẫu thử đã thu đủ dữ liệu ở 30 thư viện thật."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Số liệu minh họa để giải thích cách tính thước đo.",
+            "feedbackVi": "Kịch bản chỉ cung cấp số để diễn tập."
+          },
+          "vocabRefs": [
+            "voc_so_lieu_78bebfa4",
+            "voc_so_lieu_minh_hoa_745ddb82",
+            "voc_thuoc_do_bb65310b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P012-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Bổ sung kiểm chứng",
+          "learningOutcome": "Bổ sung kiểm chứng.",
+          "visual": {
+            "description": "Trang chiếu luyện tập ghi 12 trên 30 lượt dùng thử hoàn thành thao tác; ô khảo sát để trống.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người duyệt trang chiếu"
+              },
+              {
+                "id": "role_two",
+                "role": "người phụ trách thử nghiệm"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bước nào làm rõ tính khả thi hơn trong kịch bản?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đổi chú thích số liệu thành kết quả khảo sát."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bỏ mẫu số để số tiếp cận nhìn cao hơn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Định nghĩa thao tác đạt và đo trong lần thử thực với nhóm đã tuyển."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Định nghĩa thao tác đạt và đo trong lần thử thực với nhóm đã tuyển.",
+            "feedbackVi": "Một thước đo được định nghĩa và quan sát thật giúp đánh giá việc sử dụng."
+          },
+          "vocabRefs": [
+            "voc_so_lieu_78bebfa4",
+            "voc_tinh_kha_thi_fd9733ab",
+            "voc_thuoc_do_bb65310b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P012-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đặt nhãn trước con số",
+          "learningOutcome": "Đặt nhãn trước con số.",
+          "visual": {
+            "description": "Trang chiếu luyện tập ghi 12 trên 30 lượt dùng thử hoàn thành thao tác; ô khảo sát để trống.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người duyệt trang chiếu"
+              },
+              {
+                "id": "role_two",
+                "role": "người phụ trách thử nghiệm"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Mở câu bằng “Trong ví dụ minh họa…” rồi mới nêu “mười hai trên ba mươi”. Đọc nhãn nguồn trước để khán giả không nhầm với khảo sát."
+        },
+        {
+          "id": "P012-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhắc lại cho người hỏi",
+          "learningOutcome": "Nhắc lại cho người hỏi.",
+          "visual": {
+            "description": "Trang chiếu luyện tập ghi 12 trên 30 lượt dùng thử hoàn thành thao tác; ô khảo sát để trống.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người duyệt trang chiếu"
+              },
+              {
+                "id": "role_two",
+                "role": "người phụ trách thử nghiệm"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trả lời khi được hỏi “30 là số người đã thử thực tế à?”.",
+            "sampleResponseVi": "Chưa. Ba mươi là mẫu số minh họa trên trang này. Lần thử thực sẽ ghi riêng số người tham gia và số đạt tiêu chí.",
+            "rubricVi": [
+              "Chỉ rõ dữ liệu giả định.",
+              "Nêu cách thu số thực sau này."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P012-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Tái tạo câu trả lời khi số liệu minh họa bị hiểu là khảo sát thật.",
+          "visual": {
+            "description": "Trang chiếu luyện tập ghi 12 trên 30 lượt dùng thử hoàn thành thao tác; ô khảo sát để trống.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người duyệt trang chiếu"
+              },
+              {
+                "id": "role_two",
+                "role": "người phụ trách thử nghiệm"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mẫu 12/30 chỉ minh họa; trong lần thử thật, 16 người tham gia và 10 người hoàn thành. Viết dòng mới và giải thích cách đối chiếu.",
+            "rubricVi": [
+              "Ghi đúng số liệu và nguồn thực tế theo tình huống.",
+              "Không dùng số minh họa làm đường cơ sở."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Dòng mới: 10 trên 16 người hoàn thành tác vụ trong lần thử. Không thể xem mức này là tăng từ 12/30 vì 12/30 là ví dụ tính toán, không phải mốc đo thực tế."
+          },
+          "vocabRefs": [
+            "voc_so_lieu_78bebfa4",
+            "voc_tinh_kha_thi_fd9733ab",
+            "voc_lo_trinh_phat_trien_13bacf4f",
+            "voc_thuoc_do_bb65310b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P013",
+      "planId": "node_biz_l4_startup_pitch/P013",
+      "theme": "Hỏi đáp và kết luận",
+      "mode": "Biến đổi",
+      "learningOutcome": "Kết luận có điều kiện khi người nghe đổi một giả định tài chính.",
+      "newVocabIds": [
+        "voc_von_bf19d252",
+        "voc_cau_hoi_phan_bien_c512a998",
+        "voc_von_gop_82a87ea0",
+        "voc_von_huy_dong_a5995a19",
+        "voc_huy_dong_von_d3df3213",
+        "voc_goi_von_27bfb99d",
+        "voc_nha_dau_tu_a9d396e2",
+        "voc_kich_ban_d7fc589b"
+      ],
+      "slides": [
+        {
+          "id": "P013-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Giải trình kịch bản gọi vốn",
+          "learningOutcome": "Kết luận có điều kiện khi người nghe đổi một giả định tài chính.",
+          "visual": {
+            "description": "Buổi hỏi đáp giả định dùng 40 triệu vốn góp, đề xuất huy động 60 triệu, trong đó 20 triệu dành cho lần thử tiếp.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Nhóm trình bày kịch bản gọi vốn 60 triệu bên cạnh 40 triệu vốn góp. Trong số vốn huy động dự kiến, 20 triệu dành cho lần thử tiếp; cả hai số đều nằm trong bài mô phỏng."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Nhà đầu tư trong vai hỏi một câu hỏi phản biện: nếu chỉ huy động vốn được 40 triệu, anh giữ mục nào? Hãy nêu giả định chi phí trước khi nói đủ vốn hay thiếu vốn."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_von_bf19d252",
+            "voc_cau_hoi_phan_bien_c512a998",
+            "voc_von_gop_82a87ea0",
+            "voc_von_huy_dong_a5995a19",
+            "voc_huy_dong_von_d3df3213",
+            "voc_goi_von_27bfb99d",
+            "voc_nha_dau_tu_a9d396e2",
+            "voc_kich_ban_d7fc589b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P013-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt các khoản",
+          "learningOutcome": "Phân biệt các khoản.",
+          "visual": {
+            "description": "Buổi hỏi đáp giả định dùng 40 triệu vốn góp, đề xuất huy động 60 triệu, trong đó 20 triệu dành cho lần thử tiếp.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Nhóm trình bày kịch bản gọi vốn 60 triệu bên cạnh 40 triệu vốn góp. Trong số vốn huy động dự kiến, 20 triệu dành cho lần thử tiếp; cả hai số đều nằm trong bài mô phỏng."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Nhà đầu tư trong vai hỏi một câu hỏi phản biện: nếu chỉ huy động vốn được 40 triệu, anh giữ mục nào? Hãy nêu giả định chi phí trước khi nói đủ vốn hay thiếu vốn."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khoản nào dành cho lần thử tiếp trong kịch bản gốc?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "20 triệu trong khoản dự kiến huy động."
+              },
+              {
+                "id": "o2",
+                "textVi": "40 triệu vốn góp, toàn bộ."
+              },
+              {
+                "id": "o3",
+                "textVi": "60 triệu, toàn bộ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "20 triệu trong khoản dự kiến huy động.",
+            "feedbackVi": "Số dành cho lần thử là một phần của 60 triệu dự kiến huy động."
+          },
+          "vocabRefs": [
+            "voc_von_bf19d252",
+            "voc_von_gop_82a87ea0",
+            "voc_kich_ban_d7fc589b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P013-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đáp khi thiếu thông tin",
+          "learningOutcome": "Đáp khi thiếu thông tin.",
+          "visual": {
+            "description": "Buổi hỏi đáp giả định dùng 40 triệu vốn góp, đề xuất huy động 60 triệu, trong đó 20 triệu dành cho lần thử tiếp.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khi khoản huy động giảm còn 40 triệu, trả lời thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khẳng định mọi khoản vẫn đủ vì 40 lớn hơn 20."
+              },
+              {
+                "id": "o2",
+                "textVi": "Giữ ưu tiên thử, đối chiếu chi phí còn lại rồi xác nhận phần phải lùi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tự nâng con số lên 60 để tránh đổi kế hoạch."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Giữ ưu tiên thử, đối chiếu chi phí còn lại rồi xác nhận phần phải lùi.",
+            "feedbackVi": "Mới biết chi phí một mục; chưa thể xác nhận tổng chi khi đổi nguồn vốn."
+          },
+          "vocabRefs": [
+            "voc_von_bf19d252"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P013-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Trả lời bằng một ưu tiên rồi nêu giới hạn",
+          "learningOutcome": "Trả lời bằng một ưu tiên rồi nêu giới hạn.",
+          "visual": {
+            "description": "Buổi hỏi đáp giả định dùng 40 triệu vốn góp, đề xuất huy động 60 triệu, trong đó 20 triệu dành cho lần thử tiếp.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “giữ hai mươi triệu cho lần thử / so lại những khoản còn lại trước khi cam kết”. Giữ động từ rõ và ngắt trước giới hạn."
+        },
+        {
+          "id": "P013-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nói kết luận có điều kiện",
+          "learningOutcome": "Nói kết luận có điều kiện.",
+          "visual": {
+            "description": "Buổi hỏi đáp giả định dùng 40 triệu vốn góp, đề xuất huy động 60 triệu, trong đó 20 triệu dành cho lần thử tiếp.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trình bày một câu trả lời khi nhà đầu tư giả định muốn giảm khoản huy động.",
+            "sampleResponseVi": "Nếu mức huy động chỉ là 40 triệu, nhóm ưu tiên 20 triệu cho lần thử đã nêu. Chúng tôi sẽ so lại các khoản còn lại trước khi cam kết tiến độ.",
+            "rubricVi": [
+              "Giữ đúng số liệu giả định.",
+              "Tách ưu tiên và cam kết."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [
+            "voc_nha_dau_tu_a9d396e2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P013-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Xem lại kết quả của node",
+          "learningOutcome": "Xem phần có điểm và tự đối chiếu bài thực hành.",
+          "visual": {
+            "description": "Buổi hỏi đáp giả định dùng 40 triệu vốn góp, đề xuất huy động 60 triệu, trong đó 20 triệu dành cho lần thử tiếp.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "nhà sáng lập"
+              },
+              {
+                "id": "role_two",
+                "role": "người góp ý"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "summary_score_report_only"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4663 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_sg_l3_phin_brew",
+    "arcId": "arc_coffee_journey",
+    "parentId": "node_sg_l2_order_coffee",
+    "layer": 3,
+    "cefrLevel": "B1",
+    "accessTier": "PRO",
+    "passThresholdPct": 75,
+    "titleVi": "Nghệ thuật pha cà phê phin",
+    "plannedSessions": 13,
+    "plannedSlides": 78,
+    "plannedNewVocabulary": 104,
+    "characterAssetIds": [
+      "co_lan"
+    ],
+    "propAssetIds": [
+      "prop_phin_filter",
+      "prop_kettle",
+      "prop_condensed_milk"
+    ],
+    "sceneAssetId": "scene_phin_brewing"
+  },
+  "authoringNotes": {
+    "audio": "Audio deferred. Tasks use written prompts and dialogue.",
+    "visuals": "Asset references are unverified briefs. Non-asset characters are dialogue roles.",
+    "translation": "Vietnamese only. No translations are included.",
+    "assessment": "Selected responses may be scored. Open responses use a rubric for self-check or review. The last slide is a report with zero available points.",
+    "runtimeAlignment": "Đã rà soát giáo án tiếng Việt. Chưa kiểm định tích hợp runtime, hình ảnh, âm thanh hay bản dịch.",
+    "vocabulary": "The eight new IDs per session follow the catalog assignments. Each entry is used in the opening dialogue and may recur in exercises."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_sg_l3_phin_brew/P001",
+      "theme": "Dụng cụ và nguyên liệu",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Chọn nguyên liệu và dụng cụ để chuẩn bị một mẻ pha.",
+      "newVocabIds": [
+        "voc_phin_6c190e5e",
+        "voc_phin_ca_phe_48be9a0b",
+        "voc_bot_6ee2e500",
+        "voc_bot_ca_phe_23ac0141",
+        "voc_hat_ca_phe_8c21f867",
+        "voc_can_0faae15a",
+        "voc_can_dien_tu_eb017c5c",
+        "voc_am_dun_90a802af"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ở quầy pha",
+          "learningOutcome": "Chọn nguyên liệu và dụng cụ để chuẩn bị một mẻ pha.",
+          "visual": {
+            "description": "Trên quầy có hai hũ nguyên liệu và bộ đồ pha cho một ly.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu lấy phin cà phê, cân điện tử và ấm đun giúp cô nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Ở đây có hạt cà phê và bột cà phê. Cháu dùng hũ nào ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Hôm nay mình dùng bột. Cháu đặt phin lên cân rồi cho bột vào."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_phin_6c190e5e",
+            "voc_phin_ca_phe_48be9a0b",
+            "voc_bot_6ee2e500",
+            "voc_bot_ca_phe_23ac0141",
+            "voc_hat_ca_phe_8c21f867",
+            "voc_can_0faae15a",
+            "voc_can_dien_tu_eb017c5c",
+            "voc_am_dun_90a802af"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhìn lại quầy pha",
+          "learningOutcome": "Rút thông tin từ hội thoại để trả lời về nhìn lại quầy pha.",
+          "visual": {
+            "description": "Hai hũ đặt cạnh nhau, một hũ đựng hạt và một hũ đựng bột.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Vì sao Alex có thể dùng nguyên liệu đã chọn mà không cần qua bước xay hạt?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vì cô Lan muốn pha bằng hạt nguyên."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vì quầy có cà phê đã xay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vì cân điện tử tự làm vỡ hạt."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Vì quầy có cà phê đã xay.",
+            "feedbackVi": "Cô Lan chọn hũ bột, tức là hạt đã được xay."
+          },
+          "vocabRefs": [
+            "voc_phin_6c190e5e",
+            "voc_bot_6ee2e500",
+            "voc_can_0faae15a",
+            "voc_can_dien_tu_eb017c5c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gọi đúng tên dụng cụ",
+          "learningOutcome": "Chọn từ theo nghĩa trong cảnh: gọi đúng tên dụng cụ.",
+          "visual": {
+            "description": "Alex đặt một dụng cụ lên cân theo chỉ dẫn.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Vật nào vừa dùng để giữ bột khi pha, vừa đặt được lên miệng ly?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phin"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cân điện tử"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ấm đun"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Phin",
+            "feedbackVi": "Phin giữ bột, cân đo lượng và ấm dùng để làm nóng nước."
+          },
+          "vocabRefs": [
+            "voc_phin_6c190e5e",
+            "voc_bot_6ee2e500",
+            "voc_can_0faae15a",
+            "voc_can_dien_tu_eb017c5c",
+            "voc_am_dun_90a802af"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hai việc theo thứ tự",
+          "learningOutcome": "Tạo hoặc nhận ra câu thể hiện đúng quan hệ giữa các ý: hai việc theo thứ tự.",
+          "visual": {
+            "description": "Cân đang trống và Alex cầm hũ bột.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép các mảnh “cho bột vào”, “đặt phin lên cân”, “rồi” để Alex làm theo lời cô.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cho bột vào rồi đặt phin lên cân."
+              },
+              {
+                "id": "o2",
+                "textVi": "Rồi cho phin vào cân, đặt bột lên."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đặt phin lên cân rồi cho bột vào."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Đặt phin lên cân rồi cho bột vào.",
+            "feedbackVi": "Theo lời cô Lan, dụng cụ được đặt lên cân trước khi thêm bột."
+          },
+          "vocabRefs": [
+            "voc_phin_6c190e5e",
+            "voc_bot_6ee2e500",
+            "voc_can_0faae15a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn dụng cụ còn thiếu",
+          "learningOutcome": "Áp dụng một chi tiết từ lượt pha: chọn dụng cụ còn thiếu.",
+          "visual": {
+            "description": "Alex đã lấy đủ phin và cà phê nhưng chưa có nước nóng.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex đã có phin và cà phê, nhưng chưa có nước nóng. Cần lấy thêm vật nào để đun nước?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một phin nữa"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ấm đun"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cân điện tử"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ấm đun",
+            "feedbackVi": "Ấm đun làm nóng nước, còn phin và cân đã sẵn sàng."
+          },
+          "vocabRefs": [
+            "voc_phin_6c190e5e",
+            "voc_can_0faae15a",
+            "voc_can_dien_tu_eb017c5c",
+            "voc_am_dun_90a802af"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhờ người khác chuẩn bị",
+          "learningOutcome": "Vận dụng ngôn ngữ của cảnh vào yêu cầu mới: nhờ người khác chuẩn bị.",
+          "visual": {
+            "description": "Một bạn mới vào ca đứng cạnh kệ, còn Alex đang bê ly.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex cần biết lượng bột trước khi pha. Hãy nhờ bạn lấy đúng dụng cụ.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bạn lấy giúp mình cái cân để cân bột nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bạn lấy giúp mình một hũ hạt để thay bột nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bạn cất cân đi để mình pha ngay nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bạn lấy giúp mình cái cân để cân bột nhé.",
+            "feedbackVi": "Lời nhờ nêu đúng dụng cụ và mục đích."
+          },
+          "vocabRefs": [
+            "voc_bot_6ee2e500",
+            "voc_can_0faae15a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_sg_l3_phin_brew/P002",
+      "theme": "Dụng cụ và nguyên liệu",
+      "mode": "Tái tạo",
+      "learningOutcome": "Phân biệt dụng cụ, phần còn lại sau pha và trạng thái của nước.",
+      "newVocabIds": [
+        "voc_am_nuoc_3a133e91",
+        "voc_ba_ca_phe_ba745057",
+        "voc_nuoc_soi_98903e8f",
+        "voc_nuoc_am_ee1e92fd",
+        "voc_nuoc_nong_eea0f1c3",
+        "voc_nhiet_ke_50809369",
+        "voc_nap_0d88dffe",
+        "voc_nap_phin_d89899ad"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai ấm nước",
+          "learningOutcome": "Phân biệt dụng cụ, phần còn lại sau pha và trạng thái của nước.",
+          "visual": {
+            "description": "Cô Lan chỉ phin cũ cạnh hai ấm nước, một ấm vừa đun xong.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu nhấc nắp phin cũ lên thì sẽ thấy bã cà phê bên trong. Để nguyên bộ đó một lát nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Ấm bên phải đựng nước ấm. Ấm bên trái là ấm vừa đun sôi, phải không cô?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Đúng rồi. Cô dùng nhiệt kế kiểm tra nước nóng bên trái. Cháu đậy nắp ấm bên phải lại giúp cô."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Nước sôi trong ấm bên trái còn nóng; cháu đừng chạm vào vòi ấm."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_am_nuoc_3a133e91",
+            "voc_ba_ca_phe_ba745057",
+            "voc_nuoc_soi_98903e8f",
+            "voc_nuoc_am_ee1e92fd",
+            "voc_nuoc_nong_eea0f1c3",
+            "voc_nhiet_ke_50809369",
+            "voc_nap_0d88dffe",
+            "voc_nap_phin_d89899ad"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P002-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Theo dõi lời nhờ",
+          "learningOutcome": "Rút thông tin từ hội thoại để trả lời về theo dõi lời nhờ.",
+          "visual": {
+            "description": "Hai ấm đặt cạnh phin cũ.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sau khi đọc lời cô Lan về hai ấm, Alex cần đậy vật nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ấm bên phải."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phin cũ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ấm bên trái."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ấm bên phải.",
+            "feedbackVi": "Cô Lan giữ ấm bên trái để đo và nhờ đậy ấm bên phải."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Dấu hiệu sau khi pha",
+          "learningOutcome": "Chọn từ theo nghĩa trong cảnh: dấu hiệu sau khi pha.",
+          "visual": {
+            "description": "Phin cũ vừa được mở, trước khi chuyển sang mẻ mới.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phần xác cà phê ướt còn nằm trong phin được gọi là gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bột cà phê khô"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nước ấm"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bã cà phê"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bã cà phê",
+            "feedbackVi": "“Bã” là phần rắn còn lại sau khi pha."
+          },
+          "vocabRefs": [
+            "voc_ba_ca_phe_ba745057",
+            "voc_nuoc_am_ee1e92fd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P002-S04",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Đọc uô và ươ trên thẻ",
+          "learningOutcome": "Phân biệt cách ghi nguyên âm đôi bằng chữ viết.",
+          "visual": {
+            "description": "Alex đặt thẻ “Muốn pha thì kiểm tra nước” bên cạnh nhiệt kế.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đọc hai tiếng “muốn” và “nước” trên thẻ. Cách đối chiếu nào khớp với hai tiếng theo thứ tự đó?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cả hai đều là uô."
+              },
+              {
+                "id": "o2",
+                "textVi": "uô rồi ươ."
+              },
+              {
+                "id": "o3",
+                "textVi": "ươ rồi uô."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "uô rồi ươ.",
+            "feedbackVi": "“Muốn” viết với uô trước n, còn “nước” viết với ươ trước c."
+          },
+          "vocabRefs": [
+            "voc_nhiet_ke_50809369"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "visual_vowel_spelling"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghi lại cách kiểm tra",
+          "learningOutcome": "Tạo hoặc nhận ra câu thể hiện đúng quan hệ giữa các ý: ghi lại cách kiểm tra.",
+          "visual": {
+            "description": "Alex muốn ghi việc cô Lan làm với ấm bên trái.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “dùng nhiệt kế”, “nước nóng”, “để kiểm tra” thành hướng dẫn có nêu mục đích.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dùng nhiệt kế để kiểm tra nước nóng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dùng nước nóng để kiểm tra nhiệt kế."
+              },
+              {
+                "id": "o3",
+                "textVi": "Để nhiệt kế cạnh ấm nước nóng."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dùng nhiệt kế để kiểm tra nước nóng.",
+            "feedbackVi": "“Để” nối việc dùng dụng cụ với mục đích kiểm tra nước."
+          },
+          "vocabRefs": [
+            "voc_am_nuoc_3a133e91",
+            "voc_nuoc_nong_eea0f1c3",
+            "voc_nhiet_ke_50809369"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi vị trí hai ấm",
+          "learningOutcome": "Vận dụng ngôn ngữ của cảnh vào yêu cầu mới: đổi vị trí hai ấm.",
+          "visual": {
+            "description": "Bạn cùng ca đặt ấm vừa đun sang phải, đổi chỗ với ấm nước ấm.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bạn cùng ca đổi chỗ hai ấm. Alex hỏi câu nào để xác định ấm vừa đun xong mà không cần biết nó nằm bên nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cả hai ấm vừa đun xong phải không?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bã cà phê ở trong ấm nào vậy bạn?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ấm nào vừa đun xong vậy bạn?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ấm nào vừa đun xong vậy bạn?",
+            "feedbackVi": "Hỏi theo trạng thái thực tế giúp tìm đúng ấm dù vị trí đã thay đổi."
+          },
+          "vocabRefs": [
+            "voc_am_nuoc_3a133e91",
+            "voc_ba_ca_phe_ba745057",
+            "voc_nuoc_am_ee1e92fd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_sg_l3_phin_brew/P003",
+      "theme": "Dụng cụ và nguyên liệu",
+      "mode": "Biến đổi",
+      "learningOutcome": "Giải thích lựa chọn dụng cụ lọc và dụng cụ đo.",
+      "newVocabIds": [
+        "voc_mang_loc_a610c1eb",
+        "voc_lo_loc_9159df8c",
+        "voc_dia_lot_9f4f3951",
+        "voc_coc_dong_86723571",
+        "voc_thia_dong_6084f6f5",
+        "voc_pheu_804c93ef",
+        "voc_binh_dong_4dd7b5dc",
+        "voc_dung_cu_311a8df7"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Bộ phin tháo rời",
+          "learningOutcome": "Giải thích lựa chọn dụng cụ lọc và dụng cụ đo.",
+          "visual": {
+            "description": "Cô Lan đặt một bộ phin tháo rời cạnh bộ dụng cụ chia nước.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu nhìn màng lọc này: các lỗ lọc nhỏ giữ phần lớn bột trong phin. Cái đĩa lót bên cạnh dùng để đặt phin khi nhấc ra khỏi ly."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cốc đong nhỏ quá. Cháu dùng thìa đong cho phần nhỏ, còn nước cho nhiều ly thì dùng bình đong nhé?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Được. Trong bộ dụng cụ có phễu để chuyển nước vào bình miệng hẹp."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_mang_loc_a610c1eb",
+            "voc_lo_loc_9159df8c",
+            "voc_dia_lot_9f4f3951",
+            "voc_coc_dong_86723571",
+            "voc_thia_dong_6084f6f5",
+            "voc_pheu_804c93ef",
+            "voc_binh_dong_4dd7b5dc",
+            "voc_dung_cu_311a8df7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đặt phin xuống đâu?",
+          "learningOutcome": "Rút thông tin từ hội thoại để trả lời về đặt phin xuống đâu?.",
+          "visual": {
+            "description": "Ly đã đầy và chỗ cạnh ly có đĩa lót, cốc đong và phễu.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo cách cô Lan sắp quầy, Alex nhấc phin khỏi ly rồi đặt ở đâu để hứng phần còn rớt xuống?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trong cốc đong."
+              },
+              {
+                "id": "o2",
+                "textVi": "Trên miệng phễu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Trên đĩa lót."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Trên đĩa lót.",
+            "feedbackVi": "Chiếc đĩa đặt cạnh ly dành cho phin vừa nhấc ra."
+          },
+          "vocabRefs": [
+            "voc_dia_lot_9f4f3951",
+            "voc_coc_dong_86723571",
+            "voc_pheu_804c93ef"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Bộ phận và chi tiết",
+          "learningOutcome": "Chọn từ theo nghĩa trong cảnh: bộ phận và chi tiết.",
+          "visual": {
+            "description": "Cô Lan chỉ cả tấm ở đáy phin rồi chỉ từng chỗ nước đi qua.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tên nào chỉ cả tấm, gồm nhiều lỗ nhỏ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đĩa lót"
+              },
+              {
+                "id": "o2",
+                "textVi": "Màng lọc"
+              },
+              {
+                "id": "o3",
+                "textVi": "Lỗ lọc"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Màng lọc",
+            "feedbackVi": "Màng lọc là cả bộ phận; lỗ lọc là từng chỗ nước đi qua."
+          },
+          "vocabRefs": [
+            "voc_mang_loc_a610c1eb",
+            "voc_lo_loc_9159df8c",
+            "voc_dia_lot_9f4f3951"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn lượng nhỏ",
+          "learningOutcome": "Áp dụng một chi tiết từ lượt pha: chọn lượng nhỏ.",
+          "visual": {
+            "description": "Một mẻ thử chỉ cần lấy một lượng rất nhỏ, bằng một thìa có vạch.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dụng cụ nào đo trực tiếp được một thìa chuẩn mà không phải ước lượng trên vạch lớn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thìa đong"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bình đong lớn"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đĩa lót"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thìa đong",
+            "feedbackVi": "Thìa đong phù hợp với lượng nhỏ, còn bình lớn tiện cho nhiều nước."
+          },
+          "vocabRefs": [
+            "voc_dia_lot_9f4f3951",
+            "voc_thia_dong_6084f6f5",
+            "voc_binh_dong_4dd7b5dc",
+            "voc_dung_cu_311a8df7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nói điều kiện sử dụng",
+          "learningOutcome": "Tạo hoặc nhận ra câu thể hiện đúng quan hệ giữa các ý: nói điều kiện sử dụng.",
+          "visual": {
+            "description": "Có hai bình hứng, một bình miệng rộng và một bình miệng hẹp.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép ý “bình có miệng hẹp” với “dùng phễu” để hướng dẫn trường hợp cần phễu.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu dùng phễu thì miệng bình sẽ hẹp."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dùng phễu rồi làm hẹp miệng bình."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nếu bình có miệng hẹp thì dùng phễu."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nếu bình có miệng hẹp thì dùng phễu.",
+            "feedbackVi": "Vế nếu nêu đặc điểm đã có của bình; vế thì nêu cách xử lý."
+          },
+          "vocabRefs": [
+            "voc_pheu_804c93ef"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi số ly",
+          "learningOutcome": "Vận dụng ngôn ngữ của cảnh vào yêu cầu mới: đổi số ly.",
+          "visual": {
+            "description": "Buổi sau phải chuẩn bị nước cho bốn ly. Cốc nhỏ chỉ đủ một ly, còn bình có vạch cho cả bốn.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cốc nhỏ chỉ đủ cho một ly, còn bình đong có vạch đủ cho bốn ly. Chọn lời đề nghị nêu dụng cụ và lý do đổi khi phải chuẩn bị bốn ly.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình dùng phễu vì phễu có vạch cho cả bốn ly."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mình dùng bình đong vì bình đủ chỗ cho nước của bốn ly."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình dùng cốc nhỏ vì cốc chứa đủ nước của cả bốn ly."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mình dùng bình đong vì bình đủ chỗ cho nước của bốn ly.",
+            "feedbackVi": "Bình đong giải quyết được việc đo cả lượng nước trong một lần."
+          },
+          "vocabRefs": [
+            "voc_pheu_804c93ef",
+            "voc_binh_dong_4dd7b5dc",
+            "voc_dung_cu_311a8df7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_sg_l3_phin_brew/P004",
+      "theme": "Dụng cụ và nguyên liệu",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Phân biệt các động tác trong phần mở đầu của quy trình pha.",
+      "newVocabIds": [
+        "voc_pha_che_4ab3de38",
+        "voc_quy_trinh_507f0592",
+        "voc_trang_phin_e7d9e6fc",
+        "voc_trang_nuoc_nong_61cf972d",
+        "voc_do_f650124b",
+        "voc_rot_36199d92",
+        "voc_xay_c7675671",
+        "voc_nghien_f39f83b6"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Bắt đầu mẻ pha",
+          "learningOutcome": "Phân biệt các động tác trong phần mở đầu của quy trình pha.",
+          "visual": {
+            "description": "Thẻ công việc ở quầy chia phần chuẩn bị thành xử lý hạt và chuẩn bị phin.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Quy trình pha chế hôm nay bắt đầu bằng việc xay hạt. Máy xay sẽ nghiền hạt thành bột."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Còn cái phin nguội này thì sao ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cháu tráng phin bằng nước nóng để làm ấm phin. Có thể tráng ly luôn. Đổ bỏ nước tráng, cho bột vào phin rồi rót nước từ ấm."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Công đoạn tráng nước nóng giúp làm ấm phin trước khi cho bột vào."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_pha_che_4ab3de38",
+            "voc_quy_trinh_507f0592",
+            "voc_trang_phin_e7d9e6fc",
+            "voc_trang_nuoc_nong_61cf972d",
+            "voc_do_f650124b",
+            "voc_rot_36199d92",
+            "voc_xay_c7675671",
+            "voc_nghien_f39f83b6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P004-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mục đích của nước đầu tiên",
+          "learningOutcome": "Rút thông tin từ hội thoại để trả lời về mục đích của nước đầu tiên.",
+          "visual": {
+            "description": "Chiếc phin còn nguội, bột vẫn ở trong hũ.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cô Lan muốn làm gì với lượt nước đầu tiên trước khi cho bột?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Làm nguội ấm đun."
+              },
+              {
+                "id": "o2",
+                "textVi": "Làm ấm dụng cụ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Pha luôn mẻ cà phê."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Làm ấm dụng cụ.",
+            "feedbackVi": "Lượt nước đầu đi qua phin trống để làm ấm."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hai động từ chuyển vật liệu",
+          "learningOutcome": "Chọn từ theo nghĩa trong cảnh: hai động từ chuyển vật liệu.",
+          "visual": {
+            "description": "Hũ bột khô và ấm nước đặt trên hai khay.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cặp động từ nào mô tả tự nhiên cách chuyển lần lượt bột từ hũ và nước từ ấm?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đổ bột, rót nước."
+              },
+              {
+                "id": "o2",
+                "textVi": "Rót bột, nghiền nước."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nghiền bột, tráng nước."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đổ bột, rót nước.",
+            "feedbackVi": "“Đổ bột” mô tả việc cho chất rời vào phin; “rót nước” nhấn vào dòng chất lỏng."
+          },
+          "vocabRefs": [
+            "voc_do_f650124b",
+            "voc_rot_36199d92",
+            "voc_nghien_f39f83b6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chuẩn bị phin nguội",
+          "learningOutcome": "Tạo hoặc nhận ra câu thể hiện đúng quan hệ giữa các ý: chuẩn bị phin nguội.",
+          "visual": {
+            "description": "Cô Lan đã có bột, nhưng phin vẫn nguội.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chọn lời nhắc nói theo đúng thứ tự làm ấm dụng cụ và chuẩn bị bột trong phin.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cho bột vào rồi tráng phin."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cho bột vào trước khi làm ấm phin bằng nước tráng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tráng phin rồi cho bột vào."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Tráng phin rồi cho bột vào.",
+            "feedbackVi": "Theo mẫu của cô Lan, phin được làm ấm khi còn trống."
+          },
+          "vocabRefs": [
+            "voc_trang_phin_e7d9e6fc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P004-S05",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Đọc cụm trên thẻ",
+          "learningOutcome": "Phân biệt cách ghi nguyên âm đôi bằng chữ viết.",
+          "visual": {
+            "description": "Hai tiếng “muốn” và “nước” xuất hiện trong lời nhắc “Cháu muốn rót nước”.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "So sánh “nguội” trong “phin nguội” với “trước” trong “trước khi rót”. Hai tiếng này viết với cặp chữ ghi nguyên âm đôi nào, theo thứ tự?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "“Nguội” có ươ, “trước” có uô."
+              },
+              {
+                "id": "o2",
+                "textVi": "“Nguội” có uô, “trước” có ươ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả hai tiếng đều có uô."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "“Nguội” có uô, “trước” có ươ.",
+            "feedbackVi": "“Nguội” viết với uô trước i, còn “trước” viết với ươ trước c."
+          },
+          "vocabRefs": [
+            "voc_rot_36199d92"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "visual_vowel_spelling"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thay nguyên liệu có sẵn",
+          "learningOutcome": "Vận dụng ngôn ngữ của cảnh vào yêu cầu mới: thay nguyên liệu có sẵn.",
+          "visual": {
+            "description": "Bạn mới mua cà phê đã xay và mang một bộ phin nguội đến.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một bạn có sẵn cà phê xay và mang đến một bộ phin còn nguội. Bạn có thể bỏ việc nào và vẫn giữ bước chuẩn bị dụng cụ theo mẫu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bỏ khâu xay hạt, vẫn làm ấm phin."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bỏ khâu làm ấm phin, vẫn cho bột qua máy xay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bỏ cả hai vì cà phê đã pha sẵn."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bỏ khâu xay hạt, vẫn làm ấm phin.",
+            "feedbackVi": "Cà phê đã thành bột nên không cần xay lại; phin nguội vẫn cần chuẩn bị theo quy trình đang học."
+          },
+          "vocabRefs": [
+            "voc_quy_trinh_507f0592",
+            "voc_xay_c7675671"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_sg_l3_phin_brew/P005",
+      "theme": "Động tác chuẩn bị",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Mô tả cỡ bột và sửa thao tác dàn bột.",
+      "newVocabIds": [
+        "voc_xay_min_9270b2e7",
+        "voc_xay_tho_ae544f09",
+        "voc_nen_10e13092",
+        "voc_an_000deaca",
+        "voc_san_deu_451e441c",
+        "voc_lac_nhe_97abd120",
+        "voc_bot_min_f220a86e",
+        "voc_bot_tho_83753518"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai cỡ bột",
+          "learningOutcome": "Mô tả cỡ bột và sửa thao tác dàn bột.",
+          "visual": {
+            "description": "Hai mẫu cà phê được đặt dưới kính phóng đại cạnh phin.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cà phê xay mịn cho bột mịn như mẫu bên trái. Cà phê xay thô cho bột thô như mẫu bên phải."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Bột trong phin của cháu dồn về một bên. Cháu có nên nén thật chặt không?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Khoan ấn mạnh. Lắc nhẹ thân phin để san đều bột trước đã."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_xay_min_9270b2e7",
+            "voc_xay_tho_ae544f09",
+            "voc_nen_10e13092",
+            "voc_an_000deaca",
+            "voc_san_deu_451e441c",
+            "voc_lac_nhe_97abd120",
+            "voc_bot_min_f220a86e",
+            "voc_bot_tho_83753518"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P005-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Alex gặp lỗi gì?",
+          "learningOutcome": "Rút thông tin từ hội thoại để trả lời về alex gặp lỗi gì?.",
+          "visual": {
+            "description": "Bột trong phin trước khi rót nước.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Vấn đề nào khiến cô Lan nhắc Alex chờ trước khi ấn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lớp bột cao thấp không đều."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bột đã ướt hết."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô Lan chưa cho bột vào phin."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Lớp bột cao thấp không đều.",
+            "feedbackVi": "Bột dồn về một phía nên cần làm phẳng lớp bột trước."
+          },
+          "vocabRefs": [
+            "voc_an_000deaca"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nêu mục đích của động tác",
+          "learningOutcome": "Chọn từ theo nghĩa trong cảnh: nêu mục đích của động tác.",
+          "visual": {
+            "description": "Một hình vẽ chiếc phin nghiêng nhẹ, bên cạnh là hình lớp bột phẳng.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu Alex nói mình lắc nhẹ để xử lý lớp bột dồn về một phía, cụm nào diễn đạt đúng mục đích?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lắc nhẹ thân phin."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ấn mạnh tay."
+              },
+              {
+                "id": "o3",
+                "textVi": "San đều bột."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "San đều bột.",
+            "feedbackVi": "“San đều” nhấn vào việc đưa bột về một lớp đều, có thể đạt được bằng cách lắc nhẹ."
+          },
+          "vocabRefs": [
+            "voc_an_000deaca",
+            "voc_san_deu_451e441c",
+            "voc_lac_nhe_97abd120"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc hai mẫu bột",
+          "learningOutcome": "Áp dụng một chi tiết từ lượt pha: đọc hai mẫu bột.",
+          "visual": {
+            "description": "Mẫu C có hạt li ti, mẫu D có hạt rõ và lớn hơn.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mẫu C có các hạt li ti, mẫu D có hạt rõ và lớn hơn. Ghi nhãn nào cho mẫu C?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hạt cà phê nguyên"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bột mịn"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bột thô"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bột mịn",
+            "feedbackVi": "Mẫu có những hạt bột nhỏ hơn phù hợp với mô tả “mịn”."
+          },
+          "vocabRefs": [
+            "voc_bot_min_f220a86e",
+            "voc_bot_tho_83753518"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhắc động tác có mục đích",
+          "learningOutcome": "Tạo hoặc nhận ra câu thể hiện đúng quan hệ giữa các ý: nhắc động tác có mục đích.",
+          "visual": {
+            "description": "Alex viết một lời nhắc cạnh phin cho bạn cùng ca.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sắp các cụm “để bột dàn ra”, “lắc nhẹ”, “thân phin” thành một lời nhắc.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lắc nhẹ thân phin để bột dàn ra."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bột lắc nhẹ để dàn thân phin ra."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dàn thân phin ra để bột lắc nhẹ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Lắc nhẹ thân phin để bột dàn ra.",
+            "feedbackVi": "Người pha tác động nhẹ vào thân phin để làm đều lớp bột."
+          },
+          "vocabRefs": [
+            "voc_lac_nhe_97abd120"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ hai mẫu riêng",
+          "learningOutcome": "Vận dụng ngôn ngữ của cảnh vào yêu cầu mới: giữ hai mẫu riêng.",
+          "visual": {
+            "description": "Một đồng nghiệp định dùng chung một nhãn cho hai hũ dù cỡ bột khác nhau.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một đồng nghiệp định dùng chung nhãn cho hai hũ có cỡ bột khác nhau. Alex đề nghị ghi thế nào để ca sau chọn đúng cỡ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ghi “xay mịn” cho cả hai hũ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ghi “chưa xay” cho cả hai hũ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghi riêng một hũ “xay mịn” và một hũ “xay thô”."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ghi riêng một hũ “xay mịn” và một hũ “xay thô”.",
+            "feedbackVi": "Hai nhãn phải thể hiện sự khác nhau về cỡ bột."
+          },
+          "vocabRefs": [
+            "voc_xay_min_9270b2e7",
+            "voc_xay_tho_ae544f09"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_sg_l3_phin_brew/P006",
+      "theme": "Động tác chuẩn bị",
+      "mode": "Tái tạo",
+      "learningOutcome": "Kể lại giai đoạn ủ và nhận ra dấu hiệu bột thấm đều.",
+      "newVocabIds": [
+        "voc_u_61e26e86",
+        "voc_u_ca_phe_57110d23",
+        "voc_ngam_60d83ef8",
+        "voc_tham_0ee1b1a3",
+        "voc_no_f22794aa",
+        "voc_no_deu_ff550e93",
+        "voc_chay_58cbc52a",
+        "voc_nho_giot_2000e859"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Lượt nước đầu",
+          "learningOutcome": "Kể lại giai đoạn ủ và nhận ra dấu hiệu bột thấm đều.",
+          "visual": {
+            "description": "Cô Lan cho Alex nhìn hai mặt bột sau lượt nước đầu.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Để ủ cà phê, cô rót một ít nước cho thấm vào bột. Mình ủ một lát cho nước ngấm và bột nở đều."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Ở phin kia, bột chỉ nở một bên. Nước đã chảy qua mép, còn chỗ này vẫn khô."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Chờ cô xem lại chỗ khô rồi mình mới rót tiếp. Lát nữa cà phê sẽ nhỏ giọt xuống ly."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_u_61e26e86",
+            "voc_u_ca_phe_57110d23",
+            "voc_ngam_60d83ef8",
+            "voc_tham_0ee1b1a3",
+            "voc_no_f22794aa",
+            "voc_no_deu_ff550e93",
+            "voc_chay_58cbc52a",
+            "voc_nho_giot_2000e859"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P006-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phin nào cần xem lại?",
+          "learningOutcome": "Rút thông tin từ hội thoại để trả lời về phin nào cần xem lại?.",
+          "visual": {
+            "description": "Hai lớp bột sau lượt nước đầu, một mặt ướt đều, một mặt có mảng khô.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cô Lan sẽ dừng lại để kiểm tra phin có dấu hiệu nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bột đã ướt khắp mặt."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả mặt bột nở đều."
+              },
+              {
+                "id": "o3",
+                "textVi": "Có chỗ bột còn khô."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Có chỗ bột còn khô.",
+            "feedbackVi": "Mảng khô cho thấy nước chưa tiếp xúc đều với toàn bộ lớp bột."
+          },
+          "vocabRefs": [
+            "voc_no_f22794aa",
+            "voc_no_deu_ff550e93"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nước ở đâu?",
+          "learningOutcome": "Chọn từ theo nghĩa trong cảnh: nước ở đâu?.",
+          "visual": {
+            "description": "Alex phân biệt nước đi vào bột với nước thoát xuống ly.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào mô tả nước đi vào bên trong lớp bột trong giai đoạn ủ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cà phê nhỏ giọt xuống ly."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nước ngấm vào bột."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nước chảy qua mép phin."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nước ngấm vào bột.",
+            "feedbackVi": "“Ngấm vào” nói về nước đi vào vật liệu."
+          },
+          "vocabRefs": [
+            "voc_u_61e26e86",
+            "voc_ngam_60d83ef8",
+            "voc_chay_58cbc52a",
+            "voc_nho_giot_2000e859"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nêu thứ tự trước khi pha tiếp",
+          "learningOutcome": "Tạo hoặc nhận ra câu thể hiện đúng quan hệ giữa các ý: nêu thứ tự trước khi pha tiếp.",
+          "visual": {
+            "description": "Thẻ pha có ba mảnh để ghép.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Xếp “rót một ít nước”, “chờ bột thấm đều”, “rót tiếp” theo lời cô Lan.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Rót một ít nước, chờ bột thấm đều rồi rót tiếp."
+              },
+              {
+                "id": "o2",
+                "textVi": "Rót tiếp rồi chờ bột thấm đều, cuối cùng mới rót một ít nước."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chờ bột thấm đều rồi mới rót một ít nước, sau đó rót tiếp."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Rót một ít nước, chờ bột thấm đều rồi rót tiếp.",
+            "feedbackVi": "Phải có nước ban đầu thì bột mới thấm; lượt tiếp theo đến sau khoảng chờ."
+          },
+          "vocabRefs": [
+            "voc_tham_0ee1b1a3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Miêu tả dấu hiệu quan sát được",
+          "learningOutcome": "Áp dụng một chi tiết từ lượt pha: miêu tả dấu hiệu quan sát được.",
+          "visual": {
+            "description": "Ly đặt dưới phin, đáy phin có từng giọt tách rời.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex muốn ghi dòng cà phê đi xuống từng giọt riêng. Cụm nào diễn đạt chính xác nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cà phê đang chảy thành dòng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bột đang nở đều."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cà phê đang nhỏ giọt."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cà phê đang nhỏ giọt.",
+            "feedbackVi": "“Nhỏ giọt” tả từng giọt rơi, còn “nở đều” tả lớp bột."
+          },
+          "vocabRefs": [
+            "voc_no_f22794aa",
+            "voc_no_deu_ff550e93",
+            "voc_chay_58cbc52a",
+            "voc_nho_giot_2000e859"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thay vị trí mảng khô",
+          "learningOutcome": "Vận dụng ngôn ngữ của cảnh vào yêu cầu mới: thay vị trí mảng khô.",
+          "visual": {
+            "description": "Với phin lớn hơn, phần giữa ướt nhưng sát thành phin vẫn khô.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ở phin lớn, bột giữa phin đã ướt nhưng lớp sát thành còn khô. Alex nên báo lại thế nào trước khi rót lượt nước tiếp theo?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Có giọt xuống ly nên chắc chắn không còn chỗ khô."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chỗ sát thành chưa ngấm nước. Mình kiểm tra chỗ đó trước nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bột đã ướt đều nên mình cứ rót hết nước ngay."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chỗ sát thành chưa ngấm nước. Mình kiểm tra chỗ đó trước nhé.",
+            "feedbackVi": "Thấy giọt ở đáy chưa đủ để kết luận lớp bột đã thấm đều."
+          },
+          "vocabRefs": [
+            "voc_ngam_60d83ef8",
+            "voc_tham_0ee1b1a3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_sg_l3_phin_brew/P007",
+      "theme": "Động tác chuẩn bị",
+      "mode": "Biến đổi",
+      "learningOutcome": "Theo dõi dòng cà phê và phân biệt lọc, chiết xuất, hòa tan.",
+      "newVocabIds": [
+        "voc_giot_d1c216ac",
+        "voc_giot_ca_phe_862fcb35",
+        "voc_toc_do_chay_f950bd2a",
+        "voc_khuay_c443e7a7",
+        "voc_khuay_deu_8cb45176",
+        "voc_hoa_tan_550d7749",
+        "voc_loc_47502503",
+        "voc_chiet_xuat_61cbeca0"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai phin đang chảy",
+          "learningOutcome": "Theo dõi dòng cà phê và phân biệt lọc, chiết xuất, hòa tan.",
+          "visual": {
+            "description": "Hai ly ở dưới hai phin. Một ly có sữa đặc.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô đang so tốc độ chảy. Ở phin trái, từng giọt cà phê rơi chậm. Ở phin phải, các giọt rơi sát nhau hơn."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Mình lọc phần bột bằng phin. Còn nước đi qua bột để lấy chất tạo vị thì gọi là chiết xuất, phải không cô?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Đúng. Khi pha xong, cháu khuấy ly có sữa để sữa hòa đều vào cà phê. Ly đen bên kia thì không cần khuấy."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_giot_d1c216ac",
+            "voc_giot_ca_phe_862fcb35",
+            "voc_toc_do_chay_f950bd2a",
+            "voc_khuay_c443e7a7",
+            "voc_khuay_deu_8cb45176",
+            "voc_hoa_tan_550d7749",
+            "voc_loc_47502503",
+            "voc_chiet_xuat_61cbeca0"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P007-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "So hai phin",
+          "learningOutcome": "Rút thông tin từ hội thoại để trả lời về so hai phin.",
+          "visual": {
+            "description": "Hai hàng chấm tượng trưng cho các giọt trong cùng một khoảng thời gian.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu giọt ở bên phải rơi sít nhau hơn đều đặn, bên nào cho nhiều giọt hơn trong cùng thời gian?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hai bên bằng nhau."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phin bên phải."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phin bên trái."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Phin bên phải.",
+            "feedbackVi": "Hai lần rơi gần nhau hơn về thời gian nghĩa là có nhiều giọt hơn trong khoảng quan sát tương đương."
+          },
+          "vocabRefs": [
+            "voc_giot_d1c216ac"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách hai quá trình",
+          "learningOutcome": "Chọn từ theo nghĩa trong cảnh: tách hai quá trình.",
+          "visual": {
+            "description": "Một sơ đồ cho thấy bột ở lại phin nhưng chất tạo vị đi vào nước.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tên nào chỉ việc lấy các chất tạo màu và vị từ bột vào nước?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chiết xuất"
+              },
+              {
+                "id": "o2",
+                "textVi": "Lọc bột"
+              },
+              {
+                "id": "o3",
+                "textVi": "Khuấy đều"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chiết xuất",
+            "feedbackVi": "Chiết xuất đưa các chất vào nước, còn lọc giữ phần rắn lại."
+          },
+          "vocabRefs": [
+            "voc_khuay_c443e7a7",
+            "voc_khuay_deu_8cb45176",
+            "voc_loc_47502503",
+            "voc_chiet_xuat_61cbeca0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Quan sát sữa trong ly",
+          "learningOutcome": "Áp dụng một chi tiết từ lượt pha: quan sát sữa trong ly.",
+          "visual": {
+            "description": "Sau khi thêm sữa, đáy ly còn thấy một lớp sữa đặc.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dấu hiệu nào cho thấy thao tác khuấy đã đạt mục đích?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Giọt trong phin rơi nhanh lên."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bột trong phin biến mất hoàn toàn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Sữa quyện đều, không còn lớp đặc riêng ở đáy."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Sữa quyện đều, không còn lớp đặc riêng ở đáy.",
+            "feedbackVi": "Sữa hòa vào cà phê làm ly đồng nhất hơn; thao tác này diễn ra sau khi pha."
+          },
+          "vocabRefs": [
+            "voc_giot_d1c216ac",
+            "voc_khuay_c443e7a7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối thao tác với kết quả",
+          "learningOutcome": "Tạo hoặc nhận ra câu thể hiện đúng quan hệ giữa các ý: nối thao tác với kết quả.",
+          "visual": {
+            "description": "Alex ghi hướng dẫn cho riêng ly có sữa.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “khuấy đều”, “để”, “sữa hòa tan” thành câu chỉ mục đích.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Để khuấy đều bằng cách cho sữa nằm riêng ở đáy."
+              },
+              {
+                "id": "o2",
+                "textVi": "Khuấy đều để sữa hòa tan."
+              },
+              {
+                "id": "o3",
+                "textVi": "Sữa hòa tan để khuấy đều."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Khuấy đều để sữa hòa tan.",
+            "feedbackVi": "“Để” đi trước kết quả mà thao tác khuấy hướng đến."
+          },
+          "vocabRefs": [
+            "voc_khuay_c443e7a7",
+            "voc_khuay_deu_8cb45176",
+            "voc_hoa_tan_550d7749"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn cách pha theo yêu cầu",
+          "learningOutcome": "Vận dụng ngôn ngữ của cảnh vào yêu cầu mới: chọn cách pha theo yêu cầu.",
+          "visual": {
+            "description": "Khách thứ hai gọi cà phê đen, không thêm gì. Cả hai ly vẫn cần đi qua phin.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một khách đổi sang cà phê đen, không thêm sữa. Alex nói thế nào về bước giữ lại và bước có thể bỏ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vẫn lọc qua phin nhưng bỏ thao tác khuấy sữa."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bỏ phin và khuấy bột vào ly."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lọc sữa vào ly thay cho cà phê."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Vẫn lọc qua phin nhưng bỏ thao tác khuấy sữa.",
+            "feedbackVi": "Chỉ bỏ phần dùng cho ly sữa; pha cà phê đen vẫn dùng phin."
+          },
+          "vocabRefs": [
+            "voc_khuay_c443e7a7",
+            "voc_loc_47502503"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_sg_l3_phin_brew/P008",
+      "theme": "Trình tự pha",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đọc ghi chép từng bước và giải thích một mẫu pha có cặn.",
+      "newVocabIds": [
+        "voc_can_210b54c3",
+        "voc_ba_be2ae072",
+        "voc_giai_thich_27207305",
+        "voc_be_mat_5f4ceca0",
+        "voc_do_min_e7eebe4d",
+        "voc_do_tho_d0e152a7",
+        "voc_do_dam_ba565962",
+        "voc_mi_li_lit_6b142fe1"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai mẻ thử",
+          "learningOutcome": "Đọc ghi chép từng bước và giải thích một mẫu pha có cặn.",
+          "visual": {
+            "description": "Hai mẻ thử cùng lượng bột và nước, khác cỡ bột. Một ly có hạt nhỏ ở đáy.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô ghi như sau: nhìn bề mặt của hai mẫu bột để so độ mịn và độ thô. Sau khi cho bột vào phin, cô dùng 60 mi-li-lít nước cho mỗi mẻ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Hai ly có độ đậm khác nhau. Ly A còn có cặn ở đáy. Phần bã thì vẫn ở trong phin."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Đúng. Cháu giải thích điều cháu quan sát được trước khi kết luận nguyên nhân nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_can_210b54c3",
+            "voc_ba_be2ae072",
+            "voc_giai_thich_27207305",
+            "voc_be_mat_5f4ceca0",
+            "voc_do_min_e7eebe4d",
+            "voc_do_tho_d0e152a7",
+            "voc_do_dam_ba565962",
+            "voc_mi_li_lit_6b142fe1"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P008-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc điều được giữ nguyên",
+          "learningOutcome": "Rút thông tin từ hội thoại để trả lời về đọc điều được giữ nguyên.",
+          "visual": {
+            "description": "Phiếu có tên hai mẫu và cùng một số đo cạnh hình ấm.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu ghi hai mẻ khác cỡ bột và có cùng lượng bột. Ngoài lượng bột, cô Lan còn giữ đại lượng nào như nhau?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lượng nước."
+              },
+              {
+                "id": "o2",
+                "textVi": "Độ mịn của bột."
+              },
+              {
+                "id": "o3",
+                "textVi": "Độ đậm sau khi pha."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Lượng nước.",
+            "feedbackVi": "Cả hai mẻ đều dùng 60 mi-li-lít; cỡ bột là điều chủ động thay đổi."
+          },
+          "vocabRefs": [
+            "voc_do_min_e7eebe4d",
+            "voc_do_dam_ba565962",
+            "voc_mi_li_lit_6b142fe1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt phần rắn",
+          "learningOutcome": "Chọn từ theo nghĩa trong cảnh: phân biệt phần rắn.",
+          "visual": {
+            "description": "Alex nhìn cả đáy ly A và phần bột ướt trong phin.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu hạt nhỏ đã lắng ở đáy ly, từ nào phù hợp với chỗ Alex đang chỉ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bã trong phin"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bề mặt bột"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cặn"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cặn",
+            "feedbackVi": "“Cặn” chỉ chất lắng xuống đáy; “bã” trong cảnh này nằm lại trong phin."
+          },
+          "vocabRefs": [
+            "voc_can_210b54c3",
+            "voc_ba_be2ae072",
+            "voc_be_mat_5f4ceca0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sắp nhật ký thao tác",
+          "learningOutcome": "Tạo hoặc nhận ra câu thể hiện đúng quan hệ giữa các ý: sắp nhật ký thao tác.",
+          "visual": {
+            "description": "Phiếu có hai mục cần ghép: xem bột khô và đong nước để pha.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào ghi đúng thứ tự cô Lan mô tả?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô xem độ đậm trong ly rồi mới dùng nước pha."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô xem cỡ bột rồi dùng nước để pha hai mẻ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô dùng nước pha rồi mới xem cỡ bột khô."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cô xem cỡ bột rồi dùng nước để pha hai mẻ.",
+            "feedbackVi": "Cô quan sát bột khô trước, còn độ đậm chỉ quan sát được sau pha."
+          },
+          "vocabRefs": [
+            "voc_do_dam_ba565962"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc đơn vị",
+          "learningOutcome": "Áp dụng một chi tiết từ lượt pha: đọc đơn vị.",
+          "visual": {
+            "description": "Phiếu ghi 60 mL bên cạnh hình ấm.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu ghi “60 mL” bên cạnh hình ấm. Khi đọc cho bạn cùng ca chép lại, Alex đọc đơn vị nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mi-li-lít"
+              },
+              {
+                "id": "o2",
+                "textVi": "Phút"
+              },
+              {
+                "id": "o3",
+                "textVi": "Gam"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mi-li-lít",
+            "feedbackVi": "mL chỉ thể tích; con số này là lượng nước."
+          },
+          "vocabRefs": [
+            "voc_mi_li_lit_6b142fe1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Báo lại mà chưa kết luận",
+          "learningOutcome": "Vận dụng ngôn ngữ của cảnh vào yêu cầu mới: báo lại mà chưa kết luận.",
+          "visual": {
+            "description": "Hôm sau ly B có vài hạt ở đáy, nhưng Alex chưa kiểm tra lỗ lọc.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hôm sau, ly B có vài hạt nhỏ lắng ở đáy; Alex chưa kiểm tra lỗ lọc. Câu nào nêu đúng điều thấy được và việc cần kiểm tra?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chắc chắn phin hỏng vì ly B đậm hơn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Không có gì trong ly B, chỉ có bã trong phin."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em thấy cặn trong ly B. Em sẽ kiểm tra lại bộ lọc."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Em thấy cặn trong ly B. Em sẽ kiểm tra lại bộ lọc.",
+            "feedbackVi": "Quan sát xác nhận cặn, chưa đủ để khẳng định bộ lọc hỏng."
+          },
+          "vocabRefs": [
+            "voc_can_210b54c3",
+            "voc_ba_be2ae072"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_sg_l3_phin_brew/P009",
+      "theme": "Trình tự pha",
+      "mode": "Tái tạo",
+      "learningOutcome": "Diễn đạt nhận xét cảm quan theo trình tự và tách lượng pha khỏi cảm nhận.",
+      "newVocabIds": [
+        "voc_huong_thom_54bf779b",
+        "voc_hau_vi_55a7a75c",
+        "voc_do_chua_11534f98",
+        "voc_do_dang_63ae8f8e",
+        "voc_do_ngot_26aa2993",
+        "voc_do_beo_18dd3ca9",
+        "voc_nong_do_7c8d1b31",
+        "voc_ti_le_7c30d09f"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Phiếu nếm",
+          "learningOutcome": "Diễn đạt nhận xét cảm quan theo trình tự và tách lượng pha khỏi cảm nhận.",
+          "visual": {
+            "description": "Cô Lan đặt hai ly thử có dán nhãn đen và sữa.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Trước khi nếm, cô nhận xét hương thơm. Sau ngụm đầu, cô ghi độ chua và độ đắng. Đợi một lát cô mới ghi hậu vị."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Với ly sữa, cháu ghi thêm độ ngọt và độ béo nhé? Hai ly có tỉ lệ sữa khác nhau nên cháu sẽ ghi riêng."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Được. Nhớ ghi nồng độ trên phiếu đo riêng, còn phần mình cảm nhận viết ở cột nhận xét."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_huong_thom_54bf779b",
+            "voc_hau_vi_55a7a75c",
+            "voc_do_chua_11534f98",
+            "voc_do_dang_63ae8f8e",
+            "voc_do_ngot_26aa2993",
+            "voc_do_beo_18dd3ca9",
+            "voc_nong_do_7c8d1b31",
+            "voc_ti_le_7c30d09f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P009-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc cách ghi của cô",
+          "learningOutcome": "Rút thông tin từ hội thoại để trả lời về đọc cách ghi của cô.",
+          "visual": {
+            "description": "Phiếu nếm có ba ô: ngửi, nếm và đợi.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cô Lan ghi gì vào ô dành cho cảm giác còn lại sau khi nuốt?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hương thơm trước khi nếm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tỉ lệ sữa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hậu vị."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Hậu vị.",
+            "feedbackVi": "Hậu vị là vị còn lại sau ngụm, nên được ghi ở ô cuối."
+          },
+          "vocabRefs": [
+            "voc_huong_thom_54bf779b",
+            "voc_hau_vi_55a7a75c",
+            "voc_ti_le_7c30d09f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách hai cảm giác",
+          "learningOutcome": "Chọn từ theo nghĩa trong cảnh: tách hai cảm giác.",
+          "visual": {
+            "description": "Alex thấy vị ngọt ít nhưng cảm giác béo rõ.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex thấy vị ngọt nhẹ nhưng cảm giác béo rõ. Cặp nhận xét nào ghi đúng hai đặc điểm?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cả độ ngọt và độ béo đều cao."
+              },
+              {
+                "id": "o2",
+                "textVi": "Độ ngọt thấp, độ béo rõ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Độ béo thấp, độ ngọt rõ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Độ ngọt thấp, độ béo rõ.",
+            "feedbackVi": "Hai đặc điểm có thể khác nhau, nên ghi riêng."
+          },
+          "vocabRefs": [
+            "voc_do_ngot_26aa2993",
+            "voc_do_beo_18dd3ca9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P009-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép một câu nhận xét",
+          "learningOutcome": "Tạo hoặc nhận ra câu thể hiện đúng quan hệ giữa các ý: ghép một câu nhận xét.",
+          "visual": {
+            "description": "Thẻ của Alex ghi ly đầu thơm rõ, vị đắng nhẹ.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ của Alex ghi ly đầu thơm rõ và đắng nhẹ. Dùng “còn” để đối chiếu hai ấn tượng theo đúng ghi chú.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hương thơm khá rõ, còn vị đắng thì nhẹ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hương thơm khá nhẹ, còn vị đắng thì rõ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hương thơm khá rõ nên chắc chắn vị đắng rất mạnh."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Hương thơm khá rõ, còn vị đắng thì nhẹ.",
+            "feedbackVi": "“Còn” nối hai mệnh đề nhận xét khác nhau mà không tự suy ra nguyên nhân."
+          },
+          "vocabRefs": [
+            "voc_huong_thom_54bf779b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đặt thông tin đúng cột",
+          "learningOutcome": "Áp dụng một chi tiết từ lượt pha: đặt thông tin đúng cột.",
+          "visual": {
+            "description": "Phiếu có cột số đo và cột cảm nhận.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mục nào lấy từ số liệu đo thay vì lời nhận xét sau khi nếm?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Độ béo mà Alex cảm thấy."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hậu vị mà cô Lan nhận xét."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nồng độ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nồng độ.",
+            "feedbackVi": "Trong cảnh này, nồng độ được ghi từ phiếu đo thực tế."
+          },
+          "vocabRefs": [
+            "voc_hau_vi_55a7a75c",
+            "voc_do_beo_18dd3ca9",
+            "voc_nong_do_7c8d1b31"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi đồ uống thử",
+          "learningOutcome": "Vận dụng ngôn ngữ của cảnh vào yêu cầu mới: đổi đồ uống thử.",
+          "visual": {
+            "description": "Ca sau chỉ có trà không sữa. Alex ngửi thấy mùi rõ và cảm thấy vị chát còn lâu sau ngụm.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ca sau có trà không sữa. Trà thơm rõ, vị chát vẫn còn lâu sau khi nuốt. Alex vận dụng cách ghi phiếu nếm thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trà có nhiều sữa vì mùi rõ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Trà thơm rõ, hậu vị hơi chát và kéo dài."
+              },
+              {
+                "id": "o3",
+                "textVi": "Trà có độ béo rõ vì hậu vị kéo dài."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Trà thơm rõ, hậu vị hơi chát và kéo dài.",
+            "feedbackVi": "Khung nhận xét hương rồi hậu vị dùng được với trà mà không cần giả định có sữa."
+          },
+          "vocabRefs": [
+            "voc_hau_vi_55a7a75c",
+            "voc_do_beo_18dd3ca9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "planId": "node_sg_l3_phin_brew/P010",
+      "theme": "Trình tự pha",
+      "mode": "Biến đổi",
+      "learningOutcome": "Đọc và điều chỉnh công thức theo số ly, giữ tỷ lệ pha.",
+      "newVocabIds": [
+        "voc_ty_le_pha_b4747bf2",
+        "voc_khoi_luong_fb2f77b6",
+        "voc_dung_tich_c6789a23",
+        "voc_cong_thuc_079f4793",
+        "voc_gam_3b170d58",
+        "voc_dong_c9f2d306",
+        "voc_can_dong_102cb10d",
+        "voc_dinh_luong_d6210699"
+      ],
+      "slides": [
+        {
+          "id": "P010-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Công thức mẫu",
+          "learningOutcome": "Đọc và điều chỉnh công thức theo số ly, giữ tỷ lệ pha.",
+          "visual": {
+            "description": "Thẻ công thức ghi số liệu của mẻ thử, bên cạnh là cân và bình có vạch.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Công thức mẫu cho một ly dùng khối lượng 15 gam bột và 90 mL nước. Cháu cân bột rồi đong nước nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Bình này có dung tích 200 mL. Nếu pha lượng nước gấp đôi thì vẫn vừa phải không cô?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Vừa. Khi cân đong, mình định lượng cả bột lẫn nước để giữ tỷ lệ pha của mẻ mẫu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ty_le_pha_b4747bf2",
+            "voc_khoi_luong_fb2f77b6",
+            "voc_dung_tich_c6789a23",
+            "voc_cong_thuc_079f4793",
+            "voc_gam_3b170d58",
+            "voc_dong_c9f2d306",
+            "voc_can_dong_102cb10d",
+            "voc_dinh_luong_d6210699"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P010-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc đúng hai số",
+          "learningOutcome": "Rút thông tin từ hội thoại để trả lời về đọc đúng hai số.",
+          "visual": {
+            "description": "Trên thẻ có ký hiệu g cạnh hình hũ và mL cạnh hình bình.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào đọc đúng công thức mẫu của một ly?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dùng 15 mL cà phê và 90 gam nước."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dùng 15 gam cà phê và 90 mL nước."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dùng 90 gam cà phê và 15 mL nước."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Dùng 15 gam cà phê và 90 mL nước.",
+            "feedbackVi": "Thẻ dùng gam cho bột và mi-li-lít cho nước."
+          },
+          "vocabRefs": [
+            "voc_cong_thuc_079f4793",
+            "voc_gam_3b170d58"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P010-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn từ theo nhãn bình",
+          "learningOutcome": "Chọn từ theo nghĩa trong cảnh: chọn từ theo nhãn bình.",
+          "visual": {
+            "description": "Con số 200 mL in sẵn trên bình rỗng, trước khi Alex rót nước.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Con số trên bình chỉ mức bình có thể chứa. Từ nào gọi đúng đặc điểm này?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dung tích"
+              },
+              {
+                "id": "o2",
+                "textVi": "Khối lượng bột"
+              },
+              {
+                "id": "o3",
+                "textVi": "Định lượng một mẻ"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dung tích",
+            "feedbackVi": "Dung tích chỉ sức chứa, khác với số nước thực tế sẽ đong."
+          },
+          "vocabRefs": [
+            "voc_khoi_luong_fb2f77b6",
+            "voc_dung_tich_c6789a23",
+            "voc_dong_c9f2d306",
+            "voc_dinh_luong_d6210699"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P010-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép đúng động từ",
+          "learningOutcome": "Tạo hoặc nhận ra câu thể hiện đúng quan hệ giữa các ý: ghép đúng động từ.",
+          "visual": {
+            "description": "Alex có một cân và một bình có vạch.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Xếp “đong nước”, “cân bột” và “rồi” theo thứ tự cô Lan hướng dẫn.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đong nước rồi cân bột."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cân nước rồi đong bột."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cân bột rồi đong nước."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cân bột rồi đong nước.",
+            "feedbackVi": "Cân dùng cho bột và bình đong dùng cho nước; cô yêu cầu cân trước."
+          },
+          "vocabRefs": [
+            "voc_dong_c9f2d306"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P010-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ tỷ lệ khi tăng số ly",
+          "learningOutcome": "Áp dụng một chi tiết từ lượt pha: giữ tỷ lệ khi tăng số ly.",
+          "visual": {
+            "description": "Thẻ một ly vẫn là 15 gam bột và 90 mL nước.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Muốn pha hai ly cùng tỷ lệ và tăng tổng lượng lên gấp đôi, Alex ghi cặp số nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "15 gam bột và 180 mL nước."
+              },
+              {
+                "id": "o2",
+                "textVi": "30 gam bột và 180 mL nước."
+              },
+              {
+                "id": "o3",
+                "textVi": "30 gam bột và 90 mL nước."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "30 gam bột và 180 mL nước.",
+            "feedbackVi": "Cả hai đại lượng cùng nhân đôi nên tỷ lệ được giữ."
+          },
+          "vocabRefs": [
+            "voc_gam_3b170d58"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P010-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi sang bình nhỏ hơn",
+          "learningOutcome": "Vận dụng ngôn ngữ của cảnh vào yêu cầu mới: đổi sang bình nhỏ hơn.",
+          "visual": {
+            "description": "Bình 200 mL đang bận. Chỉ còn bình 100 mL có vạch và Alex vẫn cần tổng cộng 180 mL.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex cần đong 180 mL nước nhưng chỉ có bình 100 mL có vạch. Alex chia lượt đong thế nào để giữ đúng tổng lượng nước?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình đong hai lượt, mỗi lượt 90 mL."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mình đong hai lượt, mỗi lượt 100 mL."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình dùng bình này đong hết 180 mL một lượt."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mình đong hai lượt, mỗi lượt 90 mL.",
+            "feedbackVi": "Hai lượt 90 mL chứa vừa từng lần và cộng đúng 180 mL."
+          },
+          "vocabRefs": [
+            "voc_dong_c9f2d306"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "planId": "node_sg_l3_phin_brew/P011",
+      "theme": "Điều chỉnh hương vị và giải thích",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đề xuất một điều chỉnh có kiểm soát và nói rõ mục đích.",
+      "newVocabIds": [
+        "voc_do_luong_bd4379fd",
+        "voc_giam_bot_d60368b0",
+        "voc_tang_them_e5b8f5d4",
+        "voc_dieu_chinh_c2e40761",
+        "voc_thay_doi_19c37672",
+        "voc_lam_nguoi_cda76d38",
+        "voc_dun_9ba1c4df",
+        "voc_dun_soi_1a4a0919"
+      ],
+      "slides": [
+        {
+          "id": "P011-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Thử một thay đổi",
+          "learningOutcome": "Đề xuất một điều chỉnh có kiểm soát và nói rõ mục đích.",
+          "visual": {
+            "description": "Alex ghi kết quả hai ly thử và đặt cân cạnh ấm.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Ly này đậm quá ạ. Cháu tăng thêm nước hay giảm bớt lượng bột?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Hôm nay mình thử giảm bớt bột và giữ lượng nước cũ. Chỉ thay đổi một thứ để biết điều chỉnh đó có tác dụng ra sao. Mình vẫn đo lường bằng cân và bình."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu sẽ đun sôi nước như lần trước. Khi thử vị, cháu đợi hai ly nguội đến nhiệt độ gần như nhau rồi mới so."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_do_luong_bd4379fd",
+            "voc_giam_bot_d60368b0",
+            "voc_tang_them_e5b8f5d4",
+            "voc_dieu_chinh_c2e40761",
+            "voc_thay_doi_19c37672",
+            "voc_lam_nguoi_cda76d38",
+            "voc_dun_9ba1c4df",
+            "voc_dun_soi_1a4a0919"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P011-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Việc nào được thay đổi?",
+          "learningOutcome": "Rút thông tin từ hội thoại để trả lời về việc nào được thay đổi?.",
+          "visual": {
+            "description": "Hai phiếu pha có một ô được sửa trước lượt thử thứ hai.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cô Lan chọn sửa ô nào để thử làm vị nhẹ đi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lượng bột."
+              },
+              {
+                "id": "o2",
+                "textVi": "Lượng nước."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả lượng bột và lượng nước."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Lượng bột.",
+            "feedbackVi": "Lựa chọn của cô là bớt bột và giữ nước như cũ."
+          },
+          "vocabRefs": [
+            "voc_thay_doi_19c37672"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P011-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Động từ theo trạng thái đích",
+          "learningOutcome": "Chọn từ theo nghĩa trong cảnh: động từ theo trạng thái đích.",
+          "visual": {
+            "description": "Alex đọc hai thẻ: cho ấm nóng dần và giữ cho đến khi nước nổi bọt sôi.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào nêu rõ nước phải đạt đến trạng thái sôi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đun nước một lát."
+              },
+              {
+                "id": "o2",
+                "textVi": "Làm nguội nước."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đun sôi nước."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Đun sôi nước.",
+            "feedbackVi": "“Đun sôi” bao gồm kết quả, còn “đun” chỉ nêu việc gia nhiệt."
+          },
+          "vocabRefs": [
+            "voc_lam_nguoi_cda76d38",
+            "voc_dun_9ba1c4df",
+            "voc_dun_soi_1a4a0919"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P011-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép lý do của phép thử",
+          "learningOutcome": "Áp dụng một chi tiết từ lượt pha: ghép lý do của phép thử.",
+          "visual": {
+            "description": "Alex cần ghi vì sao chỉ sửa một lượng trên phiếu pha.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hoàn thành ý “chỉ đổi lượng bột” bằng lý do phù hợp nhất.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chỉ đổi lượng bột vì lượng nước cũng thay đổi ở lần này."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chỉ đổi lượng bột để xem việc này ảnh hưởng đến vị ra sao."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chỉ đổi lượng bột để làm cả hai ly giống hệt nhau."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chỉ đổi lượng bột để xem việc này ảnh hưởng đến vị ra sao.",
+            "feedbackVi": "Giữ cách pha gần như cũ giúp tách ảnh hưởng của việc bớt bột."
+          },
+          "vocabRefs": [
+            "voc_thay_doi_19c37672"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P011-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "So vị công bằng",
+          "learningOutcome": "Áp dụng một chi tiết từ lượt pha: so vị công bằng.",
+          "visual": {
+            "description": "Một ly vừa pha, ly kia đã nguội hơn rõ rệt.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex muốn giảm ảnh hưởng của nhiệt độ khi so vị. Nên làm gì trước khi nếm?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đợi hai ly có nhiệt độ gần nhau."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếm ly này còn rất nóng rồi nếm ly kia khi nguội hẳn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đổ thêm nước nóng vào cả hai ly mà không đo."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đợi hai ly có nhiệt độ gần nhau.",
+            "feedbackVi": "Đợi giúp so ở mức nhiệt gần nhau và giữ công thức đã định."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P011-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi sang mục tiêu ít ngọt",
+          "learningOutcome": "Vận dụng ngôn ngữ của cảnh vào yêu cầu mới: đổi sang mục tiêu ít ngọt.",
+          "visual": {
+            "description": "Ở lượt sau, cà phê vừa vị nhưng khách thấy ly sữa quá ngọt.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cà phê đã vừa vị nhưng ly sữa quá ngọt. Dùng nguyên tắc chỉ thử một thay đổi để chọn cách làm bớt ngọt.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tăng sữa đặc và đồng thời tăng lượng bột."
+              },
+              {
+                "id": "o2",
+                "textVi": "Giảm lượng bột và tăng sữa đặc cùng lúc."
+              },
+              {
+                "id": "o3",
+                "textVi": "Giảm lượng sữa đặc và giữ lượng cà phê như cũ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Giảm lượng sữa đặc và giữ lượng cà phê như cũ.",
+            "feedbackVi": "Bớt lượng sữa đặc trực tiếp làm giảm vị ngọt và giữ nguyên phần cà phê để dễ so."
+          },
+          "vocabRefs": [
+            "voc_thay_doi_19c37672"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "planId": "node_sg_l3_phin_brew/P012",
+      "theme": "Điều chỉnh hương vị và giải thích",
+      "mode": "Tái tạo",
+      "learningOutcome": "Viết trình tự vệ sinh và giải thích ảnh hưởng của dụng cụ còn bẩn.",
+      "newVocabIds": [
+        "voc_do_bo_e47806d2",
+        "voc_rua_5be0812b",
+        "voc_lau_51607831",
+        "voc_ve_sinh_6d7124dc",
+        "voc_bao_quan_ae852922",
+        "voc_thu_tu_26eb4d6f",
+        "voc_trinh_tu_72636782",
+        "voc_buoc_9fd02ccd"
+      ],
+      "slides": [
+        {
+          "id": "P012-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chuẩn bị cho mẻ sau",
+          "learningOutcome": "Viết trình tự vệ sinh và giải thích ảnh hưởng của dụng cụ còn bẩn.",
+          "visual": {
+            "description": "Hai mẻ thử đã xong. Bộ phin cũ còn bã và một ly sạch đang chờ ở quầy.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Trước khi thử lại vị, cháu ghi thứ tự vệ sinh nhé: đổ bỏ bã, rửa phin, lau khô rồi cất."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu định bỏ qua bước rửa vì đã lau bên ngoài. Như thế bảo quản luôn được không cô?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Chưa được. Giữ đúng trình tự để phần bã cũ không còn trong phin và không lẫn vào mẻ sau."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_do_bo_e47806d2",
+            "voc_rua_5be0812b",
+            "voc_lau_51607831",
+            "voc_ve_sinh_6d7124dc",
+            "voc_bao_quan_ae852922",
+            "voc_thu_tu_26eb4d6f",
+            "voc_trinh_tu_72636782",
+            "voc_buoc_9fd02ccd"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P012-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tìm bước bị bỏ sót",
+          "learningOutcome": "Rút thông tin từ hội thoại để trả lời về tìm bước bị bỏ sót.",
+          "visual": {
+            "description": "Alex đánh dấu đã lau ngoài thân phin, nhưng bên trong vẫn bẩn.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cô Lan phản đối việc cất ngay vì Alex định bỏ qua thao tác nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Pha thêm một ly."
+              },
+              {
+                "id": "o2",
+                "textVi": "Lau ngoài thân phin."
+              },
+              {
+                "id": "o3",
+                "textVi": "Rửa phin."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Rửa phin.",
+            "feedbackVi": "Lau ngoài không thay cho việc rửa bên trong."
+          },
+          "vocabRefs": [
+            "voc_rua_5be0812b",
+            "voc_lau_51607831",
+            "voc_buoc_9fd02ccd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P012-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cùng nghĩa trong lời dặn",
+          "learningOutcome": "Chọn từ theo nghĩa trong cảnh: cùng nghĩa trong lời dặn.",
+          "visual": {
+            "description": "Alex muốn thay từ đứng trước phần liệt kê các bước.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Từ nào thay được cho “thứ tự” trong lời dặn về các thao tác lần lượt?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nồng độ"
+              },
+              {
+                "id": "o2",
+                "textVi": "Trình tự"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bảo quản"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Trình tự",
+            "feedbackVi": "“Trình tự” cũng chỉ cách các thao tác nối tiếp nhau."
+          },
+          "vocabRefs": [
+            "voc_bao_quan_ae852922",
+            "voc_thu_tu_26eb4d6f",
+            "voc_trinh_tu_72636782",
+            "voc_buoc_9fd02ccd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P012-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép hướng dẫn ca cuối",
+          "learningOutcome": "Áp dụng một chi tiết từ lượt pha: ghép hướng dẫn ca cuối.",
+          "visual": {
+            "description": "Bốn thẻ hành động đang nằm lộn xộn trên bàn.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Xếp các thao tác theo phiếu cô Lan muốn Alex để lại.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đổ bỏ bã, rửa phin, lau khô rồi cất."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cất phin, lau khô, rửa rồi đổ bỏ bã."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lau khô, cất phin rồi mới rửa và bỏ bã."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đổ bỏ bã, rửa phin, lau khô rồi cất.",
+            "feedbackVi": "Dọn bã trước khi rửa, làm khô trước khi cất."
+          },
+          "vocabRefs": [
+            "voc_do_bo_e47806d2",
+            "voc_rua_5be0812b",
+            "voc_lau_51607831"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P012-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nêu lý do vệ sinh",
+          "learningOutcome": "Tạo hoặc nhận ra câu thể hiện đúng quan hệ giữa các ý: nêu lý do vệ sinh.",
+          "visual": {
+            "description": "Cô Lan chuẩn bị pha lại để xem vị thay đổi vì công thức hay vì dụng cụ.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Lời giải thích nào phù hợp với việc rửa phin trước mẻ thử?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Để đổi luôn tỷ lệ nước và cà phê."
+              },
+              {
+                "id": "o2",
+                "textVi": "Để không cần cân bột nữa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Để phần bã cũ không lẫn vào mẻ mới."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Để phần bã cũ không lẫn vào mẻ mới.",
+            "feedbackVi": "Rửa phin giúp giảm ảnh hưởng của phần còn sót lại từ lần trước."
+          },
+          "vocabRefs": [
+            "voc_rua_5be0812b",
+            "voc_ve_sinh_6d7124dc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P012-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi người kết ca",
+          "learningOutcome": "Vận dụng ngôn ngữ của cảnh vào yêu cầu mới: đổi người kết ca.",
+          "visual": {
+            "description": "Bạn làm ca tối chỉ thấy phin sạch nhưng còn ướt. Bạn sắp đóng tủ.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bạn làm ca tối có một phin sạch nhưng còn ướt. Viết lời nhắc bạn hoàn thành nốt việc bảo quản.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bạn cho bã vào phin rồi cất nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bạn lau khô phin rồi hãy cất vào tủ nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bạn cất phin ngay, mai mới lau khô nhé."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bạn lau khô phin rồi hãy cất vào tủ nhé.",
+            "feedbackVi": "Với phin sạch còn ướt, cần hoàn thành bước làm khô trước khi cất."
+          },
+          "vocabRefs": [
+            "voc_lau_51607831",
+            "voc_bao_quan_ae852922",
+            "voc_buoc_9fd02ccd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P013",
+      "planId": "node_sg_l3_phin_brew/P013",
+      "theme": "Điều chỉnh hương vị và giải thích",
+      "mode": "Biến đổi",
+      "learningOutcome": "Hướng dẫn lại cả quy trình, nêu lý do chờ và chuyển mẫu sang đồ uống khác.",
+      "newVocabIds": [
+        "voc_cong_doan_99830f28",
+        "voc_dau_tien_e15bbea7",
+        "voc_truoc_tien_948b631e",
+        "voc_tiep_theo_243d0f83",
+        "voc_sau_do_368326dc",
+        "voc_cuoi_cung_0ab6ae76",
+        "voc_dong_thoi_a574a62c",
+        "voc_trong_khi_01814471"
+      ],
+      "slides": [
+        {
+          "id": "P013-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hướng dẫn người mới",
+          "learningOutcome": "Hướng dẫn lại cả quy trình, nêu lý do chờ và chuyển mẫu sang đồ uống khác.",
+          "visual": {
+            "description": "Cô Lan để một phiếu pha thiếu từ nối cạnh ly và phin.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_lan",
+              "textVi": "Đầu tiên, chuẩn bị phin và bột. Sau khi tráng phin, cho bột vào rồi rót ít nước để ủ. Chờ bột thấm đều, sau đó rót phần nước còn lại."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Trong khi chờ cà phê nhỏ hết, cháu chuẩn bị ly phục vụ. Cháu có thể lấy đá, đồng thời kiểm tra khách muốn bao nhiêu sữa."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cuối cùng, khuấy nếu khách gọi cà phê sữa. Cháu thử nói rõ vì sao phải chờ ở công đoạn ủ nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Trước tiên, cháu tráng phin; sau đó mới cho bột và rót nước ủ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cong_doan_99830f28",
+            "voc_dau_tien_e15bbea7",
+            "voc_truoc_tien_948b631e",
+            "voc_tiep_theo_243d0f83",
+            "voc_sau_do_368326dc",
+            "voc_cuoi_cung_0ab6ae76",
+            "voc_dong_thoi_a574a62c",
+            "voc_trong_khi_01814471"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P013-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hiểu khoảng chờ",
+          "learningOutcome": "Rút thông tin từ hội thoại để trả lời về hiểu khoảng chờ.",
+          "visual": {
+            "description": "Phiếu pha không ghi thời gian cố định, chỉ mô tả bột cần ướt đều.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Vì sao Alex không đổ hết nước ngay ở lượt đầu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Để khỏi cần rót nước lần nữa."
+              },
+              {
+                "id": "o2",
+                "textVi": "Để lượng nước đầu thấm vào lớp bột trước lượt tiếp theo."
+              },
+              {
+                "id": "o3",
+                "textVi": "Để bột khô lại trước khi pha."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Để lượng nước đầu thấm vào lớp bột trước lượt tiếp theo.",
+            "feedbackVi": "Khoảng chờ cho nước thấm trước khi rót lượt tiếp."
+          },
+          "vocabRefs": [
+            "voc_tiep_theo_243d0f83"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P013-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối hai việc đồng thời",
+          "learningOutcome": "Chọn từ theo nghĩa trong cảnh: nối hai việc đồng thời.",
+          "visual": {
+            "description": "Một hàng trên phiếu có đồng hồ chờ và biểu tượng ly đá trên cùng một khoảng thời gian.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chọn câu diễn đạt hai việc diễn ra cùng lúc, theo lời Alex.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trong khi cà phê nhỏ giọt, cháu chuẩn bị ly."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cháu chờ cà phê nhỏ hết rồi mới lấy ly."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cháu chuẩn bị ly xong rồi mới cho cà phê bắt đầu nhỏ giọt."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Trong khi cà phê nhỏ giọt, cháu chuẩn bị ly.",
+            "feedbackVi": "“Trong khi” đặt hai hành động trong cùng khoảng thời gian."
+          },
+          "vocabRefs": [
+            "voc_dong_thoi_a574a62c",
+            "voc_trong_khi_01814471"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P013-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục phiếu bị xáo trộn",
+          "learningOutcome": "Áp dụng một chi tiết từ lượt pha: khôi phục phiếu bị xáo trộn.",
+          "visual": {
+            "description": "Phiếu rời mất thứ tự giữa chuẩn bị, ủ, pha tiếp và phục vụ.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dùng các từ chỉ trình tự để chọn bản hướng dẫn có thể thực hiện được.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đầu tiên phục vụ; sau đó chuẩn bị phin, cuối cùng mới ủ và rót tiếp."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đầu tiên rót hết nước; sau đó cho bột vào, cuối cùng mới ủ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đầu tiên chuẩn bị phin và bột; rót ít nước để ủ, sau đó rót tiếp; cuối cùng phục vụ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Đầu tiên chuẩn bị phin và bột; rót ít nước để ủ, sau đó rót tiếp; cuối cùng phục vụ.",
+            "feedbackVi": "Các từ nối phải đi với trình tự thao tác như trong cảnh."
+          },
+          "vocabRefs": [
+            "voc_dau_tien_e15bbea7",
+            "voc_sau_do_368326dc",
+            "voc_cuoi_cung_0ab6ae76"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "apply_scene_detail"
+        },
+        {
+          "id": "P013-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chuyển quy trình sang pha trà",
+          "learningOutcome": "Vận dụng ngôn ngữ của cảnh vào yêu cầu mới: chuyển quy trình sang pha trà.",
+          "visual": {
+            "description": "Thẻ mới yêu cầu tráng ấm, ủ trà, rồi rót ra chén khi đủ thời gian.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ pha trà yêu cầu tráng ấm, ủ trà để nước ngấm, rồi rót ra chén. Chọn câu dùng đúng từ nối để đánh dấu khoảng chờ.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Để nước trong ấm nguội hẳn rồi rót ra chén, không cho trà vào."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tráng ấm, cho trà và nước vào; đợi trà ngấm rồi rót ra chén."
+              },
+              {
+                "id": "o3",
+                "textVi": "Rót ra chén trước, sau đó mới tráng ấm và ngâm trà."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Tráng ấm, cho trà và nước vào; đợi trà ngấm rồi rót ra chén.",
+            "feedbackVi": "Mẫu “đợi… rồi…” chuyển được sang thời gian ủ trà."
+          },
+          "vocabRefs": [
+            "voc_sau_do_368326dc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        },
+        {
+          "id": "P013-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tự hướng dẫn và đối chiếu",
+          "learningOutcome": "Tự kiểm tra một lời hướng dẫn và một bản chuyển giao.",
+          "visual": {
+            "description": "Phiếu tự kiểm để Alex hướng dẫn người mới pha đồ uống.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người hướng dẫn pha chế"
+              },
+              {
+                "id": "alex",
+                "role": "người học pha chế"
+              }
+            ],
+            "props": [
+              "prop_phin_filter",
+              "prop_kettle",
+              "prop_condensed_milk"
+            ],
+            "assetStatus": "specification_only_unverified",
+            "sceneAssetId": "scene_phin_brewing"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cong_doan_99830f28",
+            "voc_sau_do_368326dc"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "summary_score_report_only",
+          "selfAssessment": {
+            "promptVi": "Nói hoặc viết hướng dẫn pha phin, nêu vì sao chờ bột thấm. Sau đó chọn trà hoặc đồ uống khác và viết lại hướng dẫn theo thứ tự của đồ uống đó.",
+            "rubricVi": [
+              "Nêu các bước theo đúng thứ tự",
+              "Dùng ít nhất hai từ nối đúng chức năng",
+              "Giải thích lý do chờ trong công đoạn ủ",
+              "Điều chỉnh hướng dẫn cho đồ uống đã chọn."
+            ],
+            "scoring": "unscored"
+          }
+        }
+      ]
+    }
+  ]
+}

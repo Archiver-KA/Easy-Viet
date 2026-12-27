@@ -1,0 +1,3897 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_mt_l3_coconut_candy",
+    "arcId": "arc_mekong_delta",
+    "parentId": "node_mt_l2_tropical_fruits",
+    "layer": 3,
+    "cefrLevel": "B1",
+    "accessTier": "PRO",
+    "passThresholdPct": 75,
+    "titleVi": "Lò kẹo dừa Bến Tre",
+    "plannedSessions": 12,
+    "plannedSlides": 72,
+    "plannedNewVocabulary": 96,
+    "sceneAssetId": null,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Chưa có bản thu. Bản đọc dùng để chuẩn bị luyện nói đuổi ở tốc độ vừa khi có bản thu đã xác minh.",
+    "visuals": "Mô tả minh họa và vai trong cảnh dùng cho bản thảo; chưa gắn asset.",
+    "vocabulary": "Giữ mã và phiên giới thiệu theo catalog 27.",
+    "assessment": "Bài chọn đáp án có điểm tối đa quy định; phần tự nói, tự viết và tổng kết không tính điểm. Kết quả thực tế cần điểm hợp lệ từ runtime.",
+    "runtimeAlignment": "Đã rà soát giáo án tiếng Việt. Chưa kiểm định tích hợp runtime, hình ảnh, âm thanh hay bản dịch."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_mt_l3_coconut_candy/P001",
+      "theme": "Nguyên liệu",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt các dạng dừa dùng để giới thiệu nguyên liệu cho khách.",
+      "newVocabIds": [
+        "voc_keo_dua_7e604ff2",
+        "voc_keo_28e573b2",
+        "voc_lo_keo_f20a21be",
+        "voc_lo_nau_02eec3c7",
+        "voc_nuoc_cot_dua_6cd1084d",
+        "voc_cui_dua_2e7d34e4",
+        "voc_com_dua_d7ce3a70",
+        "voc_com_dua_nao_e90e83aa"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Bàn nguyên liệu",
+          "learningOutcome": "Phân biệt các dạng dừa dùng để giới thiệu nguyên liệu cho khách.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Rổ trái dừa bổ đôi, đĩa cơm dừa nạo và ca nước cốt dừa đặt cạnh ba tấm nhãn trống.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_chu_lo",
+              "textVi": "Cô ơi, mình dùng phần trắng trong trái dừa để làm kẹo phải không ạ? Phần đó gọi là gì?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Ở đây cô thường gọi là cơm dừa. Cháu nhìn ba mẫu trên bàn xem mẫu nào còn nguyên miếng, mẫu nào đã nạo và mẫu nào ở dạng nước."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_keo_dua_7e604ff2",
+            "voc_keo_28e573b2",
+            "voc_lo_keo_f20a21be",
+            "voc_com_dua_d7ce3a70"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhãn cho ca trắng",
+          "learningOutcome": "Phân biệt các dạng dừa dùng để giới thiệu nguyên liệu cho khách.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Rổ trái dừa bổ đôi, đĩa cơm dừa nạo và ca nước cốt dừa đặt cạnh ba tấm nhãn trống. Thẻ đọc: nhãn cho ca trắng.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Miếng dừa bên trái còn nguyên; mẫu ở giữa đã thành sợi; trong ca bên phải là chất lỏng trắng vắt từ dừa. Nhãn nào đặt trước ca?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cơm dừa nạo"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cùi dừa"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nước cốt dừa"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nước cốt dừa",
+            "feedbackVi": "Nhãn “Nước cốt dừa” gọi phần chất lỏng; cơm dừa nạo vẫn là phần cái đã thành sợi."
+          },
+          "vocabRefs": [
+            "voc_nuoc_cot_dua_6cd1084d",
+            "voc_com_dua_d7ce3a70",
+            "voc_com_dua_nao_e90e83aa"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hai cách gọi phần trắng",
+          "learningOutcome": "Phân biệt các dạng dừa dùng để giới thiệu nguyên liệu cho khách.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Rổ trái dừa bổ đôi, đĩa cơm dừa nạo và ca nước cốt dừa đặt cạnh ba tấm nhãn trống. Thẻ đọc: hai cách gọi phần trắng.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một vị khách gọi phần trắng trong trái dừa là “cùi dừa”. Cô chủ dùng cách gọi nào để dẫn khách đến đúng mẫu ấy?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nước cốt dừa"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cơm dừa"
+              },
+              {
+                "id": "o3",
+                "textVi": "Kẹo dừa"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cơm dừa",
+            "feedbackVi": "Trong cảnh này, “cùi dừa” và “cơm dừa” đều chỉ phần trắng bên trong trái."
+          },
+          "vocabRefs": [
+            "voc_cui_dua_2e7d34e4",
+            "voc_com_dua_d7ce3a70"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Rổ nào để vắt?",
+          "learningOutcome": "Phân biệt các dạng dừa dùng để giới thiệu nguyên liệu cho khách.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Rổ trái dừa bổ đôi, đĩa cơm dừa nạo và ca nước cốt dừa đặt cạnh ba tấm nhãn trống. Thẻ đọc: rổ nào để vắt?.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cô nhờ Alex đưa rổ dừa đã nạo để chuẩn bị vắt. Alex nên đưa mẫu nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Rổ cơm dừa nạo"
+              },
+              {
+                "id": "o2",
+                "textVi": "Rổ đựng miếng cùi dừa nguyên"
+              },
+              {
+                "id": "o3",
+                "textVi": "Rổ đựng kẹo đã gói"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Rổ cơm dừa nạo",
+            "feedbackVi": "“Đã nạo” cho biết cơm dừa đã được làm thành sợi nhỏ."
+          },
+          "vocabRefs": [
+            "voc_com_dua_d7ce3a70",
+            "voc_com_dua_nao_e90e83aa"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nơi sản xuất và chỗ đặt chảo",
+          "learningOutcome": "Phân biệt các dạng dừa dùng để giới thiệu nguyên liệu cho khách.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Rổ trái dừa bổ đôi, đĩa cơm dừa nạo và ca nước cốt dừa đặt cạnh ba tấm nhãn trống. Thẻ đọc: nơi sản xuất và chỗ đặt chảo.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Biển ngoài cổng ghi “Lò kẹo Dì Ba”. Trong xưởng, cô nói: “Lò nấu ở phía sau vách.” Khách đang đứng ngoài cổng và hỏi chảo đặt ở đâu. Alex đáp thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ngay cổng vào lò kẹo."
+              },
+              {
+                "id": "o2",
+                "textVi": "Trên bàn trưng bày nguyên liệu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lò nấu phía sau vách."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Lò nấu phía sau vách.",
+            "feedbackVi": "Tên “lò kẹo” trên cổng chỉ cả cơ sở; “lò nấu” trong lời cô chỉ chỗ nấu."
+          },
+          "vocabRefs": [
+            "voc_keo_28e573b2",
+            "voc_lo_keo_f20a21be",
+            "voc_lo_nau_02eec3c7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mô tả cho khách đến muộn",
+          "learningOutcome": "Phân biệt các dạng dừa dùng để giới thiệu nguyên liệu cho khách.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Rổ trái dừa bổ đôi, đĩa cơm dừa nạo và ca nước cốt dừa đặt cạnh ba tấm nhãn trống. Thẻ đọc: mô tả cho khách đến muộn.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bạn chỉ thấy ca nước cốt dừa. Hãy chọn câu giải thích ca này liên quan thế nào đến rổ dừa đã nạo.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nước cốt dừa đông lại thành cơm dừa nạo."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô vắt cơm dừa nạo để lấy nước cốt dừa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô gỡ giấy gói để lấy nước cốt dừa."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cô vắt cơm dừa nạo để lấy nước cốt dừa.",
+            "feedbackVi": "Câu đúng nêu được nguyên liệu ở rổ, thao tác vắt và thứ thu được trong ca."
+          },
+          "vocabRefs": [
+            "voc_nuoc_cot_dua_6cd1084d",
+            "voc_com_dua_d7ce3a70",
+            "voc_com_dua_nao_e90e83aa"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_mt_l3_coconut_candy/P002",
+      "theme": "Nguyên liệu",
+      "mode": "Tái tạo",
+      "learningOutcome": "Nhớ lại tên nguyên liệu và phân biệt nhãn gần nghĩa.",
+      "newVocabIds": [
+        "voc_dua_nao_23779fb1",
+        "voc_dau_dua_433a1a17",
+        "voc_mach_nha_4fae2165",
+        "voc_duong_cat_c31ffe8c",
+        "voc_duong_thot_not_1d989df2",
+        "voc_mat_ea69d2e1",
+        "voc_mat_ong_bc76ba2b",
+        "voc_bo_thuc_vat_395e3063"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhãn trên kệ",
+          "learningOutcome": "Nhớ lại tên nguyên liệu và phân biệt nhãn gần nghĩa.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Kệ chứa các lọ có nhãn rời, sổ nguyên liệu mở bên cạnh.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_chu_lo",
+              "textVi": "Cô để mạch nha cạnh đường cát. Lọ mật ong là mẫu so sánh cho khách xem thôi nha cháu."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu sẽ dán lại nhãn nào bị rơi trước khi đưa khách tới xem."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_mach_nha_4fae2165",
+            "voc_duong_cat_c31ffe8c",
+            "voc_mat_ea69d2e1",
+            "voc_mat_ong_bc76ba2b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Lọ mạch nha",
+          "learningOutcome": "Nhớ lại tên nguyên liệu và phân biệt nhãn gần nghĩa.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Kệ chứa các lọ có nhãn rời, sổ nguyên liệu mở bên cạnh. Thẻ đọc: lọ mạch nha.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cô nhờ Alex lấy lọ mạch nha cạnh túi đường cát. Dòng nào ghi đúng món cô nhờ lấy?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lọ mật ong"
+              },
+              {
+                "id": "o2",
+                "textVi": "Lọ mạch nha"
+              },
+              {
+                "id": "o3",
+                "textVi": "Túi đường cát"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Lọ mạch nha",
+            "feedbackVi": "“Cạnh túi đường cát” chỉ vị trí của lọ mạch nha."
+          },
+          "vocabRefs": [
+            "voc_mach_nha_4fae2165",
+            "voc_duong_cat_c31ffe8c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhãn mật để trống",
+          "learningOutcome": "Nhớ lại tên nguyên liệu và phân biệt nhãn gần nghĩa.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Kệ chứa các lọ có nhãn rời, sổ nguyên liệu mở bên cạnh. Thẻ đọc: nhãn mật để trống.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhãn trưng bày chỉ ghi “mật”, còn sổ ghi rõ “mật ong”. Alex thay nhãn thế nào để khách biết loại mật nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ghi “mật ong” trên nhãn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Giữ “mật” và bỏ chữ “ong” trong sổ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đổi tên thành “mạch nha”."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ghi “mật ong” trên nhãn.",
+            "feedbackVi": "“Mật ong” gọi chính xác loại mật được ghi trong sổ."
+          },
+          "vocabRefs": [
+            "voc_mat_ea69d2e1",
+            "voc_mat_ong_bc76ba2b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Túi đường thất lạc",
+          "learningOutcome": "Nhớ lại tên nguyên liệu và phân biệt nhãn gần nghĩa.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Kệ chứa các lọ có nhãn rời, sổ nguyên liệu mở bên cạnh. Thẻ đọc: túi đường thất lạc.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cô dặn: “Túi có hạt trắng là đường cát; gói kia là đường thốt nốt.” Chọn nội dung Alex ghi lên túi hạt trắng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đường thốt nốt"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bơ thực vật"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đường cát"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Đường cát",
+            "feedbackVi": "Dấu hiệu “hạt trắng” nhận diện túi đường cát trong lời cô."
+          },
+          "vocabRefs": [
+            "voc_duong_cat_c31ffe8c",
+            "voc_duong_thot_not_1d989df2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Dầu hay dừa?",
+          "learningOutcome": "Nhớ lại tên nguyên liệu và phân biệt nhãn gần nghĩa.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Kệ chứa các lọ có nhãn rời, sổ nguyên liệu mở bên cạnh. Thẻ đọc: dầu hay dừa?.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex viết “Để dầu dừa lên đĩa để khách xem sợi dừa.” Sửa tên nguyên liệu nào cho phù hợp với thứ khách cần xem?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dầu dừa"
+              },
+              {
+                "id": "o2",
+                "textVi": "Dừa nạo"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bơ thực vật"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Dừa nạo",
+            "feedbackVi": "Dừa nạo có dạng sợi; dầu dừa là một dạng nguyên liệu khác."
+          },
+          "vocabRefs": [
+            "voc_dua_nao_23779fb1",
+            "voc_dau_dua_433a1a17"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại phiếu bàn mẫu",
+          "learningOutcome": "Nhớ lại tên nguyên liệu và phân biệt nhãn gần nghĩa.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Kệ chứa các lọ có nhãn rời, sổ nguyên liệu mở bên cạnh. Thẻ đọc: đọc lại phiếu bàn mẫu.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong sổ mẫu, dầu dừa nằm trên kệ, bơ thực vật ở ngăn mát. Câu báo lại nào giữ đúng cả hai vị trí?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dầu dừa ở trên kệ, còn bơ thực vật ở ngăn mát."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bơ thực vật ở trên kệ, còn dầu dừa ở ngăn mát."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dầu dừa và bơ thực vật đều ở trên kệ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dầu dừa ở trên kệ, còn bơ thực vật ở ngăn mát.",
+            "feedbackVi": "Cụm sau “còn” đối chiếu chỗ để bơ thực vật với chỗ để dầu dừa."
+          },
+          "vocabRefs": [
+            "voc_dau_dua_433a1a17",
+            "voc_bo_thuc_vat_395e3063"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_mt_l3_coconut_candy/P003",
+      "theme": "Nguyên liệu",
+      "mode": "Biến đổi",
+      "learningOutcome": "Đổi nguyên liệu và giải thích chỉnh sửa trên phiếu mẫu.",
+      "newVocabIds": [
+        "voc_vi_c148fa3f",
+        "voc_dau_phong_rang_99f63f64",
+        "voc_me_rang_412157a2",
+        "voc_bot_sua_e0b556e9",
+        "voc_nao_18665f0d",
+        "voc_bao_7a7c8f10",
+        "voc_bao_soi_ca0fede5",
+        "voc_vat_cot_b224734a"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi vị trên phiếu",
+          "learningOutcome": "Đổi nguyên liệu và giải thích chỉnh sửa trên phiếu mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu vị gốc ghi đậu phộng rang và hai nhãn rời để đổi mẫu.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_chu_lo",
+              "textVi": "Phiếu này ghi đậu phộng rang. Nếu nhóm khách chọn mẫu mè rang thì cháu ghi đúng vị họ chọn nghen."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu sẽ sửa phiếu trưng bày rồi báo lại cho cô lý do."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dau_phong_rang_99f63f64",
+            "voc_me_rang_412157a2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi một nguyên liệu",
+          "learningOutcome": "Đổi nguyên liệu và giải thích chỉnh sửa trên phiếu mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu vị gốc ghi đậu phộng rang và hai nhãn rời để đổi mẫu. Thẻ đọc: đổi một nguyên liệu.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đơn mẫu ban đầu có đậu phộng rang; khách chuyển sang vị mè rang. Dòng xác nhận nào phản ánh đúng thay đổi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vì khách đổi sang vị mè rang, cháu đã sửa tên vị trên phiếu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vì khách giữ vị đậu phộng rang, cháu đã bỏ dòng đó."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cháu ghi cả hai vị vì khách chọn hai mẫu."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Vì khách đổi sang vị mè rang, cháu đã sửa tên vị trên phiếu.",
+            "feedbackVi": "“Vì khách đổi sang vị mè rang” nêu lý do phải sửa tên vị."
+          },
+          "vocabRefs": [
+            "voc_vi_c148fa3f",
+            "voc_dau_phong_rang_99f63f64",
+            "voc_me_rang_412157a2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thành phần cần hỏi",
+          "learningOutcome": "Đổi nguyên liệu và giải thích chỉnh sửa trên phiếu mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu vị gốc ghi đậu phộng rang và hai nhãn rời để đổi mẫu. Thẻ đọc: thành phần cần hỏi.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khách hỏi mẫu có bột sữa không. Nhãn chỉ có tên vị. Alex đáp sao trước khi mời khách thử?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trên nhãn chưa ghi thành phần. Để cháu hỏi lại người phụ trách ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhãn không nhắc bột sữa nên mẫu chắc chắn không có sữa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mẫu có vị mè nên chắc chắn có bột sữa."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Trên nhãn chưa ghi thành phần. Để cháu hỏi lại người phụ trách ạ.",
+            "feedbackVi": "Tên vị không cho biết đầy đủ thành phần."
+          },
+          "vocabRefs": [
+            "voc_bot_sua_e0b556e9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Từ miếng thành sợi",
+          "learningOutcome": "Đổi nguyên liệu và giải thích chỉnh sửa trên phiếu mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu vị gốc ghi đậu phộng rang và hai nhãn rời để đổi mẫu. Thẻ đọc: từ miếng thành sợi.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu minh họa cho thấy cô bào miếng dừa thành những sợi dài để khách xem. Chọn chú thích nói rõ cả thao tác và hình dạng thu được.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nạo cơm dừa để lấy cốt ngay"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bào sợi từ miếng cơm dừa"
+              },
+              {
+                "id": "o3",
+                "textVi": "Vắt cốt từ ca nước cốt dừa"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bào sợi từ miếng cơm dừa",
+            "feedbackVi": "“Bào sợi” nói rõ kết quả nhìn thấy là những sợi dừa."
+          },
+          "vocabRefs": [
+            "voc_com_dua_d7ce3a70",
+            "voc_bao_7a7c8f10",
+            "voc_bao_soi_ca0fede5"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi cách kể",
+          "learningOutcome": "Đổi nguyên liệu và giải thích chỉnh sửa trên phiếu mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu vị gốc ghi đậu phộng rang và hai nhãn rời để đổi mẫu. Thẻ đọc: đổi cách kể.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Vốn dĩ cô nạo dừa trong lúc giới thiệu; hôm nay cô đưa đĩa dừa nạo sẵn vì nhóm tới muộn. Câu nào giữ đúng sự thay đổi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vì nhóm tới muộn, cô đưa đĩa dừa nạo sẵn cho cả nhóm xem."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vì đã có đĩa dừa nạo sẵn, nhóm khách tới muộn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô nạo dừa tại bàn vì nhóm tới đúng giờ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Vì nhóm tới muộn, cô đưa đĩa dừa nạo sẵn cho cả nhóm xem.",
+            "feedbackVi": "Nhóm tới muộn là nguyên nhân; đưa đĩa nạo sẵn là cách cô điều chỉnh."
+          },
+          "vocabRefs": [
+            "voc_dua_nao_23779fb1",
+            "voc_vi_c148fa3f",
+            "voc_nao_18665f0d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mũi tên trên phiếu",
+          "learningOutcome": "Đổi nguyên liệu và giải thích chỉnh sửa trên phiếu mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu vị gốc ghi đậu phộng rang và hai nhãn rời để đổi mẫu. Thẻ đọc: mũi tên trên phiếu.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một mũi tên nối “cơm dừa nạo” với “nước cốt dừa” và có chỗ ghi thao tác. Từ nào điền vào chỗ đó?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bào"
+              },
+              {
+                "id": "o2",
+                "textVi": "Đổi vị"
+              },
+              {
+                "id": "o3",
+                "textVi": "Vắt cốt"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Vắt cốt",
+            "feedbackVi": "“Vắt cốt” chỉ công đoạn lấy phần nước từ cơm dừa nạo."
+          },
+          "vocabRefs": [
+            "voc_nuoc_cot_dua_6cd1084d",
+            "voc_com_dua_d7ce3a70",
+            "voc_com_dua_nao_e90e83aa",
+            "voc_dua_nao_23779fb1",
+            "voc_nao_18665f0d",
+            "voc_vat_cot_b224734a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_mt_l3_coconut_candy/P004",
+      "theme": "Chế biến và cô đặc",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện các thao tác từ chuẩn bị cốt đến sên kẹo.",
+      "newVocabIds": [
+        "voc_ep_cot_fc4a8588",
+        "voc_loc_cot_5159477b",
+        "voc_tach_dau_7a513615",
+        "voc_xay_nhuyen_549ab834",
+        "voc_tron_deu_7349ea49",
+        "voc_khuay_lien_tuc_ff150c5a",
+        "voc_sen_dcec36e2",
+        "voc_nau_keo_003de14e"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Theo dõi mẻ kẹo",
+          "learningOutcome": "Nhận diện các thao tác từ chuẩn bị cốt đến sên kẹo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng thao tác gồm hình máy ép, rây lọc, tô trộn và chảo ở sau vách kính.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_chu_lo",
+              "textVi": "Cô lấy nước cốt ở bàn này. Qua chảo bên kia, cháu nhìn tay cô khuấy và thử gọi tên từng công đoạn nghen."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, trên bảng có cả máy ép lẫn rây. Hai dụng cụ đó dùng ở công đoạn nào ạ?"
+            },
+            {
+              "speakerId": "co_chu_lo",
+              "textVi": "Khi nấu kẹo, cô khuấy liên tục để hỗn hợp không dính đáy chảo."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_keo_28e573b2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Máy ép và rây",
+          "learningOutcome": "Nhận diện các thao tác từ chuẩn bị cốt đến sên kẹo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng thao tác gồm hình máy ép, rây lọc, tô trộn và chảo ở sau vách kính. Thẻ đọc: máy ép và rây.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mẫu đi qua máy để lấy phần nước, sau đó qua rây để giữ lại phần bã còn sót. Bảng nào ghi đúng thứ tự?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lọc cốt rồi ép cốt"
+              },
+              {
+                "id": "o2",
+                "textVi": "Tách dầu rồi trộn đều"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ép cốt rồi lọc cốt"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ép cốt rồi lọc cốt",
+            "feedbackVi": "Máy giúp lấy phần nước; rây giúp giữ lại phần bã."
+          },
+          "vocabRefs": [
+            "voc_ep_cot_fc4a8588",
+            "voc_loc_cot_5159477b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ba mục đích khác nhau",
+          "learningOutcome": "Nhận diện các thao tác từ chuẩn bị cốt đến sên kẹo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng thao tác gồm hình máy ép, rây lọc, tô trộn và chảo ở sau vách kính. Thẻ đọc: ba mục đích khác nhau.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong chú thích bên rây có dòng “loại bã còn sót”. Cụm nào mô tả đúng mục đích ấy?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tách dầu"
+              },
+              {
+                "id": "o2",
+                "textVi": "Lọc cốt"
+              },
+              {
+                "id": "o3",
+                "textVi": "Xay nhuyễn"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Lọc cốt",
+            "feedbackVi": "Rây giữ lại bã. “Tách dầu” và “xay nhuyễn” chỉ hai thao tác khác trong bảng thuật ngữ."
+          },
+          "vocabRefs": [
+            "voc_loc_cot_5159477b",
+            "voc_tach_dau_7a513615",
+            "voc_xay_nhuyen_549ab834"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Dấu hiệu bề mặt",
+          "learningOutcome": "Nhận diện các thao tác từ chuẩn bị cốt đến sên kẹo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng thao tác gồm hình máy ép, rây lọc, tô trộn và chảo ở sau vách kính. Thẻ đọc: dấu hiệu bề mặt.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh chảo đầu cảnh còn vệt nguyên liệu chưa hòa vào nhau. Cô bảo: “Đảo cho phần nào cũng giống nhau.” Cụm nào tóm đúng lời cô?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trộn đều"
+              },
+              {
+                "id": "o2",
+                "textVi": "Tách dầu"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ép cốt"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Trộn đều",
+            "feedbackVi": "“Đều” cho biết các phần trong chảo cần hòa với nhau."
+          },
+          "vocabRefs": [
+            "voc_tron_deu_7349ea49"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Động tác kéo dài",
+          "learningOutcome": "Nhận diện các thao tác từ chuẩn bị cốt đến sên kẹo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng thao tác gồm hình máy ép, rây lọc, tô trộn và chảo ở sau vách kính. Thẻ đọc: động tác kéo dài.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bên tấm kính, Alex thấy cô không ngừng đảo tay lúc hỗn hợp nóng. Chú thích nào vừa có động tác vừa thể hiện sự liên tục?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khuấy một lượt"
+              },
+              {
+                "id": "o2",
+                "textVi": "Trộn đều lúc đầu"
+              },
+              {
+                "id": "o3",
+                "textVi": "Khuấy liên tục"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Khuấy liên tục",
+            "feedbackVi": "“Liên tục” cho biết động tác khuấy được duy trì."
+          },
+          "vocabRefs": [
+            "voc_khuay_lien_tuc_ff150c5a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Một phần của cả việc",
+          "learningOutcome": "Nhận diện các thao tác từ chuẩn bị cốt đến sên kẹo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng thao tác gồm hình máy ép, rây lọc, tô trộn và chảo ở sau vách kính. Thẻ đọc: một phần của cả việc.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một bạn chưa rõ vì sao phải tiếp tục khuấy khi sên. Hướng dẫn của lò ghi “khuấy để hỗn hợp đặc đều, tránh cháy ở đáy”. Alex nói sao?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình chờ hỗn hợp cháy ở đáy rồi mới khuấy."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mình khuấy khi sên để hỗn hợp đặc đều và tránh bị cháy ở đáy."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình khuấy để lọc hết bã dừa qua rây."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mình khuấy khi sên để hỗn hợp đặc đều và tránh bị cháy ở đáy.",
+            "feedbackVi": "Câu đúng nối thao tác với hai mục đích trong hướng dẫn."
+          },
+          "vocabRefs": [
+            "voc_keo_28e573b2",
+            "voc_sen_dcec36e2",
+            "voc_nau_keo_003de14e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_mt_l3_coconut_candy/P005",
+      "theme": "Chế biến và cô đặc",
+      "mode": "Tái tạo",
+      "learningOutcome": "Nối nguyên nhân và kết quả trong lời giải thích về sự cô đặc.",
+      "newVocabIds": [
+        "voc_co_dac_6fab74ef",
+        "voc_bay_hoi_43f1a699",
+        "voc_hoi_nong_85df2893",
+        "voc_nguon_nhiet_0e8c591a",
+        "voc_chao_62cbd4e8",
+        "voc_chao_lon_7ad1a8f1",
+        "voc_noi_nau_8b6ba26d",
+        "voc_bep_cui_561c75db"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Từ hơi nước đến độ đặc",
+          "learningOutcome": "Nối nguyên nhân và kết quả trong lời giải thích về sự cô đặc.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Chảo lớn sau vách kính và sổ minh họa sự thay đổi của hỗn hợp.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_chu_lo",
+              "textVi": "Cháu đứng bên này cho khỏi hơi nóng. Trong chảo lớn, nước bay hơi dần."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, vậy cháu thử kể lại vì sao hỗn hợp đặc lên."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_vi_c148fa3f",
+            "voc_bay_hoi_43f1a699",
+            "voc_hoi_nong_85df2893",
+            "voc_chao_62cbd4e8",
+            "voc_chao_lon_7ad1a8f1"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép kết quả",
+          "learningOutcome": "Nối nguyên nhân và kết quả trong lời giải thích về sự cô đặc.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Chảo lớn sau vách kính và sổ minh họa sự thay đổi của hỗn hợp. Thẻ đọc: ghép kết quả.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hoàn thành câu trong sổ: “Vì một phần nước bay hơi nên …”",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "hỗn hợp có thêm nước."
+              },
+              {
+                "id": "o2",
+                "textVi": "hỗn hợp đặc dần."
+              },
+              {
+                "id": "o3",
+                "textVi": "nồi nấu biến thành chảo."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "hỗn hợp đặc dần.",
+            "feedbackVi": "Mất bớt nước làm hỗn hợp đặc hơn trong ví dụ này."
+          },
+          "vocabRefs": [
+            "voc_vi_c148fa3f",
+            "voc_bay_hoi_43f1a699"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Một câu từ hai ghi chú",
+          "learningOutcome": "Nối nguyên nhân và kết quả trong lời giải thích về sự cô đặc.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Chảo lớn sau vách kính và sổ minh họa sự thay đổi của hỗn hợp. Thẻ đọc: một câu từ hai ghi chú.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sổ có hai dòng: “Hỗn hợp còn loãng” và “Người thợ tiếp tục sên”. Kết hợp thành câu giải thích quyết định của người thợ.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vì hỗn hợp còn loãng nên người thợ tiếp tục sên."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vì người thợ tiếp tục sên nên hỗn hợp còn loãng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người thợ tiếp tục sên nên hỗn hợp càng loãng."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Vì hỗn hợp còn loãng nên người thợ tiếp tục sên.",
+            "feedbackVi": "Phần đứng sau “vì” là lý do người thợ tiếp tục thao tác."
+          },
+          "vocabRefs": [
+            "voc_vi_c148fa3f",
+            "voc_sen_dcec36e2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cặp nhãn có chức năng khác nhau",
+          "learningOutcome": "Nối nguyên nhân và kết quả trong lời giải thích về sự cô đặc.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Chảo lớn sau vách kính và sổ minh họa sự thay đổi của hỗn hợp. Thẻ đọc: cặp nhãn có chức năng khác nhau.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhãn trên sơ đồ ghi bếp củi ở dưới và hơi nóng bốc lên ở trên. Chỉ chỗ nào nếu khách hỏi về nguồn nhiệt?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hơi nóng bốc lên"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nồi nấu đặt cạnh bếp"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bếp củi"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bếp củi",
+            "feedbackVi": "Bếp củi là nơi cung cấp nhiệt trong sơ đồ; hơi nóng là thứ cô bảo Alex tránh."
+          },
+          "vocabRefs": [
+            "voc_hoi_nong_85df2893",
+            "voc_nguon_nhiet_0e8c591a",
+            "voc_bep_cui_561c75db"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sửa biên bản dụng cụ",
+          "learningOutcome": "Nối nguyên nhân và kết quả trong lời giải thích về sự cô đặc.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Chảo lớn sau vách kính và sổ minh họa sự thay đổi của hỗn hợp. Thẻ đọc: sửa biên bản dụng cụ.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ca trước dùng nồi nấu. Ca này dùng chảo lớn. Alex đọc lại thế nào để đồng nghiệp mang đúng dụng cụ cho ca này?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ca này, cô dùng nồi nấu như ca trước."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ca này, cô dùng chảo lớn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ca trước và ca này dùng chung một nồi."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ca này, cô dùng chảo lớn.",
+            "feedbackVi": "“Ca này” chỉ lượt đang chuẩn bị, được ghi là dùng chảo lớn."
+          },
+          "vocabRefs": [
+            "voc_chao_62cbd4e8",
+            "voc_chao_lon_7ad1a8f1",
+            "voc_noi_nau_8b6ba26d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nói lại mà đổi điểm bắt đầu",
+          "learningOutcome": "Nối nguyên nhân và kết quả trong lời giải thích về sự cô đặc.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Chảo lớn sau vách kính và sổ minh họa sự thay đổi của hỗn hợp. Thẻ đọc: nói lại mà đổi điểm bắt đầu.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex vừa viết “Nước bay hơi dần nên hỗn hợp cô đặc”. Nếu mở đầu bằng kết quả “Hỗn hợp cô đặc”, vế sau nên viết thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "vì nước bay hơi dần."
+              },
+              {
+                "id": "o2",
+                "textVi": "nên nước bay hơi dần."
+              },
+              {
+                "id": "o3",
+                "textVi": "vì cô đổi chảo lớn."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "vì nước bay hơi dần.",
+            "feedbackVi": "Dùng “vì” sau kết quả để đưa vào đúng nguyên nhân đã nêu."
+          },
+          "vocabRefs": [
+            "voc_vi_c148fa3f",
+            "voc_co_dac_6fab74ef",
+            "voc_bay_hoi_43f1a699"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_mt_l3_coconut_candy/P006",
+      "theme": "Chế biến và cô đặc",
+      "mode": "Biến đổi",
+      "learningOutcome": "Đổi dữ kiện của mẻ kẹo và điều chỉnh câu giải thích.",
+      "newVocabIds": [
+        "voc_cui_059468f2",
+        "voc_than_e5185c1a",
+        "voc_bep_than_6d0fd445",
+        "voc_bep_ga_48f6cdbe",
+        "voc_me_keo_8ce32aac",
+        "voc_do_set_445a5fa9",
+        "voc_do_dinh_0e6e3a14",
+        "voc_dinh_tay_e937779e"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhật ký hai mẻ",
+          "learningOutcome": "Đổi dữ kiện của mẻ kẹo và điều chỉnh câu giải thích.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Nhật ký đặt cạnh ba ảnh bếp, hai thẻ mẻ kẹo và ảnh mẫu thử.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_chu_lo",
+              "textVi": "Ảnh hôm qua là bếp than. Hôm nay cô dùng bếp ga, cháu sửa chú thích giúp cô."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu sẽ sửa cả phần ghi độ sệt của mẻ hôm nay."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_than_e5185c1a",
+            "voc_bep_than_6d0fd445",
+            "voc_bep_ga_48f6cdbe",
+            "voc_do_set_445a5fa9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi nhiên liệu trong nhật ký",
+          "learningOutcome": "Đổi dữ kiện của mẻ kẹo và điều chỉnh câu giải thích.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Nhật ký đặt cạnh ba ảnh bếp, hai thẻ mẻ kẹo và ảnh mẫu thử. Thẻ đọc: đổi nhiên liệu trong nhật ký.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tấm ảnh mới chụp bếp ga. Dòng cũ ghi “Cô dùng than cho bếp than”. Sửa thế nào để khách xem ảnh và đọc được cùng một thông tin?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ảnh hôm nay chụp bếp ga đang dùng ở lò."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ảnh hôm nay chụp bếp củi đang cháy bằng củi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ảnh hôm nay chụp bếp than như hôm qua."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ảnh hôm nay chụp bếp ga đang dùng ở lò.",
+            "feedbackVi": "Ảnh mới phải ghi bếp ga; dòng về củi hay than sẽ dẫn người xem đến ảnh khác."
+          },
+          "vocabRefs": [
+            "voc_cui_059468f2",
+            "voc_than_e5185c1a",
+            "voc_bep_than_6d0fd445",
+            "voc_bep_ga_48f6cdbe"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cùng độ sệt, khác độ dính",
+          "learningOutcome": "Đổi dữ kiện của mẻ kẹo và điều chỉnh câu giải thích.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Nhật ký đặt cạnh ba ảnh bếp, hai thẻ mẻ kẹo và ảnh mẫu thử. Thẻ đọc: cùng độ sệt, khác độ dính.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hai mẫu sệt như nhau nhưng mẫu B dính tay khi thử, mẫu A thì không. Dòng nào phân biệt đúng hai nhận xét?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mẫu B loãng hơn mẫu A."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mẫu A dính tay hơn mẫu B."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mẫu B có độ dính cao hơn trong phép thử này."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mẫu B có độ dính cao hơn trong phép thử này.",
+            "feedbackVi": "Dữ kiện khác nhau là độ dính; độ sệt của hai mẫu như nhau."
+          },
+          "vocabRefs": [
+            "voc_do_set_445a5fa9",
+            "voc_do_dinh_0e6e3a14",
+            "voc_dinh_tay_e937779e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn lý do phù hợp",
+          "learningOutcome": "Đổi dữ kiện của mẻ kẹo và điều chỉnh câu giải thích.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Nhật ký đặt cạnh ba ảnh bếp, hai thẻ mẻ kẹo và ảnh mẫu thử. Thẻ đọc: chọn lý do phù hợp.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ mẻ số 2 ghi “Còn loãng”, còn mẻ số 1 ghi “Đã đặc”. Cô tiếp tục sên mẻ số 2. Alex giải thích thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vì mẻ số 1 còn loãng nên cô tiếp tục sên mẻ số 2."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vì mẻ số 2 còn loãng nên cô tiếp tục sên mẻ ấy."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vì mẻ số 2 đã đặc nên cô tiếp tục sên mẻ ấy."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Vì mẻ số 2 còn loãng nên cô tiếp tục sên mẻ ấy.",
+            "feedbackVi": "Câu đúng giữ cả số mẻ và nhận xét về độ sệt."
+          },
+          "vocabRefs": [
+            "voc_vi_c148fa3f",
+            "voc_sen_dcec36e2",
+            "voc_do_set_445a5fa9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách quan sát khỏi lời đoán",
+          "learningOutcome": "Đổi dữ kiện của mẻ kẹo và điều chỉnh câu giải thích.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Nhật ký đặt cạnh ba ảnh bếp, hai thẻ mẻ kẹo và ảnh mẫu thử. Thẻ đọc: tách quan sát khỏi lời đoán.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu chỉ ghi “Mẻ kẹo dính tay khi thử”, chưa ghi nguyên nhân. Alex nên thuật lại thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mẻ kẹo dính tay khi thử; cô chưa ghi nguyên nhân."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mẻ kẹo dính tay vì đổi sang bếp ga."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mẻ kẹo dính tay vì không dùng củi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mẻ kẹo dính tay khi thử; cô chưa ghi nguyên nhân.",
+            "feedbackVi": "Phiếu chỉ cho biết hiện tượng; loại bếp chưa được xác nhận là nguyên nhân."
+          },
+          "vocabRefs": [
+            "voc_keo_28e573b2",
+            "voc_me_keo_8ce32aac",
+            "voc_dinh_tay_e937779e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cột lý do trong sổ",
+          "learningOutcome": "Đổi dữ kiện của mẻ kẹo và điều chỉnh câu giải thích.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Nhật ký đặt cạnh ba ảnh bếp, hai thẻ mẻ kẹo và ảnh mẫu thử. Thẻ đọc: cột lý do trong sổ.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cô yêu cầu đổi thẻ của hai mẻ vì người ghi đã để nhầm vị trí. Alex chọn dòng nào cho cột “Lý do sửa sổ”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vì mẻ nào cũng có cùng độ sệt."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vì hai mẻ dùng chung một nguồn nhiệt."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vì thẻ của hai mẻ kẹo bị đặt nhầm chỗ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Vì thẻ của hai mẻ kẹo bị đặt nhầm chỗ.",
+            "feedbackVi": "Việc đặt nhầm thẻ giải thích trực tiếp yêu cầu đổi vị trí."
+          },
+          "vocabRefs": [
+            "voc_keo_28e573b2",
+            "voc_vi_c148fa3f",
+            "voc_me_keo_8ce32aac"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_mt_l3_coconut_candy/P007",
+      "theme": "Cắt, gói",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đọc ghi chú chất lượng và nhận ra mẫu chuẩn bị sang bàn cắt.",
+      "newVocabIds": [
+        "voc_deo_quanh_115a2272",
+        "voc_keo_deo_9f9a1248",
+        "voc_keo_cung_572bf209",
+        "voc_keo_mem_0c177cf7",
+        "voc_do_dac_bc20428e",
+        "voc_do_long_a6dd806b",
+        "voc_hieu_suat_8d125aa3",
+        "voc_ket_tinh_4b9aba62"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Các mẫu trước khi cắt",
+          "learningOutcome": "Đọc ghi chú chất lượng và nhận ra mẫu chuẩn bị sang bàn cắt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn kiểm mẫu có ảnh kẹo uốn được, mẫu cứng và phiếu theo dõi trước khi cắt.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_chu_lo",
+              "textVi": "Mẫu này dẻo quánh, còn mẫu kia cứng hẳn. Cháu xem cô đánh dấu loại nào chuyển sang bàn cắt nghen."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu sẽ không đoán vị kẹo chỉ từ hình dáng."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_keo_28e573b2",
+            "voc_deo_quanh_115a2272"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Dẻo quánh",
+          "learningOutcome": "Đọc ghi chú chất lượng và nhận ra mẫu chuẩn bị sang bàn cắt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn kiểm mẫu có ảnh kẹo uốn được, mẫu cứng và phiếu theo dõi trước khi cắt. Thẻ đọc: dẻo quánh.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh mẫu A cho thấy hỗn hợp rất sệt, kéo lên thành dải dính. Cụm nào mô tả đúng ảnh A?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cứng giòn"
+              },
+              {
+                "id": "o2",
+                "textVi": "Loãng như nước"
+              },
+              {
+                "id": "o3",
+                "textVi": "Dẻo quánh"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Dẻo quánh",
+            "feedbackVi": "“Dẻo quánh” kết hợp độ sệt cao với khả năng kéo dẻo."
+          },
+          "vocabRefs": [
+            "voc_do_set_445a5fa9",
+            "voc_deo_quanh_115a2272"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tem phân loại mẫu",
+          "learningOutcome": "Đọc ghi chú chất lượng và nhận ra mẫu chuẩn bị sang bàn cắt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn kiểm mẫu có ảnh kẹo uốn được, mẫu cứng và phiếu theo dõi trước khi cắt. Thẻ đọc: tem phân loại mẫu.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hai tem “kẹo cứng” và “kẹo dẻo” rơi khỏi khay. Miếng số 2 uốn nhẹ được mà không gãy. Khôi phục tem nào theo hai lựa chọn có sẵn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Kẹo cứng"
+              },
+              {
+                "id": "o2",
+                "textVi": "Kẹo dẻo"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả hai tem"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Kẹo dẻo",
+            "feedbackVi": "Khả năng uốn nhẹ phù hợp với nhãn “kẹo dẻo” trên bảng đối chiếu."
+          },
+          "vocabRefs": [
+            "voc_keo_28e573b2",
+            "voc_keo_deo_9f9a1248",
+            "voc_keo_cung_572bf209"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mềm nhưng không dẻo",
+          "learningOutcome": "Đọc ghi chú chất lượng và nhận ra mẫu chuẩn bị sang bàn cắt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn kiểm mẫu có ảnh kẹo uốn được, mẫu cứng và phiếu theo dõi trước khi cắt. Thẻ đọc: mềm nhưng không dẻo.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu ghi “ấn nhẹ thì lún, kéo thì đứt”. Nếu chọn giữa mô tả “mềm” và “dẻo”, từ nào khớp trực tiếp với dấu vết lúc ấn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mềm"
+              },
+              {
+                "id": "o2",
+                "textVi": "Dẻo"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cứng"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mềm",
+            "feedbackVi": "Vết lún khi ấn giúp nhận ra mẫu kẹo mềm; phép kéo cho biết điều khác."
+          },
+          "vocabRefs": [
+            "voc_keo_28e573b2",
+            "voc_keo_mem_0c177cf7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Bảng đối chiếu",
+          "learningOutcome": "Đọc ghi chú chất lượng và nhận ra mẫu chuẩn bị sang bàn cắt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn kiểm mẫu có ảnh kẹo uốn được, mẫu cứng và phiếu theo dõi trước khi cắt. Thẻ đọc: bảng đối chiếu.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bảng có cột “độ đặc”, “độ lỏng” và “hiệu suất”. Người thợ muốn ghi mức thu được so với lượng nguyên liệu ban đầu. Cô ghi vào cột nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Độ đặc"
+              },
+              {
+                "id": "o2",
+                "textVi": "Độ lỏng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Hiệu suất"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Hiệu suất",
+            "feedbackVi": "Trong bảng này, “hiệu suất” liên quan đến lượng thu được, còn hai cột kia mô tả trạng thái hỗn hợp."
+          },
+          "vocabRefs": [
+            "voc_do_dac_bc20428e",
+            "voc_do_long_a6dd806b",
+            "voc_hieu_suat_8d125aa3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giải nghĩa ghi chú mặt mẫu",
+          "learningOutcome": "Đọc ghi chú chất lượng và nhận ra mẫu chuẩn bị sang bàn cắt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn kiểm mẫu có ảnh kẹo uốn được, mẫu cứng và phiếu theo dõi trước khi cắt. Thẻ đọc: giải nghĩa ghi chú mặt mẫu.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghi chú của cô viết “có hạt tinh thể đường trên mặt”. Alex nối ghi chú này với thuật ngữ nào trên thẻ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bay hơi"
+              },
+              {
+                "id": "o2",
+                "textVi": "Kết tinh"
+              },
+              {
+                "id": "o3",
+                "textVi": "Lọc cốt"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Kết tinh",
+            "feedbackVi": "“Kết tinh” là thuật ngữ khớp với việc xuất hiện tinh thể trong ghi chú."
+          },
+          "vocabRefs": [
+            "voc_ket_tinh_4b9aba62"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_mt_l3_coconut_candy/P008",
+      "theme": "Cắt, gói",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo lời mô tả sự cố và thuật đúng kết luận của người thợ.",
+      "newVocabIds": [
+        "voc_mui_khet_858a3ac4",
+        "voc_khet_6b0b888b",
+        "voc_chay_9e89264c",
+        "voc_chay_khet_8b8ab7d2",
+        "voc_von_7515b360",
+        "voc_chay_ra_26979d9f",
+        "voc_do_khuon_19bc1cf7",
+        "voc_khuon_keo_c8dca84e"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Lời ghi trước khi đổ khuôn",
+          "learningOutcome": "Tái tạo lời mô tả sự cố và thuật đúng kết luận của người thợ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản ghi ba mẻ quanh ảnh khuôn kẹo trống.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_chu_lo",
+              "textVi": "Mẻ A có mùi khét, mẻ B bị vón. Cô chỉ đổ mẻ C vào khuôn kẹo này."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu sẽ ghi riêng hiện tượng ở từng mẻ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_keo_28e573b2",
+            "voc_mui_khet_858a3ac4",
+            "voc_khet_6b0b888b",
+            "voc_von_7515b360",
+            "voc_do_khuon_19bc1cf7",
+            "voc_khuon_keo_c8dca84e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mẻ nào nặng mùi?",
+          "learningOutcome": "Tái tạo lời mô tả sự cố và thuật đúng kết luận của người thợ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản ghi ba mẻ quanh ảnh khuôn kẹo trống. Thẻ đọc: mẻ nào nặng mùi?.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chép lại ghi chú riêng về mẻ A trong sổ.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mẻ A bị vón."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mẻ A có mùi khét."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mẻ A đã đổ khuôn."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mẻ A có mùi khét.",
+            "feedbackVi": "“Có mùi khét” là nhận xét của cô dành riêng cho mẻ A."
+          },
+          "vocabRefs": [
+            "voc_mui_khet_858a3ac4",
+            "voc_khet_6b0b888b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tăng mức độ mô tả",
+          "learningOutcome": "Tái tạo lời mô tả sự cố và thuật đúng kết luận của người thợ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản ghi ba mẻ quanh ảnh khuôn kẹo trống. Thẻ đọc: tăng mức độ mô tả.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Lần kiểm sau, phiếu ghi “đáy chảo có phần bị cháy, mùi khét rõ”. Cụm nào tóm tắt được cả hai dấu hiệu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháy khét"
+              },
+              {
+                "id": "o2",
+                "textVi": "Có mùi nhẹ"
+              },
+              {
+                "id": "o3",
+                "textVi": "Còn loãng"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cháy khét",
+            "feedbackVi": "“Cháy khét” diễn đạt cả phần bị cháy và mùi khét."
+          },
+          "vocabRefs": [
+            "voc_chao_62cbd4e8",
+            "voc_mui_khet_858a3ac4",
+            "voc_khet_6b0b888b",
+            "voc_chay_9e89264c",
+            "voc_chay_khet_8b8ab7d2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hai ảnh đối chiếu",
+          "learningOutcome": "Tái tạo lời mô tả sự cố và thuật đúng kết luận của người thợ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản ghi ba mẻ quanh ảnh khuôn kẹo trống. Thẻ đọc: hai ảnh đối chiếu.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ở ảnh trái, hỗn hợp vón thành cục. Ở ảnh phải, hỗn hợp chảy ra khỏi ca thành dòng. Lời chú giải nào giữ đúng thứ tự trái–phải?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trái chảy thành dòng, phải bị vón."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả hai đều vón thành cục."
+              },
+              {
+                "id": "o3",
+                "textVi": "Trái bị vón, phải chảy ra thành dòng."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Trái bị vón, phải chảy ra thành dòng.",
+            "feedbackVi": "“Vón” chỉ hiện tượng tụ thành cục, trái với dòng chảy trong ảnh phải."
+          },
+          "vocabRefs": [
+            "voc_von_7515b360",
+            "voc_chay_ra_26979d9f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Điền dòng công đoạn",
+          "learningOutcome": "Tái tạo lời mô tả sự cố và thuật đúng kết luận của người thợ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản ghi ba mẻ quanh ảnh khuôn kẹo trống. Thẻ đọc: điền dòng công đoạn.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mẻ C đã được chọn; khung kế tiếp cho thấy cô rót hỗn hợp vào khuôn kẹo. Viết dòng ngắn theo cách gọi thao tác.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lọc cốt"
+              },
+              {
+                "id": "o2",
+                "textVi": "Đổ khuôn"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cắt vuông"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Đổ khuôn",
+            "feedbackVi": "“Đổ khuôn” gọi thao tác đưa hỗn hợp vào khuôn trước khi tạo hình."
+          },
+          "vocabRefs": [
+            "voc_keo_28e573b2",
+            "voc_do_khuon_19bc1cf7",
+            "voc_khuon_keo_c8dca84e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Bàn giao khuôn",
+          "learningOutcome": "Tái tạo lời mô tả sự cố và thuật đúng kết luận của người thợ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản ghi ba mẻ quanh ảnh khuôn kẹo trống. Thẻ đọc: bàn giao khuôn.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cô dặn đưa khuôn trống cho mẻ C. Alex nói câu nào để bạn bàn bên hiểu cần mang gì, cho mẻ nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đưa mình khuôn kẹo trống để cô đổ mẻ C nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đưa mình mẻ B đã vón để cô đổ trước nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đưa mình ca mẫu mẻ A có mùi khét nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đưa mình khuôn kẹo trống để cô đổ mẻ C nhé.",
+            "feedbackVi": "Câu đúng nêu vật cần mang và mẻ được chọn trong lời cô."
+          },
+          "vocabRefs": [
+            "voc_keo_28e573b2",
+            "voc_khuon_keo_c8dca84e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_mt_l3_coconut_candy/P009",
+      "theme": "Cắt, gói",
+      "mode": "Biến đổi",
+      "learningOutcome": "Giải thích thay đổi dụng cụ và thao tác theo kiểu miếng được đặt.",
+      "newVocabIds": [
+        "voc_khuon_go_81dfdbcf",
+        "voc_khay_go_6c083622",
+        "voc_tam_lot_f43d3346",
+        "voc_can_f1b16de5",
+        "voc_can_mong_f615be78",
+        "voc_cat_khoi_666987a6",
+        "voc_cat_vuong_68ec22ad",
+        "voc_dao_ee4f31bb"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi cách tạo hình",
+          "learningOutcome": "Giải thích thay đổi dụng cụ và thao tác theo kiểu miếng được đặt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Khuôn gỗ, khay gỗ, tấm lót và bản phác hai kiểu cắt đặt trên bàn.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_chu_lo",
+              "textVi": "Đơn này cần miếng vuông nhỏ thay cho khối lớn. Cháu sửa bảng ở bàn cắt giúp cô nghen."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu sẽ xem cô dùng khuôn hay khay ở lượt này."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhầm tên đồ gỗ",
+          "learningOutcome": "Giải thích thay đổi dụng cụ và thao tác theo kiểu miếng được đặt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Khuôn gỗ, khay gỗ, tấm lót và bản phác hai kiểu cắt đặt trên bàn. Thẻ đọc: nhầm tên đồ gỗ.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản vẽ mới có một chiếc khay thấp để chuyển miếng đã cắt sang bàn gói. Tên nào thay cho dòng nhầm “khuôn gỗ”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khay gỗ"
+              },
+              {
+                "id": "o2",
+                "textVi": "Tấm lót"
+              },
+              {
+                "id": "o3",
+                "textVi": "Dao"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Khay gỗ",
+            "feedbackVi": "Dụng cụ trong bản vẽ mới dùng để chuyển miếng, khớp với “khay gỗ”."
+          },
+          "vocabRefs": [
+            "voc_khuon_go_81dfdbcf",
+            "voc_khay_go_6c083622"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Một lớp trên khay",
+          "learningOutcome": "Giải thích thay đổi dụng cụ và thao tác theo kiểu miếng được đặt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Khuôn gỗ, khay gỗ, tấm lót và bản phác hai kiểu cắt đặt trên bàn. Thẻ đọc: một lớp trên khay.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong mẫu A, cô đặt tấm lót lên khay rồi mới đặt kẹo. Mẫu B chỉ đổi loại khay. Câu ghi nào bảo toàn thao tác còn lại?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đổi khay nên bỏ tấm lót."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đặt tấm lót sau khi đã xếp kẹo."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đổi khay, vẫn đặt tấm lót trước khi xếp kẹo."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Đổi khay, vẫn đặt tấm lót trước khi xếp kẹo.",
+            "feedbackVi": "Dữ kiện đổi chỉ là loại khay; thứ tự đặt tấm lót vẫn giữ nguyên."
+          },
+          "vocabRefs": [
+            "voc_keo_28e573b2",
+            "voc_tam_lot_f43d3346"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Độ dày mới",
+          "learningOutcome": "Giải thích thay đổi dụng cụ và thao tác theo kiểu miếng được đặt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Khuôn gỗ, khay gỗ, tấm lót và bản phác hai kiểu cắt đặt trên bàn. Thẻ đọc: độ dày mới.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đơn B yêu cầu miếng mỏng hơn đơn A. Trên phiếu, sau từ “cán”, Alex cần bổ sung gì để nêu rõ thay đổi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "vuông hơn"
+              },
+              {
+                "id": "o2",
+                "textVi": "mỏng hơn"
+              },
+              {
+                "id": "o3",
+                "textVi": "thành khối lớn"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "mỏng hơn",
+            "feedbackVi": "“Cán mỏng hơn” nói đúng yêu cầu thay đổi về độ dày."
+          },
+          "vocabRefs": [
+            "voc_can_f1b16de5",
+            "voc_can_mong_f615be78"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc bản phác",
+          "learningOutcome": "Giải thích thay đổi dụng cụ và thao tác theo kiểu miếng được đặt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Khuôn gỗ, khay gỗ, tấm lót và bản phác hai kiểu cắt đặt trên bàn. Thẻ đọc: đọc bản phác.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đơn A ghi “cắt khối”, còn đơn B yêu cầu miếng vuông nhỏ. Chọn câu báo lại về đơn B.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dùng dao cắt vuông theo cỡ nhỏ trên bản phác."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dùng dao cắt khối theo cỡ lớn của đơn A."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chỉ cán mỏng rồi chuyển sang gói ngay."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dùng dao cắt vuông theo cỡ nhỏ trên bản phác.",
+            "feedbackVi": "“Cắt vuông” nói đúng hình miếng của đơn B; kích cỡ lấy từ bản phác."
+          },
+          "vocabRefs": [
+            "voc_cat_khoi_666987a6",
+            "voc_cat_vuong_68ec22ad",
+            "voc_dao_ee4f31bb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Lý do đổi bảng",
+          "learningOutcome": "Giải thích thay đổi dụng cụ và thao tác theo kiểu miếng được đặt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Khuôn gỗ, khay gỗ, tấm lót và bản phác hai kiểu cắt đặt trên bàn. Thẻ đọc: lý do đổi bảng.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đơn mẫu đổi từ cắt khối sang cắt vuông vì khách muốn xếp các miếng nhỏ vào hộp mẫu. Giải thích sự đổi thao tác cho người mới sang bàn.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vì cô đổi sang cắt vuông nên khách mới muốn dùng hộp mẫu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô đổi cách cắt vì chiếc dao bị hỏng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vì khách muốn xếp miếng nhỏ vào hộp mẫu nên cô đổi sang cắt vuông."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Vì khách muốn xếp miếng nhỏ vào hộp mẫu nên cô đổi sang cắt vuông.",
+            "feedbackVi": "Nhu cầu xếp hộp của khách là lý do được nêu."
+          },
+          "vocabRefs": [
+            "voc_vi_c148fa3f",
+            "voc_cat_khoi_666987a6",
+            "voc_cat_vuong_68ec22ad"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "planId": "node_mt_l3_coconut_candy/P010",
+      "theme": "Chất lượng và giải thích",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện dạng kẹo và chi tiết gói từ mẫu kiểm tra.",
+      "newVocabIds": [
+        "voc_dao_cat_490e0fad",
+        "voc_luoi_dao_808ede1f",
+        "voc_vien_keo_2caf0045",
+        "voc_thanh_keo_f8f46e3b",
+        "voc_goi_4476e0b2",
+        "voc_goi_keo_88b6baaf",
+        "voc_giay_goi_c5ae69e6",
+        "voc_giay_kieng_75b14b1d"
+      ],
+      "slides": [
+        {
+          "id": "P010-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhìn từng miếng và từng lớp gói",
+          "learningOutcome": "Nhận diện dạng kẹo và chi tiết gói từ mẫu kiểm tra.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn kiểm với thanh kẹo, viên kẹo, hai kiểu giấy và ảnh dao cắt.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_chu_lo",
+              "textVi": "Cô để thanh kẹo ở bên trái và viên kẹo ở bên phải. Cháu xem giấy gói của hai mẫu khác nhau chỗ nào."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, mẫu bên phải nhìn được qua lớp giấy trong."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_keo_28e573b2",
+            "voc_vien_keo_2caf0045",
+            "voc_thanh_keo_f8f46e3b",
+            "voc_goi_4476e0b2",
+            "voc_giay_goi_c5ae69e6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thanh hay viên?",
+          "learningOutcome": "Nhận diện dạng kẹo và chi tiết gói từ mẫu kiểm tra.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn kiểm với thanh kẹo, viên kẹo, hai kiểu giấy và ảnh dao cắt. Thẻ đọc: thanh hay viên?.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sổ mô tả mẫu trái là một miếng dài chưa chia nhỏ. Dòng nào nhận diện đúng mẫu trái?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Viên kẹo"
+              },
+              {
+                "id": "o2",
+                "textVi": "Giấy kiếng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Thanh kẹo"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Thanh kẹo",
+            "feedbackVi": "“Thanh” chỉ hình dài; “viên” gọi từng miếng nhỏ."
+          },
+          "vocabRefs": [
+            "voc_keo_28e573b2",
+            "voc_thanh_keo_f8f46e3b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Bộ phận nào in dấu?",
+          "learningOutcome": "Nhận diện dạng kẹo và chi tiết gói từ mẫu kiểm tra.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn kiểm với thanh kẹo, viên kẹo, hai kiểu giấy và ảnh dao cắt. Thẻ đọc: bộ phận nào in dấu?.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh kiểm tra đánh dấu phần sắc trực tiếp tiếp xúc với kẹo lúc cắt. Chú thích nào chỉ đúng riêng bộ phận đó của dao cắt?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cán dao"
+              },
+              {
+                "id": "o2",
+                "textVi": "Lưỡi dao"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả con dao"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Lưỡi dao",
+            "feedbackVi": "“Lưỡi dao” chỉ phần sắc của dụng cụ."
+          },
+          "vocabRefs": [
+            "voc_keo_28e573b2",
+            "voc_dao_ee4f31bb",
+            "voc_dao_cat_490e0fad",
+            "voc_luoi_dao_808ede1f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhìn qua giấy",
+          "learningOutcome": "Nhận diện dạng kẹo và chi tiết gói từ mẫu kiểm tra.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn kiểm với thanh kẹo, viên kẹo, hai kiểu giấy và ảnh dao cắt. Thẻ đọc: nhìn qua giấy.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cô muốn khách nhìn được viên kẹo qua lớp gói minh họa. Hãy chọn đúng vật liệu theo hai mẫu trên bàn: loại mờ và loại trong.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Giấy kiếng trong"
+              },
+              {
+                "id": "o2",
+                "textVi": "Giấy gói mờ"
+              },
+              {
+                "id": "o3",
+                "textVi": "Tem giấy đục"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Giấy kiếng trong",
+            "feedbackVi": "“Giấy kiếng trong” khớp với yêu cầu nhìn thấy mẫu bên trong."
+          },
+          "vocabRefs": [
+            "voc_keo_28e573b2",
+            "voc_vien_keo_2caf0045",
+            "voc_goi_4476e0b2",
+            "voc_giay_kieng_75b14b1d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Một chữ, hai vị trí",
+          "learningOutcome": "Nhận diện dạng kẹo và chi tiết gói từ mẫu kiểm tra.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn kiểm với thanh kẹo, viên kẹo, hai kiểu giấy và ảnh dao cắt. Thẻ đọc: một chữ, hai vị trí.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cô nói “Gói từng viên”, còn hóa đơn ghi “Ba gói kẹo”. Ở lời cô, “gói” gọi gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một đơn vị đếm trên hóa đơn"
+              },
+              {
+                "id": "o2",
+                "textVi": "Tên một loại giấy"
+              },
+              {
+                "id": "o3",
+                "textVi": "Một thao tác"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Một thao tác",
+            "feedbackVi": "“Gói” trong lời cô là động từ; trên hóa đơn, “gói” là thứ được đếm."
+          },
+          "vocabRefs": [
+            "voc_keo_28e573b2",
+            "voc_goi_4476e0b2",
+            "voc_goi_keo_88b6baaf"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Báo lỗi mẫu kiểm",
+          "learningOutcome": "Nhận diện dạng kẹo và chi tiết gói từ mẫu kiểm tra.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn kiểm với thanh kẹo, viên kẹo, hai kiểu giấy và ảnh dao cắt. Thẻ đọc: báo lỗi mẫu kiểm.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viên kẹo bên phải có mép giấy chưa phủ kín. Câu nhận xét nào nói đúng nơi cần kiểm tra lại?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thanh kẹo bên trái cắt quá dày."
+              },
+              {
+                "id": "o2",
+                "textVi": "Giấy gói của viên bên phải còn hở mép."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lưỡi dao để lại vết trên viên bên phải."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Giấy gói của viên bên phải còn hở mép.",
+            "feedbackVi": "Điểm gặp vấn đề là mép của giấy gói, không phải hình cắt."
+          },
+          "vocabRefs": [
+            "voc_keo_28e573b2",
+            "voc_vien_keo_2caf0045",
+            "voc_goi_4476e0b2",
+            "voc_giay_goi_c5ae69e6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "planId": "node_mt_l3_coconut_candy/P011",
+      "theme": "Chất lượng và giải thích",
+      "mode": "Tái tạo",
+      "learningOutcome": "Kể lại lý do và thứ tự kiểm tra trong ca đóng hộp.",
+      "newVocabIds": [
+        "voc_vi_vay_72e37367",
+        "voc_lop_giay_0fcb0dbe",
+        "voc_bao_goi_4f63dce4",
+        "voc_tui_bao_b7970b54",
+        "voc_cho_nen_866a1d69",
+        "voc_thanh_pham_bfbe59f5",
+        "voc_boi_vi_ec787665",
+        "voc_dong_hop_4ab5df03"
+      ],
+      "slides": [
+        {
+          "id": "P011-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Từ khâu bao gói đến thành phẩm",
+          "learningOutcome": "Kể lại lý do và thứ tự kiểm tra trong ca đóng hộp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Khay giấy của ca chiều, túi mẫu, hai hộp mở và sổ kiểm.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_chu_lo",
+              "textVi": "Lớp giấy ngoài của mẫu này bị rách, bởi vì mép khay đã cọ vào giấy lúc chuyển."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, cháu ghi nguyên nhân vào sổ trước khi cô đóng hộp."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_vi_c148fa3f",
+            "voc_goi_4476e0b2",
+            "voc_lop_giay_0fcb0dbe",
+            "voc_bao_goi_4f63dce4",
+            "voc_thanh_pham_bfbe59f5",
+            "voc_boi_vi_ec787665",
+            "voc_dong_hop_4ab5df03"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối ghi chú bằng “vì vậy”",
+          "learningOutcome": "Kể lại lý do và thứ tự kiểm tra trong ca đóng hộp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Khay giấy của ca chiều, túi mẫu, hai hộp mở và sổ kiểm. Thẻ đọc: nối ghi chú bằng “vì vậy”.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hai dòng trên phiếu là “Lớp giấy ngoài bị rách” và “Chưa đóng hộp mẫu đó”. Viết lại theo thứ tự nguyên nhân rồi kết quả.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô chưa đóng hộp, vì vậy lớp giấy ngoài bị rách."
+              },
+              {
+                "id": "o2",
+                "textVi": "Lớp giấy ngoài bị rách, vì vậy cô chưa đóng hộp mẫu đó."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô đóng hộp ngay, vì vậy lớp giấy được thay."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Lớp giấy ngoài bị rách, vì vậy cô chưa đóng hộp mẫu đó.",
+            "feedbackVi": "“Vì vậy” đưa vào kết quả của việc giấy bị rách."
+          },
+          "vocabRefs": [
+            "voc_vi_c148fa3f",
+            "voc_vi_vay_72e37367",
+            "voc_lop_giay_0fcb0dbe",
+            "voc_dong_hop_4ab5df03"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi sang “bởi vì”",
+          "learningOutcome": "Kể lại lý do và thứ tự kiểm tra trong ca đóng hộp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Khay giấy của ca chiều, túi mẫu, hai hộp mở và sổ kiểm. Thẻ đọc: đổi sang “bởi vì”.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người thợ ghi “mép khay cọ vào lớp giấy lúc chuyển”. Bắt đầu bằng tình trạng của giấy rồi nêu nguyên nhân.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mép khay bị rách vì giấy cọ vào nó lúc chuyển."
+              },
+              {
+                "id": "o2",
+                "textVi": "Giấy bị rách vì đã đóng kín hộp."
+              },
+              {
+                "id": "o3",
+                "textVi": "Giấy bị rách vì mép khay cọ vào giấy lúc chuyển."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Giấy bị rách vì mép khay cọ vào giấy lúc chuyển.",
+            "feedbackVi": "Tình trạng giấy rách là kết quả, mép khay cọ vào giấy là nguyên nhân."
+          },
+          "vocabRefs": [
+            "voc_vi_c148fa3f",
+            "voc_boi_vi_ec787665"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhãn cho khu vực",
+          "learningOutcome": "Kể lại lý do và thứ tự kiểm tra trong ca đóng hộp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Khay giấy của ca chiều, túi mẫu, hai hộp mở và sổ kiểm. Thẻ đọc: nhãn cho khu vực.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một bàn chuyên xử lý giấy, túi và hộp cho kẹo đã cắt. Chọn tên chung của công đoạn để dán lên bảng bàn ấy.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lớp giấy"
+              },
+              {
+                "id": "o2",
+                "textVi": "Túi bao"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bao gói"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bao gói",
+            "feedbackVi": "“Bao gói” ở đây là tên công đoạn; lớp giấy và túi bao là vật dùng trong công đoạn đó."
+          },
+          "vocabRefs": [
+            "voc_keo_28e573b2",
+            "voc_goi_4476e0b2",
+            "voc_lop_giay_0fcb0dbe",
+            "voc_bao_goi_4f63dce4",
+            "voc_tui_bao_b7970b54"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hàng nào đã xong?",
+          "learningOutcome": "Kể lại lý do và thứ tự kiểm tra trong ca đóng hộp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Khay giấy của ca chiều, túi mẫu, hai hộp mở và sổ kiểm. Thẻ đọc: hàng nào đã xong?.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bàn A có các viên chờ giấy, bàn B có các gói được kiểm và đã đóng hộp. Sổ của lò ghi “thành phẩm” ở bàn nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bàn A"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bàn B"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả hai bàn"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bàn B",
+            "feedbackVi": "Theo sổ mẫu, thành phẩm đã qua kiểm và bước đóng hộp."
+          },
+          "vocabRefs": [
+            "voc_goi_4476e0b2",
+            "voc_thanh_pham_bfbe59f5",
+            "voc_dong_hop_4ab5df03"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tin nhắn cho ca sau",
+          "learningOutcome": "Kể lại lý do và thứ tự kiểm tra trong ca đóng hộp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Khay giấy của ca chiều, túi mẫu, hai hộp mở và sổ kiểm. Thẻ đọc: tin nhắn cho ca sau.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ca này thiếu túi bao cỡ nhỏ, nên lô mẫu vẫn chờ đóng hộp. Dòng bàn giao nào nói rõ vì sao lô chưa xong?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ca này thiếu túi cỡ nhỏ, cho nên lô mẫu vẫn chờ đóng hộp."
+              },
+              {
+                "id": "o2",
+                "textVi": "Lô mẫu đã đóng hộp, cho nên cần thay mọi túi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lô chờ đóng hộp bởi vì lớp giấy nào cũng bị rách."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ca này thiếu túi cỡ nhỏ, cho nên lô mẫu vẫn chờ đóng hộp.",
+            "feedbackVi": "“Cho nên” nối lý do thiếu túi với tình trạng chưa hoàn thành."
+          },
+          "vocabRefs": [
+            "voc_vi_c148fa3f",
+            "voc_tui_bao_b7970b54",
+            "voc_cho_nen_866a1d69",
+            "voc_dong_hop_4ab5df03"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "planId": "node_mt_l3_coconut_candy/P012",
+      "theme": "Chất lượng và giải thích",
+      "mode": "Biến đổi",
+      "learningOutcome": "Giải thích thay đổi khi đóng gói và kể lại quy trình theo dữ kiện.",
+      "newVocabIds": [
+        "voc_hop_dce7678e",
+        "voc_hop_qua_59b52b34",
+        "voc_hop_keo_d07f5763",
+        "voc_tem_c001f90d",
+        "voc_nhan_mac_5f0e3399",
+        "voc_tui_dung_803c210f",
+        "voc_cot_day_faba6eb6",
+        "voc_dong_kin_f5025578"
+      ],
+      "slides": [
+        {
+          "id": "P012-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi từ hộp bán lẻ sang hộp quà",
+          "learningOutcome": "Giải thích thay đổi khi đóng gói và kể lại quy trình theo dữ kiện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn đóng gói có hộp thường, hộp quà, tem ghi vị, túi đựng và cuộn dây.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_chu_lo",
+              "textVi": "Khách đổi từ hộp kẹo thường sang hộp quà, nhưng vẫn lấy vị mè rang. Cháu sửa phần bao gói trên phiếu giúp cô."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ. Cháu sẽ chỉ sửa loại hộp. Khách vẫn lấy đúng vị trên tem cũ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_keo_28e573b2",
+            "voc_me_rang_412157a2",
+            "voc_goi_4476e0b2",
+            "voc_bao_goi_4f63dce4",
+            "voc_hop_dce7678e",
+            "voc_hop_qua_59b52b34",
+            "voc_hop_keo_d07f5763",
+            "voc_tem_c001f90d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phiếu chọn hộp",
+          "learningOutcome": "Giải thích thay đổi khi đóng gói và kể lại quy trình theo dữ kiện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn đóng gói có hộp thường, hộp quà, tem ghi vị, túi đựng và cuộn dây. Thẻ đọc: phiếu chọn hộp.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khách đổi sang hộp quà để biếu và vẫn chọn vị mè rang. Thay dòng “Hộp thường – mè rang” bằng dòng nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hộp quà – mè rang"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hộp thường – mè rang"
+              },
+              {
+                "id": "o3",
+                "textVi": "Hộp quà – đậu phộng rang"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Hộp quà – mè rang",
+            "feedbackVi": "Phiếu chỉ đổi loại hộp; tem vị vẫn ghi mè rang."
+          },
+          "vocabRefs": [
+            "voc_me_rang_412157a2",
+            "voc_hop_dce7678e",
+            "voc_hop_qua_59b52b34",
+            "voc_tem_c001f90d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tem bên ngoài",
+          "learningOutcome": "Giải thích thay đổi khi đóng gói và kể lại quy trình theo dữ kiện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn đóng gói có hộp thường, hộp quà, tem ghi vị, túi đựng và cuộn dây. Thẻ đọc: tem bên ngoài.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tem ghi “đậu phộng rang” được dán nhầm lên hộp đựng gói mè rang theo phiếu kiểm. Alex nên giải thích việc sửa nhãn mác thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vì hộp là hộp quà nên cô đổi kẹo bên trong."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tem ghi sai vị vì khách đổi sang hộp quà."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vì tem ghi sai vị nên cô đổi sang tem mè rang."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Vì tem ghi sai vị nên cô đổi sang tem mè rang.",
+            "feedbackVi": "Dữ kiện là vị trên tem không khớp với phiếu kiểm; cô thay tem theo phiếu."
+          },
+          "vocabRefs": [
+            "voc_vi_c148fa3f",
+            "voc_dau_phong_rang_99f63f64",
+            "voc_me_rang_412157a2",
+            "voc_goi_4476e0b2",
+            "voc_hop_dce7678e",
+            "voc_tem_c001f90d",
+            "voc_nhan_mac_5f0e3399"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Lý do cột dây",
+          "learningOutcome": "Giải thích thay đổi khi đóng gói và kể lại quy trình theo dữ kiện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn đóng gói có hộp thường, hộp quà, tem ghi vị, túi đựng và cuộn dây. Thẻ đọc: lý do cột dây.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu cũ yêu cầu cột dây quanh túi đựng. Đơn mới dùng túi có khóa kéo theo mẫu, không yêu cầu dây. Câu bàn giao nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vì túi mới có khóa kéo nên phải cột dây trước."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vì túi mới có khóa kéo nên đơn này không cần cột dây."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vì cần cột dây nên đổi lại thành túi cũ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Vì túi mới có khóa kéo nên đơn này không cần cột dây.",
+            "feedbackVi": "Câu đúng liên kết việc đổi kiểu túi với việc bỏ bước cột dây theo đơn mới."
+          },
+          "vocabRefs": [
+            "voc_vi_c148fa3f",
+            "voc_tui_dung_803c210f",
+            "voc_cot_day_faba6eb6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xếp lại lời thuyết minh",
+          "learningOutcome": "Giải thích thay đổi khi đóng gói và kể lại quy trình theo dữ kiện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn đóng gói có hộp thường, hộp quà, tem ghi vị, túi đựng và cuộn dây. Thẻ đọc: xếp lại lời thuyết minh.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu minh họa có bốn bước: sên cho đặc, để trong khuôn, cắt và gói, rồi đóng kín hộp. Câu nào giữ đúng trình tự và nêu được lý do của bước cuối khi phiếu ghi “để hộp không bung lúc mang đi”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô sên cho đặc, để trong khuôn rồi cắt và gói. Vì khách mang đi nên cô đóng kín hộp để nắp không bung."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô đóng kín hộp trước khi sên, rồi cắt và gói vì nắp đã bung."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô gói từng viên, sau đó mới cho vào khuôn vì khách mang đi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô sên cho đặc, để trong khuôn rồi cắt và gói. Vì khách mang đi nên cô đóng kín hộp để nắp không bung.",
+            "feedbackVi": "Câu đúng giữ bốn công đoạn theo phiếu và giải thích việc đóng kín hộp."
+          },
+          "vocabRefs": [
+            "voc_vi_c148fa3f",
+            "voc_sen_dcec36e2",
+            "voc_goi_4476e0b2",
+            "voc_hop_dce7678e",
+            "voc_dong_kin_f5025578"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Kể lại cho người chưa tới lò",
+          "learningOutcome": "Tự đối chiếu lời nói với dữ kiện và lời mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn đóng gói có hộp thường, hộp quà, tem ghi vị, túi đựng và cuộn dây. Thẻ tổng kết gồm yêu cầu tự nói và lời mẫu.",
+            "characters": [
+              {
+                "id": "co_chu_lo",
+                "role": "người thợ ở lò kẹo"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "co_chu_lo",
+              "textVi": "Tự kể bằng ba hoặc bốn câu: nguyên liệu nào cho ra nước cốt, hỗn hợp thay đổi thế nào ở chảo, và vì sao hộp quà dùng tem đúng vị. Sau đó nhìn lại xem mỗi vế sau “vì” có nêu lý do cho việc vừa kể không."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Gợi ý đối chiếu: Cô vắt cơm dừa nạo để lấy nước cốt. Vì nước bay hơi dần khi sên nên hỗn hợp đặc hơn. Cô cắt, gói rồi dán tem đúng vị để người nhận biết trong hộp quà có kẹo gì."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_keo_28e573b2",
+            "voc_com_dua_d7ce3a70",
+            "voc_com_dua_nao_e90e83aa",
+            "voc_dua_nao_23779fb1",
+            "voc_vi_c148fa3f",
+            "voc_nao_18665f0d",
+            "voc_sen_dcec36e2",
+            "voc_bay_hoi_43f1a699",
+            "voc_chao_62cbd4e8",
+            "voc_goi_4476e0b2",
+            "voc_hop_dce7678e",
+            "voc_hop_qua_59b52b34",
+            "voc_tem_c001f90d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "selfAssessment": {
+            "promptVi": "Giải thích quy trình kẹo dừa từ nước cốt đến đóng hộp. Sau đó dùng “vì… nên…” để giải thích một bước có lý do đã biết khi làm phở.",
+            "rubricVi": [
+              "Nêu công đoạn theo đúng thứ tự.",
+              "Nối ít nhất một nguyên nhân với một kết quả trong cảnh đã đọc.",
+              "Ở ví dụ làm phở, nói rõ lý do và kết quả, không suy đoán từ hình."
+            ],
+            "scoring": "unscored"
+          }
+        }
+      ]
+    }
+  ]
+}

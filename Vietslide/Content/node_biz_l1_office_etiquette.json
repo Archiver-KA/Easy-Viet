@@ -1,0 +1,4883 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_biz_l1_office_etiquette",
+    "arcId": "arc_business_vietnam",
+    "parentId": null,
+    "layer": 1,
+    "cefrLevel": "B2",
+    "accessTier": "FREE",
+    "passThresholdPct": 75,
+    "titleVi": "Công sở TP.HCM: Văn hóa giao tiếp & Kính ngữ",
+    "plannedSessions": 15,
+    "plannedSlides": 90,
+    "plannedNewVocabulary": 117,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Audio deferred. Tasks use written prompts and dialogue.",
+    "visuals": "Asset references are unverified briefs. Non-asset characters are dialogue roles.",
+    "translation": "Vietnamese only. No translations are included.",
+    "assessment": "Selected responses may be scored. Open responses use a rubric for self-check or review. The last slide is a report with zero available points.",
+    "runtimeAlignment": "Đã duyệt bản biên soạn tiếng Việt ở cấp node. Còn chờ ánh xạ runtime và kiểm thử tích hợp.",
+    "scope": "Các tình huống công sở hư cấu. Cách xưng hô và tiểu từ phụ thuộc quan hệ, kênh trao đổi và quy ước đã xác lập trong từng cảnh.",
+    "vocabulary": "Mục từ theo phân bổ từng phiên trong catalog 27. Một số mục xuất hiện ở đề bài hoặc phương án thay vì hội thoại mở đầu."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_biz_l1_office_etiquette/P001",
+      "theme": "Vai trò và quan hệ",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Chọn cách mở lời theo vai và mức độ quen biết trong văn phòng.",
+      "newVocabIds": [
+        "voc_cong_so_686f9135",
+        "voc_van_phong_e81b7035",
+        "voc_noi_lam_viec_3f7b329b",
+        "voc_dong_nghiep_114833a5",
+        "voc_cap_tren_bea251c7",
+        "voc_cap_duoi_2094ce65",
+        "voc_quan_ly_c74c8f39"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ngày đầu ở nơi làm việc",
+          "learningOutcome": "Chọn cách mở lời theo vai và mức độ quen biết trong văn phòng.",
+          "visual": {
+            "description": "Alex vào nhóm thiết kế ở TP.HCM. Trong nhóm, Mai và Alex đã thống nhất gọi nhau là “mình–bạn”.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Ở văn phòng này, mình là đồng nghiệp cùng nhóm của bạn. Còn chị Hạnh là người quản lý trực tiếp."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy em giới thiệu mình với cấp trên khác với khi nói với cấp dưới hay đồng nghiệp, tùy quan hệ ở nơi làm việc ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Đúng. Ở công sở mình cứ để ý cách hai bên đã xưng hô với nhau. Chị Hạnh vừa tự xưng “chị” và gọi bạn là “em”; với mình, bạn cứ gọi như mình đã thống nhất."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cong_so_686f9135",
+            "voc_van_phong_e81b7035",
+            "voc_noi_lam_viec_3f7b329b",
+            "voc_dong_nghiep_114833a5",
+            "voc_cap_tren_bea251c7",
+            "voc_cap_duoi_2094ce65",
+            "voc_quan_ly_c74c8f39"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ai phụ trách trực tiếp?",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Sơ đồ nhóm chỉ có Alex, Mai và Hạnh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong cảnh, ai quản lý Alex?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị Hạnh."
+              },
+              {
+                "id": "o2",
+                "textVi": "Alex."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mai."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chị Hạnh.",
+            "feedbackVi": "Mai tự giới thiệu là đồng nghiệp cùng nhóm và nêu vị trí của Hạnh."
+          },
+          "vocabRefs": [
+            "voc_dong_nghiep_114833a5",
+            "voc_quan_ly_c74c8f39"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Quan hệ ngang vai",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Hai người làm cùng nhóm và không giao việc quản lý cho nhau.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Từ nào phù hợp với cách Mai gọi mối quan hệ của mình với Alex?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cấp trên"
+              },
+              {
+                "id": "o2",
+                "textVi": "Đồng nghiệp"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cấp dưới"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Đồng nghiệp",
+            "feedbackVi": "Mai nói rõ hai người cùng nhóm, khác vai của Hạnh."
+          },
+          "vocabRefs": [
+            "voc_dong_nghiep_114833a5",
+            "voc_cap_tren_bea251c7",
+            "voc_cap_duoi_2094ce65",
+            "voc_quan_ly_c74c8f39"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi người nhận cùng nội dung",
+          "learningOutcome": "Chọn cách diễn đạt phù hợp người nhận và kênh giao tiếp.",
+          "visual": {
+            "description": "Alex cần hỏi cách mở tài liệu chung với Hạnh, người đã xưng chị.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào giữ cách xưng hô hai bên đã dùng và nêu đúng lời nhờ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mai ơi, chỉ mình cách mở tài liệu chung nha."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em chỉ cho chị cách mở tài liệu chung ngay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị Hạnh chỉ giúp em cách mở tài liệu chung được không ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chị Hạnh chỉ giúp em cách mở tài liệu chung được không ạ?",
+            "feedbackVi": "Cách chị–em khớp quan hệ đã được xác lập, và câu hỏi giảm áp lực của lời nhờ."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "register_judgment"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết một lời tự giới thiệu",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex gặp một người chưa biết vai, tên hai bên chưa được giới thiệu.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chọn cách mở đầu cho phép hỏi tên mà chưa tự ấn định cách xưng hô thân mật.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Xin chào, tôi là Alex ở nhóm thiết kế. Cho tôi hỏi tên để tiện trao đổi được không?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ừ, lấy tài liệu cho mình như hôm qua nha."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chào em, chị là cấp trên mới của em, mở tệp giúp chị nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Xin chào, tôi là Alex ở nhóm thiết kế. Cho tôi hỏi tên để tiện trao đổi được không?",
+            "feedbackVi": "Bạn mới có thể giới thiệu trung tính và hỏi tên trước khi xác định cách gọi."
+          },
+          "vocabRefs": [
+            "voc_cap_tren_bea251c7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi sang Mai",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Mai nhắn hỏi Alex có thể gửi cùng tài liệu lúc ba giờ không.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mai và Alex đã thống nhất xưng “mình–bạn” trong tin nhắn riêng. Mai hỏi liệu ba giờ Alex gửi được không. Cách đáp nào vừa xác nhận vừa giữ cách nói đã thống nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ba giờ em sẽ gửi chị ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ừ, ba giờ mình gửi bạn nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình thử gửi trong chiều nay nha."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ừ, ba giờ mình gửi bạn nhé.",
+            "feedbackVi": "“Ừ” phù hợp với tin nhắn thân mật đã xác lập; “nhé” đi cùng lời xác nhận giờ cụ thể."
+          },
+          "vocabRefs": [
+            "voc_dong_nghiep_114833a5"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_biz_l1_office_etiquette/P002",
+      "theme": "Vai trò và quan hệ",
+      "mode": "Tái tạo",
+      "learningOutcome": "Xác định tuyến trao đổi và giữ cách gọi chức danh phù hợp.",
+      "newVocabIds": [
+        "voc_nguoi_quan_ly_c5de139a",
+        "voc_truong_nhom_18fa84bd",
+        "voc_truong_phong_4d73a048",
+        "voc_giam_doc_37476570",
+        "voc_pho_giam_doc_de8f7e9f",
+        "voc_ban_giam_doc_05c8bddb",
+        "voc_ban_lanh_dao_ce17e83a",
+        "voc_lanh_dao_65efc70d"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Người nhận bản dự thảo",
+          "learningOutcome": "Xác định tuyến trao đổi và giữ cách gọi chức danh phù hợp.",
+          "visual": {
+            "description": "Sơ đồ riêng của công ty mẫu có trưởng nhóm Duy, trưởng phòng Hạnh, giám đốc An và phó giám đốc Vy.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Về bản dự thảo này, anh là trưởng nhóm và xem trước. Chị Hạnh là người quản lý cấp phòng, giữ vị trí trưởng phòng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Sau đó phó giám đốc Vy hay giám đốc An xem ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Bản này chưa gửi ban giám đốc. Khi cần xin ý kiến ban lãnh đạo, chị Hạnh sẽ báo. Em cứ liên hệ anh trước về việc này."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vâng, em sẽ không gửi thẳng sang lãnh đạo khi chưa có bước đó."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nguoi_quan_ly_c5de139a",
+            "voc_truong_nhom_18fa84bd",
+            "voc_truong_phong_4d73a048",
+            "voc_giam_doc_37476570",
+            "voc_pho_giam_doc_de8f7e9f",
+            "voc_ban_giam_doc_05c8bddb",
+            "voc_ban_lanh_dao_ce17e83a",
+            "voc_lanh_dao_65efc70d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P002-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tuyến xem đầu tiên",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Alex chuẩn bị gửi bản chưa sửa lần nào.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ai xem bản này ở bước đầu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hạnh."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vy."
+              },
+              {
+                "id": "o3",
+                "textVi": "Duy."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Duy.",
+            "feedbackVi": "Duy nói sẽ xem trước với vai trò trưởng nhóm."
+          },
+          "vocabRefs": [
+            "voc_truong_nhom_18fa84bd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Một vai hay một tập thể",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Alex kiểm tra cách dùng từ trong ghi chú.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào rõ nhất khi nói đến tập thể gồm giám đốc và phó giám đốc trong sơ đồ mẫu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ban giám đốc"
+              },
+              {
+                "id": "o2",
+                "textVi": "Trưởng phòng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Người quản lý cấp phòng"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ban giám đốc",
+            "feedbackVi": "“Ban” chỉ tập thể; hai lựa chọn kia chỉ một người hoặc vị trí."
+          },
+          "vocabRefs": [
+            "voc_nguoi_quan_ly_c5de139a",
+            "voc_truong_phong_4d73a048",
+            "voc_giam_doc_37476570",
+            "voc_pho_giam_doc_de8f7e9f",
+            "voc_ban_giam_doc_05c8bddb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép lời xác nhận tuyến gửi",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex trả lời Duy, người đang xưng anh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chọn câu ghép giữ hai bước “gửi anh trước” và “chờ báo nếu cần gửi tiếp”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em gửi cả ban lãnh đạo ngay để khỏi chờ ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em gửi anh xem trước và sẽ chờ chị Hạnh báo nếu cần chuyển tiếp ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em gửi giám đốc trước rồi mới hỏi trưởng nhóm nếu có thời gian ạ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Em gửi anh xem trước và sẽ chờ chị Hạnh báo nếu cần chuyển tiếp ạ.",
+            "feedbackVi": "Câu nhắc đúng người nhận đầu và điều kiện chuyển tiếp."
+          },
+          "vocabRefs": [
+            "voc_truong_nhom_18fa84bd",
+            "voc_giam_doc_37476570",
+            "voc_ban_lanh_dao_ce17e83a",
+            "voc_lanh_dao_65efc70d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đúng người nhận đích",
+          "learningOutcome": "Chọn cách diễn đạt phù hợp người nhận và kênh giao tiếp.",
+          "visual": {
+            "description": "Alex muốn gửi tin thẳng cho Hạnh sau khi Duy xem xong và nhờ tìm thời điểm góp ý.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào dùng tên người nhận chính xác và không mặc định phải xem ngay?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Anh Duy ơi, gửi cho cả công ty ngay nha."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ban lãnh đạo phải trả lời em trước trưa nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị Hạnh ơi, khi nào tiện, chị xem giúp em bản đã cập nhật được không ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chị Hạnh ơi, khi nào tiện, chị xem giúp em bản đã cập nhật được không ạ?",
+            "feedbackVi": "Câu giữ chị–em và để người nhận chọn lúc thuận tiện."
+          },
+          "vocabRefs": [
+            "voc_ban_lanh_dao_ce17e83a",
+            "voc_lanh_dao_65efc70d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "register_judgment"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi cấp nhận trong kịch bản mới",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Hạnh yêu cầu chuyển bản đã duyệt tới phó giám đốc Vy để xin ý kiến riêng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mở lời nào đúng vai và tình trạng của bản?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị Vy, em gửi bản đã được trưởng phòng xem để xin ý kiến chị ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Anh An, em gửi bản chưa được ai xem để anh ký ngay nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bạn Duy gửi bản chưa duyệt cho ban lãnh đạo nha."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chị Vy, em gửi bản đã được trưởng phòng xem để xin ý kiến chị ạ.",
+            "feedbackVi": "Lời mở đầu theo đúng người được chỉ định và không biến xin ý kiến thành yêu cầu ký."
+          },
+          "vocabRefs": [
+            "voc_truong_phong_4d73a048",
+            "voc_giam_doc_37476570",
+            "voc_pho_giam_doc_de8f7e9f",
+            "voc_ban_lanh_dao_ce17e83a",
+            "voc_lanh_dao_65efc70d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_biz_l1_office_etiquette/P003",
+      "theme": "Vai trò và quan hệ",
+      "mode": "Biến đổi",
+      "learningOutcome": "Chọn đúng phòng ban và viết lời nhờ đủ thông tin cho người lần đầu trao đổi.",
+      "newVocabIds": [
+        "voc_nhan_su_0924db21",
+        "voc_bo_phan_dab58c1f",
+        "voc_phong_ban_860c2c0b",
+        "voc_phong_nhan_su_c0a95f70",
+        "voc_phong_ke_toan_0b55deba",
+        "voc_phong_kinh_doanh_b191f2d2",
+        "voc_phong_ky_thuat_6eec9a44",
+        "voc_phong_hanh_chinh_c6e157a4"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Định tuyến một phiếu chuyển",
+          "learningOutcome": "Chọn đúng phòng ban và viết lời nhờ đủ thông tin cho người lần đầu trao đổi.",
+          "visual": {
+            "description": "Bảng mẫu ghi nhiệm vụ từng phòng trong một nhóm văn phòng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên đầu mối"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Hồ sơ nhân sự gửi phòng nhân sự, chứng từ chi phí gửi phòng kế toán. Có lỗi ứng dụng thì báo phòng kỹ thuật."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Còn bộ phận phụ trách tiếp khách và đặt phòng ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Trong sơ đồ này, phòng hành chính lo đặt phòng, phòng kinh doanh tiếp khách theo lịch. Mỗi phòng ban có một người trực hộp thư chung hôm nay."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nhan_su_0924db21",
+            "voc_bo_phan_dab58c1f",
+            "voc_phong_ban_860c2c0b",
+            "voc_phong_nhan_su_c0a95f70",
+            "voc_phong_ke_toan_0b55deba",
+            "voc_phong_kinh_doanh_b191f2d2",
+            "voc_phong_ky_thuat_6eec9a44",
+            "voc_phong_hanh_chinh_c6e157a4"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chi phí gửi cho ai?",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Alex có một phiếu ghi chi phí đi lại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên đầu mối"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo bảng mẫu, nơi nhận phiếu là phòng nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phòng kỹ thuật."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phòng kế toán."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phòng kinh doanh."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Phòng kế toán.",
+            "feedbackVi": "Bảng phân công chi phí cho kế toán."
+          },
+          "vocabRefs": [
+            "voc_phong_ke_toan_0b55deba",
+            "voc_phong_kinh_doanh_b191f2d2",
+            "voc_phong_ky_thuat_6eec9a44"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tập thể và người",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Alex muốn viết tên đơn vị, không chỉ tên nhóm thông tin về nhân viên.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên đầu mối"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào gọi đích danh đơn vị xử lý hồ sơ nhân viên trong cảnh?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phòng hành chính"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhân sự"
+              },
+              {
+                "id": "o3",
+                "textVi": "Phòng nhân sự"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Phòng nhân sự",
+            "feedbackVi": "Cụm có chữ “phòng” định danh bộ phận trong sơ đồ."
+          },
+          "vocabRefs": [
+            "voc_nhan_su_0924db21",
+            "voc_bo_phan_dab58c1f",
+            "voc_phong_nhan_su_c0a95f70",
+            "voc_phong_hanh_chinh_c6e157a4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép lời nhờ qua hộp thư chung",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex gửi lần đầu, chưa biết ai đang trực. Việc cần hỏi là đặt phòng sáng thứ tư.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên đầu mối"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chọn câu nêu đúng người nhận, việc và ngày.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chào anh chị phòng hành chính, cho em hỏi còn phòng trống sáng thứ tư không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chào anh chị phòng kỹ thuật, cho em hỏi hồ sơ tuyển dụng sáng thứ tư ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chào bạn, đặt phòng ngay giúp mình như cũ nha."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chào anh chị phòng hành chính, cho em hỏi còn phòng trống sáng thứ tư không ạ?",
+            "feedbackVi": "Lời nhờ đủ dữ kiện và gửi tới đúng bộ phận trong cảnh."
+          },
+          "vocabRefs": [
+            "voc_bo_phan_dab58c1f",
+            "voc_phong_ky_thuat_6eec9a44",
+            "voc_phong_hanh_chinh_c6e157a4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Vấn đề chưa chắc giao cho ai",
+          "learningOutcome": "Chọn cách diễn đạt phù hợp người nhận và kênh giao tiếp.",
+          "visual": {
+            "description": "Khách đề nghị vừa đặt phòng vừa đổi lịch tiếp khách, hai việc có đầu mối riêng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên đầu mối"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào hỏi đầu mối thay vì ép một phòng nhận cả hai?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phòng hành chính giải quyết cả hai giúp em ngay nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Anh chị cho em hỏi nên liên hệ ai cho từng phần đặt phòng và đổi lịch tiếp khách ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Phòng kinh doanh cứ bỏ qua việc đổi lịch giúp em."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Anh chị cho em hỏi nên liên hệ ai cho từng phần đặt phòng và đổi lịch tiếp khách ạ?",
+            "feedbackVi": "Câu hỏi chừa chỗ để người nhận phân tuyến hai việc."
+          },
+          "vocabRefs": [
+            "voc_phong_kinh_doanh_b191f2d2",
+            "voc_phong_hanh_chinh_c6e157a4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "register_judgment"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi sơ đồ đơn vị",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Văn phòng khác gộp đặt phòng và tiếp khách vào cùng bộ phận lễ tân.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "nhân viên đầu mối"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex cần hai việc, câu nào phản ánh sơ đồ mới?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chào phòng kế toán, em báo chưa cần thay đổi lịch nào ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chào phòng kỹ thuật, bên em gửi yêu cầu đặt phòng và tiếp khách ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chào anh chị lễ tân, em muốn hỏi cả việc đặt phòng và đổi giờ tiếp khách ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chào anh chị lễ tân, em muốn hỏi cả việc đặt phòng và đổi giờ tiếp khách ạ.",
+            "feedbackVi": "Chuyển nội dung sang đầu mối trong sơ đồ mới, không bê tuyến cũ."
+          },
+          "vocabRefs": [
+            "voc_bo_phan_dab58c1f",
+            "voc_phong_ke_toan_0b55deba",
+            "voc_phong_ky_thuat_6eec9a44"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_biz_l1_office_etiquette/P004",
+      "theme": "Vai trò và quan hệ",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Tách chức danh, phần việc và người phụ trách trước khi nhờ.",
+      "newVocabIds": [
+        "voc_vi_tri_cong_viec_4eb9d0ac",
+        "voc_chuc_vu_41efa39f",
+        "voc_chuc_danh_bc954c0b",
+        "voc_nhiem_vu_54966827",
+        "voc_trach_nhiem_cong_viec_863d25cf",
+        "voc_phan_cong_79e6dc83",
+        "voc_phu_trach_132f463a",
+        "voc_doi_nhom_9552a45c"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Bảng phân công buổi giới thiệu",
+          "learningOutcome": "Tách chức danh, phần việc và người phụ trách trước khi nhờ.",
+          "visual": {
+            "description": "Bảng có tên Alex và Thảo theo hai cột chức danh và việc của buổi này.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Thảo"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Chức danh của mình là điều phối viên. Vị trí công việc này không phải chức vụ quản lý, nhưng buổi này mình phụ trách đón khách."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nhiệm vụ của mình là chuẩn bị tài liệu. Nếu muốn đổi, ai xác nhận lại phân công?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Mình hỏi người phụ trách đội nhóm. Chị ấy sẽ xác nhận trách nhiệm công việc của từng người trong buổi đó."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_vi_tri_cong_viec_4eb9d0ac",
+            "voc_chuc_vu_41efa39f",
+            "voc_chuc_danh_bc954c0b",
+            "voc_nhiem_vu_54966827",
+            "voc_trach_nhiem_cong_viec_863d25cf",
+            "voc_phan_cong_79e6dc83",
+            "voc_phu_trach_132f463a",
+            "voc_doi_nhom_9552a45c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P004-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ai đón khách?",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Bảng việc của buổi này được đọc riêng khỏi chức danh cố định.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Thảo"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo lời Thảo, ai đón khách?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thảo."
+              },
+              {
+                "id": "o2",
+                "textVi": "Người phụ trách nhóm được nhắc ở câu cuối."
+              },
+              {
+                "id": "o3",
+                "textVi": "Alex."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thảo.",
+            "feedbackVi": "Thảo nói rõ phần mình phụ trách trong buổi này."
+          },
+          "vocabRefs": [
+            "voc_chuc_danh_bc954c0b",
+            "voc_phu_trach_132f463a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tên hay việc?",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Trong bảng có “điều phối viên” và “đón khách”.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Thảo"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mục nào là tên chức danh thay vì một nhiệm vụ trong buổi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đón khách"
+              },
+              {
+                "id": "o2",
+                "textVi": "Điều phối viên"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chuẩn bị tài liệu"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Điều phối viên",
+            "feedbackVi": "“Điều phối viên” đứng ở cột chức danh, hai cụm kia là hoạt động cụ thể."
+          },
+          "vocabRefs": [
+            "voc_chuc_danh_bc954c0b",
+            "voc_nhiem_vu_54966827"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xin đổi phần việc",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex muốn đổi ca chuẩn bị tài liệu với Thảo nhưng chưa được cấp phụ trách đồng ý.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Thảo"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép ý “muốn đổi phần việc”, “xin xác nhận trước” để nhắn trưởng nhóm.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em đã tự đổi xong rồi, chị sửa bảng để theo em nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn chị đổi chức danh cho em vì buổi này có khách."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em muốn đổi phần chuẩn bị tài liệu với Thảo. Chị xác nhận giúp em trước khi hai bên đổi được không ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Em muốn đổi phần chuẩn bị tài liệu với Thảo. Chị xác nhận giúp em trước khi hai bên đổi được không ạ?",
+            "feedbackVi": "Câu hỏi nói đúng việc và chưa coi đề nghị là quyết định."
+          },
+          "vocabRefs": [
+            "voc_chuc_danh_bc954c0b",
+            "voc_phu_trach_132f463a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhắn với người ngang vai",
+          "learningOutcome": "Chọn cách diễn đạt phù hợp người nhận và kênh giao tiếp.",
+          "visual": {
+            "description": "Hai người đã dùng “mình–bạn” và Alex mới muốn thăm dò.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Thảo"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tin nào phù hợp để hỏi Thảo trước khi xin duyệt?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bạn có tiện đổi phần chuẩn bị tài liệu với mình không? Nếu được thì mình hỏi chị phụ trách nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em yêu cầu chị đổi chức vụ để em phụ trách cả đội."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bạn phải đón khách và chuẩn bị cả tài liệu từ bây giờ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bạn có tiện đổi phần chuẩn bị tài liệu với mình không? Nếu được thì mình hỏi chị phụ trách nhé.",
+            "feedbackVi": "Câu giữ quan hệ ngang vai, nêu đường xác nhận tiếp theo."
+          },
+          "vocabRefs": [
+            "voc_chuc_vu_41efa39f",
+            "voc_phu_trach_132f463a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "register_judgment"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi sang sự kiện khác",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Bảng buổi sau ghi Thảo chuẩn bị tài liệu, Alex đón khách.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Thảo"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khi đồng nghiệp hỏi ai đón khách buổi sau, lời đáp nào không bê dữ kiện của buổi cũ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thảo vẫn đón khách, mình vẫn chuẩn bị tài liệu như lần trước."
+              },
+              {
+                "id": "o2",
+                "textVi": "Buổi sau mình đón khách, còn Thảo chuẩn bị tài liệu nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả nhóm đón khách, không ai chuẩn bị tài liệu."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Buổi sau mình đón khách, còn Thảo chuẩn bị tài liệu nhé.",
+            "feedbackVi": "Câu đọc đúng bảng mới, không suy ra từ chức danh hoặc lịch cũ."
+          },
+          "vocabRefs": [
+            "voc_chuc_danh_bc954c0b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_biz_l1_office_etiquette/P005",
+      "theme": "Lời nhờ và đề nghị",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Chọn cách nhờ phối hợp theo độ riêng tư của thông tin và mối quan hệ.",
+      "newVocabIds": [
+        "voc_lam_nhom_3e3909b2",
+        "voc_cong_tac_b17faed6",
+        "voc_hop_tac_39c36038",
+        "voc_phoi_hop_eb157fdc",
+        "voc_trao_doi_b86a50f2",
+        "voc_trao_doi_cong_viec_002d21f9",
+        "voc_lien_lac_d93dbfce",
+        "voc_trao_doi_noi_bo_cece23c3"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Kênh nội bộ hay gửi đối tác?",
+          "learningOutcome": "Chọn cách nhờ phối hợp theo độ riêng tư của thông tin và mối quan hệ.",
+          "visual": {
+            "description": "Nhóm chọn người trao đổi với đối tác và chỗ giữ bản đang soạn.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Đợt này nhóm mình làm việc với phòng kỹ thuật. Trước hết hai bên trao đổi nội bộ để phối hợp hoàn thiện bản chưa duyệt. Mình sẽ liên lạc với đối tác sau. Hai phòng sẽ làm nhóm ở buổi thử đầu tiên."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy trong tin nhắn nhóm em nói “cộng tác” với kỹ thuật, còn mail bên ngoài thì nói “hợp tác” được không?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Được nếu nói rõ mục đích trao đổi công việc. Với bản chưa duyệt, chỉ trao đổi trong nhóm trước."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_lam_nhom_3e3909b2",
+            "voc_cong_tac_b17faed6",
+            "voc_hop_tac_39c36038",
+            "voc_phoi_hop_eb157fdc",
+            "voc_trao_doi_b86a50f2",
+            "voc_trao_doi_cong_viec_002d21f9",
+            "voc_lien_lac_d93dbfce",
+            "voc_trao_doi_noi_bo_cece23c3"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P005-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Bản nháp đi đâu?",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Alex sắp đính kèm bản chưa duyệt.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo cuộc trao đổi, kênh nào dành cho bản này lúc này?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hộp thư đối tác."
+              },
+              {
+                "id": "o2",
+                "textVi": "Thông báo công khai."
+              },
+              {
+                "id": "o3",
+                "textVi": "Kênh nội bộ của nhóm."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Kênh nội bộ của nhóm.",
+            "feedbackVi": "Mai hai lần giới hạn bản chưa duyệt ở trong nhóm."
+          },
+          "vocabRefs": [
+            "voc_trao_doi_b86a50f2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Duy trì nhịp giữa hai bên",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Từ cần tìm nhấn vào điều chỉnh phần việc để chúng khớp nhau.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào hợp khi nói kỹ thuật và thiết kế cần làm cho hai phần cùng tiến độ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phối hợp"
+              },
+              {
+                "id": "o2",
+                "textVi": "Liên lạc"
+              },
+              {
+                "id": "o3",
+                "textVi": "Thông báo công khai"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Phối hợp",
+            "feedbackVi": "“Phối hợp” nói đến việc cùng tổ chức hoạt động; liên lạc chỉ mở hoặc giữ kết nối."
+          },
+          "vocabRefs": [
+            "voc_phoi_hop_eb157fdc",
+            "voc_lien_lac_d93dbfce"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Một lời nhờ đủ việc",
+          "learningOutcome": "Chọn cách diễn đạt phù hợp người nhận và kênh giao tiếp.",
+          "visual": {
+            "description": "Mai đã quen xưng “mình–bạn” với Alex. Alex muốn Mai kiểm tra bảng trước mười giờ.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tin nào nêu rõ việc, mốc và giữ quan hệ đã có?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mai xem giúp khi nào đó, mình sẽ không nói bảng nào."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mai ơi, xem giúp mình bảng nội bộ trước mười giờ được không bạn?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị phải chuyển bảng chưa duyệt cho toàn bộ đối tác trước mười giờ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mai ơi, xem giúp mình bảng nội bộ trước mười giờ được không bạn?",
+            "feedbackVi": "Câu nhờ nhẹ, mốc rõ và không phát tán bản nháp."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "register_judgment"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối điều kiện gửi",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex cần viết một dòng chốt kế hoạch cho kênh nhóm.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “kiểm tra xong bản nội bộ” với “mới liên lạc đối tác”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình liên lạc đối tác trước rồi kiểm tra bản chưa duyệt sau."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mình gửi bản chưa duyệt để đối tác kiểm tra nội bộ thay mình."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình kiểm tra xong bản nội bộ rồi mới liên lạc với đối tác."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mình kiểm tra xong bản nội bộ rồi mới liên lạc với đối tác.",
+            "feedbackVi": "Câu dùng “rồi mới” để đặt việc gửi sau bước kiểm tra."
+          },
+          "vocabRefs": [
+            "voc_lien_lac_d93dbfce"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi sang bản đã duyệt",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Nhóm báo bản mới được phép gửi đối tác, Alex chưa biết giờ hẹn.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Lời mở đầu nào chuyển sang kênh ngoài mà chỉ hỏi điều còn thiếu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chào anh chị, bên em đã có bản để trao đổi. Anh chị cho em xin giờ thuận tiện được không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Mai ơi, gửi bản chưa duyệt này lên nhóm đối tác nha."
+              },
+              {
+                "id": "o3",
+                "textVi": "Kính gửi mọi người, bên em yêu cầu họp ngay theo giờ do em quyết định."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chào anh chị, bên em đã có bản để trao đổi. Anh chị cho em xin giờ thuận tiện được không ạ?",
+            "feedbackVi": "Lời nhờ nhắc đúng trạng thái và xin thời điểm phù hợp với người nhận ngoài nhóm."
+          },
+          "vocabRefs": [
+            "voc_trao_doi_b86a50f2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_biz_l1_office_etiquette/P006",
+      "theme": "Lời nhờ và đề nghị",
+      "mode": "Tái tạo",
+      "learningOutcome": "Nhờ hỗ trợ một bước và phân biệt các loại văn bản nội bộ.",
+      "newVocabIds": [
+        "voc_huong_dan_cong_viec_8ea3cc73",
+        "voc_ho_tro_dong_nghiep_1c371621",
+        "voc_giup_viec_708dac9a",
+        "voc_bao_cao_72a7b12c",
+        "voc_bao_cao_cong_viec_178a93c3",
+        "voc_thong_bao_noi_bo_251ed343",
+        "voc_bien_ban_14b0ebd7"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tìm bản hướng dẫn",
+          "learningOutcome": "Nhờ hỗ trợ một bước và phân biệt các loại văn bản nội bộ.",
+          "visual": {
+            "description": "Thư mục nhóm có bản hướng dẫn, báo cáo và biên bản sau buổi trước.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Anh Duy ơi, em muốn xin hướng dẫn công việc để làm bản báo cáo công việc đầu tiên ạ."
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Anh gửi em đường dẫn nội bộ. Thông báo nội bộ có thời hạn, biên bản ghi quyết định của buổi trước, còn báo cáo nêu việc đã làm."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em thấy trong trang nội bộ có mục “hỗ trợ đồng nghiệp mới”. Em sẽ nhờ Mai kiểm giúp hai số đã đánh dấu, còn các phần khác em tự làm. Em chỉ nhờ bạn ấy giúp việc kiểm số, rồi em tự nộp."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_huong_dan_cong_viec_8ea3cc73",
+            "voc_ho_tro_dong_nghiep_1c371621",
+            "voc_giup_viec_708dac9a",
+            "voc_bao_cao_72a7b12c",
+            "voc_bao_cao_cong_viec_178a93c3",
+            "voc_thong_bao_noi_bo_251ed343",
+            "voc_bien_ban_14b0ebd7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P006-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nơi tìm thời hạn",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Alex chỉ cần mốc nộp trong thư mục.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo Duy, nên mở tài liệu nào trước?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Biên bản của buổi cũ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Thông báo nội bộ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Báo cáo chưa làm của Alex."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Thông báo nội bộ.",
+            "feedbackVi": "Duy chỉ thông báo nội bộ là nơi có thời hạn."
+          },
+          "vocabRefs": [
+            "voc_bao_cao_72a7b12c",
+            "voc_thong_bao_noi_bo_251ed343",
+            "voc_bien_ban_14b0ebd7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Văn bản sau buổi trao đổi",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Một tài liệu ghi lại quyết định đã có.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tên nào gọi đúng tài liệu này trong thư mục?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Báo cáo công việc"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hướng dẫn công việc"
+              },
+              {
+                "id": "o3",
+                "textVi": "Biên bản"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Biên bản",
+            "feedbackVi": "Biên bản trong cảnh lưu quyết định, khác tài liệu cách làm và báo cáo."
+          },
+          "vocabRefs": [
+            "voc_huong_dan_cong_viec_8ea3cc73",
+            "voc_bao_cao_72a7b12c",
+            "voc_bao_cao_cong_viec_178a93c3",
+            "voc_bien_ban_14b0ebd7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhờ hỗ trợ có phạm vi",
+          "learningOutcome": "Chọn cách diễn đạt phù hợp người nhận và kênh giao tiếp.",
+          "visual": {
+            "description": "Mai bận và chỉ có thể xem nhanh một phần.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nhờ nào nêu phạm vi đúng như Alex vừa hứa?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mai xem giúp mình hai con số đã đánh dấu được không? Phần còn lại mình tự kiểm nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mai làm giúp mình toàn bộ báo cáo trước chiều nay nha."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mai phụ một chút, tiện thì làm luôn các phần còn lại giúp mình."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mai xem giúp mình hai con số đã đánh dấu được không? Phần còn lại mình tự kiểm nhé.",
+            "feedbackVi": "Câu nhờ cho Mai biết phần nào cần xem và phần nào Alex giữ."
+          },
+          "vocabRefs": [
+            "voc_bao_cao_72a7b12c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "register_judgment"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết lại hai nguồn",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex muốn nhắc mình xem gì trước hạn nộp.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chọn câu ghép hai mục theo chức năng đúng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mở biên bản để tìm báo cáo mới, rồi mở thông báo để sửa quyết định cũ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mở thông báo để xem hạn, rồi đọc biên bản để xem quyết định cũ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Xem báo cáo đã nộp của mình để biết hạn của việc chưa làm."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mở thông báo để xem hạn, rồi đọc biên bản để xem quyết định cũ.",
+            "feedbackVi": "Mỗi nguồn được ghép với đúng nội dung Duy nêu."
+          },
+          "vocabRefs": [
+            "voc_bao_cao_72a7b12c",
+            "voc_bien_ban_14b0ebd7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi từ đồng nghiệp sang quản lý",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Mai vắng, Alex định xin Duy kiểm đúng hai con số đã đánh dấu.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào giữ phạm vi nhưng đổi lời nhờ cho người đang xưng anh?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Anh chịu trách nhiệm làm toàn bộ báo cáo của em ngay nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mai ơi, xem giúp mình số này nha."
+              },
+              {
+                "id": "o3",
+                "textVi": "Anh Duy có thể xem giúp em hai con số em đánh dấu được không ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Anh Duy có thể xem giúp em hai con số em đánh dấu được không ạ?",
+            "feedbackVi": "Câu đổi cách xưng hô và vẫn chỉ nhờ kiểm hai số."
+          },
+          "vocabRefs": [
+            "voc_bao_cao_72a7b12c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_biz_l1_office_etiquette/P007",
+      "theme": "Lời nhờ và đề nghị",
+      "mode": "Biến đổi",
+      "learningOutcome": "Đọc lịch họp và nhờ xác nhận hình thức tham dự.",
+      "newVocabIds": [
+        "voc_bien_ban_hop_1771680a",
+        "voc_cuoc_hop_10eb57d8",
+        "voc_hop_e503f63a",
+        "voc_hop_nhom_8b5e5bb4",
+        "voc_hop_truc_tuyen_98439c13",
+        "voc_lich_hop_86e1538e",
+        "voc_tham_du_b4b51ec6",
+        "voc_co_mat_4920238f"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai mục lịch chiều nay",
+          "learningOutcome": "Đọc lịch họp và nhờ xác nhận hình thức tham dự.",
+          "visual": {
+            "description": "Lịch nhóm ghi một buổi trực tuyến lúc hai giờ, một buổi trực tiếp lúc bốn giờ.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "người điều phối lịch"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Cuộc họp lúc hai giờ là họp trực tuyến. Lịch họp lúc bốn giờ là họp nhóm tại phòng B, cần có mặt nếu đã xác nhận tham dự."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Biên bản họp của lần trước ghi cả hai buổi đều trực tiếp. Em nên theo lịch hôm nay ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Đúng, cái cũ là biên bản. Hôm nay họp theo lịch cập nhật."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_bien_ban_hop_1771680a",
+            "voc_cuoc_hop_10eb57d8",
+            "voc_hop_e503f63a",
+            "voc_hop_nhom_8b5e5bb4",
+            "voc_hop_truc_tuyen_98439c13",
+            "voc_lich_hop_86e1538e",
+            "voc_tham_du_b4b51ec6",
+            "voc_co_mat_4920238f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P007-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hình thức buổi hai giờ",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Alex chuẩn bị đi lại giữa hai địa điểm.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "người điều phối lịch"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Buổi đầu yêu cầu Alex vào bằng cách nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vào cuộc họp trực tuyến."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đến nơi họp của lần trước."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đến phòng B ngay lúc hai giờ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Vào cuộc họp trực tuyến.",
+            "feedbackVi": "Lịch hôm nay ghi buổi hai giờ trực tuyến."
+          },
+          "vocabRefs": [
+            "voc_cuoc_hop_10eb57d8",
+            "voc_hop_e503f63a",
+            "voc_hop_truc_tuyen_98439c13"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt kế hoạch với bản ghi",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Có hai tài liệu cùng nhắc cuộc họp.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "người điều phối lịch"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào chỉ bản ghi về nội dung và quyết định sau buổi đã qua?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lịch họp"
+              },
+              {
+                "id": "o2",
+                "textVi": "Biên bản họp"
+              },
+              {
+                "id": "o3",
+                "textVi": "Họp trực tuyến"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Biên bản họp",
+            "feedbackVi": "Biên bản ghi điều đã diễn ra; lịch báo buổi sắp tới."
+          },
+          "vocabRefs": [
+            "voc_bien_ban_hop_1771680a",
+            "voc_cuoc_hop_10eb57d8",
+            "voc_hop_e503f63a",
+            "voc_hop_truc_tuyen_98439c13",
+            "voc_lich_hop_86e1538e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xác nhận khi sắp đến muộn",
+          "learningOutcome": "Chọn cách diễn đạt phù hợp người nhận và kênh giao tiếp.",
+          "visual": {
+            "description": "Alex có thể vào cuộc họp đầu đúng giờ nhưng khó có mặt tại B lúc bốn giờ.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "người điều phối lịch"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chọn cách nhờ ban điều phối xác nhận mà không tự cho phép mình đổi hình thức.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em sẽ tự đổi cả hai buổi sang trực tuyến, mọi người theo em nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em không tới B, chị ghi em có mặt như cũ ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em vào trực tuyến lúc hai giờ được. Buổi bốn giờ, em có thể xin tham dự từ xa không ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Em vào trực tuyến lúc hai giờ được. Buổi bốn giờ, em có thể xin tham dự từ xa không ạ?",
+            "feedbackVi": "Câu nói rõ khả năng và hỏi về điều chưa được cho phép."
+          },
+          "vocabRefs": [
+            "voc_cuoc_hop_10eb57d8",
+            "voc_hop_e503f63a",
+            "voc_tham_du_b4b51ec6",
+            "voc_co_mat_4920238f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "register_judgment"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thông báo lại đúng hai buổi",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex nhắn cho Mai để tránh nhầm tài liệu cũ.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "người điều phối lịch"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào ghép đúng hai mốc theo lịch mới?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hai giờ mình họp trực tuyến, còn bốn giờ họp ở phòng B nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả hai buổi đều trực tiếp như lần trước nha."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai giờ phòng B, còn bốn giờ họp trực tuyến nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Hai giờ mình họp trực tuyến, còn bốn giờ họp ở phòng B nhé.",
+            "feedbackVi": "Câu dùng “còn” để đối chiếu hai hình thức."
+          },
+          "vocabRefs": [
+            "voc_hop_e503f63a",
+            "voc_hop_truc_tuyen_98439c13"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi lịch phút cuối",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Điều phối báo buổi bốn giờ chuyển lên ba giờ rưỡi, địa điểm B giữ nguyên.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "người điều phối lịch"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tin nào cập nhật đúng phần đổi và giữ đúng phòng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Buổi ở phòng B chuyển sang họp trực tuyến lúc bốn giờ nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Buổi ở phòng B chuyển sang ba giờ rưỡi nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Buổi hai giờ đổi sang ba giờ rưỡi ở phòng B nhé."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Buổi ở phòng B chuyển sang ba giờ rưỡi nhé.",
+            "feedbackVi": "Thông báo chỉ thay giờ của buổi ở phòng B."
+          },
+          "vocabRefs": [
+            "voc_hop_e503f63a",
+            "voc_hop_truc_tuyen_98439c13"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_biz_l1_office_etiquette/P008",
+      "theme": "Lời nhờ và đề nghị",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Xin vắng mặt có mốc và đề xuất cách hỗ trợ, tránh mặc định đồng ý.",
+      "newVocabIds": [
+        "voc_vang_mat_d4cea2b1",
+        "voc_xin_nghi_32581ee0",
+        "voc_nghi_phep_b7b04316",
+        "voc_nghi_om_7f178615",
+        "voc_di_lam_e597dddc",
+        "voc_tan_lam_57f0b64b",
+        "voc_cham_cong_c7a3f9d8",
+        "voc_ca_lam_233281b6"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ca chiều cần đổi",
+          "learningOutcome": "Xin vắng mặt có mốc và đề xuất cách hỗ trợ, tránh mặc định đồng ý.",
+          "visual": {
+            "description": "Bảng ca mẫu ghi Alex chiều thứ sáu, còn lịch xin nghỉ chưa được duyệt.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "quản lý ca Hạnh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị Hạnh ơi, em muốn xin nghỉ ca làm chiều thứ sáu. Em có nhất thiết ghi nghỉ phép hay nghỉ ốm trước khi biết loại giấy cần nộp không ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Em báo dự kiến vắng mặt và thời điểm trước. Chị kiểm tra rồi trả lời về loại nghỉ. Nếu đổi ca, mình sửa phần chấm công theo lịch đã xác nhận."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy em vẫn đi làm theo ca hiện tại đến khi có phản hồi. Lúc tan làm hôm nay, em gửi thêm giờ có thể đổi ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_vang_mat_d4cea2b1",
+            "voc_xin_nghi_32581ee0",
+            "voc_nghi_phep_b7b04316",
+            "voc_nghi_om_7f178615",
+            "voc_di_lam_e597dddc",
+            "voc_tan_lam_57f0b64b",
+            "voc_cham_cong_c7a3f9d8",
+            "voc_ca_lam_233281b6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P008-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tình trạng xin nghỉ",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Phiếu trên bảng mới có ngày giờ và chưa có dấu duyệt.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "quản lý ca Hạnh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex đã được quyết định nghỉ chưa?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Rồi, vì Alex đã hỏi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Rồi, vì ca chiều mặc nhiên đổi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chưa, chị Hạnh sẽ kiểm tra và trả lời."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chưa, chị Hạnh sẽ kiểm tra và trả lời.",
+            "feedbackVi": "Cảnh mới có yêu cầu và bước kiểm tra sau."
+          },
+          "vocabRefs": [
+            "voc_xin_nghi_32581ee0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Từ nói về hiện diện",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Alex cần nói về việc không có mặt trong một khoảng.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "quản lý ca Hạnh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào diễn đạt trực tiếp trạng thái đó?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vắng mặt"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chấm công"
+              },
+              {
+                "id": "o3",
+                "textVi": "Tan làm"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Vắng mặt",
+            "feedbackVi": "“Vắng mặt” chỉ sự không có mặt; hai cụm kia nói việc ghi giờ và kết thúc ca."
+          },
+          "vocabRefs": [
+            "voc_vang_mat_d4cea2b1",
+            "voc_tan_lam_57f0b64b",
+            "voc_cham_cong_c7a3f9d8"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép lời xin rõ mốc",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex muốn nêu chiều thứ sáu và xin phản hồi về việc đổi ca.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "quản lý ca Hạnh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chọn câu ghép đúng ý và có chỗ để quản lý xác nhận.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hôm nay em tan làm nên em nghỉ cả tuần ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chiều thứ sáu em có việc riêng. Chị cho em hỏi em có thể đổi ca được không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chiều thứ sáu em tự nghỉ, chị phải sửa lịch giúp em nhé."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chiều thứ sáu em có việc riêng. Chị cho em hỏi em có thể đổi ca được không ạ?",
+            "feedbackVi": "Câu nêu mốc và xin xác nhận, không coi việc đổi đã xong."
+          },
+          "vocabRefs": [
+            "voc_tan_lam_57f0b64b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhắn người có thể đổi cùng",
+          "learningOutcome": "Chọn cách diễn đạt phù hợp người nhận và kênh giao tiếp.",
+          "visual": {
+            "description": "Mai chưa biết yêu cầu, hai người đã nói mình–bạn.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "quản lý ca Hạnh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cách nào hỏi trước mà không tự ghi tên Mai vào ca?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mai làm ca mình rồi, mình đã ghi vào bảng cho bạn nha."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mai nghỉ giúp mình nên mình không cần hỏi ai nữa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mai ơi, bạn có thể đổi ca chiều thứ sáu với mình không? Nếu được mình sẽ báo chị Hạnh nhé."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mai ơi, bạn có thể đổi ca chiều thứ sáu với mình không? Nếu được mình sẽ báo chị Hạnh nhé.",
+            "feedbackVi": "Tin nhắn hỏi khả năng và còn chờ xác nhận của quản lý."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "register_judgment"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi lý do và mốc",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Ngày khác Alex không khỏe từ sáng thứ hai và chưa biết quy trình ghi nghỉ ốm.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "quản lý ca Hạnh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tin nào vừa báo mốc vừa hỏi bước tiếp theo?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Sáng nay em không khỏe và cần xin nghỉ ca sáng. Chị cho em hỏi em báo theo mẫu nào ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chiều thứ sáu em muốn đổi ca với Mai như lần trước ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em đã tự ghi nghỉ phép cho cả tuần nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Sáng nay em không khỏe và cần xin nghỉ ca sáng. Chị cho em hỏi em báo theo mẫu nào ạ?",
+            "feedbackVi": "Câu báo đúng sự việc mới và hỏi thủ tục trong mẫu công ty."
+          },
+          "vocabRefs": [
+            "voc_xin_nghi_32581ee0",
+            "voc_nghi_phep_b7b04316",
+            "voc_nghi_om_7f178615"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_biz_l1_office_etiquette/P009",
+      "theme": "Phản hồi, từ chối lịch sự",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đọc phản hồi về giờ công và từ chối một yêu cầu ngoài khả năng.",
+      "newVocabIds": [
+        "voc_tang_ca_68d35919",
+        "voc_lam_them_b5bf63f9",
+        "voc_luong_7f13e777",
+        "voc_phu_cap_8bad310c",
+        "voc_thuong_4c96537b",
+        "voc_ngay_cong_c1cb6d1f",
+        "voc_gio_cong_4c517bd4",
+        "voc_thu_viec_552836cf"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đề nghị ở lại thêm",
+          "learningOutcome": "Đọc phản hồi về giờ công và từ chối một yêu cầu ngoài khả năng.",
+          "visual": {
+            "description": "Bảng hư cấu có ngày công và giờ công; mục tăng ca chưa chốt.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "quản lý ca Hạnh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Tuần này bên chị hỏi ai có thể tăng ca tối thứ tư. Em đang thử việc nên nếu làm thêm, em hỏi rõ cách ghi giờ công trước nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em hiểu. Ngày công dùng cho ngày làm, giờ công là số giờ. Còn lương, phụ cấp và thưởng là ba mục riêng trên bảng ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Đúng, ở bảng mẫu này chúng tách riêng. Tối thứ tư nếu không sắp xếp được thì em có thể báo lại."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tang_ca_68d35919",
+            "voc_lam_them_b5bf63f9",
+            "voc_luong_7f13e777",
+            "voc_phu_cap_8bad310c",
+            "voc_thuong_4c96537b",
+            "voc_ngay_cong_c1cb6d1f",
+            "voc_gio_cong_4c517bd4",
+            "voc_thu_viec_552836cf"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P009-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đề nghị đang hỏi",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Nhóm chưa phân công ai ở lại.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "quản lý ca Hạnh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hạnh đang hỏi mức độ sẵn sàng cho mốc nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Sáng thứ ba."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tối thứ tư."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả kỳ thử việc."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Tối thứ tư.",
+            "feedbackVi": "Mốc được chị đặt rõ trong câu đầu."
+          },
+          "vocabRefs": [
+            "voc_thu_viec_552836cf"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đơn vị được ghi",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Bảng có một cột đếm ngày và một cột đếm giờ.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "quản lý ca Hạnh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào dùng cho cột tính theo giờ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lương"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ngày công"
+              },
+              {
+                "id": "o3",
+                "textVi": "Giờ công"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Giờ công",
+            "feedbackVi": "Giờ công tính theo thời lượng, không phải tiền hoặc số ngày."
+          },
+          "vocabRefs": [
+            "voc_luong_7f13e777",
+            "voc_ngay_cong_c1cb6d1f",
+            "voc_gio_cong_4c517bd4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P009-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Từ chối nhưng có phương án",
+          "learningOutcome": "Chọn cách diễn đạt phù hợp người nhận và kênh giao tiếp.",
+          "visual": {
+            "description": "Alex bận tối thứ tư nhưng có thể hỗ trợ chuẩn bị trước sáu giờ.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "quản lý ca Hạnh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào cho Hạnh biết giới hạn và phần vẫn có thể làm?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tối thứ tư em không ở lại được. Em có thể chuẩn bị phần bàn giao trước sáu giờ ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tối thứ tư em chắc chắn tham gia, dù chưa biết giờ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em không làm gì hết, chị tự xử lý đi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tối thứ tư em không ở lại được. Em có thể chuẩn bị phần bàn giao trước sáu giờ ạ.",
+            "feedbackVi": "Câu rõ ràng về mốc không thể làm và đưa lựa chọn cụ thể."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "register_judgment"
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi lại phần chưa rõ",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex có thể đi tăng ca dịp khác, muốn biết người ghi giờ.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "quản lý ca Hạnh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghép “nếu em làm thêm” với “ai xác nhận giờ”.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu ai xác nhận giờ thì em mặc nhiên tăng ca hôm nay ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu em làm thêm thì ai xác nhận giờ công giúp em ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Em muốn bỏ giờ công vì em đang thử việc ạ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nếu em làm thêm thì ai xác nhận giờ công giúp em ạ?",
+            "feedbackVi": "Câu đặt đúng điều kiện và hỏi đầu mối, không tự suy diễn chế độ."
+          },
+          "vocabRefs": [
+            "voc_tang_ca_68d35919",
+            "voc_lam_them_b5bf63f9",
+            "voc_gio_cong_4c517bd4",
+            "voc_thu_viec_552836cf"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi sang tin đồng nghiệp",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Mai hỏi Alex giúp dọn phòng sau ca. Alex chỉ rảnh đến năm giờ.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "quản lý ca Hạnh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Lời nào từ chối phần ngoài giờ mà vẫn giữ cách nói ngang vai?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình chưa hẹn gì nên nhất định ở đến khi bạn cho về."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dạ chị, em sẽ làm thêm cả tối cho chị ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình giúp bạn đến năm giờ được, sau đó mình có hẹn rồi nhé."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mình giúp bạn đến năm giờ được, sau đó mình có hẹn rồi nhé.",
+            "feedbackVi": "Câu gắn cách xưng hô và giới hạn giờ mới."
+          },
+          "vocabRefs": [
+            "voc_lam_them_b5bf63f9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "planId": "node_biz_l1_office_etiquette/P010",
+      "theme": "Phản hồi, từ chối lịch sự",
+      "mode": "Tái tạo",
+      "learningOutcome": "Nêu ý kiến sau khi nghe và trì hoãn phản hồi khi chưa đủ căn cứ.",
+      "newVocabIds": [
+        "voc_tuyen_dung_baab06a0",
+        "voc_ung_tuyen_8196cac4",
+        "voc_nhan_vien_moi_a7a7697f",
+        "voc_van_hoa_cong_so_e2099ea6",
+        "voc_thuyet_trinh_66dd7888",
+        "voc_trinh_bay_5326a2ce",
+        "voc_phat_bieu_0f90e885",
+        "voc_neu_y_kien_cb5ff000"
+      ],
+      "slides": [
+        {
+          "id": "P010-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Buổi làm quen của nhân viên mới",
+          "learningOutcome": "Nêu ý kiến sau khi nghe và trì hoãn phản hồi khi chưa đủ căn cứ.",
+          "visual": {
+            "description": "Sau buổi giới thiệu, người dẫn mời các thành viên mới nói một ý.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Lúc tuyển dụng, bên anh có hỏi em về cách làm việc khi ứng tuyển. Hôm nay là buổi giới thiệu văn hóa công sở cho nhân viên mới."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em chưa chuẩn bị phần thuyết trình. Nếu anh mời phát biểu, em có thể trình bày một nhận xét ngắn thay vì nêu ý kiến về cả chương trình không ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Được. Em nêu một ý có căn cứ từ buổi hôm nay; phần chưa rõ có thể xin thêm thời gian."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tuyen_dung_baab06a0",
+            "voc_ung_tuyen_8196cac4",
+            "voc_nhan_vien_moi_a7a7697f",
+            "voc_van_hoa_cong_so_e2099ea6",
+            "voc_thuyet_trinh_66dd7888",
+            "voc_trinh_bay_5326a2ce",
+            "voc_phat_bieu_0f90e885",
+            "voc_neu_y_kien_cb5ff000"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P010-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phạm vi lời mời",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Alex chưa có bản trình bày dài.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Duy đồng ý cho Alex nói ở mức nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một nhận xét có căn cứ từ buổi hôm nay."
+              },
+              {
+                "id": "o2",
+                "textVi": "Một bài thuyết trình chưa chuẩn bị dài hơn buổi giới thiệu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Một đánh giá đầy đủ về cả chương trình ngay lúc này."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Một nhận xét có căn cứ từ buổi hôm nay.",
+            "feedbackVi": "Lời cuối thu hẹp yêu cầu xuống một ý thực tế."
+          },
+          "vocabRefs": [
+            "voc_thuyet_trinh_66dd7888",
+            "voc_trinh_bay_5326a2ce"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P010-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hai giai đoạn khác nhau",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Bảng có cột của công ty mời người và cột của người nộp hồ sơ.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Từ nào chỉ hành động của người nộp hồ sơ xin việc?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tuyển dụng"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ứng tuyển"
+              },
+              {
+                "id": "o3",
+                "textVi": "Phát biểu"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ứng tuyển",
+            "feedbackVi": "Người lao động ứng tuyển; đơn vị thực hiện tuyển dụng."
+          },
+          "vocabRefs": [
+            "voc_tuyen_dung_baab06a0",
+            "voc_ung_tuyen_8196cac4",
+            "voc_phat_bieu_0f90e885"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P010-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chưa sẵn sàng đánh giá",
+          "learningOutcome": "Chọn cách diễn đạt phù hợp người nhận và kênh giao tiếp.",
+          "visual": {
+            "description": "Duy hỏi Alex có thích định dạng buổi này không, Alex chỉ mới dự nửa đầu.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào nói rõ giới hạn và vẫn nêu được một điều đã thấy?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em chưa dự hết nhưng chắc chắn phần sau đều khó hiểu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em không muốn trả lời anh về bất cứ đoạn nào."
+              },
+              {
+                "id": "o3",
+                "textVi": "Trong phần em dự, ví dụ đầu khá dễ theo dõi. Em xin xem nốt trước khi nhận xét cả buổi ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Trong phần em dự, ví dụ đầu khá dễ theo dõi. Em xin xem nốt trước khi nhận xét cả buổi ạ.",
+            "feedbackVi": "Câu tách phần có căn cứ và phần cần xem tiếp."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "register_judgment"
+        },
+        {
+          "id": "P010-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép ý có mốc phản hồi",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex cần xin trả lời đầy đủ vào ngày mai.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chọn câu có một lý do và một mốc cụ thể.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em cần xem nốt tài liệu, nên em xin gửi nhận xét vào ngày mai ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em chưa có ý kiến nên sẽ không hẹn khi nào trả lời."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em gửi nhận xét ngày mai vì hôm nay em đã đánh giá đầy đủ hết rồi ạ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em cần xem nốt tài liệu, nên em xin gửi nhận xét vào ngày mai ạ.",
+            "feedbackVi": "Câu nói đúng việc chưa làm và thời điểm sẽ phản hồi."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P010-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi kênh sang góp ý riêng",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Đồng nghiệp mới không muốn nói giữa nhóm nhưng có thể nhắn riêng sau.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào đề xuất cách tham gia khác mà vẫn cam kết phản hồi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình sẽ phát biểu ngay cho cả phòng dù chưa xem gì."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mình muốn xem thêm ví dụ rồi gửi bạn nhận xét riêng chiều nay nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình không có ý kiến, bạn đừng chờ phản hồi nhé."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mình muốn xem thêm ví dụ rồi gửi bạn nhận xét riêng chiều nay nhé.",
+            "feedbackVi": "Lời nói giải thích cách phản hồi khác và vẫn đặt thời điểm."
+          },
+          "vocabRefs": [
+            "voc_phat_bieu_0f90e885"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "planId": "node_biz_l1_office_etiquette/P011",
+      "theme": "Phản hồi, từ chối lịch sự",
+      "mode": "Biến đổi",
+      "learningOutcome": "Phân biệt góp ý với yêu cầu và từ chối một đề nghị chưa khả thi.",
+      "newVocabIds": [
+        "voc_gop_y_2110bc1e",
+        "voc_phan_hoi_5df570bc",
+        "voc_y_kien_07915d99",
+        "voc_de_xuat_6f42bdc7",
+        "voc_de_nghi_af03454f",
+        "voc_yeu_cau_647fab2c",
+        "voc_nho_82bcf9b2"
+      ],
+      "slides": [
+        {
+          "id": "P011-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Góp ý bản dự thảo",
+          "learningOutcome": "Phân biệt góp ý với yêu cầu và từ chối một đề nghị chưa khả thi.",
+          "visual": {
+            "description": "Hai người xem một bản với hai màu chú thích: gợi ý và mục bắt buộc.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Anh gửi góp ý ở lề trái. Ý kiến về mở đầu là đề xuất để em cân nhắc, không phải yêu cầu bắt buộc."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vâng. Còn đề nghị thay cả phần số liệu trước chiều nay thì em chưa làm được. Em nhờ anh cho em phản hồi từng phần được không ạ?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Được, em nói rõ phần làm được ngay và phần cần thêm thời gian."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_gop_y_2110bc1e",
+            "voc_phan_hoi_5df570bc",
+            "voc_y_kien_07915d99",
+            "voc_de_xuat_6f42bdc7",
+            "voc_de_nghi_af03454f",
+            "voc_yeu_cau_647fab2c",
+            "voc_nho_82bcf9b2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P011-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mục mở đầu có bắt buộc?",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Alex muốn kiểm tra trước khi sửa tài liệu.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Duy mô tả chú thích mở đầu là loại nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Yêu cầu bắt buộc hoàn thành ngay."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phần đã duyệt không được sửa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Gợi ý để cân nhắc."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Gợi ý để cân nhắc.",
+            "feedbackVi": "Duy đặt rõ đây là đề xuất, không phải yêu cầu."
+          },
+          "vocabRefs": [
+            "voc_de_xuat_6f42bdc7",
+            "voc_yeu_cau_647fab2c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P011-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Lời đáp lại ý kiến",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Alex chuẩn bị trả lời sau khi đọc phần nhận xét.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Từ nào chỉ lời đáp lại nội dung đã nhận?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phản hồi"
+              },
+              {
+                "id": "o2",
+                "textVi": "Đề xuất"
+              },
+              {
+                "id": "o3",
+                "textVi": "Yêu cầu"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Phản hồi",
+            "feedbackVi": "“Phản hồi” nói từ phía người trả lời, còn hai từ kia có thể là nội dung ban đầu."
+          },
+          "vocabRefs": [
+            "voc_phan_hoi_5df570bc",
+            "voc_y_kien_07915d99",
+            "voc_de_xuat_6f42bdc7",
+            "voc_yeu_cau_647fab2c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P011-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Từ chối phạm vi quá lớn",
+          "learningOutcome": "Chọn cách diễn đạt phù hợp người nhận và kênh giao tiếp.",
+          "visual": {
+            "description": "Alex sửa mở đầu được trước chiều nhưng chưa thể thay số liệu.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào thông báo rõ giới hạn và đề xuất thời điểm khác?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em không sửa gì. Anh đừng gửi thêm góp ý nữa nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chiều nay em sửa phần mở đầu được. Phần số liệu em xin gửi vào sáng mai ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em nhận sửa hết trước chiều dù biết chưa thể làm."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chiều nay em sửa phần mở đầu được. Phần số liệu em xin gửi vào sáng mai ạ.",
+            "feedbackVi": "Câu nêu phần đáp ứng, phần cần lùi, và thời điểm cụ thể."
+          },
+          "vocabRefs": [
+            "voc_gop_y_2110bc1e",
+            "voc_de_xuat_6f42bdc7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "register_judgment"
+        },
+        {
+          "id": "P011-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đặt câu hỏi thay vì suy đoán",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex chưa biết chỉnh số liệu có phải yêu cầu cuối cùng không.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào hỏi đúng mức bắt buộc mà không phủ nhận phản hồi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Anh góp ý nên chắc chắn em không cần xem số liệu nữa ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em tự quyết mục nào bắt buộc, anh khỏi xác nhận ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Anh cho em hỏi thay số liệu là yêu cầu của bản này hay đề xuất để cân nhắc thêm ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Anh cho em hỏi thay số liệu là yêu cầu của bản này hay đề xuất để cân nhắc thêm ạ?",
+            "feedbackVi": "Câu định danh hai khả năng và xin người gửi xác nhận."
+          },
+          "vocabRefs": [
+            "voc_gop_y_2110bc1e",
+            "voc_phan_hoi_5df570bc",
+            "voc_de_xuat_6f42bdc7",
+            "voc_yeu_cau_647fab2c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P011-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi đến người quen cùng vai",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Mai nhờ đọc sáu trang, Alex chỉ kịp hai trang trước cuộc họp.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tin nào giữ phương án làm một phần và đổi sang xưng hô ngang vai?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình xem được hai trang đầu trước họp, phần còn lại mình gửi bạn sau nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dạ anh, em nhận đọc cả sáu trang ngay ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình không đọc trang nào, bạn tự tìm người khác đi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mình xem được hai trang đầu trước họp, phần còn lại mình gửi bạn sau nhé.",
+            "feedbackVi": "Lời đáp định rõ phạm vi và giữ cách gọi hai bạn."
+          },
+          "vocabRefs": [
+            "voc_nho_82bcf9b2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "planId": "node_biz_l1_office_etiquette/P012",
+      "theme": "Phản hồi, từ chối lịch sự",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Điều chỉnh mức độ làm phiền theo lúc, việc và người nhận.",
+      "newVocabIds": [
+        "voc_nho_va_6360c879",
+        "voc_phien_74a15363",
+        "voc_lam_phien_dc009924",
+        "voc_cach_xung_ho_84cc7ae3",
+        "voc_xin_y_kien_a122e9d0",
+        "voc_xin_gop_y_d1f4e6b9",
+        "voc_xin_phep_nghi_7be7c947",
+        "voc_cam_phien_768bad4e"
+      ],
+      "slides": [
+        {
+          "id": "P012-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhờ đúng thời điểm",
+          "learningOutcome": "Điều chỉnh mức độ làm phiền theo lúc, việc và người nhận.",
+          "visual": {
+            "description": "Trưởng nhóm đang họp; đồng nghiệp quen đã trực hộp thư chung.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Anh Duy đang trong buổi họp. Nếu việc chưa gấp thì bạn có thể xin ý kiến sau, hoặc xin góp ý của mình ở chỗ bạn đánh dấu."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Mình sợ làm phiền vì vừa nhờ vả hồi sáng. Cách xưng hô với anh Duy mình vẫn dùng anh–em. Tin “cảm phiền anh xem ngay” có gấp quá không?"
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Nếu chỉ hỏi bản nháp, nói “khi nào tiện” sẽ rõ hơn. Còn xin phép nghỉ thì báo mốc sớm để người phụ trách sắp xếp, không nói mơ hồ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nho_va_6360c879",
+            "voc_phien_74a15363",
+            "voc_lam_phien_dc009924",
+            "voc_cach_xung_ho_84cc7ae3",
+            "voc_xin_y_kien_a122e9d0",
+            "voc_xin_gop_y_d1f4e6b9",
+            "voc_xin_phep_nghi_7be7c947",
+            "voc_cam_phien_768bad4e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P012-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Việc chưa gấp",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Alex chỉ cần nhận xét một đoạn, không có hạn ngay.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mai gợi ý làm gì khi Duy đang họp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đề nghị Duy dừng họp để xem."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đợi hỏi sau hoặc nhờ Mai xem đoạn đã đánh dấu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chuyển yêu cầu thành xin nghỉ không nói mốc."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Đợi hỏi sau hoặc nhờ Mai xem đoạn đã đánh dấu.",
+            "feedbackVi": "Mai đưa hai lựa chọn không làm gián đoạn buổi họp."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P012-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phạm vi của lời nhờ",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Alex chỉ muốn người nhận nhận xét bản nháp, không xin quyết định cuối.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào mô tả sát mục đích đó?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cảm phiền"
+              },
+              {
+                "id": "o2",
+                "textVi": "Xin phép nghỉ"
+              },
+              {
+                "id": "o3",
+                "textVi": "Xin góp ý"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Xin góp ý",
+            "feedbackVi": "“Xin góp ý” nói rõ nội dung cần là nhận xét."
+          },
+          "vocabRefs": [
+            "voc_phien_74a15363",
+            "voc_xin_gop_y_d1f4e6b9",
+            "voc_xin_phep_nghi_7be7c947",
+            "voc_cam_phien_768bad4e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P012-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sửa lời nhờ không gấp",
+          "learningOutcome": "Chọn cách diễn đạt phù hợp người nhận và kênh giao tiếp.",
+          "visual": {
+            "description": "Duy chưa rảnh và Alex không cần câu trả lời ngay.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào bớt áp lực mà vẫn nói đúng việc?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khi nào tiện, anh xem giúp em đoạn em đánh dấu được không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cảm phiền anh xem ngay trong lúc họp nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Anh không cần đọc bản nháp nhưng phải trả lời em ngay."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Khi nào tiện, anh xem giúp em đoạn em đánh dấu được không ạ?",
+            "feedbackVi": "Câu gắn đề nghị với lúc người nhận thu xếp được."
+          },
+          "vocabRefs": [
+            "voc_phien_74a15363",
+            "voc_cam_phien_768bad4e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "register_judgment"
+        },
+        {
+          "id": "P012-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nêu thời điểm của việc gấp",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Lần sau Alex cần xin nghỉ lúc ba giờ trong hôm nay.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chọn câu có thời điểm rõ và hỏi trước thay vì báo đã tự nghỉ.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khi nào tiện thì chắc em nghỉ một lúc nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị cho em xin phép nghỉ từ ba giờ chiều nay được không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Em đã tự nghỉ từ lâu nên chị khỏi xác nhận ạ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chị cho em xin phép nghỉ từ ba giờ chiều nay được không ạ?",
+            "feedbackVi": "Việc sắp xếp ca cần mốc cụ thể; câu vẫn là một yêu cầu chờ trả lời."
+          },
+          "vocabRefs": [
+            "voc_xin_phep_nghi_7be7c947"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P012-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi sang người phụ trách chưa quen",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Alex phải hỏi nhân viên trực một lần đầu và việc cần xử lý trước trưa.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "đồng nghiệp Mai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Lời nhờ nào nêu giới hạn giờ mà không biến thành mệnh lệnh?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phiền xử lý ngay, khỏi cần biết mục nào."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nha, xem hộ mình ngay, mọi người biết mình cần gì mà."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chào anh chị, em cần xác nhận mục này trước trưa. Anh chị cho em hỏi nên liên hệ ai ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chào anh chị, em cần xác nhận mục này trước trưa. Anh chị cho em hỏi nên liên hệ ai ạ?",
+            "feedbackVi": "Câu giải thích lý do thời gian và hỏi đầu mối thích hợp."
+          },
+          "vocabRefs": [
+            "voc_phien_74a15363"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P013",
+      "planId": "node_biz_l1_office_etiquette/P013",
+      "theme": "Tin nhắn và giao tiếp họp",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Chọn lời mở, lời kết và cách từ chối theo người nhận và kênh.",
+      "newVocabIds": [
+        "voc_kinh_gui_68c83fec",
+        "voc_tran_trong_97eb0791",
+        "voc_kinh_chao_baf4ed23",
+        "voc_tu_choi_lich_su_8a656cef",
+        "voc_kinh_mong_ee077e3e",
+        "voc_mong_ea86e1d2",
+        "voc_hy_vong_e977447c",
+        "voc_xin_chan_thanh_df8da119"
+      ],
+      "slides": [
+        {
+          "id": "P013-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Thư từ chối một lời mời",
+          "learningOutcome": "Chọn lời mở, lời kết và cách từ chối theo người nhận và kênh.",
+          "visual": {
+            "description": "Hai bản nháp gửi cho đối tác mới và nhóm nội bộ.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Với thư đầu gửi đối tác, em có thể mở bằng “kính gửi” và khép bằng “trân trọng”. “Kính chào” là cách mở khác trong một số thư giới thiệu."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Để từ chối lịch sự, em định viết “xin chân thành cảm ơn lời mời”. Sau đó nói không tham dự được và hy vọng có dịp khác."
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Được. “Kính mong” dùng khi muốn nhấn lễ độ trong lời đề nghị, nhưng nếu chỉ mong giữ liên lạc thì lời nhẹ hơn cũng hợp."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_kinh_gui_68c83fec",
+            "voc_tran_trong_97eb0791",
+            "voc_kinh_chao_baf4ed23",
+            "voc_tu_choi_lich_su_8a656cef",
+            "voc_kinh_mong_ee077e3e",
+            "voc_mong_ea86e1d2",
+            "voc_hy_vong_e977447c",
+            "voc_xin_chan_thanh_df8da119"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P013-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Trình tự thư",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Bản nháp có phần cảm ơn, thông báo không tham dự và lời hẹn mở.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo đề xuất của Alex, câu cảm ơn nằm ở đâu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trước khi báo không tham dự được."
+              },
+              {
+                "id": "o2",
+                "textVi": "Không có phần cảm ơn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Sau khi đã ký tên và chấm hết."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Trước khi báo không tham dự được.",
+            "feedbackVi": "Alex dùng lời cảm ơn trước rồi mới báo không đi được."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P013-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chức năng trong thư",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Alex chọn lời kết ngay trước chữ ký.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào đã được Duy nêu riêng cho vị trí kết thư?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Kính gửi"
+              },
+              {
+                "id": "o2",
+                "textVi": "Trân trọng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Kính chào"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Trân trọng",
+            "feedbackVi": "Duy dùng “trân trọng” để khép; hai cụm kia giới thiệu ở đầu."
+          },
+          "vocabRefs": [
+            "voc_kinh_gui_68c83fec",
+            "voc_tran_trong_97eb0791",
+            "voc_kinh_chao_baf4ed23"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P013-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Từ chối đối tác mới",
+          "learningOutcome": "Chọn cách diễn đạt phù hợp người nhận và kênh giao tiếp.",
+          "visual": {
+            "description": "Đối tác mời thứ năm, Alex không dự được nhưng muốn giữ liên lạc.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chọn phần nội dung đủ ba ý và phù hợp thư đầu.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thứ năm bận, khỏi chờ nhé. Để khi nào rảnh tính sau."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bên em chắc chắn tham dự, mong anh chị đừng liên lạc thêm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Xin chân thành cảm ơn lời mời. Rất tiếc, bên em không thể tham dự vào thứ năm. Hy vọng hai bên có dịp trao đổi khác."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Xin chân thành cảm ơn lời mời. Rất tiếc, bên em không thể tham dự vào thứ năm. Hy vọng hai bên có dịp trao đổi khác.",
+            "feedbackVi": "Câu vừa cảm ơn, báo giới hạn, vừa mở khả năng gặp lại."
+          },
+          "vocabRefs": [
+            "voc_mong_ea86e1d2",
+            "voc_hy_vong_e977447c",
+            "voc_xin_chan_thanh_df8da119"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "register_judgment"
+        },
+        {
+          "id": "P013-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách mong muốn và lời ép",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex thực sự muốn xin đối tác gửi lịch khác, không đòi trả lời ngay.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào đặt thành lời đề nghị thích hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu có lịch khác phù hợp, mong anh chị gửi giúp em để bên em xem xét ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Kính mong anh chị không thay đổi gì, nhưng gửi em một ngày thay thế."
+              },
+              {
+                "id": "o3",
+                "textVi": "Anh chị phải đổi lịch theo bên em và trả lời ngay."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nếu có lịch khác phù hợp, mong anh chị gửi giúp em để bên em xem xét ạ.",
+            "feedbackVi": "Câu nêu điều kiện lịch khác và không ép người nhận."
+          },
+          "vocabRefs": [
+            "voc_kinh_mong_ee077e3e",
+            "voc_mong_ea86e1d2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P013-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi sang nhóm chat quen",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Mai rủ ăn trưa, Alex bận và có thể hẹn mai.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tin nào chuyển cùng ý từ chối sang kênh quen?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Kính gửi ban lãnh đạo, xin chân thành từ chối bữa trưa của đối tác."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cảm ơn Mai nha, trưa nay mình bận. Mai mình ăn cùng bạn nhé?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ừ, hôm nay mình đi ngay dù đang bận nhé."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cảm ơn Mai nha, trưa nay mình bận. Mai mình ăn cùng bạn nhé?",
+            "feedbackVi": "Tin ngắn, có cách gọi đã quen, vẫn vừa từ chối vừa đưa mốc thay thế."
+          },
+          "vocabRefs": [
+            "voc_kinh_gui_68c83fec",
+            "voc_xin_chan_thanh_df8da119"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P014",
+      "planId": "node_biz_l1_office_etiquette/P014",
+      "theme": "Tin nhắn và giao tiếp họp",
+      "mode": "Tái tạo",
+      "learningOutcome": "Ghi nhận góp ý, mô tả việc xử lý và không nhầm ghi nhận với đồng thuận.",
+      "newVocabIds": [
+        "voc_ghi_nhan_353c0ce2",
+        "voc_tiep_thu_cbeb496e",
+        "voc_xu_ly_f0d278ed",
+        "voc_gop_y_xay_dung_99ccca55",
+        "voc_giai_quyet_def266d3",
+        "voc_thang_than_3f1c59fe",
+        "voc_thong_nhat_5c3196fa",
+        "voc_dong_thuan_163c8ab2"
+      ],
+      "slides": [
+        {
+          "id": "P014-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc lại quyết định cuối buổi",
+          "learningOutcome": "Ghi nhận góp ý, mô tả việc xử lý và không nhầm ghi nhận với đồng thuận.",
+          "visual": {
+            "description": "Biên bản tách ý đã ghi nhận và mục hai bên đã đồng ý.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Cảm ơn em đã góp ý xây dựng và nói thẳng thắn. Anh ghi nhận phần khó đọc; nhóm sẽ xem cách xử lý để giải quyết chỗ vướng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Trong biên bản, em viết nhóm đã tiếp thu góp ý. Nhưng em chưa dùng từ thống nhất hay đồng thuận, vì mình chưa chọn cách sửa ạ."
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Đúng. Hiện chỉ đồng ý xem lại, chưa đồng ý cách sửa cụ thể."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ghi_nhan_353c0ce2",
+            "voc_tiep_thu_cbeb496e",
+            "voc_xu_ly_f0d278ed",
+            "voc_gop_y_xay_dung_99ccca55",
+            "voc_giai_quyet_def266d3",
+            "voc_thang_than_3f1c59fe",
+            "voc_thong_nhat_5c3196fa",
+            "voc_dong_thuan_163c8ab2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P014-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Điều đã chốt",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Có một dòng về hành động tiếp theo.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sau trao đổi, hai người đã đồng ý việc nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thay toàn bộ tài liệu bằng mẫu khác."
+              },
+              {
+                "id": "o2",
+                "textVi": "Giữ nguyên mọi chỗ và không bàn nữa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Xem lại chỗ khó đọc."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Xem lại chỗ khó đọc.",
+            "feedbackVi": "Lời cuối xác nhận xem lại, chưa chốt cách sửa."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P014-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Một phản hồi chưa thành quyết định",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Alex chọn động từ để báo đã nghe ý kiến.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào phù hợp khi chỉ xác nhận mình đã nhận thông tin, chưa nói đồng ý cách làm?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ghi nhận"
+              },
+              {
+                "id": "o2",
+                "textVi": "Đồng thuận"
+              },
+              {
+                "id": "o3",
+                "textVi": "Thống nhất cách sửa"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ghi nhận",
+            "feedbackVi": "“Ghi nhận” cho thấy ý đã được tiếp nhận; chưa khẳng định hai bên cùng chọn giải pháp."
+          },
+          "vocabRefs": [
+            "voc_ghi_nhan_353c0ce2",
+            "voc_thong_nhat_5c3196fa",
+            "voc_dong_thuan_163c8ab2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P014-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thẳng thắn có dẫn chứng",
+          "learningOutcome": "Chọn cách diễn đạt phù hợp người nhận và kênh giao tiếp.",
+          "visual": {
+            "description": "Alex thấy bảng khó đọc vì hai cột thiếu nhãn.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cách góp ý nào chỉ rõ vấn đề mà không đánh giá người làm?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em đã đồng ý toàn bộ, nhưng mọi người phải sửa hết."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em chưa phân biệt được hai cột vì chưa có nhãn. Nhóm mình thử bổ sung tiêu đề được không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ai làm bảng này chắc không biết trình bày gì cả."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Em chưa phân biệt được hai cột vì chưa có nhãn. Nhóm mình thử bổ sung tiêu đề được không ạ?",
+            "feedbackVi": "Câu nêu biểu hiện quan sát được và một đề xuất để bàn."
+          },
+          "vocabRefs": [
+            "voc_thang_than_3f1c59fe"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "register_judgment"
+        },
+        {
+          "id": "P014-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghi bước xử lý",
+          "learningOutcome": "Sắp xếp các mảnh thành câu đúng và phù hợp với mục đích.",
+          "visual": {
+            "description": "Alex cần một câu nối “đã tiếp thu” với “sẽ đưa lựa chọn”.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào dùng tương phản đúng với tình trạng chưa chốt?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhóm đã tiếp thu nên coi như hai bên nhất trí mọi cách sửa."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhóm chưa nhận được ý kiến, nên đã chốt phương án cuối cùng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhóm đã tiếp thu góp ý, nhưng sẽ đưa thêm lựa chọn trước khi chốt cách sửa."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nhóm đã tiếp thu góp ý, nhưng sẽ đưa thêm lựa chọn trước khi chốt cách sửa.",
+            "feedbackVi": "Câu giữ khác biệt giữa tiếp nhận ý và ra quyết định."
+          },
+          "vocabRefs": [
+            "voc_tiep_thu_cbeb496e",
+            "voc_xu_ly_f0d278ed"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "sentence_construction"
+        },
+        {
+          "id": "P014-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi sang buổi sau đã chốt",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Buổi tiếp theo cả nhóm quyết định thêm nhãn vào hai cột trong ngày.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu biên bản nào phản ánh dữ kiện mới?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhóm đã thống nhất thêm nhãn cho hai cột trong ngày."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhóm chỉ ghi nhận ý kiến và không có quyết định nào."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhóm đồng ý xóa toàn bộ hai cột ngay."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nhóm đã thống nhất thêm nhãn cho hai cột trong ngày.",
+            "feedbackVi": "Lần này đã có quyết định cụ thể nên dùng được “thống nhất”."
+          },
+          "vocabRefs": [
+            "voc_ghi_nhan_353c0ce2",
+            "voc_thong_nhat_5c3196fa"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "P015",
+      "planId": "node_biz_l1_office_etiquette/P015",
+      "theme": "Tin nhắn và giao tiếp họp",
+      "mode": "Biến đổi",
+      "learningOutcome": "Chuyển cùng một lời nhờ qua hai quan hệ và giải thích sắc thái bằng chữ.",
+      "newVocabIds": [
+        "voc_lich_su_1135dfdd",
+        "voc_le_phep_3a6caad7",
+        "voc_te_nhi_645f9c23",
+        "voc_than_mat_fb6cc62f",
+        "voc_trang_trong_8a9bb96b",
+        "voc_trang_nghiem_215e82ee",
+        "voc_khach_sao_43143533",
+        "voc_truc_tiep_0e5f2a71"
+      ],
+      "slides": [
+        {
+          "id": "P015-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai phiên bản một lời nhờ",
+          "learningOutcome": "Chuyển cùng một lời nhờ qua hai quan hệ và giải thích sắc thái bằng chữ.",
+          "visual": {
+            "description": "Alex chuẩn bị nhờ Mai và chị Hạnh xem cùng bản nháp trước ba giờ.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn lời nhờ chị Hạnh nghe lịch sự và lễ phép, nhưng đừng khách sáo quá. Còn với Mai, em định nhắn thân mật hơn."
+            },
+            {
+              "speakerId": "scene_partner",
+              "textVi": "Được. Thân mật không có nghĩa thiếu tế nhị. Với cuộc gặp trang trọng, mình dùng lời rõ và vừa đủ; “trang nghiêm” thường tả không khí nghi lễ, không phải yêu cầu của mọi cuộc họp."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ nói trực tiếp việc cần người xem và mốc ba giờ, rồi để người nhận có thể từ chối nếu không tiện."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_lich_su_1135dfdd",
+            "voc_le_phep_3a6caad7",
+            "voc_te_nhi_645f9c23",
+            "voc_than_mat_fb6cc62f",
+            "voc_trang_trong_8a9bb96b",
+            "voc_trang_nghiem_215e82ee",
+            "voc_khach_sao_43143533",
+            "voc_truc_tiep_0e5f2a71"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P015-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Yêu cầu giống nhau",
+          "learningOutcome": "Xác định chi tiết cần thiết từ lượt thoại.",
+          "visual": {
+            "description": "Hai tin khác cách gọi nhưng cùng nội dung công việc.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Việc nào cả Mai và Hạnh đều được nhờ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Duyệt chính thức và gửi ra ngoài ngay."
+              },
+              {
+                "id": "o2",
+                "textVi": "Xem bản nháp trước ba giờ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Sắp một cuộc họp nghi lễ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Xem bản nháp trước ba giờ.",
+            "feedbackVi": "Alex nói điều cần xem và mốc ba giờ, chưa yêu cầu phê duyệt."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P015-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sắc thái theo hoàn cảnh",
+          "learningOutcome": "Chọn từ phù hợp với nghĩa và vai giao tiếp.",
+          "visual": {
+            "description": "Hai thẻ ghi “trang trọng” và “trang nghiêm”.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo lời Duy, từ nào hợp hơn để miêu tả không khí của một nghi lễ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trực tiếp"
+              },
+              {
+                "id": "o2",
+                "textVi": "Thân mật"
+              },
+              {
+                "id": "o3",
+                "textVi": "Trang nghiêm"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Trang nghiêm",
+            "feedbackVi": "Duy phân biệt cách nói trang trọng trong cuộc gặp với không khí trang nghiêm của nghi lễ."
+          },
+          "vocabRefs": [
+            "voc_than_mat_fb6cc62f",
+            "voc_trang_trong_8a9bb96b",
+            "voc_trang_nghiem_215e82ee",
+            "voc_truc_tiep_0e5f2a71"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P015-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn cặp lời nhờ",
+          "learningOutcome": "Chọn cách diễn đạt phù hợp người nhận và kênh giao tiếp.",
+          "visual": {
+            "description": "Mai và Alex đã dùng “mình–bạn”; Hạnh xưng “chị” và gọi Alex là “em”.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cặp nào giữ cùng mốc mà điều chỉnh cách gọi và tiểu từ theo hai quan hệ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mai ơi, xem giúp mình bản nháp trước ba giờ được không bạn? / Chị Hạnh có thể xem giúp em bản nháp trước ba giờ được không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị Mai duyệt bản trước ba giờ ạ. / Hạnh ơi, gửi hết cho mình ngay nha."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mai ơi, xem lúc nào cũng được nhé. / Chị Hạnh duyệt và gửi đối tác ngay ạ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mai ơi, xem giúp mình bản nháp trước ba giờ được không bạn? / Chị Hạnh có thể xem giúp em bản nháp trước ba giờ được không ạ?",
+            "feedbackVi": "Cả hai cùng nhờ xem trước ba giờ, chỉ điều chỉnh quan hệ và mức trang trọng."
+          },
+          "vocabRefs": [
+            "voc_trang_trong_8a9bb96b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "register_judgment"
+        },
+        {
+          "id": "P015-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi sang người ngoài nhóm",
+          "learningOutcome": "Dùng cách diễn đạt đã luyện với dữ kiện hoặc yêu cầu mới.",
+          "visual": {
+            "description": "Đối tác mới chưa quen cách xưng hô của nhóm, chỉ cần xác nhận đã nhận tệp.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex lần đầu gửi tệp cho đối tác và chỉ cần xác nhận họ đã nhận được. Tin nào phù hợp nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chào anh chị, bên em gửi kèm tệp để trao đổi. Anh chị xem và phản hồi nội dung trước ba giờ nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chào anh chị, bên em gửi kèm tệp để trao đổi. Anh chị cho em hỏi mình đã nhận được tệp chưa ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình gửi tệp rồi nha. Nhắn mình xem nhận được chưa nhé."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chào anh chị, bên em gửi kèm tệp để trao đổi. Anh chị cho em hỏi mình đã nhận được tệp chưa ạ?",
+            "feedbackVi": "Lời nhờ nêu đúng việc xác nhận đã nhận tệp và hợp với lần liên hệ đầu."
+          },
+          "vocabRefs": [
+            "voc_lich_su_1135dfdd",
+            "voc_than_mat_fb6cc62f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "transfer"
+        },
+        {
+          "id": "P015-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Viết hai phiên bản và tự đối chiếu",
+          "learningOutcome": "Tự kiểm tra cách diễn đạt trong một yêu cầu mới.",
+          "visual": {
+            "description": "Phiếu cuối ghi thêm một mốc mới và cho phép người nhận đề xuất giờ khác.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "nhân viên văn phòng"
+              },
+              {
+                "id": "scene_partner",
+                "role": "trưởng nhóm Duy"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "summary_score_report_only",
+          "selfAssessment": {
+            "promptVi": "Viết lời nhờ xem một đoạn trước mười giờ cho Mai và cho chị Hạnh. Sau đó viết một câu để người nhận có thể báo không kịp, và giải thích vì sao bạn chọn tiểu từ hoặc cách gọi cho từng người.",
+            "rubricVi": [
+              "Giữ cùng việc và cùng mốc trong hai lời nhờ",
+              "Điều chỉnh cách xưng hô theo quan hệ đã có",
+              "Dùng tiểu từ phù hợp với kênh và người nhận",
+              "Chừa cách báo lại nếu người nhận không thu xếp được"
+            ],
+            "scoring": "unscored"
+          }
+        }
+      ]
+    }
+  ]
+}
