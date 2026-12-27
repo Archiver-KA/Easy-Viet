@@ -98,3 +98,8 @@ The terms in section 3 are measured as follows:
 - Visible display-object count: number of renderer display objects participating in the active scene render traversal; do not count DOM overlays, hidden pooled objects, or the d3-geo map in the Pixi scene count. Report those separately if relevant.
 
 Every benchmark report must include exact device model, OS/build, browser/version, viewport CSS dimensions, DPR, power mode, network profile, scene/manifest hash, cold/warm cache state, run duration, sample count, and measurement tooling. A target becomes a release gate only after a baseline report records reproducible measurements on the stated device class. Provisional targets remain advisory until that evidence exists.
+
+
+## Cross-platform synchronization draft — pending audit
+
+Existing provisional budgets remain unchanged (E4). Compare SVG/DOM and PixiJS using identical fixtures on web/iOS/Android (K3); record actual device, OS, browser/WebView, renderer version, viewport, DPR, scene complexity, cache condition and measurement method. PixiJS adoption remains blocked until benchmark review. Numeric camera/cache/runtime limits require measured fixtures; no benchmark result claimed. Cross-platform acceptance in 32.
