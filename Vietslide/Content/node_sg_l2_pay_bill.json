@@ -1,0 +1,2643 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_sg_l2_pay_bill",
+    "arcId": "arc_coffee_journey",
+    "parentId": "node_sg_l1_cafe_intro",
+    "layer": 2,
+    "cefrLevel": "A2",
+    "accessTier": "PRO",
+    "passThresholdPct": 75,
+    "titleVi": "Tính tiền & Tiền Polymer",
+    "plannedSessions": 7,
+    "plannedSlides": 42,
+    "plannedNewVocabulary": 58,
+    "sceneAssetId": "scene_cafe_counter",
+    "characterAssetIds": [
+      "co_lan",
+      "alex"
+    ],
+    "propAssetIds": [
+      "prop_money_50k",
+      "prop_money_20k",
+      "prop_receipt"
+    ]
+  },
+  "authoringNotes": {
+    "audio": "Deferred; no URLs or generated audio are included.",
+    "visuals": "Matrix asset IDs are referenced only as unverified production briefs.",
+    "vocabulary": "New IDs follow the catalog assignments; all content remains draft.",
+    "assessment": "Each session has scene reading, dialogue response, exact vocabulary retrieval, contextual inference, sentence building, and transfer. Final slide is a report-only summary placeholder with no score claim.",
+    "runtimeAlignment": "Interaction payloads are draft authoring data; runtime mapping and specialist review remain pending."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_sg_l2_pay_bill/P001",
+      "theme": "Đọc giá tiền",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nghe và đọc tổng giá, phân biệt các cách gọi đơn vị tiền.",
+      "newVocabIds": [
+        "voc_tinh_tien_d9e8f860",
+        "voc_bao_nhieu_tien_702df477",
+        "voc_nghin_351ff7e8",
+        "voc_ngan_20bef9d8",
+        "voc_dong_58c431ca",
+        "voc_tien_mat_b13fc641",
+        "voc_tien_le_92dfe5aa",
+        "voc_tien_chan_9e517593"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc giá tiền: Gặp trong cảnh",
+          "learningOutcome": "Nghe và đọc tổng giá, phân biệt các cách gọi đơn vị tiền. Gặp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Đọc giá tiền: gặp trong cảnh tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em tính tiền. Hai món này bao nhiêu tiền ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Tổng cộng ba mươi nghìn đồng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Ba mươi nghìn hay ba mươi ngàn đồng ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Đúng rồi, em có thể trả tiền mặt."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Em có tiền lẻ không? Nếu chỉ có tiền chẵn, cô sẽ thối lại."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tinh_tien_d9e8f860",
+            "voc_tien_le_92dfe5aa"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc giá tiền: Đọc lượt lời",
+          "learningOutcome": "Nghe và đọc tổng giá, phân biệt các cách gọi đơn vị tiền. Đọc lượt lời.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Đọc giá tiền: đọc lượt lời tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em tính tiền. Hai món này bao nhiêu tiền ạ?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Cho em tính tiền. Hai món này bao nhiêu tiền ạ?”, câu đáp nào xuất hiện trong cảnh “Đọc giá tiền”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tổng cộng ba mươi nghìn đồng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ba mươi nghìn hay ba mươi ngàn đồng ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đúng rồi, em có thể trả tiền mặt."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tổng cộng ba mươi nghìn đồng.",
+            "feedbackVi": "cô Lan đáp: “Tổng cộng ba mươi nghìn đồng.”. Câu này tiếp nối lượt lời trước."
+          },
+          "vocabRefs": [
+            "voc_bao_nhieu_tien_702df477",
+            "voc_tien_chan_9e517593"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc giá tiền: Tìm từ khóa",
+          "learningOutcome": "Nghe và đọc tổng giá, phân biệt các cách gọi đơn vị tiền. Tìm từ khóa.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Đọc giá tiền: tìm từ khóa tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Hai món này bao nhiêu tiền? Em muốn tính tiền."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Hai món này bao nhiêu tiền? Em muốn tính tiền.”, từ/cụm nào thuộc từ mới của phiên “Đọc giá tiền” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "ngàn"
+              },
+              {
+                "id": "o2",
+                "textVi": "tính tiền"
+              },
+              {
+                "id": "o3",
+                "textVi": "nghìn"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "tính tiền",
+            "feedbackVi": "Từ/cụm “tính tiền” xuất hiện trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_nghin_351ff7e8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Đọc giá tiền: Hiểu chi tiết",
+          "learningOutcome": "Nghe và đọc tổng giá, phân biệt các cách gọi đơn vị tiền. Hiểu chi tiết.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Đọc giá tiền: hiểu chi tiết tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Ba mươi nghìn hay ba mươi ngàn đồng ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Đúng rồi, em có thể trả tiền mặt."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Dựa vào lượt cuối “Đúng rồi, em có thể trả tiền mặt.”, kết luận nào khớp với tình huống “Đọc giá tiền”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô Lan nói Alex phải trả bằng thẻ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô Lan hủy khoản tiền và không nhận thanh toán."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô Lan xác nhận số tiền và nói Alex có thể trả bằng tiền mặt."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cô Lan xác nhận số tiền và nói Alex có thể trả bằng tiền mặt.",
+            "feedbackVi": "Lượt cuối xác nhận câu hỏi rồi cho phép trả bằng tiền mặt."
+          },
+          "vocabRefs": [
+            "voc_ngan_20bef9d8"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc giá tiền: Lắp câu",
+          "learningOutcome": "Nghe và đọc tổng giá, phân biệt các cách gọi đơn vị tiền. Lắp câu.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Đọc giá tiền: lắp câu tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tổng cộng ba mươi nghìn đồng."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Xếp các từ thành câu tự nhiên để hỏi hoặc xác nhận số tiền.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tổng cộng ba mươi nghìn đồng."
+              },
+              {
+                "id": "o2",
+                "textVi": "cộng ba mươi nghìn đồng. Tổng"
+              },
+              {
+                "id": "o3",
+                "textVi": "đồng. nghìn mươi ba cộng Tổng"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tổng cộng ba mươi nghìn đồng.",
+            "feedbackVi": "Câu đúng là “Tổng cộng ba mươi nghìn đồng.”; trật tự này giữ đúng ý trong tình huống."
+          },
+          "vocabRefs": [
+            "voc_dong_58c431ca"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Đọc giá tiền: Đổi tình huống",
+          "learningOutcome": "Nghe và đọc tổng giá, phân biệt các cách gọi đơn vị tiền. Đổi tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Đọc giá tiền: đổi tình huống tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tổng cộng bốn mươi nghìn đồng phải không ạ?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Quán báo giá bốn mươi nghìn cho hai món. Câu nào hỏi lại tổng tiền lịch sự?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tổng cộng bốn mươi giờ đồng hồ phải không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Tổng cộng bốn mươi nghìn đồng phải không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Tổng cộng bốn mươi cây số phải không ạ?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Tổng cộng bốn mươi nghìn đồng phải không ạ?",
+            "feedbackVi": "Câu giữ đúng số tiền và đơn vị đồng khi xác nhận giá."
+          },
+          "vocabRefs": [
+            "voc_tien_mat_b13fc641"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_sg_l2_pay_bill/P002",
+      "theme": "Đọc giá tiền",
+      "mode": "Tái tạo",
+      "learningOutcome": "Nhớ lại số tiền cần trả và cách nhận tiền thối.",
+      "newVocabIds": [
+        "voc_tien_thoi_b86ea329",
+        "voc_tien_tra_lai_e63c1f24",
+        "voc_thanh_toan_71816be4",
+        "voc_hoa_don_176a175b",
+        "voc_tong_cong_24cdd150",
+        "voc_gia_e72a10d4",
+        "voc_gia_tien_678f1b98",
+        "voc_menh_gia_aabf7938"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc giá tiền: Gặp trong cảnh",
+          "learningOutcome": "Nhớ lại số tiền cần trả và cách nhận tiền thối. Gặp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Đọc giá tiền: gặp trong cảnh tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em đưa cô năm mươi nghìn đồng."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Tiền thối của em là hai mươi nghìn đồng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ghi tổng cộng ba mươi nghìn trên hóa đơn giúp em."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô thanh toán và đưa tiền trả lại nhé."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô kiểm tra mệnh giá tờ em đưa rồi trả lại hai mươi nghìn đồng."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tien_thoi_b86ea329",
+            "voc_gia_tien_678f1b98"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc giá tiền: Đọc lượt lời",
+          "learningOutcome": "Nhớ lại số tiền cần trả và cách nhận tiền thối. Đọc lượt lời.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Đọc giá tiền: đọc lượt lời tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em đưa cô năm mươi nghìn đồng."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Em đưa cô năm mươi nghìn đồng.”, câu đáp nào xuất hiện trong cảnh “Đọc giá tiền”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô ghi tổng cộng ba mươi nghìn trên hóa đơn giúp em."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô thanh toán và đưa tiền trả lại nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tiền thối của em là hai mươi nghìn đồng."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Tiền thối của em là hai mươi nghìn đồng.",
+            "feedbackVi": "cô Lan đáp: “Tiền thối của em là hai mươi nghìn đồng.”. Câu này tiếp nối lượt lời trước."
+          },
+          "vocabRefs": [
+            "voc_tien_tra_lai_e63c1f24",
+            "voc_menh_gia_aabf7938"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc giá tiền: Tìm từ khóa",
+          "learningOutcome": "Nhớ lại số tiền cần trả và cách nhận tiền thối. Tìm từ khóa.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Đọc giá tiền: tìm từ khóa tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Đây là tiền thối của em; tổng cộng ba mươi nghìn."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Đây là tiền thối của em; tổng cộng ba mươi nghìn.”, từ/cụm nào thuộc từ mới của phiên “Đọc giá tiền” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "tiền thối"
+              },
+              {
+                "id": "o2",
+                "textVi": "tiền trả lại"
+              },
+              {
+                "id": "o3",
+                "textVi": "thanh toán"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "tiền thối",
+            "feedbackVi": "Từ/cụm “tiền thối” xuất hiện trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_thanh_toan_71816be4"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Đọc giá tiền: Hiểu chi tiết",
+          "learningOutcome": "Nhớ lại số tiền cần trả và cách nhận tiền thối. Hiểu chi tiết.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Đọc giá tiền: hiểu chi tiết tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ghi tổng cộng ba mươi nghìn trên hóa đơn giúp em."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô thanh toán và đưa tiền trả lại nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Dựa vào lượt cuối “Cô thanh toán và đưa tiền trả lại nhé.”, kết luận nào khớp với tình huống “Đọc giá tiền”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô Lan sẽ giữ lại toàn bộ tiền mà không trả lại."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô Lan sẽ thanh toán và đưa tiền thối cho Alex."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô Lan sẽ đưa Alex thêm một hóa đơn khác."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cô Lan sẽ thanh toán và đưa tiền thối cho Alex.",
+            "feedbackVi": "Câu cuối nói cô Lan sẽ thanh toán rồi đưa tiền trả lại."
+          },
+          "vocabRefs": [
+            "voc_hoa_don_176a175b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc giá tiền: Lắp câu",
+          "learningOutcome": "Nhớ lại số tiền cần trả và cách nhận tiền thối. Lắp câu.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Đọc giá tiền: lắp câu tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em nhận hai mươi nghìn tiền thối."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Xếp các từ thành câu tự nhiên để hỏi hoặc xác nhận số tiền.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "nhận hai mươi nghìn tiền thối. Em"
+              },
+              {
+                "id": "o2",
+                "textVi": "thối. tiền nghìn mươi hai nhận Em"
+              },
+              {
+                "id": "o3",
+                "textVi": "Em nhận hai mươi nghìn tiền thối."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Em nhận hai mươi nghìn tiền thối.",
+            "feedbackVi": "Câu đúng là “Em nhận hai mươi nghìn tiền thối.”; trật tự này giữ đúng ý trong tình huống."
+          },
+          "vocabRefs": [
+            "voc_tong_cong_24cdd150"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Đọc giá tiền: Đổi tình huống",
+          "learningOutcome": "Nhớ lại số tiền cần trả và cách nhận tiền thối. Đổi tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Đọc giá tiền: đổi tình huống tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em nhận lại hai mươi nghìn đồng, đúng không ạ?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex đưa năm mươi nghìn cho hóa đơn ba mươi nghìn. Câu nào kiểm tra tiền thối?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em nhận lại hai mươi nghìn đồng, đúng không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Em nhận lại năm mươi nghìn đồng, đúng không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Em nhận lại ba mươi nghìn đồng, đúng không ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em nhận lại hai mươi nghìn đồng, đúng không ạ?",
+            "feedbackVi": "Tiền thối là phần chênh giữa 50.000 và 30.000: 20.000 đồng."
+          },
+          "vocabRefs": [
+            "voc_gia_e72a10d4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_sg_l2_pay_bill/P003",
+      "theme": "Tiền mặt và mệnh giá",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện tờ tiền, ví tiền và thao tác đổi/trả tiền.",
+      "newVocabIds": [
+        "voc_to_tien_50d1efa6",
+        "voc_tien_giay_06e620cd",
+        "voc_bao_nhieu_22d4dc6d",
+        "voc_vi_tien_6ae7b6c0",
+        "voc_tui_baf41c76",
+        "voc_tien_po_li_me_eb4fcfde",
+        "voc_doi_tien_d0b88b8a",
+        "voc_tra_tien_799d984c"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tiền mặt và mệnh giá: Gặp trong cảnh",
+          "learningOutcome": "Nhận diện tờ tiền, ví tiền và thao tác đổi/trả tiền. Gặp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Tiền mặt và mệnh giá: gặp trong cảnh tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Trong ví em có một tờ tiền giấy."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Em muốn đổi tiền hay trả tiền bằng tiền pô-li-me?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em đếm tiền trong túi rồi trả bằng tiền mặt."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Được, cô nhận tiền nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Ví tiền của em ở trong túi; để em lấy ra nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_to_tien_50d1efa6",
+            "voc_doi_tien_d0b88b8a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tiền mặt và mệnh giá: Đọc lượt lời",
+          "learningOutcome": "Nhận diện tờ tiền, ví tiền và thao tác đổi/trả tiền. Đọc lượt lời.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Tiền mặt và mệnh giá: đọc lượt lời tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Trong ví em có một tờ tiền giấy."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Trong ví em có một tờ tiền giấy.”, câu đáp nào xuất hiện trong cảnh “Tiền mặt và mệnh giá”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em đếm tiền trong túi rồi trả bằng tiền mặt."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em muốn đổi tiền hay trả tiền bằng tiền pô-li-me?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Được, cô nhận tiền nhé."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Em muốn đổi tiền hay trả tiền bằng tiền pô-li-me?",
+            "feedbackVi": "cô Lan đáp: “Em muốn đổi tiền hay trả tiền bằng tiền pô-li-me?”. Câu này tiếp nối lượt lời trước."
+          },
+          "vocabRefs": [
+            "voc_tien_giay_06e620cd",
+            "voc_tra_tien_799d984c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tiền mặt và mệnh giá: Tìm từ khóa",
+          "learningOutcome": "Nhận diện tờ tiền, ví tiền và thao tác đổi/trả tiền. Tìm từ khóa.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Tiền mặt và mệnh giá: tìm từ khóa tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em đếm tờ tiền trong ví rồi trả tiền."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Em đếm tờ tiền trong ví rồi trả tiền.”, từ/cụm nào thuộc từ mới của phiên “Tiền mặt và mệnh giá” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "tiền giấy"
+              },
+              {
+                "id": "o2",
+                "textVi": "bao nhiêu"
+              },
+              {
+                "id": "o3",
+                "textVi": "tờ tiền"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "tờ tiền",
+            "feedbackVi": "Từ/cụm “tờ tiền” xuất hiện trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_bao_nhieu_22d4dc6d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Tiền mặt và mệnh giá: Hiểu chi tiết",
+          "learningOutcome": "Nhận diện tờ tiền, ví tiền và thao tác đổi/trả tiền. Hiểu chi tiết.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Tiền mặt và mệnh giá: hiểu chi tiết tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em đếm tiền trong túi rồi trả bằng tiền mặt."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Được, cô nhận tiền nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Dựa vào lượt cuối “Được, cô nhận tiền nhé.”, kết luận nào khớp với tình huống “Tiền mặt và mệnh giá”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô Lan đồng ý nhận tiền của Alex."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô Lan từ chối nhận tiền."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô Lan yêu cầu Alex cất tiền vào ví."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô Lan đồng ý nhận tiền của Alex.",
+            "feedbackVi": "Lượt cuối “Được, cô nhận tiền nhé” là xác nhận nhận tiền."
+          },
+          "vocabRefs": [
+            "voc_vi_tien_6ae7b6c0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tiền mặt và mệnh giá: Lắp câu",
+          "learningOutcome": "Nhận diện tờ tiền, ví tiền và thao tác đổi/trả tiền. Lắp câu.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Tiền mặt và mệnh giá: lắp câu tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em đổi tiền ở quầy này."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Xếp các từ thành câu tự nhiên để hỏi hoặc xác nhận số tiền.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "đổi tiền ở quầy này. Em"
+              },
+              {
+                "id": "o2",
+                "textVi": "Em đổi tiền ở quầy này."
+              },
+              {
+                "id": "o3",
+                "textVi": "này. quầy ở tiền đổi Em"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Em đổi tiền ở quầy này.",
+            "feedbackVi": "Câu đúng là “Em đổi tiền ở quầy này.”; trật tự này giữ đúng ý trong tình huống."
+          },
+          "vocabRefs": [
+            "voc_tui_baf41c76"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Tiền mặt và mệnh giá: Đổi tình huống",
+          "learningOutcome": "Nhận diện tờ tiền, ví tiền và thao tác đổi/trả tiền. Đổi tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Tiền mặt và mệnh giá: đổi tình huống tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cô đổi giúp em tờ tiền này được không?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex chỉ có tiền giấy, muốn đổi một tờ tiền. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô đếm giúp em con đường này được không?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô đổi giúp em giờ trong đồng hồ được không?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô đổi giúp em tờ tiền này được không?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cô đổi giúp em tờ tiền này được không?",
+            "feedbackVi": "Câu hỏi dùng “đổi” với tờ tiền, đúng tình huống đổi tiền."
+          },
+          "vocabRefs": [
+            "voc_tien_po_li_me_eb4fcfde"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_sg_l2_pay_bill/P004",
+      "theme": "Tiền mặt và mệnh giá",
+      "mode": "Tái tạo",
+      "learningOutcome": "Đếm tiền, phát hiện thừa thiếu và kiểm tra lại.",
+      "newVocabIds": [
+        "voc_nhan_tien_8e160848",
+        "voc_dem_tien_59f819d0",
+        "voc_thua_ff9006bd",
+        "voc_thieu_3c322c00",
+        "voc_chinh_xac_775f1903",
+        "voc_nham_aa63bbdb",
+        "voc_sai_d91c9790",
+        "voc_dung_eeffd2c9",
+        "voc_kiem_tra_f09449d4"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tiền mặt và mệnh giá: Gặp trong cảnh",
+          "learningOutcome": "Đếm tiền, phát hiện thừa thiếu và kiểm tra lại. Gặp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Tiền mặt và mệnh giá: gặp trong cảnh tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em nhận tiền rồi, để em đếm lại."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Em kiểm tra xem có thừa hay thiếu không."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Số tiền này chính xác, không nhầm và không sai."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Đúng rồi, em đếm lại cho chắc nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nhan_tien_8e160848",
+            "voc_sai_d91c9790"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tiền mặt và mệnh giá: Đọc lượt lời",
+          "learningOutcome": "Đếm tiền, phát hiện thừa thiếu và kiểm tra lại. Đọc lượt lời.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Tiền mặt và mệnh giá: đọc lượt lời tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em nhận tiền rồi, để em đếm lại."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Em nhận tiền rồi, để em đếm lại.”, câu đáp nào xuất hiện trong cảnh “Tiền mặt và mệnh giá”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em kiểm tra xem có thừa hay thiếu không."
+              },
+              {
+                "id": "o2",
+                "textVi": "Số tiền này chính xác, không nhầm và không sai."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đúng rồi, em đếm lại cho chắc nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em kiểm tra xem có thừa hay thiếu không.",
+            "feedbackVi": "cô Lan đáp: “Em kiểm tra xem có thừa hay thiếu không.”. Câu này tiếp nối lượt lời trước."
+          },
+          "vocabRefs": [
+            "voc_dem_tien_59f819d0",
+            "voc_dung_eeffd2c9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tiền mặt và mệnh giá: Tìm từ khóa",
+          "learningOutcome": "Đếm tiền, phát hiện thừa thiếu và kiểm tra lại. Tìm từ khóa.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Tiền mặt và mệnh giá: tìm từ khóa tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em nhận tiền rồi, để em đếm lại."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Em nhận tiền rồi, để em đếm lại.”, từ/cụm nào thuộc từ mới của phiên “Tiền mặt và mệnh giá” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "đếm tiền"
+              },
+              {
+                "id": "o2",
+                "textVi": "nhận tiền"
+              },
+              {
+                "id": "o3",
+                "textVi": "thừa"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "nhận tiền",
+            "feedbackVi": "Từ/cụm “nhận tiền” xuất hiện trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_thua_ff9006bd",
+            "voc_kiem_tra_f09449d4"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Tiền mặt và mệnh giá: Hiểu chi tiết",
+          "learningOutcome": "Đếm tiền, phát hiện thừa thiếu và kiểm tra lại. Hiểu chi tiết.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Tiền mặt và mệnh giá: hiểu chi tiết tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Số tiền này chính xác, không nhầm và không sai."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Đúng rồi, em đếm lại cho chắc nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Dựa vào lượt cuối “Đúng rồi, em đếm lại cho chắc nhé.”, kết luận nào khớp với tình huống “Tiền mặt và mệnh giá”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô Lan bảo Alex không cần đếm tiền."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô Lan kết luận số tiền bị thiếu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô Lan nhắc Alex đếm lại tiền cho chắc."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cô Lan nhắc Alex đếm lại tiền cho chắc.",
+            "feedbackVi": "Câu cuối khuyến khích đếm lại; không khẳng định tiền thừa hay thiếu."
+          },
+          "vocabRefs": [
+            "voc_thieu_3c322c00"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tiền mặt và mệnh giá: Lắp câu",
+          "learningOutcome": "Đếm tiền, phát hiện thừa thiếu và kiểm tra lại. Lắp câu.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Tiền mặt và mệnh giá: lắp câu tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em kiểm tra số tiền cho chính xác."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Xếp các từ thành câu tự nhiên để hỏi hoặc xác nhận số tiền.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em kiểm tra số tiền cho chính xác."
+              },
+              {
+                "id": "o2",
+                "textVi": "kiểm tra số tiền cho chính xác. Em"
+              },
+              {
+                "id": "o3",
+                "textVi": "xác. chính cho tiền số tra kiểm Em"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em kiểm tra số tiền cho chính xác.",
+            "feedbackVi": "Câu đúng là “Em kiểm tra số tiền cho chính xác.”; trật tự này giữ đúng ý trong tình huống."
+          },
+          "vocabRefs": [
+            "voc_chinh_xac_775f1903"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Tiền mặt và mệnh giá: Đổi tình huống",
+          "learningOutcome": "Đếm tiền, phát hiện thừa thiếu và kiểm tra lại. Đổi tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Tiền mặt và mệnh giá: đổi tình huống tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em kiểm tra lại số tiền vì có thể đang thiếu."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex thấy số tiền có vẻ thiếu và muốn kiểm tra lại. Câu nào lịch sự?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em xác nhận số tiền thừa dù chưa đếm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em kiểm tra lại số tiền vì có thể đang thiếu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em nói số tiền chính xác mà không cần kiểm tra."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Em kiểm tra lại số tiền vì có thể đang thiếu.",
+            "feedbackVi": "Câu nêu nghi vấn thiếu và đề nghị kiểm tra trước khi kết luận."
+          },
+          "vocabRefs": [
+            "voc_nham_aa63bbdb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_sg_l2_pay_bill/P005",
+      "theme": "Hóa đơn và tiền thối",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đối chiếu xác nhận, quầy, biên lai và chương trình giảm giá.",
+      "newVocabIds": [
+        "voc_xac_nhan_4b95cfb0",
+        "voc_quay_thu_ngan_2890bbef",
+        "voc_thu_ngan_9d08b2cf",
+        "voc_may_tinh_tien_090f92fd",
+        "voc_bien_lai_05518796",
+        "voc_phieu_tinh_tien_58eff51b",
+        "voc_giam_gia_22860106",
+        "voc_khuyen_mai_b218cc7e"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hóa đơn và tiền thối: Gặp trong cảnh",
+          "learningOutcome": "Đối chiếu xác nhận, quầy, biên lai và chương trình giảm giá. Gặp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Hóa đơn và tiền thối: gặp trong cảnh tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị xác nhận hóa đơn ở quầy thu ngân giúp em."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Máy tính tiền in biên lai và phiếu tính tiền đây."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Món này có giảm giá hay khuyến mãi không ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Có, hóa đơn đã ghi mức giảm giá."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_xac_nhan_4b95cfb0",
+            "voc_giam_gia_22860106"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hóa đơn và tiền thối: Đọc lượt lời",
+          "learningOutcome": "Đối chiếu xác nhận, quầy, biên lai và chương trình giảm giá. Đọc lượt lời.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Hóa đơn và tiền thối: đọc lượt lời tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị xác nhận hóa đơn ở quầy thu ngân giúp em."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Chị xác nhận hóa đơn ở quầy thu ngân giúp em.”, câu đáp nào xuất hiện trong cảnh “Hóa đơn và tiền thối”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Món này có giảm giá hay khuyến mãi không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Có, hóa đơn đã ghi mức giảm giá."
+              },
+              {
+                "id": "o3",
+                "textVi": "Máy tính tiền in biên lai và phiếu tính tiền đây."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Máy tính tiền in biên lai và phiếu tính tiền đây.",
+            "feedbackVi": "cô Lan đáp: “Máy tính tiền in biên lai và phiếu tính tiền đây.”. Câu này tiếp nối lượt lời trước."
+          },
+          "vocabRefs": [
+            "voc_quay_thu_ngan_2890bbef",
+            "voc_khuyen_mai_b218cc7e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hóa đơn và tiền thối: Tìm từ khóa",
+          "learningOutcome": "Đối chiếu xác nhận, quầy, biên lai và chương trình giảm giá. Tìm từ khóa.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Hóa đơn và tiền thối: tìm từ khóa tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em xác nhận hóa đơn tại quầy thu ngân."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Em xác nhận hóa đơn tại quầy thu ngân.”, từ/cụm nào thuộc từ mới của phiên “Hóa đơn và tiền thối” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "xác nhận"
+              },
+              {
+                "id": "o2",
+                "textVi": "máy tính tiền"
+              },
+              {
+                "id": "o3",
+                "textVi": "biên lai"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "xác nhận",
+            "feedbackVi": "Từ/cụm “xác nhận” xuất hiện trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_thu_ngan_9d08b2cf"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Hóa đơn và tiền thối: Hiểu chi tiết",
+          "learningOutcome": "Đối chiếu xác nhận, quầy, biên lai và chương trình giảm giá. Hiểu chi tiết.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Hóa đơn và tiền thối: hiểu chi tiết tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Món này có giảm giá hay khuyến mãi không ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Có, hóa đơn đã ghi mức giảm giá."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Dựa vào lượt cuối “Có, hóa đơn đã ghi mức giảm giá.”, kết luận nào khớp với tình huống “Hóa đơn và tiền thối”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hóa đơn không ghi giảm giá."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hóa đơn đã ghi mức giảm giá."
+              },
+              {
+                "id": "o3",
+                "textVi": "Khuyến mãi chỉ được ghi trên bản đồ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Hóa đơn đã ghi mức giảm giá.",
+            "feedbackVi": "Cô Lan đáp có giảm giá và nói mức giảm đã ghi trên hóa đơn."
+          },
+          "vocabRefs": [
+            "voc_may_tinh_tien_090f92fd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hóa đơn và tiền thối: Lắp câu",
+          "learningOutcome": "Đối chiếu xác nhận, quầy, biên lai và chương trình giảm giá. Lắp câu.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Hóa đơn và tiền thối: lắp câu tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị xác nhận hóa đơn giúp em."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Xếp các từ thành câu tự nhiên để hỏi hoặc xác nhận số tiền.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "xác nhận hóa đơn giúp em. Chị"
+              },
+              {
+                "id": "o2",
+                "textVi": "em. giúp đơn hóa nhận xác Chị"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị xác nhận hóa đơn giúp em."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chị xác nhận hóa đơn giúp em.",
+            "feedbackVi": "Câu đúng là “Chị xác nhận hóa đơn giúp em.”; trật tự này giữ đúng ý trong tình huống."
+          },
+          "vocabRefs": [
+            "voc_bien_lai_05518796"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Hóa đơn và tiền thối: Đổi tình huống",
+          "learningOutcome": "Đối chiếu xác nhận, quầy, biên lai và chương trình giảm giá. Đổi tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Hóa đơn và tiền thối: đổi tình huống tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mức giảm giá đã được ghi trên biên lai chưa ạ?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn xác nhận giảm giá trên biên lai. Câu nào hỏi rõ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mức giảm giá đã được ghi trên biên lai chưa ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Phí phục vụ đã biến mất khỏi đồng hồ chưa ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Quầy thu ngân có bán thuốc không ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mức giảm giá đã được ghi trên biên lai chưa ạ?",
+            "feedbackVi": "Câu nhắm đúng mục cần đối chiếu: giảm giá trên biên lai."
+          },
+          "vocabRefs": [
+            "voc_phieu_tinh_tien_58eff51b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_sg_l2_pay_bill/P006",
+      "theme": "Hóa đơn và tiền thối",
+      "mode": "Tái tạo",
+      "learningOutcome": "Kiểm tra phí, thuế và cách chia khoản thanh toán.",
+      "newVocabIds": [
+        "voc_phu_phi_bf952e1f",
+        "voc_phi_phuc_vu_00e773e1",
+        "voc_thue_95dd74a9",
+        "voc_gia_niem_yet_e4113c80",
+        "voc_mien_phi_4d514b8b",
+        "voc_chia_tien_1b8ed020",
+        "voc_tra_chung_d7dd7cf9",
+        "voc_tra_rieng_6d5a3d42"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hóa đơn và tiền thối: Gặp trong cảnh",
+          "learningOutcome": "Kiểm tra phí, thuế và cách chia khoản thanh toán. Gặp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Hóa đơn và tiền thối: gặp trong cảnh tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Giá niêm yết đã gồm thuế chưa cô?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Có phụ phí và phí phục vụ nhỏ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Món miễn phí này mình chia tiền riêng hay trả chung?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô sẽ ghi rõ các khoản trên hóa đơn."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Món miễn phí không tính tiền; hai món còn lại chúng em trả riêng được không cô?"
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_phu_phi_bf952e1f",
+            "voc_tra_chung_d7dd7cf9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hóa đơn và tiền thối: Đọc lượt lời",
+          "learningOutcome": "Kiểm tra phí, thuế và cách chia khoản thanh toán. Đọc lượt lời.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Hóa đơn và tiền thối: đọc lượt lời tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Giá niêm yết đã gồm thuế chưa cô?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Giá niêm yết đã gồm thuế chưa cô?”, câu đáp nào xuất hiện trong cảnh “Hóa đơn và tiền thối”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Món miễn phí này mình chia tiền riêng hay trả chung?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Có phụ phí và phí phục vụ nhỏ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô sẽ ghi rõ các khoản trên hóa đơn."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Có phụ phí và phí phục vụ nhỏ.",
+            "feedbackVi": "cô Lan đáp: “Có phụ phí và phí phục vụ nhỏ.”. Câu này tiếp nối lượt lời trước."
+          },
+          "vocabRefs": [
+            "voc_phi_phuc_vu_00e773e1",
+            "voc_tra_rieng_6d5a3d42"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hóa đơn và tiền thối: Tìm từ khóa",
+          "learningOutcome": "Kiểm tra phí, thuế và cách chia khoản thanh toán. Tìm từ khóa.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Hóa đơn và tiền thối: tìm từ khóa tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Giá niêm yết có phụ phí không?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Giá niêm yết có phụ phí không?”, từ/cụm nào thuộc từ mới của phiên “Hóa đơn và tiền thối” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "phí phục vụ"
+              },
+              {
+                "id": "o2",
+                "textVi": "thuế"
+              },
+              {
+                "id": "o3",
+                "textVi": "phụ phí"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "phụ phí",
+            "feedbackVi": "Từ/cụm “phụ phí” xuất hiện trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_thue_95dd74a9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Hóa đơn và tiền thối: Hiểu chi tiết",
+          "learningOutcome": "Kiểm tra phí, thuế và cách chia khoản thanh toán. Hiểu chi tiết.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Hóa đơn và tiền thối: hiểu chi tiết tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Món miễn phí này mình chia tiền riêng hay trả chung?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô sẽ ghi rõ các khoản trên hóa đơn."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Dựa vào lượt cuối “Cô sẽ ghi rõ các khoản trên hóa đơn.”, kết luận nào khớp với tình huống “Hóa đơn và tiền thối”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô Lan sẽ ghi rõ các khoản phụ phí và phí phục vụ trên hóa đơn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô Lan sẽ bỏ mọi khoản phí khỏi hóa đơn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô Lan sẽ ghi phí vào lịch hẹn."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cô Lan sẽ ghi rõ các khoản phụ phí và phí phục vụ trên hóa đơn.",
+            "feedbackVi": "Lượt cuối hứa ghi rõ các khoản tiền trên hóa đơn."
+          },
+          "vocabRefs": [
+            "voc_gia_niem_yet_e4113c80"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hóa đơn và tiền thối: Lắp câu",
+          "learningOutcome": "Kiểm tra phí, thuế và cách chia khoản thanh toán. Lắp câu.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Hóa đơn và tiền thối: lắp câu tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mình chia tiền riêng nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Xếp các từ thành câu tự nhiên để hỏi hoặc xác nhận số tiền.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "chia tiền riêng nhé. Mình"
+              },
+              {
+                "id": "o2",
+                "textVi": "Mình chia tiền riêng nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "nhé. riêng tiền chia Mình"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mình chia tiền riêng nhé.",
+            "feedbackVi": "Câu đúng là “Mình chia tiền riêng nhé.”; trật tự này giữ đúng ý trong tình huống."
+          },
+          "vocabRefs": [
+            "voc_mien_phi_4d514b8b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Hóa đơn và tiền thối: Đổi tình huống",
+          "learningOutcome": "Kiểm tra phí, thuế và cách chia khoản thanh toán. Đổi tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Hóa đơn và tiền thối: đổi tình huống tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mình chia tiền riêng và kiểm tra phụ phí nhé?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Hai người muốn chia hóa đơn và làm rõ phí. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình trả chung nhưng bỏ qua mọi khoản phí."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mình tính phụ phí bằng số phút trong đồng hồ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình chia tiền riêng và kiểm tra phụ phí nhé?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mình chia tiền riêng và kiểm tra phụ phí nhé?",
+            "feedbackVi": "Câu vừa chọn cách chia riêng vừa đề nghị kiểm tra phụ phí."
+          },
+          "vocabRefs": [
+            "voc_chia_tien_1b8ed020"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_sg_l2_pay_bill/P007",
+      "theme": "Thanh toán, xác nhận sai lệch",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Xác nhận số tiền, khoản nợ và cách thanh toán.",
+      "newVocabIds": [
+        "voc_gui_tien_46f5c144",
+        "voc_no_d6276896",
+        "voc_so_tien_6b478dbb",
+        "voc_tra_truoc_b64bb2a4",
+        "voc_tra_sau_0467d6f7",
+        "voc_gia_goc_cd154749",
+        "voc_tien_viet_a208e129",
+        "voc_tra_lai_db8b0ca2",
+        "voc_ty_gia_dbc472d3"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Thanh toán, xác nhận sai lệch: Gặp trong cảnh",
+          "learningOutcome": "Xác nhận số tiền, khoản nợ và cách thanh toán. Gặp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Thanh toán, xác nhận sai lệch: gặp trong cảnh tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em gửi tiền trước hay trả sau được không?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Em còn nợ số tiền này, mình xác nhận nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em trả lại phần tiền Việt này, tỷ giá ghi ở đâu ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô ghi số tiền đã nhận và phần còn lại."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Giá gốc trên hóa đơn là bao nhiêu ạ? Em muốn đối chiếu với số tiền cuối."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_gui_tien_46f5c144",
+            "voc_tien_viet_a208e129"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Thanh toán, xác nhận sai lệch: Đọc lượt lời",
+          "learningOutcome": "Xác nhận số tiền, khoản nợ và cách thanh toán. Đọc lượt lời.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Thanh toán, xác nhận sai lệch: đọc lượt lời tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em gửi tiền trước hay trả sau được không?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Em gửi tiền trước hay trả sau được không?”, câu đáp nào xuất hiện trong cảnh “Thanh toán, xác nhận sai lệch”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em còn nợ số tiền này, mình xác nhận nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em trả lại phần tiền Việt này, tỷ giá ghi ở đâu ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô ghi số tiền đã nhận và phần còn lại."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em còn nợ số tiền này, mình xác nhận nhé.",
+            "feedbackVi": "cô Lan đáp: “Em còn nợ số tiền này, mình xác nhận nhé.”. Câu này tiếp nối lượt lời trước."
+          },
+          "vocabRefs": [
+            "voc_no_d6276896",
+            "voc_tra_lai_db8b0ca2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Thanh toán, xác nhận sai lệch: Tìm từ khóa",
+          "learningOutcome": "Xác nhận số tiền, khoản nợ và cách thanh toán. Tìm từ khóa.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Thanh toán, xác nhận sai lệch: tìm từ khóa tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em gửi tiền trước hay trả sau?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Em gửi tiền trước hay trả sau?”, từ/cụm nào thuộc từ mới của phiên “Thanh toán, xác nhận sai lệch” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "nợ"
+              },
+              {
+                "id": "o2",
+                "textVi": "gửi tiền"
+              },
+              {
+                "id": "o3",
+                "textVi": "số tiền"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "gửi tiền",
+            "feedbackVi": "Từ/cụm “gửi tiền” xuất hiện trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_so_tien_6b478dbb",
+            "voc_ty_gia_dbc472d3"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Thanh toán, xác nhận sai lệch: Hiểu chi tiết",
+          "learningOutcome": "Xác nhận số tiền, khoản nợ và cách thanh toán. Hiểu chi tiết.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Thanh toán, xác nhận sai lệch: hiểu chi tiết tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em trả lại phần tiền Việt này, tỷ giá ghi ở đâu ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cô ghi số tiền đã nhận và phần còn lại."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Dựa vào lượt cuối “Cô ghi số tiền đã nhận và phần còn lại.”, kết luận nào khớp với tình huống “Thanh toán, xác nhận sai lệch”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cô Lan chỉ ghi số tiền đã nhận và bỏ phần còn lại."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cô Lan không ghi khoản thanh toán nào."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cô Lan ghi số tiền đã nhận cùng phần tiền còn lại."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cô Lan ghi số tiền đã nhận cùng phần tiền còn lại.",
+            "feedbackVi": "Câu cuối nêu cả khoản đã nhận và phần tiền còn lại."
+          },
+          "vocabRefs": [
+            "voc_tra_truoc_b64bb2a4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thanh toán, xác nhận sai lệch: Lắp câu",
+          "learningOutcome": "Xác nhận số tiền, khoản nợ và cách thanh toán. Lắp câu.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Thanh toán, xác nhận sai lệch: lắp câu tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em trả trước bằng tiền Việt."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Xếp các từ thành câu tự nhiên để hỏi hoặc xác nhận số tiền.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em trả trước bằng tiền Việt."
+              },
+              {
+                "id": "o2",
+                "textVi": "trả trước bằng tiền Việt. Em"
+              },
+              {
+                "id": "o3",
+                "textVi": "Việt. tiền bằng trước trả Em"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em trả trước bằng tiền Việt.",
+            "feedbackVi": "Câu đúng là “Em trả trước bằng tiền Việt.”; trật tự này giữ đúng ý trong tình huống."
+          },
+          "vocabRefs": [
+            "voc_tra_sau_0467d6f7",
+            "voc_gia_goc_cd154749"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết node: Tính tiền",
+          "learningOutcome": "Ghi nhận cuối node; kết quả cần tính từ dữ liệu runtime đã xác minh.",
+          "visual": {
+            "sceneAssetId": "scene_cafe_counter",
+            "description": "Thanh toán, xác nhận sai lệch: đổi tình huống tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_money_50k",
+              "prop_money_20k",
+              "prop_receipt"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "scorePct": null,
+          "actualScore": null,
+          "passed": null,
+          "messageVi": "Chưa có kết quả chấm runtime; không kết luận đạt hay chưa đạt."
+        }
+      ]
+    }
+  ]
+}

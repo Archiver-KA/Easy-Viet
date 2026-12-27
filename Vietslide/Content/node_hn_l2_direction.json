@@ -1,0 +1,2582 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_hn_l2_direction",
+    "arcId": "arc_hanoi_pho",
+    "parentId": "node_hn_l1_old_quarter",
+    "layer": 2,
+    "cefrLevel": "A2",
+    "accessTier": "PRO",
+    "passThresholdPct": 75,
+    "titleVi": "Hỏi đường quanh Hồ Gươm",
+    "plannedSessions": 7,
+    "plannedSlides": 42,
+    "plannedNewVocabulary": 57,
+    "sceneAssetId": "scene_hoan_kiem_map",
+    "characterAssetIds": [
+      "anh_hung",
+      "alex"
+    ],
+    "propAssetIds": [
+      "prop_compass",
+      "prop_traffic_light"
+    ]
+  },
+  "authoringNotes": {
+    "audio": "Deferred; no URLs or generated audio are included.",
+    "visuals": "Matrix asset IDs are referenced only as unverified production briefs.",
+    "vocabulary": "New IDs follow the catalog assignments; all content remains draft.",
+    "assessment": "Each session has scene reading, dialogue response, exact vocabulary retrieval, contextual inference, sentence building, and transfer. Final slide is a report-only summary placeholder with no score claim.",
+    "runtimeAlignment": "Interaction payloads are draft authoring data; runtime mapping and specialist review remain pending."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_hn_l2_direction/P001",
+      "theme": "Địa điểm thường gặp",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Hỏi đường đến một địa điểm và nhận chỉ dẫn ngắn.",
+      "newVocabIds": [
+        "voc_hoi_duong_458cc63c",
+        "voc_chi_duong_ca14f8e6",
+        "voc_di_thang_d3d4f635",
+        "voc_re_trai_41bd3a40",
+        "voc_re_phai_a47904d0",
+        "voc_re_90712378",
+        "voc_trai_5abdbc7d",
+        "voc_phai_980c1261"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Địa điểm thường gặp: Gặp trong cảnh",
+          "learningOutcome": "Hỏi đường đến một địa điểm và nhận chỉ dẫn ngắn. Gặp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Địa điểm thường gặp: gặp trong cảnh tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Anh cho em hỏi đường đến Hồ Gươm."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Em đi thẳng rồi rẽ phải ở phố phía trước."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em rẽ trái ở đây hay đi thẳng thêm ạ?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Em rẽ phải, rồi hỏi đường ở đầu phố."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_hoi_duong_458cc63c",
+            "voc_trai_5abdbc7d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Địa điểm thường gặp: Đọc lượt lời",
+          "learningOutcome": "Hỏi đường đến một địa điểm và nhận chỉ dẫn ngắn. Đọc lượt lời.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Địa điểm thường gặp: đọc lượt lời tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Anh cho em hỏi đường đến Hồ Gươm."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Anh cho em hỏi đường đến Hồ Gươm.”, câu đáp nào xuất hiện trong cảnh “Địa điểm thường gặp”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em đi thẳng rồi rẽ phải ở phố phía trước."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em rẽ trái ở đây hay đi thẳng thêm ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Em rẽ phải, rồi hỏi đường ở đầu phố."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em đi thẳng rồi rẽ phải ở phố phía trước.",
+            "feedbackVi": "anh Hùng đáp: “Em đi thẳng rồi rẽ phải ở phố phía trước.”. Câu này tiếp nối lượt lời trước."
+          },
+          "vocabRefs": [
+            "voc_chi_duong_ca14f8e6",
+            "voc_phai_980c1261"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Địa điểm thường gặp: Tìm từ khóa",
+          "learningOutcome": "Hỏi đường đến một địa điểm và nhận chỉ dẫn ngắn. Tìm từ khóa.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Địa điểm thường gặp: tìm từ khóa tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn hỏi đường đến Hồ Gươm."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Em muốn hỏi đường đến Hồ Gươm.”, từ/cụm nào thuộc từ mới của phiên “Địa điểm thường gặp” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "chỉ đường"
+              },
+              {
+                "id": "o2",
+                "textVi": "hỏi đường"
+              },
+              {
+                "id": "o3",
+                "textVi": "đi thẳng"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "hỏi đường",
+            "feedbackVi": "Từ/cụm “hỏi đường” xuất hiện trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_di_thang_d3d4f635"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Địa điểm thường gặp: Hiểu chi tiết",
+          "learningOutcome": "Hỏi đường đến một địa điểm và nhận chỉ dẫn ngắn. Hiểu chi tiết.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Địa điểm thường gặp: hiểu chi tiết tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em rẽ trái ở đây hay đi thẳng thêm ạ?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Em rẽ phải, rồi hỏi đường ở đầu phố."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Dựa vào lượt cuối “Em rẽ phải, rồi hỏi đường ở đầu phố.”, kết luận nào khớp với tình huống “Địa điểm thường gặp”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Anh Hùng chỉ Alex rẽ trái rồi quay lại."
+              },
+              {
+                "id": "o2",
+                "textVi": "Anh Hùng bảo Alex đi thẳng đến cuối phố mà không rẽ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Anh Hùng chỉ Alex rẽ phải rồi hỏi đường ở đầu phố."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Anh Hùng chỉ Alex rẽ phải rồi hỏi đường ở đầu phố.",
+            "feedbackVi": "Lượt cuối nêu rẽ phải rồi tiếp tục hỏi đường ở đầu phố."
+          },
+          "vocabRefs": [
+            "voc_re_trai_41bd3a40"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Địa điểm thường gặp: Lắp câu",
+          "learningOutcome": "Hỏi đường đến một địa điểm và nhận chỉ dẫn ngắn. Lắp câu.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Địa điểm thường gặp: lắp câu tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Anh chỉ đường đến Hồ Gươm giúp em."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Xếp các từ thành câu tự nhiên để hỏi hoặc nhắc lại đường đi.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Anh chỉ đường đến Hồ Gươm giúp em."
+              },
+              {
+                "id": "o2",
+                "textVi": "chỉ đường đến Hồ Gươm giúp em. Anh"
+              },
+              {
+                "id": "o3",
+                "textVi": "em. giúp Gươm Hồ đến đường chỉ Anh"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Anh chỉ đường đến Hồ Gươm giúp em.",
+            "feedbackVi": "Câu đúng là “Anh chỉ đường đến Hồ Gươm giúp em.”; trật tự này giữ đúng ý trong tình huống."
+          },
+          "vocabRefs": [
+            "voc_re_phai_a47904d0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Địa điểm thường gặp: Đổi tình huống",
+          "learningOutcome": "Hỏi đường đến một địa điểm và nhận chỉ dẫn ngắn. Đổi tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Địa điểm thường gặp: đổi tình huống tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Anh chỉ đường đến bưu điện giúp em được không?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Đích đến đổi sang bưu điện. Câu nào hỏi đường rõ ràng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Anh chỉ đường đến tờ tiền giúp em được không?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Anh chỉ đường đến bưu điện giúp em được không?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Anh rẽ trái ở nhà thuốc giúp em được không?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Anh chỉ đường đến bưu điện giúp em được không?",
+            "feedbackVi": "Câu hỏi đổi đích đến nhưng giữ mẫu xin chỉ đường lịch sự."
+          },
+          "vocabRefs": [
+            "voc_re_90712378"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_hn_l2_direction/P002",
+      "theme": "Địa điểm thường gặp",
+      "mode": "Tái tạo",
+      "learningOutcome": "Làm theo lối đi và mốc giao lộ trên tuyến đường.",
+      "newVocabIds": [
+        "voc_thang_ba6fb18d",
+        "voc_nga_tu_8f00af15",
+        "voc_nga_ba_51d19c70",
+        "voc_giao_lo_49d19d9c",
+        "voc_loi_di_fa481879",
+        "voc_loi_vao_067c4dda",
+        "voc_loi_ra_1bd15fa2",
+        "voc_via_he_dd6935a1"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Địa điểm thường gặp: Gặp trong cảnh",
+          "learningOutcome": "Làm theo lối đi và mốc giao lộ trên tuyến đường. Gặp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Địa điểm thường gặp: gặp trong cảnh tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Ngã tư ở đâu anh?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Đi thẳng đến ngã ba, rồi theo lối đi bên phải."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Lối vào ở gần vỉa hè này phải không?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Đúng, lối ra ở phía bên kia ngã tư."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_thang_ba6fb18d",
+            "voc_loi_ra_1bd15fa2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Địa điểm thường gặp: Đọc lượt lời",
+          "learningOutcome": "Làm theo lối đi và mốc giao lộ trên tuyến đường. Đọc lượt lời.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Địa điểm thường gặp: đọc lượt lời tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Ngã tư ở đâu anh?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Ngã tư ở đâu anh?”, câu đáp nào xuất hiện trong cảnh “Địa điểm thường gặp”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lối vào ở gần vỉa hè này phải không?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Đúng, lối ra ở phía bên kia ngã tư."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đi thẳng đến ngã ba, rồi theo lối đi bên phải."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Đi thẳng đến ngã ba, rồi theo lối đi bên phải.",
+            "feedbackVi": "anh Hùng đáp: “Đi thẳng đến ngã ba, rồi theo lối đi bên phải.”. Câu này tiếp nối lượt lời trước."
+          },
+          "vocabRefs": [
+            "voc_nga_tu_8f00af15",
+            "voc_via_he_dd6935a1"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Địa điểm thường gặp: Tìm từ khóa",
+          "learningOutcome": "Làm theo lối đi và mốc giao lộ trên tuyến đường. Tìm từ khóa.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Địa điểm thường gặp: tìm từ khóa tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Đi thẳng đến ngã tư rồi xem lối ra."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Đi thẳng đến ngã tư rồi xem lối ra.”, từ/cụm nào thuộc từ mới của phiên “Địa điểm thường gặp” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "thẳng"
+              },
+              {
+                "id": "o2",
+                "textVi": "giao lộ"
+              },
+              {
+                "id": "o3",
+                "textVi": "ngã ba"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "thẳng",
+            "feedbackVi": "Từ/cụm “thẳng” xuất hiện trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_nga_ba_51d19c70"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Địa điểm thường gặp: Hiểu chi tiết",
+          "learningOutcome": "Làm theo lối đi và mốc giao lộ trên tuyến đường. Hiểu chi tiết.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Địa điểm thường gặp: hiểu chi tiết tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Lối vào ở gần vỉa hè này phải không?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Đúng, lối ra ở phía bên kia ngã tư."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Dựa vào lượt cuối “Đúng, lối ra ở phía bên kia ngã tư.”, kết luận nào khớp với tình huống “Địa điểm thường gặp”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lối ra ở cùng phía với lối vào."
+              },
+              {
+                "id": "o2",
+                "textVi": "Lối ra ở phía bên kia ngã tư."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lối ra nằm trên vỉa hè phía trước."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Lối ra ở phía bên kia ngã tư.",
+            "feedbackVi": "Anh Hùng xác nhận lối ra nằm phía bên kia ngã tư."
+          },
+          "vocabRefs": [
+            "voc_giao_lo_49d19d9c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Địa điểm thường gặp: Lắp câu",
+          "learningOutcome": "Làm theo lối đi và mốc giao lộ trên tuyến đường. Lắp câu.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Địa điểm thường gặp: lắp câu tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Đi thẳng đến ngã tư."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Xếp các từ thành câu tự nhiên để hỏi hoặc nhắc lại đường đi.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "thẳng đến ngã tư. Đi"
+              },
+              {
+                "id": "o2",
+                "textVi": "tư. ngã đến thẳng Đi"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đi thẳng đến ngã tư."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Đi thẳng đến ngã tư.",
+            "feedbackVi": "Câu đúng là “Đi thẳng đến ngã tư.”; trật tự này giữ đúng ý trong tình huống."
+          },
+          "vocabRefs": [
+            "voc_loi_di_fa481879"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Địa điểm thường gặp: Đổi tình huống",
+          "learningOutcome": "Làm theo lối đi và mốc giao lộ trên tuyến đường. Đổi tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Địa điểm thường gặp: đổi tình huống tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Lối vào ở ngã tư hay ngã ba vậy anh?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn hỏi lối vào ở giao lộ. Câu nào dùng đúng mốc?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lối vào ở ngã tư hay ngã ba vậy anh?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Lối vào ở đồng hồ hay hóa đơn vậy anh?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Lối ra ở thứ hai hay thứ ba vậy anh?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Lối vào ở ngã tư hay ngã ba vậy anh?",
+            "feedbackVi": "Câu dùng hai địa điểm giao thông làm mốc để hỏi lối vào."
+          },
+          "vocabRefs": [
+            "voc_loi_vao_067c4dda"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_hn_l2_direction/P003",
+      "theme": "Vị trí tương đối",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận ra vị trí hai chiều và điểm sang đường an toàn.",
+      "newVocabIds": [
+        "voc_long_duong_0a1a133b",
+        "voc_duong_mot_chieu_b01a2a3e",
+        "voc_hai_chieu_255a6749",
+        "voc_den_giao_thong_199c8ab1",
+        "voc_vach_qua_duong_13532235",
+        "voc_qua_duong_a1675831",
+        "voc_doi_dien_7a9829e8",
+        "voc_ben_canh_251fb005"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Vị trí tương đối: Gặp trong cảnh",
+          "learningOutcome": "Nhận ra vị trí hai chiều và điểm sang đường an toàn. Gặp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Vị trí tương đối: gặp trong cảnh tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Lòng đường này là đường một chiều hay hai chiều?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Đường này hai chiều; đèn giao thông ở phía trước."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em qua đường ở vạch qua đường nhé?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Đúng, công viên nằm đối diện, bưu điện bên cạnh."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_long_duong_0a1a133b",
+            "voc_doi_dien_7a9829e8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Vị trí tương đối: Đọc lượt lời",
+          "learningOutcome": "Nhận ra vị trí hai chiều và điểm sang đường an toàn. Đọc lượt lời.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Vị trí tương đối: đọc lượt lời tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Lòng đường này là đường một chiều hay hai chiều?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Lòng đường này là đường một chiều hay hai chiều?”, câu đáp nào xuất hiện trong cảnh “Vị trí tương đối”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em qua đường ở vạch qua đường nhé?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Đường này hai chiều; đèn giao thông ở phía trước."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đúng, công viên nằm đối diện, bưu điện bên cạnh."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Đường này hai chiều; đèn giao thông ở phía trước.",
+            "feedbackVi": "anh Hùng đáp: “Đường này hai chiều; đèn giao thông ở phía trước.”. Câu này tiếp nối lượt lời trước."
+          },
+          "vocabRefs": [
+            "voc_duong_mot_chieu_b01a2a3e",
+            "voc_ben_canh_251fb005"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Vị trí tương đối: Tìm từ khóa",
+          "learningOutcome": "Nhận ra vị trí hai chiều và điểm sang đường an toàn. Tìm từ khóa.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Vị trí tương đối: tìm từ khóa tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em đứng ngoài lòng đường, gần vạch qua đường."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Em đứng ngoài lòng đường, gần vạch qua đường.”, từ/cụm nào thuộc từ mới của phiên “Vị trí tương đối” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "đường một chiều"
+              },
+              {
+                "id": "o2",
+                "textVi": "hai chiều"
+              },
+              {
+                "id": "o3",
+                "textVi": "lòng đường"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "lòng đường",
+            "feedbackVi": "Từ/cụm “lòng đường” xuất hiện trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_hai_chieu_255a6749"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Vị trí tương đối: Hiểu chi tiết",
+          "learningOutcome": "Nhận ra vị trí hai chiều và điểm sang đường an toàn. Hiểu chi tiết.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Vị trí tương đối: hiểu chi tiết tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em qua đường ở vạch qua đường nhé?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Đúng, công viên nằm đối diện, bưu điện bên cạnh."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Dựa vào lượt cuối “Đúng, công viên nằm đối diện, bưu điện bên cạnh.”, kết luận nào khớp với tình huống “Vị trí tương đối”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Công viên đối diện, còn bưu điện ở bên cạnh."
+              },
+              {
+                "id": "o2",
+                "textVi": "Công viên ở phía sau, bưu điện nằm đối diện."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả công viên lẫn bưu điện đều ở xa."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Công viên đối diện, còn bưu điện ở bên cạnh.",
+            "feedbackVi": "Lượt cuối đặt công viên đối diện và bưu điện bên cạnh."
+          },
+          "vocabRefs": [
+            "voc_den_giao_thong_199c8ab1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Vị trí tương đối: Lắp câu",
+          "learningOutcome": "Nhận ra vị trí hai chiều và điểm sang đường an toàn. Lắp câu.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Vị trí tương đối: lắp câu tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Đèn giao thông ở đối diện."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Xếp các từ thành câu tự nhiên để hỏi hoặc nhắc lại đường đi.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "giao thông ở đối diện. Đèn"
+              },
+              {
+                "id": "o2",
+                "textVi": "Đèn giao thông ở đối diện."
+              },
+              {
+                "id": "o3",
+                "textVi": "diện. đối ở thông giao Đèn"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Đèn giao thông ở đối diện.",
+            "feedbackVi": "Câu đúng là “Đèn giao thông ở đối diện.”; trật tự này giữ đúng ý trong tình huống."
+          },
+          "vocabRefs": [
+            "voc_vach_qua_duong_13532235"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Vị trí tương đối: Đổi tình huống",
+          "learningOutcome": "Nhận ra vị trí hai chiều và điểm sang đường an toàn. Đổi tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Vị trí tương đối: đổi tình huống tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Em qua đường tại vạch qua đường khi đèn cho phép nhé?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn sang đường an toàn ở đường một chiều. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em băng qua lòng đường ở bất cứ chỗ nào nhé?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Em đứng giữa đường hai chiều để hỏi đường nhé?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Em qua đường tại vạch qua đường khi đèn cho phép nhé?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Em qua đường tại vạch qua đường khi đèn cho phép nhé?",
+            "feedbackVi": "Câu chọn vạch qua đường và chờ đèn, phù hợp với cảnh giao thông."
+          },
+          "vocabRefs": [
+            "voc_qua_duong_a1675831"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_hn_l2_direction/P004",
+      "theme": "Vị trí tương đối",
+      "mode": "Tái tạo",
+      "learningOutcome": "Mô tả vị trí tương đối từ góc nhìn người hỏi.",
+      "newVocabIds": [
+        "voc_ke_ben_d3238811",
+        "voc_gan_8b416ca7",
+        "voc_xa_40635a12",
+        "voc_truoc_mat_59cccfc3",
+        "voc_phia_sau_55fb13a0",
+        "voc_phia_truoc_48e111cb",
+        "voc_ben_trai_b2941357",
+        "voc_ben_phai_5e8cfba3"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Vị trí tương đối: Gặp trong cảnh",
+          "learningOutcome": "Mô tả vị trí tương đối từ góc nhìn người hỏi. Gặp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Vị trí tương đối: gặp trong cảnh tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Nhà thuốc ở đâu so với quán này?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Nhà thuốc kế bên, khá gần."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Còn bến xe ở xa không?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Bến xe ở phía sau; bưu điện ở trước mặt và công viên bên trái."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Đi thẳng lên phía trước tới bưu điện, rồi nhìn sang bên trái để thấy công viên."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ke_ben_d3238811",
+            "voc_ben_trai_b2941357"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Vị trí tương đối: Đọc lượt lời",
+          "learningOutcome": "Mô tả vị trí tương đối từ góc nhìn người hỏi. Đọc lượt lời.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Vị trí tương đối: đọc lượt lời tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Nhà thuốc ở đâu so với quán này?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Nhà thuốc ở đâu so với quán này?”, câu đáp nào xuất hiện trong cảnh “Vị trí tương đối”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhà thuốc kế bên, khá gần."
+              },
+              {
+                "id": "o2",
+                "textVi": "Còn bến xe ở xa không?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bến xe ở phía sau; bưu điện ở trước mặt và công viên bên trái."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nhà thuốc kế bên, khá gần.",
+            "feedbackVi": "anh Hùng đáp: “Nhà thuốc kế bên, khá gần.”. Câu này tiếp nối lượt lời trước."
+          },
+          "vocabRefs": [
+            "voc_gan_8b416ca7",
+            "voc_ben_phai_5e8cfba3"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Vị trí tương đối: Tìm từ khóa",
+          "learningOutcome": "Mô tả vị trí tương đối từ góc nhìn người hỏi. Tìm từ khóa.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Vị trí tương đối: tìm từ khóa tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Nhà thuốc kế bên, gần quán."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Nhà thuốc kế bên, gần quán.”, từ/cụm nào thuộc từ mới của phiên “Vị trí tương đối” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "trước mặt"
+              },
+              {
+                "id": "o2",
+                "textVi": "kế bên"
+              },
+              {
+                "id": "o3",
+                "textVi": "xa"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "kế bên",
+            "feedbackVi": "Từ/cụm “kế bên” xuất hiện trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_xa_40635a12"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Vị trí tương đối: Hiểu chi tiết",
+          "learningOutcome": "Mô tả vị trí tương đối từ góc nhìn người hỏi. Hiểu chi tiết.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Vị trí tương đối: hiểu chi tiết tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Còn bến xe ở xa không?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Bến xe ở phía sau; bưu điện ở trước mặt và công viên bên trái."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Dựa vào lượt cuối “Bến xe ở phía sau; bưu điện ở trước mặt và công viên bên trái.”, kết luận nào khớp với tình huống “Vị trí tương đối”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bến xe trước mặt, bưu điện phía sau và công viên bên phải."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả ba địa điểm đều ở bên phải."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bến xe ở phía sau, bưu điện trước mặt và công viên bên trái."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bến xe ở phía sau, bưu điện trước mặt và công viên bên trái.",
+            "feedbackVi": "Lượt cuối nêu rõ ba mốc: sau, trước mặt và bên trái."
+          },
+          "vocabRefs": [
+            "voc_truoc_mat_59cccfc3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Vị trí tương đối: Lắp câu",
+          "learningOutcome": "Mô tả vị trí tương đối từ góc nhìn người hỏi. Lắp câu.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Vị trí tương đối: lắp câu tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Nhà thuốc ở kế bên."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Xếp các từ thành câu tự nhiên để hỏi hoặc nhắc lại đường đi.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhà thuốc ở kế bên."
+              },
+              {
+                "id": "o2",
+                "textVi": "thuốc ở kế bên. Nhà"
+              },
+              {
+                "id": "o3",
+                "textVi": "bên. kế ở thuốc Nhà"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nhà thuốc ở kế bên.",
+            "feedbackVi": "Câu đúng là “Nhà thuốc ở kế bên.”; trật tự này giữ đúng ý trong tình huống."
+          },
+          "vocabRefs": [
+            "voc_phia_sau_55fb13a0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Vị trí tương đối: Đổi tình huống",
+          "learningOutcome": "Mô tả vị trí tương đối từ góc nhìn người hỏi. Đổi tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Vị trí tương đối: đổi tình huống tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Nhà ga ở phía bên phải, gần đây phải không anh?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Đổi đích đến sang nhà ga bên phải. Câu nào xác nhận vị trí?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhà ga ở phía sau bên trái, rất xa phải không anh?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhà ga ở phía bên phải, gần đây phải không anh?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhà ga nằm trong tờ tiền, đúng không anh?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nhà ga ở phía bên phải, gần đây phải không anh?",
+            "feedbackVi": "Câu xác nhận đúng phía và khoảng cách thay đổi của điểm đến."
+          },
+          "vocabRefs": [
+            "voc_phia_truoc_48e111cb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_hn_l2_direction/P005",
+      "theme": "Rẽ và đi thẳng",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Theo dõi vị trí tại góc phố, đầu/cuối đường và công trình.",
+      "newVocabIds": [
+        "voc_o_giua_da65594a",
+        "voc_o_goc_4ca480dd",
+        "voc_goc_pho_5ff8121f",
+        "voc_cuoi_duong_dd45db40",
+        "voc_dau_duong_80c1ceb7",
+        "voc_buu_dien_793b0259",
+        "voc_nha_ga_fab14ec7",
+        "voc_nha_thuoc_e3902fc2"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Rẽ và đi thẳng: Gặp trong cảnh",
+          "learningOutcome": "Theo dõi vị trí tại góc phố, đầu/cuối đường và công trình. Gặp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Rẽ và đi thẳng: gặp trong cảnh tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Bưu điện nằm ở góc phố hay ở giữa đoạn đường?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Nó ở góc phố, gần đầu đường."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nhà ga ở cuối đường phải không?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Đúng, nhà thuốc ở giữa hai cửa hàng."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_o_giua_da65594a",
+            "voc_nha_ga_fab14ec7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Rẽ và đi thẳng: Đọc lượt lời",
+          "learningOutcome": "Theo dõi vị trí tại góc phố, đầu/cuối đường và công trình. Đọc lượt lời.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Rẽ và đi thẳng: đọc lượt lời tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Bưu điện nằm ở góc phố hay ở giữa đoạn đường?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Bưu điện nằm ở góc phố hay ở giữa đoạn đường?”, câu đáp nào xuất hiện trong cảnh “Rẽ và đi thẳng”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhà ga ở cuối đường phải không?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Đúng, nhà thuốc ở giữa hai cửa hàng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nó ở góc phố, gần đầu đường."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nó ở góc phố, gần đầu đường.",
+            "feedbackVi": "anh Hùng đáp: “Nó ở góc phố, gần đầu đường.”. Câu này tiếp nối lượt lời trước."
+          },
+          "vocabRefs": [
+            "voc_o_goc_4ca480dd",
+            "voc_nha_thuoc_e3902fc2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Rẽ và đi thẳng: Tìm từ khóa",
+          "learningOutcome": "Theo dõi vị trí tại góc phố, đầu/cuối đường và công trình. Tìm từ khóa.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Rẽ và đi thẳng: tìm từ khóa tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Bưu điện ở giữa hai cửa hàng."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Bưu điện ở giữa hai cửa hàng.”, từ/cụm nào thuộc từ mới của phiên “Rẽ và đi thẳng” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "ở giữa"
+              },
+              {
+                "id": "o2",
+                "textVi": "ở góc"
+              },
+              {
+                "id": "o3",
+                "textVi": "góc phố"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "ở giữa",
+            "feedbackVi": "Từ/cụm “ở giữa” xuất hiện trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_goc_pho_5ff8121f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Rẽ và đi thẳng: Hiểu chi tiết",
+          "learningOutcome": "Theo dõi vị trí tại góc phố, đầu/cuối đường và công trình. Hiểu chi tiết.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Rẽ và đi thẳng: hiểu chi tiết tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Nhà ga ở cuối đường phải không?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Đúng, nhà thuốc ở giữa hai cửa hàng."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Dựa vào lượt cuối “Đúng, nhà thuốc ở giữa hai cửa hàng.”, kết luận nào khớp với tình huống “Rẽ và đi thẳng”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhà thuốc ở đầu đường, ngoài hai cửa hàng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhà thuốc ở giữa hai cửa hàng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhà thuốc nằm cuối đường."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nhà thuốc ở giữa hai cửa hàng.",
+            "feedbackVi": "Lượt cuối đặt nhà thuốc ở giữa hai cửa hàng."
+          },
+          "vocabRefs": [
+            "voc_cuoi_duong_dd45db40"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Rẽ và đi thẳng: Lắp câu",
+          "learningOutcome": "Theo dõi vị trí tại góc phố, đầu/cuối đường và công trình. Lắp câu.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Rẽ và đi thẳng: lắp câu tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Rẽ trái ở góc phố."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Xếp các từ thành câu tự nhiên để hỏi hoặc nhắc lại đường đi.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "trái ở góc phố. Rẽ"
+              },
+              {
+                "id": "o2",
+                "textVi": "phố. góc ở trái Rẽ"
+              },
+              {
+                "id": "o3",
+                "textVi": "Rẽ trái ở góc phố."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Rẽ trái ở góc phố.",
+            "feedbackVi": "Câu đúng là “Rẽ trái ở góc phố.”; trật tự này giữ đúng ý trong tình huống."
+          },
+          "vocabRefs": [
+            "voc_dau_duong_80c1ceb7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Rẽ và đi thẳng: Đổi tình huống",
+          "learningOutcome": "Theo dõi vị trí tại góc phố, đầu/cuối đường và công trình. Đổi tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Rẽ và đi thẳng: đổi tình huống tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Nhà thuốc ở cuối đường hay ở góc phố vậy anh?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex muốn tìm nhà thuốc ở cuối đường. Câu nào hỏi vị trí?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhà thuốc ở cuối đường hay ở góc phố vậy anh?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhà thuốc ở trong đồng hồ hay giữa tuần vậy anh?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhà thuốc đi thẳng về phía hôm qua phải không anh?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nhà thuốc ở cuối đường hay ở góc phố vậy anh?",
+            "feedbackVi": "Câu hỏi dùng hai mốc đường phố phù hợp để xác định nhà thuốc."
+          },
+          "vocabRefs": [
+            "voc_buu_dien_793b0259"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_hn_l2_direction/P006",
+      "theme": "Rẽ và đi thẳng",
+      "mode": "Tái tạo",
+      "learningOutcome": "Định vị Hồ Gươm và các điểm công cộng theo hướng đi.",
+      "newVocabIds": [
+        "voc_benh_vien_d2bf2ed4",
+        "voc_cong_vien_0eb6278a",
+        "voc_ho_ae255acc",
+        "voc_ho_guom_4f1833c9",
+        "voc_cho_7b572357",
+        "voc_tram_xe_buyt_9c2b66f4",
+        "voc_ben_xe_b1bd5217",
+        "voc_cau_1a33ec2e"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Rẽ và đi thẳng: Gặp trong cảnh",
+          "learningOutcome": "Định vị Hồ Gươm và các điểm công cộng theo hướng đi. Gặp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Rẽ và đi thẳng: gặp trong cảnh tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Bệnh viện ở gần Hồ Gươm không anh?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Công viên ở cạnh hồ, còn bệnh viện ở xa hơn."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Chợ và trạm xe buýt nằm phía nào?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Chợ gần bến xe, cây cầu ở phía trước."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_benh_vien_d2bf2ed4",
+            "voc_ben_xe_b1bd5217"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Rẽ và đi thẳng: Đọc lượt lời",
+          "learningOutcome": "Định vị Hồ Gươm và các điểm công cộng theo hướng đi. Đọc lượt lời.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Rẽ và đi thẳng: đọc lượt lời tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Bệnh viện ở gần Hồ Gươm không anh?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Bệnh viện ở gần Hồ Gươm không anh?”, câu đáp nào xuất hiện trong cảnh “Rẽ và đi thẳng”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chợ và trạm xe buýt nằm phía nào?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Công viên ở cạnh hồ, còn bệnh viện ở xa hơn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chợ gần bến xe, cây cầu ở phía trước."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Công viên ở cạnh hồ, còn bệnh viện ở xa hơn.",
+            "feedbackVi": "anh Hùng đáp: “Công viên ở cạnh hồ, còn bệnh viện ở xa hơn.”. Câu này tiếp nối lượt lời trước."
+          },
+          "vocabRefs": [
+            "voc_cong_vien_0eb6278a",
+            "voc_cau_1a33ec2e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Rẽ và đi thẳng: Tìm từ khóa",
+          "learningOutcome": "Định vị Hồ Gươm và các điểm công cộng theo hướng đi. Tìm từ khóa.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Rẽ và đi thẳng: tìm từ khóa tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Bệnh viện ở gần hồ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Bệnh viện ở gần hồ.”, từ/cụm nào thuộc từ mới của phiên “Rẽ và đi thẳng” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "công viên"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hồ Gươm"
+              },
+              {
+                "id": "o3",
+                "textVi": "bệnh viện"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "bệnh viện",
+            "feedbackVi": "Từ/cụm “bệnh viện” xuất hiện trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_ho_ae255acc"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Rẽ và đi thẳng: Hiểu chi tiết",
+          "learningOutcome": "Định vị Hồ Gươm và các điểm công cộng theo hướng đi. Hiểu chi tiết.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Rẽ và đi thẳng: hiểu chi tiết tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chợ và trạm xe buýt nằm phía nào?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Chợ gần bến xe, cây cầu ở phía trước."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Dựa vào lượt cuối “Chợ gần bến xe, cây cầu ở phía trước.”, kết luận nào khớp với tình huống “Rẽ và đi thẳng”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chợ ở gần bến xe và cây cầu ở phía trước."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chợ xa bến xe, cây cầu ở phía sau."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chợ ở cạnh bệnh viện, cây cầu phía bên trái."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chợ ở gần bến xe và cây cầu ở phía trước.",
+            "feedbackVi": "Câu cuối nêu đúng hai vị trí: chợ gần bến xe, cầu phía trước."
+          },
+          "vocabRefs": [
+            "voc_ho_guom_4f1833c9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Rẽ và đi thẳng: Lắp câu",
+          "learningOutcome": "Định vị Hồ Gươm và các điểm công cộng theo hướng đi. Lắp câu.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Rẽ và đi thẳng: lắp câu tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Bệnh viện ở gần Hồ Gươm."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Xếp các từ thành câu tự nhiên để hỏi hoặc nhắc lại đường đi.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "viện ở gần Hồ Gươm. Bệnh"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bệnh viện ở gần Hồ Gươm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Gươm. Hồ gần ở viện Bệnh"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bệnh viện ở gần Hồ Gươm.",
+            "feedbackVi": "Câu đúng là “Bệnh viện ở gần Hồ Gươm.”; trật tự này giữ đúng ý trong tình huống."
+          },
+          "vocabRefs": [
+            "voc_cho_7b572357"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "PronounMapSlide",
+          "titleVi": "Rẽ và đi thẳng: Đổi tình huống",
+          "learningOutcome": "Định vị Hồ Gươm và các điểm công cộng theo hướng đi. Đổi tình huống.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Rẽ và đi thẳng: đổi tình huống tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chợ gần bến xe phải không anh?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Alex đổi đích đến sang chợ gần bến xe. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chợ ở xa bến xe, phía sau bệnh viện phải không anh?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chợ nằm trong công viên cạnh hồ, đúng không anh?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chợ gần bến xe phải không anh?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chợ gần bến xe phải không anh?",
+            "feedbackVi": "Câu khớp với mốc gần bến xe trong lời chỉ dẫn."
+          },
+          "vocabRefs": [
+            "voc_tram_xe_buyt_9c2b66f4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_hn_l2_direction/P007",
+      "theme": "Xác nhận chỉ đường",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Kiểm tra tuyến thay thế, khoảng cách và đơn vị đo.",
+      "newVocabIds": [
+        "voc_nga_re_0df51ad4",
+        "voc_di_vong_e0bfaf76",
+        "voc_quay_lai_012a7943",
+        "voc_quay_dau_6cb36e06",
+        "voc_bang_qua_a78d6460",
+        "voc_tiep_tuc_cd7e5b11",
+        "voc_khoang_cach_78c11f3a",
+        "voc_met_d4cc8995",
+        "voc_ki_lo_met_a9cc7467"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Xác nhận chỉ đường: Gặp trong cảnh",
+          "learningOutcome": "Kiểm tra tuyến thay thế, khoảng cách và đơn vị đo. Gặp trong cảnh.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Xác nhận chỉ đường: gặp trong cảnh tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Có ngã rẽ nào khác để đến Hồ Gươm không?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Đi vòng qua công viên rồi tiếp tục thẳng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nếu lỡ qua đường thì em quay lại hay quay đầu?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Băng qua ở vạch; khoảng cách còn năm trăm mét."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nga_re_0df51ad4",
+            "voc_khoang_cach_78c11f3a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Xác nhận chỉ đường: Đọc lượt lời",
+          "learningOutcome": "Kiểm tra tuyến thay thế, khoảng cách và đơn vị đo. Đọc lượt lời.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Xác nhận chỉ đường: đọc lượt lời tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Có ngã rẽ nào khác để đến Hồ Gươm không?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Có ngã rẽ nào khác để đến Hồ Gươm không?”, câu đáp nào xuất hiện trong cảnh “Xác nhận chỉ đường”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đi vòng qua công viên rồi tiếp tục thẳng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu lỡ qua đường thì em quay lại hay quay đầu?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Băng qua ở vạch; khoảng cách còn năm trăm mét."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đi vòng qua công viên rồi tiếp tục thẳng.",
+            "feedbackVi": "anh Hùng đáp: “Đi vòng qua công viên rồi tiếp tục thẳng.”. Câu này tiếp nối lượt lời trước."
+          },
+          "vocabRefs": [
+            "voc_di_vong_e0bfaf76",
+            "voc_met_d4cc8995"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "IntroSceneSlide",
+          "titleVi": "Xác nhận chỉ đường: Tìm từ khóa",
+          "learningOutcome": "Kiểm tra tuyến thay thế, khoảng cách và đơn vị đo. Tìm từ khóa.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Xác nhận chỉ đường: tìm từ khóa tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Ở ngã rẽ, em đi vòng qua công viên."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong câu “Ở ngã rẽ, em đi vòng qua công viên.”, từ/cụm nào thuộc từ mới của phiên “Xác nhận chỉ đường” và xuất hiện nguyên văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "quay đầu"
+              },
+              {
+                "id": "o2",
+                "textVi": "ngã rẽ"
+              },
+              {
+                "id": "o3",
+                "textVi": "quay lại"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "ngã rẽ",
+            "feedbackVi": "Từ/cụm “ngã rẽ” xuất hiện trong câu; hai lựa chọn kia không xuất hiện trong câu này."
+          },
+          "vocabRefs": [
+            "voc_quay_lai_012a7943",
+            "voc_ki_lo_met_a9cc7467"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Xác nhận chỉ đường: Hiểu chi tiết",
+          "learningOutcome": "Kiểm tra tuyến thay thế, khoảng cách và đơn vị đo. Hiểu chi tiết.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Xác nhận chỉ đường: hiểu chi tiết tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Nếu lỡ qua đường thì em quay lại hay quay đầu?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Băng qua ở vạch; khoảng cách còn năm trăm mét."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Dựa vào lượt cuối “Băng qua ở vạch; khoảng cách còn năm trăm mét.”, kết luận nào khớp với tình huống “Xác nhận chỉ đường”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Alex có thể băng qua ở bất cứ chỗ nào; còn năm mươi mét."
+              },
+              {
+                "id": "o2",
+                "textVi": "Alex phải quay đầu; còn năm ki-lô-mét."
+              },
+              {
+                "id": "o3",
+                "textVi": "Alex cần băng qua tại vạch; còn năm trăm mét."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Alex cần băng qua tại vạch; còn năm trăm mét.",
+            "feedbackVi": "Câu cuối nhắc vạch qua đường và khoảng cách năm trăm mét."
+          },
+          "vocabRefs": [
+            "voc_quay_dau_6cb36e06"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xác nhận chỉ đường: Lắp câu",
+          "learningOutcome": "Kiểm tra tuyến thay thế, khoảng cách và đơn vị đo. Lắp câu.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Xác nhận chỉ đường: lắp câu tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Băng qua đường rồi tiếp tục đi thẳng."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Xếp các từ thành câu tự nhiên để hỏi hoặc nhắc lại đường đi.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Băng qua đường rồi tiếp tục đi thẳng."
+              },
+              {
+                "id": "o2",
+                "textVi": "qua đường rồi tiếp tục đi thẳng. Băng"
+              },
+              {
+                "id": "o3",
+                "textVi": "thẳng. đi tục tiếp rồi đường qua Băng"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Băng qua đường rồi tiếp tục đi thẳng.",
+            "feedbackVi": "Câu đúng là “Băng qua đường rồi tiếp tục đi thẳng.”; trật tự này giữ đúng ý trong tình huống."
+          },
+          "vocabRefs": [
+            "voc_bang_qua_a78d6460",
+            "voc_tiep_tuc_cd7e5b11"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết node: Hỏi đường quanh Hồ Gươm",
+          "learningOutcome": "Ghi nhận cuối node; kết quả cần tính từ dữ liệu runtime đã xác minh.",
+          "visual": {
+            "sceneAssetId": "scene_hoan_kiem_map",
+            "description": "Xác nhận chỉ đường: đổi tình huống tại quầy cà phê hoặc khu phố quanh Hồ Gươm; bố cục chỉ là brief, asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "anh_hung",
+                "role": "người địa phương"
+              },
+              {
+                "id": "alex",
+                "role": "khách"
+              }
+            ],
+            "props": [
+              "prop_compass",
+              "prop_traffic_light"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "scorePct": null,
+          "actualScore": null,
+          "passed": null,
+          "messageVi": "Chưa có kết quả chấm runtime; không kết luận đạt hay chưa đạt."
+        }
+      ]
+    }
+  ]
+}

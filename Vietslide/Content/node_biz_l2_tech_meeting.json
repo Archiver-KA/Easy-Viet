@@ -1,0 +1,3673 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_biz_l2_tech_meeting",
+    "arcId": "arc_business_vietnam",
+    "parentId": "node_biz_l1_office_etiquette",
+    "layer": 2,
+    "cefrLevel": "C1",
+    "accessTier": "PRO",
+    "passThresholdPct": 80,
+    "titleVi": "Họp dự án & Trình bày tiến độ",
+    "plannedSessions": 12,
+    "plannedSlides": 72,
+    "plannedNewVocabulary": 96,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Hoãn bản thu. Hội thoại được đọc từ văn bản; phần luyện nhịp dùng dấu ngắt gợi ý.",
+    "visuals": "Mô tả cảnh và vai thoại dùng để biên soạn. Chưa gắn asset.",
+    "translation": "Bản nháp bằng tiếng Việt.",
+    "assessment": "Câu có đáp án định sẵn có điểm dự kiến. Bài thực hành mở có mẫu và tiêu chí tự kiểm; trang kết quả không cộng điểm.",
+    "runtimeAlignment": "Đã duyệt bản biên soạn tiếng Việt ở cấp node. Còn chờ ánh xạ runtime và kiểm thử tích hợp.",
+    "scope": "Dự án cổng đặt lịch, lịch giao và số liệu trong cảnh đều giả định.",
+    "vocabulary": "Danh sách dùng mã mục từ theo phiên của catalog. Một số mục được gặp sớm trong ngữ cảnh tiếp nhận."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_biz_l2_tech_meeting/P001",
+      "theme": "Mục tiêu và tiến độ",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Báo cáo mục tiêu, kết quả hiện tại và việc tiếp theo theo thứ tự dễ theo dõi.",
+      "newVocabIds": [
+        "voc_du_an_478e3b85",
+        "voc_quan_ly_du_an_67d01b0b",
+        "voc_muc_tieu_6b76c482",
+        "voc_muc_tieu_du_an_3347a3ec",
+        "voc_ke_hoach_25fe6868",
+        "voc_ke_hoach_du_an_09b8703e",
+        "voc_tien_do_b112549f",
+        "voc_tinh_hinh_9c99ae43"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Mục tiêu khác với tình hình",
+          "learningOutcome": "Báo cáo mục tiêu, kết quả hiện tại và việc tiếp theo theo thứ tự dễ theo dõi.",
+          "visual": {
+            "description": "Cuộc họp của dự án hư cấu làm cổng đặt lịch, có bảng ghi số luồng đã chạy thử.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh, quản lý dự án"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Minh, phụ trách phát triển"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Trong vai trò quản lý dự án, chị cần biết mục tiêu dự án là gì rồi mới đối chiếu tiến độ hiện tại."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Mục tiêu của dự án là cho khách tự đặt và hủy lịch. Theo kế hoạch dự án, tuần này nhóm chạy thử hai luồng."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Tình hình đến sáng nay là luồng đặt đã chạy thử, luồng hủy chưa. Kế hoạch hôm nay là chạy luồng hủy rồi báo lại."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_du_an_478e3b85",
+            "voc_quan_ly_du_an_67d01b0b",
+            "voc_muc_tieu_6b76c482",
+            "voc_muc_tieu_du_an_3347a3ec",
+            "voc_ke_hoach_25fe6868",
+            "voc_ke_hoach_du_an_09b8703e",
+            "voc_tien_do_b112549f",
+            "voc_tinh_hinh_9c99ae43"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mục tiêu và số liệu",
+          "learningOutcome": "Tách đích của sản phẩm khỏi chỉ dấu thực hiện.",
+          "visual": {
+            "description": "Cuộc họp của dự án hư cấu làm cổng đặt lịch, có bảng ghi số luồng đã chạy thử.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh, quản lý dự án"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Minh, phụ trách phát triển"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Trong vai trò quản lý dự án, chị cần biết mục tiêu dự án là gì rồi mới đối chiếu tiến độ hiện tại."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Mục tiêu của dự án là cho khách tự đặt và hủy lịch. Theo kế hoạch dự án, tuần này nhóm chạy thử hai luồng."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Tình hình đến sáng nay là luồng đặt đã chạy thử, luồng hủy chưa. Kế hoạch hôm nay là chạy luồng hủy rồi báo lại."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Điều nào là mục tiêu của sản phẩm?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khách có thể tự đặt và hủy lịch."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đã chạy thử một luồng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhóm chạy luồng hủy hôm nay."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Khách có thể tự đặt và hủy lịch.",
+            "feedbackVi": "Mục tiêu nói về khả năng dành cho khách. Hai câu kia nói về kết quả và việc tiếp theo."
+          },
+          "vocabRefs": [
+            "voc_muc_tieu_6b76c482"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn thông tin mở đầu",
+          "learningOutcome": "Dẫn một báo cáo theo câu hỏi của chủ trì.",
+          "visual": {
+            "description": "Cuộc họp của dự án hư cấu làm cổng đặt lịch, có bảng ghi số luồng đã chạy thử.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh, quản lý dự án"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Minh, phụ trách phát triển"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chị Linh yêu cầu nêu mục tiêu rồi mới báo kết quả. Câu mở nào đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đã chạy thử luồng đặt; còn làm gì tiếp thì nhóm chưa rõ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cổng cần cho khách tự đặt và hủy lịch; đến sáng nay nhóm đã chạy thử luồng đặt."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hôm nay nhóm sẽ chạy luồng hủy; vậy hai luồng đã qua kiểm tra."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cổng cần cho khách tự đặt và hủy lịch; đến sáng nay nhóm đã chạy thử luồng đặt.",
+            "feedbackVi": "Câu mở xác định đích sản phẩm trước và giữ đúng trạng thái của từng luồng."
+          },
+          "vocabRefs": [
+            "voc_muc_tieu_6b76c482"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc đúng mức độ hoàn thành",
+          "learningOutcome": "Không đánh đồng chạy thử với đạt yêu cầu.",
+          "visual": {
+            "description": "Cuộc họp của dự án hư cấu làm cổng đặt lịch, có bảng ghi số luồng đã chạy thử.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh, quản lý dự án"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Minh, phụ trách phát triển"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Quản lý hỏi hai luồng đã đạt hay chưa. Từ dữ kiện hiện có, nên đáp thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đã đạt một nửa mục tiêu vì chạy được một nửa số luồng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Luồng hủy chắc chắn sẽ đạt vì đã có kế hoạch chạy thử."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hiện chỉ biết luồng đặt đã được chạy thử; chưa có kết quả đạt hay không."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Hiện chỉ biết luồng đặt đã được chạy thử; chưa có kết quả đạt hay không.",
+            "feedbackVi": "Báo cáo chưa đưa kết quả thử cho bất kỳ luồng nào."
+          },
+          "vocabRefs": [
+            "voc_muc_tieu_6b76c482",
+            "voc_ke_hoach_25fe6868"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P001-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chia cập nhật thành ba nhịp",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Cuộc họp của dự án hư cấu làm cổng đặt lịch, có bảng ghi số luồng đã chạy thử. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh, quản lý dự án"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Minh, phụ trách phát triển"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_muc_tieu_6b76c482"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Đọc “Mục tiêu là cho khách tự đặt và hủy lịch / hiện đã chạy thử luồng đặt / hôm nay sẽ thử luồng hủy”. Ngắt ngắn giữa các ý và đọc liền từng cụm “tự đặt và hủy lịch”, “đã chạy thử”."
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Báo cáo bằng ba nhịp",
+          "learningOutcome": "Luyện ngắt theo mục tiêu, tình hình và việc tiếp theo.",
+          "visual": {
+            "description": "Cuộc họp của dự án hư cấu làm cổng đặt lịch, có bảng ghi số luồng đã chạy thử.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh, quản lý dự án"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Minh, phụ trách phát triển"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết ba cụm để đọc liền mạch, đánh dấu chỗ ngắt bằng dấu gạch chéo.",
+            "sampleResponseVi": "Khách cần tự đặt và hủy lịch / nhóm đã chạy thử luồng đặt / chiều nay nhóm chạy thử luồng hủy.",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Ngắt ở ranh giới ý.",
+              "Không biến việc đã thử thành kết quả đạt."
+            ]
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_biz_l2_tech_meeting/P002",
+      "theme": "Mục tiêu và tiến độ",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo bản cập nhật có phân biệt trạng thái và ưu tiên.",
+      "newVocabIds": [
+        "voc_tinh_trang_3f10d431",
+        "voc_cap_nhat_5165c482",
+        "voc_cap_nhat_tien_do_cc9e0f16",
+        "voc_hang_muc_20225a92",
+        "voc_dau_viec_1f917e77",
+        "voc_cong_viec_ton_dong_15f7a8e2",
+        "voc_nhiem_vu_uu_tien_0dc10d95",
+        "voc_uu_tien_9af49855"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cập nhật theo đầu việc",
+          "learningOutcome": "Tái tạo bản cập nhật có phân biệt trạng thái và ưu tiên.",
+          "visual": {
+            "description": "Bảng công việc của cổng đặt lịch có ba thẻ: hủy lịch, xuất báo cáo, chỉnh nhãn nút.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "An, điều phối nhóm"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Em cập nhật tiến độ theo từng hạng mục nhé. Tình trạng của hạng mục hủy lịch thế nào?"
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Có hai đầu việc: màn hình đã xong, nhưng việc gửi thông báo sau khi hủy vẫn là công việc tồn đọng."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Vậy bản cập nhật ghi rõ nhiệm vụ ưu tiên là xử lý thông báo. Mình ưu tiên việc đó trước khi xuất báo cáo hay chỉnh nhãn nút."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tinh_trang_3f10d431",
+            "voc_cap_nhat_5165c482",
+            "voc_cap_nhat_tien_do_cc9e0f16",
+            "voc_hang_muc_20225a92",
+            "voc_dau_viec_1f917e77",
+            "voc_cong_viec_ton_dong_15f7a8e2",
+            "voc_nhiem_vu_uu_tien_0dc10d95",
+            "voc_uu_tien_9af49855"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P002-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc trạng thái",
+          "learningOutcome": "Tìm trạng thái từng phần trong cùng hạng mục.",
+          "visual": {
+            "description": "Bảng công việc của cổng đặt lịch có ba thẻ: hủy lịch, xuất báo cáo, chỉnh nhãn nút.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "An, điều phối nhóm"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Em cập nhật tiến độ theo từng hạng mục nhé. Tình trạng của hạng mục hủy lịch thế nào?"
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Có hai đầu việc: màn hình đã xong, nhưng việc gửi thông báo sau khi hủy vẫn là công việc tồn đọng."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Vậy bản cập nhật ghi rõ nhiệm vụ ưu tiên là xử lý thông báo. Mình ưu tiên việc đó trước khi xuất báo cáo hay chỉnh nhãn nút."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong hạng mục hủy lịch, phần nào còn tồn đọng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Gửi thông báo sau khi hủy."
+              },
+              {
+                "id": "o2",
+                "textVi": "Màn hình hủy lịch."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chỉnh nhãn nút."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Gửi thông báo sau khi hủy.",
+            "feedbackVi": "An đối chiếu hai phần: màn hình đã xong, thông báo thì chưa."
+          },
+          "vocabRefs": [
+            "voc_hang_muc_20225a92"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục thông tin quan trọng",
+          "learningOutcome": "Tái tạo bản cập nhật bằng cụm tương phản.",
+          "visual": {
+            "description": "Bảng công việc của cổng đặt lịch có ba thẻ: hủy lịch, xuất báo cáo, chỉnh nhãn nút.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "An, điều phối nhóm"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Điền vế phù hợp: “Màn hình hủy lịch đã xong; tuy nhiên, …”",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "toàn bộ hạng mục đã hoàn thành."
+              },
+              {
+                "id": "o2",
+                "textVi": "việc gửi thông báo sau khi hủy vẫn còn tồn đọng."
+              },
+              {
+                "id": "o3",
+                "textVi": "nhóm đã xuất báo cáo tổng hợp."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "việc gửi thông báo sau khi hủy vẫn còn tồn đọng.",
+            "feedbackVi": "“Tuy nhiên” mở vế bổ sung giới hạn đối với trạng thái hoàn thành."
+          },
+          "vocabRefs": [
+            "voc_hang_muc_20225a92"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghi đúng ưu tiên",
+          "learningOutcome": "Phân biệt việc ưu tiên với hạng mục đã làm.",
+          "visual": {
+            "description": "Bảng công việc của cổng đặt lịch có ba thẻ: hủy lịch, xuất báo cáo, chỉnh nhãn nút.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "An, điều phối nhóm"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu chỉ ghi một thẻ “Làm trước” sau họp, An nên gắn thẻ ở đâu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Việc xuất báo cáo."
+              },
+              {
+                "id": "o2",
+                "textVi": "Việc chỉnh nhãn nút."
+              },
+              {
+                "id": "o3",
+                "textVi": "Việc gửi thông báo sau khi hủy."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Việc gửi thông báo sau khi hủy.",
+            "feedbackVi": "Chị Linh đặt việc xử lý thông báo trước cả hai việc kia."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P002-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhấn trạng thái đổi chiều",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Bảng công việc của cổng đặt lịch có ba thẻ: hủy lịch, xuất báo cáo, chỉnh nhãn nút. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "An, điều phối nhóm"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Tập nói liền “màn hình đã xong” rồi ngắt nhẹ trước “nhưng”. Ở vế sau, nhấn “vẫn tồn đọng” để người nghe không bỏ sót việc còn thiếu."
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tóm tắt cho người vào họp muộn",
+          "learningOutcome": "Tái tạo tiến độ và ưu tiên bằng hai câu ngắn.",
+          "visual": {
+            "description": "Bảng công việc của cổng đặt lịch có ba thẻ: hủy lịch, xuất báo cáo, chỉnh nhãn nút.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "An, điều phối nhóm"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Báo cho đồng nghiệp đâu là phần xong, phần thiếu và việc làm trước.",
+            "sampleResponseVi": "Màn hình hủy lịch đã xong, còn thông báo sau khi hủy chưa làm xong. Nhóm sẽ ưu tiên phần thông báo.",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Giữ đúng tình trạng của cả hai đầu việc.",
+              "Nêu việc được ưu tiên."
+            ]
+          },
+          "vocabRefs": [
+            "voc_uu_tien_9af49855"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_biz_l2_tech_meeting/P003",
+      "theme": "Mục tiêu và tiến độ",
+      "mode": "Biến đổi",
+      "learningOutcome": "Điều chỉnh yêu cầu và đầu ra khi phạm vi của đợt đầu thay đổi.",
+      "newVocabIds": [
+        "voc_muc_uu_tien_c5c49b2e",
+        "voc_pham_vi_cong_viec_ead6a3a3",
+        "voc_yeu_cau_nghiep_vu_c61ed99c",
+        "voc_yeu_cau_ky_thuat_afff8a5e",
+        "voc_dac_ta_388f46d3",
+        "voc_tai_lieu_ky_thuat_c65a5eff",
+        "voc_tai_lieu_yeu_cau_afe2fd74",
+        "voc_dau_ra_du_an_08b75b1b"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Làm rõ phạm vi",
+          "learningOutcome": "Điều chỉnh yêu cầu và đầu ra khi phạm vi của đợt đầu thay đổi.",
+          "visual": {
+            "description": "Nhóm xem hai cột yêu cầu của cổng đặt lịch.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Trí, phân tích nghiệp vụ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Trong phạm vi công việc đợt đầu, đầu ra dự án là cổng cho khách tự đặt và hủy lịch. Tài liệu yêu cầu ghi báo cáo tổng hợp ở mức ưu tiên thấp."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Em hiểu. “Khách tự hủy lịch” là yêu cầu nghiệp vụ; tài liệu kỹ thuật có đặc tả về cách hệ thống gửi phản hồi thành công."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Đúng. Yêu cầu kỹ thuật về phản hồi vẫn giữ nguyên nếu mình lùi phần báo cáo tổng hợp."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_muc_uu_tien_c5c49b2e",
+            "voc_pham_vi_cong_viec_ead6a3a3",
+            "voc_yeu_cau_nghiep_vu_c61ed99c",
+            "voc_yeu_cau_ky_thuat_afff8a5e",
+            "voc_dac_ta_388f46d3",
+            "voc_tai_lieu_ky_thuat_c65a5eff",
+            "voc_tai_lieu_yeu_cau_afe2fd74",
+            "voc_dau_ra_du_an_08b75b1b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Yêu cầu ở hai tầng",
+          "learningOutcome": "Phân biệt điều người dùng cần với cách hệ thống đáp ứng.",
+          "visual": {
+            "description": "Nhóm xem hai cột yêu cầu của cổng đặt lịch.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Trí, phân tích nghiệp vụ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Trong phạm vi công việc đợt đầu, đầu ra dự án là cổng cho khách tự đặt và hủy lịch. Tài liệu yêu cầu ghi báo cáo tổng hợp ở mức ưu tiên thấp."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Em hiểu. “Khách tự hủy lịch” là yêu cầu nghiệp vụ; tài liệu kỹ thuật có đặc tả về cách hệ thống gửi phản hồi thành công."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Đúng. Yêu cầu kỹ thuật về phản hồi vẫn giữ nguyên nếu mình lùi phần báo cáo tổng hợp."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Câu nào mô tả yêu cầu nghiệp vụ đang bàn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khách có thể tự hủy lịch."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hệ thống gửi phản hồi thành công sau khi hủy."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tài liệu kỹ thuật đặt cạnh tài liệu yêu cầu."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Khách có thể tự hủy lịch.",
+            "feedbackVi": "Yêu cầu nghiệp vụ xác định việc khách cần làm được."
+          },
+          "vocabRefs": [
+            "voc_yeu_cau_nghiep_vu_c61ed99c",
+            "voc_tai_lieu_ky_thuat_c65a5eff",
+            "voc_tai_lieu_yeu_cau_afe2fd74"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ đầu ra tối thiểu",
+          "learningOutcome": "Xác định phần được giữ nếu lùi báo cáo.",
+          "visual": {
+            "description": "Nhóm xem hai cột yêu cầu của cổng đặt lịch.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Trí, phân tích nghiệp vụ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu bỏ báo cáo tổng hợp khỏi đợt đầu, đầu ra nào vẫn thuộc phạm vi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cổng chỉ có báo cáo tổng hợp."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cổng cho khách tự đặt và hủy lịch."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cổng không có chức năng hủy lịch."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cổng cho khách tự đặt và hủy lịch.",
+            "feedbackVi": "Báo cáo có mức ưu tiên thấp; đặt và hủy là đầu ra chính của đợt đầu."
+          },
+          "vocabRefs": [
+            "voc_muc_uu_tien_c5c49b2e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi điều kiện khi có yêu cầu mới",
+          "learningOutcome": "Phản hồi đề nghị mở rộng mà không xác nhận thay nhóm.",
+          "visual": {
+            "description": "Nhóm xem hai cột yêu cầu của cổng đặt lịch.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Trí, phân tích nghiệp vụ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Quản lý vừa đề nghị thêm đặt lại lịch vào đợt đầu. Trí nên trả lời thế nào trước khi đổi đặc tả?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em sửa ngay vì hủy lịch và đặt lại lịch là cùng một yêu cầu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em xác nhận luôn đầu ra mới đã được cả nhóm thông qua."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em ghi nhận đề nghị; mình xác nhận lại phạm vi và phần việc cần lùi trước khi sửa đặc tả nhé?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Em ghi nhận đề nghị; mình xác nhận lại phạm vi và phần việc cần lùi trước khi sửa đặc tả nhé?",
+            "feedbackVi": "Thêm một khả năng cho khách là thay đổi phạm vi, nên cần xác nhận tác động trước."
+          },
+          "vocabRefs": [
+            "voc_dac_ta_388f46d3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P003-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ngắt sau điều kiện",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Nhóm xem hai cột yêu cầu của cổng đặt lịch. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Trí, phân tích nghiệp vụ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Đọc “Nếu lùi báo cáo sang đợt sau / chức năng tự hủy vẫn thuộc đợt đầu”. Ngắt sau mệnh đề điều kiện và giữ cụm định danh mỗi hạng mục liền nhau."
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chốt phạm vi bằng lời",
+          "learningOutcome": "Biến thông tin phạm vi thành một cập nhật nói ngắn.",
+          "visual": {
+            "description": "Nhóm xem hai cột yêu cầu của cổng đặt lịch.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Trí, phân tích nghiệp vụ"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nói hai câu nếu nhóm đã duyệt lùi báo cáo tổng hợp sang đợt sau, nhưng chưa duyệt đặt lại lịch.",
+            "sampleResponseVi": "Đợt đầu vẫn bàn giao luồng đặt và hủy. Báo cáo tổng hợp chuyển sang đợt sau, còn đặt lại lịch đang chờ xác nhận.",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Phân biệt nội dung đã duyệt và đang chờ.",
+              "Giữ đầu ra đặt và hủy."
+            ]
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_biz_l2_tech_meeting/P004",
+      "theme": "Trở ngại và nguyên nhân",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đọc đường găng qua mốc kiểm tra và hạn giao.",
+      "newVocabIds": [
+        "voc_san_pham_ban_giao_4461fc29",
+        "voc_moc_d2fd7ab8",
+        "voc_moc_tien_do_ff23fcb4",
+        "voc_cot_moc_26838d40",
+        "voc_giai_doan_trien_khai_57c5600b",
+        "voc_thoi_han_hoan_thanh_4d575895",
+        "voc_han_chot_cea1ebe0",
+        "voc_han_giao_d03af2cc"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cột mốc và hạn giao",
+          "learningOutcome": "Đọc đường găng qua mốc kiểm tra và hạn giao.",
+          "visual": {
+            "description": "Bảng lịch nhóm có các ô thứ Tư, thứ Năm và thứ Sáu.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Vũ, phụ trách bàn giao"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Sản phẩm bàn giao là bản dùng thử của cổng đặt lịch. Mốc tiến độ thứ Tư là nhận danh sách giờ mẫu, còn cột mốc thứ Năm đánh dấu kết thúc giai đoạn triển khai thử."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Vậy thứ Sáu là thời hạn hoàn thành hồ sơ và cũng là hạn giao bản dùng thử. Hạn chót nhận danh sách vẫn là thứ Tư đúng không chị?"
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Đúng. Nếu lỡ mốc thứ Tư, nhóm thiếu dữ liệu để hoàn tất lượt thử trước thứ Sáu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_san_pham_ban_giao_4461fc29",
+            "voc_moc_d2fd7ab8",
+            "voc_moc_tien_do_ff23fcb4",
+            "voc_cot_moc_26838d40",
+            "voc_giai_doan_trien_khai_57c5600b",
+            "voc_thoi_han_hoan_thanh_4d575895",
+            "voc_han_chot_cea1ebe0",
+            "voc_han_giao_d03af2cc"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P004-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mốc đầu vào",
+          "learningOutcome": "Phân biệt mốc nhận dữ liệu với mốc giao sản phẩm.",
+          "visual": {
+            "description": "Bảng lịch nhóm có các ô thứ Tư, thứ Năm và thứ Sáu.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Vũ, phụ trách bàn giao"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Sản phẩm bàn giao là bản dùng thử của cổng đặt lịch. Mốc tiến độ thứ Tư là nhận danh sách giờ mẫu, còn cột mốc thứ Năm đánh dấu kết thúc giai đoạn triển khai thử."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Vậy thứ Sáu là thời hạn hoàn thành hồ sơ và cũng là hạn giao bản dùng thử. Hạn chót nhận danh sách vẫn là thứ Tư đúng không chị?"
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Đúng. Nếu lỡ mốc thứ Tư, nhóm thiếu dữ liệu để hoàn tất lượt thử trước thứ Sáu."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Muốn có dữ liệu để thử cổng đúng kế hoạch, nhóm cần nhận gì vào thứ Tư?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Danh sách giờ mẫu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bản dùng thử đã bàn giao."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hồ sơ hoàn thành của thứ Sáu."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Danh sách giờ mẫu.",
+            "feedbackVi": "Danh sách giờ mẫu là đầu vào cần có trước khi thử."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giải thích tác động",
+          "learningOutcome": "Nối một mốc bị lỡ với hệ quả cụ thể.",
+          "visual": {
+            "description": "Bảng lịch nhóm có các ô thứ Tư, thứ Năm và thứ Sáu.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Vũ, phụ trách bàn giao"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu danh sách chỉ đến thứ Năm, điều gì có thể xảy ra?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hạn giao thứ Sáu tự động được dời sang thứ Hai."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhóm thiếu thời gian để hoàn tất lượt thử trước hạn giao thứ Sáu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Sản phẩm không cần thử nữa vì đã nhận được danh sách."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nhóm thiếu thời gian để hoàn tất lượt thử trước hạn giao thứ Sáu.",
+            "feedbackVi": "Danh sách đến muộn rút ngắn thời gian thử, còn thay đổi hạn giao cần quyết định riêng."
+          },
+          "vocabRefs": [
+            "voc_han_giao_d03af2cc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt mốc và thời hạn",
+          "learningOutcome": "Giữ đúng ý nghĩa của hai ngày khi trả lời.",
+          "visual": {
+            "description": "Bảng lịch nhóm có các ô thứ Tư, thứ Năm và thứ Sáu.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Vũ, phụ trách bàn giao"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bên dữ liệu vừa hẹn giao danh sách thứ Năm. Phía kiểm thử đề xuất chạy các trường hợp không cần danh sách vào thứ Tư. Hạn giao thứ Sáu chưa đổi. Lời báo nào nêu đúng điều có thể làm và điều còn phải xác nhận?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhóm sẽ chạy toàn bộ lượt thử vào thứ Tư vì đã có ngày giao danh sách."
+              },
+              {
+                "id": "o2",
+                "textVi": "Danh sách đến thứ Năm nên hạn giao tự động chuyển sang tuần sau, dù một phần có thể chạy trước."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhóm có thể chạy trước các trường hợp không phụ thuộc danh sách vào thứ Tư. Khi nhận dữ liệu thứ Năm, nhóm sẽ xác nhận còn đủ thời gian thử các trường hợp còn lại trước hạn thứ Sáu hay không."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nhóm có thể chạy trước các trường hợp không phụ thuộc danh sách vào thứ Tư. Khi nhận dữ liệu thứ Năm, nhóm sẽ xác nhận còn đủ thời gian thử các trường hợp còn lại trước hạn thứ Sáu hay không.",
+            "feedbackVi": "Tách phần kiểm thử có thể chạy trước, phần còn phụ thuộc đầu vào và hạn giao chưa đổi."
+          },
+          "vocabRefs": [
+            "voc_moc_d2fd7ab8",
+            "voc_han_giao_d03af2cc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P004-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc mốc và tác động",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Bảng lịch nhóm có các ô thứ Tư, thứ Năm và thứ Sáu. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Vũ, phụ trách bàn giao"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_moc_d2fd7ab8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Đọc rõ “thứ Tư”, “thứ Năm”, “thứ Sáu” và ghép mỗi ngày với một sự kiện, rồi thử báo lại bằng một câu nêu hậu quả nếu lỡ mốc thứ Tư."
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Báo sớm một nguy cơ",
+          "learningOutcome": "Gom điều kiện và tác động thành cập nhật ngắn.",
+          "visual": {
+            "description": "Bảng lịch nhóm có các ô thứ Tư, thứ Năm và thứ Sáu.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Vũ, phụ trách bàn giao"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Báo quản lý khi bên cung cấp chưa hẹn chắc ngày gửi danh sách.",
+            "sampleResponseVi": "Nếu danh sách chưa đến vào thứ Tư, nhóm có thể thiếu thời gian thử trước hạn giao thứ Sáu. Em sẽ xác nhận giờ gửi với bên cung cấp.",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Nêu điều kiện và tác động.",
+              "Nêu việc xác nhận."
+            ]
+          },
+          "vocabRefs": [
+            "voc_han_giao_d03af2cc"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_biz_l2_tech_meeting/P005",
+      "theme": "Trở ngại và nguyên nhân",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo lời báo trở ngại kèm phần bị ảnh hưởng.",
+      "newVocabIds": [
+        "voc_moc_ban_giao_19842094",
+        "voc_cham_tien_do_d5e86f30",
+        "voc_dung_tien_do_b58f7da9",
+        "voc_vuot_tien_do_725c4168",
+        "voc_tro_ngai_809f607d",
+        "voc_vuong_mac_4f4922d2",
+        "voc_rao_can_b37eb9c0",
+        "voc_phu_thuoc_aac138ef"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Báo vướng mắc có căn cứ",
+          "learningOutcome": "Tái tạo lời báo trở ngại kèm phần bị ảnh hưởng.",
+          "visual": {
+            "description": "Nhóm so bảng dự kiến với tình trạng nhận dữ liệu.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Khôi, phụ trách kiểm tra"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Phần giao diện đúng tiến độ, tài liệu hướng dẫn vượt tiến độ. Riêng phần kiểm tra hủy lịch có nguy cơ chậm tiến độ vì phụ thuộc danh sách giờ mẫu."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Trở ngại là bên cung cấp chưa gửi danh sách. Em chưa có giờ giao được xác nhận. Vì thiếu dữ liệu, em chưa thể kiểm tra trường hợp đổi giờ trong luồng hủy."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Vậy báo rõ phần nào đang bị ảnh hưởng. Mốc bàn giao thứ Sáu chưa đổi."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_moc_ban_giao_19842094",
+            "voc_cham_tien_do_d5e86f30",
+            "voc_dung_tien_do_b58f7da9",
+            "voc_vuot_tien_do_725c4168",
+            "voc_tro_ngai_809f607d",
+            "voc_vuong_mac_4f4922d2",
+            "voc_rao_can_b37eb9c0",
+            "voc_phu_thuoc_aac138ef"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P005-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chi tiết cần bổ sung",
+          "learningOutcome": "Nhận diện dữ kiện nào còn thiếu để đánh giá tác động.",
+          "visual": {
+            "description": "Nhóm so bảng dự kiến với tình trạng nhận dữ liệu.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Khôi, phụ trách kiểm tra"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Phần giao diện đúng tiến độ, tài liệu hướng dẫn vượt tiến độ. Riêng phần kiểm tra hủy lịch có nguy cơ chậm tiến độ vì phụ thuộc danh sách giờ mẫu."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Trở ngại là bên cung cấp chưa gửi danh sách. Vướng mắc của em là chưa có giờ gửi xác nhận; rào cản lúc này là chưa thể kiểm tra trường hợp đổi giờ với dữ liệu ấy."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Vậy báo rõ phần nào đang bị ảnh hưởng. Mốc bàn giao thứ Sáu chưa đổi."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khôi cần xác nhận thông tin cụ thể nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Giờ bên cung cấp gửi danh sách."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tên người viết tài liệu hướng dẫn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Màu của màn hình hủy lịch."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Giờ bên cung cấp gửi danh sách.",
+            "feedbackVi": "Chưa có giờ gửi xác nhận nên chưa biết nhóm còn bao nhiêu thời gian để thử."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tái tạo báo cáo nguyên nhân",
+          "learningOutcome": "Ghép trở ngại với phạm vi bị ảnh hưởng.",
+          "visual": {
+            "description": "Nhóm so bảng dự kiến với tình trạng nhận dữ liệu.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Khôi, phụ trách kiểm tra"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phần kiểm tra hủy lịch có nguy cơ chậm vì sao?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phần giao diện đã đi trước kế hoạch."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nó phụ thuộc danh sách giờ mẫu chưa nhận được."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tài liệu hướng dẫn chưa được bắt đầu."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nó phụ thuộc danh sách giờ mẫu chưa nhận được.",
+            "feedbackVi": "Nguyên nhân thuộc về đầu vào của lượt kiểm tra, từng phần khác có trạng thái riêng."
+          },
+          "vocabRefs": [
+            "voc_phu_thuoc_aac138ef"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sửa câu quá mức",
+          "learningOutcome": "Giảm mức khẳng định từ chậm chắc chắn xuống nguy cơ.",
+          "visual": {
+            "description": "Nhóm so bảng dự kiến với tình trạng nhận dữ liệu.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Khôi, phụ trách kiểm tra"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đồng nghiệp nói “Chắc chắn lỡ mốc bàn giao”. Từ cảnh này sửa thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Toàn bộ dự án đã chậm, nhưng mốc không quan trọng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Không còn rủi ro nào vì giao diện đúng tiến độ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lượt kiểm tra có nguy cơ chậm; mốc bàn giao hiện vẫn giữ nguyên."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Lượt kiểm tra có nguy cơ chậm; mốc bàn giao hiện vẫn giữ nguyên.",
+            "feedbackVi": "Thông tin mới chỉ xác nhận rủi ro ở phần kiểm tra và chưa có quyết định đổi mốc."
+          },
+          "vocabRefs": [
+            "voc_moc_ban_giao_19842094",
+            "voc_dung_tien_do_b58f7da9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P005-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Dùng nhịp để giới hạn phạm vi",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Nhóm so bảng dự kiến với tình trạng nhận dữ liệu. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Khôi, phụ trách kiểm tra"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cham_tien_do_d5e86f30"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Tập nói “Riêng phần kiểm tra hủy lịch / có nguy cơ chậm tiến độ”. Nhấn nhẹ “riêng” và “có nguy cơ” để giữ đúng phạm vi, mức độ chắc chắn."
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xin thông tin liên nhóm",
+          "learningOutcome": "Tái tạo câu yêu cầu cụ thể và lịch sự để báo lại mốc.",
+          "visual": {
+            "description": "Nhóm so bảng dự kiến với tình trạng nhận dữ liệu.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Khôi, phụ trách kiểm tra"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Soạn câu hỏi gửi bên cung cấp để lấy giờ gửi và thời lượng kiểm tra còn lại.",
+            "sampleResponseVi": "Anh cho em xin giờ dự kiến gửi danh sách để nhóm em tính thời gian kiểm tra trước mốc thứ Sáu được không ạ?",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Hỏi giờ dự kiến cụ thể.",
+              "Giải thích mục đích và tránh quy trách nhiệm."
+            ]
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_biz_l2_tech_meeting/P006",
+      "theme": "Trở ngại và nguyên nhân",
+      "mode": "Biến đổi",
+      "learningOutcome": "Điều chỉnh đánh giá rủi ro khi có điều kiện mới.",
+      "newVocabIds": [
+        "voc_su_phu_thuoc_b46c6185",
+        "voc_rui_ro_37c63930",
+        "voc_rui_ro_du_an_8d5f1616",
+        "voc_nguy_co_tri_hoan_2a7bac2a",
+        "voc_tri_tre_24f26cf2",
+        "voc_tri_hoan_tien_do_28868183",
+        "voc_nut_that_c95aeeb2",
+        "voc_diem_nghen_0ac5fc99"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi đầu vào, đổi rủi ro",
+          "learningOutcome": "Điều chỉnh đánh giá rủi ro khi có điều kiện mới.",
+          "visual": {
+            "description": "Bảng rủi ro ghi danh sách giờ mẫu là điểm nghẽn của lượt thử.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Khôi"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Sự phụ thuộc vào danh sách giờ mẫu là một rủi ro dự án. Nếu phải đợi đến thứ Năm, nguy cơ trì hoãn cao vì lượt thử chỉ còn một ngày."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Điểm nghẽn hiện tại là chưa có mẫu đúng cấu trúc. Em dùng dữ liệu tự tạo để thử giao diện trước, nhưng dữ liệu ấy chưa tháo được nút thắt của lượt đối chiếu cuối."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Vậy ghi rõ phần nào có thể tiếp tục để tránh trì trệ. Chỉ khi đầu vào cuối đến muộn mới có căn cứ nói việc đó sẽ trì hoãn tiến độ đối chiếu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_su_phu_thuoc_b46c6185",
+            "voc_rui_ro_37c63930",
+            "voc_rui_ro_du_an_8d5f1616",
+            "voc_nguy_co_tri_hoan_2a7bac2a",
+            "voc_tri_tre_24f26cf2",
+            "voc_tri_hoan_tien_do_28868183",
+            "voc_nut_that_c95aeeb2",
+            "voc_diem_nghen_0ac5fc99"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P006-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Điểm nghẽn theo đầu việc",
+          "learningOutcome": "Xác định phần còn bị chặn sau khi thử giao diện.",
+          "visual": {
+            "description": "Bảng rủi ro ghi danh sách giờ mẫu là điểm nghẽn của lượt thử.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Khôi"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Sự phụ thuộc vào danh sách giờ mẫu là một rủi ro dự án. Nếu phải đợi đến thứ Năm, nguy cơ trì hoãn cao vì lượt thử chỉ còn một ngày."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Điểm nghẽn hiện tại là chưa có mẫu đúng cấu trúc. Em dùng dữ liệu tự tạo để thử giao diện trước, nhưng dữ liệu ấy chưa tháo được nút thắt của lượt đối chiếu cuối."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Vậy ghi rõ phần nào có thể tiếp tục để tránh trì trệ. Chỉ khi đầu vào cuối đến muộn mới có căn cứ nói việc đó sẽ trì hoãn tiến độ đối chiếu."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Dữ liệu tự tạo chưa giải quyết được trở ngại nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lượt đối chiếu cuối cần mẫu đúng cấu trúc."
+              },
+              {
+                "id": "o2",
+                "textVi": "Thử giao diện trước."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tạo dữ liệu thử ban đầu."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Lượt đối chiếu cuối cần mẫu đúng cấu trúc.",
+            "feedbackVi": "Khôi có thể thử giao diện trước bằng dữ liệu tự tạo, còn đối chiếu cuối cần mẫu đúng."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi dữ kiện về giờ gửi",
+          "learningOutcome": "Cập nhật rủi ro khi dữ liệu đến sớm nhưng chưa được xem.",
+          "visual": {
+            "description": "Bảng rủi ro ghi danh sách giờ mẫu là điểm nghẽn của lượt thử.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Khôi"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu mẫu đến thứ Tư nhưng chưa kiểm tra cấu trúc, câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mọi rủi ro đã hết và có thể bỏ kiểm tra."
+              },
+              {
+                "id": "o2",
+                "textVi": "Rủi ro đến muộn đã giảm; vẫn phải kiểm tra cấu trúc mẫu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Danh sách chắc chắn sai vì gửi sớm."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Rủi ro đến muộn đã giảm; vẫn phải kiểm tra cấu trúc mẫu.",
+            "feedbackVi": "Hai điều kiện khác nhau: thời điểm nhận và cấu trúc dữ liệu."
+          },
+          "vocabRefs": [
+            "voc_rui_ro_37c63930"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ mức độ chắc chắn",
+          "learningOutcome": "Phân biệt nguy cơ với sự chậm trễ đã xảy ra.",
+          "visual": {
+            "description": "Bảng rủi ro ghi danh sách giờ mẫu là điểm nghẽn của lượt thử.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Khôi"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mẫu đến thứ Tư đúng mốc, nhưng thiếu một cột bắt buộc cho đối chiếu cuối. Dữ liệu tự tạo vẫn đủ để thử giao diện; người gửi hẹn bổ sung cột vào sáng thứ Năm. Bản báo cáo nào phản ánh đúng hai phần?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Việc đã nhận mẫu đúng mốc đồng nghĩa với việc đối chiếu cuối không còn rủi ro."
+              },
+              {
+                "id": "o2",
+                "textVi": "Do mẫu thiếu một cột, nhóm nên dừng cả phần thử giao diện và báo đã lỡ hạn giao."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phần giao diện vẫn thử theo kế hoạch. Đối chiếu cuối còn phụ thuộc mẫu bổ sung; nhóm sẽ cập nhật lịch sau khi kiểm tra cột mới."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Phần giao diện vẫn thử theo kế hoạch. Đối chiếu cuối còn phụ thuộc mẫu bổ sung; nhóm sẽ cập nhật lịch sau khi kiểm tra cột mới.",
+            "feedbackVi": "Mẫu đến đúng mốc nhưng chưa đáp ứng điều kiện đối chiếu. Phần có đầu vào riêng vẫn có thể tiếp tục."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P006-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tập đổi điều kiện đầu câu",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Bảng rủi ro ghi danh sách giờ mẫu là điểm nghẽn của lượt thử. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Khôi"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Lần đầu đọc “Nếu mẫu đến muộn…”, lần sau đổi thành “Nếu mẫu đến đúng hạn nhưng thiếu cột…”. Sau mỗi điều kiện, nêu đúng hệ quả thay đổi và ngắt trước việc tiếp theo."
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cập nhật khi dữ kiện thay đổi",
+          "learningOutcome": "Đề xuất câu cập nhật mới có điều kiện rõ.",
+          "visual": {
+            "description": "Bảng rủi ro ghi danh sách giờ mẫu là điểm nghẽn của lượt thử.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Khôi"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mẫu đến đúng hạn nhưng thiếu một cột; viết câu báo rủi ro và việc tiếp theo.",
+            "sampleResponseVi": "Mẫu đến đúng hạn nhưng thiếu cột giờ kết thúc, nên lượt đối chiếu cuối vẫn có nguy cơ chậm. Em sẽ xin bên cung cấp bổ sung cột đó.",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Nêu căn cứ mới.",
+              "Phân biệt nguy cơ với kết quả đã xảy ra."
+            ]
+          },
+          "vocabRefs": [
+            "voc_rui_ro_37c63930"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_biz_l2_tech_meeting/P007",
+      "theme": "Đề xuất và phân công",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đọc đề xuất và tách lỗi phần mềm khỏi việc tồn đọng.",
+      "newVocabIds": [
+        "voc_go_vuong_14f84105",
+        "voc_xu_ly_vuong_mac_44ca3b90",
+        "voc_ton_tai_0e9469bc",
+        "voc_ton_dong_c302e677",
+        "voc_van_de_01f72cf0",
+        "voc_van_de_phat_sinh_9d6e8981",
+        "voc_loi_55865507",
+        "voc_loi_phan_mem_dc84cdf5"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Gỡ vướng theo từng nhóm",
+          "learningOutcome": "Đọc đề xuất và tách lỗi phần mềm khỏi việc tồn đọng.",
+          "visual": {
+            "description": "Nhóm nhìn hai dòng trên bảng họp: giờ hiển thị sai và hướng dẫn chưa cập nhật.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Hà, phụ trách phối hợp"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Hiện còn tồn tại hai vấn đề. Giờ hiển thị sai là vấn đề phát sinh sáng nay; phần hướng dẫn vẫn tồn đọng từ tuần trước."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Để xử lý vướng mắc, em đề nghị giao lỗi phần mềm cho nhóm phát triển. Nhóm hỗ trợ cập nhật hướng dẫn khi biết lỗi đã được sửa hay người dùng cần một cách xử lý tạm thời."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Được, mình gỡ vướng theo từng nhóm. Trong biên bản ghi rõ đây là lỗi hiển thị giờ, đừng gộp vào phần hướng dẫn."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_go_vuong_14f84105",
+            "voc_xu_ly_vuong_mac_44ca3b90",
+            "voc_ton_tai_0e9469bc",
+            "voc_ton_dong_c302e677",
+            "voc_van_de_01f72cf0",
+            "voc_van_de_phat_sinh_9d6e8981",
+            "voc_loi_55865507",
+            "voc_loi_phan_mem_dc84cdf5"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P007-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân loại đầu việc",
+          "learningOutcome": "Phân biệt thời điểm phát sinh và bản chất công việc.",
+          "visual": {
+            "description": "Nhóm nhìn hai dòng trên bảng họp: giờ hiển thị sai và hướng dẫn chưa cập nhật.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Hà, phụ trách phối hợp"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Hiện còn tồn tại hai vấn đề. Giờ hiển thị sai là vấn đề phát sinh sáng nay; phần hướng dẫn vẫn tồn đọng từ tuần trước."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Để xử lý vướng mắc, em đề nghị giao lỗi phần mềm cho nhóm phát triển. Nhóm hỗ trợ cập nhật hướng dẫn khi biết lỗi đã được sửa hay người dùng cần một cách xử lý tạm thời."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Được, mình gỡ vướng theo từng nhóm. Trong biên bản ghi rõ đây là lỗi hiển thị giờ, đừng gộp vào phần hướng dẫn."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Mục nào là lỗi phần mềm phát sinh sáng nay?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Giờ hiển thị sai."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hướng dẫn chưa cập nhật từ tuần trước."
+              },
+              {
+                "id": "o3",
+                "textVi": "Biên bản chưa đặt tiêu đề."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Giờ hiển thị sai.",
+            "feedbackVi": "Hà phân loại giờ sai là lỗi phần mềm và hướng dẫn là công việc tồn đọng."
+          },
+          "vocabRefs": [
+            "voc_ton_dong_c302e677",
+            "voc_loi_55865507",
+            "voc_loi_phan_mem_dc84cdf5"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện phân công",
+          "learningOutcome": "Ghép mỗi vai với hành động được đề xuất.",
+          "visual": {
+            "description": "Nhóm nhìn hai dòng trên bảng họp: giờ hiển thị sai và hướng dẫn chưa cập nhật.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Hà, phụ trách phối hợp"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ai tiếp nhận việc kiểm tra và sửa giờ hiển thị?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhóm hỗ trợ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhóm phát triển."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người dùng cuối."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nhóm phát triển.",
+            "feedbackVi": "Nhóm phát triển nhận lỗi phần mềm; nhóm hỗ trợ phụ trách hướng dẫn."
+          },
+          "vocabRefs": [
+            "voc_loi_55865507",
+            "voc_loi_phan_mem_dc84cdf5"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Điều kiện cập nhật hướng dẫn",
+          "learningOutcome": "Đọc điều kiện trong lời đề xuất.",
+          "visual": {
+            "description": "Nhóm nhìn hai dòng trên bảng họp: giờ hiển thị sai và hướng dẫn chưa cập nhật.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Hà, phụ trách phối hợp"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhóm hỗ trợ cần biết gì để cập nhật hướng dẫn có căn cứ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tên của người báo sự cố đầu tiên."
+              },
+              {
+                "id": "o2",
+                "textVi": "Biểu đồ nào đẹp hơn trên bảng họp."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lỗi đã sửa hay người dùng cần cách xử lý tạm thời."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Lỗi đã sửa hay người dùng cần cách xử lý tạm thời.",
+            "feedbackVi": "Cách viết phần hướng dẫn phụ thuộc vào trạng thái thực tế của lỗi và có giải pháp tạm hay không."
+          },
+          "vocabRefs": [
+            "voc_loi_55865507"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P007-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc phân công theo người thực hiện",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Nhóm nhìn hai dòng trên bảng họp: giờ hiển thị sai và hướng dẫn chưa cập nhật. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Hà, phụ trách phối hợp"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_loi_55865507"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Trong kết luận, nhấn tên nhóm ở đầu từng vế rồi đọc liền cụm động từ: “nhóm phát triển / kiểm tra lỗi”; “nhóm hỗ trợ / cập nhật hướng dẫn”."
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết hai dòng phân công",
+          "learningOutcome": "Ghi hai đầu việc khác nhau bằng động từ rõ.",
+          "visual": {
+            "description": "Nhóm nhìn hai dòng trên bảng họp: giờ hiển thị sai và hướng dẫn chưa cập nhật.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Hà, phụ trách phối hợp"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết hai dòng biên bản cho nhóm phát triển và nhóm hỗ trợ.",
+            "sampleResponseVi": "Nhóm phát triển kiểm tra lỗi hiển thị giờ. Nhóm hỗ trợ cập nhật hướng dẫn sau khi có thông tin sửa lỗi hoặc cách xử lý tạm thời.",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Mỗi dòng có chủ thể và hành động.",
+              "Giữ lại điều kiện cập nhật hướng dẫn."
+            ]
+          },
+          "vocabRefs": [
+            "voc_loi_55865507"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_biz_l2_tech_meeting/P008",
+      "theme": "Đề xuất và phân công",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo đề xuất kiểm tra có điều kiện và người phụ trách.",
+      "newVocabIds": [
+        "voc_loi_he_thong_7d38e0e4",
+        "voc_loi_du_lieu_8df475f3",
+        "voc_su_co_ky_thuat_85ea1053",
+        "voc_kha_nang_tai_hien_d2482707",
+        "voc_tai_hien_loi_f8680021",
+        "voc_kiem_thu_48abbde6",
+        "voc_kiem_thu_he_thong_c6fb6bf3",
+        "voc_dong_bo_du_lieu_d71c2e63"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tái hiện sự cố sau đồng bộ",
+          "learningOutcome": "Tái tạo đề xuất kiểm tra có điều kiện và người phụ trách.",
+          "visual": {
+            "description": "Phòng họp dự án xem thẻ sự cố giả định có mốc trước và sau khi cập nhật lịch mẫu.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "An, phụ trách kiểm thử"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Hiện tượng hiển thị sai chỉ xuất hiện sau khi đồng bộ dữ liệu mẫu. Em chưa biết đó là lỗi dữ liệu hay lỗi hệ thống."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Để kiểm tra xem vấn đề có lặp lại không, em sẽ chạy hai lượt, trước và sau khi đồng bộ. Nếu tái hiện được lỗi hiển thị, em ghi giờ dự kiến, giờ thực tế trên màn hình và các bước thao tác."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Được. Em giao phần kiểm thử hệ thống cho nhóm kiểm thử, còn nhóm dữ liệu đối chiếu bản mẫu. Ghi “sự cố kỹ thuật đang kiểm tra” cho đến khi có kết quả."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_loi_he_thong_7d38e0e4",
+            "voc_loi_du_lieu_8df475f3",
+            "voc_su_co_ky_thuat_85ea1053",
+            "voc_kha_nang_tai_hien_d2482707",
+            "voc_tai_hien_loi_f8680021",
+            "voc_kiem_thu_48abbde6",
+            "voc_kiem_thu_he_thong_c6fb6bf3",
+            "voc_dong_bo_du_lieu_d71c2e63"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P008-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ đúng tình trạng chẩn đoán",
+          "learningOutcome": "Chọn lời mô tả sự cố dựa trên bằng chứng.",
+          "visual": {
+            "description": "Phòng họp dự án xem thẻ sự cố giả định có mốc trước và sau khi cập nhật lịch mẫu.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "An, phụ trách kiểm thử"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Hiện tượng hiển thị sai chỉ xuất hiện sau khi đồng bộ dữ liệu mẫu. Em chưa biết đó là lỗi dữ liệu hay lỗi hệ thống."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Để đánh giá khả năng tái hiện, em sẽ chạy lại hai lượt, trước và sau đồng bộ. Nếu tái hiện lỗi, em ghi giờ thực tế, giờ hiển thị và các bước thao tác."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Được. Em giao phần kiểm thử hệ thống cho nhóm kiểm thử, còn nhóm dữ liệu đối chiếu bản mẫu. Ghi “sự cố kỹ thuật đang kiểm tra” cho đến khi có kết quả."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Có thể kết luận loại lỗi ở thời điểm họp chưa?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chưa; mới biết hiện tượng xuất hiện sau khi đồng bộ dữ liệu mẫu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Có; cứ xuất hiện sau đồng bộ thì chắc chắn là lỗi dữ liệu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Có; sai giờ hiển thị thì chắc chắn là lỗi hệ thống."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chưa; mới biết hiện tượng xuất hiện sau khi đồng bộ dữ liệu mẫu.",
+            "feedbackVi": "Trình tự quan sát được là đầu mối kiểm tra, chưa đủ để xác định nguyên nhân."
+          },
+          "vocabRefs": [
+            "voc_loi_he_thong_7d38e0e4",
+            "voc_loi_du_lieu_8df475f3",
+            "voc_dong_bo_du_lieu_d71c2e63"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục cặp điều kiện",
+          "learningOutcome": "Tái tạo hai lượt kiểm tra để so sánh.",
+          "visual": {
+            "description": "Phòng họp dự án xem thẻ sự cố giả định có mốc trước và sau khi cập nhật lịch mẫu.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "An, phụ trách kiểm thử"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hai lượt An định chạy khác nhau ở điểm nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một lượt chỉ hỏi người dùng và một lượt bỏ qua dữ liệu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Một lượt trước và một lượt sau khi đồng bộ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Một lượt trên bản báo cáo và một lượt trên tài liệu hướng dẫn."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Một lượt trước và một lượt sau khi đồng bộ.",
+            "feedbackVi": "Cách so sánh đang nhắm vào thời điểm hiện tượng xuất hiện."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giao việc kèm dữ liệu cần thu",
+          "learningOutcome": "Viết yêu cầu có đầu ra quan sát được.",
+          "visual": {
+            "description": "Phòng họp dự án xem thẻ sự cố giả định có mốc trước và sau khi cập nhật lịch mẫu.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "An, phụ trách kiểm thử"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sau hai lượt thử, cùng một lịch đặt chỉ hiển thị sai giờ sau đồng bộ. Bản mẫu chưa được nhóm dữ liệu xác minh. Dòng biên bản nào phân công đúng và giữ được mức chắc chắn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đồng bộ là nguyên nhân đã được chứng minh. Nhóm dữ liệu phải thay bản mẫu ngay."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chỉ cần ghi rằng giờ đúng ở lượt đầu; không cần ghi khác biệt ở lượt sau."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhóm kiểm thử ghi chênh lệch dự kiến–hiển thị và điều kiện của hai lượt. Nhóm dữ liệu đối chiếu bản mẫu; nguyên nhân còn đang xác minh."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nhóm kiểm thử ghi chênh lệch dự kiến–hiển thị và điều kiện của hai lượt. Nhóm dữ liệu đối chiếu bản mẫu; nguyên nhân còn đang xác minh.",
+            "feedbackVi": "Hai lượt cho biết sự khác nhau theo điều kiện quan sát. Cần đối chiếu mẫu trước khi xác nhận nguyên nhân."
+          },
+          "vocabRefs": [
+            "voc_kiem_thu_48abbde6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P008-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Báo quan sát rồi nêu phần chưa rõ",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Phòng họp dự án xem thẻ sự cố giả định có mốc trước và sau khi cập nhật lịch mẫu. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "An, phụ trách kiểm thử"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Đọc “Lỗi xuất hiện sau khi đồng bộ / hiện chưa rõ nguyên nhân”. Ngắt ở ranh giới giữa quan sát đã có và điều chưa biết."
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nói một yêu cầu kiểm tra",
+          "learningOutcome": "Tái tạo phân công bằng một câu cho mỗi nhóm.",
+          "visual": {
+            "description": "Phòng họp dự án xem thẻ sự cố giả định có mốc trước và sau khi cập nhật lịch mẫu.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "An, phụ trách kiểm thử"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhắc lại ai chạy hai lượt và ai kiểm tra bản mẫu.",
+            "sampleResponseVi": "Nhóm kiểm thử chạy trước và sau khi đồng bộ. Nhóm dữ liệu đối chiếu bản mẫu và báo nếu phát hiện khác biệt.",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Giữ đúng vai mỗi nhóm.",
+              "Nêu đầu ra cụ thể."
+            ]
+          },
+          "vocabRefs": [
+            "voc_kiem_thu_48abbde6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_biz_l2_tech_meeting/P009",
+      "theme": "Đề xuất và phân công",
+      "mode": "Biến đổi",
+      "learningOutcome": "Điều chỉnh đề xuất dựa trên kết quả và giới hạn môi trường.",
+      "newVocabIds": [
+        "voc_truong_hop_kiem_thu_8551b0d7",
+        "voc_du_lieu_kiem_thu_f9a25352",
+        "voc_ket_qua_kiem_thu_1575f051",
+        "voc_moi_truong_kiem_thu_cf6bd912",
+        "voc_moi_truong_san_xuat_d18e662b",
+        "voc_moi_truong_phat_trien_cbee16b4",
+        "voc_trien_khai_b16641a0",
+        "voc_phat_hanh_f537ced6"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi nơi thử khi chưa đạt",
+          "learningOutcome": "Điều chỉnh đề xuất dựa trên kết quả và giới hạn môi trường.",
+          "visual": {
+            "description": "Nhóm so kết quả trên ba môi trường của cổng đặt lịch hư cấu.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Tâm, phụ trách phát hành"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Ở môi trường phát triển, nhóm đã sửa phần hiển thị. Sang môi trường kiểm thử, em chạy hai trường hợp kiểm thử với cùng bộ dữ liệu kiểm thử."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Kết quả kiểm thử cho thấy trường hợp đặt lịch đạt, còn hủy lịch vẫn hiển thị giờ sai. Vậy mình đề xuất gì trước khi triển khai lên môi trường sản xuất?"
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Em đề xuất giao nhóm phát triển kiểm tra lại trường hợp hủy, rồi nhóm em thử lại. Đến khi lượt thử đó đạt, mình mới trình phương án phát hành."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_truong_hop_kiem_thu_8551b0d7",
+            "voc_du_lieu_kiem_thu_f9a25352",
+            "voc_ket_qua_kiem_thu_1575f051",
+            "voc_moi_truong_kiem_thu_cf6bd912",
+            "voc_moi_truong_san_xuat_d18e662b",
+            "voc_moi_truong_phat_trien_cbee16b4",
+            "voc_trien_khai_b16641a0",
+            "voc_phat_hanh_f537ced6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P009-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc kết quả theo trường hợp",
+          "learningOutcome": "Tách kết quả đạt và chưa đạt trong cùng lượt thử.",
+          "visual": {
+            "description": "Nhóm so kết quả trên ba môi trường của cổng đặt lịch hư cấu.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Tâm, phụ trách phát hành"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Ở môi trường phát triển, nhóm đã sửa phần hiển thị. Sang môi trường kiểm thử, em chạy hai trường hợp kiểm thử với cùng bộ dữ liệu kiểm thử."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Kết quả kiểm thử cho thấy trường hợp đặt lịch đạt, còn hủy lịch vẫn hiển thị giờ sai. Vậy mình đề xuất gì trước khi triển khai lên môi trường sản xuất?"
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Em đề xuất giao nhóm phát triển kiểm tra lại trường hợp hủy, rồi nhóm em thử lại. Đến khi lượt thử đó đạt, mình mới trình phương án phát hành."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trường hợp nào nhóm cần giao kiểm tra lại?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hủy lịch vẫn hiển thị giờ sai."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đặt lịch đã đạt."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả hai trường hợp chưa được chạy."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Hủy lịch vẫn hiển thị giờ sai.",
+            "feedbackVi": "Cùng một bộ dữ liệu cho hai kết quả khác nhau."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đặt ranh giới môi trường",
+          "learningOutcome": "Chọn nơi xác nhận trước khi người dùng thực truy cập.",
+          "visual": {
+            "description": "Nhóm so kết quả trên ba môi trường của cổng đặt lịch hư cấu.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Tâm, phụ trách phát hành"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sau khi sửa, nhóm dùng môi trường nào để chạy lại trường hợp hủy trước khi đề xuất phát hành?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Môi trường sản xuất với người dùng thực."
+              },
+              {
+                "id": "o2",
+                "textVi": "Môi trường kiểm thử."
+              },
+              {
+                "id": "o3",
+                "textVi": "Không cần môi trường nào nếu đã sửa ở nơi phát triển."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Môi trường kiểm thử.",
+            "feedbackVi": "Kế hoạch đã nêu là xác nhận kết quả ở môi trường kiểm thử trước."
+          },
+          "vocabRefs": [
+            "voc_moi_truong_kiem_thu_cf6bd912",
+            "voc_moi_truong_san_xuat_d18e662b",
+            "voc_phat_hanh_f537ced6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P009-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi quyết định khi kết quả thay đổi",
+          "learningOutcome": "Tách đề xuất phát hành khỏi quyết định phê duyệt.",
+          "visual": {
+            "description": "Nhóm so kết quả trên ba môi trường của cổng đặt lịch hư cấu.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Tâm, phụ trách phát hành"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu hủy lịch đạt khi thử lại, bước kế tiếp theo đề xuất là gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tự động triển khai ngay và không báo ai."
+              },
+              {
+                "id": "o2",
+                "textVi": "Xóa kết quả kiểm thử của lượt đầu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Trình phương án phát hành để xem xét."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Trình phương án phát hành để xem xét.",
+            "feedbackVi": "Tâm nói sẽ trình phương án khi đủ kết quả; cảnh chưa xác nhận quyền phát hành."
+          },
+          "vocabRefs": [
+            "voc_ket_qua_kiem_thu_1575f051",
+            "voc_trien_khai_b16641a0",
+            "voc_phat_hanh_f537ced6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P009-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc kế hoạch theo thứ tự",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Nhóm so kết quả trên ba môi trường của cổng đặt lịch hư cấu. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Tâm, phụ trách phát hành"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Tập nói “Khi có bản sửa / nhóm em thử lại / đạt rồi mới trình phương án”. Khép mỗi nhóm từ trước khi chuyển sang bước kế."
+        },
+        {
+          "id": "P009-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Câu đề xuất có điều kiện",
+          "learningOutcome": "Nói rõ người phụ trách và điều kiện chuyển bước.",
+          "visual": {
+            "description": "Nhóm so kết quả trên ba môi trường của cổng đặt lịch hư cấu.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Tâm, phụ trách phát hành"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Báo lại trong cuộc họp nếu trường hợp hủy chưa đạt lần thứ hai.",
+            "sampleResponseVi": "Em đề nghị nhóm phát triển tiếp tục kiểm tra trường hợp hủy. Nhóm kiểm thử sẽ chạy lại sau khi có bản sửa, rồi mới trình phương án phát hành nếu kết quả đạt.",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Nêu hai chủ thể và đầu việc.",
+              "Giữ điều kiện trước khi chuyển bước."
+            ]
+          },
+          "vocabRefs": [
+            "voc_phat_hanh_f537ced6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "planId": "node_biz_l2_tech_meeting/P010",
+      "theme": "Tóm tắt quyết định",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đọc một kết luận phân biệt việc đã chốt và phương án dự phòng.",
+      "newVocabIds": [
+        "voc_phien_ban_179968f7",
+        "voc_cap_nhat_phien_ban_e26cb192",
+        "voc_nang_cap_1af6db26",
+        "voc_ha_cap_dca85d3a",
+        "voc_khoi_phuc_258da44f",
+        "voc_khoi_phuc_du_lieu_f1bb3d0b",
+        "voc_sao_luu_5963b20d",
+        "voc_sao_luu_du_lieu_f3cd4fe9"
+      ],
+      "slides": [
+        {
+          "id": "P010-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chốt sao lưu trước khi nâng cấp",
+          "learningOutcome": "Đọc một kết luận phân biệt việc đã chốt và phương án dự phòng.",
+          "visual": {
+            "description": "Biên bản thử nâng cấp cổng đặt lịch đang được chiếu trên màn hình.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Minh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Nhóm chốt chỉ cập nhật phiên bản ở môi trường thử nghiệm. Trước khi nâng cấp, Minh phụ trách sao lưu dữ liệu; em báo lại sau khi kiểm tra bản sao lưu."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Nếu gặp lỗi sau khi nâng, em có thể đề xuất hạ cấp về phiên bản cũ. Việc hạ cấp phần mềm và việc khôi phục dữ liệu từ bản sao là hai đầu việc khác nhau."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Đúng, chưa quyết định khôi phục gì. Em ghi quy trình dự kiến và điều kiện để trình nếu kết quả thử có vấn đề."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_phien_ban_179968f7",
+            "voc_cap_nhat_phien_ban_e26cb192",
+            "voc_nang_cap_1af6db26",
+            "voc_ha_cap_dca85d3a",
+            "voc_khoi_phuc_258da44f",
+            "voc_khoi_phuc_du_lieu_f1bb3d0b",
+            "voc_sao_luu_5963b20d",
+            "voc_sao_luu_du_lieu_f3cd4fe9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P010-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Quyết định đã chốt",
+          "learningOutcome": "Trích đúng phạm vi cập nhật từ lời chủ trì.",
+          "visual": {
+            "description": "Biên bản thử nâng cấp cổng đặt lịch đang được chiếu trên màn hình.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Minh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Nhóm chốt chỉ cập nhật phiên bản ở môi trường thử nghiệm. Trước khi nâng cấp, Minh phụ trách sao lưu dữ liệu; em báo lại sau khi kiểm tra bản sao lưu."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Nếu gặp lỗi sau khi nâng, em có thể đề xuất hạ cấp về phiên bản cũ. Việc hạ cấp phần mềm và việc khôi phục dữ liệu từ bản sao là hai đầu việc khác nhau."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Đúng, chưa quyết định khôi phục gì. Em ghi quy trình dự kiến và điều kiện để trình nếu kết quả thử có vấn đề."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Nhóm đã quyết định cập nhật ở đâu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chỉ ở môi trường thử nghiệm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Trên hệ thống đang phục vụ khách."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ở cả hai môi trường cùng lúc."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chỉ ở môi trường thử nghiệm.",
+            "feedbackVi": "Linh dùng từ “chỉ” để giới hạn phạm vi quyết định."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P010-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Dự phòng và hành động",
+          "learningOutcome": "Đọc đúng trạng thái của phương án hạ cấp.",
+          "visual": {
+            "description": "Biên bản thử nâng cấp cổng đặt lịch đang được chiếu trên màn hình.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Minh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Biên bản ghi hạ cấp với trạng thái nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đã hoàn tất trước khi nâng cấp."
+              },
+              {
+                "id": "o2",
+                "textVi": "Có thể đề xuất nếu lần thử nâng cấp gặp lỗi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đã được duyệt cho người dùng cuối."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Có thể đề xuất nếu lần thử nâng cấp gặp lỗi.",
+            "feedbackVi": "Minh nêu một phương án có điều kiện, chưa phải quyết định thực hiện."
+          },
+          "vocabRefs": [
+            "voc_nang_cap_1af6db26",
+            "voc_ha_cap_dca85d3a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P010-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt hai thuật ngữ",
+          "learningOutcome": "Ghép đúng hành động với đối tượng.",
+          "visual": {
+            "description": "Biên bản thử nâng cấp cổng đặt lịch đang được chiếu trên màn hình.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Minh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản nâng cấp ở môi trường thử nghiệm gặp lỗi. Dữ liệu vẫn đọc được, bản sao lưu chưa hoàn tất kiểm tra và nhóm chưa duyệt phương án xử lý. Biên bản nào giữ đúng phạm vi thẩm quyền?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ghi đã duyệt khôi phục dữ liệu vì đưa phần mềm về phiên bản cũ cũng chính là khôi phục dữ liệu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đưa bản nâng cấp lên môi trường sản xuất để xem lỗi có xuất hiện lại trước khi trình phương án."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghi sự cố ở môi trường thử nghiệm và trình phương án đưa phần mềm về phiên bản cũ. Việc khôi phục dữ liệu cần xem xét riêng sau khi kiểm tra bản sao lưu."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ghi sự cố ở môi trường thử nghiệm và trình phương án đưa phần mềm về phiên bản cũ. Việc khôi phục dữ liệu cần xem xét riêng sau khi kiểm tra bản sao lưu.",
+            "feedbackVi": "Tách quyết định về phiên bản khỏi quyết định về dữ liệu, đồng thời giữ phạm vi môi trường đã chốt."
+          },
+          "vocabRefs": [
+            "voc_phien_ban_179968f7",
+            "voc_ha_cap_dca85d3a",
+            "voc_khoi_phuc_258da44f",
+            "voc_khoi_phuc_du_lieu_f1bb3d0b",
+            "voc_sao_luu_5963b20d",
+            "voc_sao_luu_du_lieu_f3cd4fe9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P010-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tách việc đã chốt và dự phòng",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Biên bản thử nâng cấp cổng đặt lịch đang được chiếu trên màn hình. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Minh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nang_cap_1af6db26",
+            "voc_ha_cap_dca85d3a",
+            "voc_sao_luu_5963b20d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Tập đọc “Mình đã chốt sao lưu trước khi nâng cấp / nếu lần thử lỗi, Minh sẽ trình phương án hạ cấp”. Ngắt trước “nếu” để người nghe nhận ra phần sau là điều kiện."
+        },
+        {
+          "id": "P010-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại kết luận",
+          "learningOutcome": "Tóm tắt quyết định và điều kiện dự phòng bằng lời nói.",
+          "visual": {
+            "description": "Biên bản thử nâng cấp cổng đặt lịch đang được chiếu trên màn hình.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Minh"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đọc lại kết luận trong hai câu, giữ người phụ trách và phạm vi thử.",
+            "sampleResponseVi": "Minh sao lưu dữ liệu trước khi cập nhật ở môi trường thử nghiệm. Nếu lần thử có lỗi, Minh sẽ trình phương án hạ cấp hoặc khôi phục theo tình trạng cụ thể.",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Nêu giới hạn môi trường.",
+              "Phân biệt việc đã chốt với đề xuất có điều kiện."
+            ]
+          },
+          "vocabRefs": [
+            "voc_ha_cap_dca85d3a",
+            "voc_khoi_phuc_258da44f",
+            "voc_sao_luu_5963b20d",
+            "voc_sao_luu_du_lieu_f3cd4fe9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "planId": "node_biz_l2_tech_meeting/P011",
+      "theme": "Tóm tắt quyết định",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo một kết luận và giữ câu hỏi mở về đồng bộ.",
+      "newVocabIds": [
+        "voc_luong_xu_ly_220b3cd2",
+        "voc_yeu_cau_lam_ro_7b128128",
+        "voc_tich_hop_d62275ca",
+        "voc_viec_tiep_theo_86f002e6",
+        "voc_dong_bo_e165ab57",
+        "voc_ket_luan_cuoc_hop_c978da6c",
+        "voc_nhat_quan_00f3b6ef",
+        "voc_tinh_nhat_quan_203f2764"
+      ],
+      "slides": [
+        {
+          "id": "P011-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chốt việc sau câu hỏi chưa rõ",
+          "learningOutcome": "Tái tạo một kết luận và giữ câu hỏi mở về đồng bộ.",
+          "visual": {
+            "description": "Biên bản tích hợp của nhóm có một quyết định và một câu hỏi chưa giải đáp.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Trí"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Kết luận cuộc họp là giữ luồng xử lý hiện tại trong lần thử tích hợp. Việc tiếp theo là Trí so sánh giờ đặt hiển thị ở hai màn hình để kiểm tra tính nhất quán."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Em có một yêu cầu làm rõ: sau khi đồng bộ, nếu hai màn hình khác giờ thì dựa vào nguồn nào để xác nhận?"
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Câu đó còn mở. Trí ghi lại câu hỏi, thu hai ảnh màn hình của cùng một lịch đặt rồi mình xem kết quả có nhất quán không."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_luong_xu_ly_220b3cd2",
+            "voc_yeu_cau_lam_ro_7b128128",
+            "voc_tich_hop_d62275ca",
+            "voc_viec_tiep_theo_86f002e6",
+            "voc_dong_bo_e165ab57",
+            "voc_ket_luan_cuoc_hop_c978da6c",
+            "voc_nhat_quan_00f3b6ef",
+            "voc_tinh_nhat_quan_203f2764"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P011-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách quyết định và câu hỏi",
+          "learningOutcome": "Nhận diện điều nhóm đã thống nhất.",
+          "visual": {
+            "description": "Biên bản tích hợp của nhóm có một quyết định và một câu hỏi chưa giải đáp.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Trí"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Kết luận cuộc họp là giữ luồng xử lý hiện tại trong lần thử tích hợp. Việc tiếp theo là Trí so sánh giờ đặt hiển thị ở hai màn hình để kiểm tra tính nhất quán."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Em có một yêu cầu làm rõ: sau khi đồng bộ, nếu hai màn hình khác giờ thì dựa vào nguồn nào để xác nhận?"
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Câu đó còn mở. Trí ghi lại câu hỏi, thu hai ảnh màn hình của cùng một lịch đặt rồi mình xem kết quả có nhất quán không."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Điều nào thuộc kết luận đã chốt?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Giữ luồng xử lý hiện tại trong lần thử tích hợp."
+              },
+              {
+                "id": "o2",
+                "textVi": "Lấy màn hình thứ nhất làm nguồn xác nhận."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lấy màn hình thứ hai làm nguồn xác nhận."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Giữ luồng xử lý hiện tại trong lần thử tích hợp.",
+            "feedbackVi": "Linh nêu quyết định giữ quy trình đang dùng và nói câu hỏi nguồn xác nhận còn mở."
+          },
+          "vocabRefs": [
+            "voc_luong_xu_ly_220b3cd2",
+            "voc_tich_hop_d62275ca"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P011-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhớ việc tiếp theo",
+          "learningOutcome": "Tái tạo đầu việc từ kết luận họp.",
+          "visual": {
+            "description": "Biên bản tích hợp của nhóm có một quyết định và một câu hỏi chưa giải đáp.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Trí"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trí cần thu hai ảnh như thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hai lịch đặt khác nhau trên một màn hình."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai màn hình cho cùng một lịch đặt."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai phiên bản của tài liệu yêu cầu."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Hai màn hình cho cùng một lịch đặt.",
+            "feedbackVi": "Dùng cùng một lịch đặt để có thể đối chiếu giờ giữa hai màn hình."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P011-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhắc lại điều còn mở",
+          "learningOutcome": "Tái tạo yêu cầu làm rõ mà không tự trả lời.",
+          "visual": {
+            "description": "Biên bản tích hợp của nhóm có một quyết định và một câu hỏi chưa giải đáp.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Trí"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu hỏi nào cần ghi nguyên ý vào mục còn mở?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Có nên đổi ngay toàn bộ luồng xử lý trước lần thử?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ai là người vắng mặt trong buổi họp?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nếu hai giờ khác nhau sau đồng bộ thì lấy nguồn nào làm mốc xác nhận?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nếu hai giờ khác nhau sau đồng bộ thì lấy nguồn nào làm mốc xác nhận?",
+            "feedbackVi": "Câu hỏi còn mở về nguồn mốc để xác nhận khi ghi nhận khác biệt."
+          },
+          "vocabRefs": [
+            "voc_luong_xu_ly_220b3cd2",
+            "voc_dong_bo_e165ab57"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P011-S05",
+          "type": "IntroSceneSlide",
+          "titleVi": "Báo câu hỏi còn mở",
+          "learningOutcome": "Đọc và thử áp dụng hướng dẫn vào lời thoại của cảnh.",
+          "visual": {
+            "description": "Biên bản tích hợp của nhóm có một quyết định và một câu hỏi chưa giải đáp. Phần đọc có bảng ghi chú kèm theo.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Trí"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_language_noticing",
+          "teachingNoteVi": "Nói một câu xác nhận việc đã chốt, ngắt, rồi mở câu tiếp theo bằng “Em xin làm rõ…”. Người nghe cần nhận ra đang nghe một câu hỏi mới."
+        },
+        {
+          "id": "P011-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Soạn biên bản hai dòng",
+          "learningOutcome": "Tách nội dung đã chốt và việc cần làm rõ.",
+          "visual": {
+            "description": "Biên bản tích hợp của nhóm có một quyết định và một câu hỏi chưa giải đáp.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "Trí"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết hai dòng gắn nhãn “Đã chốt” và “Còn mở”.",
+            "sampleResponseVi": "Đã chốt — giữ luồng xử lý trong lần thử tích hợp. Còn mở — chọn nguồn xác nhận giờ nếu hai màn hình lệch nhau sau đồng bộ; Trí thu ảnh để đối chiếu.",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Đặt đúng thông tin dưới từng nhãn.",
+              "Giữ đầu việc cụ thể của Trí."
+            ]
+          },
+          "vocabRefs": [
+            "voc_luong_xu_ly_220b3cd2",
+            "voc_tich_hop_d62275ca",
+            "voc_dong_bo_e165ab57"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "planId": "node_biz_l2_tech_meeting/P012",
+      "theme": "Tóm tắt quyết định",
+      "mode": "Biến đổi",
+      "learningOutcome": "Tóm tắt biên bản và nêu việc tiếp theo khi một chỉ số chưa đạt.",
+      "newVocabIds": [
+        "voc_danh_gia_tac_dong_c107c28b",
+        "voc_hieu_nang_af7510e2",
+        "voc_phuong_an_thay_the_abe3eb1f",
+        "voc_chi_so_97b166af",
+        "voc_chi_tieu_703a0329",
+        "voc_do_dac_3a1acafa",
+        "voc_phuong_an_b31c4018",
+        "voc_bang_tien_do_a88a83a9"
+      ],
+      "slides": [
+        {
+          "id": "P012-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Từ biên bản đến cập nhật mới",
+          "learningOutcome": "Tóm tắt biên bản và nêu việc tiếp theo khi một chỉ số chưa đạt.",
+          "visual": {
+            "description": "Biên bản giả định nêu chỉ tiêu thời gian phản hồi và một phương án thay thế chưa duyệt.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "An"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Chỉ tiêu trên bảng tiến độ là phản hồi dưới hai giây trong ba lượt thử. Đo đạc hôm nay cho ba giá trị: 1,7; 2,3; và 1,9 giây."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Vậy chỉ số thời gian phản hồi chưa đáp ứng yêu cầu cả ba lượt đều dưới hai giây. Phương án thay thế là thử tải theo từng nhóm nhỏ, nhưng cần đánh giá tác động đến hiệu năng trước."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Thống nhất hôm nay giữ phương án hiện tại để đo lại vào ngày mai. An phụ trách chuẩn bị lượt thử, rồi mới trình phương án thay thế nếu vẫn có lượt từ hai giây trở lên."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_danh_gia_tac_dong_c107c28b",
+            "voc_hieu_nang_af7510e2",
+            "voc_phuong_an_thay_the_abe3eb1f",
+            "voc_chi_so_97b166af",
+            "voc_chi_tieu_703a0329",
+            "voc_do_dac_3a1acafa",
+            "voc_phuong_an_b31c4018",
+            "voc_bang_tien_do_a88a83a9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P012-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc đúng chỉ tiêu",
+          "learningOutcome": "Đối chiếu từng giá trị với điều kiện định trước.",
+          "visual": {
+            "description": "Biên bản giả định nêu chỉ tiêu thời gian phản hồi và một phương án thay thế chưa duyệt.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "An"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Chỉ tiêu trên bảng tiến độ là phản hồi dưới hai giây trong ba lượt thử. Đo đạc hôm nay cho ba giá trị: 1,7; 2,3; và 1,9 giây."
+            },
+            {
+              "speakerId": "speaker_two",
+              "textVi": "Vậy chỉ số thời gian phản hồi chưa đáp ứng yêu cầu cả ba lượt đều dưới hai giây. Phương án thay thế là thử tải theo từng nhóm nhỏ, nhưng cần đánh giá tác động đến hiệu năng trước."
+            },
+            {
+              "speakerId": "speaker_one",
+              "textVi": "Thống nhất hôm nay giữ phương án hiện tại để đo lại vào ngày mai. An phụ trách chuẩn bị lượt thử, rồi mới trình phương án thay thế nếu vẫn có lượt từ hai giây trở lên."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Giá trị nào làm lần đo chưa đáp ứng yêu cầu cả ba lượt dưới hai giây?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "2,3 giây."
+              },
+              {
+                "id": "o2",
+                "textVi": "1,9 giây."
+              },
+              {
+                "id": "o3",
+                "textVi": "1,7 giây."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "2,3 giây.",
+            "feedbackVi": "Chỉ tiêu áp dụng cho từng lượt, và chỉ 2,3 giây vượt ngưỡng."
+          },
+          "vocabRefs": [
+            "voc_chi_tieu_703a0329"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P012-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Biên bản và bước kế",
+          "learningOutcome": "Trích hành động, người thực hiện và thứ tự.",
+          "visual": {
+            "description": "Biên bản giả định nêu chỉ tiêu thời gian phản hồi và một phương án thay thế chưa duyệt.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "An"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Điều gì đã được thống nhất cho ngày mai?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "An chuyển ngay sang phương án theo nhóm nhỏ."
+              },
+              {
+                "id": "o2",
+                "textVi": "An chuẩn bị đo lại theo phương án hiện tại."
+              },
+              {
+                "id": "o3",
+                "textVi": "An duyệt phát hành vì hai lượt dưới hai giây."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "An chuẩn bị đo lại theo phương án hiện tại.",
+            "feedbackVi": "Biên bản chốt giữ phương án hiện tại và đo lại trước khi trình phương án khác."
+          },
+          "vocabRefs": [
+            "voc_phuong_an_b31c4018"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "vocabulary_in_context"
+        },
+        {
+          "id": "P012-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ranh giới của đúng hai giây",
+          "learningOutcome": "Vận dụng ngưỡng chặt khi số liệu thay đổi.",
+          "visual": {
+            "description": "Biên bản giả định nêu chỉ tiêu thời gian phản hồi và một phương án thay thế chưa duyệt.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "An"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ngày mai một lượt đúng 2,0 giây. Theo kết luận, An làm gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ghi nhận cả ba đạt vì 2,0 giây không vượt ngưỡng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tự áp dụng phương án thay thế ngay vì đó là quyết định đã duyệt."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghi nhận lượt đó chưa đạt và trình phương án thay thế."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ghi nhận lượt đó chưa đạt và trình phương án thay thế.",
+            "feedbackVi": "Chỉ tiêu là dưới hai giây, và kết luận chỉ cho phép trình phương án để xem xét."
+          },
+          "vocabRefs": [
+            "voc_phuong_an_thay_the_abe3eb1f",
+            "voc_chi_tieu_703a0329",
+            "voc_phuong_an_b31c4018"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P012-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Báo cáo trang trọng cho người vắng họp",
+          "learningOutcome": "Chuyển biên bản thành lời cập nhật có số liệu và điều kiện.",
+          "visual": {
+            "description": "Biên bản giả định nêu chỉ tiêu thời gian phản hồi và một phương án thay thế chưa duyệt.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "An"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo phương án hiện tại, ba lượt đo lại cho kết quả 1,8; 1,9 và 2,0 giây, trong khi từng lượt phải dưới hai giây. Nhóm khác muốn phát hành vì trung bình dưới hai giây. Hãy viết báo cáo ba câu cho trưởng nhóm: kết quả so với tiêu chí, phản hồi cho đề xuất phát hành và bước tiếp theo theo kết luận cuộc họp.",
+            "sampleResponseVi": "Hai lượt dưới hai giây, còn một lượt đúng 2,0 giây nên lần đo chưa đạt điều kiện áp dụng cho từng lượt. Mức trung bình có thể dùng để mô tả kết quả, nhưng chưa đủ căn cứ đề xuất phát hành theo tiêu chí hiện tại. Em sẽ trình phương án thử theo nhóm nhỏ để đánh giá tác động đến hiệu năng trước khi xin quyết định.",
+            "feedbackVi": "Đối chiếu câu của bạn với các tiêu chí. Có thể diễn đạt khác câu mẫu.",
+            "rubricVi": [
+              "Giữ đúng dữ kiện và phân biệt chỉ tiêu từng lượt với trung bình.",
+              "Phản hồi đề xuất qua tiêu chí đã thống nhất.",
+              "Tách phương án trình duyệt khỏi quyết định triển khai."
+            ]
+          },
+          "vocabRefs": [
+            "voc_phuong_an_thay_the_abe3eb1f",
+            "voc_chi_tieu_703a0329",
+            "voc_phuong_an_b31c4018"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P012-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Xem lại kết quả của node",
+          "learningOutcome": "Xem lại các câu đã chấm và tự đối chiếu bài thực hành với tiêu chí.",
+          "visual": {
+            "description": "Biên bản giả định nêu chỉ tiêu thời gian phản hồi và một phương án thay thế chưa duyệt.",
+            "characters": [
+              {
+                "id": "speaker_one",
+                "role": "chị Linh"
+              },
+              {
+                "id": "speaker_two",
+                "role": "An"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "score_summary"
+        }
+      ]
+    }
+  ]
+}

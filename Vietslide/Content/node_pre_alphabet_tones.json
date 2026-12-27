@@ -1,0 +1,1190 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_pre_alphabet_tones",
+    "arcId": "arc_foundation",
+    "parentId": null,
+    "layer": 0,
+    "cefrLevel": "PRE_A1",
+    "accessTier": "FREE",
+    "passThresholdPct": 75,
+    "titleVi": "Nhập môn 1: 29 Chữ cái & 6 Thanh điệu",
+    "plannedSessions": 3,
+    "plannedSlides": 18,
+    "plannedNewVocabulary": 18
+  },
+  "authoringNotes": {
+    "audio": "Chưa có file audio. Các plannedListeningTask và letterRecognitionSpec chỉ là đặc tả; cần mẫu giọng Việt đã xác minh trước khi tính điểm nghe hoặc tuyên bố đạt outcome nghe.",
+    "visuals": "Visual descriptions are briefs only. No scene, character, prop, audio, or IPA asset is claimed to exist or be reviewed.",
+    "vocabulary": "vocabRefs and newVocabIds use the assigned catalog IDs; catalog IPA and review states are not presented as approved content.",
+    "translation": "Vietnamese source strings only. No translations supplied.",
+    "assessment": "Mỗi slide có nhiệm vụ nhận diện chữ hoặc Telex riêng; điểm chỉ là bản thảo hoạt động. Bài nghe đòi audio thật ở bước sản xuất, chưa giả định có file hoặc chấm nghe.",
+    "runtimeAlignment": "Các nhãn slide là định hướng sản xuất; tương tác chọn đáp án là payload biên soạn, chưa khẳng định khớp contract SentenceBuilder/ToneVisualizer runtime."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_pre_alphabet_tones/P001",
+      "theme": "Chữ cái và nguyên âm; Âm đầu, âm cuối",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện một số chữ cái qua hình dạng, rồi ghép phụ âm đầu với nguyên âm đơn.",
+      "newVocabIds": [
+        "voc_ba_three",
+        "voc_ba_grandmother",
+        "voc_ca_fish",
+        "voc_ca_eggplant_group",
+        "voc_co_grass",
+        "voc_co_palm_tree"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhìn toàn bộ bảng 29 chữ cái",
+          "learningOutcome": "Bảng chữ cái tiếng Việt có 29 chữ; đây là bài nhận diện hình chữ, chưa chấm phát âm.",
+          "visual": {
+            "description": "Bảng đủ 29 chữ a ă â b c d đ e ê g h i k l m n o ô ơ p q r s t u ư v x y; làm nổi a/ă/â, tách chữ và dấu thanh. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Bảng chữ cái tiếng Việt có 29 chữ; đây là bài nhận diện hình chữ, chưa chấm phát âm."
+            }
+          ],
+          "vocabRefs": [
+            "voc_ba_three",
+            "voc_ba_grandmother"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "letterCoverage": {
+            "letters": [
+              "a",
+              "ă",
+              "â",
+              "b",
+              "c",
+              "d",
+              "đ",
+              "e",
+              "ê",
+              "g",
+              "h",
+              "i",
+              "k",
+              "l",
+              "m",
+              "n",
+              "o",
+              "ô",
+              "ơ",
+              "p",
+              "q",
+              "r",
+              "s",
+              "t",
+              "u",
+              "ư",
+              "v",
+              "x",
+              "y"
+            ],
+            "count": 29,
+            "displayMode": "full_alphabet_board",
+            "status": "authoring_spec"
+          }
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện chữ ă",
+          "learningOutcome": "Dấu trăng nằm trên chữ ă; dấu mũ nằm trên â.",
+          "visual": {
+            "description": "Ba thẻ a, ă, â đặt song song, dấu trăng và dấu mũ vẽ rõ. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Trong ba chữ a, ă, â, chữ nào có dấu trăng?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong ba chữ a, ă, â, chữ nào có dấu trăng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "a"
+              },
+              {
+                "id": "o2",
+                "textVi": "ă"
+              },
+              {
+                "id": "o3",
+                "textVi": "â"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "ă",
+            "feedbackVi": "Dấu trăng nằm trên chữ ă; dấu mũ nằm trên â."
+          },
+          "vocabRefs": [
+            "voc_ba_three",
+            "voc_ba_grandmother"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách âm đầu trong cá",
+          "learningOutcome": "c là chữ đầu; dấu sắc nằm trên nguyên âm a.",
+          "visual": {
+            "description": "Thẻ cá phóng lớn, c màu xanh, á màu cam; thẻ cà làm đối chiếu. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Trong chữ “cá”, chữ nào đứng đầu?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong chữ “cá”, chữ nào đứng đầu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "c"
+              },
+              {
+                "id": "o2",
+                "textVi": "á"
+              },
+              {
+                "id": "o3",
+                "textVi": "a"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "c",
+            "feedbackVi": "c là chữ đầu; dấu sắc nằm trên nguyên âm a."
+          },
+          "vocabRefs": [
+            "voc_ca_fish",
+            "voc_ca_eggplant_group"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhìn dấu huyền trong bà",
+          "learningOutcome": "Dấu huyền là nét nghiêng xuống trên a của bà.",
+          "visual": {
+            "description": "Hai thẻ ba và bà, khoanh chính dấu huyền của bà. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Giữa “ba” và “bà”, từ nào mang dấu huyền?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Giữa “ba” và “bà”, từ nào mang dấu huyền?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "ba"
+              },
+              {
+                "id": "o2",
+                "textVi": "bà"
+              },
+              {
+                "id": "o3",
+                "textVi": "cá"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "bà",
+            "feedbackVi": "Dấu huyền là nét nghiêng xuống trên a của bà."
+          },
+          "vocabRefs": [
+            "voc_ba_three",
+            "voc_ba_grandmother"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhìn dấu sắc trong cá",
+          "learningOutcome": "Dấu sắc là nét nghiêng lên trên a của cá.",
+          "visual": {
+            "description": "Hai thẻ cá và cà, dấu được phóng lớn. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Giữa “cá” và “cà”, từ nào mang dấu sắc?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Giữa “cá” và “cà”, từ nào mang dấu sắc?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "cá"
+              },
+              {
+                "id": "o2",
+                "textVi": "cà"
+              },
+              {
+                "id": "o3",
+                "textVi": "ba"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "cá",
+            "feedbackVi": "Dấu sắc là nét nghiêng lên trên a của cá."
+          },
+          "vocabRefs": [
+            "voc_ca_fish",
+            "voc_ca_eggplant_group"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đối chiếu cỏ và cọ",
+          "learningOutcome": "cỏ có dấu hỏi phía trên; cọ có dấu nặng phía dưới.",
+          "visual": {
+            "description": "Hai thẻ cỏ và cọ cạnh hình cỏ và cây cọ; tránh lẫn dấu hỏi với dấu nặng. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Trong cặp “cỏ / cọ”, thẻ nào có dấu hỏi?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong cặp “cỏ / cọ”, thẻ nào có dấu hỏi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "cỏ"
+              },
+              {
+                "id": "o2",
+                "textVi": "cọ"
+              },
+              {
+                "id": "o3",
+                "textVi": "bà"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "cỏ",
+            "feedbackVi": "cỏ có dấu hỏi phía trên; cọ có dấu nặng phía dưới."
+          },
+          "vocabRefs": [
+            "voc_co_grass",
+            "voc_co_palm_tree"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "letterRecognitionSpec": {
+            "letters": [
+              "a",
+              "ă",
+              "â",
+              "b",
+              "c",
+              "d",
+              "đ",
+              "e",
+              "ê",
+              "g",
+              "h",
+              "i",
+              "k",
+              "l",
+              "m",
+              "n",
+              "o",
+              "ô",
+              "ơ",
+              "p",
+              "q",
+              "r",
+              "s",
+              "t",
+              "u",
+              "ư",
+              "v",
+              "x",
+              "y"
+            ],
+            "task": "Nhận diện từng chữ trong bảng 29 chữ khi tên chữ được phát bằng mẫu âm thanh đã xác minh.",
+            "status": "awaiting_verified_audio",
+            "scoreOnlyAfterAudioQA": true
+          }
+        }
+      ],
+      "transferTask": "Tự ghi một âm tiết mới bằng chữ đã học; kiểm tra phụ âm đầu, vần và dấu. Chỉ dùng mẫu nghe đã được xác minh."
+    },
+    {
+      "id": "P002",
+      "planId": "node_pre_alphabet_tones/P002",
+      "theme": "Sáu dấu thanh",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đối chiếu cùng âm tiết ma với sáu cách ghi dấu; nối tên dấu với dấu viết.",
+      "newVocabIds": [
+        "voc_ma_ghost",
+        "voc_ma_contrast",
+        "voc_ma_cheek",
+        "voc_ma_grave",
+        "voc_ma_code",
+        "voc_ma_rice_seedling"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Bảng sáu thanh của ma",
+          "learningOutcome": "Cùng chữ nền ma có sáu cách ghi: ma, mà, má, mả, mã, mạ; dấu hỏi khác dấu ngã.",
+          "visual": {
+            "description": "Sáu thẻ ma mà má mả mã mạ theo hàng, khoanh dấu của từng thẻ; không vẽ đường cao độ giả. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Cùng chữ nền ma có sáu cách ghi: ma, mà, má, mả, mã, mạ; dấu hỏi khác dấu ngã."
+            }
+          ],
+          "vocabRefs": [
+            "voc_ma_ghost",
+            "voc_ma_contrast",
+            "voc_ma_cheek",
+            "voc_ma_grave",
+            "voc_ma_code",
+            "voc_ma_rice_seedling"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "plannedListeningTask": {
+            "targetsTextVi": [
+              "ma",
+              "mà",
+              "má",
+              "mả",
+              "mã",
+              "mạ"
+            ],
+            "promptVi": "Nghe sáu mẫu đã xác minh và đối chiếu với sáu cách viết.",
+            "status": "awaiting_verified_audio",
+            "scoreOnlyAfterAudioQA": true
+          }
+        },
+        {
+          "id": "P002-S02",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Nhận diện thanh ngang",
+          "learningOutcome": "ma không có dấu thanh; gọi là thanh ngang.",
+          "visual": {
+            "description": "Ba thẻ ma mà má, vùng trên chữ a được phóng lớn. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Trong dãy “ma / mà / má”, thẻ nào không có dấu thanh?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong dãy “ma / mà / má”, thẻ nào không có dấu thanh?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "ma"
+              },
+              {
+                "id": "o2",
+                "textVi": "mà"
+              },
+              {
+                "id": "o3",
+                "textVi": "má"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "ma",
+            "feedbackVi": "ma không có dấu thanh; gọi là thanh ngang."
+          },
+          "vocabRefs": [
+            "voc_ma_ghost",
+            "voc_ma_contrast",
+            "voc_ma_cheek"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "plannedListeningTask": {
+            "targetTextVi": "ma",
+            "optionsVi": [
+              "ma",
+              "mà",
+              "má"
+            ],
+            "promptVi": "Nghe mẫu đã xác minh và chọn cách viết đúng.",
+            "status": "awaiting_verified_audio",
+            "scoreOnlyAfterAudioQA": true
+          }
+        },
+        {
+          "id": "P002-S03",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Chọn dấu huyền",
+          "learningOutcome": "mà có nét huyền nghiêng xuống.",
+          "visual": {
+            "description": "Ba thẻ mà má mả; chỉ đánh dấu hình dấu huyền sau khi trả lời. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Chọn thẻ viết “ma” với dấu huyền."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chọn thẻ viết “ma” với dấu huyền.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "mà"
+              },
+              {
+                "id": "o2",
+                "textVi": "má"
+              },
+              {
+                "id": "o3",
+                "textVi": "mả"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "mà",
+            "feedbackVi": "mà có nét huyền nghiêng xuống."
+          },
+          "vocabRefs": [
+            "voc_ma_contrast",
+            "voc_ma_cheek",
+            "voc_ma_grave"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "plannedListeningTask": {
+            "targetTextVi": "mà",
+            "optionsVi": [
+              "ma",
+              "mà",
+              "má"
+            ],
+            "promptVi": "Nghe mẫu đã xác minh và chọn cách viết đúng.",
+            "status": "awaiting_verified_audio",
+            "scoreOnlyAfterAudioQA": true
+          }
+        },
+        {
+          "id": "P002-S04",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Chọn dấu sắc",
+          "learningOutcome": "má có nét sắc nghiêng lên.",
+          "visual": {
+            "description": "Ba thẻ má mã mạ; làm nổi vị trí dấu phía trên a. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Chọn thẻ viết “ma” với dấu sắc."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chọn thẻ viết “ma” với dấu sắc.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "má"
+              },
+              {
+                "id": "o2",
+                "textVi": "mã"
+              },
+              {
+                "id": "o3",
+                "textVi": "mạ"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "má",
+            "feedbackVi": "má có nét sắc nghiêng lên."
+          },
+          "vocabRefs": [
+            "voc_ma_cheek",
+            "voc_ma_code",
+            "voc_ma_rice_seedling"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "plannedListeningTask": {
+            "targetTextVi": "má",
+            "optionsVi": [
+              "ma",
+              "mà",
+              "má"
+            ],
+            "promptVi": "Nghe mẫu đã xác minh và chọn cách viết đúng.",
+            "status": "awaiting_verified_audio",
+            "scoreOnlyAfterAudioQA": true
+          }
+        },
+        {
+          "id": "P002-S05",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Phân biệt hỏi và ngã",
+          "learningOutcome": "mã dùng dấu ngã; mả dùng dấu hỏi.",
+          "visual": {
+            "description": "Thẻ mả và mã cạnh nhau, phóng lớn nét hỏi và nét ngã. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Trong cặp “mả / mã”, thẻ nào mang dấu ngã?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong cặp “mả / mã”, thẻ nào mang dấu ngã?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "mả"
+              },
+              {
+                "id": "o2",
+                "textVi": "mã"
+              },
+              {
+                "id": "o3",
+                "textVi": "mạ"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "mã",
+            "feedbackVi": "mã dùng dấu ngã; mả dùng dấu hỏi."
+          },
+          "vocabRefs": [
+            "voc_ma_grave",
+            "voc_ma_code"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "plannedListeningTask": {
+            "targetTextVi": "mã",
+            "optionsVi": [
+              "mả",
+              "mã",
+              "mạ"
+            ],
+            "promptVi": "Nghe mẫu đã xác minh và chọn cách viết đúng.",
+            "status": "awaiting_verified_audio",
+            "scoreOnlyAfterAudioQA": true
+          }
+        },
+        {
+          "id": "P002-S06",
+          "type": "ToneVisualizerSlide",
+          "titleVi": "Tìm dấu nặng",
+          "learningOutcome": "mạ có dấu nặng dưới a.",
+          "visual": {
+            "description": "Ba thẻ má mả mạ; vùng dưới chữ a của mạ để trống cho người học tự tìm. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Trong dãy “má / mả / mạ”, thẻ nào có dấu nằm dưới chữ a?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong dãy “má / mả / mạ”, thẻ nào có dấu nằm dưới chữ a?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "má"
+              },
+              {
+                "id": "o2",
+                "textVi": "mả"
+              },
+              {
+                "id": "o3",
+                "textVi": "mạ"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "mạ",
+            "feedbackVi": "mạ có dấu nặng dưới a."
+          },
+          "vocabRefs": [
+            "voc_ma_grave",
+            "voc_ma_rice_seedling"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "plannedListeningTask": {
+            "targetTextVi": "mạ",
+            "optionsVi": [
+              "mả",
+              "mã",
+              "mạ"
+            ],
+            "promptVi": "Nghe mẫu đã xác minh và chọn cách viết đúng.",
+            "status": "awaiting_verified_audio",
+            "scoreOnlyAfterAudioQA": true
+          }
+        }
+      ],
+      "transferTask": "Tự ghi một âm tiết mới bằng chữ đã học; kiểm tra phụ âm đầu, vần và dấu. Chỉ dùng mẫu nghe đã được xác minh."
+    },
+    {
+      "id": "P003",
+      "planId": "node_pre_alphabet_tones/P003",
+      "theme": "Ghép âm tiết và nghe phân biệt",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Chuyển dấu sang âm tiết đã học khác và chọn đúng cách viết từ mẫu nghe được sau khi có âm thanh duyệt.",
+      "newVocabIds": [
+        "voc_la_leaf",
+        "voc_la_unfamiliar",
+        "voc_bo_cow",
+        "voc_bo_bundle",
+        "voc_bo_edge_bank",
+        "voc_bo_avocado"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Dấu và nguyên âm ở từ mới",
+          "learningOutcome": "lá/lạ và bò/bó đổi dấu thanh; bờ/bơ khác nhau cả ở dấu, không gộp thành một cặp chỉ đổi thanh.",
+          "visual": {
+            "description": "Ba cặp thẻ lá-lạ, bò-bó, bờ-bơ, đặt bên cạnh nhau; tô màu riêng chữ và dấu. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "lá/lạ và bò/bó đổi dấu thanh; bờ/bơ khác nhau cả ở dấu, không gộp thành một cặp chỉ đổi thanh."
+            }
+          ],
+          "vocabRefs": [
+            "voc_la_leaf",
+            "voc_la_unfamiliar",
+            "voc_bo_cow",
+            "voc_bo_bundle",
+            "voc_bo_edge_bank",
+            "voc_bo_avocado"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn dấu sắc của lá",
+          "learningOutcome": "lá mang dấu sắc trên a.",
+          "visual": {
+            "description": "Hai thẻ lá và lạ với hình chiếc lá chỉ làm ngữ cảnh, không tiết lộ đáp án. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Giữa “lá” và “lạ”, thẻ nào có dấu sắc?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Giữa “lá” và “lạ”, thẻ nào có dấu sắc?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "lá"
+              },
+              {
+                "id": "o2",
+                "textVi": "lạ"
+              },
+              {
+                "id": "o3",
+                "textVi": "bò"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "lá",
+            "feedbackVi": "lá mang dấu sắc trên a."
+          },
+          "vocabRefs": [
+            "voc_la_leaf",
+            "voc_la_unfamiliar"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "plannedListeningTask": {
+            "targetTextVi": "lá",
+            "optionsVi": [
+              "lá",
+              "lạ"
+            ],
+            "promptVi": "Nghe mẫu đã xác minh và chọn cách viết đúng.",
+            "status": "awaiting_verified_audio",
+            "scoreOnlyAfterAudioQA": true
+          }
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn dấu nặng của lạ",
+          "learningOutcome": "lạ mang dấu nặng dưới a.",
+          "visual": {
+            "description": "Hai thẻ lá và lạ; cho người học tìm dấu nằm dưới nguyên âm. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Giữa “lá” và “lạ”, thẻ nào có dấu nặng?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Giữa “lá” và “lạ”, thẻ nào có dấu nặng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "lá"
+              },
+              {
+                "id": "o2",
+                "textVi": "lạ"
+              },
+              {
+                "id": "o3",
+                "textVi": "bó"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "lạ",
+            "feedbackVi": "lạ mang dấu nặng dưới a."
+          },
+          "vocabRefs": [
+            "voc_la_leaf",
+            "voc_la_unfamiliar"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "plannedListeningTask": {
+            "targetTextVi": "lạ",
+            "optionsVi": [
+              "lá",
+              "lạ"
+            ],
+            "promptVi": "Nghe mẫu đã xác minh và chọn cách viết đúng.",
+            "status": "awaiting_verified_audio",
+            "scoreOnlyAfterAudioQA": true
+          }
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc hình chữ bò",
+          "learningOutcome": "bò có dấu huyền trên o; bó có dấu sắc.",
+          "visual": {
+            "description": "Thẻ bò và bó đặt cạnh hình con bò và một bó đồ vật. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Trong cặp “bò / bó”, từ nào mang dấu huyền?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong cặp “bò / bó”, từ nào mang dấu huyền?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "bò"
+              },
+              {
+                "id": "o2",
+                "textVi": "bó"
+              },
+              {
+                "id": "o3",
+                "textVi": "bơ"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "bò",
+            "feedbackVi": "bò có dấu huyền trên o; bó có dấu sắc."
+          },
+          "vocabRefs": [
+            "voc_bo_cow",
+            "voc_bo_bundle"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "plannedListeningTask": {
+            "targetTextVi": "bò",
+            "optionsVi": [
+              "bò",
+              "bó"
+            ],
+            "promptVi": "Nghe mẫu đã xác minh và chọn cách viết đúng.",
+            "status": "awaiting_verified_audio",
+            "scoreOnlyAfterAudioQA": true
+          }
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc hình chữ bó",
+          "learningOutcome": "bó có dấu sắc trên o.",
+          "visual": {
+            "description": "Tách hai thẻ bò và bó khỏi hình minh họa để kiểm tra nhận diện chữ. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Trong cặp “bò / bó”, từ nào mang dấu sắc?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong cặp “bò / bó”, từ nào mang dấu sắc?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "bò"
+              },
+              {
+                "id": "o2",
+                "textVi": "bó"
+              },
+              {
+                "id": "o3",
+                "textVi": "bờ"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "bó",
+            "feedbackVi": "bó có dấu sắc trên o."
+          },
+          "vocabRefs": [
+            "voc_bo_cow",
+            "voc_bo_bundle",
+            "voc_bo_edge_bank",
+            "voc_bo_avocado"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "plannedListeningTask": {
+            "targetTextVi": "bó",
+            "optionsVi": [
+              "bò",
+              "bó"
+            ],
+            "promptVi": "Nghe mẫu đã xác minh và chọn cách viết đúng.",
+            "status": "awaiting_verified_audio",
+            "scoreOnlyAfterAudioQA": true
+          },
+          "secondaryCheck": {
+            "promptVi": "Trong cặp “bờ / bơ”, thẻ nào có dấu huyền trên ơ?",
+            "optionsVi": [
+              "bờ",
+              "bơ",
+              "bó"
+            ],
+            "answerVi": "bờ",
+            "feedbackVi": "bờ có dấu huyền; bơ không có dấu thanh. Cả hai đều dùng chữ ơ.",
+            "status": "non_scored_extension"
+          },
+          "secondaryListeningTask": {
+            "targetTextVi": "bờ",
+            "optionsVi": [
+              "bờ",
+              "bơ"
+            ],
+            "promptVi": "Nghe mẫu đã xác minh và chọn cách viết đúng.",
+            "status": "awaiting_verified_audio",
+            "scoreOnlyAfterAudioQA": true
+          }
+        },
+        {
+          "id": "P003-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết node nhập môn",
+          "learningOutcome": "Xem kết quả từ các slide đã chấm điểm và hướng ôn tiếp.",
+          "visual": {
+            "description": "Hai thẻ bờ và bơ, chỉ rõ dấu móc của ơ và dấu huyền là hai dấu khác nhau. Brief minh họa; asset chưa xác minh.",
+            "characters": [
+              {
+                "id": "guide",
+                "role": "người hướng dẫn trong bài học"
+              },
+              {
+                "id": "learner",
+                "role": "người học"
+              }
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "guide",
+              "textVi": "Em xem kết quả và những chữ cần ôn lại nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "summarySpec": {
+            "scoreStatus": "pending_learning_engine",
+            "passStatus": "pending_learning_engine",
+            "maxPointsSource": "sum_of_scored_slides"
+          }
+        }
+      ],
+      "transferTask": "Tự ghi một âm tiết mới bằng chữ đã học; kiểm tra phụ âm đầu, vần và dấu. Chỉ dùng mẫu nghe đã được xác minh."
+    }
+  ]
+}

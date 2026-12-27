@@ -1,0 +1,2989 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_hl_l1_harbor_checkin",
+    "arcId": "arc_halong_bay",
+    "parentId": null,
+    "layer": 1,
+    "cefrLevel": "A2",
+    "accessTier": "FREE",
+    "passThresholdPct": 75,
+    "titleVi": "Hải Phòng - Hạ Long: Đặt vé tàu",
+    "plannedSessions": 8,
+    "plannedSlides": 48,
+    "plannedNewVocabulary": 66,
+    "sceneAssetId": "scene_halong_ticket",
+    "characterAssetIds": [
+      "alex",
+      "nv"
+    ],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Deferred; no URLs or generated audio are included.",
+    "visuals": "Scene IDs are unverified production briefs; no media is claimed as present.",
+    "vocabulary": "Tham chiếu theo phiên của catalog 27. Từ phát sinh trong hội thoại dùng ở mức tiếp nhận.",
+    "assessment": "Nhiệm vụ đọc, chọn lời đáp và áp dụng trong tình huống mới. Tổng kết chỉ hiển thị kết quả hợp lệ từ runtime.",
+    "runtimeAlignment": "Dữ liệu biên soạn tiếng Việt. Chưa kiểm định ánh xạ runtime, tài sản, audio hoặc dịch thuật."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_hl_l1_harbor_checkin/P001",
+      "theme": "Bến tàu và loại vé",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt vé một chiều và vé khứ hồi.",
+      "newVocabIds": [
+        "voc_hai_phong_73b997da",
+        "voc_ha_long_ad079cb0",
+        "voc_vinh_ha_long_7190259f",
+        "voc_ben_cang_ff4ab1e5",
+        "voc_cang_e3e1ae30",
+        "voc_cang_tau_khach_c8cfac0a",
+        "voc_tau_b2bc62e4",
+        "voc_tau_khach_27a1dc21"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Bến tàu và loại vé",
+          "learningOutcome": "Phân biệt vé một chiều và vé khứ hồi.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa bến tàu và loại vé; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi muốn mua vé từ Hải Phòng đi Hạ Long."
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Anh mua vé một chiều hay vé khứ hồi ạ?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Một chiều thôi. Lượt về tôi đi xe."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_hai_phong_73b997da",
+            "voc_ha_long_ad079cb0",
+            "voc_vinh_ha_long_7190259f",
+            "voc_ben_cang_ff4ab1e5",
+            "voc_cang_e3e1ae30",
+            "voc_cang_tau_khach_c8cfac0a",
+            "voc_tau_b2bc62e4",
+            "voc_tau_khach_27a1dc21"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Phân biệt vé một chiều và vé khứ hồi.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa bến tàu và loại vé; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Vé một chiều dùng cho một lượt. Vé khứ hồi gồm cả lượt đi và lượt về."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: Hải Phòng, Hạ Long, vịnh Hạ Long, bến cảng, cảng, cảng tàu khách, tàu, tàu khách."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_hai_phong_73b997da",
+            "voc_ha_long_ad079cb0",
+            "voc_vinh_ha_long_7190259f",
+            "voc_ben_cang_ff4ab1e5",
+            "voc_cang_e3e1ae30",
+            "voc_cang_tau_khach_c8cfac0a",
+            "voc_tau_b2bc62e4",
+            "voc_tau_khach_27a1dc21"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Phân biệt vé một chiều và vé khứ hồi.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa bến tàu và loại vé; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi muốn mua vé từ Hải Phòng đi Hạ Long."
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Anh mua vé một chiều hay vé khứ hồi ạ?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Một chiều thôi. Lượt về tôi đi xe."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Vì sao khách chỉ mua vé một chiều?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khách về bằng xe."
+              },
+              {
+                "id": "o2",
+                "textVi": "Khách về bằng tàu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Khách chưa chọn điểm đến."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Khách về bằng xe.",
+            "feedbackVi": "Tàu chỉ dùng cho lượt đi."
+          },
+          "vocabRefs": [
+            "voc_hai_phong_73b997da",
+            "voc_ha_long_ad079cb0",
+            "voc_vinh_ha_long_7190259f",
+            "voc_ben_cang_ff4ab1e5",
+            "voc_cang_e3e1ae30",
+            "voc_cang_tau_khach_c8cfac0a",
+            "voc_tau_b2bc62e4",
+            "voc_tau_khach_27a1dc21"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Phân biệt vé một chiều và vé khứ hồi.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa bến tàu và loại vé; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi muốn mua vé từ Hải Phòng đi Hạ Long."
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Anh mua vé một chiều hay vé khứ hồi ạ?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Anh mua vé một chiều hay vé khứ hồi ạ?”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cho tôi một vé khứ hồi ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Một chiều thôi. Lượt về tôi đi xe."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tôi muốn mua vé từ Hải Phòng đi Hạ Long."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Một chiều thôi. Lượt về tôi đi xe.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Một chiều thôi. Lượt về tôi đi xe.”"
+          },
+          "vocabRefs": [
+            "voc_hai_phong_73b997da",
+            "voc_ha_long_ad079cb0",
+            "voc_vinh_ha_long_7190259f",
+            "voc_ben_cang_ff4ab1e5",
+            "voc_cang_e3e1ae30",
+            "voc_cang_tau_khach_c8cfac0a",
+            "voc_tau_b2bc62e4",
+            "voc_tau_khach_27a1dc21"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Phân biệt vé một chiều và vé khứ hồi.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa bến tàu và loại vé; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu cả lượt đi lẫn lượt về đều đi tàu, anh yêu cầu loại vé nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cho tôi một vé lượt đi thôi ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi chỉ muốn hỏi giá vé ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho tôi một vé khứ hồi ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cho tôi một vé khứ hồi ạ.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Cho tôi một vé khứ hồi ạ.”"
+          },
+          "vocabRefs": [
+            "voc_hai_phong_73b997da",
+            "voc_ha_long_ad079cb0",
+            "voc_vinh_ha_long_7190259f",
+            "voc_ben_cang_ff4ab1e5",
+            "voc_cang_e3e1ae30",
+            "voc_cang_tau_khach_c8cfac0a",
+            "voc_tau_b2bc62e4",
+            "voc_tau_khach_27a1dc21"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Phân biệt vé một chiều và vé khứ hồi.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa bến tàu và loại vé; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một người chỉ đi lượt về bằng tàu. Người đó hỏi mua gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một vé một chiều cho lượt về"
+              },
+              {
+                "id": "o2",
+                "textVi": "Một vé khứ hồi"
+              },
+              {
+                "id": "o3",
+                "textVi": "Một vé một chiều cho lượt đi"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Một vé một chiều cho lượt về",
+            "feedbackVi": "Vé một chiều dùng cho một lượt. Vé khứ hồi gồm cả lượt đi và lượt về."
+          },
+          "vocabRefs": [
+            "voc_hai_phong_73b997da",
+            "voc_ha_long_ad079cb0",
+            "voc_vinh_ha_long_7190259f",
+            "voc_ben_cang_ff4ab1e5",
+            "voc_cang_e3e1ae30",
+            "voc_cang_tau_khach_c8cfac0a",
+            "voc_tau_b2bc62e4",
+            "voc_tau_khach_27a1dc21"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_hl_l1_harbor_checkin/P002",
+      "theme": "Bến tàu và loại vé",
+      "mode": "Tái tạo",
+      "learningOutcome": "Hỏi quầy bán vé và điểm lên tàu.",
+      "newVocabIds": [
+        "voc_tau_du_lich_36a96513",
+        "voc_tau_cao_toc_0a59512d",
+        "voc_du_thuyen_88dbbeeb",
+        "voc_chuyen_tau_3310021e",
+        "voc_ve_bc48f260",
+        "voc_ve_tau_f292a113",
+        "voc_ve_tham_quan_4fb78d7b",
+        "voc_ve_giay_f5449e9e"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Bến tàu và loại vé",
+          "learningOutcome": "Hỏi quầy bán vé và điểm lên tàu.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa bến tàu và loại vé; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho tôi hỏi quầy vé đi Hạ Long ở đâu ạ?"
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Quầy số hai. Mua vé xong anh ra cửa số ba để lên tàu nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cảm ơn chị, tôi ra quầy số hai mua vé trước."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tau_du_lich_36a96513",
+            "voc_tau_cao_toc_0a59512d",
+            "voc_du_thuyen_88dbbeeb",
+            "voc_chuyen_tau_3310021e",
+            "voc_ve_bc48f260",
+            "voc_ve_tau_f292a113",
+            "voc_ve_tham_quan_4fb78d7b",
+            "voc_ve_giay_f5449e9e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Hỏi quầy bán vé và điểm lên tàu.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa bến tàu và loại vé; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Quầy vé và cửa lên tàu có thể có số khác nhau. Đọc kỹ tên địa điểm đi cùng số."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: tàu du lịch, tàu cao tốc, du thuyền, chuyến tàu, vé, vé tàu, vé tham quan, vé giấy."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tau_du_lich_36a96513",
+            "voc_tau_cao_toc_0a59512d",
+            "voc_du_thuyen_88dbbeeb",
+            "voc_chuyen_tau_3310021e",
+            "voc_ve_bc48f260",
+            "voc_ve_tau_f292a113",
+            "voc_ve_tham_quan_4fb78d7b",
+            "voc_ve_giay_f5449e9e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Hỏi quầy bán vé và điểm lên tàu.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa bến tàu và loại vé; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho tôi hỏi quầy vé đi Hạ Long ở đâu ạ?"
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Quầy số hai. Mua vé xong anh ra cửa số ba để lên tàu nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cảm ơn chị, tôi ra quầy số hai mua vé trước."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khách đã mua vé. Bây giờ khách đi đâu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cửa số hai"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cửa số ba"
+              },
+              {
+                "id": "o3",
+                "textVi": "Quầy số hai"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cửa số ba",
+            "feedbackVi": "Quầy để mua vé, cửa để lên tàu."
+          },
+          "vocabRefs": [
+            "voc_tau_du_lich_36a96513",
+            "voc_tau_cao_toc_0a59512d",
+            "voc_du_thuyen_88dbbeeb",
+            "voc_chuyen_tau_3310021e",
+            "voc_ve_bc48f260",
+            "voc_ve_tau_f292a113",
+            "voc_ve_tham_quan_4fb78d7b",
+            "voc_ve_giay_f5449e9e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Hỏi quầy bán vé và điểm lên tàu.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa bến tàu và loại vé; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Cho tôi hỏi quầy vé đi Hạ Long ở đâu ạ?"
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Quầy số hai. Mua vé xong anh ra cửa số ba để lên tàu nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Quầy số hai. Mua vé xong anh ra cửa số ba để lên tàu nhé.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cho tôi hỏi quầy vé đi Hạ Long ở đâu ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cho tôi hỏi chuyến này chuyển sang cửa số năm rồi phải không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cảm ơn chị, tôi ra quầy số hai mua vé trước."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cảm ơn chị, tôi ra quầy số hai mua vé trước.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Cảm ơn chị, tôi ra quầy số hai mua vé trước.”"
+          },
+          "vocabRefs": [
+            "voc_tau_du_lich_36a96513",
+            "voc_tau_cao_toc_0a59512d",
+            "voc_du_thuyen_88dbbeeb",
+            "voc_chuyen_tau_3310021e",
+            "voc_ve_bc48f260",
+            "voc_ve_tau_f292a113",
+            "voc_ve_tham_quan_4fb78d7b",
+            "voc_ve_giay_f5449e9e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Hỏi quầy bán vé và điểm lên tàu.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa bến tàu và loại vé; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu vé ghi cửa số bốn nhưng loa báo đổi sang cửa số năm, anh hỏi nhân viên ra sao?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cho tôi hỏi chuyến này chuyển sang cửa số năm rồi phải không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cho tôi hỏi quầy vé đóng cửa lúc năm giờ phải không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho tôi hỏi tàu này đón năm hành khách phải không ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cho tôi hỏi chuyến này chuyển sang cửa số năm rồi phải không ạ?",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Cho tôi hỏi chuyến này chuyển sang cửa số năm rồi phải không ạ?”"
+          },
+          "vocabRefs": [
+            "voc_tau_du_lich_36a96513",
+            "voc_tau_cao_toc_0a59512d",
+            "voc_du_thuyen_88dbbeeb",
+            "voc_chuyen_tau_3310021e",
+            "voc_ve_bc48f260",
+            "voc_ve_tau_f292a113",
+            "voc_ve_tham_quan_4fb78d7b",
+            "voc_ve_giay_f5449e9e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Hỏi quầy bán vé và điểm lên tàu.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa bến tàu và loại vé; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu bạn chờ ở cửa số ba còn anh đang xếp hàng mua vé, anh báo gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tôi đang đợi ở cổng ra của bến bên kia."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi đang ở quầy vé, lát nữa tôi ra cửa số ba."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tôi đang lên tàu ở cửa số ba rồi."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Tôi đang ở quầy vé, lát nữa tôi ra cửa số ba.",
+            "feedbackVi": "Quầy vé và cửa lên tàu có thể có số khác nhau. Đọc kỹ tên địa điểm đi cùng số."
+          },
+          "vocabRefs": [
+            "voc_tau_du_lich_36a96513",
+            "voc_tau_cao_toc_0a59512d",
+            "voc_du_thuyen_88dbbeeb",
+            "voc_chuyen_tau_3310021e",
+            "voc_ve_bc48f260",
+            "voc_ve_tau_f292a113",
+            "voc_ve_tham_quan_4fb78d7b",
+            "voc_ve_giay_f5449e9e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_hl_l1_harbor_checkin/P003",
+      "theme": "Ngày giờ",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Chọn ngày và giờ chuyến theo lịch mẫu.",
+      "newVocabIds": [
+        "voc_quay_ve_a82b0900",
+        "voc_phong_ve_d292e4eb",
+        "voc_bang_gio_a4ba933e",
+        "voc_bang_lich_trinh_6915538d",
+        "voc_lich_tau_a898d4c0",
+        "voc_khoi_hanh_7b75e65c",
+        "voc_cat_ben_9bea044c",
+        "voc_den_cang_dc1a29c2"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ngày giờ",
+          "learningOutcome": "Chọn ngày và giờ chuyến theo lịch mẫu.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa ngày giờ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị ơi, ngày mười hai tháng sáu có chuyến sáng nào ạ?"
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Có chuyến bảy giờ rưỡi và chuyến chín giờ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi đến bến lúc tám giờ nên lấy chuyến chín giờ nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_quay_ve_a82b0900",
+            "voc_phong_ve_d292e4eb",
+            "voc_bang_gio_a4ba933e",
+            "voc_bang_lich_trinh_6915538d",
+            "voc_lich_tau_a898d4c0",
+            "voc_khoi_hanh_7b75e65c",
+            "voc_cat_ben_9bea044c",
+            "voc_den_cang_dc1a29c2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Chọn ngày và giờ chuyến theo lịch mẫu.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa ngày giờ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Khi đọc ngày đi, nói ngày trước tháng. “Bảy giờ rưỡi” là 7:30."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: quầy vé, phòng vé, bảng giờ, bảng lịch trình, lịch tàu, khởi hành, cất bến, đến cảng."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_quay_ve_a82b0900",
+            "voc_phong_ve_d292e4eb",
+            "voc_bang_gio_a4ba933e",
+            "voc_bang_lich_trinh_6915538d",
+            "voc_lich_tau_a898d4c0",
+            "voc_khoi_hanh_7b75e65c",
+            "voc_cat_ben_9bea044c",
+            "voc_den_cang_dc1a29c2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Chọn ngày và giờ chuyến theo lịch mẫu.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa ngày giờ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị ơi, ngày mười hai tháng sáu có chuyến sáng nào ạ?"
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Có chuyến bảy giờ rưỡi và chuyến chín giờ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi đến bến lúc tám giờ nên lấy chuyến chín giờ nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Vì sao khách không lấy chuyến bảy giờ rưỡi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khách chỉ đi được buổi chiều."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tàu bảy giờ rưỡi hết vé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Khách tới bến sau giờ tàu chạy."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Khách tới bến sau giờ tàu chạy.",
+            "feedbackVi": "Tám giờ muộn hơn bảy giờ rưỡi."
+          },
+          "vocabRefs": [
+            "voc_quay_ve_a82b0900",
+            "voc_phong_ve_d292e4eb",
+            "voc_bang_gio_a4ba933e",
+            "voc_bang_lich_trinh_6915538d",
+            "voc_lich_tau_a898d4c0",
+            "voc_khoi_hanh_7b75e65c",
+            "voc_cat_ben_9bea044c",
+            "voc_den_cang_dc1a29c2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Chọn ngày và giờ chuyến theo lịch mẫu.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa ngày giờ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị ơi, ngày mười hai tháng sáu có chuyến sáng nào ạ?"
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Có chuyến bảy giờ rưỡi và chuyến chín giờ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Có chuyến bảy giờ rưỡi và chuyến chín giờ.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tôi đến bến lúc tám giờ nên lấy chuyến chín giờ nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị ơi, ngày mười hai tháng sáu có chuyến sáng nào ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho tôi chuyến mười giờ ngày mười ba tháng sáu."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tôi đến bến lúc tám giờ nên lấy chuyến chín giờ nhé.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Tôi đến bến lúc tám giờ nên lấy chuyến chín giờ nhé.”"
+          },
+          "vocabRefs": [
+            "voc_quay_ve_a82b0900",
+            "voc_phong_ve_d292e4eb",
+            "voc_bang_gio_a4ba933e",
+            "voc_bang_lich_trinh_6915538d",
+            "voc_lich_tau_a898d4c0",
+            "voc_khoi_hanh_7b75e65c",
+            "voc_cat_ben_9bea044c",
+            "voc_den_cang_dc1a29c2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Chọn ngày và giờ chuyến theo lịch mẫu.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa ngày giờ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Lịch ngày 13/6 có 8:30 và 10:00. Anh tới bến lúc 9:00. Anh đặt chuyến nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cho tôi chuyến mười giờ ngày mười hai tháng sáu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cho tôi chuyến mười giờ ngày mười ba tháng sáu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho tôi chuyến tám giờ rưỡi ngày mười ba tháng sáu."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cho tôi chuyến mười giờ ngày mười ba tháng sáu.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Cho tôi chuyến mười giờ ngày mười ba tháng sáu.”"
+          },
+          "vocabRefs": [
+            "voc_quay_ve_a82b0900",
+            "voc_phong_ve_d292e4eb",
+            "voc_bang_gio_a4ba933e",
+            "voc_bang_lich_trinh_6915538d",
+            "voc_lich_tau_a898d4c0",
+            "voc_khoi_hanh_7b75e65c",
+            "voc_cat_ben_9bea044c",
+            "voc_den_cang_dc1a29c2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Chọn ngày và giờ chuyến theo lịch mẫu.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa ngày giờ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Vé ghi 07:30 ngày 12/6. Dòng nào đọc đúng cả ngày và giờ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bảy giờ ngày sáu tháng mười hai"
+              },
+              {
+                "id": "o2",
+                "textVi": "Tám giờ rưỡi ngày mười hai tháng sáu"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bảy giờ rưỡi ngày mười hai tháng sáu"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bảy giờ rưỡi ngày mười hai tháng sáu",
+            "feedbackVi": "Khi đọc ngày đi, nói ngày trước tháng. “Bảy giờ rưỡi” là 7:30."
+          },
+          "vocabRefs": [
+            "voc_quay_ve_a82b0900",
+            "voc_phong_ve_d292e4eb",
+            "voc_bang_gio_a4ba933e",
+            "voc_bang_lich_trinh_6915538d",
+            "voc_lich_tau_a898d4c0",
+            "voc_khoi_hanh_7b75e65c",
+            "voc_cat_ben_9bea044c",
+            "voc_den_cang_dc1a29c2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_hl_l1_harbor_checkin/P004",
+      "theme": "Ngày giờ",
+      "mode": "Tái tạo",
+      "learningOutcome": "Xác nhận giờ lên tàu và giờ khởi hành.",
+      "newVocabIds": [
+        "voc_cang_den_2e21b1fe",
+        "voc_cang_di_3c930d6e",
+        "voc_hanh_khach_71101b82",
+        "voc_so_khach_b50593c0",
+        "voc_so_nguoi_5529c552",
+        "voc_nguoi_lon_6bb5c0f1",
+        "voc_tre_nho_62bca083",
+        "voc_ve_nguoi_lon_15db27c6",
+        "voc_ve_tre_em_a8dcf41b"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ngày giờ",
+          "learningOutcome": "Xác nhận giờ lên tàu và giờ khởi hành.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa ngày giờ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Vé ghi chín giờ, lúc đó tôi mới cần có mặt à chị?"
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Tàu khởi hành lúc chín giờ. Anh có mặt trước ít nhất hai mươi phút nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy tôi sẽ có mặt lúc tám giờ rưỡi."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cang_den_2e21b1fe",
+            "voc_cang_di_3c930d6e",
+            "voc_hanh_khach_71101b82",
+            "voc_so_khach_b50593c0",
+            "voc_so_nguoi_5529c552",
+            "voc_nguoi_lon_6bb5c0f1",
+            "voc_tre_nho_62bca083",
+            "voc_ve_nguoi_lon_15db27c6",
+            "voc_ve_tre_em_a8dcf41b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Xác nhận giờ lên tàu và giờ khởi hành.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa ngày giờ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "“Lên tàu” dùng l, “ngày” dùng ng, còn “năm” dùng n. Để chuẩn bị luyện âm đầu l/n, đối chiếu chữ đầu trong “lăm” và “năm”."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: cảng đến, cảng đi, hành khách, số khách, số người, người lớn, trẻ nhỏ, vé người lớn, vé trẻ em."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cang_den_2e21b1fe",
+            "voc_cang_di_3c930d6e",
+            "voc_hanh_khach_71101b82",
+            "voc_so_khach_b50593c0",
+            "voc_so_nguoi_5529c552",
+            "voc_nguoi_lon_6bb5c0f1",
+            "voc_tre_nho_62bca083",
+            "voc_ve_nguoi_lon_15db27c6",
+            "voc_ve_tre_em_a8dcf41b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Xác nhận giờ lên tàu và giờ khởi hành.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa ngày giờ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Vé ghi chín giờ, lúc đó tôi mới cần có mặt à chị?"
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Tàu khởi hành lúc chín giờ. Anh có mặt trước ít nhất hai mươi phút nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy tôi sẽ có mặt lúc tám giờ rưỡi."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khách đến lúc tám giờ rưỡi có kịp không?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Có, trước giờ tàu chạy ba mươi phút."
+              },
+              {
+                "id": "o2",
+                "textVi": "Không, tàu chạy lúc tám giờ rưỡi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Không, phải đến trước một tiếng."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Có, trước giờ tàu chạy ba mươi phút.",
+            "feedbackVi": "Ba mươi phút đáp ứng yêu cầu ít nhất hai mươi phút."
+          },
+          "vocabRefs": [
+            "voc_cang_den_2e21b1fe",
+            "voc_cang_di_3c930d6e",
+            "voc_hanh_khach_71101b82",
+            "voc_so_khach_b50593c0",
+            "voc_so_nguoi_5529c552",
+            "voc_nguoi_lon_6bb5c0f1",
+            "voc_tre_nho_62bca083",
+            "voc_ve_nguoi_lon_15db27c6",
+            "voc_ve_tre_em_a8dcf41b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Xác nhận giờ lên tàu và giờ khởi hành.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa ngày giờ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Vé ghi chín giờ, lúc đó tôi mới cần có mặt à chị?"
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Tàu khởi hành lúc chín giờ. Anh có mặt trước ít nhất hai mươi phút nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Tàu khởi hành lúc chín giờ. Anh có mặt trước ít nhất hai mươi phút nhé.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình gặp nhau ở bến lúc chín giờ ba mươi lăm nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vậy tôi sẽ có mặt lúc tám giờ rưỡi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vé ghi chín giờ, lúc đó tôi mới cần có mặt à chị?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Vậy tôi sẽ có mặt lúc tám giờ rưỡi.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Vậy tôi sẽ có mặt lúc tám giờ rưỡi.”"
+          },
+          "vocabRefs": [
+            "voc_cang_den_2e21b1fe",
+            "voc_cang_di_3c930d6e",
+            "voc_hanh_khach_71101b82",
+            "voc_so_khach_b50593c0",
+            "voc_so_nguoi_5529c552",
+            "voc_nguoi_lon_6bb5c0f1",
+            "voc_tre_nho_62bca083",
+            "voc_ve_nguoi_lon_15db27c6",
+            "voc_ve_tre_em_a8dcf41b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Xác nhận giờ lên tàu và giờ khởi hành.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa ngày giờ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chuyến mới chạy 10:00. Vẫn phải đến sớm ít nhất 20 phút. Anh hẹn bạn giờ nào trong ba giờ sau?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình gặp nhau ở bến lúc chín giờ bốn mươi lăm nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mình gặp nhau ở bến lúc chín giờ năm mươi nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình gặp nhau ở bến lúc chín giờ ba mươi lăm nhé."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mình gặp nhau ở bến lúc chín giờ ba mươi lăm nhé.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Mình gặp nhau ở bến lúc chín giờ ba mươi lăm nhé.”"
+          },
+          "vocabRefs": [
+            "voc_cang_den_2e21b1fe",
+            "voc_cang_di_3c930d6e",
+            "voc_hanh_khach_71101b82",
+            "voc_so_khach_b50593c0",
+            "voc_so_nguoi_5529c552",
+            "voc_nguoi_lon_6bb5c0f1",
+            "voc_tre_nho_62bca083",
+            "voc_ve_nguoi_lon_15db27c6",
+            "voc_ve_tre_em_a8dcf41b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Xác nhận giờ lên tàu và giờ khởi hành.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa ngày giờ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tàu khởi hành 9:00, anh có mặt 8:50. Theo yêu cầu trên, anh đến sớm đủ 20 phút chưa?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chưa, mới sớm mười phút."
+              },
+              {
+                "id": "o2",
+                "textVi": "Rồi, anh đến sớm hai mươi phút."
+              },
+              {
+                "id": "o3",
+                "textVi": "Rồi, anh đến sớm năm mươi phút."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chưa, mới sớm mười phút.",
+            "feedbackVi": "“Lên tàu” dùng l, “ngày” dùng ng, còn “năm” dùng n. Để chuẩn bị luyện âm đầu l/n, đối chiếu chữ đầu trong “lăm” và “năm”."
+          },
+          "vocabRefs": [
+            "voc_cang_den_2e21b1fe",
+            "voc_cang_di_3c930d6e",
+            "voc_hanh_khach_71101b82",
+            "voc_so_khach_b50593c0",
+            "voc_so_nguoi_5529c552",
+            "voc_nguoi_lon_6bb5c0f1",
+            "voc_tre_nho_62bca083",
+            "voc_ve_nguoi_lon_15db27c6",
+            "voc_ve_tre_em_a8dcf41b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_hl_l1_harbor_checkin/P005",
+      "theme": "Số khách và giá",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Báo số hành khách và loại vé.",
+      "newVocabIds": [
+        "voc_ve_mot_chieu_3e005d26",
+        "voc_ve_khu_hoi_6151fd5a",
+        "voc_ve_luot_46ef90db",
+        "voc_ve_doan_527986a6",
+        "voc_ve_ca_nhan_9aa45d6e",
+        "voc_ve_con_lai_c08cdd4b",
+        "voc_het_ve_c9ac2565",
+        "voc_mua_ve_899d78db"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Số khách và giá",
+          "learningOutcome": "Báo số hành khách và loại vé.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa số khách và giá; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Nhóm anh có mấy người đi ạ?"
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Hai người lớn và một trẻ em. Vé trẻ em bao nhiêu tiền ạ?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vé trẻ em một trăm nghìn, vé người lớn hai trăm nghìn một người ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ve_mot_chieu_3e005d26",
+            "voc_ve_khu_hoi_6151fd5a",
+            "voc_ve_luot_46ef90db",
+            "voc_ve_doan_527986a6",
+            "voc_ve_ca_nhan_9aa45d6e",
+            "voc_ve_con_lai_c08cdd4b",
+            "voc_het_ve_c9ac2565",
+            "voc_mua_ve_899d78db"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Báo số hành khách và loại vé.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa số khách và giá; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Khi báo số khách, tách người lớn và trẻ em nếu giá vé khác nhau."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: vé một chiều, vé khứ hồi, vé lượt, vé đoàn, vé cá nhân, vé còn lại, hết vé, mua vé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ve_mot_chieu_3e005d26",
+            "voc_ve_khu_hoi_6151fd5a",
+            "voc_ve_luot_46ef90db",
+            "voc_ve_doan_527986a6",
+            "voc_ve_ca_nhan_9aa45d6e",
+            "voc_ve_con_lai_c08cdd4b",
+            "voc_het_ve_c9ac2565",
+            "voc_mua_ve_899d78db"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Báo số hành khách và loại vé.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa số khách và giá; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Nhóm anh có mấy người đi ạ?"
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Hai người lớn và một trẻ em. Vé trẻ em bao nhiêu tiền ạ?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vé trẻ em một trăm nghìn, vé người lớn hai trăm nghìn một người ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trẻ em trong nhóm cần mấy vé?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ba vé"
+              },
+              {
+                "id": "o2",
+                "textVi": "Một vé"
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai vé"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Một vé",
+            "feedbackVi": "Nhóm có một trẻ em và hai người lớn."
+          },
+          "vocabRefs": [
+            "voc_ve_mot_chieu_3e005d26",
+            "voc_ve_khu_hoi_6151fd5a",
+            "voc_ve_luot_46ef90db",
+            "voc_ve_doan_527986a6",
+            "voc_ve_ca_nhan_9aa45d6e",
+            "voc_ve_con_lai_c08cdd4b",
+            "voc_het_ve_c9ac2565",
+            "voc_mua_ve_899d78db"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Báo số hành khách và loại vé.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa số khách và giá; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Nhóm anh có mấy người đi ạ?"
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Hai người lớn và một trẻ em. Vé trẻ em bao nhiêu tiền ạ?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Hai người lớn và một trẻ em. Vé trẻ em bao nhiêu tiền ạ?”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhóm anh có mấy người đi ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ba trăm nghìn đồng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Vé trẻ em một trăm nghìn, vé người lớn hai trăm nghìn một người ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Vé trẻ em một trăm nghìn, vé người lớn hai trăm nghìn một người ạ.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Vé trẻ em một trăm nghìn, vé người lớn hai trăm nghìn một người ạ.”"
+          },
+          "vocabRefs": [
+            "voc_ve_mot_chieu_3e005d26",
+            "voc_ve_khu_hoi_6151fd5a",
+            "voc_ve_luot_46ef90db",
+            "voc_ve_doan_527986a6",
+            "voc_ve_ca_nhan_9aa45d6e",
+            "voc_ve_con_lai_c08cdd4b",
+            "voc_het_ve_c9ac2565",
+            "voc_mua_ve_899d78db"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Báo số hành khách và loại vé.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa số khách và giá; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Vẫn theo bảng giá trên, nhóm đổi thành một người lớn và một trẻ em. Tổng tiền là bao nhiêu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ba trăm nghìn đồng"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bốn trăm nghìn đồng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Năm trăm nghìn đồng"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ba trăm nghìn đồng",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Ba trăm nghìn đồng”"
+          },
+          "vocabRefs": [
+            "voc_ve_mot_chieu_3e005d26",
+            "voc_ve_khu_hoi_6151fd5a",
+            "voc_ve_luot_46ef90db",
+            "voc_ve_doan_527986a6",
+            "voc_ve_ca_nhan_9aa45d6e",
+            "voc_ve_con_lai_c08cdd4b",
+            "voc_het_ve_c9ac2565",
+            "voc_mua_ve_899d78db"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Báo số hành khách và loại vé.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa số khách và giá; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ba người lớn và một trẻ em cần tổng cộng bao nhiêu vé?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hai vé"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bốn vé"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ba vé"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bốn vé",
+            "feedbackVi": "Khi báo số khách, tách người lớn và trẻ em nếu giá vé khác nhau."
+          },
+          "vocabRefs": [
+            "voc_ve_mot_chieu_3e005d26",
+            "voc_ve_khu_hoi_6151fd5a",
+            "voc_ve_luot_46ef90db",
+            "voc_ve_doan_527986a6",
+            "voc_ve_ca_nhan_9aa45d6e",
+            "voc_ve_con_lai_c08cdd4b",
+            "voc_het_ve_c9ac2565",
+            "voc_mua_ve_899d78db"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_hl_l1_harbor_checkin/P006",
+      "theme": "Số khách và giá",
+      "mode": "Tái tạo",
+      "learningOutcome": "Đối chiếu giá vé với ngân sách.",
+      "newVocabIds": [
+        "voc_dat_ve_89abb418",
+        "voc_doi_ve_6f035a9f",
+        "voc_huy_ve_27d6a384",
+        "voc_tra_ve_dd85d5f1",
+        "voc_hoan_ve_554af53b",
+        "voc_hoan_tien_9c00dc3e",
+        "voc_xep_hang_b937b967",
+        "voc_hang_doi_d590cfe1"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Số khách và giá",
+          "learningOutcome": "Đối chiếu giá vé với ngân sách.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa số khách và giá; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Nhóm tôi có ba người lớn, còn vé thường không ạ?"
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Vé thường một trăm năm mươi nghìn một người. Vé ở khoang trên hai trăm nghìn."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho tôi ba vé thường, ngân sách của nhóm là năm trăm nghìn."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dat_ve_89abb418",
+            "voc_doi_ve_6f035a9f",
+            "voc_huy_ve_27d6a384",
+            "voc_tra_ve_dd85d5f1",
+            "voc_hoan_ve_554af53b",
+            "voc_hoan_tien_9c00dc3e",
+            "voc_xep_hang_b937b967",
+            "voc_hang_doi_d590cfe1"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Đối chiếu giá vé với ngân sách.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa số khách và giá; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "“Nghìn một người” là giá cho từng khách. Nhân giá đó với số người cùng loại vé."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: đặt vé, đổi vé, hủy vé, trả vé, hoàn vé, hoàn tiền, xếp hàng, hàng đợi."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dat_ve_89abb418",
+            "voc_doi_ve_6f035a9f",
+            "voc_huy_ve_27d6a384",
+            "voc_tra_ve_dd85d5f1",
+            "voc_hoan_ve_554af53b",
+            "voc_hoan_tien_9c00dc3e",
+            "voc_xep_hang_b937b967",
+            "voc_hang_doi_d590cfe1"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Đối chiếu giá vé với ngân sách.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa số khách và giá; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Nhóm tôi có ba người lớn, còn vé thường không ạ?"
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Vé thường một trăm năm mươi nghìn một người. Vé ở khoang trên hai trăm nghìn."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho tôi ba vé thường, ngân sách của nhóm là năm trăm nghìn."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ba vé thường hết bao nhiêu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Năm trăm nghìn"
+              },
+              {
+                "id": "o2",
+                "textVi": "Sáu trăm nghìn"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bốn trăm năm mươi nghìn"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bốn trăm năm mươi nghìn",
+            "feedbackVi": "Ba vé thường giá 150.000 đồng mỗi vé."
+          },
+          "vocabRefs": [
+            "voc_dat_ve_89abb418",
+            "voc_doi_ve_6f035a9f",
+            "voc_huy_ve_27d6a384",
+            "voc_tra_ve_dd85d5f1",
+            "voc_hoan_ve_554af53b",
+            "voc_hoan_tien_9c00dc3e",
+            "voc_xep_hang_b937b967",
+            "voc_hang_doi_d590cfe1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Đối chiếu giá vé với ngân sách.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa số khách và giá; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Nhóm tôi có ba người lớn, còn vé thường không ạ?"
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Vé thường một trăm năm mươi nghìn một người. Vé ở khoang trên hai trăm nghìn."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Vé thường một trăm năm mươi nghìn một người. Vé ở khoang trên hai trăm nghìn.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cho tôi ba vé thường, ngân sách của nhóm là năm trăm nghìn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhóm tôi có ba người lớn, còn vé thường không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ba vé khoang trên vượt ngân sách của nhóm tôi ạ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cho tôi ba vé thường, ngân sách của nhóm là năm trăm nghìn.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Cho tôi ba vé thường, ngân sách của nhóm là năm trăm nghìn.”"
+          },
+          "vocabRefs": [
+            "voc_dat_ve_89abb418",
+            "voc_doi_ve_6f035a9f",
+            "voc_huy_ve_27d6a384",
+            "voc_tra_ve_dd85d5f1",
+            "voc_hoan_ve_554af53b",
+            "voc_hoan_tien_9c00dc3e",
+            "voc_xep_hang_b937b967",
+            "voc_hang_doi_d590cfe1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Đối chiếu giá vé với ngân sách.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa số khách và giá; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu chỉ còn vé khoang trên, anh nói gì về ngân sách?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ba vé khoang trên rẻ hơn ba vé thường ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ba vé khoang trên vượt ngân sách của nhóm tôi ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ba vé khoang trên vừa đúng năm trăm nghìn ạ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ba vé khoang trên vượt ngân sách của nhóm tôi ạ.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Ba vé khoang trên vượt ngân sách của nhóm tôi ạ.”"
+          },
+          "vocabRefs": [
+            "voc_dat_ve_89abb418",
+            "voc_doi_ve_6f035a9f",
+            "voc_huy_ve_27d6a384",
+            "voc_tra_ve_dd85d5f1",
+            "voc_hoan_ve_554af53b",
+            "voc_hoan_tien_9c00dc3e",
+            "voc_xep_hang_b937b967",
+            "voc_hang_doi_d590cfe1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Đối chiếu giá vé với ngân sách.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa số khách và giá; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu chỉ còn 300.000 đồng, mua được mấy vé thường giá 150.000 đồng mỗi vé?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ba vé"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bốn vé"
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai vé"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Hai vé",
+            "feedbackVi": "“Nghìn một người” là giá cho từng khách. Nhân giá đó với số người cùng loại vé."
+          },
+          "vocabRefs": [
+            "voc_dat_ve_89abb418",
+            "voc_doi_ve_6f035a9f",
+            "voc_huy_ve_27d6a384",
+            "voc_tra_ve_dd85d5f1",
+            "voc_hoan_ve_554af53b",
+            "voc_hoan_tien_9c00dc3e",
+            "voc_xep_hang_b937b967",
+            "voc_hang_doi_d590cfe1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_hl_l1_harbor_checkin/P007",
+      "theme": "Xác nhận đặt chỗ",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Sửa sai ngày trên giấy xác nhận.",
+      "newVocabIds": [
+        "voc_lich_thay_doi_877aeda6",
+        "voc_len_tau_76a6e9e4",
+        "voc_xuong_tau_cd4cee75",
+        "voc_cau_tau_25692661",
+        "voc_cau_cang_302410df",
+        "voc_ben_do_50b3b31c",
+        "voc_the_len_tau_24a26315",
+        "voc_kiem_ve_778fcaba"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Xác nhận đặt chỗ",
+          "learningOutcome": "Sửa sai ngày trên giấy xác nhận.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa xác nhận đặt chỗ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi đặt hai vé lúc mười giờ ngày hai mươi tháng bảy ạ."
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Tôi đọc lại nhé: hai vé, mười giờ, ngày hai mươi mốt tháng bảy."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Chị sửa giúp tôi ngày hai mươi nhé. Giờ và số vé đều đúng rồi ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_lich_thay_doi_877aeda6",
+            "voc_len_tau_76a6e9e4",
+            "voc_xuong_tau_cd4cee75",
+            "voc_cau_tau_25692661",
+            "voc_cau_cang_302410df",
+            "voc_ben_do_50b3b31c",
+            "voc_the_len_tau_24a26315",
+            "voc_kiem_ve_778fcaba"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Sửa sai ngày trên giấy xác nhận.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa xác nhận đặt chỗ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Khi nhân viên đọc lại, xác nhận phần đúng và nói rõ chi tiết cần sửa."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: lịch thay đổi, lên tàu, xuống tàu, cầu tàu, cầu cảng, bến đỗ, thẻ lên tàu, kiểm vé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_lich_thay_doi_877aeda6",
+            "voc_len_tau_76a6e9e4",
+            "voc_xuong_tau_cd4cee75",
+            "voc_cau_tau_25692661",
+            "voc_cau_cang_302410df",
+            "voc_ben_do_50b3b31c",
+            "voc_the_len_tau_24a26315",
+            "voc_kiem_ve_778fcaba"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Sửa sai ngày trên giấy xác nhận.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa xác nhận đặt chỗ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi đặt hai vé lúc mười giờ ngày hai mươi tháng bảy ạ."
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Tôi đọc lại nhé: hai vé, mười giờ, ngày hai mươi mốt tháng bảy."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Chị sửa giúp tôi ngày hai mươi nhé. Giờ và số vé đều đúng rồi ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Nhân viên cần sửa chi tiết nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ngày đi"
+              },
+              {
+                "id": "o2",
+                "textVi": "Giờ đi"
+              },
+              {
+                "id": "o3",
+                "textVi": "Số vé"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ngày đi",
+            "feedbackVi": "Nhân viên đọc ngày 21 thay vì ngày 20."
+          },
+          "vocabRefs": [
+            "voc_lich_thay_doi_877aeda6",
+            "voc_len_tau_76a6e9e4",
+            "voc_xuong_tau_cd4cee75",
+            "voc_cau_tau_25692661",
+            "voc_cau_cang_302410df",
+            "voc_ben_do_50b3b31c",
+            "voc_the_len_tau_24a26315",
+            "voc_kiem_ve_778fcaba"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Sửa sai ngày trên giấy xác nhận.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa xác nhận đặt chỗ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi đặt hai vé lúc mười giờ ngày hai mươi tháng bảy ạ."
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Tôi đọc lại nhé: hai vé, mười giờ, ngày hai mươi mốt tháng bảy."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Tôi đọc lại nhé: hai vé, mười giờ, ngày hai mươi mốt tháng bảy.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị sửa giúp tôi thành hai vé, giữ nguyên ngày giờ nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị sửa giúp tôi ngày hai mươi nhé. Giờ và số vé đều đúng rồi ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tôi đặt hai vé lúc mười giờ ngày hai mươi tháng bảy ạ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chị sửa giúp tôi ngày hai mươi nhé. Giờ và số vé đều đúng rồi ạ.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Chị sửa giúp tôi ngày hai mươi nhé. Giờ và số vé đều đúng rồi ạ.”"
+          },
+          "vocabRefs": [
+            "voc_lich_thay_doi_877aeda6",
+            "voc_len_tau_76a6e9e4",
+            "voc_xuong_tau_cd4cee75",
+            "voc_cau_tau_25692661",
+            "voc_cau_cang_302410df",
+            "voc_ben_do_50b3b31c",
+            "voc_the_len_tau_24a26315",
+            "voc_kiem_ve_778fcaba"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Sửa sai ngày trên giấy xác nhận.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa xác nhận đặt chỗ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu tin nhắn ghi ba vé thay vì hai vé, trong khi ngày giờ đều đúng, anh nhắn gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị sửa giúp tôi thành ba vé lúc hai giờ nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị đổi ngày đi giúp tôi, số vé đúng rồi ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị sửa giúp tôi thành hai vé, giữ nguyên ngày giờ nhé."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chị sửa giúp tôi thành hai vé, giữ nguyên ngày giờ nhé.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Chị sửa giúp tôi thành hai vé, giữ nguyên ngày giờ nhé.”"
+          },
+          "vocabRefs": [
+            "voc_lich_thay_doi_877aeda6",
+            "voc_len_tau_76a6e9e4",
+            "voc_xuong_tau_cd4cee75",
+            "voc_cau_tau_25692661",
+            "voc_cau_cang_302410df",
+            "voc_ben_do_50b3b31c",
+            "voc_the_len_tau_24a26315",
+            "voc_kiem_ve_778fcaba"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Sửa sai ngày trên giấy xác nhận.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa xác nhận đặt chỗ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Giấy ghi 10:00, ngày 20/7, hai vé. Anh cần đi đúng ngày đó nhưng lúc 11:00. Anh đề nghị gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị đổi sang mười một giờ, giữ nguyên ngày và số vé giúp tôi nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị giữ nguyên mười giờ, đổi sang ngày hai mươi mốt nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị đổi thành một vé lúc mười giờ giúp tôi nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chị đổi sang mười một giờ, giữ nguyên ngày và số vé giúp tôi nhé.",
+            "feedbackVi": "Khi nhân viên đọc lại, xác nhận phần đúng và nói rõ chi tiết cần sửa."
+          },
+          "vocabRefs": [
+            "voc_lich_thay_doi_877aeda6",
+            "voc_len_tau_76a6e9e4",
+            "voc_xuong_tau_cd4cee75",
+            "voc_cau_tau_25692661",
+            "voc_cau_cang_302410df",
+            "voc_ben_do_50b3b31c",
+            "voc_the_len_tau_24a26315",
+            "voc_kiem_ve_778fcaba"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_hl_l1_harbor_checkin/P008",
+      "theme": "Xác nhận đặt chỗ",
+      "mode": "Tái tạo",
+      "learningOutcome": "Xác nhận số vé, giờ và bến khởi hành.",
+      "newVocabIds": [
+        "voc_soat_ve_799967bb",
+        "voc_tam_ve_f91424ae",
+        "voc_ve_hop_le_331b6a58",
+        "voc_ma_ve_e5f0a782",
+        "voc_tri_hoan_e5a7d4f3",
+        "voc_so_hieu_9e727960",
+        "voc_so_chuyen_7338981b",
+        "voc_so_ghe_9b577681",
+        "voc_hanh_ly_4b2b914e"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Xác nhận đặt chỗ",
+          "learningOutcome": "Xác nhận số vé, giờ và bến khởi hành.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa xác nhận đặt chỗ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị kiểm tra giúp tôi hai vé chuyến tám giờ sáng mai với ạ."
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Đúng rồi, hai vé. Tàu khởi hành ở bến A, cửa số một."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vâng, tôi sẽ nhắn bạn ra đúng bến."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_soat_ve_799967bb",
+            "voc_tam_ve_f91424ae",
+            "voc_ve_hop_le_331b6a58",
+            "voc_ma_ve_e5f0a782",
+            "voc_tri_hoan_e5a7d4f3",
+            "voc_so_hieu_9e727960",
+            "voc_so_chuyen_7338981b",
+            "voc_so_ghe_9b577681",
+            "voc_hanh_ly_4b2b914e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Xác nhận số vé, giờ và bến khởi hành.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa xác nhận đặt chỗ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Đối chiếu số vé, giờ khởi hành, bến và cửa trên xác nhận. Lịch, bến và giá trong bài là dữ liệu giả định."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: soát vé, tấm vé, vé hợp lệ, mã vé, trì hoãn, số hiệu, số chuyến, số ghế, hành lý."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_soat_ve_799967bb",
+            "voc_tam_ve_f91424ae",
+            "voc_ve_hop_le_331b6a58",
+            "voc_ma_ve_e5f0a782",
+            "voc_tri_hoan_e5a7d4f3",
+            "voc_so_hieu_9e727960",
+            "voc_so_chuyen_7338981b",
+            "voc_so_ghe_9b577681",
+            "voc_hanh_ly_4b2b914e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Xác nhận số vé, giờ và bến khởi hành.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa xác nhận đặt chỗ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị kiểm tra giúp tôi hai vé chuyến tám giờ sáng mai với ạ."
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Đúng rồi, hai vé. Tàu khởi hành ở bến A, cửa số một."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vâng, tôi sẽ nhắn bạn ra đúng bến."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khách cần nhắn địa điểm nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bến B, cửa số một"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bến A, cửa số một"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bến A, cửa số hai"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bến A, cửa số một",
+            "feedbackVi": "Cần giữ đúng cả bến và cửa."
+          },
+          "vocabRefs": [
+            "voc_soat_ve_799967bb",
+            "voc_tam_ve_f91424ae",
+            "voc_ve_hop_le_331b6a58",
+            "voc_ma_ve_e5f0a782",
+            "voc_tri_hoan_e5a7d4f3",
+            "voc_so_hieu_9e727960",
+            "voc_so_chuyen_7338981b",
+            "voc_so_ghe_9b577681",
+            "voc_hanh_ly_4b2b914e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Xác nhận số vé, giờ và bến khởi hành.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa xác nhận đặt chỗ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị kiểm tra giúp tôi hai vé chuyến tám giờ sáng mai với ạ."
+            },
+            {
+              "speakerId": "nv",
+              "textVi": "Đúng rồi, hai vé. Tàu khởi hành ở bến A, cửa số một."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Đúng rồi, hai vé. Tàu khởi hành ở bến A, cửa số một.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị kiểm tra giúp tôi hai vé chuyến tám giờ sáng mai với ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tàu vẫn đi tám giờ, nhưng mình lên tàu ở bến B, cửa số một nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vâng, tôi sẽ nhắn bạn ra đúng bến."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Vâng, tôi sẽ nhắn bạn ra đúng bến.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Vâng, tôi sẽ nhắn bạn ra đúng bến.”"
+          },
+          "vocabRefs": [
+            "voc_soat_ve_799967bb",
+            "voc_tam_ve_f91424ae",
+            "voc_ve_hop_le_331b6a58",
+            "voc_ma_ve_e5f0a782",
+            "voc_tri_hoan_e5a7d4f3",
+            "voc_so_hieu_9e727960",
+            "voc_so_chuyen_7338981b",
+            "voc_so_ghe_9b577681",
+            "voc_hanh_ly_4b2b914e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Xác nhận số vé, giờ và bến khởi hành.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa xác nhận đặt chỗ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu thông báo mới chỉ đổi bến sang B và giữ nguyên cửa, anh nhắn bạn thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tàu vẫn đi tám giờ, nhưng mình lên tàu ở bến B, cửa số một nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tàu vẫn đi tám giờ, nhưng mình lên tàu ở bến B, cửa số hai nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tàu dời sang chín giờ, mình vẫn lên ở bến A nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tàu vẫn đi tám giờ, nhưng mình lên tàu ở bến B, cửa số một nhé.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Tàu vẫn đi tám giờ, nhưng mình lên tàu ở bến B, cửa số một nhé.”"
+          },
+          "vocabRefs": [
+            "voc_soat_ve_799967bb",
+            "voc_tam_ve_f91424ae",
+            "voc_ve_hop_le_331b6a58",
+            "voc_ma_ve_e5f0a782",
+            "voc_tri_hoan_e5a7d4f3",
+            "voc_so_hieu_9e727960",
+            "voc_so_chuyen_7338981b",
+            "voc_so_ghe_9b577681",
+            "voc_hanh_ly_4b2b914e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết: Hải Phòng - Hạ Long: Đặt vé tàu",
+          "learningOutcome": "Xem kết quả của các hoạt động đã hoàn thành.",
+          "visual": {
+            "sceneAssetId": "scene_halong_ticket",
+            "description": "Brief minh họa xác nhận đặt chỗ; asset chưa được xác minh.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "nv",
+                "role": "nhân viên quầy vé"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "scorePct": null,
+          "actualScore": null,
+          "passed": null,
+          "messageVi": "Kết quả hiện khi hệ thống nhận được điểm hợp lệ từ các hoạt động."
+        }
+      ]
+    }
+  ]
+}

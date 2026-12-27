@@ -1,0 +1,3733 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_sp_l2_sapa_highland",
+    "arcId": "arc_hanoi_pho",
+    "parentId": "node_hn_l4_craft_village",
+    "layer": 4,
+    "cefrLevel": "C1",
+    "accessTier": "PRO",
+    "passThresholdPct": 80,
+    "titleVi": "Tây Bắc - Sa Pa: Chợ phiên vùng cao",
+    "plannedSessions": 12,
+    "plannedSlides": 72,
+    "plannedNewVocabulary": 95,
+    "sceneAssetId": null,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Bản thảo đọc, chưa có bản thu.",
+    "visuals": "Mô tả minh họa và vai trong cảnh, chưa gắn tài nguyên.",
+    "vocabulary": "Mã từ và phiên giới thiệu theo danh mục 27.",
+    "assessment": "Câu có đáp án có điểm dự kiến. Tự luyện có mẫu và tiêu chí đối chiếu.",
+    "runtimeAlignment": "Đã duyệt bản biên soạn tiếng Việt ở cấp node. Còn chờ ánh xạ runtime và kiểm thử tích hợp.",
+    "sourceContext": "Các hội thoại, phiếu tình huống và chi tiết trong chuyến đi vùng cao giả định được dựng cho bài tập."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_sp_l2_sapa_highland/P001",
+      "theme": "Địa hình và sinh hoạt",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt điểm đến, vùng địa lý và chi tiết địa hình trong mô tả cảnh quan.",
+      "newVocabIds": [
+        "voc_sa_pa_69c82890",
+        "voc_tay_bac_296fbad2",
+        "voc_vung_cao_6000eb72",
+        "voc_mien_nui_f74d2063",
+        "voc_doi_nui_cao_bc620d8a",
+        "voc_nui_2bc10768",
+        "voc_day_nui_c8c393d4"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc bản đồ theo phạm vi",
+          "learningOutcome": "Phân biệt điểm đến, vùng địa lý và chi tiết địa hình trong mô tả cảnh quan.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến đi vùng cao giả định. Bảng từ của phiên: Sa Pa, Tây Bắc, vùng cao, miền núi, đồi núi cao, núi, dãy núi.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Bản đồ học tập đánh dấu Sa Pa bằng một chấm. Dãy núi được vẽ bằng nét dài. Bản đồ có nhan đề “Sa Pa và một tuyến vùng cao giả định”."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ không dùng một bức ảnh để mô tả hết cả vùng."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_sa_pa_69c82890",
+            "voc_tay_bac_296fbad2",
+            "voc_vung_cao_6000eb72",
+            "voc_mien_nui_f74d2063",
+            "voc_doi_nui_cao_bc620d8a",
+            "voc_nui_2bc10768",
+            "voc_day_nui_c8c393d4"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn cấp độ",
+          "learningOutcome": "Phân biệt điểm đến, vùng địa lý và chi tiết địa hình trong mô tả cảnh quan.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tiêu đề nào chỉ điểm được đánh dấu bằng chấm?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Sa Pa trên bản đồ bài tập"
+              },
+              {
+                "id": "o2",
+                "textVi": "Mọi dãy núi Tây Bắc"
+              },
+              {
+                "id": "o3",
+                "textVi": "Toàn bộ miền núi phía Bắc"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Sa Pa trên bản đồ bài tập",
+            "feedbackVi": "Dấu chấm chỉ điểm, không chỉ cả vùng."
+          },
+          "vocabRefs": [
+            "voc_mien_nui_f74d2063",
+            "voc_nui_2bc10768",
+            "voc_day_nui_c8c393d4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc nét và hình",
+          "learningOutcome": "Phân biệt điểm đến, vùng địa lý và chi tiết địa hình trong mô tả cảnh quan.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chú thích nào khớp với nét dài nối nhiều đỉnh trong sơ đồ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một phiên chợ"
+              },
+              {
+                "id": "o2",
+                "textVi": "Dãy núi"
+              },
+              {
+                "id": "o3",
+                "textVi": "Một ngôi nhà"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Dãy núi",
+            "feedbackVi": "Dãy núi biểu thị nhiều núi nối tiếp."
+          },
+          "vocabRefs": [
+            "voc_nui_2bc10768",
+            "voc_day_nui_c8c393d4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Biên tập phạm vi",
+          "learningOutcome": "Phân biệt điểm đến, vùng địa lý và chi tiết địa hình trong mô tả cảnh quan.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh chỉ cho thấy vài đồi núi cao bên đường. Dòng nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ảnh cho thấy địa hình của cả khu vực Sa Pa trong bài."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ảnh cho thấy một bản làng trên đỉnh núi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ảnh cho thấy địa hình dọc một đoạn đường."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ảnh cho thấy địa hình dọc một đoạn đường.",
+            "feedbackVi": "Ảnh không đại diện toàn vùng."
+          },
+          "vocabRefs": [
+            "voc_doi_nui_cao_bc620d8a",
+            "voc_nui_2bc10768"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách cảnh và nếp sống",
+          "learningOutcome": "Phân biệt điểm đến, vùng địa lý và chi tiết địa hình trong mô tả cảnh quan.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một người xem nói “núi cao nên ai cũng sống giống nhau”. Chọn lời góp ý.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Độ cao là thông tin địa hình, còn sinh hoạt cần hỏi và quan sát thêm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chỉ nhìn dãy núi có thể biết cả tập quán."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ảnh núi đủ để kết luận về mọi gia đình."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Độ cao là thông tin địa hình, còn sinh hoạt cần hỏi và quan sát thêm.",
+            "feedbackVi": "Không thể suy nếp sống từ một chi tiết địa hình."
+          },
+          "vocabRefs": [
+            "voc_nui_2bc10768",
+            "voc_day_nui_c8c393d4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết chú thích có giới hạn",
+          "learningOutcome": "Phân biệt điểm đến, vùng địa lý và chi tiết địa hình trong mô tả cảnh quan.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết một câu chú thích ảnh núi và một câu giới hạn điều ảnh cho biết.",
+            "answerVi": "Ảnh cho thấy một đoạn dãy núi cạnh tuyến đi trong bài. Ảnh chưa cho biết người dân sinh hoạt ra sao.",
+            "feedbackVi": "Ghi đúng phạm vi và tách hai loại thông tin."
+          },
+          "vocabRefs": [
+            "voc_nui_2bc10768",
+            "voc_day_nui_c8c393d4"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_sp_l2_sapa_highland/P002",
+      "theme": "Địa hình và sinh hoạt",
+      "mode": "Tái tạo",
+      "learningOutcome": "Khôi phục chi tiết tuyến đường và điều kiện đi lại từ sơ đồ giả định.",
+      "newVocabIds": [
+        "voc_nui_cao_10ea313d",
+        "voc_thung_lung_0e3e7a79",
+        "voc_deo_b98097a9",
+        "voc_doc_0239d5ff",
+        "voc_duong_deo_c37ac652",
+        "voc_duong_doc_655ada44",
+        "voc_duong_mon_4f128d5b",
+        "voc_duong_nui_b6e99e03"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai đường đến một điểm",
+          "learningOutcome": "Khôi phục chi tiết tuyến đường và điều kiện đi lại từ sơ đồ giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến đi vùng cao giả định. Bảng từ của phiên: núi cao, thung lũng, đèo, dốc, đường đèo, đường dốc, đường mòn, đường núi.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Bản A ghi đường đèo, bản B ghi đường mòn xuống thung lũng. Bản đồ không cho thời gian đi. Ghi chú riêng cho biết đoạn đường dốc ở cuối tuyến B."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ ghi điều kiện thay vì đoán đường nào nhanh hơn."
+            },
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Cả hai là đường núi trong sơ đồ, nhưng kiểu đường không cho biết thời gian đi."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nui_cao_10ea313d",
+            "voc_thung_lung_0e3e7a79",
+            "voc_deo_b98097a9",
+            "voc_doc_0239d5ff",
+            "voc_duong_deo_c37ac652",
+            "voc_duong_doc_655ada44",
+            "voc_duong_mon_4f128d5b",
+            "voc_duong_nui_b6e99e03"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục từ",
+          "learningOutcome": "Khôi phục chi tiết tuyến đường và điều kiện đi lại từ sơ đồ giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phần thấp nằm giữa hai sườn trên hình được ghi là gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đỉnh núi cao"
+              },
+              {
+                "id": "o2",
+                "textVi": "Thung lũng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đường đèo"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Thung lũng",
+            "feedbackVi": "Địa hình thấp giữa hai sườn phù hợp với thung lũng."
+          },
+          "vocabRefs": [
+            "voc_nui_cao_10ea313d",
+            "voc_thung_lung_0e3e7a79",
+            "voc_deo_b98097a9",
+            "voc_duong_deo_c37ac652"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép lối đi",
+          "learningOutcome": "Khôi phục chi tiết tuyến đường và điều kiện đi lại từ sơ đồ giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tuyến B được đánh dấu bằng nét đứt và ghi đường mòn. Tóm tắt nào đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tuyến B theo đường đèo vượt đỉnh."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tuyến B được ghi là đường bằng phẳng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tuyến B theo đường mòn xuống thung lũng."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Tuyến B theo đường mòn xuống thung lũng.",
+            "feedbackVi": "Hai thông tin cần giữ là loại đường và hướng đi."
+          },
+          "vocabRefs": [
+            "voc_thung_lung_0e3e7a79",
+            "voc_deo_b98097a9",
+            "voc_duong_deo_c37ac652",
+            "voc_duong_mon_4f128d5b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cân nhắc dữ kiện còn thiếu",
+          "learningOutcome": "Khôi phục chi tiết tuyến đường và điều kiện đi lại từ sơ đồ giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khách hỏi tuyến nào mất ít thời gian hơn. Bản đồ không ghi độ dài hay thời gian. Trả lời thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cần hỏi thêm về độ dài và điều kiện của từng tuyến."
+              },
+              {
+                "id": "o2",
+                "textVi": "B có đoạn dốc nên thời gian đi dài hơn A."
+              },
+              {
+                "id": "o3",
+                "textVi": "A là đường đèo nên thời gian đi ngắn hơn B."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cần hỏi thêm về độ dài và điều kiện của từng tuyến.",
+            "feedbackVi": "Tên tuyến không đủ để so sánh thời gian."
+          },
+          "vocabRefs": [
+            "voc_deo_b98097a9",
+            "voc_duong_mon_4f128d5b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghi lời kể có điều kiện",
+          "learningOutcome": "Khôi phục chi tiết tuyến đường và điều kiện đi lại từ sơ đồ giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người đi B nói “lúc mưa, đoạn dốc khó đi”. Tóm tắt nào đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Người đi B nói đoạn dốc khó đi cả khi trời khô."
+              },
+              {
+                "id": "o2",
+                "textVi": "Người đi B thấy đoạn dốc khó đi trong lúc mưa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người đi A nói đoạn dốc B khó đi lúc mưa."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Người đi B thấy đoạn dốc khó đi trong lúc mưa.",
+            "feedbackVi": "Giữ người nói, vị trí và điều kiện mưa."
+          },
+          "vocabRefs": [
+            "voc_doc_0239d5ff",
+            "voc_duong_nui_b6e99e03"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Bàn giao sơ đồ",
+          "learningOutcome": "Khôi phục chi tiết tuyến đường và điều kiện đi lại từ sơ đồ giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhắc lại bằng hai câu loại đường của A, B và thông tin chưa có.",
+            "answerVi": "A đi theo đường đèo, B theo đường mòn xuống thung lũng. Sơ đồ chưa cho thời gian đi của hai tuyến.",
+            "feedbackVi": "Không tự xếp tuyến nhanh chậm."
+          },
+          "vocabRefs": [
+            "voc_thung_lung_0e3e7a79",
+            "voc_deo_b98097a9",
+            "voc_duong_deo_c37ac652",
+            "voc_duong_mon_4f128d5b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_sp_l2_sapa_highland/P003",
+      "theme": "Địa hình và sinh hoạt",
+      "mode": "Biến đổi",
+      "learningOutcome": "Điều chỉnh lời miêu tả khi hướng quan sát và nguồn thông tin thay đổi.",
+      "newVocabIds": [
+        "voc_suon_doi_0f1096ee",
+        "voc_suon_doc_3b8be271",
+        "voc_ruong_bac_thang_5cf327a2",
+        "voc_nuong_8a77d73d",
+        "voc_nuong_ray_b5fe3f8f",
+        "voc_nuong_ngo_24988130",
+        "voc_ban_88fca5d4",
+        "voc_ban_lang_81bd6e07"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Từ sườn dốc tới bản làng",
+          "learningOutcome": "Điều chỉnh lời miêu tả khi hướng quan sát và nguồn thông tin thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến đi vùng cao giả định. Bảng từ của phiên: sườn đồi, sườn dốc, ruộng bậc thang, nương, nương rẫy, nương ngô, bản, bản làng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Phiếu A chú thích ruộng bậc thang trên sườn đồi. Phiếu B trích lời một người về nương ngô của nhà mình."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ giữ riêng ảnh và lời kể."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_suon_doi_0f1096ee",
+            "voc_suon_doc_3b8be271",
+            "voc_ruong_bac_thang_5cf327a2",
+            "voc_nuong_8a77d73d",
+            "voc_nuong_ray_b5fe3f8f",
+            "voc_nuong_ngo_24988130",
+            "voc_ban_88fca5d4",
+            "voc_ban_lang_81bd6e07"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ tên theo nguồn",
+          "learningOutcome": "Điều chỉnh lời miêu tả khi hướng quan sát và nguồn thông tin thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Muốn dùng cụm “nương ngô”, nguồn nào nêu trực tiếp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ảnh A chỉ ghi tên địa hình"
+              },
+              {
+                "id": "o2",
+                "textVi": "Tên vùng ở bản đồ"
+              },
+              {
+                "id": "o3",
+                "textVi": "Lời kể trong phiếu B"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Lời kể trong phiếu B",
+            "feedbackVi": "B cung cấp cây trồng cụ thể."
+          },
+          "vocabRefs": [
+            "voc_nuong_8a77d73d",
+            "voc_nuong_ngo_24988130",
+            "voc_ban_88fca5d4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cập nhật góc nhìn",
+          "learningOutcome": "Điều chỉnh lời miêu tả khi hướng quan sát và nguồn thông tin thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh mới chụp bản làng từ xa, không thấy ruộng. Câu nào thay được chú thích cũ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ảnh mới cho thấy bản làng nhìn từ xa."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ảnh mới cho thấy từng nương rẫy rõ nét."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ảnh mới xác nhận mọi nhà có ruộng bậc thang."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ảnh mới cho thấy bản làng nhìn từ xa.",
+            "feedbackVi": "Chú thích bám phần thật sự thấy được."
+          },
+          "vocabRefs": [
+            "voc_ruong_bac_thang_5cf327a2",
+            "voc_nuong_8a77d73d",
+            "voc_nuong_ray_b5fe3f8f",
+            "voc_ban_88fca5d4",
+            "voc_ban_lang_81bd6e07"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sửa quan hệ không có nguồn",
+          "learningOutcome": "Điều chỉnh lời miêu tả khi hướng quan sát và nguồn thông tin thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản nháp viết “mỗi sườn dốc đều có nương”. Hai phiếu không nói điều đó. Chọn cách sửa.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mọi sườn đều có nương nhưng có thể gọi là ruộng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ảnh A có ruộng bậc thang trên một sườn đồi, còn B nói về nương của một nhà."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả hai nguồn chứng minh không ai làm nương."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ảnh A có ruộng bậc thang trên một sườn đồi, còn B nói về nương của một nhà.",
+            "feedbackVi": "Dùng phạm vi riêng của hai căn cứ."
+          },
+          "vocabRefs": [
+            "voc_suon_doi_0f1096ee",
+            "voc_suon_doc_3b8be271",
+            "voc_ruong_bac_thang_5cf327a2",
+            "voc_nuong_8a77d73d",
+            "voc_ban_88fca5d4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi mục đích miêu tả",
+          "learningOutcome": "Điều chỉnh lời miêu tả khi hướng quan sát và nguồn thông tin thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu cần tả địa hình cho người đi đường, thông tin nào thích hợp hơn một nhận xét về tập quán?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Điều mọi cư dân được cho là yêu thích."
+              },
+              {
+                "id": "o2",
+                "textVi": "Một giá trị chung gán cho cả bản."
+              },
+              {
+                "id": "o3",
+                "textVi": "Độ dốc của đoạn sườn đồi nhìn thấy trên sơ đồ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Độ dốc của đoạn sườn đồi nhìn thấy trên sơ đồ.",
+            "feedbackVi": "Thông tin về độ dốc phục vụ định hướng."
+          },
+          "vocabRefs": [
+            "voc_suon_doi_0f1096ee",
+            "voc_ban_88fca5d4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tóm tắt cho khách",
+          "learningOutcome": "Điều chỉnh lời miêu tả khi hướng quan sát và nguồn thông tin thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết hai câu mở đầu “Trong ảnh…” và “Theo người kể…” về hai phiếu.",
+            "answerVi": "Trong ảnh, ruộng bậc thang nằm trên sườn đồi. Theo người kể, nhà họ có một nương ngô.",
+            "feedbackVi": "Giữ đúng nguồn cho mỗi chi tiết."
+          },
+          "vocabRefs": [
+            "voc_suon_doi_0f1096ee",
+            "voc_ruong_bac_thang_5cf327a2",
+            "voc_nuong_8a77d73d",
+            "voc_nuong_ngo_24988130"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_sp_l2_sapa_highland/P004",
+      "theme": "Chợ phiên",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện danh tính do người tham gia cung cấp và giới hạn của nhãn cộng đồng.",
+      "newVocabIds": [
+        "voc_thon_ban_3bdebc98",
+        "voc_lang_40d0841e",
+        "voc_xom_d64ccd63",
+        "voc_cong_dong_vung_cao_a5425630",
+        "voc_dan_toc_37057847",
+        "voc_dan_toc_thieu_so_b185336c",
+        "voc_nhom_dan_toc_ba32268f",
+        "voc_ngon_ngu_dan_toc_e403d504"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc bảng giới thiệu người bán",
+          "learningOutcome": "Nhận diện danh tính do người tham gia cung cấp và giới hạn của nhãn cộng đồng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến đi vùng cao giả định. Bảng từ của phiên: thôn bản, làng, xóm, cộng đồng vùng cao, dân tộc, dân tộc thiểu số, nhóm dân tộc, ngôn ngữ dân tộc.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Trong bài tập về một phiên chợ giả định, phiếu A ghi nơi ở do người bán tự nêu. Phiếu B ghi ngôn ngữ họ chọn dùng trong cuộc trò chuyện."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ không coi một trong hai phiếu là nhãn đại diện cho cả cộng đồng. Mục “dân tộc thiểu số” trên thẻ chủ đề không phải thông tin cá nhân của người bán. Mục “ngôn ngữ dân tộc” dẫn tới tài liệu học. Còn ngôn ngữ cuộc trao đổi này do người nói tự chọn."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_thon_ban_3bdebc98",
+            "voc_lang_40d0841e",
+            "voc_xom_d64ccd63",
+            "voc_cong_dong_vung_cao_a5425630",
+            "voc_dan_toc_37057847",
+            "voc_dan_toc_thieu_so_b185336c",
+            "voc_nhom_dan_toc_ba32268f",
+            "voc_ngon_ngu_dan_toc_e403d504"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt hai mục",
+          "learningOutcome": "Nhận diện danh tính do người tham gia cung cấp và giới hạn của nhãn cộng đồng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu B cho biết dữ kiện gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ngôn ngữ được chọn trong cuộc trò chuyện."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nơi ở chính xác của cả làng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tên mọi nhóm dân tộc trong xóm."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ngôn ngữ được chọn trong cuộc trò chuyện.",
+            "feedbackVi": "Phiếu ghi lựa chọn trong một lần giao tiếp."
+          },
+          "vocabRefs": [
+            "voc_lang_40d0841e",
+            "voc_xom_d64ccd63",
+            "voc_dan_toc_37057847",
+            "voc_nhom_dan_toc_ba32268f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sửa cách gọi đại diện",
+          "learningOutcome": "Nhận diện danh tính do người tham gia cung cấp và giới hạn của nhãn cộng đồng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một người bán tự giới thiệu đến từ một thôn bản. Lời dẫn nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Người này đại diện cho mọi cộng đồng vùng cao."
+              },
+              {
+                "id": "o2",
+                "textVi": "Người bán này tự giới thiệu mình đến từ thôn bản ghi trên phiếu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả phiên chợ chỉ có cư dân của thôn này."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Người bán này tự giới thiệu mình đến từ thôn bản ghi trên phiếu.",
+            "feedbackVi": "Dữ kiện do một người tự nêu chỉ áp dụng cho họ."
+          },
+          "vocabRefs": [
+            "voc_thon_ban_3bdebc98",
+            "voc_cong_dong_vung_cao_a5425630"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc nhãn văn bản",
+          "learningOutcome": "Nhận diện danh tính do người tham gia cung cấp và giới hạn của nhãn cộng đồng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chị H. cho phép ghi tên viết tắt và nơi ở, nhưng không muốn bài đoán danh tính dân tộc. Người kể thứ hai chỉ xác nhận hai bên đã trao đổi bằng tiếng Việt. Cách biên tập nào giữ được mục đích và cả hai giới hạn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ghi nơi ở để suy ra dân tộc của chị H., rồi gọi tiếng Việt là ngôn ngữ duy nhất của gia đình chị."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bỏ tên viết tắt nhưng xác định dân tộc theo ngôn ngữ nói tại quầy."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghi tên viết tắt và nơi ở chị H. đã đồng ý. Nếu cần, nói rõ tiếng Việt là ngôn ngữ hai bên dùng trong cuộc trao đổi này."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ghi tên viết tắt và nơi ở chị H. đã đồng ý. Nếu cần, nói rõ tiếng Việt là ngôn ngữ hai bên dùng trong cuộc trao đổi này.",
+            "feedbackVi": "Ghi đúng thông tin đã đồng ý và phạm vi cuộc trò chuyện. Ngôn ngữ sử dụng không xác định danh tính dân tộc."
+          },
+          "vocabRefs": [
+            "voc_dan_toc_37057847",
+            "voc_ngon_ngu_dan_toc_e403d504"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi sang lời xin phép",
+          "learningOutcome": "Nhận diện danh tính do người tham gia cung cấp và giới hạn của nhãn cộng đồng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Muốn hỏi cách người bán muốn xuất hiện trong ghi chép. Câu nào lịch sự và mở?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Anh chị muốn chúng tôi giới thiệu tên và nơi ở như thế nào trong bài?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi sẽ chọn tên nhóm dân tộc cho anh chị."
+              },
+              {
+                "id": "o3",
+                "textVi": "Anh chị chắc chắn là đại diện của cộng đồng mình chứ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Anh chị muốn chúng tôi giới thiệu tên và nơi ở như thế nào trong bài?",
+            "feedbackVi": "Câu mở dành quyền quyết định cho người được ghi chép."
+          },
+          "vocabRefs": [
+            "voc_dan_toc_37057847",
+            "voc_nhom_dan_toc_ba32268f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết nhãn trung thực",
+          "learningOutcome": "Nhận diện danh tính do người tham gia cung cấp và giới hạn của nhãn cộng đồng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết chú thích cho ảnh quầy nếu chỉ được phép ghi người bán là “chị H.” và không nêu dân tộc.",
+            "answerVi": "Quầy của chị H. trong phiên chợ minh họa. Chú thích dùng tên viết tắt theo thông tin được cho phép.",
+            "feedbackVi": "Giữ đúng phạm vi thông tin được đồng ý cung cấp."
+          },
+          "vocabRefs": [
+            "voc_dan_toc_37057847"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_sp_l2_sapa_highland/P005",
+      "theme": "Chợ phiên",
+      "mode": "Tái tạo",
+      "learningOutcome": "Dựng lại ghi chú phiên chợ từ lịch và lời giới thiệu cá nhân.",
+      "newVocabIds": [
+        "voc_tieng_me_de_295d5a72",
+        "voc_da_ngon_ngu_23fb3454",
+        "voc_song_ngu_02720a04",
+        "voc_ngon_ngu_giao_tiep_586912a4",
+        "voc_cho_phien_f1d9aedc",
+        "voc_phien_cho_421feefc",
+        "voc_ngay_hop_cho_e5e5a2d0",
+        "voc_hop_cho_15e5b0ea"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Lịch họp chợ và ngôn ngữ ở quầy",
+          "learningOutcome": "Dựng lại ghi chú phiên chợ từ lịch và lời giới thiệu cá nhân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến đi vùng cao giả định. Bảng từ của phiên: tiếng mẹ đẻ, đa ngôn ngữ, song ngữ, ngôn ngữ giao tiếp, chợ phiên, phiên chợ, ngày họp chợ, họp chợ.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Lịch giả lập ghi chợ họp thứ bảy. Trên phiếu, một người bán cho biết họ dùng hai ngôn ngữ tùy người đối thoại. Trong kịch bản, chợ phiên theo lịch đã công bố và có giao tiếp đa ngôn ngữ giữa một số người bán và khách."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ ghi riêng lịch và lựa chọn giao tiếp."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em cũng chưa biết tiếng mẹ đẻ của người bán nên không tự ghi vào phiếu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tieng_me_de_295d5a72",
+            "voc_da_ngon_ngu_23fb3454",
+            "voc_song_ngu_02720a04",
+            "voc_ngon_ngu_giao_tiep_586912a4",
+            "voc_cho_phien_f1d9aedc",
+            "voc_phien_cho_421feefc",
+            "voc_ngay_hop_cho_e5e5a2d0",
+            "voc_hop_cho_15e5b0ea"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục mốc",
+          "learningOutcome": "Dựng lại ghi chú phiên chợ từ lịch và lời giới thiệu cá nhân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo lịch trong bài, ngày họp chợ là ngày nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chủ nhật"
+              },
+              {
+                "id": "o2",
+                "textVi": "Thứ bảy"
+              },
+              {
+                "id": "o3",
+                "textVi": "Mọi ngày"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Thứ bảy",
+            "feedbackVi": "Dùng đúng mốc có trên lịch giả lập."
+          },
+          "vocabRefs": [
+            "voc_ngay_hop_cho_e5e5a2d0",
+            "voc_hop_cho_15e5b0ea"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện nghĩa phạm vi",
+          "learningOutcome": "Dựng lại ghi chú phiên chợ từ lịch và lời giới thiệu cá nhân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một phiên chợ thuộc lịch họp định kỳ. Câu nào tóm tắt đúng buổi được kể?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chợ trong bài họp mỗi ngày."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cứ ở vùng cao thì mọi chợ cùng lịch."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bài kể một phiên chợ theo lịch thứ bảy trên phiếu."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bài kể một phiên chợ theo lịch thứ bảy trên phiếu.",
+            "feedbackVi": "Giữ đúng một lịch của bài."
+          },
+          "vocabRefs": [
+            "voc_phien_cho_421feefc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Diễn giải lời kể",
+          "learningOutcome": "Dựng lại ghi chú phiên chợ từ lịch và lời giới thiệu cá nhân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người bán nói họ dùng hai ngôn ngữ với người mua khác nhau. Tóm tắt nào chính xác?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Người bán này giao tiếp song ngữ tùy người đối thoại."
+              },
+              {
+                "id": "o2",
+                "textVi": "Người bán chọn một ngôn ngữ theo loại mặt hàng đang bán."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người bán dùng hai ngôn ngữ trong cùng một câu với mỗi khách."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Người bán này giao tiếp song ngữ tùy người đối thoại.",
+            "feedbackVi": "Hai lựa chọn giao tiếp chưa nói ngôn ngữ đầu tiên hay quy định toàn chợ."
+          },
+          "vocabRefs": [
+            "voc_tieng_me_de_295d5a72",
+            "voc_song_ngu_02720a04"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách cả hai căn cứ",
+          "learningOutcome": "Dựng lại ghi chú phiên chợ từ lịch và lời giới thiệu cá nhân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dòng nào có thể đặt ngay dưới lịch và phiếu cá nhân?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lịch ghi thứ bảy và cách người bán chọn ngôn ngữ với khách."
+              },
+              {
+                "id": "o2",
+                "textVi": "Lịch ghi thời điểm họp chợ, phiếu cá nhân ghi cách chọn ngôn ngữ giao tiếp."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phiếu người bán cho biết ngày họp chợ và cách chọn ngôn ngữ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Lịch ghi thời điểm họp chợ, phiếu cá nhân ghi cách chọn ngôn ngữ giao tiếp.",
+            "feedbackVi": "Mỗi nguồn trả lời một câu hỏi."
+          },
+          "vocabRefs": [
+            "voc_ngon_ngu_giao_tiep_586912a4",
+            "voc_hop_cho_15e5b0ea"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục ghi chú cho bạn",
+          "learningOutcome": "Dựng lại ghi chú phiên chợ từ lịch và lời giới thiệu cá nhân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghi lại lịch chợ và một câu hỏi để biết người bán muốn dùng ngôn ngữ nào.",
+            "answerVi": "Theo lịch bài tập, chợ họp thứ bảy. Anh chị muốn trao đổi bằng ngôn ngữ nào cho thuận tiện?",
+            "feedbackVi": "Một câu nêu đúng lịch. Câu kia để người đối thoại tự chọn."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_sp_l2_sapa_highland/P006",
+      "theme": "Chợ phiên",
+      "mode": "Biến đổi",
+      "learningOutcome": "Điều chỉnh tóm tắt khi nguồn gốc sản phẩm hoặc chất liệu được đính chính.",
+      "newVocabIds": [
+        "voc_cho_vung_cao_32266102",
+        "voc_mat_hang_dia_phuong_351e0333",
+        "voc_nong_san_vung_cao_8ad48b9f",
+        "voc_san_vat_dia_phuong_c04de3e5",
+        "voc_dac_san_vung_cao_76feba45",
+        "voc_tho_cam_a1a986eb",
+        "voc_vai_tho_cam_45d9dfb5",
+        "voc_det_1b6589f8"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi mặt hàng và cách giới thiệu",
+          "learningOutcome": "Điều chỉnh tóm tắt khi nguồn gốc sản phẩm hoặc chất liệu được đính chính.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến đi vùng cao giả định. Bảng từ của phiên: chợ vùng cao, mặt hàng địa phương, nông sản vùng cao, sản vật địa phương, đặc sản vùng cao, thổ cẩm, vải thổ cẩm, dệt.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Thẻ hàng A ghi vải thổ cẩm. Thẻ B ghi nông sản của một hộ tại điểm chợ giả định. Tiêu đề “Chợ vùng cao” chỉ bối cảnh của bài. Thẻ “nông sản vùng cao” cần xác nhận nơi trồng của món hàng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ chờ thông tin từ người bán trước khi ghi nơi sản xuất."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cho_vung_cao_32266102",
+            "voc_mat_hang_dia_phuong_351e0333",
+            "voc_nong_san_vung_cao_8ad48b9f",
+            "voc_san_vat_dia_phuong_c04de3e5",
+            "voc_dac_san_vung_cao_76feba45",
+            "voc_tho_cam_a1a986eb",
+            "voc_vai_tho_cam_45d9dfb5",
+            "voc_det_1b6589f8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cập nhật khi nguồn đổi",
+          "learningOutcome": "Điều chỉnh tóm tắt khi nguồn gốc sản phẩm hoặc chất liệu được đính chính.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người bán giải thích vải A được dệt ở nơi khác rồi đem đến chợ. Chú thích nào chính xác?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vải A được dệt tại điểm chợ rồi mới bày bán."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vải A được đem từ nơi khác đến nên thuộc thẻ nông sản B."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vải được bày bán tại chợ này và dệt ở nơi khác theo người bán."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Vải được bày bán tại chợ này và dệt ở nơi khác theo người bán.",
+            "feedbackVi": "Nơi bán và nơi dệt là hai thông tin."
+          },
+          "vocabRefs": [
+            "voc_tho_cam_a1a986eb",
+            "voc_vai_tho_cam_45d9dfb5",
+            "voc_det_1b6589f8"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ tên theo vật",
+          "learningOutcome": "Điều chỉnh tóm tắt khi nguồn gốc sản phẩm hoặc chất liệu được đính chính.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người xem thấy hình vải nhưng không có chú thích về kỹ thuật dệt. Ghi thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ảnh cho thấy tấm vải. Cần hỏi người bán về kỹ thuật dệt."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mọi tấm vải đều được dệt thủ công."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ảnh đủ xác định từng bước dệt."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ảnh cho thấy tấm vải. Cần hỏi người bán về kỹ thuật dệt.",
+            "feedbackVi": "Ảnh mô tả bề ngoài, chưa nói cách làm."
+          },
+          "vocabRefs": [
+            "voc_det_1b6589f8"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi nhãn khi thông tin mới",
+          "learningOutcome": "Điều chỉnh tóm tắt khi nguồn gốc sản phẩm hoặc chất liệu được đính chính.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ B được đính chính là hàng nhập từ huyện khác, không phải sản vật địa phương của điểm chợ. Sửa gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Giữ từ “sản vật địa phương” để hấp dẫn hơn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ghi nơi cung ứng mới nếu được xác nhận, giữ thông tin bán tại chợ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bỏ mọi thông tin ngay cả khi nơi nhập đã xác nhận."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ghi nơi cung ứng mới nếu được xác nhận, giữ thông tin bán tại chợ.",
+            "feedbackVi": "Sửa chính chi tiết nguồn gốc đã thay đổi."
+          },
+          "vocabRefs": [
+            "voc_san_vat_dia_phuong_c04de3e5"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn câu hỏi có ích",
+          "learningOutcome": "Điều chỉnh tóm tắt khi nguồn gốc sản phẩm hoặc chất liệu được đính chính.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Muốn phân biệt “mặt hàng địa phương” với “đặc sản vùng cao” trong bài giới thiệu, nên hỏi gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Món có bán cho nhiều khách đến từ xa không?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi có thể coi mọi mặt hàng là đặc sản được không?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Món được làm ở đâu và ai giới thiệu nó là đặc sản?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Món được làm ở đâu và ai giới thiệu nó là đặc sản?",
+            "feedbackVi": "Nguồn gốc và cách gọi cần được xác minh riêng."
+          },
+          "vocabRefs": [
+            "voc_mat_hang_dia_phuong_351e0333",
+            "voc_dac_san_vung_cao_76feba45"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết lại hai nhãn",
+          "learningOutcome": "Điều chỉnh tóm tắt khi nguồn gốc sản phẩm hoặc chất liệu được đính chính.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết một nhãn cho A sau đính chính và một nhãn cho B chưa xác nhận nơi trồng.",
+            "answerVi": "A là vải thổ cẩm bán tại chợ, được dệt ở nơi khác theo người bán. B là nông sản bày tại quầy, chưa có thông tin nơi trồng.",
+            "feedbackVi": "Đừng đồng nhất nơi bán với nơi làm."
+          },
+          "vocabRefs": [
+            "voc_tho_cam_a1a986eb",
+            "voc_vai_tho_cam_45d9dfb5",
+            "voc_det_1b6589f8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_sp_l2_sapa_highland/P007",
+      "theme": "Phỏng vấn và lời kể",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đọc lời kể của người làm và tách phần mô tả thao tác khỏi cách định danh nghề.",
+      "newVocabIds": [
+        "voc_det_vai_21cbdfd6",
+        "voc_det_thu_cong_4447e61b",
+        "voc_khung_cui_e575fb99",
+        "voc_go_det_2b82c2c4",
+        "voc_soi_bong_7ca253db",
+        "voc_soi_vai_d8a55254",
+        "voc_nhuom_3a4133ec",
+        "voc_nhuom_cham_bb765be8"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi về thao tác dệt",
+          "learningOutcome": "Đọc lời kể của người làm và tách phần mô tả thao tác khỏi cách định danh nghề.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến đi vùng cao giả định. Bảng từ của phiên: dệt vải, dệt thủ công, khung cửi, go dệt, sợi bông, sợi vải, nhuộm, nhuộm chàm.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Người kể trong bài nói họ dùng khung cửi để dệt một tấm vải, còn khâu nhuộm do người khác làm."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ hỏi tiếp về sợi vải thay vì đoán từ ảnh."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_det_vai_21cbdfd6",
+            "voc_det_thu_cong_4447e61b",
+            "voc_khung_cui_e575fb99",
+            "voc_go_det_2b82c2c4",
+            "voc_soi_bong_7ca253db",
+            "voc_soi_vai_d8a55254",
+            "voc_nhuom_3a4133ec",
+            "voc_nhuom_cham_bb765be8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép việc với người",
+          "learningOutcome": "Đọc lời kể của người làm và tách phần mô tả thao tác khỏi cách định danh nghề.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Lời nào ghi đúng việc người kể trực tiếp làm?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dệt vải bằng khung cửi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Làm mọi công đoạn từ sợi bông tới vải."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhuộm toàn bộ sợi trong xưởng."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dệt vải bằng khung cửi.",
+            "feedbackVi": "Lời kể chỉ xác nhận trực tiếp việc dệt."
+          },
+          "vocabRefs": [
+            "voc_det_vai_21cbdfd6",
+            "voc_khung_cui_e575fb99",
+            "voc_soi_bong_7ca253db",
+            "voc_nhuom_3a4133ec"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn câu hỏi mở",
+          "learningOutcome": "Đọc lời kể của người làm và tách phần mô tả thao tác khỏi cách định danh nghề.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Muốn biết có nhuộm chàm hay không. Câu nào trung lập nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tấm vải chắc chắn được nhuộm chàm phải không?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Tấm vải này được nhuộm bằng gì, nếu anh chị biết?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ở đây ai cũng nhuộm chàm chứ?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Tấm vải này được nhuộm bằng gì, nếu anh chị biết?",
+            "feedbackVi": "Hỏi về vật liệu mà không cài sẵn câu trả lời."
+          },
+          "vocabRefs": [
+            "voc_nhuom_3a4133ec",
+            "voc_nhuom_cham_bb765be8"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt bộ phận và công cụ",
+          "learningOutcome": "Đọc lời kể của người làm và tách phần mô tả thao tác khỏi cách định danh nghề.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu ghi “go dệt” là bộ phận được chỉ trong ảnh. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Go dệt là tên của loại sợi bông trong phiếu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Go dệt là công đoạn nhuộm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người kể chỉ go dệt ở trên khung cửi."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Người kể chỉ go dệt ở trên khung cửi.",
+            "feedbackVi": "Giữ vị trí của vật được chỉ trong ghi chép."
+          },
+          "vocabRefs": [
+            "voc_khung_cui_e575fb99",
+            "voc_go_det_2b82c2c4",
+            "voc_soi_bong_7ca253db",
+            "voc_nhuom_3a4133ec"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện mức độ đại diện",
+          "learningOutcome": "Đọc lời kể của người làm và tách phần mô tả thao tác khỏi cách định danh nghề.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một người mô tả cách dệt thủ công của mình. Tóm tắt nào trung thành?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Người kể trình bày cách mình dệt thủ công tấm vải này."
+              },
+              {
+                "id": "o2",
+                "textVi": "Một người nói đủ để mô tả toàn bộ truyền thống."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cách này là kỹ thuật bắt buộc của mọi nhóm dân tộc."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Người kể trình bày cách mình dệt thủ công tấm vải này.",
+            "feedbackVi": "Giữ phạm vi một người và một vật."
+          },
+          "vocabRefs": [
+            "voc_det_thu_cong_4447e61b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi tiếp phần thiếu",
+          "learningOutcome": "Đọc lời kể của người làm và tách phần mô tả thao tác khỏi cách định danh nghề.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đặt hai câu hỏi về sợi và người nhuộm, sau khi nhắc lại điều đã biết.",
+            "answerVi": "Anh chị cho biết tấm vải dệt từ loại sợi nào được không? Ai đã đảm nhiệm khâu nhuộm của tấm này?",
+            "feedbackVi": "Hai câu hỏi tìm thông tin chưa có mà không gán trước."
+          },
+          "vocabRefs": [
+            "voc_nhuom_3a4133ec"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_sp_l2_sapa_highland/P008",
+      "theme": "Phỏng vấn và lời kể",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo phần tóm tắt dựa trên lời người thêu và ảnh minh họa.",
+      "newVocabIds": [
+        "voc_mau_cham_4ad90825",
+        "voc_cham_8e86ce85",
+        "voc_theu_caf6d6bc",
+        "voc_theu_tay_45d3659e",
+        "voc_duong_theu_57c5703d",
+        "voc_hoa_van_dan_toc_d2e2aae4",
+        "voc_hoa_tiet_truyen_thong_8abd4782",
+        "voc_trang_phuc_truyen_thong_4e49b45e"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Khôi phục lời kể về màu và hoa văn",
+          "learningOutcome": "Tái tạo phần tóm tắt dựa trên lời người thêu và ảnh minh họa.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến đi vùng cao giả định. Bảng từ của phiên: màu chàm, chàm, thêu, thêu tay, đường thêu, hoa văn dân tộc, họa tiết truyền thống, trang phục truyền thống.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Người kể nói phần đường viền được thêu tay. Ảnh cho thấy nền màu chàm, nhưng bảng chưa ghi chất nhuộm."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ tách màu nhìn thấy và cách tạo màu. Tôi mô tả đường thêu. Nếu dùng cụm “hoa văn dân tộc” hay “trang phục truyền thống”, tôi cần hỏi người làm họ gọi và dùng món đồ thế nào. Muốn gọi hình thoi là họa tiết truyền thống, cần hỏi người làm về cách gọi và hoàn cảnh sử dụng."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_mau_cham_4ad90825",
+            "voc_cham_8e86ce85",
+            "voc_theu_caf6d6bc",
+            "voc_theu_tay_45d3659e",
+            "voc_duong_theu_57c5703d",
+            "voc_hoa_van_dan_toc_d2e2aae4",
+            "voc_hoa_tiet_truyen_thong_8abd4782",
+            "voc_trang_phuc_truyen_thong_4e49b45e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn thao tác đã xác nhận",
+          "learningOutcome": "Tái tạo phần tóm tắt dựa trên lời người thêu và ảnh minh họa.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong cuộc trò chuyện, người kể xác nhận phần đường viền được làm thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dệt bằng máy"
+              },
+              {
+                "id": "o2",
+                "textVi": "Thêu tay"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhuộm chàm"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Thêu tay",
+            "feedbackVi": "Lời kể xác nhận kỹ thuật ở đường viền."
+          },
+          "vocabRefs": [
+            "voc_cham_8e86ce85",
+            "voc_theu_caf6d6bc",
+            "voc_theu_tay_45d3659e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt màu và chất nhuộm",
+          "learningOutcome": "Tái tạo phần tóm tắt dựa trên lời người thêu và ảnh minh họa.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh cho thấy nền màu chàm. Dòng nào giữ giới hạn dữ kiện?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ảnh đủ chứng minh vải được nhuộm bằng chàm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nền màu chàm xác định nơi làm vải."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ảnh cho thấy màu chàm, chưa xác định chất nhuộm."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ảnh cho thấy màu chàm, chưa xác định chất nhuộm.",
+            "feedbackVi": "Một màu nhìn thấy chưa cho biết cách nhuộm."
+          },
+          "vocabRefs": [
+            "voc_mau_cham_4ad90825",
+            "voc_cham_8e86ce85"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn cách gọi hoa văn",
+          "learningOutcome": "Tái tạo phần tóm tắt dựa trên lời người thêu và ảnh minh họa.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhãn chỉ ghi “họa tiết hình thoi”. Bản nháp thêm ý nghĩa truyền thống không có nguồn. Sửa gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Giữ mô tả hình thoi, hỏi người làm về ý nghĩa nếu cần."
+              },
+              {
+                "id": "o2",
+                "textVi": "Xóa cả tên hình dù hình thấy rõ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Giữ ý nghĩa vì mọi hoa văn hình thoi đều giống nhau."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Giữ mô tả hình thoi, hỏi người làm về ý nghĩa nếu cần.",
+            "feedbackVi": "Hình dạng có thể tả trực tiếp, ý nghĩa cần nguồn."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục nguồn lời",
+          "learningOutcome": "Tái tạo phần tóm tắt dựa trên lời người thêu và ảnh minh họa.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ấn phẩm quảng bá gọi đây là “vải nhuộm chàm truyền thống”. Người bán chỉ xác nhận đường viền được thêu tay; ảnh cho thấy nền màu chàm. Bạn biên tập hai câu thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tấm vải trong ảnh là vải nhuộm chàm truyền thống vì màu và đường thêu đã xác nhận cả hai kỹ thuật."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tấm vải có nền màu chàm trong ảnh; người bán cho biết đường viền được thêu tay. Chất nhuộm và tên kỹ thuật chưa được xác nhận trong tư liệu này."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bỏ mô tả màu và đường thêu vì lời quảng bá chưa được kiểm chứng."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Tấm vải có nền màu chàm trong ảnh; người bán cho biết đường viền được thêu tay. Chất nhuộm và tên kỹ thuật chưa được xác nhận trong tư liệu này.",
+            "feedbackVi": "Giữ thông tin có căn cứ từ từng nguồn, đồng thời giới hạn lời xác nhận về kỹ thuật."
+          },
+          "vocabRefs": [
+            "voc_mau_cham_4ad90825",
+            "voc_cham_8e86ce85",
+            "voc_theu_caf6d6bc",
+            "voc_theu_tay_45d3659e",
+            "voc_hoa_tiet_truyen_thong_8abd4782"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết tóm tắt có câu hỏi",
+          "learningOutcome": "Tái tạo phần tóm tắt dựa trên lời người thêu và ảnh minh họa.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết một câu tóm tắt hai thông tin đã có, rồi hỏi về chất nhuộm.",
+            "answerVi": "Người kể cho biết đường viền được thêu tay, còn ảnh cho thấy nền màu chàm. Tấm vải đã được nhuộm bằng chất gì?",
+            "feedbackVi": "Câu hỏi phải mở, không gợi sẵn tên chất nhuộm."
+          },
+          "vocabRefs": [
+            "voc_mau_cham_4ad90825",
+            "voc_cham_8e86ce85",
+            "voc_theu_caf6d6bc",
+            "voc_theu_tay_45d3659e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_sp_l2_sapa_highland/P009",
+      "theme": "Phỏng vấn và lời kể",
+      "mode": "Biến đổi",
+      "learningOutcome": "Điều chỉnh bản tóm tắt khi người được hỏi sửa tên vật hoặc người thực hiện.",
+      "newVocabIds": [
+        "voc_vay_tho_cam_e9447cbf",
+        "voc_khan_doi_dau_12321dc5",
+        "voc_du_lich_cong_dong_956660be",
+        "voc_do_bac_856a94fb",
+        "voc_vong_bac_e6feec08",
+        "voc_chep_hoa_van_a6b67d8c",
+        "voc_ky_thuat_det_bf28db78",
+        "voc_truyen_thong_det_dbc89bf1"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cập nhật lời kể sau khi hỏi lại",
+          "learningOutcome": "Điều chỉnh bản tóm tắt khi người được hỏi sửa tên vật hoặc người thực hiện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến đi vùng cao giả định. Bảng từ của phiên: váy thổ cẩm, khăn đội đầu, du lịch cộng đồng, đồ bạc, vòng bạc, chép hoa văn, kỹ thuật dệt, truyền thống dệt.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Bản nháp ghi “khăn đội đầu”. Người kể đính chính vật đang chỉ là váy thổ cẩm của gia đình họ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ sửa nhãn và giữ nguồn của chi tiết mới. Trong bài viết về du lịch cộng đồng, em sẽ hỏi họ có muốn công bố hình ảnh và ghi tên kỹ thuật dệt không."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_vay_tho_cam_e9447cbf",
+            "voc_khan_doi_dau_12321dc5",
+            "voc_du_lich_cong_dong_956660be",
+            "voc_do_bac_856a94fb",
+            "voc_vong_bac_e6feec08",
+            "voc_chep_hoa_van_a6b67d8c",
+            "voc_ky_thuat_det_bf28db78",
+            "voc_truyen_thong_det_dbc89bf1"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sửa đúng đối tượng",
+          "learningOutcome": "Điều chỉnh bản tóm tắt khi người được hỏi sửa tên vật hoặc người thực hiện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chọn nhãn sau đính chính.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khăn đội đầu ở mọi gia đình."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đồ bạc, theo người bán khác."
+              },
+              {
+                "id": "o3",
+                "textVi": "Váy thổ cẩm, theo người kể."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Váy thổ cẩm, theo người kể.",
+            "feedbackVi": "Từ mới do chính người kể cung cấp."
+          },
+          "vocabRefs": [
+            "voc_vay_tho_cam_e9447cbf",
+            "voc_khan_doi_dau_12321dc5",
+            "voc_do_bac_856a94fb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi người thực hiện",
+          "learningOutcome": "Điều chỉnh bản tóm tắt khi người được hỏi sửa tên vật hoặc người thực hiện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người kể nói họ bán vòng bạc nhưng một người khác làm. Tóm tắt nào đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Người kể bán vòng bạc do người khác làm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ai bán vòng bạc cũng làm ở nhà."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người kể tự làm mọi đồ bạc đang bán."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Người kể bán vòng bạc do người khác làm.",
+            "feedbackVi": "Bán và làm là hai vai khác nhau."
+          },
+          "vocabRefs": [
+            "voc_do_bac_856a94fb",
+            "voc_vong_bac_e6feec08"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn câu xin phép",
+          "learningOutcome": "Điều chỉnh bản tóm tắt khi người được hỏi sửa tên vật hoặc người thực hiện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người viết muốn chép hoa văn từ ảnh để dùng trong tờ giới thiệu. Lời hỏi nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tôi thấy ở chợ nên đã có quyền dùng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Anh chị có đồng ý cho tôi dùng hình hoa văn này trong tờ giới thiệu không?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Tôi sẽ xem sự im lặng là đồng ý."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Anh chị có đồng ý cho tôi dùng hình hoa văn này trong tờ giới thiệu không?",
+            "feedbackVi": "Cần nêu rõ mục đích và để người được hỏi quyết định."
+          },
+          "vocabRefs": [
+            "voc_chep_hoa_van_a6b67d8c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi nhận định khi thiếu dữ kiện",
+          "learningOutcome": "Điều chỉnh bản tóm tắt khi người được hỏi sửa tên vật hoặc người thực hiện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu cũ gọi một thao tác là truyền thống dệt của cả cộng đồng, nhưng người kể chỉ mô tả nhà mình. Cách sửa nào đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Giữ nhãn cả cộng đồng vì câu nghe trang trọng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Thêm các nhóm khác dù chưa phỏng vấn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghi đây là cách làm được mô tả trong gia đình người kể."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ghi đây là cách làm được mô tả trong gia đình người kể.",
+            "feedbackVi": "Phải thu hẹp đúng phạm vi của lời kể."
+          },
+          "vocabRefs": [
+            "voc_truyen_thong_det_dbc89bf1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết lại hai chi tiết",
+          "learningOutcome": "Điều chỉnh bản tóm tắt khi người được hỏi sửa tên vật hoặc người thực hiện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tạo hai câu tóm tắt sau chỉnh sửa về váy và vòng bạc.",
+            "answerVi": "Người kể xác nhận vật được chỉ là váy thổ cẩm của gia đình họ. Họ bán vòng bạc do một người khác làm.",
+            "feedbackVi": "Không trộn vật và không nhầm vai chế tác."
+          },
+          "vocabRefs": [
+            "voc_vay_tho_cam_e9447cbf",
+            "voc_vong_bac_e6feec08"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "planId": "node_sp_l2_sapa_highland/P010",
+      "theme": "Đối chiếu góc nhìn",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đối chiếu mô tả cùng tuyến đi dưới các điều kiện thời tiết khác nhau.",
+      "newVocabIds": [
+        "voc_may_nui_d366b6a6",
+        "voc_may_mu_fbe08ead",
+        "voc_suong_som_a17b8673",
+        "voc_suong_lanh_f82a1473",
+        "voc_bien_may_cac05d53",
+        "voc_mua_phun_vung_cao_8be8d1bd",
+        "voc_giao_tiep_lien_van_hoa_9518fe99",
+        "voc_dinh_kien_van_hoa_284b8bb7"
+      ],
+      "slides": [
+        {
+          "id": "P010-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai trải nghiệm, hai thời điểm",
+          "learningOutcome": "Đối chiếu mô tả cùng tuyến đi dưới các điều kiện thời tiết khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến đi vùng cao giả định. Bảng từ của phiên: mây núi, mây mù, sương sớm, sương lạnh, biển mây, mưa phùn vùng cao, giao tiếp liên văn hóa, định kiến văn hóa.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Người A kể đi lúc sương sớm và khó nhìn xa. Người B đến muộn hơn và nhìn rõ sườn núi."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ so sánh mốc giờ và tầm nhìn thay vì cho một người sai. Trong lời kể có “mây núi”, “biển mây” và “mưa phùn vùng cao”. Khi trao đổi liên quan tới giao tiếp liên văn hóa, em sẽ ghi rõ đó là cách tả thời tiết của từng người ở từng giờ. Từ hai lời kể về đường đi mà suy ra tính cách của cả nhóm người sẽ củng cố định kiến văn hóa."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_may_nui_d366b6a6",
+            "voc_may_mu_fbe08ead",
+            "voc_suong_som_a17b8673",
+            "voc_suong_lanh_f82a1473",
+            "voc_bien_may_cac05d53",
+            "voc_mua_phun_vung_cao_8be8d1bd",
+            "voc_giao_tiep_lien_van_hoa_9518fe99",
+            "voc_dinh_kien_van_hoa_284b8bb7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện điều kiện khác",
+          "learningOutcome": "Đối chiếu mô tả cùng tuyến đi dưới các điều kiện thời tiết khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào nêu điểm khác trực tiếp giữa hai lời kể?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thời điểm đi và tầm nhìn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Giá bán ở chợ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dân tộc và tiếng mẹ đẻ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thời điểm đi và tầm nhìn.",
+            "feedbackVi": "Hai người kể ở hai thời điểm."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách mô tả và ấn tượng",
+          "learningOutcome": "Đối chiếu mô tả cùng tuyến đi dưới các điều kiện thời tiết khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "A nói “sương lạnh và tôi thấy chuyến đi gian nan”. Phần nào là cách A đánh giá trải nghiệm?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Sương xuất hiện lúc sớm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôi thấy chuyến đi gian nan."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tôi đi theo tuyến đã nêu."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Tôi thấy chuyến đi gian nan.",
+            "feedbackVi": "“Tôi thấy gian nan” biểu đạt cảm nhận của A."
+          },
+          "vocabRefs": [
+            "voc_suong_lanh_f82a1473"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn cách diễn giải khác biệt",
+          "learningOutcome": "Đối chiếu mô tả cùng tuyến đi dưới các điều kiện thời tiết khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản nháp gọi A và B mâu thuẫn vì một người thấy mây mù. Nên sửa thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "A chắc chắn kể sai vì B nhìn rõ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chỉ có một kiểu thời tiết ở vùng cao."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai lời kể ghi tầm nhìn trong hai điều kiện khác nhau."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Hai lời kể ghi tầm nhìn trong hai điều kiện khác nhau.",
+            "feedbackVi": "Hai mốc có thể cho hai tầm nhìn."
+          },
+          "vocabRefs": [
+            "voc_may_mu_fbe08ead"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chuyển sang đối thoại mở",
+          "learningOutcome": "Đối chiếu mô tả cùng tuyến đi dưới các điều kiện thời tiết khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "A đi lúc bảy giờ, tả “mây mù” và nói chuyến đi khó. B đi cùng đoạn lúc mười giờ, tả “biển mây” dưới thung lũng và nhìn thấy đường rõ. Chọn tóm tắt giải thích vì sao hai lời không nhất thiết mâu thuẫn.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "A tả tầm nhìn kém ở đoạn đường lúc bảy giờ. B nói về mây dưới thung lũng và tầm nhìn trên đường lúc mười giờ. Hai người ghi nhận vị trí mây và tầm nhìn trong điều kiện khác nhau."
+              },
+              {
+                "id": "o2",
+                "textVi": "A và B phải nói về hai tuyến khác nhau vì một người thấy mây mà người kia lại nhìn rõ đường."
+              },
+              {
+                "id": "o3",
+                "textVi": "B đến muộn hơn nên đánh giá của B bác bỏ trải nghiệm của A."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "A tả tầm nhìn kém ở đoạn đường lúc bảy giờ. B nói về mây dưới thung lũng và tầm nhìn trên đường lúc mười giờ. Hai người ghi nhận vị trí mây và tầm nhìn trong điều kiện khác nhau.",
+            "feedbackVi": "Phân biệt mốc giờ, nơi nhìn thấy mây và khả năng thấy đường; hai lời có thể cùng đúng trong bối cảnh riêng."
+          },
+          "vocabRefs": [
+            "voc_suong_som_a17b8673",
+            "voc_dinh_kien_van_hoa_284b8bb7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tóm tắt có đối chiếu",
+          "learningOutcome": "Đối chiếu mô tả cùng tuyến đi dưới các điều kiện thời tiết khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết hai câu nêu điểm giống và khác giữa A với B.",
+            "answerVi": "Cả hai đều kể về cùng tuyến đi trong bài. Người A đi lúc sương sớm, còn người B đến muộn hơn và nhìn rõ sườn núi.",
+            "feedbackVi": "Giữ người kể, thời điểm, điều kiện."
+          },
+          "vocabRefs": [
+            "voc_suong_som_a17b8673"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "planId": "node_sp_l2_sapa_highland/P011",
+      "theme": "Đối chiếu góc nhìn",
+      "mode": "Tái tạo",
+      "learningOutcome": "Khôi phục phần đối chiếu mà không biến lời kể cá nhân thành nhận định toàn vùng.",
+      "newVocabIds": [
+        "voc_canh_quan_nui_5bf38219",
+        "voc_da_dang_van_hoa_aaeb37a6",
+        "voc_vung_nui_99d35208",
+        "voc_vung_sau_36dfa46f",
+        "voc_vung_xa_5aca9c32",
+        "voc_duong_xa_3d585123",
+        "voc_gian_nan_e1e763fb",
+        "voc_loi_ke_ca_nhan_9733b683"
+      ],
+      "slides": [
+        {
+          "id": "P011-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai lời kể và một tờ giới thiệu",
+          "learningOutcome": "Khôi phục phần đối chiếu mà không biến lời kể cá nhân thành nhận định toàn vùng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến đi vùng cao giả định. Bảng từ của phiên: cảnh quan núi, đa dạng văn hóa, vùng núi, vùng sâu, vùng xa, đường xa, gian nan, lời kể cá nhân.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "A nói chuyến đi xa nên họ ở lại lâu hơn. B kể cảm nhận về cảnh quan núi trong một lần đi ngắn."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ chú thích mốc và mục đích của từng chuyến. Nhận xét chuyến đi “gian nan” hay nhắc từ “vùng xa” không tự cho biết mức độ đa dạng văn hóa."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_canh_quan_nui_5bf38219",
+            "voc_da_dang_van_hoa_aaeb37a6",
+            "voc_vung_nui_99d35208",
+            "voc_vung_sau_36dfa46f",
+            "voc_vung_xa_5aca9c32",
+            "voc_duong_xa_3d585123",
+            "voc_gian_nan_e1e763fb",
+            "voc_loi_ke_ca_nhan_9733b683"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn phần thông tin chung",
+          "learningOutcome": "Khôi phục phần đối chiếu mà không biến lời kể cá nhân thành nhận định toàn vùng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Điều nào đúng về hai đoạn nguồn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đều là khảo sát toàn bộ vùng núi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đều là lời kể cá nhân về chuyến đi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đều nói về một nhóm văn hóa duy nhất."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Đều là lời kể cá nhân về chuyến đi.",
+            "feedbackVi": "Quy mô nguồn là lời kể từng người."
+          },
+          "vocabRefs": [
+            "voc_vung_nui_99d35208",
+            "voc_loi_ke_ca_nhan_9733b683"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục lý do",
+          "learningOutcome": "Khôi phục phần đối chiếu mà không biến lời kể cá nhân thành nhận định toàn vùng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo A, vì sao họ ở lại lâu hơn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vì muốn tránh một cộng đồng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vì mọi đường bị đóng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vì chuyến đi xa."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Vì chuyến đi xa.",
+            "feedbackVi": "Lý do duy nhất được nêu là đường xa."
+          },
+          "vocabRefs": [
+            "voc_duong_xa_3d585123"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn nhận xét có giới hạn",
+          "learningOutcome": "Khôi phục phần đối chiếu mà không biến lời kể cá nhân thành nhận định toàn vùng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "B khen cảnh quan núi. Dòng nào đưa vào tờ giới thiệu mà không suy rộng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "B đánh giá cao cảnh quan trong lần đi ngắn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Khen cảnh quan chứng minh chuyến đi thuận lợi cho ai cũng vậy."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mọi người ở vùng núi có cùng ý kiến."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "B đánh giá cao cảnh quan trong lần đi ngắn.",
+            "feedbackVi": "Giữ người phát ngôn và lần quan sát."
+          },
+          "vocabRefs": [
+            "voc_canh_quan_nui_5bf38219",
+            "voc_vung_nui_99d35208"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc từ chỉ phạm vi",
+          "learningOutcome": "Khôi phục phần đối chiếu mà không biến lời kể cá nhân thành nhận định toàn vùng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nháp đổi “đường xa” thành “vùng sâu” để nghe ấn tượng. Nên làm gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đổi thêm thành “mọi điểm vùng cao đều xa”."
+              },
+              {
+                "id": "o2",
+                "textVi": "Giữ “đường xa”, vì lời kể không xác định địa bàn thuộc vùng sâu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Xóa mốc và lý do của A."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Giữ “đường xa”, vì lời kể không xác định địa bàn thuộc vùng sâu.",
+            "feedbackVi": "Khoảng cách trong một chuyến không tự xác định địa bàn."
+          },
+          "vocabRefs": [
+            "voc_vung_sau_36dfa46f",
+            "voc_duong_xa_3d585123"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục đoạn hai nguồn",
+          "learningOutcome": "Khôi phục phần đối chiếu mà không biến lời kể cá nhân thành nhận định toàn vùng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết hai câu giới thiệu ngắn, mỗi câu có tên nguồn và nội dung khác nhau.",
+            "answerVi": "A nói họ ở lâu hơn vì đường xa. B kể về cảnh quan núi trong lần đi ngắn.",
+            "feedbackVi": "Hai nguồn cần tách rõ, giữ lý do và mục đích."
+          },
+          "vocabRefs": [
+            "voc_canh_quan_nui_5bf38219",
+            "voc_duong_xa_3d585123"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "planId": "node_sp_l2_sapa_highland/P012",
+      "theme": "Đối chiếu góc nhìn",
+      "mode": "Biến đổi",
+      "learningOutcome": "Cân bằng hai góc nhìn và dùng chỉ dẫn ứng xử cụ thể theo thông tin được cung cấp.",
+      "newVocabIds": [
+        "voc_ton_trong_cong_dong_dc6d3d05",
+        "voc_ton_trong_van_hoa_cb330f48",
+        "voc_nha_dan_b25bcf21",
+        "voc_tri_thuc_dan_gian_7e07011d",
+        "voc_nha_go_48b4ef91",
+        "voc_canh_quan_ruong_bac_thang_f4094e8b",
+        "voc_ngoi_nha_co_476fde35",
+        "voc_tri_thuc_ban_dia_85b1c252"
+      ],
+      "slides": [
+        {
+          "id": "P012-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chuyển lời giới thiệu sang nhóm khách mới",
+          "learningOutcome": "Cân bằng hai góc nhìn và dùng chỉ dẫn ứng xử cụ thể theo thông tin được cung cấp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến đi vùng cao giả định. Bảng từ của phiên: tôn trọng cộng đồng, tôn trọng văn hóa, nhà dân, tri thức dân gian, nhà gỗ, cảnh quan ruộng bậc thang, ngôi nhà cổ, tri thức bản địa.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Chủ một nhà gỗ trong kịch bản đồng ý cho đoàn xem từ sân. Một khách trước đó kể họ được mời vào trong ở buổi khác."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ giữ cả hai lời kể và dùng lời mời mới cho đoàn hôm nay. Tôn trọng cộng đồng và tôn trọng văn hóa nghĩa là hỏi phạm vi chủ nhà muốn chia sẻ, kể cả khi nghe một tri thức dân gian về làm nhà."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em chưa biết tuổi nhà, nên không tự gọi đó là ngôi nhà cổ; em cũng chỉ ghi tri thức bản địa mà chủ nhà muốn chia sẻ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ton_trong_cong_dong_dc6d3d05",
+            "voc_ton_trong_van_hoa_cb330f48",
+            "voc_nha_dan_b25bcf21",
+            "voc_tri_thuc_dan_gian_7e07011d",
+            "voc_nha_go_48b4ef91",
+            "voc_canh_quan_ruong_bac_thang_f4094e8b",
+            "voc_ngoi_nha_co_476fde35",
+            "voc_tri_thuc_ban_dia_85b1c252"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn chỉ dẫn cho đoàn hiện tại",
+          "learningOutcome": "Cân bằng hai góc nhìn và dùng chỉ dẫn ứng xử cụ thể theo thông tin được cung cấp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Lời nào phản ánh đúng thỏa thuận mới?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đoàn cứ vào vì khách trước đã từng được mời."
+              },
+              {
+                "id": "o2",
+                "textVi": "Du khách luôn có quyền vào nhà dân khi tham quan."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đoàn xem nhà từ sân theo lời chủ nhà hôm nay."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Đoàn xem nhà từ sân theo lời chủ nhà hôm nay.",
+            "feedbackVi": "Lời đồng ý có phạm vi thời điểm và đối tượng."
+          },
+          "vocabRefs": [
+            "voc_nha_dan_b25bcf21"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đối chiếu hai lời kể",
+          "learningOutcome": "Cân bằng hai góc nhìn và dùng chỉ dẫn ứng xử cụ thể theo thông tin được cung cấp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khách hỏi vì sao hôm trước được vào, hôm nay xem từ sân. Trả lời thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đó là hai lần tiếp đón khác nhau, đoàn hôm nay theo lời chủ nhà vừa nêu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tất cả nhà gỗ phải theo cùng cách đón khách."
+              },
+              {
+                "id": "o3",
+                "textVi": "Một trong hai lời kể phải sai."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đó là hai lần tiếp đón khác nhau, đoàn hôm nay theo lời chủ nhà vừa nêu.",
+            "feedbackVi": "Mẩu kể trước không đổi điều kiện hiện tại."
+          },
+          "vocabRefs": [
+            "voc_nha_go_48b4ef91"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giải thích có nguồn",
+          "learningOutcome": "Cân bằng hai góc nhìn và dùng chỉ dẫn ứng xử cụ thể theo thông tin được cung cấp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chủ nhà kể về cách gia đình giữ một tri thức làm nhà. Lời nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chủ nhà kể cộng đồng khác cũng giữ nguyên cách làm nhà của gia đình họ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Theo chủ nhà, gia đình họ gìn giữ cách làm ấy."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chủ nhà kể gia đình mua toàn bộ vật liệu làm nhà tại chợ địa phương."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Theo chủ nhà, gia đình họ gìn giữ cách làm ấy.",
+            "feedbackVi": "Lời kể đặt trong bối cảnh gia đình cụ thể."
+          },
+          "vocabRefs": [
+            "voc_ngoi_nha_co_476fde35",
+            "voc_tri_thuc_ban_dia_85b1c252"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi đối tượng giới thiệu",
+          "learningOutcome": "Cân bằng hai góc nhìn và dùng chỉ dẫn ứng xử cụ thể theo thông tin được cung cấp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhóm mới chỉ ngắm cảnh quan ruộng bậc thang, không ghé nhà dân. Lời dẫn nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đoàn có thể tự vào mọi nhà dọc ruộng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mời đoàn hỏi tên nhóm dân tộc của từng người gặp để làm nhãn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mời đoàn ngắm cảnh ở vị trí được hướng dẫn và hỏi trước nếu muốn ghé nhà vào dịp khác."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mời đoàn ngắm cảnh ở vị trí được hướng dẫn và hỏi trước nếu muốn ghé nhà vào dịp khác.",
+            "feedbackVi": "Lời dẫn đúng tuyến và giữ quyền quyết định của chủ nhà."
+          },
+          "vocabRefs": [
+            "voc_nha_dan_b25bcf21",
+            "voc_canh_quan_ruong_bac_thang_f4094e8b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết hai trải nghiệm",
+          "learningOutcome": "Cân bằng hai góc nhìn và dùng chỉ dẫn ứng xử cụ thể theo thông tin được cung cấp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu tự đối chiếu sau chuyến đi vùng cao giả định.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Trong chuyến đi giả định, người A đến lúc bảy giờ và thấy sương che đường. Người B đến lúc mười giờ, nhìn rõ đường và chỉ được chủ nhà mời xem từ ngoài sân. Bản nháp ghi: “Chợ phiên lúc nào cũng mờ sương; khách thường được vào nhà để xem.” Hãy đề xuất một đoạn thay thế và một câu hỏi xin xác nhận cho lần sau."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Gợi ý đối chiếu: Người A kể sương che đường lúc bảy giờ; tới mười giờ, người B nhìn rõ đường. Chủ nhà hôm đó mời người B xem từ sân. Nếu đoàn muốn tìm hiểu thêm, có thể hỏi: “Hôm nay anh chị muốn đoàn đứng ở đâu, và có chi tiết nào anh chị muốn giới thiệu không ạ?”."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "selfAssessment": {
+            "promptVi": "Trong chuyến đi giả định, người A đến lúc bảy giờ và thấy sương che đường. Người B đến lúc mười giờ, nhìn rõ đường và chỉ được chủ nhà mời xem từ ngoài sân. Bản nháp ghi: “Chợ phiên lúc nào cũng mờ sương; khách thường được vào nhà để xem.” Hãy đề xuất một đoạn thay thế và một câu hỏi xin xác nhận cho lần sau.",
+            "sampleResponseVi": "Người A kể sương che đường lúc bảy giờ; tới mười giờ, người B nhìn rõ đường. Chủ nhà hôm đó mời người B xem từ sân. Nếu đoàn muốn tìm hiểu thêm, có thể hỏi: “Hôm nay anh chị muốn đoàn đứng ở đâu, và có chi tiết nào anh chị muốn giới thiệu không ạ?”.",
+            "rubricVi": [
+              "Gắn mỗi nhận xét với đúng người kể, thời gian và điều kiện.",
+              "Tách mô tả đường và mức cho phép khi ghé nhà.",
+              "Đặt câu hỏi để chủ nhà tự xác định phạm vi được chia sẻ."
+            ],
+            "scoring": "unscored"
+          },
+          "authoringActivityType": "summary_score_report_only"
+        }
+      ]
+    }
+  ]
+}

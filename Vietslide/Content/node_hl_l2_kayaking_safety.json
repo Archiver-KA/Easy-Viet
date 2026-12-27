@@ -1,0 +1,3854 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_hl_l2_kayaking_safety",
+    "arcId": "arc_halong_bay",
+    "parentId": "node_hl_l1_harbor_checkin",
+    "layer": 2,
+    "cefrLevel": "B1",
+    "accessTier": "PRO",
+    "passThresholdPct": 75,
+    "titleVi": "Chèo kayak & Quy tắc an toàn",
+    "plannedSessions": 12,
+    "plannedSlides": 72,
+    "plannedNewVocabulary": 96,
+    "sceneAssetId": null,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Chưa có bản thu. Mọi bảng và thông báo là văn bản mô phỏng để luyện đọc và diễn đạt chỉ dẫn tiếng Việt. Khi tham gia thực tế, làm theo người phụ trách và thông báo tại chỗ.",
+    "visuals": "Mô tả minh họa và vai trong cảnh dùng cho bản thảo; chưa gắn asset.",
+    "vocabulary": "Giữ mã và phiên giới thiệu theo catalog 27.",
+    "assessment": "Bài chọn đáp án có điểm tối đa quy định; phần tự nói, tự viết và tổng kết không tính điểm. Kết quả thực tế cần điểm hợp lệ từ runtime.",
+    "runtimeAlignment": "Đã rà soát giáo án tiếng Việt. Chưa kiểm định tích hợp runtime, hình ảnh, âm thanh hay bản dịch."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_hl_l2_kayaking_safety/P001",
+      "theme": "Đọc biển báo",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đọc nhãn và phân biệt thiết bị ghi trên biển ở bến kayak mô phỏng.",
+      "newVocabIds": [
+        "voc_cheo_thuyen_9d43938c",
+        "voc_thuyen_cheo_6353e526",
+        "voc_mai_cheo_614b138c",
+        "voc_ao_phao_8e7f5673",
+        "voc_phao_cuu_sinh_efac8c84",
+        "voc_phao_6d03f539",
+        "voc_day_deo_22014e99",
+        "voc_day_an_toan_3d276898"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai biển ở bến mẫu",
+          "learningOutcome": "Đọc nhãn và phân biệt thiết bị ghi trên biển ở bến kayak mô phỏng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai biển bài tập treo cạnh giá mái chèo và áo phao; phao cứu sinh đặt trên giá riêng.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_huong_dan",
+              "textVi": "Em đọc bảng ở đầu bến nhé. Bảng A ghi “Khu nhận áo phao và mái chèo”. Bảng B ghi “Phao cứu sinh để trên giá”."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em đọc từng dòng rồi chỉ đúng chỗ trên sơ đồ, được không ạ?"
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_mai_cheo_614b138c",
+            "voc_ao_phao_8e7f5673",
+            "voc_phao_cuu_sinh_efac8c84",
+            "voc_phao_6d03f539"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn quầy đúng",
+          "learningOutcome": "Đọc nhãn và phân biệt thiết bị ghi trên biển ở bến kayak mô phỏng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai biển bài tập treo cạnh giá mái chèo và áo phao; phao cứu sinh đặt trên giá riêng. Thẻ đọc: chọn quầy đúng.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex muốn tới chỗ nhận mái chèo để chèo thuyền. Biển A “Khu nhận áo phao và mái chèo” và biển B “Phao cứu sinh để trên giá” chỉ hai chỗ khác nhau. Bạn ấy tìm biển nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Biển B"
+              },
+              {
+                "id": "o2",
+                "textVi": "Biển A"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả hai biển"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Biển A",
+            "feedbackVi": "Biển A có chữ “nhận” và tên mái chèo; biển B chỉ vị trí của phao cứu sinh."
+          },
+          "vocabRefs": [
+            "voc_cheo_thuyen_9d43938c",
+            "voc_mai_cheo_614b138c",
+            "voc_ao_phao_8e7f5673",
+            "voc_phao_cuu_sinh_efac8c84",
+            "voc_phao_6d03f539"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Áo phao và phao cứu sinh",
+          "learningOutcome": "Đọc nhãn và phân biệt thiết bị ghi trên biển ở bến kayak mô phỏng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai biển bài tập treo cạnh giá mái chèo và áo phao; phao cứu sinh đặt trên giá riêng. Thẻ đọc: áo phao và phao cứu sinh.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trên hình, vật X là áo để mặc; vật Y là phao cứu sinh đặt riêng trên giá. Nếu cần dán nhãn cho vật X, Alex chọn nhãn nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Áo phao"
+              },
+              {
+                "id": "o2",
+                "textVi": "Phao cứu sinh"
+              },
+              {
+                "id": "o3",
+                "textVi": "Mái chèo"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Áo phao",
+            "feedbackVi": "Hình X là vật có dạng áo; phao cứu sinh trong bài nằm ở hình Y."
+          },
+          "vocabRefs": [
+            "voc_ao_phao_8e7f5673",
+            "voc_phao_cuu_sinh_efac8c84",
+            "voc_phao_6d03f539"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mũi tên tới thuyền",
+          "learningOutcome": "Đọc nhãn và phân biệt thiết bị ghi trên biển ở bến kayak mô phỏng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai biển bài tập treo cạnh giá mái chèo và áo phao; phao cứu sinh đặt trên giá riêng. Thẻ đọc: mũi tên tới thuyền.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sơ đồ bài tập ghi “Thuyền chèo →” và “Quầy nhận mái chèo ←”. Một người muốn tìm vị trí thuyền chèo. Alex chỉ hướng nào trên sơ đồ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Sang trái"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai hướng đều đúng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Sang phải"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Sang phải",
+            "feedbackVi": "Mũi tên ở ngay sau chữ “Thuyền chèo” chỉ sang phải; mũi tên còn lại dẫn đến quầy."
+          },
+          "vocabRefs": [
+            "voc_thuyen_cheo_6353e526",
+            "voc_mai_cheo_614b138c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Dây ở hai hình",
+          "learningOutcome": "Đọc nhãn và phân biệt thiết bị ghi trên biển ở bến kayak mô phỏng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai biển bài tập treo cạnh giá mái chèo và áo phao; phao cứu sinh đặt trên giá riêng. Thẻ đọc: dây ở hai hình.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chú giải A ghi “dây đeo của túi”; chú giải B ghi “dây an toàn trên hình minh họa”. Alex làm chú thích cho ảnh cái túi. Cụm nào chép đúng cho ảnh đó?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dây an toàn"
+              },
+              {
+                "id": "o2",
+                "textVi": "Dây đeo"
+              },
+              {
+                "id": "o3",
+                "textVi": "Phao"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Dây đeo",
+            "feedbackVi": "Trong chú giải A, dây được gọi theo công dụng đeo túi."
+          },
+          "vocabRefs": [
+            "voc_day_deo_22014e99",
+            "voc_day_an_toan_3d276898"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Quầy đổi vị trí",
+          "learningOutcome": "Đọc nhãn và phân biệt thiết bị ghi trên biển ở bến kayak mô phỏng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai biển bài tập treo cạnh giá mái chèo và áo phao; phao cứu sinh đặt trên giá riêng. Thẻ đọc: quầy đổi vị trí.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trên sơ đồ mới, quầy nhận mái chèo chuyển sang cạnh phòng chờ. Giá phao cứu sinh vẫn ở cửa bến. Alex nhắn gì cho người cần lấy mái chèo?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Quầy nhận mái chèo chuyển sang cạnh phòng chờ rồi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phao cứu sinh chuyển sang cạnh phòng chờ rồi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Quầy nhận mái chèo vẫn nằm cạnh giá phao ở cửa bến."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Quầy nhận mái chèo chuyển sang cạnh phòng chờ rồi.",
+            "feedbackVi": "Thông báo mới chỉ chuyển quầy mái chèo; vị trí giá phao không đổi."
+          },
+          "vocabRefs": [
+            "voc_mai_cheo_614b138c",
+            "voc_phao_cuu_sinh_efac8c84",
+            "voc_phao_6d03f539"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_hl_l2_kayaking_safety/P002",
+      "theme": "Đọc biển báo",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo chỉ dẫn ghi trên phiếu mẫu, phân biệt thao tác với tên thiết bị.",
+      "newVocabIds": [
+        "voc_deo_baca981c",
+        "voc_mac_fb5ae31a",
+        "voc_coi_253161ba",
+        "voc_that_chat_e8ec4bde",
+        "voc_noi_long_a6830519",
+        "voc_kiem_tra_thiet_bi_700a337f",
+        "voc_thiet_bi_c107828e",
+        "voc_trang_bi_bb43276c"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc lại phiếu nhận đồ",
+          "learningOutcome": "Tái tạo chỉ dẫn ghi trên phiếu mẫu, phân biệt thao tác với tên thiết bị.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu mẫu có hai cột “Thiết bị” và “Thao tác”; ảnh minh họa áo và dây túi chụp riêng.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_huong_dan",
+              "textVi": "Trước khi xuống thuyền, em đọc lời nhắc trên biển: “Phải mặc áo phao”. Còn ở quầy, em có thể hỏi chị nếu chưa biết chiếc nào vừa."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em sẽ đọc lại mỗi cụm rồi đặt nó vào đúng cột."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ao_phao_8e7f5673",
+            "voc_phao_6d03f539",
+            "voc_day_deo_22014e99",
+            "voc_deo_baca981c",
+            "voc_mac_fb5ae31a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Điền động từ từ ảnh",
+          "learningOutcome": "Tái tạo chỉ dẫn ghi trên phiếu mẫu, phân biệt thao tác với tên thiết bị.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu mẫu có hai cột “Thiết bị” và “Thao tác”; ảnh minh họa áo và dây túi chụp riêng. Thẻ đọc: điền động từ từ ảnh.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trên ảnh bài tập, người mẫu đưa hai tay vào áo phao; ô trống nằm trước chữ “áo phao”. Chọn động từ hợp với động tác này.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mặc"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cởi"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đeo"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mặc",
+            "feedbackVi": "Với một vật có dạng áo, động từ tự nhiên trong phiếu này là “mặc”."
+          },
+          "vocabRefs": [
+            "voc_ao_phao_8e7f5673",
+            "voc_phao_6d03f539",
+            "voc_mac_fb5ae31a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Động tác ngược lại",
+          "learningOutcome": "Tái tạo chỉ dẫn ghi trên phiếu mẫu, phân biệt thao tác với tên thiết bị.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu mẫu có hai cột “Thiết bị” và “Thao tác”; ảnh minh họa áo và dây túi chụp riêng. Thẻ đọc: động tác ngược lại.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người hướng dẫn nói với cả nhóm khi đã về bờ: “Đến quầy trả đồ rồi mới cởi áo phao.” Tóm tắt nào giữ đúng thứ tự?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cởi áo phao trước, rồi mới về quầy trả đồ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cởi áo phao trước khi cập bến."
+              },
+              {
+                "id": "o3",
+                "textVi": "Về quầy trả đồ trước, rồi mới cởi áo phao."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Về quầy trả đồ trước, rồi mới cởi áo phao.",
+            "feedbackVi": "“Rồi mới” đánh dấu việc cởi áo phao diễn ra sau khi đến quầy."
+          },
+          "vocabRefs": [
+            "voc_ao_phao_8e7f5673",
+            "voc_phao_6d03f539",
+            "voc_mac_fb5ae31a",
+            "voc_coi_253161ba"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Dây túi dài hơn",
+          "learningOutcome": "Tái tạo chỉ dẫn ghi trên phiếu mẫu, phân biệt thao tác với tên thiết bị.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu mẫu có hai cột “Thiết bị” và “Thao tác”; ảnh minh họa áo và dây túi chụp riêng. Thẻ đọc: dây túi dài hơn.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong ảnh túi mẫu, người mẫu điều chỉnh để dây dài ra. Nối với lời chú thích đúng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thắt chặt dây đeo"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nới lỏng dây đeo"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đeo túi lên vai"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nới lỏng dây đeo",
+            "feedbackVi": "“Nới lỏng” mô tả việc làm dây bớt chặt; “thắt chặt” đi theo hướng ngược lại."
+          },
+          "vocabRefs": [
+            "voc_day_deo_22014e99",
+            "voc_deo_baca981c",
+            "voc_that_chat_e8ec4bde",
+            "voc_noi_long_a6830519"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tên cột trong phiếu",
+          "learningOutcome": "Tái tạo chỉ dẫn ghi trên phiếu mẫu, phân biệt thao tác với tên thiết bị.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu mẫu có hai cột “Thiết bị” và “Thao tác”; ảnh minh họa áo và dây túi chụp riêng. Thẻ đọc: tên cột trong phiếu.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "“Kiểm tra thiết bị” là một việc được ghi trên phiếu. Dòng này nên vào cột nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thao tác"
+              },
+              {
+                "id": "o2",
+                "textVi": "Thiết bị"
+              },
+              {
+                "id": "o3",
+                "textVi": "Tên người phụ trách"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thao tác",
+            "feedbackVi": "“Kiểm tra” là hành động, còn “thiết bị” là đối tượng được kiểm tra."
+          },
+          "vocabRefs": [
+            "voc_kiem_tra_thiet_bi_700a337f",
+            "voc_thiet_bi_c107828e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Lời báo cho lớp",
+          "learningOutcome": "Tái tạo chỉ dẫn ghi trên phiếu mẫu, phân biệt thao tác với tên thiết bị.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu mẫu có hai cột “Thiết bị” và “Thao tác”; ảnh minh họa áo và dây túi chụp riêng. Thẻ đọc: lời báo cho lớp.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu mẫu ghi “Bến trang bị áo phao cho nhóm học” nhưng bản chép nháp ghi “nhóm mang sẵn”. Khôi phục nội dung gốc cho bản chép.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Theo phiếu, nhóm đeo túi do mình mang đến."
+              },
+              {
+                "id": "o2",
+                "textVi": "Theo phiếu, nhóm mang sẵn áo phao."
+              },
+              {
+                "id": "o3",
+                "textVi": "Theo phiếu, bến trang bị áo phao cho nhóm học."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Theo phiếu, bến trang bị áo phao cho nhóm học.",
+            "feedbackVi": "“Bến trang bị” nghĩa là bên bến cung cấp món đồ trong phiếu mẫu."
+          },
+          "vocabRefs": [
+            "voc_ao_phao_8e7f5673",
+            "voc_phao_6d03f539",
+            "voc_trang_bi_bb43276c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_hl_l2_kayaking_safety/P003",
+      "theme": "Đọc biển báo",
+      "mode": "Biến đổi",
+      "learningOutcome": "Đổi cách nhắc lại biển mẫu theo vị trí và đối tượng được nêu.",
+      "newVocabIds": [
+        "voc_thiet_bi_bao_ho_e5e18081",
+        "voc_dung_cu_bao_ho_c2e4791a",
+        "voc_mu_bao_hiem_ac353f86",
+        "voc_giay_chong_truot_f37d19b2",
+        "voc_san_tron_f9349705",
+        "voc_truot_8a48dede",
+        "voc_vap_c9eae29c",
+        "voc_nga_849ea413"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Biển mới ở lối vào",
+          "learningOutcome": "Đổi cách nhắc lại biển mẫu theo vị trí và đối tượng được nêu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ hai lối đi A và B, bảng ảnh thiết bị bảo hộ nằm trong phòng học.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_huong_dan",
+              "textVi": "Biển bài tập ở lối A ghi “Sàn trơn”. Bản thay thế đặt ở lối B và thêm “Đi chậm để khỏi trượt”."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em sẽ sửa cả vị trí lẫn câu cảnh báo trong bản chép."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_san_tron_f9349705",
+            "voc_truot_8a48dede"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi lối đi",
+          "learningOutcome": "Đổi cách nhắc lại biển mẫu theo vị trí và đối tượng được nêu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ hai lối đi A và B, bảng ảnh thiết bị bảo hộ nằm trong phòng học. Thẻ đọc: đổi lối đi.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bạn đang xem sơ đồ cũ. Biển “Sàn trơn” trong bản mới chuyển từ lối A sang lối B. Câu báo nào giúp bạn tìm đúng chỗ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Biển sàn trơn vẫn ở lối A."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả hai lối đều có biển sàn trơn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Biển sàn trơn giờ nằm ở lối B."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Biển sàn trơn giờ nằm ở lối B.",
+            "feedbackVi": "Bản mới thay vị trí thành lối B."
+          },
+          "vocabRefs": [
+            "voc_san_tron_f9349705"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Vấp hay trượt?",
+          "learningOutcome": "Đổi cách nhắc lại biển mẫu theo vị trí và đối tượng được nêu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ hai lối đi A và B, bảng ảnh thiết bị bảo hộ nằm trong phòng học. Thẻ đọc: vấp hay trượt?.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh thứ nhất cho thấy đế giày trượt trên sàn ướt. Ảnh thứ hai có bàn chân mắc vào bậc rồi ngã. Lời chú thích nào gọi đúng nguyên nhân ở ảnh thứ hai?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trượt trên sàn ướt"
+              },
+              {
+                "id": "o2",
+                "textVi": "Vấp vào bậc"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nới lỏng dây giày"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Vấp vào bậc",
+            "feedbackVi": "“Vấp” mô tả chân bị cản bởi bậc; “ngã” là kết quả sau đó."
+          },
+          "vocabRefs": [
+            "voc_truot_8a48dede",
+            "voc_vap_c9eae29c",
+            "voc_nga_849ea413"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi đồ trong danh mục",
+          "learningOutcome": "Đổi cách nhắc lại biển mẫu theo vị trí và đối tượng được nêu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ hai lối đi A và B, bảng ảnh thiết bị bảo hộ nằm trong phòng học. Thẻ đọc: đổi đồ trong danh mục.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Danh mục dụng cụ bảo hộ của phòng học thay hình mũ bảo hiểm bằng hình giày có đế chống trượt. Chọn nhãn mới cho đúng hình.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Giày chống trượt"
+              },
+              {
+                "id": "o2",
+                "textVi": "Mũ bảo hiểm"
+              },
+              {
+                "id": "o3",
+                "textVi": "Dây an toàn"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Giày chống trượt",
+            "feedbackVi": "Dòng mới gọi đúng vật có đế chống trượt trong ảnh."
+          },
+          "vocabRefs": [
+            "voc_dung_cu_bao_ho_c2e4791a",
+            "voc_mu_bao_hiem_ac353f86",
+            "voc_giay_chong_truot_f37d19b2",
+            "voc_truot_8a48dede"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Một tên nhóm, hai ví dụ",
+          "learningOutcome": "Đổi cách nhắc lại biển mẫu theo vị trí và đối tượng được nêu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ hai lối đi A và B, bảng ảnh thiết bị bảo hộ nằm trong phòng học. Thẻ đọc: một tên nhóm, hai ví dụ.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tờ chú giải đề “Thiết bị bảo hộ” trên ảnh mũ bảo hiểm và giày chống trượt. Nếu chỉ đổi thứ tự hai ảnh thì thay tiêu đề thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đổi thành “Mũ bảo hiểm”."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đổi thành “Giày chống trượt”."
+              },
+              {
+                "id": "o3",
+                "textVi": "Giữ “Thiết bị bảo hộ”."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Giữ “Thiết bị bảo hộ”.",
+            "feedbackVi": "Tiêu đề gọi chung cả hai vật, nên thứ tự ảnh không ảnh hưởng đến tên nhóm."
+          },
+          "vocabRefs": [
+            "voc_thiet_bi_c107828e",
+            "voc_thiet_bi_bao_ho_e5e18081",
+            "voc_mu_bao_hiem_ac353f86",
+            "voc_giay_chong_truot_f37d19b2",
+            "voc_truot_8a48dede"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhắc lại đúng lý do",
+          "learningOutcome": "Đổi cách nhắc lại biển mẫu theo vị trí và đối tượng được nêu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ hai lối đi A và B, bảng ảnh thiết bị bảo hộ nằm trong phòng học. Thẻ đọc: nhắc lại đúng lý do.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Biển minh họa đổi từ “Có bậc thấp” sang “Sàn trơn do vừa lau”. Alex sửa lý do cần chú ý thế nào khi thuật lại nội dung biển mới?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cần chú ý vì dễ vấp vào bậc thấp."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cần chú ý vì sàn vừa lau còn trơn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cần chú ý vì thiếu mũ bảo hiểm."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cần chú ý vì sàn vừa lau còn trơn.",
+            "feedbackVi": "Bản mới nêu tình trạng sàn vừa lau; bậc thấp thuộc bản cũ."
+          },
+          "vocabRefs": [
+            "voc_san_tron_f9349705"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_hl_l2_kayaking_safety/P004",
+      "theme": "Cần/phải/nên",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt yêu cầu, lời khuyên và điều kiện được kể trong lớp.",
+      "newVocabIds": [
+        "voc_lat_3c0061d2",
+        "voc_lat_thuyen_3bbd948b",
+        "voc_chong_chanh_98f61db8",
+        "voc_thang_bang_639aebd1",
+        "voc_giu_thang_bang_45e9652e",
+        "voc_mat_thang_bang_fdf86e8f",
+        "voc_nuoc_sau_80648c29",
+        "voc_nuoc_nong_61cede66"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Mức độ của lời nhắc",
+          "learningOutcome": "Phân biệt yêu cầu, lời khuyên và điều kiện được kể trong lớp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ba thẻ ngôn ngữ cạnh ảnh thuyền chòng chành và sơ đồ chỗ nước nông, nước sâu.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_huong_dan",
+              "textVi": "Trên bảng, “phải” là điều bắt buộc và “nên” đưa ra lời khuyên. Khi em nói “Em cần xem sơ đồ”, em đang nói việc em thấy cần để biết đường."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em sẽ giữ đúng mức độ của từ khi kể lại."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nên hay phải?",
+          "learningOutcome": "Phân biệt yêu cầu, lời khuyên và điều kiện được kể trong lớp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ba thẻ ngôn ngữ cạnh ảnh thuyền chòng chành và sơ đồ chỗ nước nông, nước sâu. Thẻ đọc: nên hay phải?.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ bài tập ghi “Người xem nên đọc chú giải trước”. Bạn nói “Người xem phải đọc chú giải trước”. Sự thay đổi nằm ở đâu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bạn đổi nơi đặt chú giải."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bạn biến lời khuyên thành yêu cầu bắt buộc."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bạn đổi “đọc” thành “viết”."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bạn biến lời khuyên thành yêu cầu bắt buộc.",
+            "feedbackVi": "“Nên” có mức độ khuyên; “phải” diễn đạt điều bắt buộc."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ảnh còn nổi",
+          "learningOutcome": "Phân biệt yêu cầu, lời khuyên và điều kiện được kể trong lớp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ba thẻ ngôn ngữ cạnh ảnh thuyền chòng chành và sơ đồ chỗ nước nông, nước sâu. Thẻ đọc: ảnh còn nổi.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh mẫu cho thấy thuyền nghiêng nhẹ qua lại mà chưa lật. Từ nào dùng trong chú thích?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chòng chành"
+              },
+              {
+                "id": "o2",
+                "textVi": "Lật thuyền"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nước sâu"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chòng chành",
+            "feedbackVi": "“Chòng chành” mô tả dao động qua lại; hình này chưa phải cảnh lật thuyền."
+          },
+          "vocabRefs": [
+            "voc_lat_3c0061d2",
+            "voc_lat_thuyen_3bbd948b",
+            "voc_chong_chanh_98f61db8"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hai vế đối nhau",
+          "learningOutcome": "Phân biệt yêu cầu, lời khuyên và điều kiện được kể trong lớp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ba thẻ ngôn ngữ cạnh ảnh thuyền chòng chành và sơ đồ chỗ nước nông, nước sâu. Thẻ đọc: hai vế đối nhau.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghi chú nói người mẫu mất thăng bằng ở đầu đoạn, sau đó đứng vững hơn khi tập trên bờ. Cụm nào diễn đạt trạng thái sau?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tiếp tục mất thăng bằng"
+              },
+              {
+                "id": "o2",
+                "textVi": "Lật thuyền"
+              },
+              {
+                "id": "o3",
+                "textVi": "Giữ thăng bằng"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Giữ thăng bằng",
+            "feedbackVi": "“Giữ thăng bằng” diễn đạt việc giữ tư thế vững."
+          },
+          "vocabRefs": [
+            "voc_thang_bang_639aebd1",
+            "voc_giu_thang_bang_45e9652e",
+            "voc_mat_thang_bang_fdf86e8f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách phần mô tả khỏi chỉ dẫn",
+          "learningOutcome": "Phân biệt yêu cầu, lời khuyên và điều kiện được kể trong lớp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ba thẻ ngôn ngữ cạnh ảnh thuyền chòng chành và sơ đồ chỗ nước nông, nước sâu. Thẻ đọc: tách phần mô tả khỏi chỉ dẫn.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex nói “Em cần xem sơ đồ để biết cửa ra bến.” Chị chỉ thêm hai dòng nội quy: “Phải mặc áo phao” và “Nên đọc sơ đồ”. Tóm tắt nào phân biệt đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mặc áo phao là bắt buộc. Xem sơ đồ là lời khuyên, và Alex cần xem để tìm đường."
+              },
+              {
+                "id": "o2",
+                "textVi": "Xem sơ đồ là bắt buộc. Mặc áo phao chỉ để Alex dễ tìm đường."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả hai đều là yêu cầu bắt buộc theo nội quy."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mặc áo phao là bắt buộc. Xem sơ đồ là lời khuyên, và Alex cần xem để tìm đường.",
+            "feedbackVi": "“Cần” nêu việc Alex thấy cần thiết; “phải” và “nên” giữ mức độ khác nhau trên bảng."
+          },
+          "vocabRefs": [
+            "voc_nuoc_nong_61cede66"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ký hiệu độ sâu thay địa điểm",
+          "learningOutcome": "Phân biệt yêu cầu, lời khuyên và điều kiện được kể trong lớp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ba thẻ ngôn ngữ cạnh ảnh thuyền chòng chành và sơ đồ chỗ nước nông, nước sâu. Thẻ đọc: ký hiệu độ sâu thay địa điểm.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản chú giải cũ tô ô A là nước sâu. Bản mới giữ màu nhưng chuyển ký hiệu nước sâu sang ô B. Alex thuật lại điều gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Theo sơ đồ mới, ký hiệu nước sâu nằm ở ô B."
+              },
+              {
+                "id": "o2",
+                "textVi": "Theo sơ đồ mới, nước sâu vẫn được đánh dấu ở ô A."
+              },
+              {
+                "id": "o3",
+                "textVi": "Theo sơ đồ mới, cả hai ô đều ghi nước nông."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Theo sơ đồ mới, ký hiệu nước sâu nằm ở ô B.",
+            "feedbackVi": "Cần theo vị trí chữ hoặc ký hiệu trên bản mới, dù màu được giữ nguyên."
+          },
+          "vocabRefs": [
+            "voc_nuoc_sau_80648c29"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_hl_l2_kayaking_safety/P005",
+      "theme": "Cần/phải/nên",
+      "mode": "Tái tạo",
+      "learningOutcome": "Nhớ lại mức độ yêu cầu và nối nguyên nhân với quyết định trong thông báo mẫu.",
+      "newVocabIds": [
+        "voc_song_3fd699b0",
+        "voc_song_lon_a45c7f09",
+        "voc_gio_manh_735c85be",
+        "voc_dong_xiet_179d62d0",
+        "voc_tinh_huong_khan_cap_c241f0f2",
+        "voc_thuy_trieu_b055350e",
+        "voc_suong_day_4629e6a1",
+        "voc_tam_nhin_f2fc0a9d"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Phiếu thời tiết của lớp",
+          "learningOutcome": "Nhớ lại mức độ yêu cầu và nối nguyên nhân với quyết định trong thông báo mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng phiếu mô phỏng có cột lý do, ô trạng thái và bản tin đọc trước lớp.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_huong_dan",
+              "textVi": "Phiếu bài tập ghi “Gió mạnh nên buổi chèo mẫu hoãn. Nhóm phải chờ thông báo mới”."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em ghi riêng lý do hoãn và việc nhóm phải làm."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_gio_manh_735c85be"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghi đúng lý do",
+          "learningOutcome": "Nhớ lại mức độ yêu cầu và nối nguyên nhân với quyết định trong thông báo mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng phiếu mô phỏng có cột lý do, ô trạng thái và bản tin đọc trước lớp. Thẻ đọc: ghi đúng lý do.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "“Gió mạnh nên buổi chèo mẫu hoãn” được tách thành hai dòng. Dòng nào vào cột “Lý do”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Có gió mạnh."
+              },
+              {
+                "id": "o2",
+                "textVi": "Buổi chèo mẫu hoãn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhóm phải chờ thông báo mới."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Có gió mạnh.",
+            "feedbackVi": "Trong câu, nguyên nhân đứng trước “nên”."
+          },
+          "vocabRefs": [
+            "voc_gio_manh_735c85be"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc tin đã sửa",
+          "learningOutcome": "Nhớ lại mức độ yêu cầu và nối nguyên nhân với quyết định trong thông báo mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng phiếu mô phỏng có cột lý do, ô trạng thái và bản tin đọc trước lớp. Thẻ đọc: đọc tin đã sửa.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản tin A ghi “có sóng lớn”, bản B chỉ ghi “có sóng”. Từ nào trong bản A cho biết mức độ mạnh hơn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Có"
+              },
+              {
+                "id": "o2",
+                "textVi": "Sóng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Lớn"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Lớn",
+            "feedbackVi": "“Lớn” cho biết đặc điểm của sóng; bản B chỉ nói có sóng."
+          },
+          "vocabRefs": [
+            "voc_song_3fd699b0",
+            "voc_song_lon_a45c7f09"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hình qua sương",
+          "learningOutcome": "Nhớ lại mức độ yêu cầu và nối nguyên nhân với quyết định trong thông báo mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng phiếu mô phỏng có cột lý do, ô trạng thái và bản tin đọc trước lớp. Thẻ đọc: hình qua sương.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tờ tin minh họa ghi “sương dày, khó nhìn xa”. Câu nào tóm tắt liên hệ giữa sương và tầm nhìn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vì tầm nhìn giảm nên sương dày."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vì sương dày nên tầm nhìn giảm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vì thủy triều đổi nên tầm nhìn tăng."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Vì sương dày nên tầm nhìn giảm.",
+            "feedbackVi": "Tờ tin nêu sương là nguyên nhân khiến việc nhìn xa khó hơn."
+          },
+          "vocabRefs": [
+            "voc_suong_day_4629e6a1",
+            "voc_tam_nhin_f2fc0a9d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tên dòng trong bản tin",
+          "learningOutcome": "Nhớ lại mức độ yêu cầu và nối nguyên nhân với quyết định trong thông báo mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng phiếu mô phỏng có cột lý do, ô trạng thái và bản tin đọc trước lớp. Thẻ đọc: tên dòng trong bản tin.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dòng 1 ghi “thủy triều”; dòng 2 ghi “dòng xiết”. Trợ giảng cần trích đúng dòng nói nước chảy mạnh. Trích dòng nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dòng 2 về dòng xiết."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dòng 1 về thủy triều."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả hai dòng có cùng nghĩa."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dòng 2 về dòng xiết.",
+            "feedbackVi": "“Dòng xiết” gọi dòng nước chảy mạnh trong bản tin, còn “thủy triều” là một mục riêng."
+          },
+          "vocabRefs": [
+            "voc_dong_xiet_179d62d0",
+            "voc_thuy_trieu_b055350e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mức độ chờ",
+          "learningOutcome": "Nhớ lại mức độ yêu cầu và nối nguyên nhân với quyết định trong thông báo mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng phiếu mô phỏng có cột lý do, ô trạng thái và bản tin đọc trước lớp. Thẻ đọc: mức độ chờ.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ở thẻ dùng để luyện tình huống khẩn cấp giả định, câu gốc ghi “Nhóm phải chờ thông báo mới”. Nhắc lại thế nào để giữ nguyên mức độ bắt buộc của câu gốc?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhóm nên chờ nếu thấy thuận tiện."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhóm được phép đi theo lịch cũ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhóm phải chờ thông báo mới theo thẻ mô phỏng."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nhóm phải chờ thông báo mới theo thẻ mô phỏng.",
+            "feedbackVi": "Chép lại “phải” giữ đúng điều bắt buộc trên thẻ."
+          },
+          "vocabRefs": [
+            "voc_tinh_huong_khan_cap_c241f0f2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_hl_l2_kayaking_safety/P006",
+      "theme": "Cần/phải/nên",
+      "mode": "Biến đổi",
+      "learningOutcome": "Điều chỉnh lời thuật theo thay đổi về ranh giới và mức độ của thông báo.",
+      "newVocabIds": [
+        "voc_tam_nhin_han_che_f477cb32",
+        "voc_vung_cam_64a42a48",
+        "voc_khu_vuc_cam_145b0324",
+        "voc_khu_vuc_cho_phep_0e6478ac",
+        "voc_luong_tau_2598239b",
+        "voc_luong_di_7dc95826",
+        "voc_pham_vi_30cfad4c",
+        "voc_ranh_gioi_1799132a"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai phiên bản sơ đồ",
+          "learningOutcome": "Điều chỉnh lời thuật theo thay đổi về ranh giới và mức độ của thông báo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai sơ đồ mô phỏng với dải luồng tàu, đường chấm ranh giới và ô A–C.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_huong_dan",
+              "textVi": "Hôm qua vùng cấm tô ở ô A. Trong sơ đồ bài tập hôm nay, vùng cấm chuyển sang ô B; ô C vẫn là khu vực cho phép."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ đọc ký hiệu và chữ trên bản mới rồi mới nhắc lại cho bạn."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_vung_cam_64a42a48",
+            "voc_khu_vuc_cho_phep_0e6478ac"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Vùng cấm đã chuyển",
+          "learningOutcome": "Điều chỉnh lời thuật theo thay đổi về ranh giới và mức độ của thông báo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai sơ đồ mô phỏng với dải luồng tàu, đường chấm ranh giới và ô A–C. Thẻ đọc: vùng cấm đã chuyển.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex đang sửa lời tóm tắt của hôm qua. Vì ô cấm đã chuyển từ A sang B, lời tóm tắt hôm nay nên ghi gì về ô B?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ô B là khu vực cho phép trong bản hôm nay."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ô B là chỗ đặt bảng chú giải trong bản hôm nay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ô B là khu vực cấm trong bản hôm nay."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ô B là khu vực cấm trong bản hôm nay.",
+            "feedbackVi": "Câu đúng cập nhật vùng cấm theo sơ đồ mới."
+          },
+          "vocabRefs": [
+            "voc_vung_cam_64a42a48",
+            "voc_khu_vuc_cam_145b0324"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mũi tên khác đường biên",
+          "learningOutcome": "Điều chỉnh lời thuật theo thay đổi về ranh giới và mức độ của thông báo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai sơ đồ mô phỏng với dải luồng tàu, đường chấm ranh giới và ô A–C. Thẻ đọc: mũi tên khác đường biên.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chú giải của bản đồ mẫu ghi “Nét chấm: ranh giới của phạm vi”; “Mũi tên: luồng đi”. Nếu người xem chỉ vào nét chấm, Alex phải gọi đó là gì theo chú giải?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mũi tên chỉ luồng đi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ranh giới của phạm vi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Biểu tượng luồng tàu."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ranh giới của phạm vi.",
+            "feedbackVi": "Nét chấm đánh dấu đường phân chia; mũi tên cho biết luồng đi."
+          },
+          "vocabRefs": [
+            "voc_luong_di_7dc95826",
+            "voc_pham_vi_30cfad4c",
+            "voc_ranh_gioi_1799132a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Không đoán từ màu",
+          "learningOutcome": "Điều chỉnh lời thuật theo thay đổi về ranh giới và mức độ của thông báo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai sơ đồ mô phỏng với dải luồng tàu, đường chấm ranh giới và ô A–C. Thẻ đọc: không đoán từ màu.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản cũ dùng xanh cho khu vực cho phép; bản mới dùng xanh cho luồng tàu và ghi nhãn rõ. Câu nào báo thay đổi đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trên bản mới, màu xanh chỉ luồng tàu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Trên bản mới, màu xanh vẫn chỉ khu vực cho phép."
+              },
+              {
+                "id": "o3",
+                "textVi": "Trên bản mới, màu xanh không có chú giải."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Trên bản mới, màu xanh chỉ luồng tàu.",
+            "feedbackVi": "Nhãn mới cho biết màu xanh đang chỉ một mục khác."
+          },
+          "vocabRefs": [
+            "voc_khu_vuc_cho_phep_0e6478ac",
+            "voc_luong_tau_2598239b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi một điều kiện",
+          "learningOutcome": "Điều chỉnh lời thuật theo thay đổi về ranh giới và mức độ của thông báo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai sơ đồ mô phỏng với dải luồng tàu, đường chấm ranh giới và ô A–C. Thẻ đọc: đổi một điều kiện.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản tin mẫu sáng ghi “trời quang”; bản chiều ghi “tầm nhìn hạn chế”. Quy tắc giả định ở cả hai bản đều ghi “phải chờ xác nhận”. Alex báo phiên chiều thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trời quang, và theo bản tin chỉ nên chờ xác nhận."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tầm nhìn hạn chế, nhưng không cần chờ xác nhận."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tầm nhìn hạn chế, và theo bản tin vẫn phải chờ xác nhận."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Tầm nhìn hạn chế, và theo bản tin vẫn phải chờ xác nhận.",
+            "feedbackVi": "Câu đúng cập nhật điều kiện quan sát và giữ nguyên mức độ bắt buộc."
+          },
+          "vocabRefs": [
+            "voc_tam_nhin_f2fc0a9d",
+            "voc_tam_nhin_han_che_f477cb32"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giải thích với người đi cùng",
+          "learningOutcome": "Điều chỉnh lời thuật theo thay đổi về ranh giới và mức độ của thông báo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai sơ đồ mô phỏng với dải luồng tàu, đường chấm ranh giới và ô A–C. Thẻ đọc: giải thích với người đi cùng.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bạn tưởng ô C đổi vì vùng cấm chuyển sang ô B. Theo chú giải ô C vẫn có chữ “khu vực cho phép”. Alex đáp ra sao?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vùng cấm chuyển sang B nên ô C cũng bị cấm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chỉ vùng cấm chuyển sang B. Ô C vẫn là khu vực cho phép theo sơ đồ này."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ô C mất tên vì vùng cấm chuyển sang B."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chỉ vùng cấm chuyển sang B. Ô C vẫn là khu vực cho phép theo sơ đồ này.",
+            "feedbackVi": "Hai thay đổi phải được kiểm riêng; chú giải của ô C vẫn giữ nguyên."
+          },
+          "vocabRefs": [
+            "voc_vung_cam_64a42a48",
+            "voc_khu_vuc_cho_phep_0e6478ac"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_hl_l2_kayaking_safety/P007",
+      "theme": "Hỏi lại hướng dẫn",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đặt câu hỏi để làm rõ tên vùng hoặc tín hiệu trên tài liệu mẫu.",
+      "newVocabIds": [
+        "voc_ranh_gioi_an_toan_049fe8a4",
+        "voc_khu_vuc_nguy_hiem_e1d71f87",
+        "voc_canh_bao_nguy_hiem_1376f483",
+        "voc_nguy_hiem_38c8d83b",
+        "voc_tin_hieu_7d3eb4ff",
+        "voc_tin_hieu_tay_51639cb5",
+        "voc_coi_ea8204ab",
+        "voc_coi_bao_hieu_1f050844"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhận ra điều mình chưa rõ",
+          "learningOutcome": "Đặt câu hỏi để làm rõ tên vùng hoặc tín hiệu trên tài liệu mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tờ minh họa có hai ô vùng, ảnh người ra hiệu bằng tay và hình một chiếc còi.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_huong_dan",
+              "textVi": "Bản này có tín hiệu tay và còi báo hiệu. Phần giải nghĩa của hai tín hiệu ở mặt sau tờ giấy."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, trước khi xem mặt sau, em sẽ hỏi chính xác phần em chưa hiểu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tin_hieu_7d3eb4ff",
+            "voc_tin_hieu_tay_51639cb5",
+            "voc_coi_ea8204ab",
+            "voc_coi_bao_hieu_1f050844"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi đúng phương tiện phát tín hiệu",
+          "learningOutcome": "Đặt câu hỏi để làm rõ tên vùng hoặc tín hiệu trên tài liệu mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tờ minh họa có hai ô vùng, ảnh người ra hiệu bằng tay và hình một chiếc còi. Thẻ đọc: hỏi đúng phương tiện phát tín hiệu.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex nhìn thấy người minh họa giơ tay nhưng chưa rõ nghĩa. Câu nào hỏi vào đúng thông tin còn thiếu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị cho em hỏi cái còi nằm ở ô nào ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị cho em hỏi tín hiệu tay trong hình có nghĩa gì ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị cho em hỏi người trong hình tên gì ạ?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chị cho em hỏi tín hiệu tay trong hình có nghĩa gì ạ?",
+            "feedbackVi": "Câu đúng hỏi ý nghĩa của động tác vừa thấy."
+          },
+          "vocabRefs": [
+            "voc_tin_hieu_7d3eb4ff",
+            "voc_tin_hieu_tay_51639cb5"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tiếng còi trên sơ đồ",
+          "learningOutcome": "Đặt câu hỏi để làm rõ tên vùng hoặc tín hiệu trên tài liệu mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tờ minh họa có hai ô vùng, ảnh người ra hiệu bằng tay và hình một chiếc còi. Thẻ đọc: tiếng còi trên sơ đồ.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tờ bài tập chỉ có hình chiếc còi, chưa ghi tiếng còi nghĩa gì. Bạn gán luôn một nghĩa cho tín hiệu đó. Câu nào nên dùng để kiểm tra cách hiểu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị cho em xem phần chú giải về còi báo hiệu được không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Em ghi nghĩa giống tín hiệu tay luôn nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em coi hình chiếc còi là biển cấm nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chị cho em xem phần chú giải về còi báo hiệu được không ạ?",
+            "feedbackVi": "Hình ghi loại tín hiệu; phần chú giải mới cho biết nghĩa trong bài."
+          },
+          "vocabRefs": [
+            "voc_tin_hieu_7d3eb4ff",
+            "voc_coi_ea8204ab",
+            "voc_coi_bao_hieu_1f050844"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đường ranh hay vùng?",
+          "learningOutcome": "Đặt câu hỏi để làm rõ tên vùng hoặc tín hiệu trên tài liệu mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tờ minh họa có hai ô vùng, ảnh người ra hiệu bằng tay và hình một chiếc còi. Thẻ đọc: đường ranh hay vùng?.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản minh họa có nét đứt ghi “ranh giới an toàn” và phần gạch chéo ghi “khu vực nguy hiểm”. Alex muốn xác nhận đúng nét đứt. Nên hỏi gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Toàn bộ hình này là khu vực nguy hiểm phải không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị cất còi ở đâu ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nét đứt này là ranh giới an toàn phải không ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nét đứt này là ranh giới an toàn phải không ạ?",
+            "feedbackVi": "Câu hỏi nêu đúng chi tiết hình ảnh và thuật ngữ đang cần đối chiếu."
+          },
+          "vocabRefs": [
+            "voc_ranh_gioi_1799132a",
+            "voc_ranh_gioi_an_toan_049fe8a4",
+            "voc_khu_vuc_nguy_hiem_e1d71f87",
+            "voc_nguy_hiem_38c8d83b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Dòng cảnh báo bị che",
+          "learningOutcome": "Đặt câu hỏi để làm rõ tên vùng hoặc tín hiệu trên tài liệu mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tờ minh họa có hai ô vùng, ảnh người ra hiệu bằng tay và hình một chiếc còi. Thẻ đọc: dòng cảnh báo bị che.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tờ bài tập chỉ thấy chữ “Cảnh báo nguy hiểm” nhưng phần mô tả phía dưới bị che. Alex nói gì với người phát phiếu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em biết chính xác nguy hiểm là gì rồi ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị cho em xem dòng giải thích bên dưới phần cảnh báo được không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Em sẽ chép dòng cảnh báo thành tên quầy ạ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chị cho em xem dòng giải thích bên dưới phần cảnh báo được không ạ?",
+            "feedbackVi": "Phần nhìn thấy chỉ báo có điều nguy hiểm; dòng dưới mới mô tả chi tiết."
+          },
+          "vocabRefs": [
+            "voc_canh_bao_nguy_hiem_1376f483",
+            "voc_nguy_hiem_38c8d83b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chuyển từ hình tay sang hình còi",
+          "learningOutcome": "Đặt câu hỏi để làm rõ tên vùng hoặc tín hiệu trên tài liệu mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tờ minh họa có hai ô vùng, ảnh người ra hiệu bằng tay và hình một chiếc còi. Thẻ đọc: chuyển từ hình tay sang hình còi.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu thẻ khác thay hình bàn tay bằng hình chiếc còi, sửa câu “Tín hiệu tay trong hình nghĩa là gì ạ?” thế nào để hỏi đúng hình mới?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị cho em hỏi tín hiệu còi trong hình nghĩa là gì ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị cho em hỏi vì sao tín hiệu tay nằm ở trên ảnh cái còi ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị cho em hỏi đâu là ranh giới an toàn ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chị cho em hỏi tín hiệu còi trong hình nghĩa là gì ạ?",
+            "feedbackVi": "Câu sửa giữ mục đích hỏi nghĩa tín hiệu và đổi đúng phương tiện trong hình."
+          },
+          "vocabRefs": [
+            "voc_tin_hieu_7d3eb4ff",
+            "voc_tin_hieu_tay_51639cb5",
+            "voc_coi_ea8204ab"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_hl_l2_kayaking_safety/P008",
+      "theme": "Hỏi lại hướng dẫn",
+      "mode": "Tái tạo",
+      "learningOutcome": "Ghép câu hỏi và câu xác nhận theo các loại biển trên phiếu thực hành.",
+      "newVocabIds": [
+        "voc_bien_cam_065d7796",
+        "voc_bien_canh_bao_4e8c82b9",
+        "voc_bien_huong_dan_63812baa",
+        "voc_ky_hieu_2c3c83c4",
+        "voc_chi_dan_3191e510",
+        "voc_noi_quy_8586faca",
+        "voc_quy_tac_8c2b33fc",
+        "voc_quy_tac_an_toan_f0b28c92"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nói lại một chỉ dẫn chưa rõ",
+          "learningOutcome": "Ghép câu hỏi và câu xác nhận theo các loại biển trên phiếu thực hành.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ba biển mẫu và một tờ nội quy có đoạn khoanh tròn từ chỉ vị trí.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_huong_dan",
+              "textVi": "Mũi tên trên biển nhỏ quá. Em đọc lại xem biển chỉ phòng chờ về phía nào nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, nếu em đọc thiếu địa điểm thì chị cho em xem lại ngay dòng đó nhé."
+            },
+            {
+              "speakerId": "chi_huong_dan",
+              "textVi": "Em cần chỉ dẫn rõ hơn ở dòng nào trên biển?"
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_chi_dan_3191e510"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục nguồn chỉ dẫn",
+          "learningOutcome": "Ghép câu hỏi và câu xác nhận theo các loại biển trên phiếu thực hành.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ba biển mẫu và một tờ nội quy có đoạn khoanh tròn từ chỉ vị trí. Thẻ đọc: khôi phục nguồn chỉ dẫn.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu ghi “Phòng chờ ←” bên dưới hình mũi tên. Khi kể lại “Theo biển hướng dẫn, phòng chờ ở bên trái”, Alex giữ được thông tin nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tên nơi đến và hướng đi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Một điều cấm vào phòng chờ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mức độ nguy hiểm trong phòng chờ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tên nơi đến và hướng đi.",
+            "feedbackVi": "Mũi tên cho hướng, còn tên cho biết đích đến."
+          },
+          "vocabRefs": [
+            "voc_bien_huong_dan_63812baa",
+            "voc_chi_dan_3191e510"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn câu xác nhận có chi tiết",
+          "learningOutcome": "Ghép câu hỏi và câu xác nhận theo các loại biển trên phiếu thực hành.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ba biển mẫu và một tờ nội quy có đoạn khoanh tròn từ chỉ vị trí. Thẻ đọc: chọn câu xác nhận có chi tiết.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Biển cấm mẫu ghi “Cấm vào ô D”. Alex muốn người dạy xác nhận mình đã đọc đúng chữ cái. Câu nào phù hợp nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Có một biển cấm, đúng không chị?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ô D có cái gì vậy chị?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Biển cấm vào ô D, đúng không chị?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Biển cấm vào ô D, đúng không chị?",
+            "feedbackVi": "Câu xác nhận cần đọc lại đúng điều cấm và ô đang được hỏi."
+          },
+          "vocabRefs": [
+            "voc_bien_cam_065d7796"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cảnh báo và quy tắc",
+          "learningOutcome": "Ghép câu hỏi và câu xác nhận theo các loại biển trên phiếu thực hành.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ba biển mẫu và một tờ nội quy có đoạn khoanh tròn từ chỉ vị trí. Thẻ đọc: cảnh báo và quy tắc.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một bạn chép “Nền ướt” từ biển cảnh báo vào danh sách “Điều bị cấm”. Alex nên sửa lời chép thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Biển cấm đứng ở mọi chỗ có nền ướt."
+              },
+              {
+                "id": "o2",
+                "textVi": "Biển cảnh báo báo nền ướt; dòng đó không nêu điều cấm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mọi ký hiệu trên phiếu đều là điều cấm."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Biển cảnh báo báo nền ướt; dòng đó không nêu điều cấm.",
+            "feedbackVi": "“Nền ướt” mô tả tình trạng, còn điều cấm cần nêu việc không được làm."
+          },
+          "vocabRefs": [
+            "voc_bien_canh_bao_4e8c82b9",
+            "voc_quy_tac_8c2b33fc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi ký hiệu trên dòng số 2",
+          "learningOutcome": "Ghép câu hỏi và câu xác nhận theo các loại biển trên phiếu thực hành.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ba biển mẫu và một tờ nội quy có đoạn khoanh tròn từ chỉ vị trí. Thẻ đọc: hỏi ký hiệu trên dòng số 2.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nội quy bài tập có ba dòng quy tắc an toàn. Một ký hiệu cạnh dòng số 2 chưa có chú giải. Hỏi sao để người dạy biết ngay Alex đang chỉ vào mục nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị giải thích giúp em ký hiệu cạnh dòng số 2 của nội quy được không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Các quy tắc an toàn của mọi bến là gì ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị có đọc hết ba dòng chưa ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chị giải thích giúp em ký hiệu cạnh dòng số 2 của nội quy được không ạ?",
+            "feedbackVi": "Câu hỏi chỉ đúng ký hiệu và vị trí của nó trên phiếu đang đọc."
+          },
+          "vocabRefs": [
+            "voc_ky_hieu_2c3c83c4",
+            "voc_noi_quy_8586faca",
+            "voc_quy_tac_8c2b33fc",
+            "voc_quy_tac_an_toan_f0b28c92"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi hướng để tự kiểm",
+          "learningOutcome": "Ghép câu hỏi và câu xác nhận theo các loại biển trên phiếu thực hành.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ba biển mẫu và một tờ nội quy có đoạn khoanh tròn từ chỉ vị trí. Thẻ đọc: đổi hướng để tự kiểm.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mũi tên của biển hướng dẫn mới quay sang phải, vẫn ghi “Phòng chờ”. Alex đọc lại câu nào để người dạy gật hoặc sửa ngay?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Theo biển mới, phòng chờ vẫn ở bên trái, đúng không chị?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Theo biển mới, phòng chờ bị cấm vào, đúng không chị?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Theo biển mới, phòng chờ ở bên phải, đúng không chị?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Theo biển mới, phòng chờ ở bên phải, đúng không chị?",
+            "feedbackVi": "Câu xác nhận giữ nơi đến, đổi đúng hướng của mũi tên."
+          },
+          "vocabRefs": [
+            "voc_bien_huong_dan_63812baa"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_hl_l2_kayaking_safety/P009",
+      "theme": "Hỏi lại hướng dẫn",
+      "mode": "Biến đổi",
+      "learningOutcome": "Sửa câu hỏi theo chi tiết mới và phân biệt hỏi nghĩa với xác nhận quy định.",
+      "newVocabIds": [
+        "voc_huong_dan_an_toan_e578fa32",
+        "voc_bien_bao_5690b35b",
+        "voc_nguoi_phu_trach_f1e74c2d",
+        "voc_tom_tat_7b4ab770",
+        "voc_chap_hanh_d0fd5c17",
+        "voc_tuan_thu_748e661f",
+        "voc_nghe_theo_565b669b",
+        "voc_doc_ky_6dc036f8"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi người phụ trách đúng chỗ",
+          "learningOutcome": "Sửa câu hỏi theo chi tiết mới và phân biệt hỏi nghĩa với xác nhận quy định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tờ hướng dẫn mẫu ở quầy, bảng chỉ phòng chờ và hai bản tin khác ngày.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_huong_dan",
+              "textVi": "Nếu biển báo và tờ hướng dẫn an toàn trong bài khác nhau, em chỉ cho người phụ trách hai dòng đang đọc nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em sẽ nói rõ mỗi bản ghi gì rồi hỏi bản nào cần đọc cho tình huống này."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_huong_dan_an_toan_e578fa32",
+            "voc_bien_bao_5690b35b",
+            "voc_nguoi_phu_trach_f1e74c2d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hai giờ khác nhau",
+          "learningOutcome": "Sửa câu hỏi theo chi tiết mới và phân biệt hỏi nghĩa với xác nhận quy định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tờ hướng dẫn mẫu ở quầy, bảng chỉ phòng chờ và hai bản tin khác ngày. Thẻ đọc: hai giờ khác nhau.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Biển mẫu cũ ghi “Nhóm tập trung lúc 8 giờ”. Tờ mới ghi “8 giờ 30”. Hỏi người phụ trách để xác định giờ cho nhóm hôm nay.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhóm hôm nay chắc chắn theo 8 giờ 30 phải không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị nói lại hết mọi quy định được không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Biển ghi 8 giờ, tờ mới ghi 8 giờ 30. Hôm nay nhóm theo giờ nào ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Biển ghi 8 giờ, tờ mới ghi 8 giờ 30. Hôm nay nhóm theo giờ nào ạ?",
+            "feedbackVi": "Nêu cả hai giờ giúp người phụ trách biết chính xác chỗ mâu thuẫn."
+          },
+          "vocabRefs": [
+            "voc_nguoi_phu_trach_f1e74c2d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chỗ chưa đọc kỹ",
+          "learningOutcome": "Sửa câu hỏi theo chi tiết mới và phân biệt hỏi nghĩa với xác nhận quy định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tờ hướng dẫn mẫu ở quầy, bảng chỉ phòng chờ và hai bản tin khác ngày. Thẻ đọc: chỗ chưa đọc kỹ.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bạn đọc mỗi tiêu đề “Hướng dẫn an toàn” rồi định tóm tắt. Alex đề nghị bước nào để có đủ dữ kiện?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình dùng tiêu đề làm toàn bộ bản tóm tắt nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mình đọc kỹ các dòng dưới tiêu đề rồi tóm tắt nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình nghe theo điều nhớ từ hôm qua nhé."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mình đọc kỹ các dòng dưới tiêu đề rồi tóm tắt nhé.",
+            "feedbackVi": "Nội dung cần tóm tắt nằm ở các dòng chỉ dẫn bên dưới, còn tiêu đề chỉ gọi tên tài liệu."
+          },
+          "vocabRefs": [
+            "voc_chi_dan_3191e510",
+            "voc_huong_dan_an_toan_e578fa32",
+            "voc_tom_tat_7b4ab770",
+            "voc_doc_ky_6dc036f8"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thay người được hỏi",
+          "learningOutcome": "Sửa câu hỏi theo chi tiết mới và phân biệt hỏi nghĩa với xác nhận quy định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tờ hướng dẫn mẫu ở quầy, bảng chỉ phòng chờ và hai bản tin khác ngày. Thẻ đọc: thay người được hỏi.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người đón khách nói: “Phần đó phải hỏi người phụ trách buổi tập”. Alex đang tìm bản dùng hôm nay. Nên mở lời thế nào khi gặp đúng người?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị cho em hỏi nhóm hôm nay dùng bản hướng dẫn nào ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị có đi theo người đón khách không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị có biết tên người đón khách không ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chị cho em hỏi nhóm hôm nay dùng bản hướng dẫn nào ạ?",
+            "feedbackVi": "Câu mới hỏi đúng người và chỉ rõ thông tin cần xác nhận."
+          },
+          "vocabRefs": [
+            "voc_nguoi_phu_trach_f1e74c2d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ nghĩa “tuân thủ”",
+          "learningOutcome": "Sửa câu hỏi theo chi tiết mới và phân biệt hỏi nghĩa với xác nhận quy định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tờ hướng dẫn mẫu ở quầy, bảng chỉ phòng chờ và hai bản tin khác ngày. Thẻ đọc: giữ nghĩa “tuân thủ”.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một tờ mẫu ghi “Người tham gia phải tuân thủ nội quy của buổi học”. Alex diễn đạt lại câu này như thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Người tham gia có thể đọc nội quy nếu muốn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Người tham gia chỉ cần tóm tắt tên nội quy."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người tham gia phải chấp hành nội quy của buổi học."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Người tham gia phải chấp hành nội quy của buổi học.",
+            "feedbackVi": "“Chấp hành” giữ được nghĩa làm theo yêu cầu nêu trong nội quy."
+          },
+          "vocabRefs": [
+            "voc_noi_quy_8586faca",
+            "voc_chap_hanh_d0fd5c17",
+            "voc_tuan_thu_748e661f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chỉ hỏi chỗ quên",
+          "learningOutcome": "Sửa câu hỏi theo chi tiết mới và phân biệt hỏi nghĩa với xác nhận quy định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tờ hướng dẫn mẫu ở quầy, bảng chỉ phòng chờ và hai bản tin khác ngày. Thẻ đọc: chỉ hỏi chỗ quên.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bạn đã nghe theo phần chỉ dẫn về phòng chờ, nhưng chưa biết giờ có mặt sau khi thông báo đổi giờ. Alex giúp bạn đặt câu hỏi nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị nhắc lại đường đi phòng chờ giúp em ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị cho em hỏi theo thông báo mới thì mấy giờ nhóm có mặt ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị cho em tóm tắt cả buổi học nhé?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chị cho em hỏi theo thông báo mới thì mấy giờ nhóm có mặt ạ?",
+            "feedbackVi": "Giờ có mặt là thông tin mới cần hỏi; nơi chờ đã rõ."
+          },
+          "vocabRefs": [
+            "voc_chi_dan_3191e510",
+            "voc_nghe_theo_565b669b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "planId": "node_hl_l2_kayaking_safety/P010",
+      "theme": "Tóm tắt quy tắc có sẵn",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt điều bắt buộc, điều cấm và khuyến nghị trước khi tóm tắt.",
+      "newVocabIds": [
+        "voc_khong_duoc_71e2f864",
+        "voc_cam_1e386fa8",
+        "voc_nen_12e7ef7d",
+        "voc_bat_buoc_13de5d1b",
+        "voc_khuyen_nghi_4fdf0071",
+        "voc_duoc_phep_9e84b7ef",
+        "voc_khong_phep_f042d02e",
+        "voc_gioi_han_61cdaaaa"
+      ],
+      "slides": [
+        {
+          "id": "P010-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc ba mức trong nội quy mẫu",
+          "learningOutcome": "Phân biệt điều bắt buộc, điều cấm và khuyến nghị trước khi tóm tắt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tờ nội quy bài tập có ba mục “Bắt buộc”, “Cấm”, “Khuyến nghị” và sơ đồ giới hạn.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_huong_dan",
+              "textVi": "Ở khu chờ có ba dòng: “Phải xuất trình thẻ nhóm”, “Cấm vào ô X” và “Nên đọc chú giải trên sơ đồ”."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em sẽ chia bản tóm tắt thành ba dòng theo đúng mức độ."
+            },
+            {
+              "speakerId": "chi_huong_dan",
+              "textVi": "Trên bảng từ có cụm “không phép”, nhưng trên biển nên viết “không được phép vào ô X” cho tự nhiên."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_noi_quy_8586faca",
+            "voc_tom_tat_7b4ab770",
+            "voc_cam_1e386fa8",
+            "voc_nen_12e7ef7d",
+            "voc_bat_buoc_13de5d1b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi từ mà giữ điều cấm",
+          "learningOutcome": "Phân biệt điều bắt buộc, điều cấm và khuyến nghị trước khi tóm tắt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tờ nội quy bài tập có ba mục “Bắt buộc”, “Cấm”, “Khuyến nghị” và sơ đồ giới hạn. Thẻ đọc: đổi từ mà giữ điều cấm.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trên bảng mẫu có dòng “Cấm vào ô X”. Chọn cách nói lại có cùng mức độ.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Không nên vào ô X."
+              },
+              {
+                "id": "o2",
+                "textVi": "Không được vào ô X."
+              },
+              {
+                "id": "o3",
+                "textVi": "Được phép vào ô X."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Không được vào ô X.",
+            "feedbackVi": "“Không được” giữ ý cấm; “không nên” chỉ lời khuyên tránh làm."
+          },
+          "vocabRefs": [
+            "voc_khong_duoc_71e2f864",
+            "voc_cam_1e386fa8",
+            "voc_nen_12e7ef7d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Lời khuyên trên bảng",
+          "learningOutcome": "Phân biệt điều bắt buộc, điều cấm và khuyến nghị trước khi tóm tắt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tờ nội quy bài tập có ba mục “Bắt buộc”, “Cấm”, “Khuyến nghị” và sơ đồ giới hạn. Thẻ đọc: lời khuyên trên bảng.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu “Nên đọc chú giải” vào phần nào trong bản tóm tắt?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khuyến nghị"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bắt buộc"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cấm"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Khuyến nghị",
+            "feedbackVi": "“Nên” trong bảng bài tập trình bày một khuyến nghị."
+          },
+          "vocabRefs": [
+            "voc_tom_tat_7b4ab770",
+            "voc_nen_12e7ef7d",
+            "voc_khuyen_nghi_4fdf0071"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thẻ nhóm",
+          "learningOutcome": "Phân biệt điều bắt buộc, điều cấm và khuyến nghị trước khi tóm tắt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tờ nội quy bài tập có ba mục “Bắt buộc”, “Cấm”, “Khuyến nghị” và sơ đồ giới hạn. Thẻ đọc: thẻ nhóm.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bạn ghi “Ai muốn thì đưa thẻ nhóm”. Biển ghi “Phải xuất trình thẻ nhóm”. Sửa lời nhắc thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ai thích thì đưa thẻ nhóm cho nhân viên kiểm tra."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhân viên phải phát thẻ nhóm cho mọi người."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mọi người phải đưa thẻ nhóm cho nhân viên kiểm tra."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mọi người phải đưa thẻ nhóm cho nhân viên kiểm tra.",
+            "feedbackVi": "“Phải xuất trình” nêu yêu cầu bắt buộc đưa thẻ ra để kiểm tra."
+          },
+          "vocabRefs": [
+            "voc_noi_quy_8586faca",
+            "voc_bat_buoc_13de5d1b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Quyền vào có điều kiện",
+          "learningOutcome": "Phân biệt điều bắt buộc, điều cấm và khuyến nghị trước khi tóm tắt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tờ nội quy bài tập có ba mục “Bắt buộc”, “Cấm”, “Khuyến nghị” và sơ đồ giới hạn. Thẻ đọc: quyền vào có điều kiện.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bảng bài tập ghi “Người có thẻ được phép vào phòng chờ; không vào nếu không có thẻ”. Tóm tắt nào giữ được điều kiện?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tất cả đều được vào phòng chờ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chỉ người có thẻ mới được vào phòng chờ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phòng chờ cấm mọi người vào."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chỉ người có thẻ mới được vào phòng chờ.",
+            "feedbackVi": "Quyền vào phòng chờ gắn với việc có thẻ."
+          },
+          "vocabRefs": [
+            "voc_tom_tat_7b4ab770",
+            "voc_duoc_phep_9e84b7ef"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giới hạn và việc không phép",
+          "learningOutcome": "Phân biệt điều bắt buộc, điều cấm và khuyến nghị trước khi tóm tắt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tờ nội quy bài tập có ba mục “Bắt buộc”, “Cấm”, “Khuyến nghị” và sơ đồ giới hạn. Thẻ đọc: giới hạn và việc không phép.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chú thích mới ghi “Giới hạn khu chờ là vạch xanh. Không được tự ý qua vạch khi chưa được phép”. Chọn câu tóm tắt giữ đúng điều kiện trên bảng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Theo bảng, ai chưa được phép thì không được qua vạch xanh."
+              },
+              {
+                "id": "o2",
+                "textVi": "Theo bảng, vạch xanh chỉ để trang trí."
+              },
+              {
+                "id": "o3",
+                "textVi": "Theo bảng, đã có phép thì vẫn cấm qua vạch xanh."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Theo bảng, ai chưa được phép thì không được qua vạch xanh.",
+            "feedbackVi": "Vạch xanh đánh dấu giới hạn; câu đúng giữ nguyên điều kiện “chưa được phép”."
+          },
+          "vocabRefs": [
+            "voc_tom_tat_7b4ab770",
+            "voc_khong_duoc_71e2f864",
+            "voc_duoc_phep_9e84b7ef",
+            "voc_khong_phep_f042d02e",
+            "voc_gioi_han_61cdaaaa"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "planId": "node_hl_l2_kayaking_safety/P011",
+      "theme": "Tóm tắt quy tắc có sẵn",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo lệnh trong văn bản mẫu và xác nhận đã hiểu bằng dữ kiện cụ thể.",
+      "newVocabIds": [
+        "voc_vuot_gioi_han_5dd6091f",
+        "voc_tuan_theo_c5fd869e",
+        "voc_xac_nhan_da_hieu_2e436f3f",
+        "voc_tien_vao_0535d50c",
+        "voc_dung_ngay_8c6a9d78",
+        "voc_dung_hoat_dong_f629a426",
+        "voc_ngung_b4148ce8",
+        "voc_ngung_hoat_dong_efcf6bd5"
+      ],
+      "slides": [
+        {
+          "id": "P011-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ghi lại thông báo trước lớp",
+          "learningOutcome": "Tái tạo lệnh trong văn bản mẫu và xác nhận đã hiểu bằng dữ kiện cụ thể.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu đọc phân vai, thẻ “dừng ngay” và bảng viết ba tình trạng hoạt động.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_huong_dan",
+              "textVi": "Trong bản mô phỏng, ô Q là giới hạn. Dòng cuối ghi “Nếu có thông báo dừng, nhóm phải dừng ngay hoạt động đang làm”."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, để xác nhận đã hiểu, em sẽ nói lại cả điều kiện lẫn việc phải làm."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_gioi_han_61cdaaaa",
+            "voc_xac_nhan_da_hieu_2e436f3f",
+            "voc_dung_ngay_8c6a9d78"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhắc lại đủ hai vế",
+          "learningOutcome": "Tái tạo lệnh trong văn bản mẫu và xác nhận đã hiểu bằng dữ kiện cụ thể.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu đọc phân vai, thẻ “dừng ngay” và bảng viết ba tình trạng hoạt động. Thẻ đọc: nhắc lại đủ hai vế.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tóm lệnh “Nếu có thông báo dừng, nhóm phải dừng ngay hoạt động đang làm”. Chọn câu có cả điều kiện và thời điểm.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khi có thông báo dừng, nhóm phải dừng ngay hoạt động đang làm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Khi nhóm làm xong thì dừng theo lịch cũ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Khi có thông báo dừng, nhóm cứ làm tiếp đến hết giờ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Khi có thông báo dừng, nhóm phải dừng ngay hoạt động đang làm.",
+            "feedbackVi": "“Khi có thông báo” là điều kiện, “ngay” xác định thời điểm."
+          },
+          "vocabRefs": [
+            "voc_dung_ngay_8c6a9d78"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Không nhầm động tác",
+          "learningOutcome": "Tái tạo lệnh trong văn bản mẫu và xác nhận đã hiểu bằng dữ kiện cụ thể.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu đọc phân vai, thẻ “dừng ngay” và bảng viết ba tình trạng hoạt động. Thẻ đọc: không nhầm động tác.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trên phiếu A ghi “Không tiến vào ô Q”. Phiếu B ghi “Không vượt giới hạn vạch xanh”. Nếu phải nhắc riêng từ phiếu A, em nói gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Theo phiếu A, không được vượt giới hạn vạch xanh."
+              },
+              {
+                "id": "o2",
+                "textVi": "Theo phiếu A, được tiến vào ô Q."
+              },
+              {
+                "id": "o3",
+                "textVi": "Theo phiếu A, không được tiến vào ô Q."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Theo phiếu A, không được tiến vào ô Q.",
+            "feedbackVi": "Phiếu A gọi tên ô Q; giới hạn vạch xanh thuộc phiếu B."
+          },
+          "vocabRefs": [
+            "voc_khong_duoc_71e2f864",
+            "voc_gioi_han_61cdaaaa",
+            "voc_vuot_gioi_han_5dd6091f",
+            "voc_tien_vao_0535d50c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hai cách ghi việc đã dừng",
+          "learningOutcome": "Tái tạo lệnh trong văn bản mẫu và xác nhận đã hiểu bằng dữ kiện cụ thể.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu đọc phân vai, thẻ “dừng ngay” và bảng viết ba tình trạng hoạt động. Thẻ đọc: hai cách ghi việc đã dừng.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bảng trạng thái ở bến ghi “Bến tạm ngừng hoạt động”. Dòng nào giữ đúng nơi và tình trạng tạm thời?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bến tạm ngừng hoạt động."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bến tiếp tục hoạt động như thường lệ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bến đã ngừng hoạt động vĩnh viễn."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bến tạm ngừng hoạt động.",
+            "feedbackVi": "“Tạm” giữ nghĩa dừng trong một thời gian."
+          },
+          "vocabRefs": [
+            "voc_ngung_b4148ce8",
+            "voc_ngung_hoat_dong_efcf6bd5"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tuân theo văn bản nào?",
+          "learningOutcome": "Tái tạo lệnh trong văn bản mẫu và xác nhận đã hiểu bằng dữ kiện cụ thể.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu đọc phân vai, thẻ “dừng ngay” và bảng viết ba tình trạng hoạt động. Thẻ đọc: tuân theo văn bản nào?.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Có một phiếu chung tuần trước và một phiếu ghi “Dùng cho buổi học hôm nay”. Người dạy bảo dùng phiếu hôm nay. Alex báo thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình tuân theo phiếu dành cho buổi học hôm nay."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mình cứ tuân theo phiếu chung của tuần trước."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình lấy mỗi phiếu một dòng rồi ghép lại."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mình tuân theo phiếu dành cho buổi học hôm nay.",
+            "feedbackVi": "Lời người dạy xác định văn bản áp dụng trong bài tập."
+          },
+          "vocabRefs": [
+            "voc_tuan_theo_c5fd869e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xác nhận thực chất",
+          "learningOutcome": "Tái tạo lệnh trong văn bản mẫu và xác nhận đã hiểu bằng dữ kiện cụ thể.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu đọc phân vai, thẻ “dừng ngay” và bảng viết ba tình trạng hoạt động. Thẻ đọc: xác nhận thực chất.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người dạy nói “Nhóm dừng hoạt động khi có thông báo”. Câu xác nhận nào cho thấy Alex hiểu điều kiện chứ không chỉ đáp “dạ”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dạ, nhóm em dừng sau khi đã làm hết mọi việc."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dạ, khi đổi nhóm thì em dừng hoạt động."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dạ, khi có thông báo thì nhóm em dừng hoạt động."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Dạ, khi có thông báo thì nhóm em dừng hoạt động.",
+            "feedbackVi": "Nhắc lại đúng điều kiện cho người dạy biết Alex hiểu gì."
+          },
+          "vocabRefs": [
+            "voc_dung_hoat_dong_f629a426"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "planId": "node_hl_l2_kayaking_safety/P012",
+      "theme": "Tóm tắt quy tắc có sẵn",
+      "mode": "Biến đổi",
+      "learningOutcome": "Cập nhật bản tóm tắt, hỏi lại phần thiếu và giữ đúng mức độ của lời hướng dẫn.",
+      "newVocabIds": [
+        "voc_ho_cd3b9599",
+        "voc_ho_to_e98c84b6",
+        "voc_goi_tro_giup_29ea7bcb",
+        "voc_lam_ro_5723004d",
+        "voc_tro_giup_11b9cfbe",
+        "voc_hoi_lai_9a1ab089",
+        "voc_khan_cap_6866b175",
+        "voc_khu_vuc_0e7ad453"
+      ],
+      "slides": [
+        {
+          "id": "P012-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tóm tắt khi thông báo đổi",
+          "learningOutcome": "Cập nhật bản tóm tắt, hỏi lại phần thiếu và giữ đúng mức độ của lời hướng dẫn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng thông báo mô phỏng mới, sơ đồ hai khu vực và giấy ghi câu hỏi của lớp.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_huong_dan",
+              "textVi": "Thông báo bài tập mới ghi “Khu vực chờ chuyển từ A sang B; chưa công bố giờ bắt đầu”. Dòng “Nhóm phải chờ tại khu vực ghi trên bảng” vẫn giữ nguyên."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em sẽ nói lại chỗ chờ mới và hỏi riêng điều chưa công bố."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tom_tat_7b4ab770",
+            "voc_khu_vuc_0e7ad453"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ cái mới và cái chưa biết",
+          "learningOutcome": "Cập nhật bản tóm tắt, hỏi lại phần thiếu và giữ đúng mức độ của lời hướng dẫn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng thông báo mô phỏng mới, sơ đồ hai khu vực và giấy ghi câu hỏi của lớp. Thẻ đọc: giữ cái mới và cái chưa biết.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bạn chưa đọc thông báo mới và tưởng vẫn chờ ở A. Tóm tắt nào cập nhật đúng điểm chờ mà không thêm giờ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhóm phải chờ ở khu vực A đến lúc 9 giờ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhóm nên chờ ở khu vực B đến lúc 9 giờ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhóm phải chờ ở khu vực B. Giờ bắt đầu chưa được công bố."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nhóm phải chờ ở khu vực B. Giờ bắt đầu chưa được công bố.",
+            "feedbackVi": "Bản mới đổi A thành B, chưa đưa giờ và vẫn dùng “phải”."
+          },
+          "vocabRefs": [
+            "voc_tom_tat_7b4ab770",
+            "voc_khu_vuc_0e7ad453"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thiếu điều kiện trong thẻ",
+          "learningOutcome": "Cập nhật bản tóm tắt, hỏi lại phần thiếu và giữ đúng mức độ của lời hướng dẫn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng thông báo mô phỏng mới, sơ đồ hai khu vực và giấy ghi câu hỏi của lớp. Thẻ đọc: thiếu điều kiện trong thẻ.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ hội thoại mô phỏng ghi “Nếu cần trợ giúp, gọi người phụ trách”, còn thẻ kia ghi “Hô to tên nhóm khi điểm danh”. Alex trộn hai thẻ. Câu nào khôi phục đúng thẻ trợ giúp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu cần trợ giúp, hô to tên nhóm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu cần trợ giúp, gọi người phụ trách."
+              },
+              {
+                "id": "o3",
+                "textVi": "Khi điểm danh, gọi trợ giúp."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nếu cần trợ giúp, gọi người phụ trách.",
+            "feedbackVi": "Cụm “hô to” thuộc thẻ điểm danh; “gọi người phụ trách” thuộc thẻ trợ giúp."
+          },
+          "vocabRefs": [
+            "voc_nguoi_phu_trach_f1e74c2d",
+            "voc_ho_cd3b9599",
+            "voc_ho_to_e98c84b6",
+            "voc_tro_giup_11b9cfbe"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Làm rõ một dòng bị mất",
+          "learningOutcome": "Cập nhật bản tóm tắt, hỏi lại phần thiếu và giữ đúng mức độ của lời hướng dẫn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng thông báo mô phỏng mới, sơ đồ hai khu vực và giấy ghi câu hỏi của lớp. Thẻ đọc: làm rõ một dòng bị mất.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong tài liệu diễn tập, dòng “Gọi trợ giúp ở khu vực …” bị mất phần cuối. Alex cần hỏi lại gì để hoàn thành bản tóm tắt?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tài liệu ghi gọi trợ giúp ở khu vực nào ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị nhắc lại nội dung tất cả các tờ được không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Tài liệu có dùng từ “khu vực” không ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tài liệu ghi gọi trợ giúp ở khu vực nào ạ?",
+            "feedbackVi": "Dòng còn lại đã cho biết hành động. Câu hỏi đúng làm rõ địa điểm còn thiếu."
+          },
+          "vocabRefs": [
+            "voc_tom_tat_7b4ab770",
+            "voc_goi_tro_giup_29ea7bcb",
+            "voc_lam_ro_5723004d",
+            "voc_tro_giup_11b9cfbe",
+            "voc_hoi_lai_9a1ab089",
+            "voc_khu_vuc_0e7ad453"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi cách gọi trong kịch bản",
+          "learningOutcome": "Cập nhật bản tóm tắt, hỏi lại phần thiếu và giữ đúng mức độ của lời hướng dẫn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng thông báo mô phỏng mới, sơ đồ hai khu vực và giấy ghi câu hỏi của lớp. Thẻ đọc: đổi cách gọi trong kịch bản.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Kịch bản tập đọc cũ ghi một người “hô tên nhóm”; bản mới có nhãn “tình huống khẩn cấp giả định” và chỉ ghi “gọi trợ giúp”. Alex thuật sự thay đổi thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bản mới yêu cầu nhân vật hô to tên nhóm như trước."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bản mới yêu cầu nhân vật đổi khu vực chờ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bản mới yêu cầu nhân vật gọi trợ giúp trong tình huống khẩn cấp giả định."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bản mới yêu cầu nhân vật gọi trợ giúp trong tình huống khẩn cấp giả định.",
+            "feedbackVi": "Câu đúng giữ nhãn giả định và hành động được viết trong bản mới."
+          },
+          "vocabRefs": [
+            "voc_tinh_huong_khan_cap_c241f0f2",
+            "voc_ho_cd3b9599",
+            "voc_goi_tro_giup_29ea7bcb",
+            "voc_tro_giup_11b9cfbe",
+            "voc_khan_cap_6866b175"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tự tóm tắt một bảng khác",
+          "learningOutcome": "Tự đối chiếu lời nói với dữ kiện và lời mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng thông báo mô phỏng mới, sơ đồ hai khu vực và giấy ghi câu hỏi của lớp. Thẻ tổng kết gồm yêu cầu tự nói và lời mẫu.",
+            "characters": [
+              {
+                "id": "chi_huong_dan",
+                "role": "người hướng dẫn trong bài tập"
+              },
+              {
+                "id": "alex",
+                "role": "học viên"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_huong_dan",
+              "textVi": "Đọc thẻ bài tập thư viện: “Phải trả sách ở quầy B. Không được để sách trên cầu thang. Nên giữ lại phiếu trả. Chưa ghi giờ mở quầy.” Tự nói lại ba dòng hướng dẫn theo đúng mức độ, rồi hỏi lại giờ mở quầy."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Gợi ý đối chiếu: Bạn phải trả sách ở quầy B và không được để sách trên cầu thang. Bạn nên giữ lại phiếu trả. Quầy B mở cửa lúc mấy giờ ạ?"
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tom_tat_7b4ab770",
+            "voc_khong_duoc_71e2f864",
+            "voc_nen_12e7ef7d",
+            "voc_hoi_lai_9a1ab089"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "selfAssessment": {
+            "promptVi": "Biển mới ghi “Phải mặc áo phao trước khi xuống thuyền. Không vào ô D. Nên đọc sơ đồ trước khi ra bến.” Nói lại cho bạn và hỏi người phụ trách nếu chưa biết ô D ở đâu.",
+            "rubricVi": [
+              "Giữ đúng sự bắt buộc, điều cấm và lời khuyên.",
+              "Chỉ rõ mục cần hỏi lại là vị trí ô D.",
+              "Dùng lời xác nhận hoặc câu hỏi lịch sự."
+            ],
+            "scoring": "unscored"
+          }
+        }
+      ]
+    }
+  ]
+}

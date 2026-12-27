@@ -1,0 +1,2984 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_hl_l2_seafood_market",
+    "arcId": "arc_halong_bay",
+    "parentId": "node_hl_l1_harbor_checkin",
+    "layer": 2,
+    "cefrLevel": "A2",
+    "accessTier": "PRO",
+    "passThresholdPct": 75,
+    "titleVi": "Chọn hải sản tươi sống",
+    "plannedSessions": 8,
+    "plannedSlides": 48,
+    "plannedNewVocabulary": 66,
+    "sceneAssetId": "scene_seafood_market",
+    "characterAssetIds": [
+      "co_lan",
+      "alex"
+    ],
+    "propAssetIds": [
+      "prop_seafood_basket",
+      "prop_scale"
+    ]
+  },
+  "authoringNotes": {
+    "audio": "Deferred; no URLs or generated audio are included.",
+    "visuals": "Asset IDs are unverified production briefs only.",
+    "vocabulary": "Tham chiếu theo phiên của catalog 27. Từ phát sinh trong hội thoại dùng ở mức tiếp nhận.",
+    "assessment": "Nhiệm vụ đọc, chọn lời đáp và áp dụng trong tình huống mới. Tổng kết chỉ hiển thị kết quả hợp lệ từ runtime.",
+    "runtimeAlignment": "Dữ liệu biên soạn tiếng Việt. Chưa kiểm định ánh xạ runtime, tài sản, audio hoặc dịch thuật."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_hl_l2_seafood_market/P001",
+      "theme": "Tên hải sản",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện tên hải sản ở quầy.",
+      "newVocabIds": [
+        "voc_hai_san_cef4889f",
+        "voc_tom_su_38093471",
+        "voc_tom_hum_579b58b2",
+        "voc_tom_he_c115450f",
+        "voc_tom_tit_be5adacd",
+        "voc_cua_bien_95e8b778",
+        "voc_ghe_8af99a69",
+        "voc_ghe_xanh_29d2f41e"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên hải sản",
+          "learningOutcome": "Nhận diện tên hải sản ở quầy.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tên hải sản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị ơi, hôm nay có những loại hải sản nào tươi ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Có tôm sú, cua biển và ghẹ xanh em nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em xem ghẹ xanh trước ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_hai_san_cef4889f",
+            "voc_tom_su_38093471"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Nhận diện tên hải sản ở quầy.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tên hải sản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Tôm, cua và ghẹ đều là hải sản. Khi khách nói “trước”, khách đang nói thứ tự xem hàng."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: hải sản, tôm sú, tôm hùm, tôm he, tôm tít, cua biển, ghẹ, ghẹ xanh."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_hai_san_cef4889f",
+            "voc_tom_su_38093471",
+            "voc_tom_hum_579b58b2",
+            "voc_tom_he_c115450f",
+            "voc_tom_tit_be5adacd",
+            "voc_cua_bien_95e8b778",
+            "voc_ghe_8af99a69",
+            "voc_ghe_xanh_29d2f41e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Nhận diện tên hải sản ở quầy.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tên hải sản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị ơi, hôm nay có những loại hải sản nào tươi ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Có tôm sú, cua biển và ghẹ xanh em nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cho em xem ghẹ xanh trước ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khách muốn xem loại nào trước?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ghẹ xanh"
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôm sú"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cua biển"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ghẹ xanh",
+            "feedbackVi": "Người bán có cả ba loại, khách chọn xem ghẹ xanh."
+          },
+          "vocabRefs": [
+            "voc_hai_san_cef4889f",
+            "voc_tom_su_38093471",
+            "voc_tom_hum_579b58b2",
+            "voc_tom_he_c115450f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Nhận diện tên hải sản ở quầy.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tên hải sản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị ơi, hôm nay có những loại hải sản nào tươi ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Có tôm sú, cua biển và ghẹ xanh em nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Có tôm sú, cua biển và ghẹ xanh em nhé.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị cho em xem cua biển trước ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cho em xem ghẹ xanh trước ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị ơi, hôm nay có những loại hải sản nào tươi ạ?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cho em xem ghẹ xanh trước ạ.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Cho em xem ghẹ xanh trước ạ.”"
+          },
+          "vocabRefs": [
+            "voc_tom_su_38093471",
+            "voc_tom_hum_579b58b2",
+            "voc_tom_he_c115450f",
+            "voc_tom_tit_be5adacd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Nhận diện tên hải sản ở quầy.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tên hải sản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu khách muốn xem cua biển trước, khách nói thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị cân cho em một cân tôm sú ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị cho em xem ghẹ xanh trước ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị cho em xem cua biển trước ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chị cho em xem cua biển trước ạ.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Chị cho em xem cua biển trước ạ.”"
+          },
+          "vocabRefs": [
+            "voc_tom_hum_579b58b2",
+            "voc_tom_he_c115450f",
+            "voc_tom_tit_be5adacd",
+            "voc_cua_bien_95e8b778"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Nhận diện tên hải sản ở quầy.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tên hải sản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khách muốn xem hai loại, ghẹ trước, rồi tôm sú. Khách đề nghị gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị cho em xem ghẹ trước rồi xem tôm sú nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị cho em xem tôm sú trước rồi xem ghẹ nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị cho em xem cua trước rồi xem ghẹ nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chị cho em xem ghẹ trước rồi xem tôm sú nhé.",
+            "feedbackVi": "Tôm, cua và ghẹ đều là hải sản. Khi khách nói “trước”, khách đang nói thứ tự xem hàng."
+          },
+          "vocabRefs": [
+            "voc_hai_san_cef4889f",
+            "voc_tom_su_38093471",
+            "voc_tom_hum_579b58b2",
+            "voc_tom_he_c115450f",
+            "voc_tom_tit_be5adacd",
+            "voc_cua_bien_95e8b778",
+            "voc_ghe_8af99a69",
+            "voc_ghe_xanh_29d2f41e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_hl_l2_seafood_market/P002",
+      "theme": "Tên hải sản",
+      "mode": "Tái tạo",
+      "learningOutcome": "Xác nhận đúng loại mực trước khi mua.",
+      "newVocabIds": [
+        "voc_muc_d2adc8d8",
+        "voc_muc_ong_5fdb8278",
+        "voc_muc_nang_5e65e5c6",
+        "voc_muc_trung_c94e90ce",
+        "voc_bach_tuoc_f4b4d84e",
+        "voc_so_c5514f50",
+        "voc_so_huyet_073488b1",
+        "voc_so_diep_0ea06cc1"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên hải sản",
+          "learningOutcome": "Xác nhận đúng loại mực trước khi mua.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tên hải sản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị ơi, đây là mực ống hay mực nang ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Đây là mực ống. Mực nang ở khay bên cạnh."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em lấy mực ống nhé chị."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_muc_d2adc8d8",
+            "voc_muc_ong_5fdb8278"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Xác nhận đúng loại mực trước khi mua.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tên hải sản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Hỏi “mực ống hay mực nang” để xác nhận loại hàng trước khi cân."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: mực, mực ống, mực nang, mực trứng, bạch tuộc, sò, sò huyết, sò điệp."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_muc_d2adc8d8",
+            "voc_muc_ong_5fdb8278",
+            "voc_muc_nang_5e65e5c6",
+            "voc_muc_trung_c94e90ce",
+            "voc_bach_tuoc_f4b4d84e",
+            "voc_so_c5514f50",
+            "voc_so_huyet_073488b1",
+            "voc_so_diep_0ea06cc1"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Xác nhận đúng loại mực trước khi mua.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tên hải sản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị ơi, đây là mực ống hay mực nang ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Đây là mực ống. Mực nang ở khay bên cạnh."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em lấy mực ống nhé chị."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khách chọn khay nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cả hai khay"
+              },
+              {
+                "id": "o2",
+                "textVi": "Khay mực ống"
+              },
+              {
+                "id": "o3",
+                "textVi": "Khay mực nang"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Khay mực ống",
+            "feedbackVi": "Khách nhắc lại tên loại đã chọn."
+          },
+          "vocabRefs": [
+            "voc_muc_d2adc8d8",
+            "voc_muc_ong_5fdb8278",
+            "voc_muc_nang_5e65e5c6",
+            "voc_muc_trung_c94e90ce"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Xác nhận đúng loại mực trước khi mua.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tên hải sản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị ơi, đây là mực ống hay mực nang ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Đây là mực ống. Mực nang ở khay bên cạnh."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Đây là mực ống. Mực nang ở khay bên cạnh.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị ơi, đây là mực ống hay mực nang ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị ơi, em lấy mực nang ở khay bên cạnh ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em lấy mực ống nhé chị."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Em lấy mực ống nhé chị.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Em lấy mực ống nhé chị.”"
+          },
+          "vocabRefs": [
+            "voc_muc_ong_5fdb8278",
+            "voc_muc_nang_5e65e5c6",
+            "voc_muc_trung_c94e90ce",
+            "voc_bach_tuoc_f4b4d84e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Xác nhận đúng loại mực trước khi mua.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tên hải sản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Em muốn mua mực nang, không phải mực ống. Em nói gì khi chị định cân nhầm?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị ơi, em lấy mực nang ở khay bên cạnh ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị ơi, em lấy thêm một khay mực ống ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị ơi, em lấy cả hai loại mực ạ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chị ơi, em lấy mực nang ở khay bên cạnh ạ.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Chị ơi, em lấy mực nang ở khay bên cạnh ạ.”"
+          },
+          "vocabRefs": [
+            "voc_muc_nang_5e65e5c6",
+            "voc_muc_trung_c94e90ce",
+            "voc_bach_tuoc_f4b4d84e",
+            "voc_so_c5514f50"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Xác nhận đúng loại mực trước khi mua.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tên hải sản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khách chưa biết loại mực trong khay. Câu nào hỏi về loại hàng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mực này bao nhiêu tiền một cân ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Mực này là mực ống hay mực nang ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Mực này chị cân được mấy lạng ạ?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mực này là mực ống hay mực nang ạ?",
+            "feedbackVi": "Hỏi “mực ống hay mực nang” để xác nhận loại hàng trước khi cân."
+          },
+          "vocabRefs": [
+            "voc_muc_d2adc8d8",
+            "voc_muc_ong_5fdb8278",
+            "voc_muc_nang_5e65e5c6",
+            "voc_muc_trung_c94e90ce",
+            "voc_bach_tuoc_f4b4d84e",
+            "voc_so_c5514f50",
+            "voc_so_huyet_073488b1",
+            "voc_so_diep_0ea06cc1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_hl_l2_seafood_market/P003",
+      "theme": "Cân và khoảng lượng",
+      "mode": "Biến đổi",
+      "learningOutcome": "Đọc số cân và đối chiếu lượng ước chừng.",
+      "newVocabIds": [
+        "voc_ngao_408437e2",
+        "voc_ngheu_2c2466eb",
+        "voc_hen_e7c5ef62",
+        "voc_vem_def3fe07",
+        "voc_hau_f0fe8620",
+        "voc_oc_2c50b8cd",
+        "voc_oc_bien_7baea277",
+        "voc_oc_huong_03436749"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cân và khoảng lượng",
+          "learningOutcome": "Đọc số cân và đối chiếu lượng ước chừng.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Cân và khoảng lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị cân cho em khoảng nửa cân tôm nhé."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Bốn lạng tám, em lấy chỗ này được không?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ được, gần nửa cân là vừa ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ngao_408437e2",
+            "voc_ngheu_2c2466eb"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Đọc số cân và đối chiếu lượng ước chừng.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Cân và khoảng lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Ở chợ miền Bắc có thể nghe “cân” chỉ một ki-lô-gam. Một lạng là 100 gam, nửa cân là năm lạng."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: ngao, nghêu, hến, vẹm, hàu, ốc, ốc biển, ốc hương."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ngao_408437e2",
+            "voc_ngheu_2c2466eb",
+            "voc_hen_e7c5ef62",
+            "voc_vem_def3fe07",
+            "voc_hau_f0fe8620",
+            "voc_oc_2c50b8cd",
+            "voc_oc_bien_7baea277",
+            "voc_oc_huong_03436749"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Đọc số cân và đối chiếu lượng ước chừng.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Cân và khoảng lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị cân cho em khoảng nửa cân tôm nhé."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Bốn lạng tám, em lấy chỗ này được không?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ được, gần nửa cân là vừa ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chị đã cân được bao nhiêu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "408 gam"
+              },
+              {
+                "id": "o2",
+                "textVi": "580 gam"
+              },
+              {
+                "id": "o3",
+                "textVi": "480 gam"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "480 gam",
+            "feedbackVi": "Bốn lạng tám là bốn lạng và tám mươi gam."
+          },
+          "vocabRefs": [
+            "voc_ngao_408437e2",
+            "voc_ngheu_2c2466eb",
+            "voc_hen_e7c5ef62",
+            "voc_vem_def3fe07"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Đọc số cân và đối chiếu lượng ước chừng.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Cân và khoảng lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị cân cho em khoảng nửa cân tôm nhé."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Bốn lạng tám, em lấy chỗ này được không?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Bốn lạng tám, em lấy chỗ này được không?”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dạ được, gần nửa cân là vừa ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị cân cho em khoảng nửa cân tôm nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị bớt cho em một ít, còn khoảng năm trăm gam nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dạ được, gần nửa cân là vừa ạ.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Dạ được, gần nửa cân là vừa ạ.”"
+          },
+          "vocabRefs": [
+            "voc_ngheu_2c2466eb",
+            "voc_hen_e7c5ef62",
+            "voc_vem_def3fe07",
+            "voc_hau_f0fe8620"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Đọc số cân và đối chiếu lượng ước chừng.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Cân và khoảng lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu cân hiện 650 gam và chỉ cần khoảng nửa cân, em nhờ chị làm gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị cân thêm năm trăm gam nữa nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị bớt cho em một ít, còn khoảng năm trăm gam nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị thêm cho em một ít, đủ một cân nhé."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chị bớt cho em một ít, còn khoảng năm trăm gam nhé.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Chị bớt cho em một ít, còn khoảng năm trăm gam nhé.”"
+          },
+          "vocabRefs": [
+            "voc_hen_e7c5ef62",
+            "voc_vem_def3fe07",
+            "voc_hau_f0fe8620",
+            "voc_oc_2c50b8cd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Đọc số cân và đối chiếu lượng ước chừng.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Cân và khoảng lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cân hiện 520 gam. Nếu khách muốn gần nửa cân, số này lệch bao nhiêu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thiếu hai mươi gam"
+              },
+              {
+                "id": "o2",
+                "textVi": "Thừa hai trăm gam"
+              },
+              {
+                "id": "o3",
+                "textVi": "Thừa hai mươi gam"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Thừa hai mươi gam",
+            "feedbackVi": "Ở chợ miền Bắc có thể nghe “cân” chỉ một ki-lô-gam. Một lạng là 100 gam, nửa cân là năm lạng."
+          },
+          "vocabRefs": [
+            "voc_ngao_408437e2",
+            "voc_ngheu_2c2466eb",
+            "voc_hen_e7c5ef62",
+            "voc_vem_def3fe07",
+            "voc_hau_f0fe8620",
+            "voc_oc_2c50b8cd",
+            "voc_oc_bien_7baea277",
+            "voc_oc_huong_03436749"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_hl_l2_seafood_market/P004",
+      "theme": "Cân và khoảng lượng",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nói lượng gần đúng và giới hạn tối đa.",
+      "newVocabIds": [
+        "voc_bao_ngu_ce9c9395",
+        "voc_hai_sam_2cfef26f",
+        "voc_ca_thu_a4641bde",
+        "voc_ca_ngu_f7090159",
+        "voc_ca_mu_990e4478",
+        "voc_ca_song_54b6fae2",
+        "voc_ca_chim_4ef0dbc2",
+        "voc_ca_hong_108b32f5",
+        "voc_ca_trich_a776fa43"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cân và khoảng lượng",
+          "learningOutcome": "Nói lượng gần đúng và giới hạn tối đa.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Cân và khoảng lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị lấy cho em tầm bảy lạng mực nhé."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Chị cân được tám lạng hai rồi. Em lấy hết được không?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Chị bớt giúp em nhé, em chỉ lấy tối đa tám lạng thôi."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_bao_ngu_ce9c9395",
+            "voc_hai_sam_2cfef26f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Nói lượng gần đúng và giới hạn tối đa.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Cân và khoảng lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "“Khoảng” và “tầm” đều chỉ lượng ước chừng. “Tối đa” cho biết mức không được vượt quá."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: bào ngư, hải sâm, cá thu, cá ngừ, cá mú, cá song, cá chim, cá hồng, cá trích."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_bao_ngu_ce9c9395",
+            "voc_hai_sam_2cfef26f",
+            "voc_ca_thu_a4641bde",
+            "voc_ca_ngu_f7090159",
+            "voc_ca_mu_990e4478",
+            "voc_ca_song_54b6fae2",
+            "voc_ca_chim_4ef0dbc2",
+            "voc_ca_hong_108b32f5",
+            "voc_ca_trich_a776fa43"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Nói lượng gần đúng và giới hạn tối đa.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Cân và khoảng lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị lấy cho em tầm bảy lạng mực nhé."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Chị cân được tám lạng hai rồi. Em lấy hết được không?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Chị bớt giúp em nhé, em chỉ lấy tối đa tám lạng thôi."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khách chấp nhận lượng nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "750 gam"
+              },
+              {
+                "id": "o2",
+                "textVi": "820 gam"
+              },
+              {
+                "id": "o3",
+                "textVi": "900 gam"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "750 gam",
+            "feedbackVi": "750 gam gần 700 gam và ở dưới giới hạn 800 gam."
+          },
+          "vocabRefs": [
+            "voc_bao_ngu_ce9c9395",
+            "voc_hai_sam_2cfef26f",
+            "voc_ca_thu_a4641bde",
+            "voc_ca_ngu_f7090159"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Nói lượng gần đúng và giới hạn tối đa.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Cân và khoảng lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị lấy cho em tầm bảy lạng mực nhé."
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Chị cân được tám lạng hai rồi. Em lấy hết được không?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Chị cân được tám lạng hai rồi. Em lấy hết được không?”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị cân tầm sáu lạng, đừng quá bảy lạng nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị bớt giúp em nhé, em chỉ lấy tối đa tám lạng thôi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị lấy cho em tầm bảy lạng mực nhé."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chị bớt giúp em nhé, em chỉ lấy tối đa tám lạng thôi.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Chị bớt giúp em nhé, em chỉ lấy tối đa tám lạng thôi.”"
+          },
+          "vocabRefs": [
+            "voc_hai_sam_2cfef26f",
+            "voc_ca_thu_a4641bde",
+            "voc_ca_ngu_f7090159",
+            "voc_ca_mu_990e4478"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Nói lượng gần đúng và giới hạn tối đa.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Cân và khoảng lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đổi đơn xuống tầm sáu lạng, nhiều nhất bảy lạng. Em nói sao?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị cân đúng bảy cân cho em nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị cân tầm bảy lạng, thêm một lạng cũng được ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị cân tầm sáu lạng, đừng quá bảy lạng nhé."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chị cân tầm sáu lạng, đừng quá bảy lạng nhé.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Chị cân tầm sáu lạng, đừng quá bảy lạng nhé.”"
+          },
+          "vocabRefs": [
+            "voc_ca_thu_a4641bde",
+            "voc_ca_ngu_f7090159",
+            "voc_ca_mu_990e4478",
+            "voc_ca_song_54b6fae2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Nói lượng gần đúng và giới hạn tối đa.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Cân và khoảng lượng; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chị cân 790 gam so với giới hạn 800 gam. Khách có thể nhận không?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Có, vẫn chưa quá tám lạng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Không, đã quá tám lạng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Không, còn thiếu hơn hai lạng."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Có, vẫn chưa quá tám lạng.",
+            "feedbackVi": "“Khoảng” và “tầm” đều chỉ lượng ước chừng. “Tối đa” cho biết mức không được vượt quá."
+          },
+          "vocabRefs": [
+            "voc_bao_ngu_ce9c9395",
+            "voc_hai_sam_2cfef26f",
+            "voc_ca_thu_a4641bde",
+            "voc_ca_ngu_f7090159",
+            "voc_ca_mu_990e4478",
+            "voc_ca_song_54b6fae2",
+            "voc_ca_chim_4ef0dbc2",
+            "voc_ca_hong_108b32f5",
+            "voc_ca_trich_a776fa43"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_hl_l2_seafood_market/P005",
+      "theme": "Tươi sống và chế biến",
+      "mode": "Tái tạo",
+      "learningOutcome": "Hỏi hải sản còn sống hay đã ướp đá.",
+      "newVocabIds": [
+        "voc_ca_com_e1e49842",
+        "voc_ca_chem_5465696e",
+        "voc_ca_bop_04a0e400",
+        "voc_ca_duoi_ad5ef19b",
+        "voc_ca_bien_2faa7323",
+        "voc_gia_theo_mua_48d9aa11",
+        "voc_chung_643a8e6c",
+        "voc_xap_xi_e72775a9"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tươi sống và chế biến",
+          "learningOutcome": "Hỏi hải sản còn sống hay đã ướp đá.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tươi sống và chế biến; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị ơi, cua trong rổ còn sống không ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cua trong rổ còn sống. Mực trên khay kia thì ướp đá rồi."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Thế chị cho em xem cua trong rổ nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ca_com_e1e49842",
+            "voc_ca_chem_5465696e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Hỏi hải sản còn sống hay đã ướp đá.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tươi sống và chế biến; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "“Còn sống” nêu trạng thái của con vật. “Ướp đá” là cách giữ lạnh hàng."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: cá cơm, cá chẽm, cá bớp, cá đuối, cá biển, giá theo mùa, chừng, xấp xỉ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ca_com_e1e49842",
+            "voc_ca_chem_5465696e",
+            "voc_ca_bop_04a0e400",
+            "voc_ca_duoi_ad5ef19b",
+            "voc_ca_bien_2faa7323",
+            "voc_gia_theo_mua_48d9aa11",
+            "voc_chung_643a8e6c",
+            "voc_xap_xi_e72775a9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Hỏi hải sản còn sống hay đã ướp đá.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tươi sống và chế biến; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị ơi, cua trong rổ còn sống không ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cua trong rổ còn sống. Mực trên khay kia thì ướp đá rồi."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Thế chị cho em xem cua trong rổ nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Hải sản nào được giữ trên đá?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cả cua và mực"
+              },
+              {
+                "id": "o2",
+                "textVi": "Mực"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cua"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mực",
+            "feedbackVi": "Người bán phân biệt cua còn sống và mực đã ướp đá."
+          },
+          "vocabRefs": [
+            "voc_ca_com_e1e49842",
+            "voc_ca_chem_5465696e",
+            "voc_ca_bop_04a0e400",
+            "voc_ca_duoi_ad5ef19b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Hỏi hải sản còn sống hay đã ướp đá.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tươi sống và chế biến; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị ơi, cua trong rổ còn sống không ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cua trong rổ còn sống. Mực trên khay kia thì ướp đá rồi."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Cua trong rổ còn sống. Mực trên khay kia thì ướp đá rồi.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị ơi, cua trong rổ còn sống không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Tôm này còn sống hay đã ướp đá rồi ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Thế chị cho em xem cua trong rổ nhé."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Thế chị cho em xem cua trong rổ nhé.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Thế chị cho em xem cua trong rổ nhé.”"
+          },
+          "vocabRefs": [
+            "voc_ca_chem_5465696e",
+            "voc_ca_bop_04a0e400",
+            "voc_ca_duoi_ad5ef19b",
+            "voc_ca_bien_2faa7323"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Hỏi hải sản còn sống hay đã ướp đá.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tươi sống và chế biến; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu đổi sang tôm và muốn biết tôm còn sống hay đã ướp đá, em hỏi gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tôm này còn sống hay đã ướp đá rồi ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị hấp tôm trong bao lâu ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Tôm này bán bao nhiêu tiền một cân ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tôm này còn sống hay đã ướp đá rồi ạ?",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Tôm này còn sống hay đã ướp đá rồi ạ?”"
+          },
+          "vocabRefs": [
+            "voc_ca_bop_04a0e400",
+            "voc_ca_duoi_ad5ef19b",
+            "voc_ca_bien_2faa7323",
+            "voc_gia_theo_mua_48d9aa11"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Hỏi hải sản còn sống hay đã ướp đá.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tươi sống và chế biến; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Em muốn xem đúng khay mực ướp đá. Em hỏi chị chỉ chỗ thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị chỉ giúp em chỗ nướng mực với ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị chỉ giúp em khay mực ướp đá với ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị chỉ giúp em rổ cua còn sống với ạ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chị chỉ giúp em khay mực ướp đá với ạ.",
+            "feedbackVi": "“Còn sống” nêu trạng thái của con vật. “Ướp đá” là cách giữ lạnh hàng."
+          },
+          "vocabRefs": [
+            "voc_ca_com_e1e49842",
+            "voc_ca_chem_5465696e",
+            "voc_ca_bop_04a0e400",
+            "voc_ca_duoi_ad5ef19b",
+            "voc_ca_bien_2faa7323",
+            "voc_gia_theo_mua_48d9aa11",
+            "voc_chung_643a8e6c",
+            "voc_xap_xi_e72775a9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_hl_l2_seafood_market/P006",
+      "theme": "Tươi sống và chế biến",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Chọn món và xác nhận cách chế biến.",
+      "newVocabIds": [
+        "voc_uoc_luong_835fe737",
+        "voc_vay_d6e4e6e5",
+        "voc_vay_ca_7d50d04f",
+        "voc_mang_ca_e422d950",
+        "voc_vay_ca_c717ff10",
+        "voc_xuong_ca_bafaf1bd",
+        "voc_thit_ca_96b9b29e",
+        "voc_tho_thit_9e17f9b9"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tươi sống và chế biến",
+          "learningOutcome": "Chọn món và xác nhận cách chế biến.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tươi sống và chế biến; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mực này chị hấp hay nướng được ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cả hai đều được. Nếu nướng, chị có thể làm cay hoặc không cay."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Chị nướng mực không cay giúp em nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_uoc_luong_835fe737",
+            "voc_vay_d6e4e6e5"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Chọn món và xác nhận cách chế biến.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tươi sống và chế biến; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "“Hấp” và “nướng” là hai cách nấu. Nói thêm “không cay” khi đó là yêu cầu của khách."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: ước lượng, vảy, vảy cá, mang cá, vây cá, xương cá, thịt cá, thớ thịt."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_uoc_luong_835fe737",
+            "voc_vay_d6e4e6e5",
+            "voc_vay_ca_7d50d04f",
+            "voc_mang_ca_e422d950",
+            "voc_vay_ca_c717ff10",
+            "voc_xuong_ca_bafaf1bd",
+            "voc_thit_ca_96b9b29e",
+            "voc_tho_thit_9e17f9b9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Chọn món và xác nhận cách chế biến.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tươi sống và chế biến; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mực này chị hấp hay nướng được ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cả hai đều được. Nếu nướng, chị có thể làm cay hoặc không cay."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Chị nướng mực không cay giúp em nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Người bán cần làm món gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mực nướng cay"
+              },
+              {
+                "id": "o2",
+                "textVi": "Mực hấp không cay"
+              },
+              {
+                "id": "o3",
+                "textVi": "Mực nướng không cay"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mực nướng không cay",
+            "feedbackVi": "Đơn gồm cách nấu và yêu cầu không cay."
+          },
+          "vocabRefs": [
+            "voc_uoc_luong_835fe737",
+            "voc_vay_d6e4e6e5",
+            "voc_vay_ca_7d50d04f",
+            "voc_mang_ca_e422d950"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Chọn món và xác nhận cách chế biến.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tươi sống và chế biến; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mực này chị hấp hay nướng được ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Cả hai đều được. Nếu nướng, chị có thể làm cay hoặc không cay."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Cả hai đều được. Nếu nướng, chị có thể làm cay hoặc không cay.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị nướng mực không cay giúp em nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mực này chị hấp hay nướng được ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị hấp cả mực lẫn tôm giúp em nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chị nướng mực không cay giúp em nhé.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Chị nướng mực không cay giúp em nhé.”"
+          },
+          "vocabRefs": [
+            "voc_vay_d6e4e6e5",
+            "voc_vay_ca_7d50d04f",
+            "voc_mang_ca_e422d950",
+            "voc_vay_ca_c717ff10"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Chọn món và xác nhận cách chế biến.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tươi sống và chế biến; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu khách muốn hấp cả mực lẫn tôm, khách nói thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị nướng cả mực lẫn tôm giúp em nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị hấp cả mực lẫn tôm giúp em nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị hấp tôm rồi nướng mực giúp em nhé."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chị hấp cả mực lẫn tôm giúp em nhé.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Chị hấp cả mực lẫn tôm giúp em nhé.”"
+          },
+          "vocabRefs": [
+            "voc_vay_ca_7d50d04f",
+            "voc_mang_ca_e422d950",
+            "voc_vay_ca_c717ff10",
+            "voc_xuong_ca_bafaf1bd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Chọn món và xác nhận cách chế biến.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa Tươi sống và chế biến; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chị đọc lại “mực nướng cay”. Em cần món nướng không cay. Em sửa thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị đổi sang hấp cay giúp em ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vẫn cay ạ, chị nướng thêm giúp em."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vẫn nướng ạ, nhưng chị làm không cay giúp em."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Vẫn nướng ạ, nhưng chị làm không cay giúp em.",
+            "feedbackVi": "“Hấp” và “nướng” là hai cách nấu. Nói thêm “không cay” khi đó là yêu cầu của khách."
+          },
+          "vocabRefs": [
+            "voc_uoc_luong_835fe737",
+            "voc_vay_d6e4e6e5",
+            "voc_vay_ca_7d50d04f",
+            "voc_mang_ca_e422d950",
+            "voc_vay_ca_c717ff10",
+            "voc_xuong_ca_bafaf1bd",
+            "voc_thit_ca_96b9b29e",
+            "voc_tho_thit_9e17f9b9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_hl_l2_seafood_market/P007",
+      "theme": "So sánh giá",
+      "mode": "Tái tạo",
+      "learningOutcome": "So sánh các mức giá theo cùng đơn vị.",
+      "newVocabIds": [
+        "voc_tuoi_song_be2fa90a",
+        "voc_dong_lanh_4a6948c0",
+        "voc_uop_da_eb595092",
+        "voc_de_lanh_d4850006",
+        "voc_uoc_chung_736fd192",
+        "voc_con_song_b108f149",
+        "voc_da_chet_6d4cddd7",
+        "voc_tanh_092855d0"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "So sánh giá",
+          "learningOutcome": "So sánh các mức giá theo cùng đơn vị.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa So sánh giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôm sú và ghẹ xanh bao nhiêu một cân hả chị?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Tôm sú ba trăm nghìn một cân, ghẹ xanh bốn trăm nghìn một cân."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy một cân tôm sú rẻ hơn một cân ghẹ xanh ạ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tuoi_song_be2fa90a",
+            "voc_dong_lanh_4a6948c0"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "So sánh các mức giá theo cùng đơn vị.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa So sánh giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "So sánh giá cho cùng một đơn vị. Khi quy nửa cân về một cân, nhân giá lên hai."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: tươi sống, đông lạnh, ướp đá, để lạnh, ước chừng, còn sống, đã chết, tanh."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tuoi_song_be2fa90a",
+            "voc_dong_lanh_4a6948c0",
+            "voc_uop_da_eb595092",
+            "voc_de_lanh_d4850006",
+            "voc_uoc_chung_736fd192",
+            "voc_con_song_b108f149",
+            "voc_da_chet_6d4cddd7",
+            "voc_tanh_092855d0"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "So sánh các mức giá theo cùng đơn vị.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa So sánh giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôm sú và ghẹ xanh bao nhiêu một cân hả chị?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Tôm sú ba trăm nghìn một cân, ghẹ xanh bốn trăm nghìn một cân."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy một cân tôm sú rẻ hơn một cân ghẹ xanh ạ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Hai mức giá chênh nhau bao nhiêu một cân?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một trăm nghìn đồng"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai trăm nghìn đồng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ba trăm nghìn đồng"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Một trăm nghìn đồng",
+            "feedbackVi": "So sánh hai giá cho cùng một cân."
+          },
+          "vocabRefs": [
+            "voc_tuoi_song_be2fa90a",
+            "voc_dong_lanh_4a6948c0",
+            "voc_uop_da_eb595092",
+            "voc_de_lanh_d4850006"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "So sánh các mức giá theo cùng đơn vị.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa So sánh giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Tôm sú và ghẹ xanh bao nhiêu một cân hả chị?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Tôm sú ba trăm nghìn một cân, ghẹ xanh bốn trăm nghìn một cân."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Tôm sú ba trăm nghìn một cân, ghẹ xanh bốn trăm nghìn một cân.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Quầy kia rẻ hơn, một cân là ba trăm tám mươi nghìn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vậy một cân tôm sú rẻ hơn một cân ghẹ xanh ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tôm sú và ghẹ xanh bao nhiêu một cân hả chị?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Vậy một cân tôm sú rẻ hơn một cân ghẹ xanh ạ.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Vậy một cân tôm sú rẻ hơn một cân ghẹ xanh ạ.”"
+          },
+          "vocabRefs": [
+            "voc_dong_lanh_4a6948c0",
+            "voc_uop_da_eb595092",
+            "voc_de_lanh_d4850006",
+            "voc_uoc_chung_736fd192"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "So sánh các mức giá theo cùng đơn vị.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa So sánh giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Quầy khác bán ghẹ 190.000 đồng/nửa cân. Với cùng một cân, quầy nào bán ghẹ rẻ hơn quầy này?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Quầy này rẻ hơn, một cân là bốn trăm nghìn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai quầy bán cùng giá một cân."
+              },
+              {
+                "id": "o3",
+                "textVi": "Quầy kia rẻ hơn, một cân là ba trăm tám mươi nghìn."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Quầy kia rẻ hơn, một cân là ba trăm tám mươi nghìn.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Quầy kia rẻ hơn, một cân là ba trăm tám mươi nghìn.”"
+          },
+          "vocabRefs": [
+            "voc_uop_da_eb595092",
+            "voc_de_lanh_d4850006",
+            "voc_uoc_chung_736fd192",
+            "voc_con_song_b108f149"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "So sánh các mức giá theo cùng đơn vị.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa So sánh giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Giá một cân là 300.000 đồng. Nửa cân có giá bao nhiêu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một trăm năm mươi nghìn"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai trăm nghìn"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ba trăm nghìn"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Một trăm năm mươi nghìn",
+            "feedbackVi": "So sánh giá cho cùng một đơn vị. Khi quy nửa cân về một cân, nhân giá lên hai."
+          },
+          "vocabRefs": [
+            "voc_tuoi_song_be2fa90a",
+            "voc_dong_lanh_4a6948c0",
+            "voc_uop_da_eb595092",
+            "voc_de_lanh_d4850006",
+            "voc_uoc_chung_736fd192",
+            "voc_con_song_b108f149",
+            "voc_da_chet_6d4cddd7",
+            "voc_tanh_092855d0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_hl_l2_seafood_market/P008",
+      "theme": "So sánh giá",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Chốt đơn trong ngân sách với giá theo cân.",
+      "newVocabIds": [
+        "voc_mui_tanh_74c6d18f",
+        "voc_mat_ca_3fda69ed",
+        "voc_be_de3484d2",
+        "voc_be_ca_57d3932a",
+        "voc_nuong_1b86f87f",
+        "voc_khoang_0db5ee7f",
+        "voc_lam_sach_1d5a93c7",
+        "voc_tam_59b200f3",
+        "voc_gia_tham_khao_2b994da7"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "So sánh giá",
+          "learningOutcome": "Chốt đơn trong ngân sách với giá theo cân.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa So sánh giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị ơi, mực hôm nay bao nhiêu một cân ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Hai trăm bốn mươi nghìn một cân. Nửa cân là một trăm hai mươi nghìn."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em có một trăm ba mươi nghìn. Chị cân cho em đúng nửa cân nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_mui_tanh_74c6d18f",
+            "voc_mat_ca_3fda69ed"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Chốt đơn trong ngân sách với giá theo cân.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa So sánh giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Trước khi đồng ý, nhắc lại loại hàng, lượng và tổng giá. Đọc các cụm số như “bốn lạng tám” và “một trăm hai mươi nghìn”, để ý dấu thanh trong chữ."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: mùi tanh, mắt cá, bể, bể cá, nướng, khoảng, làm sạch, tầm, giá tham khảo."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_mui_tanh_74c6d18f",
+            "voc_mat_ca_3fda69ed",
+            "voc_be_de3484d2",
+            "voc_be_ca_57d3932a",
+            "voc_nuong_1b86f87f",
+            "voc_khoang_0db5ee7f",
+            "voc_lam_sach_1d5a93c7",
+            "voc_tam_59b200f3",
+            "voc_gia_tham_khao_2b994da7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Chốt đơn trong ngân sách với giá theo cân.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa So sánh giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị ơi, mực hôm nay bao nhiêu một cân ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Hai trăm bốn mươi nghìn một cân. Nửa cân là một trăm hai mươi nghìn."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em có một trăm ba mươi nghìn. Chị cân cho em đúng nửa cân nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khách còn dư bao nhiêu sau khi trả tiền mực?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ba mươi nghìn đồng"
+              },
+              {
+                "id": "o2",
+                "textVi": "Mười nghìn đồng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai mươi nghìn đồng"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mười nghìn đồng",
+            "feedbackVi": "Lấy 130.000 đồng trừ 120.000 đồng."
+          },
+          "vocabRefs": [
+            "voc_mui_tanh_74c6d18f",
+            "voc_mat_ca_3fda69ed",
+            "voc_be_de3484d2",
+            "voc_be_ca_57d3932a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Chốt đơn trong ngân sách với giá theo cân.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa So sánh giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chị ơi, mực hôm nay bao nhiêu một cân ạ?"
+            },
+            {
+              "speakerId": "co_lan",
+              "textVi": "Hai trăm bốn mươi nghìn một cân. Nửa cân là một trăm hai mươi nghìn."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Hai trăm bốn mươi nghìn một cân. Nửa cân là một trăm hai mươi nghìn.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị ơi, mực hôm nay bao nhiêu một cân ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị cân cho em bốn lạng thôi ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em có một trăm ba mươi nghìn. Chị cân cho em đúng nửa cân nhé."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Em có một trăm ba mươi nghìn. Chị cân cho em đúng nửa cân nhé.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Em có một trăm ba mươi nghìn. Chị cân cho em đúng nửa cân nhé.”"
+          },
+          "vocabRefs": [
+            "voc_mat_ca_3fda69ed",
+            "voc_be_de3484d2",
+            "voc_be_ca_57d3932a",
+            "voc_nuong_1b86f87f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Chốt đơn trong ngân sách với giá theo cân.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa So sánh giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu giá mới là 280.000 đồng một cân và ngân sách vẫn 130.000 đồng, em chọn lượng nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị cân cho em bốn lạng thôi ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị cân cho em đúng nửa cân ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị cân cho em sáu lạng ạ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chị cân cho em bốn lạng thôi ạ.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Chị cân cho em bốn lạng thôi ạ.”"
+          },
+          "vocabRefs": [
+            "voc_be_de3484d2",
+            "voc_be_ca_57d3932a",
+            "voc_nuong_1b86f87f",
+            "voc_khoang_0db5ee7f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết: Chọn hải sản tươi sống",
+          "learningOutcome": "Xem kết quả của các hoạt động đã hoàn thành.",
+          "visual": {
+            "sceneAssetId": "scene_seafood_market",
+            "description": "Brief minh họa So sánh giá; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "khách"
+              },
+              {
+                "id": "co_lan",
+                "role": "người bán"
+              }
+            ],
+            "props": [
+              "prop_seafood_basket",
+              "prop_scale"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "scorePct": null,
+          "actualScore": null,
+          "passed": null,
+          "messageVi": "Kết quả hiện khi hệ thống nhận được điểm hợp lệ từ các hoạt động."
+        }
+      ]
+    }
+  ]
+}

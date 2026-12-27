@@ -1,0 +1,3442 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_cul_l2_proverbs_idioms",
+    "arcId": "arc_culture_literature",
+    "parentId": "node_cul_l1_tet_holiday",
+    "layer": 2,
+    "cefrLevel": "C1",
+    "accessTier": "PRO",
+    "passThresholdPct": 80,
+    "titleVi": "Thành ngữ 4 chữ trong giao tiếp hàng ngày",
+    "plannedSessions": 12,
+    "plannedSlides": 72,
+    "plannedNewVocabulary": 96,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Hoãn bản thu; bài đọc dùng văn bản và dấu ngắt gợi ý.",
+    "visuals": "Mô tả cảnh và vai thoại dùng để biên soạn. Chưa gắn asset.",
+    "translation": "Bản nháp tiếng Việt.",
+    "assessment": "Câu có đáp án định sẵn có điểm dự kiến. Bài thực hành mở dùng tiêu chí tự kiểm. Trang kết quả không cộng điểm.",
+    "runtimeAlignment": "Đã duyệt bản biên soạn tiếng Việt ở cấp node. Còn chờ ánh xạ runtime và kiểm thử tích hợp.",
+    "scope": "Các tình huống biên tập và hội thoại trong bài là hư cấu. Các thành ngữ và tục ngữ được phân tích trong ngữ cảnh cụ thể.",
+    "vocabulary": "Danh sách dùng mã mục từ theo phiên của catalog. Một số mục có thể được gặp sớm ở mức tiếp nhận."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_cul_l2_proverbs_idioms/P001",
+      "theme": "Nghĩa đen và nghĩa bóng",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt nghĩa trực tiếp, nghĩa bóng và ý định của người nói.",
+      "newVocabIds": [
+        "voc_thanh_ngu_13497ea1",
+        "voc_tuc_ngu_e63b5f9b",
+        "voc_nghia_den_e1a88360",
+        "voc_nghia_bong_5ac97870",
+        "voc_ham_y_62e0ab3f",
+        "voc_ngu_y_4454b3e6",
+        "voc_an_du_0fa3646d",
+        "voc_hoan_du_f462914a"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hình ảnh và hàm ý",
+          "learningOutcome": "Phân biệt nghĩa trực tiếp, nghĩa bóng và ý định của người nói.",
+          "visual": {
+            "description": "Nhóm biên tập so một câu kể cảnh sân ngập với lời nhắc về hạn nộp.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Trong cảnh sân ngập, “nước đã đến chân” có nghĩa đen. Khi bàn việc làm sát hạn, cách nói cố định “nước đến chân mới nhảy” có nghĩa bóng, thường ngụ ý chê sự trì hoãn."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Còn tục ngữ thường nêu nhận xét hay bài học. Khi chú giải, đừng gắn nhãn ẩn dụ hoặc hoán dụ chỉ vì có hình ảnh; hãy chỉ ra hàm ý trong cuộc nói chuyện trước."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_thanh_ngu_13497ea1",
+            "voc_tuc_ngu_e63b5f9b",
+            "voc_nghia_den_e1a88360",
+            "voc_nghia_bong_5ac97870",
+            "voc_ham_y_62e0ab3f",
+            "voc_ngu_y_4454b3e6",
+            "voc_an_du_0fa3646d",
+            "voc_hoan_du_f462914a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc hàm ý",
+          "learningOutcome": "Đọc hàm ý.",
+          "visual": {
+            "description": "Nhóm biên tập so một câu kể cảnh sân ngập với lời nhắc về hạn nộp.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Trong cảnh sân ngập, “nước đã đến chân” có nghĩa đen. Khi bàn việc làm sát hạn, thành ngữ “nước đến chân mới nhảy” có nghĩa bóng, ngụ ý chê sự trì hoãn."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Còn tục ngữ thường nêu nhận xét hay bài học. Khi chú giải, đừng gắn nhãn ẩn dụ hoặc hoán dụ chỉ vì có hình ảnh; hãy chỉ ra hàm ý trong cuộc nói chuyện trước."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong lời nhắc về hạn nộp, người nói có ý gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phê bình việc đợi sát hạn mới làm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Kể lại thời điểm sân ngập."
+              },
+              {
+                "id": "o3",
+                "textVi": "Khuyên nhảy qua một vũng nước."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Phê bình việc đợi sát hạn mới làm.",
+            "feedbackVi": "Hạn nộp là dữ kiện quyết định cách đọc nghĩa bóng."
+          },
+          "vocabRefs": [
+            "voc_nghia_bong_5ac97870"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi sang nghĩa đen",
+          "learningOutcome": "Đổi sang nghĩa đen.",
+          "visual": {
+            "description": "Nhóm biên tập so một câu kể cảnh sân ngập với lời nhắc về hạn nộp.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào thực sự kể chuyện nước chạm chân?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đợi tối hạn nộp mới bắt tay làm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mưa to làm sân ngập, nước dâng đến mắt cá."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lần sau đừng nước đến chân mới nhảy nữa."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mưa to làm sân ngập, nước dâng đến mắt cá.",
+            "feedbackVi": "Câu kể có mưa, sân ngập và mực nước quan sát được."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P001-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Thử thay nghĩa bóng bằng lời thường",
+          "learningOutcome": "Thử thay nghĩa bóng bằng lời thường.",
+          "visual": {
+            "description": "Nhóm biên tập so một câu kể cảnh sân ngập với lời nhắc về hạn nộp.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_thanh_ngu_13497ea1"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đặt “nước đến chân mới nhảy” cạnh “đợi sát hạn mới bắt đầu”. Đọc câu có thành ngữ một lần, rồi thay bằng lời thường và nghe mức độ phê bình thay đổi thế nào."
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giải thích bằng lời thường",
+          "learningOutcome": "Giải thích bằng lời thường.",
+          "visual": {
+            "description": "Nhóm biên tập so một câu kể cảnh sân ngập với lời nhắc về hạn nộp.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nói vì sao cụm “nước đến chân mới nhảy” có thể nghe như lời trách trong nhóm làm bài.",
+            "sampleResponseVi": "Người nói trách nhóm trì hoãn đến sát hạn mới bắt đầu. Hình ảnh nước dâng gợi tình thế gấp gáp.",
+            "rubricVi": [
+              "Nêu sự trì hoãn.",
+              "Dựa vào hạn nộp đã nêu."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Phân biệt nghĩa trực tiếp, nghĩa bóng và ý định của người nói.",
+          "visual": {
+            "description": "Nhóm biên tập so một câu kể cảnh sân ngập với lời nhắc về hạn nộp.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hai tin nhắn đều dùng “nước đến chân”: một người báo nước đang tràn vào sân, người kia phàn nàn nhóm chưa soạn báo cáo sát giờ nộp. Viết hai lời giải thích và nêu dấu hiệu phân biệt.",
+            "rubricVi": [
+              "Giải thích được nghĩa đen và nghĩa bóng.",
+              "Nêu một dấu hiệu ngữ cảnh cụ thể."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Tin thứ nhất báo nước thật đang dâng. Tin thứ hai dùng hình ảnh nước dâng để chê nhóm chỉ hành động khi sắp hết hạn; người nói nhắc báo cáo và giờ nộp."
+          },
+          "vocabRefs": [
+            "voc_thanh_ngu_13497ea1",
+            "voc_nghia_den_e1a88360",
+            "voc_nghia_bong_5ac97870",
+            "voc_ngu_y_4454b3e6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_cul_l2_proverbs_idioms/P002",
+      "theme": "Nghĩa đen và nghĩa bóng",
+      "mode": "Tái tạo",
+      "learningOutcome": "Khôi phục nghĩa và sắc thái qua sự kiện cụ thể.",
+      "newVocabIds": [
+        "voc_so_sanh_ngam_fe152f66",
+        "voc_hinh_anh_tuong_trung_ab852f47",
+        "voc_loi_ran_544bef6a",
+        "voc_bai_hoc_bd5cf4b2",
+        "voc_kinh_nghiem_song_0fa63dd0",
+        "voc_ung_xu_d59cf962",
+        "voc_ngu_canh_e059f2fd",
+        "voc_cach_dung_c88ce8fa"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hình ảnh tượng trưng trong lời nhận xét",
+          "learningOutcome": "Khôi phục nghĩa và sắc thái qua sự kiện cụ thể.",
+          "visual": {
+            "description": "Hai bạn biên tập lời nhận xét về một dự án mở đầu rầm rộ nhưng kết thúc qua loa.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Chị viết “đầu voi đuôi chuột”. Hình ảnh tượng trưng phóng đại chênh lệch giữa đầu và cuối; cách dùng ở đây là một sự so sánh ngầm, có ý chê."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Em sẽ dựa vào ngữ cảnh để diễn giải. Trong đoạn này, người nói đang nhận xét hiệu quả một việc, không nêu lời răn chung về cách ứng xử."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_so_sanh_ngam_fe152f66",
+            "voc_hinh_anh_tuong_trung_ab852f47",
+            "voc_loi_ran_544bef6a",
+            "voc_bai_hoc_bd5cf4b2",
+            "voc_kinh_nghiem_song_0fa63dd0",
+            "voc_ung_xu_d59cf962",
+            "voc_ngu_canh_e059f2fd",
+            "voc_cach_dung_c88ce8fa"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P002-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tái tạo nghĩa",
+          "learningOutcome": "Tái tạo nghĩa.",
+          "visual": {
+            "description": "Hai bạn biên tập lời nhận xét về một dự án mở đầu rầm rộ nhưng kết thúc qua loa.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Chị viết “đầu voi đuôi chuột”. Hình ảnh tượng trưng phóng đại chênh lệch giữa đầu và cuối; cách dùng ở đây là một sự so sánh ngầm, có ý chê."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Em sẽ dựa vào ngữ cảnh để diễn giải. Đây không phải lời răn về ứng xử hay một bài học được nêu trọn câu; nó nhận xét một việc dựa trên kinh nghiệm sống."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cụm trên nhận xét điều gì trong câu chuyện?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dự án dùng hai con vật làm biểu trưng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Kết thúc tốt hơn cả dự kiến ban đầu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mở đầu rầm rộ rồi kết thúc qua loa."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mở đầu rầm rộ rồi kết thúc qua loa.",
+            "feedbackVi": "Hai hình ảnh tạo chênh lệch, tương ứng đầu dự án và cuối dự án."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi mức độ phê bình",
+          "learningOutcome": "Đổi mức độ phê bình.",
+          "visual": {
+            "description": "Hai bạn biên tập lời nhận xét về một dự án mở đầu rầm rộ nhưng kết thúc qua loa.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu viết báo cáo mô tả trung tính, câu nào giữ ý mà đổi sắc thái?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dự án khởi động với nhiều hoạt động, nhưng phần tổng kết còn sơ sài."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dự án thật đầu voi đuôi chuột, không thể chấp nhận."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đầu dự án có hình voi và cuối dự án có hình chuột."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dự án khởi động với nhiều hoạt động, nhưng phần tổng kết còn sơ sài.",
+            "feedbackVi": "Câu mô tả nêu hiện tượng cụ thể, giảm sức chê của thành ngữ."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P002-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tìm nhịp hai vế",
+          "learningOutcome": "Tìm nhịp hai vế.",
+          "visual": {
+            "description": "Hai bạn biên tập lời nhận xét về một dự án mở đầu rầm rộ nhưng kết thúc qua loa.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “đầu voi / đuôi chuột” thành hai nhóm hai tiếng. Vế đầu gợi quy mô lớn; vế sau gợi phần kết nhỏ và không tương xứng."
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giải thích hình ảnh đối lập",
+          "learningOutcome": "Giải thích hình ảnh đối lập.",
+          "visual": {
+            "description": "Hai bạn biên tập lời nhận xét về một dự án mở đầu rầm rộ nhưng kết thúc qua loa.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nói hai vế hình ảnh tương ứng với phần nào của công việc.",
+            "sampleResponseVi": "“Đầu voi” gợi phần khởi động lớn, “đuôi chuột” gợi phần kết nhỏ và thiếu tương xứng.",
+            "rubricVi": [
+              "Giải thích cả hai phần.",
+              "Giữ ý chênh lệch."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Khôi phục nghĩa và sắc thái qua sự kiện cụ thể.",
+          "visual": {
+            "description": "Hai bạn biên tập lời nhận xét về một dự án mở đầu rầm rộ nhưng kết thúc qua loa.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dự án quảng bá lớn lúc khởi động, sau đó chỉ hủy phần tổng kết vì thiếu người. Viết câu nhận xét cho nhóm bạn và câu cho biên bản. Giải thích vì sao câu biên bản cần dè dặt.",
+            "rubricVi": [
+              "Chọn mức phê bình theo người đọc.",
+              "Tách hàm ý đánh giá khỏi thông tin đã biết."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Với bạn có thể nói “phần kết hơi đầu voi đuôi chuột”. Trong biên bản, viết “hoạt động tổng kết bị hủy vì thiếu người”. Câu sau giới hạn vào sự việc có căn cứ."
+          },
+          "vocabRefs": [
+            "voc_loi_ran_544bef6a",
+            "voc_bai_hoc_bd5cf4b2",
+            "voc_kinh_nghiem_song_0fa63dd0",
+            "voc_ung_xu_d59cf962",
+            "voc_ngu_canh_e059f2fd"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_cul_l2_proverbs_idioms/P003",
+      "theme": "Nghĩa đen và nghĩa bóng",
+      "mode": "Biến đổi",
+      "learningOutcome": "Biến đổi cách diễn đạt mà giữ lời khuyên về người đi trước.",
+      "newVocabIds": [
+        "voc_cum_co_dinh_cbb2a78e",
+        "voc_cach_noi_39ba3028",
+        "voc_cach_dien_dat_ad57f088",
+        "voc_loi_khuyen_0c299312",
+        "voc_ton_ti_da541584",
+        "voc_doi_nhan_xu_the_246c9402",
+        "voc_an_qua_nho_ke_trong_cay_704c642e",
+        "voc_uong_nuoc_nho_nguon_58761eb0"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi người nghe cho lời nhắc nhớ ơn",
+          "learningOutcome": "Biến đổi cách diễn đạt mà giữ lời khuyên về người đi trước.",
+          "visual": {
+            "description": "Hai biên tập viên viết lời cảm ơn cho chương trình đọc sách.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "“Ăn quả nhớ kẻ trồng cây” và “uống nước nhớ nguồn” là hai câu tục ngữ dùng cách nói theo cụm cố định để nhắc về đối nhân xử thế."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Cách diễn đạt có thể đổi theo người nghe. Dù mức tôn ti giữa các vai khác nhau, cách nói trong lời cảm ơn vẫn cần chỉ ra ai đã góp công và góp việc gì. Khi dùng các câu ấy làm lời khuyên, mình nên gắn lời cảm ơn với hành động cụ thể của người đã góp công."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cum_co_dinh_cbb2a78e",
+            "voc_cach_noi_39ba3028",
+            "voc_cach_dien_dat_ad57f088",
+            "voc_loi_khuyen_0c299312",
+            "voc_ton_ti_da541584",
+            "voc_doi_nhan_xu_the_246c9402",
+            "voc_an_qua_nho_ke_trong_cay_704c642e",
+            "voc_uong_nuoc_nho_nguon_58761eb0"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lời khuyên",
+          "learningOutcome": "Đọc lời khuyên.",
+          "visual": {
+            "description": "Hai biên tập viên viết lời cảm ơn cho chương trình đọc sách.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "“Ăn quả nhớ kẻ trồng cây” và “uống nước nhớ nguồn” là hai câu tục ngữ dùng cách nói theo cụm cố định để nhắc về đối nhân xử thế."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Cách diễn đạt có thể đổi theo người nghe. Dù mức tôn ti giữa các vai khác nhau, cách nói trong lời cảm ơn vẫn cần chỉ ra ai đã góp công và góp việc gì."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Hai câu cùng nhắc điều gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chỉ ăn quả do mình tự trồng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhớ người tạo dựng điều mình đang hưởng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Luôn dành nước cho người đến sau."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nhớ người tạo dựng điều mình đang hưởng.",
+            "feedbackVi": "Trong lời cảm ơn, trái quả hay nguồn nước tượng trưng cho kết quả và người tạo dựng."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi người nghe",
+          "learningOutcome": "Đổi người nghe.",
+          "visual": {
+            "description": "Hai biên tập viên viết lời cảm ơn cho chương trình đọc sách.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu nói với bạn cùng nhóm, cách nào giữ ý mà bớt nghi thức?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trò xin kính trình hội đồng nghi lễ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phải nhớ mang nước về cho người trồng cây."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình nhớ cảm ơn các bạn khóa trước đã xây tủ sách nhé."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mình nhớ cảm ơn các bạn khóa trước đã xây tủ sách nhé.",
+            "feedbackVi": "Câu nhắc trực tiếp giữ ý biết ơn, xưng hô hợp với bạn cùng nhóm."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P003-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Khoanh phần nói về nguồn gốc",
+          "learningOutcome": "Khoanh phần nói về nguồn gốc.",
+          "visual": {
+            "description": "Hai biên tập viên viết lời cảm ơn cho chương trình đọc sách.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “uống nước / nhớ nguồn” bằng hai cụm hai tiếng. Chỉ ra vế nào gợi việc được hưởng và vế nào hướng đến người đã gây dựng."
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chuyển sang phát biểu trang trọng",
+          "learningOutcome": "Chuyển sang phát biểu trang trọng.",
+          "visual": {
+            "description": "Hai biên tập viên viết lời cảm ơn cho chương trình đọc sách.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết một câu cảm ơn người gây dựng tủ sách, nói rõ việc họ đã làm.",
+            "sampleResponseVi": "Chúng em xin cảm ơn các anh chị khóa trước đã gây dựng tủ sách để những khóa sau có chỗ đọc và mượn sách.",
+            "rubricVi": [
+              "Xưng hô phù hợp.",
+              "Nêu việc người đi trước đã làm."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Biến đổi cách diễn đạt mà giữ lời khuyên về người đi trước.",
+          "visual": {
+            "description": "Hai biên tập viên viết lời cảm ơn cho chương trình đọc sách.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thư cảm ơn gửi người xây tủ sách; tin nhắn cho bạn nhắc ghi nguồn sách do khóa trước tặng. Diễn đạt chung ý “uống nước nhớ nguồn” trong hai giọng.",
+            "rubricVi": [
+              "Giữ ý ghi nhận người góp công.",
+              "Đổi xưng hô và độ trang trọng theo người nhận."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Kính gửi các anh chị, chúng em xin cảm ơn anh chị đã gây dựng tủ sách. / Bạn ghi thêm sách do khóa trước tặng nhé, để người đọc biết công của các anh chị."
+          },
+          "vocabRefs": [
+            "voc_cach_noi_39ba3028",
+            "voc_loi_khuyen_0c299312",
+            "voc_doi_nhan_xu_the_246c9402",
+            "voc_an_qua_nho_ke_trong_cay_704c642e",
+            "voc_uong_nuoc_nho_nguon_58761eb0"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_cul_l2_proverbs_idioms/P004",
+      "theme": "Cụm cố định",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Chọn cụm cố định theo khó khăn cụ thể.",
+      "newVocabIds": [
+        "voc_co_cong_mai_sat_co_ngay_nen_kim_5e5c1a74",
+        "voc_nuoc_den_chan_moi_nhay_e031e5b9",
+        "voc_co_chi_thi_nen_be7c4fd7",
+        "voc_hoc_thay_khong_tay_hoc_ban_c8930591",
+        "voc_van_su_khoi_dau_nan_6c495363",
+        "voc_la_lanh_dum_la_rach_eba7d4f2",
+        "voc_mot_cay_lam_chang_nen_non_fddfcbd4",
+        "voc_doi_cho_sach_rach_cho_thom_5d7597b7"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc lời khuyên qua việc đang làm",
+          "learningOutcome": "Chọn cụm cố định theo khó khăn cụ thể.",
+          "visual": {
+            "description": "Bảng câu lạc bộ học tập chia các tấm thẻ theo kiên trì, tương trợ và hợp sức.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Thẻ kiên trì có “Có công mài sắt có ngày nên kim”, “Có chí thì nên” và lời động viên “Vạn sự khởi đầu nan”. Thẻ phê bình trì hoãn ghi “Nước đến chân mới nhảy”."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Ở nhóm khác, “Học thầy không tày học bạn” gợi việc học cùng bạn, “Lá lành đùm lá rách” nhấn mạnh giúp đỡ, “Một cây làm chẳng nên non” nhấn mạnh sức nhiều người. “Đói cho sạch rách cho thơm” đặt vào chủ đề giữ phẩm giá khi khó khăn."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_co_cong_mai_sat_co_ngay_nen_kim_5e5c1a74",
+            "voc_nuoc_den_chan_moi_nhay_e031e5b9",
+            "voc_co_chi_thi_nen_be7c4fd7",
+            "voc_hoc_thay_khong_tay_hoc_ban_c8930591",
+            "voc_van_su_khoi_dau_nan_6c495363",
+            "voc_la_lanh_dum_la_rach_eba7d4f2",
+            "voc_mot_cay_lam_chang_nen_non_fddfcbd4",
+            "voc_doi_cho_sach_rach_cho_thom_5d7597b7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P004-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn câu theo trở ngại",
+          "learningOutcome": "Chọn câu theo trở ngại.",
+          "visual": {
+            "description": "Bảng câu lạc bộ học tập chia các tấm thẻ theo kiên trì, tương trợ và hợp sức.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Thẻ kiên trì có “Có công mài sắt có ngày nên kim”, “Có chí thì nên” và lời động viên “Vạn sự khởi đầu nan”. Thẻ phê bình trì hoãn ghi “Nước đến chân mới nhảy”."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Ở nhóm khác, “Học thầy không tày học bạn” gợi việc học cùng bạn, “Lá lành đùm lá rách” nhấn mạnh giúp đỡ, “Một cây làm chẳng nên non” nhấn mạnh sức nhiều người. “Đói cho sạch rách cho thơm” đặt vào chủ đề giữ phẩm giá khi khó khăn."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Người mới tập và đang nản vì khởi đầu khó. Câu nào trực tiếp nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vạn sự khởi đầu nan."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nước đến chân mới nhảy."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lá lành đùm lá rách."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Vạn sự khởi đầu nan.",
+            "feedbackVi": "Câu đầu thừa nhận khó khăn của lúc mới bắt đầu."
+          },
+          "vocabRefs": [
+            "voc_nuoc_den_chan_moi_nhay_e031e5b9",
+            "voc_van_su_khoi_dau_nan_6c495363",
+            "voc_la_lanh_dum_la_rach_eba7d4f2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt hợp sức với tương trợ",
+          "learningOutcome": "Phân biệt hợp sức với tương trợ.",
+          "visual": {
+            "description": "Bảng câu lạc bộ học tập chia các tấm thẻ theo kiên trì, tương trợ và hợp sức.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhóm đã chia việc vì một người không thể làm hết. Câu nào sát ý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đói cho sạch rách cho thơm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Một cây làm chẳng nên non."
+              },
+              {
+                "id": "o3",
+                "textVi": "Học thầy không tày học bạn."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Một cây làm chẳng nên non.",
+            "feedbackVi": "Câu đầu nhấn mạnh kết quả cần nhiều người cùng góp sức."
+          },
+          "vocabRefs": [
+            "voc_hoc_thay_khong_tay_hoc_ban_c8930591",
+            "voc_mot_cay_lam_chang_nen_non_fddfcbd4",
+            "voc_doi_cho_sach_rach_cho_thom_5d7597b7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P004-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc theo ngữ đoạn",
+          "learningOutcome": "Đọc theo ngữ đoạn.",
+          "visual": {
+            "description": "Bảng câu lạc bộ học tập chia các tấm thẻ theo kiên trì, tương trợ và hợp sức.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "“Có công mài sắt / có ngày nên kim” chia thành hai vế. So với “khởi đầu / khó khăn” để thấy nhịp thành ngữ bốn tiếng không áp dụng đồng loạt cho cả câu tục ngữ."
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Diễn giải tránh đánh đồng",
+          "learningOutcome": "Diễn giải tránh đánh đồng.",
+          "visual": {
+            "description": "Bảng câu lạc bộ học tập chia các tấm thẻ theo kiên trì, tương trợ và hợp sức.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "So sánh ngắn hai câu “Có chí thì nên” và “Nước đến chân mới nhảy”.",
+            "sampleResponseVi": "Câu thứ nhất động viên có quyết tâm để theo việc đến cùng. Câu thứ hai thường chê đợi sát lúc cấp bách mới làm.",
+            "rubricVi": [
+              "Nêu tác dụng giao tiếp của từng câu.",
+              "Giữ khác biệt giữa động viên và phê bình."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [
+            "voc_nuoc_den_chan_moi_nhay_e031e5b9",
+            "voc_co_chi_thi_nen_be7c4fd7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Chọn cụm cố định theo khó khăn cụ thể.",
+          "visual": {
+            "description": "Bảng câu lạc bộ học tập chia các tấm thẻ theo kiên trì, tương trợ và hợp sức.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một bạn thấy bài đầu quá khó và một nhóm chỉ bắt đầu sát hạn. Chọn lời phù hợp cho mỗi tình huống rồi giải thích vì sao không đổi chỗ.",
+            "rubricVi": [
+              "Chọn lời có chức năng phù hợp ở cả hai cảnh.",
+              "Giải thích tác động đối với người nghe."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Với bạn mới, “Vạn sự khởi đầu nan” giúp động viên. Với nhóm trì hoãn, “Nước đến chân mới nhảy” mang ý trách. Đổi chỗ sẽ làm lời động viên nghe thành phê bình."
+          },
+          "vocabRefs": [
+            "voc_hoc_thay_khong_tay_hoc_ban_c8930591",
+            "voc_la_lanh_dum_la_rach_eba7d4f2",
+            "voc_mot_cay_lam_chang_nen_non_fddfcbd4",
+            "voc_doi_cho_sach_rach_cho_thom_5d7597b7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_cul_l2_proverbs_idioms/P005",
+      "theme": "Cụm cố định",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo cụm cố định hợp dịp và đúng trọng tâm.",
+      "newVocabIds": [
+        "voc_o_hien_gap_lanh_63178cfa",
+        "voc_bach_nien_giai_lao_df282908",
+        "voc_cham_ma_chac_0111c412",
+        "voc_dong_cam_cong_kho_ef33df8e",
+        "voc_tot_go_hon_tot_nuoc_son_4d6d3dbc",
+        "voc_an_chac_mac_ben_78f01cfd",
+        "voc_an_cay_nao_rao_cay_ay_5571c002",
+        "voc_gieo_gio_gat_bao_505c44d2"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tách lời chúc và nhận xét",
+          "learningOutcome": "Tái tạo cụm cố định hợp dịp và đúng trọng tâm.",
+          "visual": {
+            "description": "Nhóm so thẻ thiệp cưới, thẻ ghi nhận đồng đội và thẻ nhận xét sản phẩm.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Thiệp cưới có “bách niên giai lão”. Thẻ cảm ơn đồng đội ghi “đồng cam cộng khổ”; thẻ khuyên làm kỹ ghi “chậm mà chắc”, còn “ăn chắc mặc bền” đặt cạnh lựa chọn chú trọng độ bền."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "“Tốt gỗ hơn tốt nước sơn” dùng để đối chiếu chất lượng với vẻ ngoài. “Ở hiền gặp lành”, “gieo gió gặt bão” nói về cách hành xử và hệ quả; “ăn cây nào rào cây ấy” nói tới việc giữ gìn hoặc bảo vệ nơi mình được hưởng lợi."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_o_hien_gap_lanh_63178cfa",
+            "voc_bach_nien_giai_lao_df282908",
+            "voc_cham_ma_chac_0111c412",
+            "voc_dong_cam_cong_kho_ef33df8e",
+            "voc_tot_go_hon_tot_nuoc_son_4d6d3dbc",
+            "voc_an_chac_mac_ben_78f01cfd",
+            "voc_an_cay_nao_rao_cay_ay_5571c002",
+            "voc_gieo_gio_gat_bao_505c44d2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P005-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn đúng chức năng",
+          "learningOutcome": "Chọn đúng chức năng.",
+          "visual": {
+            "description": "Nhóm so thẻ thiệp cưới, thẻ ghi nhận đồng đội và thẻ nhận xét sản phẩm.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Thiệp cưới có “bách niên giai lão”. Thẻ cảm ơn đồng đội ghi “đồng cam cộng khổ”; thẻ khuyên làm kỹ ghi “chậm mà chắc”, còn “ăn chắc mặc bền” đặt cạnh lựa chọn chú trọng độ bền."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "“Tốt gỗ hơn tốt nước sơn” dùng để đối chiếu chất lượng với vẻ ngoài. “Ở hiền gặp lành”, “gieo gió gặt bão” nói về cách hành xử và hệ quả; “ăn cây nào rào cây ấy” nói tới việc giữ gìn hoặc bảo vệ nơi mình được hưởng lợi."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cụm nào là lời chúc cưới trong bộ thẻ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Gieo gió gặt bão."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chậm mà chắc."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bách niên giai lão."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bách niên giai lão.",
+            "feedbackVi": "Cụm thứ nhất chúc vợ chồng sống lâu bền bên nhau."
+          },
+          "vocabRefs": [
+            "voc_bach_nien_giai_lao_df282908",
+            "voc_cham_ma_chac_0111c412",
+            "voc_gieo_gio_gat_bao_505c44d2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tái tạo nhịp 2/2",
+          "learningOutcome": "Tái tạo nhịp 2/2.",
+          "visual": {
+            "description": "Nhóm so thẻ thiệp cưới, thẻ ghi nhận đồng đội và thẻ nhận xét sản phẩm.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ngắt thành hai nhóm hai tiếng mà vẫn giữ nguyên cụm về đồng đội.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đồng cam / cộng khổ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đồng / cam cộng khổ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cam khổ / đồng cộng."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đồng cam / cộng khổ.",
+            "feedbackVi": "Giữ đúng trật tự và hai cụm song song."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P005-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ghép cặp song song",
+          "learningOutcome": "Ghép cặp song song.",
+          "visual": {
+            "description": "Nhóm so thẻ thiệp cưới, thẻ ghi nhận đồng đội và thẻ nhận xét sản phẩm.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “ăn chắc / mặc bền” rồi “chậm / mà chắc”. Hai cụm không cùng số tiếng; chọn chỗ ngắt theo nhóm nghĩa thay vì ép cùng một nhịp."
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ ý trong lời cảm ơn",
+          "learningOutcome": "Giữ ý trong lời cảm ơn.",
+          "visual": {
+            "description": "Nhóm so thẻ thiệp cưới, thẻ ghi nhận đồng đội và thẻ nhận xét sản phẩm.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết lời cảm ơn một bạn đã cùng chia sẻ giai đoạn vất vả.",
+            "sampleResponseVi": "Cảm ơn cậu đã cùng mình chia sẻ khó khăn suốt những tuần sửa bản thảo.",
+            "rubricVi": [
+              "Giữ ý cùng trải qua khó khăn.",
+              "Dùng lời nói hợp người ngang vai."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Tái tạo cụm cố định hợp dịp và đúng trọng tâm.",
+          "visual": {
+            "description": "Nhóm so thẻ thiệp cưới, thẻ ghi nhận đồng đội và thẻ nhận xét sản phẩm.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người nghe nhắc “đồng cam cộng khổ” trong bài phát biểu, nhưng tấm thiệp mới dành cho một cặp vừa cưới. Ghi cách ngắt cụm cũ và thay bằng lời chúc có sắc thái phù hợp.",
+            "rubricVi": [
+              "Nhận diện nhịp hai nhóm hai tiếng.",
+              "Đổi đúng từ lời nhắc trải nghiệm sang lời chúc."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Đồng cam / cộng khổ có thể nhắc tới việc từng chia sẻ khó khăn. Với thiệp cưới, “bách niên / giai lão” chuyển thành lời chúc lâu bền."
+          },
+          "vocabRefs": [
+            "voc_bach_nien_giai_lao_df282908",
+            "voc_cham_ma_chac_0111c412",
+            "voc_dong_cam_cong_kho_ef33df8e",
+            "voc_an_chac_mac_ben_78f01cfd"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_cul_l2_proverbs_idioms/P006",
+      "theme": "Cụm cố định",
+      "mode": "Biến đổi",
+      "learningOutcome": "Biến đổi cách dùng cụm cố định theo tình huống và quan hệ.",
+      "newVocabIds": [
+        "voc_mat_bo_moi_lo_lam_chuong_d5072666",
+        "voc_thuong_nguoi_nhu_the_thuong_than_7c41f321",
+        "voc_bau_oi_thuong_lay_bi_cung_90bea429",
+        "voc_tac_dat_tac_vang_c0b928da",
+        "voc_ton_su_trong_dao_86c1bd79",
+        "voc_tien_hoc_le_hau_hoc_van_84404ee0",
+        "voc_khong_thay_do_may_lam_nen_1a2e4122",
+        "voc_loi_noi_chang_mat_tien_mua_467fc5bb"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi từ lời khuyên sang phản hồi",
+          "learningOutcome": "Biến đổi cách dùng cụm cố định theo tình huống và quan hệ.",
+          "visual": {
+            "description": "Nhóm ghi lời nhắc trước khi lập bản kế hoạch tiết kiệm vật tư và giúp người mới.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "“Mất bò mới lo làm chuồng” hợp khi việc phòng ngừa diễn ra sau thiệt hại. “Tấc đất tấc vàng” chuyển sang ý quý trọng đất, còn “thương người như thể thương thân” và “bầu ơi thương lấy bí cùng” hướng tới sự cảm thông."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Nhóm nói về chuyện học dùng “tôn sư trọng đạo”, “tiên học lễ hậu học văn” hoặc “không thầy đố mày làm nên”. Khi góp ý trực tiếp, ý từ “lời nói chẳng mất tiền mua” có thể diễn đạt thành lời nhắc cân nhắc từ ngữ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_mat_bo_moi_lo_lam_chuong_d5072666",
+            "voc_thuong_nguoi_nhu_the_thuong_than_7c41f321",
+            "voc_bau_oi_thuong_lay_bi_cung_90bea429",
+            "voc_tac_dat_tac_vang_c0b928da",
+            "voc_ton_su_trong_dao_86c1bd79",
+            "voc_tien_hoc_le_hau_hoc_van_84404ee0",
+            "voc_khong_thay_do_may_lam_nen_1a2e4122",
+            "voc_loi_noi_chang_mat_tien_mua_467fc5bb"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P006-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi thời điểm của bài học",
+          "learningOutcome": "Đổi thời điểm của bài học.",
+          "visual": {
+            "description": "Nhóm ghi lời nhắc trước khi lập bản kế hoạch tiết kiệm vật tư và giúp người mới.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "“Mất bò mới lo làm chuồng” hợp khi việc phòng ngừa diễn ra sau thiệt hại. “Tấc đất tấc vàng” chuyển sang ý quý trọng đất, còn “thương người như thể thương thân” và “bầu ơi thương lấy bí cùng” hướng tới sự cảm thông."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Nhóm nói về chuyện học dùng “tôn sư trọng đạo”, “tiên học lễ hậu học văn” hoặc “không thầy đố mày làm nên”. Khi góp ý trực tiếp, ý từ “lời nói chẳng mất tiền mua” có thể diễn đạt thành lời nhắc cân nhắc từ ngữ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Nhóm đã lên kế hoạch phòng ngừa trước khi có thiệt hại. Nhận xét nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhóm mất bò mới lo làm chuồng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhóm đã chủ động phòng ngừa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Thiệt hại chắc chắn đã xảy ra."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nhóm đã chủ động phòng ngừa.",
+            "feedbackVi": "Thành ngữ trên cần sự kiện thiệt hại xảy ra trước khi lo phòng ngừa."
+          },
+          "vocabRefs": [
+            "voc_mat_bo_moi_lo_lam_chuong_d5072666"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi cách góp ý",
+          "learningOutcome": "Đổi cách góp ý.",
+          "visual": {
+            "description": "Nhóm ghi lời nhắc trước khi lập bản kế hoạch tiết kiệm vật tư và giúp người mới.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một bạn mới dùng lời gay gắt vì căng thẳng. Câu nào mềm mà vẫn giữ ý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bạn nói thế vì chưa học lễ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bạn nên im luôn để khỏi mất tiền."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình thử đổi cách nói để người nghe dễ tiếp nhận hơn nhé."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mình thử đổi cách nói để người nghe dễ tiếp nhận hơn nhé.",
+            "feedbackVi": "Câu nhắc tập trung vào tác động lời nói và tránh quy kết con người."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P006-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Phân biệt nhịp ngắn và câu dài",
+          "learningOutcome": "Phân biệt nhịp ngắn và câu dài.",
+          "visual": {
+            "description": "Nhóm ghi lời nhắc trước khi lập bản kế hoạch tiết kiệm vật tư và giúp người mới.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “tấc đất / tấc vàng” theo nhịp 2/2. Khi đọc “mất bò / mới lo làm chuồng”, giữ vế sau dài hơn vì diễn tả hành động xảy ra sau."
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối ý với chứng cứ",
+          "learningOutcome": "Nối ý với chứng cứ.",
+          "visual": {
+            "description": "Nhóm ghi lời nhắc trước khi lập bản kế hoạch tiết kiệm vật tư và giúp người mới.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Diễn đạt “Mất bò mới lo làm chuồng” không dùng hình ảnh con bò, dựa trên việc nhóm mất hồ sơ rồi mới sao lưu.",
+            "sampleResponseVi": "Nhóm chỉ lập lịch sao lưu sau khi đã mất hồ sơ, nên biện pháp phòng ngừa đến quá muộn.",
+            "rubricVi": [
+              "Nêu sự việc xảy ra trước.",
+              "Nêu biện pháp diễn ra sau."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [
+            "voc_mat_bo_moi_lo_lam_chuong_d5072666"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Biến đổi cách dùng cụm cố định theo tình huống và quan hệ.",
+          "visual": {
+            "description": "Nhóm ghi lời nhắc trước khi lập bản kế hoạch tiết kiệm vật tư và giúp người mới.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sau khi mất bản lưu, trưởng nhóm muốn nhắc phòng ngừa mà không làm người phụ trách thấy bị mắng trước đám đông. Viết bản nói riêng và câu nhắc chung.",
+            "rubricVi": [
+              "Giữ ý phòng ngừa đến muộn trong lời nói riêng.",
+              "Đưa biện pháp cụ thể trong lời nhắc chung."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Nói riêng: “Lần này mình chỉ lập lịch sao lưu sau khi mất tệp; mình cùng bổ sung lịch kiểm tra nhé.” Nói chung: “Từ tuần này, mỗi nhóm thử khôi phục bản sao trước buổi bàn giao.”"
+          },
+          "vocabRefs": [
+            "voc_ton_su_trong_dao_86c1bd79",
+            "voc_tien_hoc_le_hau_hoc_van_84404ee0",
+            "voc_khong_thay_do_may_lam_nen_1a2e4122",
+            "voc_loi_noi_chang_mat_tien_mua_467fc5bb"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_cul_l2_proverbs_idioms/P007",
+      "theme": "Sắc thái và ngữ cảnh",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đọc ý định của người nói từ vai trò và tình huống.",
+      "newVocabIds": [
+        "voc_huu_danh_vo_thuc_58db7f16",
+        "voc_di_hoa_vi_quy_b4e154ed",
+        "voc_thuan_vo_thuan_chong_5caff48d",
+        "voc_bat_dac_di_0ce6f59c",
+        "voc_anh_em_hoa_thuan_4f5d86cd",
+        "voc_cha_nao_con_nay_efa2daca",
+        "voc_tam_dau_y_hop_31de2de9",
+        "voc_kinh_tren_nhuong_duoi_45b7605d"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Sắc thái nhường nhịn và phê bình",
+          "learningOutcome": "Đọc ý định của người nói từ vai trò và tình huống.",
+          "visual": {
+            "description": "Câu lạc bộ đọc các thẻ nhận xét để chọn câu phù hợp cho một buổi hòa giải.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "“Dĩ hòa vi quý” có thể khuyên coi trọng hòa khí, còn “bất đắc dĩ” nói đến lựa chọn không mong muốn. “Hữu danh vô thực” có sắc thái phê bình vì có tiếng mà thiếu thực chất."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "“Thuận vợ thuận chồng”, “anh em hòa thuận” nói về quan hệ gia đình; “tâm đầu ý hợp” nói đến hợp nhau. “Kính trên nhường dưới” là một lối nhắc cách cư xử; “cha nào con nấy” có thể tạo định kiến nếu dùng để quy tính cách."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_huu_danh_vo_thuc_58db7f16",
+            "voc_di_hoa_vi_quy_b4e154ed",
+            "voc_thuan_vo_thuan_chong_5caff48d",
+            "voc_bat_dac_di_0ce6f59c",
+            "voc_anh_em_hoa_thuan_4f5d86cd",
+            "voc_cha_nao_con_nay_efa2daca",
+            "voc_tam_dau_y_hop_31de2de9",
+            "voc_kinh_tren_nhuong_duoi_45b7605d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P007-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn sắc thái",
+          "learningOutcome": "Chọn sắc thái.",
+          "visual": {
+            "description": "Câu lạc bộ đọc các thẻ nhận xét để chọn câu phù hợp cho một buổi hòa giải.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "“Dĩ hòa vi quý” có thể khuyên coi trọng hòa khí, còn “bất đắc dĩ” nói đến lựa chọn không mong muốn. “Hữu danh vô thực” có sắc thái phê bình vì có tiếng mà thiếu thực chất."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "“Thuận vợ thuận chồng”, “anh em hòa thuận” nói về quan hệ gia đình; “tâm đầu ý hợp” nói đến hợp nhau. “Kính trên nhường dưới” là một lối nhắc cách cư xử; “cha nào con nấy” có thể tạo định kiến nếu dùng để quy tính cách."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cụm nào có ý phê bình rõ trong các lựa chọn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hữu danh vô thực."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tâm đầu ý hợp."
+              },
+              {
+                "id": "o3",
+                "textVi": "Anh em hòa thuận."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Hữu danh vô thực.",
+            "feedbackVi": "Cụm đầu chỉ sự chênh giữa danh tiếng và thực chất."
+          },
+          "vocabRefs": [
+            "voc_huu_danh_vo_thuc_58db7f16",
+            "voc_anh_em_hoa_thuan_4f5d86cd",
+            "voc_tam_dau_y_hop_31de2de9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đánh giá hệ quả cách nói",
+          "learningOutcome": "Đánh giá hệ quả cách nói.",
+          "visual": {
+            "description": "Câu lạc bộ đọc các thẻ nhận xét để chọn câu phù hợp cho một buổi hòa giải.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khi chưa biết tính cách người con, câu nào tránh quy kết?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cha nào con nấy, nên không cần hỏi em ấy."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mình chỉ nhận xét hành động em ấy vừa làm thôi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người nhà giống nhau về mọi mặt."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mình chỉ nhận xét hành động em ấy vừa làm thôi.",
+            "feedbackVi": "Nhận xét từ hành động cụ thể tránh suy từ quan hệ gia đình."
+          },
+          "vocabRefs": [
+            "voc_cha_nao_con_nay_efa2daca"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P007-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi chỗ nhấn, giữ nguyên trật tự",
+          "learningOutcome": "Đổi chỗ nhấn, giữ nguyên trật tự.",
+          "visual": {
+            "description": "Câu lạc bộ đọc các thẻ nhận xét để chọn câu phù hợp cho một buổi hòa giải.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “hữu danh / vô thực” rồi thử nhấn “vô thực”. Từ phần được nhấn, xác định điều người nói đang phê bình."
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi thành lời hòa giải",
+          "learningOutcome": "Đổi thành lời hòa giải.",
+          "visual": {
+            "description": "Câu lạc bộ đọc các thẻ nhận xét để chọn câu phù hợp cho một buổi hòa giải.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dùng ý coi trọng hòa khí nhưng vẫn mời cả hai bên nói rõ vấn đề.",
+            "sampleResponseVi": "Mình giữ giọng bình tĩnh để cả hai cùng nói rõ việc chưa thống nhất nhé.",
+            "rubricVi": [
+              "Giữ ý hòa khí.",
+              "Chừa chỗ cho bất đồng được nêu."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Đọc ý định của người nói từ vai trò và tình huống.",
+          "visual": {
+            "description": "Câu lạc bộ đọc các thẻ nhận xét để chọn câu phù hợp cho một buổi hòa giải.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một người dùng “dĩ hòa vi quý” để đề nghị ngừng tranh cãi; một người cần báo dữ liệu sai. Viết lời điều phối giữ hòa khí nhưng vẫn mở đường kiểm tra.",
+            "rubricVi": [
+              "Giữ được giọng hòa nhã.",
+              "Không biến lời khuyên hòa khí thành yêu cầu im lặng."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Mình giữ giọng bình tĩnh và nghe cả hai phía. Bạn cho nhóm biết số nào chưa khớp để mình đối chiếu trước khi chốt nhé."
+          },
+          "vocabRefs": [
+            "voc_huu_danh_vo_thuc_58db7f16",
+            "voc_di_hoa_vi_quy_b4e154ed",
+            "voc_bat_dac_di_0ce6f59c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_cul_l2_proverbs_idioms/P008",
+      "theme": "Sắc thái và ngữ cảnh",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo cụm phù hợp và điều chỉnh mức độ trực diện.",
+      "newVocabIds": [
+        "voc_nhuong_com_se_ao_a83c8cda",
+        "voc_chi_nga_em_nang_6055cac2",
+        "voc_moi_ho_rang_lanh_23e665fd",
+        "voc_nhat_cu_luong_tien_c25d4160",
+        "voc_thang_nhu_ruot_ngua_9be3d61e",
+        "voc_nhanh_nhu_cat_22206bf4",
+        "voc_cham_nhu_rua_d3ed8eee",
+        "voc_dong_nhu_kien_84845976"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhận diện phép so sánh và thành ngữ",
+          "learningOutcome": "Tái tạo cụm phù hợp và điều chỉnh mức độ trực diện.",
+          "visual": {
+            "description": "Nhóm viết lời kể về buổi quyên góp và trò thi dọn gian hàng.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "“Nhường cơm sẻ áo” nói đến chia sẻ; “chị ngã em nâng”, “môi hở răng lạnh” gợi sự đỡ đần và liên đới. “Nhất cử lưỡng tiện” dùng khi một việc đạt hai lợi ích."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Trong đoạn kể cuộc thi, “nhanh như cắt”, “chậm như rùa”, “đông như kiến” làm nổi tốc độ hoặc số lượng. Còn “thẳng như ruột ngựa” nói đến cách nói thẳng, đôi lúc người nghe thấy khó tiếp nhận."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nhuong_com_se_ao_a83c8cda",
+            "voc_chi_nga_em_nang_6055cac2",
+            "voc_moi_ho_rang_lanh_23e665fd",
+            "voc_nhat_cu_luong_tien_c25d4160",
+            "voc_thang_nhu_ruot_ngua_9be3d61e",
+            "voc_nhanh_nhu_cat_22206bf4",
+            "voc_cham_nhu_rua_d3ed8eee",
+            "voc_dong_nhu_kien_84845976"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P008-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tái tạo nhóm từ",
+          "learningOutcome": "Tái tạo nhóm từ.",
+          "visual": {
+            "description": "Nhóm viết lời kể về buổi quyên góp và trò thi dọn gian hàng.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "“Nhường cơm sẻ áo” nói đến chia sẻ; “chị ngã em nâng”, “môi hở răng lạnh” gợi sự đỡ đần và liên đới. “Nhất cử lưỡng tiện” dùng khi một việc đạt hai lợi ích."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Trong đoạn kể cuộc thi, “nhanh như cắt”, “chậm như rùa”, “đông như kiến” làm nổi tốc độ hoặc số lượng. Còn “thẳng như ruột ngựa” nói đến cách nói thẳng, đôi lúc người nghe thấy khó tiếp nhận."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ngắt nhịp hai tiếng cho cụm nói về một việc hai lợi ích.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhất / cử lưỡng tiện."
+              },
+              {
+                "id": "o2",
+                "textVi": "Lưỡng cử / nhất tiện."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhất cử / lưỡng tiện."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nhất cử / lưỡng tiện.",
+            "feedbackVi": "“Nhất cử” và “lưỡng tiện” tạo hai nhóm có nghĩa."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cân nhắc người nghe",
+          "learningOutcome": "Cân nhắc người nghe.",
+          "visual": {
+            "description": "Nhóm viết lời kể về buổi quyên góp và trò thi dọn gian hàng.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khi nói với một bạn đang làm chậm vì bị đau, câu nào phù hợp hơn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình chia bớt phần này để bạn làm nhẹ hơn nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bạn chậm như rùa, đi nhanh lên."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bạn thẳng như ruột ngựa nên đi chậm."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mình chia bớt phần này để bạn làm nhẹ hơn nhé.",
+            "feedbackVi": "Cách nói dựa vào hoàn cảnh và hỗ trợ người nghe, không chế giễu."
+          },
+          "vocabRefs": [
+            "voc_thang_nhu_ruot_ngua_9be3d61e",
+            "voc_cham_nhu_rua_d3ed8eee"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P008-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai vế hỗ trợ nhau",
+          "learningOutcome": "Hai vế hỗ trợ nhau.",
+          "visual": {
+            "description": "Nhóm viết lời kể về buổi quyên góp và trò thi dọn gian hàng.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “chị ngã / em nâng”. Hai vế có hai vai và hai hành động, từ đó hãy nêu ý tương trợ bằng lời thường."
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Diễn giải quan hệ phụ thuộc",
+          "learningOutcome": "Diễn giải quan hệ phụ thuộc.",
+          "visual": {
+            "description": "Nhóm viết lời kể về buổi quyên góp và trò thi dọn gian hàng.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Giải thích “môi hở răng lạnh” trong cảnh hai gian hàng dùng chung một lối vào.",
+            "sampleResponseVi": "Nếu một gian hàng chặn lối đi thì gian kia cũng bị ảnh hưởng; hai bên cần giữ đường chung thông thoáng.",
+            "rubricVi": [
+              "Chỉ ra tác động từ bên này sang bên kia.",
+              "Gắn với lối vào chung."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [
+            "voc_moi_ho_rang_lanh_23e665fd"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Tái tạo cụm phù hợp và điều chỉnh mức độ trực diện.",
+          "visual": {
+            "description": "Nhóm viết lời kể về buổi quyên góp và trò thi dọn gian hàng.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người dẫn gọi một ý kiến là “thẳng như ruột ngựa”, còn người điều phối muốn ghi nhận sự thẳng thắn mà tránh gán tính cách. Viết cách diễn đạt lại.",
+            "rubricVi": [
+              "Nhận diện sắc thái có thể phê bình của cụm gốc.",
+              "Mô tả hành động cụ thể thay cho phán đoán tính cách."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Bạn ấy đã nói rõ phần mình chưa đồng ý và đưa ví dụ ở bản nháp. Mình có thể đề nghị cả nhóm phản hồi nội dung đó theo lượt."
+          },
+          "vocabRefs": [
+            "voc_thang_nhu_ruot_ngua_9be3d61e",
+            "voc_nhanh_nhu_cat_22206bf4",
+            "voc_cham_nhu_rua_d3ed8eee",
+            "voc_dong_nhu_kien_84845976"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_cul_l2_proverbs_idioms/P009",
+      "theme": "Sắc thái và ngữ cảnh",
+      "mode": "Biến đổi",
+      "learningOutcome": "Chọn cách so sánh hoặc diễn đạt trung tính theo người nghe.",
+      "newVocabIds": [
+        "voc_nhe_nhu_long_hong_96114d6f",
+        "voc_nang_nhu_chi_77fc749e",
+        "voc_mong_nhu_giay_4cb4b44e",
+        "voc_deo_nhu_keo_f7b37176",
+        "voc_trang_nhu_bong_e10e06ce",
+        "voc_do_nhu_son_acc7eff3",
+        "voc_den_nhu_muc_cae79bde",
+        "voc_lanh_nhu_tien_42d179b6"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi hình ảnh nhưng giữ đặc điểm",
+          "learningOutcome": "Chọn cách so sánh hoặc diễn đạt trung tính theo người nghe.",
+          "visual": {
+            "description": "Nhóm viết mô tả sản phẩm và phản hồi về một người dẫn chương trình.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "“Nhẹ như lông hồng”, “nặng như chì”, “mỏng như giấy”, “dẻo như kẹo” gợi cảm giác về vật. Các cụm “trắng như bông”, “đỏ như son”, “đen như mực” gợi màu sắc."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "“Lạnh như tiền” khi dùng để tả cách một người tiếp lời có thể chê họ lạnh lùng. Nếu chỉ biết họ trả lời ngắn, mình nên ghi đúng điều quan sát được."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nhe_nhu_long_hong_96114d6f",
+            "voc_nang_nhu_chi_77fc749e",
+            "voc_mong_nhu_giay_4cb4b44e",
+            "voc_deo_nhu_keo_f7b37176",
+            "voc_trang_nhu_bong_e10e06ce",
+            "voc_do_nhu_son_acc7eff3",
+            "voc_den_nhu_muc_cae79bde",
+            "voc_lanh_nhu_tien_42d179b6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P009-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tìm so sánh theo độ dày",
+          "learningOutcome": "Tìm so sánh theo độ dày.",
+          "visual": {
+            "description": "Nhóm viết mô tả sản phẩm và phản hồi về một người dẫn chương trình.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "“Nhẹ như lông hồng”, “nặng như chì”, “mỏng như giấy”, “dẻo như kẹo” gợi cảm giác về vật. Các cụm “trắng như bông”, “đỏ như son”, “đen như mực” gợi màu sắc."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "“Lạnh như tiền” khi dùng để tả cách một người tiếp lời có thể chê họ lạnh lùng. Nếu chỉ biết họ trả lời ngắn, mình nên ghi đúng điều quan sát được."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cụm nào trực tiếp gợi độ dày nhỏ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đen như mực."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mỏng như giấy."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhẹ như lông hồng."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mỏng như giấy.",
+            "feedbackVi": "“Mỏng” nêu kích thước, “giấy” nhấn hình dung về độ dày."
+          },
+          "vocabRefs": [
+            "voc_nhe_nhu_long_hong_96114d6f",
+            "voc_mong_nhu_giay_4cb4b44e",
+            "voc_den_nhu_muc_cae79bde"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi người nhận báo cáo",
+          "learningOutcome": "Đổi người nhận báo cáo.",
+          "visual": {
+            "description": "Nhóm viết mô tả sản phẩm và phản hồi về một người dẫn chương trình.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào hợp biên bản cần mô tả quan sát?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Người dẫn lạnh như tiền, chắc chắn không thích ai trong phòng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Không khí như chì vì mọi người đều thất vọng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người dẫn chương trình trả lời bằng một câu ngắn rồi chuyển sang phần tiếp theo."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Người dẫn chương trình trả lời bằng một câu ngắn rồi chuyển sang phần tiếp theo.",
+            "feedbackVi": "Câu đầu chỉ ghi hành động nhìn hoặc nghe được."
+          },
+          "vocabRefs": [
+            "voc_lanh_nhu_tien_42d179b6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P009-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc theo từ so sánh",
+          "learningOutcome": "Đọc theo từ so sánh.",
+          "visual": {
+            "description": "Nhóm viết mô tả sản phẩm và phản hồi về một người dẫn chương trình.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “đỏ / như son” và “lạnh / như tiền”. Thử nói mỗi cụm trong một tình huống, rồi xác định trường hợp đang tả màu hay tả thái độ."
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết hai giọng",
+          "learningOutcome": "Viết hai giọng.",
+          "visual": {
+            "description": "Nhóm viết mô tả sản phẩm và phản hồi về một người dẫn chương trình.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tả một quyển sổ rất mỏng bằng câu kể sinh động và câu mô tả để nhập kho.",
+            "sampleResponseVi": "Quyển sổ mỏng như giấy. Bản mô tả kho: sổ 16 trang, bìa mềm.",
+            "rubricVi": [
+              "Câu đầu dùng hình ảnh.",
+              "Câu sau mô tả thuộc tính cụ thể theo ví dụ."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [
+            "voc_mong_nhu_giay_4cb4b44e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Chọn cách so sánh hoặc diễn đạt trung tính theo người nghe.",
+          "visual": {
+            "description": "Nhóm viết mô tả sản phẩm và phản hồi về một người dẫn chương trình.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khi kể chuyện, bạn nói phòng “đông như kiến”. Khi gửi báo cáo, bạn chỉ biết còn bốn ghế trống, chưa biết số người. Viết lại cho hai người đọc.",
+            "rubricVi": [
+              "Giữ hình ảnh phù hợp lời kể.",
+              "Đổi thành dữ kiện có giới hạn, không tự điền số."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Tin nhắn có thể nói “Phòng đông như kiến”. Bản báo cáo ghi “Tại thời điểm quan sát, còn bốn ghế trống; chưa có số người tham dự”."
+          },
+          "vocabRefs": [
+            "voc_nhe_nhu_long_hong_96114d6f",
+            "voc_nang_nhu_chi_77fc749e",
+            "voc_mong_nhu_giay_4cb4b44e",
+            "voc_deo_nhu_keo_f7b37176",
+            "voc_trang_nhu_bong_e10e06ce",
+            "voc_do_nhu_son_acc7eff3",
+            "voc_den_nhu_muc_cae79bde"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "planId": "node_cul_l2_proverbs_idioms/P010",
+      "theme": "Diễn đạt lại và đối chiếu",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt thành ngữ đánh giá với lời nêu bằng chứng trực tiếp.",
+      "newVocabIds": [
+        "voc_dau_voi_duoi_chuot_52b4fed8",
+        "voc_dau_xuoi_duoi_lot_452c5e10",
+        "voc_dau_tat_mat_toi_161af51d",
+        "voc_mat_may_cau_co_9577c2c2",
+        "voc_mat_may_hon_ho_668da123",
+        "voc_mat_tron_mat_det_cec6da96",
+        "voc_mat_thay_tai_nghe_72a67f17",
+        "voc_tai_nghe_mat_thay_1725950f"
+      ],
+      "slides": [
+        {
+          "id": "P010-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Diễn giải mức độ và bằng chứng",
+          "learningOutcome": "Phân biệt thành ngữ đánh giá với lời nêu bằng chứng trực tiếp.",
+          "visual": {
+            "description": "Hai biên tập viên sửa bài kể về việc tổ chức hội sách.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Bản nháp ghi “đầu xuôi đuôi lọt” để bày tỏ hy vọng phần mở màn thuận lợi sẽ giúp các phần sau suôn sẻ, và “đầu voi đuôi chuột” cho phần tổng kết sơ sài. “Đầu tắt mặt tối” tả người làm rất bận, “mặt mày cau có” và “mặt mày hớn hở” tả vẻ mặt."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Có người “mắt tròn mắt dẹt” vì bất ngờ, nhưng người viết phải nói điều gì mình “mắt thấy tai nghe”. “Tai nghe mắt thấy” cũng dùng để nhấn việc trực tiếp chứng kiến, tùy cách đặt trong câu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dau_voi_duoi_chuot_52b4fed8",
+            "voc_dau_xuoi_duoi_lot_452c5e10",
+            "voc_dau_tat_mat_toi_161af51d",
+            "voc_mat_may_cau_co_9577c2c2",
+            "voc_mat_may_hon_ho_668da123",
+            "voc_mat_tron_mat_det_cec6da96",
+            "voc_mat_thay_tai_nghe_72a67f17",
+            "voc_tai_nghe_mat_thay_1725950f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P010-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giải nghĩa theo hành động",
+          "learningOutcome": "Giải nghĩa theo hành động.",
+          "visual": {
+            "description": "Hai biên tập viên sửa bài kể về việc tổ chức hội sách.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Bản nháp ghi “đầu xuôi đuôi lọt” để bày tỏ hy vọng phần mở màn thuận lợi sẽ giúp các phần sau suôn sẻ, và “đầu voi đuôi chuột” cho phần tổng kết sơ sài. “Đầu tắt mặt tối” tả người làm rất bận, “mặt mày cau có” và “mặt mày hớn hở” tả vẻ mặt."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Có người “mắt tròn mắt dẹt” vì bất ngờ, nhưng người viết phải nói điều gì mình “mắt thấy tai nghe”. “Tai nghe mắt thấy” cũng dùng để nhấn việc trực tiếp chứng kiến, tùy cách đặt trong câu."
+            }
+          ],
+          "interaction": {
+            "promptVi": "“Đầu tắt mặt tối” trong đoạn ám chỉ điều gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bận làm việc liên tục."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hết điện trong hội trường."
+              },
+              {
+                "id": "o3",
+                "textVi": "Kết thúc vui vẻ hơn lúc mở đầu."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bận làm việc liên tục.",
+            "feedbackVi": "Trong văn cảnh hội sách, cụm này mô tả mức độ bận."
+          },
+          "vocabRefs": [
+            "voc_dau_tat_mat_toi_161af51d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P010-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách chứng kiến và nghe kể",
+          "learningOutcome": "Tách chứng kiến và nghe kể.",
+          "visual": {
+            "description": "Hai biên tập viên sửa bài kể về việc tổ chức hội sách.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào không tự nhận đã chứng kiến?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tôi mắt thấy tai nghe gian đóng sớm, dù chỉ đọc tin Mai gửi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mai kể với tôi có một gian đóng sớm; tôi chưa xem lại lịch."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tôi chứng kiến bằng mắt vì ai cũng kể như vậy."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mai kể với tôi có một gian đóng sớm; tôi chưa xem lại lịch.",
+            "feedbackVi": "Câu đầu ghi nguồn là lời kể của Mai, chưa tuyên bố xác minh."
+          },
+          "vocabRefs": [
+            "voc_mat_thay_tai_nghe_72a67f17"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P010-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ngắt theo cặp giác quan",
+          "learningOutcome": "Ngắt theo cặp giác quan.",
+          "visual": {
+            "description": "Hai biên tập viên sửa bài kể về việc tổ chức hội sách.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “mắt thấy / tai nghe”, rồi kể lại một chi tiết thật sự chứng kiến. Giữ nguồn nghe kể riêng khỏi điều trực tiếp thấy."
+        },
+        {
+          "id": "P010-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Diễn giải cụm 2/2",
+          "learningOutcome": "Diễn giải cụm 2/2.",
+          "visual": {
+            "description": "Hai biên tập viên sửa bài kể về việc tổ chức hội sách.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đổi “đầu voi đuôi chuột” thành một nhận xét có dữ kiện.",
+            "sampleResponseVi": "Lúc khai mạc có ba hoạt động, nhưng phần cuối chỉ còn thông báo đóng cửa và không có mục tổng kết.",
+            "rubricVi": [
+              "Nêu tương phản đầu và cuối.",
+              "Dựa trên chi tiết được giả định trong câu."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [
+            "voc_dau_voi_duoi_chuot_52b4fed8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P010-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Phân biệt thành ngữ đánh giá với lời nêu bằng chứng trực tiếp.",
+          "visual": {
+            "description": "Hai biên tập viên sửa bài kể về việc tổ chức hội sách.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bạn nghe Mai kể sự việc rồi xem một ảnh chụp sau đó. Viết chú thích tránh dùng “mắt thấy tai nghe” quá mức.",
+            "rubricVi": [
+              "Nêu ai là nguồn lời kể.",
+              "Mô tả đúng phạm vi của ảnh."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Theo Mai, gian hàng đóng sớm. Bức ảnh tôi xem sau đó cho thấy quầy đã đóng, nhưng không tự xác định được giờ đóng."
+          },
+          "vocabRefs": [
+            "voc_mat_tron_mat_det_cec6da96",
+            "voc_mat_thay_tai_nghe_72a67f17",
+            "voc_tai_nghe_mat_thay_1725950f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "planId": "node_cul_l2_proverbs_idioms/P011",
+      "theme": "Diễn đạt lại và đối chiếu",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo nhịp và tìm cách diễn giải theo phạm vi nghĩa.",
+      "newVocabIds": [
+        "voc_mot_nang_hai_suong_8d626874",
+        "voc_dam_mua_dai_nang_eac091c5",
+        "voc_chan_lam_tay_bun_69570313",
+        "voc_tay_lam_ham_nhai_52576667",
+        "voc_tay_khong_bat_giac_111daf7c",
+        "voc_tay_trang_lam_nen_6d385df4",
+        "voc_chan_uot_chan_rao_5606206e",
+        "voc_chan_cung_da_mem_3ed694fc"
+      ],
+      "slides": [
+        {
+          "id": "P011-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đối chiếu hình ảnh lao động",
+          "learningOutcome": "Tái tạo nhịp và tìm cách diễn giải theo phạm vi nghĩa.",
+          "visual": {
+            "description": "Nhóm đọc các thẻ về trải nghiệm lao động và bắt đầu ở nơi mới.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "“Một nắng hai sương”, “dầm mưa dãi nắng”, “chân lấm tay bùn” cùng gợi nhọc nhằn nhưng có điểm nhấn khác. “Tay làm hàm nhai” nhấn tự lao động để sinh sống; “tay không bắt giặc” gợi làm việc khó trong điều kiện thiếu phương tiện."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "“Tay trắng làm nên” nhấn bắt đầu với ít vốn liếng, “chân ướt chân ráo” nói đến người vừa tới hay mới bắt đầu, còn “chân cứng đá mềm” là lời động viên vượt khó."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_mot_nang_hai_suong_8d626874",
+            "voc_dam_mua_dai_nang_eac091c5",
+            "voc_chan_lam_tay_bun_69570313",
+            "voc_tay_lam_ham_nhai_52576667",
+            "voc_tay_khong_bat_giac_111daf7c",
+            "voc_tay_trang_lam_nen_6d385df4",
+            "voc_chan_uot_chan_rao_5606206e",
+            "voc_chan_cung_da_mem_3ed694fc"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P011-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ đúng nhịp và nghĩa",
+          "learningOutcome": "Giữ đúng nhịp và nghĩa.",
+          "visual": {
+            "description": "Nhóm đọc các thẻ về trải nghiệm lao động và bắt đầu ở nơi mới.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "“Một nắng hai sương”, “dầm mưa dãi nắng”, “chân lấm tay bùn” cùng gợi nhọc nhằn nhưng có điểm nhấn khác. “Tay làm hàm nhai” nhấn tự lao động để sinh sống; “tay không bắt giặc” gợi làm việc khó trong điều kiện thiếu phương tiện."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "“Tay trắng làm nên” nhấn bắt đầu với ít vốn liếng, “chân ướt chân ráo” nói đến người vừa tới hay mới bắt đầu, còn “chân cứng đá mềm” là lời động viên vượt khó."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cụm nào tách tự nhiên thành “chân ... / tay ...” và gợi công việc đồng áng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chân ướt / chân ráo."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chân cứng / đá mềm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chân lấm / tay bùn."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chân lấm / tay bùn.",
+            "feedbackVi": "Hai vế ghép bộ phận cơ thể với tình trạng lấm bùn."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P011-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đối chiếu gần nghĩa",
+          "learningOutcome": "Đối chiếu gần nghĩa.",
+          "visual": {
+            "description": "Nhóm đọc các thẻ về trải nghiệm lao động và bắt đầu ở nơi mới.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "“Chân ướt chân ráo” trong câu “Anh mới vào nhóm” nhấn điều gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Anh vừa vào nhóm, còn chưa quen."
+              },
+              {
+                "id": "o2",
+                "textVi": "Anh vừa làm việc dưới trời mưa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Anh từ tay trắng gây dựng cả nhóm."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Anh vừa vào nhóm, còn chưa quen.",
+            "feedbackVi": "Cụm này đánh dấu sự mới mẻ, ít kinh nghiệm ở môi trường đang nói."
+          },
+          "vocabRefs": [
+            "voc_chan_uot_chan_rao_5606206e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P011-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nghe nhịp hai nhóm",
+          "learningOutcome": "Nghe nhịp hai nhóm.",
+          "visual": {
+            "description": "Nhóm đọc các thẻ về trải nghiệm lao động và bắt đầu ở nơi mới.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “một nắng / hai sương” với hai nhóm hai tiếng. Chỉ ra hình ảnh thời tiết mà cụm từ dùng để gợi công việc nhọc nhằn."
+        },
+        {
+          "id": "P011-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giải thích hai cụm dễ lẫn",
+          "learningOutcome": "Giải thích hai cụm dễ lẫn.",
+          "visual": {
+            "description": "Nhóm đọc các thẻ về trải nghiệm lao động và bắt đầu ở nơi mới.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phân biệt “tay trắng làm nên” và “tay không bắt giặc” bằng lời thường.",
+            "sampleResponseVi": "“Tay trắng làm nên” nhấn kết quả gây dựng từ ít vốn liếng. “Tay không bắt giặc” nhấn nhiệm vụ khó trong lúc thiếu công cụ hoặc phương tiện.",
+            "rubricVi": [
+              "Giữ điểm nhấn khác nhau.",
+              "Diễn đạt bằng lời của mình."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [
+            "voc_tay_khong_bat_giac_111daf7c",
+            "voc_tay_trang_lam_nen_6d385df4"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P011-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Tái tạo nhịp và tìm cách diễn giải theo phạm vi nghĩa.",
+          "visual": {
+            "description": "Nhóm đọc các thẻ về trải nghiệm lao động và bắt đầu ở nơi mới.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một nhóm thiếu dụng cụ khi bắt đầu, sau đó gây dựng được quỹ và mở xưởng. Trình bày khác nhau khi nói “tay không bắt giặc” và “tay trắng làm nên”.",
+            "rubricVi": [
+              "Gắn mỗi cụm với một giai đoạn khác nhau.",
+              "Giải thích khác biệt về trọng tâm."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Cụm thứ nhất nhấn lúc nhận việc khó với ít phương tiện. Cụm thứ hai nhấn kết quả gây dựng được xưởng từ nguồn lực ban đầu hạn chế."
+          },
+          "vocabRefs": [
+            "voc_mot_nang_hai_suong_8d626874",
+            "voc_dam_mua_dai_nang_eac091c5",
+            "voc_chan_lam_tay_bun_69570313",
+            "voc_tay_lam_ham_nhai_52576667",
+            "voc_tay_khong_bat_giac_111daf7c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "planId": "node_cul_l2_proverbs_idioms/P012",
+      "theme": "Diễn đạt lại và đối chiếu",
+      "mode": "Biến đổi",
+      "learningOutcome": "Diễn giải và so sánh hàm ý trước khi chọn cụm phù hợp.",
+      "newVocabIds": [
+        "voc_than_co_lan_loi_432af645",
+        "voc_mot_long_mot_da_97e93617",
+        "voc_truoc_sau_nhu_mot_1f1d6cc8",
+        "voc_co_truoc_co_sau_f94e5c94",
+        "voc_co_di_co_lai_c0f79085",
+        "voc_an_noi_co_chung_muc_5a173fcc",
+        "voc_biet_nguoi_biet_ta_ce4fded9",
+        "voc_duoc_voi_doi_tien_7e413dc9"
+      ],
+      "slides": [
+        {
+          "id": "P012-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đối chiếu với một ngôn ngữ khác",
+          "learningOutcome": "Diễn giải và so sánh hàm ý trước khi chọn cụm phù hợp.",
+          "visual": {
+            "description": "Hai bạn trao đổi về các hình ảnh và lời nhắc trong bản tin nhóm.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "“Thân cò lặn lội” gợi thân phận chịu nhiều nhọc nhằn. “Một lòng một dạ” nói đến sự tận tâm, “trước sau như một” nhấn tính nhất quán."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "“Có trước có sau”, “có đi có lại” đều nói cách cư xử nhưng không đồng nghĩa. Khi góp ý, “ăn nói có chừng mực” nhắc về lời nói, “biết người biết ta” nhắc cân nhắc hai phía, còn “được voi đòi tiên” có thể chê đòi hỏi thêm quá mức."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_than_co_lan_loi_432af645",
+            "voc_mot_long_mot_da_97e93617",
+            "voc_truoc_sau_nhu_mot_1f1d6cc8",
+            "voc_co_truoc_co_sau_f94e5c94",
+            "voc_co_di_co_lai_c0f79085",
+            "voc_an_noi_co_chung_muc_5a173fcc",
+            "voc_biet_nguoi_biet_ta_ce4fded9",
+            "voc_duoc_voi_doi_tien_7e413dc9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P012-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn cụm đúng hàm ý",
+          "learningOutcome": "Chọn cụm đúng hàm ý.",
+          "visual": {
+            "description": "Hai bạn trao đổi về các hình ảnh và lời nhắc trong bản tin nhóm.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "“Thân cò lặn lội” gợi thân phận chịu nhiều nhọc nhằn. “Một lòng một dạ” nói đến sự tận tâm, “trước sau như một” nhấn tính nhất quán."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "“Có trước có sau”, “có đi có lại” đều nói cách cư xử nhưng không đồng nghĩa. Khi góp ý, “ăn nói có chừng mực” nhắc về lời nói, “biết người biết ta” nhắc cân nhắc hai phía, còn “được voi đòi tiên” có thể chê đòi hỏi thêm quá mức."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Câu nào chê một người vừa được hỗ trợ lại tiếp tục đòi thêm quá mức?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Có đi có lại."
+              },
+              {
+                "id": "o2",
+                "textVi": "Được voi đòi tiên."
+              },
+              {
+                "id": "o3",
+                "textVi": "Một lòng một dạ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Được voi đòi tiên.",
+            "feedbackVi": "Cụm đầu có hàm ý phê bình đòi hỏi vượt mức sau khi đã được đáp ứng."
+          },
+          "vocabRefs": [
+            "voc_mot_long_mot_da_97e93617",
+            "voc_co_di_co_lai_c0f79085",
+            "voc_duoc_voi_doi_tien_7e413dc9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P012-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt hai cách đánh giá",
+          "learningOutcome": "Phân biệt hai cách đánh giá.",
+          "visual": {
+            "description": "Hai bạn trao đổi về các hình ảnh và lời nhắc trong bản tin nhóm.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu muốn nhấn người ấy vẫn giúp bạn như từ trước đến giờ, dùng cụm nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Được voi đòi tiên."
+              },
+              {
+                "id": "o2",
+                "textVi": "Thân cò lặn lội."
+              },
+              {
+                "id": "o3",
+                "textVi": "Trước sau như một."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Trước sau như một.",
+            "feedbackVi": "“Trước sau như một” hướng tới sự nhất quán qua thời gian."
+          },
+          "vocabRefs": [
+            "voc_than_co_lan_loi_432af645",
+            "voc_truoc_sau_nhu_mot_1f1d6cc8",
+            "voc_duoc_voi_doi_tien_7e413dc9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P012-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc hai cụm chỉ sự bền lòng",
+          "learningOutcome": "Đọc hai cụm chỉ sự bền lòng.",
+          "visual": {
+            "description": "Hai bạn trao đổi về các hình ảnh và lời nhắc trong bản tin nhóm.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “một lòng / một dạ” và “trước sau / như một”. Cùng nhịp hai nhóm nhưng cụm đầu nhấn sự tận tâm, cụm sau nhấn tính nhất quán."
+        },
+        {
+          "id": "P012-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "So sánh hàm ý liên ngôn ngữ",
+          "learningOutcome": "So sánh hàm ý liên ngôn ngữ.",
+          "visual": {
+            "description": "Hai bạn trao đổi về các hình ảnh và lời nhắc trong bản tin nhóm.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chọn một cách nói gần nghĩa trong tiếng mẹ đẻ, giải thích điểm giống và một khác biệt về hình ảnh hoặc sắc thái.",
+            "sampleResponseVi": "Ví dụ đối chiếu với “give someone an inch and they’ll take a mile”: cả hai có thể chê việc đòi thêm sau khi được nhượng bộ. Tiếng Anh đối chiếu hai đơn vị độ dài, còn cách nói Việt đặt cạnh hình ảnh voi và tiên.",
+            "rubricVi": [
+              "Nêu cách nói được chọn.",
+              "Giải thích cả điểm giống và một khác biệt có căn cứ."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P012-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Xem lại kết quả của node",
+          "learningOutcome": "Xem phần có điểm và tự đối chiếu bài thực hành.",
+          "visual": {
+            "description": "Hai bạn trao đổi về các hình ảnh và lời nhắc trong bản tin nhóm.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "biên tập viên thứ nhất"
+              },
+              {
+                "id": "role_two",
+                "role": "biên tập viên thứ hai"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "summary_score_report_only"
+        }
+      ]
+    }
+  ]
+}

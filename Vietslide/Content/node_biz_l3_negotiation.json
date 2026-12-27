@@ -1,0 +1,3755 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_biz_l3_negotiation",
+    "arcId": "arc_business_vietnam",
+    "parentId": "node_biz_l2_tech_meeting",
+    "layer": 3,
+    "cefrLevel": "C1",
+    "accessTier": "PRO",
+    "passThresholdPct": 80,
+    "titleVi": "Đàm phán đối tác & Ký kết",
+    "plannedSessions": 13,
+    "plannedSlides": 78,
+    "plannedNewVocabulary": 103,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Hoãn bản thu; bài đọc dùng văn bản và dấu ngắt gợi ý.",
+    "visuals": "Mô tả cảnh và vai thoại dùng để biên soạn. Chưa gắn asset.",
+    "translation": "Bản nháp tiếng Việt.",
+    "assessment": "Câu có đáp án định sẵn có điểm dự kiến. Bài thực hành mở dùng tiêu chí tự kiểm. Trang kết quả không cộng điểm.",
+    "runtimeAlignment": "Đã duyệt bản biên soạn tiếng Việt ở cấp node. Còn chờ ánh xạ runtime và kiểm thử tích hợp.",
+    "scope": "Các thương lượng, giá, lịch, văn bản và thẩm quyền trong bài đều thuộc kịch bản giả định.",
+    "vocabulary": "Danh sách dùng mã mục từ theo phiên của catalog. Một số mục có thể được gặp sớm ở mức tiếp nhận."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_biz_l3_negotiation/P001",
+      "theme": "Lợi ích và ràng buộc",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt vai giao dịch trước khi thương lượng.",
+      "newVocabIds": [
+        "voc_dam_phan_9e33f55a",
+        "voc_doi_tac_b932627a",
+        "voc_ben_mua_0fdadb8c",
+        "voc_ben_ban_7ba80dd0",
+        "voc_ben_cung_cap_1b548458",
+        "voc_ben_nhan_889b8352",
+        "voc_ben_thu_ba_b72df277"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ai làm gì trong cuộc đàm phán",
+          "learningOutcome": "Phân biệt vai giao dịch trước khi thương lượng.",
+          "visual": {
+            "description": "Phòng họp hư cấu có sơ đồ luồng giao thiết bị tới kho.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên bán"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Trong cuộc đàm phán này, chúng tôi là bên mua và công ty các anh là bên bán, cũng là bên cung cấp thiết bị."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Kho của quý công ty là bên nhận. Một bên thứ ba sẽ vận chuyển; chúng ta nên ghi riêng vai đó để mỗi đối tác biết ai xác nhận giao hàng."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dam_phan_9e33f55a",
+            "voc_doi_tac_b932627a",
+            "voc_ben_mua_0fdadb8c",
+            "voc_ben_ban_7ba80dd0",
+            "voc_ben_cung_cap_1b548458",
+            "voc_ben_nhan_889b8352",
+            "voc_ben_thu_ba_b72df277"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ai giao nhận",
+          "learningOutcome": "Ai giao nhận.",
+          "visual": {
+            "description": "Phòng họp hư cấu có sơ đồ luồng giao thiết bị tới kho.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên bán"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Trong cuộc đàm phán này, chúng tôi là bên mua và công ty các anh là bên bán, cũng là bên cung cấp thiết bị."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Kho của quý công ty là bên nhận. Một bên thứ ba sẽ vận chuyển; chúng ta nên ghi riêng vai đó để mỗi đối tác biết ai xác nhận giao hàng."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ai xác nhận thiết bị đã vào kho theo sơ đồ vai?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bên nhận tại kho."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bên thứ ba làm vận chuyển."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bất cứ đối tác nào có mặt."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bên nhận tại kho.",
+            "feedbackVi": "Vai nhận tại kho là nơi thiết bị được tiếp nhận; vai vận chuyển được tách riêng."
+          },
+          "vocabRefs": [
+            "voc_doi_tac_b932627a",
+            "voc_ben_nhan_889b8352",
+            "voc_ben_thu_ba_b72df277"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi bên vận chuyển",
+          "learningOutcome": "Đổi bên vận chuyển.",
+          "visual": {
+            "description": "Phòng họp hư cấu có sơ đồ luồng giao thiết bị tới kho.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên bán"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu bên bán tự giao thiết bị, câu nào cập nhật đúng vai?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bên bán trở thành bên mua vì tự giao thiết bị."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bên bán kiêm vận chuyển; kho vẫn là bên nhận."
+              },
+              {
+                "id": "o3",
+                "textVi": "Kho kiêm bên cung cấp vì nhận được đồ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bên bán kiêm vận chuyển; kho vẫn là bên nhận.",
+            "feedbackVi": "Chỉ thay vai vận chuyển, các vai mua, bán và nhận giữ theo dữ kiện."
+          },
+          "vocabRefs": [
+            "voc_ben_mua_0fdadb8c",
+            "voc_ben_ban_7ba80dd0",
+            "voc_ben_cung_cap_1b548458",
+            "voc_ben_nhan_889b8352"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P001-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhấn người nhận và người giao",
+          "learningOutcome": "Nhấn người nhận và người giao.",
+          "visual": {
+            "description": "Phòng họp hư cấu có sơ đồ luồng giao thiết bị tới kho.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên bán"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ben_nhan_889b8352",
+            "voc_ben_thu_ba_b72df277"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “Kho của quý công ty là bên nhận / một bên thứ ba sẽ vận chuyển”. Ngắt ở giữa hai vai rồi thử chỉ ra từng vai trên sơ đồ."
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Làm rõ đầu mối",
+          "learningOutcome": "Làm rõ đầu mối.",
+          "visual": {
+            "description": "Phòng họp hư cấu có sơ đồ luồng giao thiết bị tới kho.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên bán"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hỏi ai sẽ xác nhận hai việc khác nhau: đã xuất hàng và đã nhận tại kho.",
+            "sampleResponseVi": "Xin anh cho biết ai xác nhận hàng đã xuất và ai ở kho xác nhận đã nhận?",
+            "rubricVi": [
+              "Tách hai sự kiện.",
+              "Hỏi đầu mối xác nhận cho từng sự kiện."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Phân biệt vai giao dịch trước khi thương lượng.",
+          "visual": {
+            "description": "Phòng họp hư cấu có sơ đồ luồng giao thiết bị tới kho.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên bán"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bên bán đề xuất lấy biên nhận của hãng vận chuyển làm xác nhận kho đã nhận. Hãy phản hồi và đề nghị lưu hai chứng từ.",
+            "rubricVi": [
+              "Phân biệt mốc lấy hàng với mốc nhận tại kho.",
+              "Đề xuất chứng từ riêng và đúng vai."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Biên nhận của hãng vận chuyển xác nhận đã lấy hàng. Xin lưu riêng phiếu ký tại kho để xác nhận hàng đã được bên nhận tiếp nhận."
+          },
+          "vocabRefs": [
+            "voc_dam_phan_9e33f55a",
+            "voc_ben_mua_0fdadb8c",
+            "voc_ben_ban_7ba80dd0",
+            "voc_ben_cung_cap_1b548458"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_biz_l3_negotiation/P002",
+      "theme": "Lợi ích và ràng buộc",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo mục tiêu tích hợp lợi ích của các bên.",
+      "newVocabIds": [
+        "voc_cac_ben_18297158",
+        "voc_ben_lien_quan_7a0000a9",
+        "voc_loi_ich_chung_c54d1626",
+        "voc_loi_ich_rieng_1cc0fb49",
+        "voc_muc_tieu_dam_phan_1e8717ed",
+        "voc_de_xuat_hop_tac_853ce318",
+        "voc_de_nghi_hop_tac_96439db0",
+        "voc_de_nghi_gia_41c133ac"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đề nghị giá và lợi ích chung",
+          "learningOutcome": "Tái tạo mục tiêu tích hợp lợi ích của các bên.",
+          "visual": {
+            "description": "Hai đối tác giả định bàn về đơn hàng lặp lại cho một hội sách.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Các bên đều có lợi ích chung là có lịch giao ổn định. Lợi ích riêng của bên mua là giữ được ngân sách; phía cung cấp muốn gom chuyến để tiết kiệm công bốc xếp."
+            },
+            {
+              "speakerId": "role_one",
+              "textVi": "Trong đề xuất hợp tác, tôi sẽ ghi mục tiêu đàm phán là thống nhất lịch trước. Đề nghị hợp tác có thể kèm hai phương án lịch để các bên liên quan xem; đề nghị giá sẽ tính theo lịch đã chọn."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cac_ben_18297158",
+            "voc_ben_lien_quan_7a0000a9",
+            "voc_loi_ich_chung_c54d1626",
+            "voc_loi_ich_rieng_1cc0fb49",
+            "voc_muc_tieu_dam_phan_1e8717ed",
+            "voc_de_xuat_hop_tac_853ce318",
+            "voc_de_nghi_hop_tac_96439db0",
+            "voc_de_nghi_gia_41c133ac"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P002-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách lợi ích khỏi đề xuất",
+          "learningOutcome": "Tách lợi ích khỏi đề xuất.",
+          "visual": {
+            "description": "Hai đối tác giả định bàn về đơn hàng lặp lại cho một hội sách.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Các bên đều có lợi ích chung là có lịch giao ổn định. Lợi ích riêng của bên mua là giữ được ngân sách; phía cung cấp muốn gom chuyến để tiết kiệm công bốc xếp."
+            },
+            {
+              "speakerId": "role_one",
+              "textVi": "Trong đề xuất hợp tác, tôi sẽ ghi mục tiêu đàm phán là thống nhất lịch trước. Đề nghị hợp tác có thể kèm hai phương án lịch để các bên liên quan xem; đề nghị giá sẽ tính theo lịch đã chọn."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Lợi ích nào được chia sẻ trong cảnh?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chỉ bên mua giữ ngân sách."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chỉ bên bán gom chuyến."
+              },
+              {
+                "id": "o3",
+                "textVi": "Có lịch giao ổn định."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Có lịch giao ổn định.",
+            "feedbackVi": "Cả hai bên cùng cần lịch ổn định, dù mỗi bên có mục tiêu riêng."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép mục tiêu với bước đi",
+          "learningOutcome": "Ghép mục tiêu với bước đi.",
+          "visual": {
+            "description": "Hai đối tác giả định bàn về đơn hàng lặp lại cho một hội sách.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cần gửi gì nếu giá phụ thuộc lịch chưa chọn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hai phương án lịch và ghi rõ giá sẽ tính theo lịch chốt."
+              },
+              {
+                "id": "o2",
+                "textVi": "Một mức giá đã chốt cho tất cả các lịch."
+              },
+              {
+                "id": "o3",
+                "textVi": "Một lịch mới gửi cho duy nhất bên vận chuyển."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Hai phương án lịch và ghi rõ giá sẽ tính theo lịch chốt.",
+            "feedbackVi": "Lịch phải được chọn rồi mới có cơ sở tính giá theo đề xuất."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P002-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhịp mở lời theo thứ tự",
+          "learningOutcome": "Nhịp mở lời theo thứ tự.",
+          "visual": {
+            "description": "Hai đối tác giả định bàn về đơn hàng lặp lại cho một hội sách.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc lời mở gồm hai nhịp “thống nhất lịch trước / tính giá sau”. Đặt trọng tâm ở hai động từ và giữ hai mốc theo đúng thứ tự."
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tái tạo lời mở",
+          "learningOutcome": "Tái tạo lời mở.",
+          "visual": {
+            "description": "Hai đối tác giả định bàn về đơn hàng lặp lại cho một hội sách.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mở cuộc họp bằng một câu lợi ích chung và một câu nêu việc cần thống nhất trước.",
+            "sampleResponseVi": "Chúng tôi cũng muốn giữ lịch giao ổn định. Xin hai bên thống nhất lịch trước để có căn cứ tính giá.",
+            "rubricVi": [
+              "Nêu lợi ích chung.",
+              "Giữ đúng thứ tự lịch trước, giá sau."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [
+            "voc_loi_ich_chung_c54d1626"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Tái tạo mục tiêu tích hợp lợi ích của các bên.",
+          "visual": {
+            "description": "Hai đối tác giả định bàn về đơn hàng lặp lại cho một hội sách.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hai lịch đều giao đúng tuần. Lịch A dồn một chuyến, lịch B chia hai chuyến để kho bớt quá tải. Đề nghị một cách so sánh trước khi chốt giá.",
+            "rubricVi": [
+              "Nêu hai lợi ích cần cân nhắc.",
+              "Giữ giá và lịch ở trạng thái đang xem xét."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Xin anh gửi chi phí cho cả hai lịch. Bên tôi sẽ đối chiếu khoản chênh lệch với khả năng bố trí người của kho trước khi thống nhất."
+          },
+          "vocabRefs": [
+            "voc_cac_ben_18297158",
+            "voc_ben_lien_quan_7a0000a9",
+            "voc_muc_tieu_dam_phan_1e8717ed",
+            "voc_de_xuat_hop_tac_853ce318",
+            "voc_de_nghi_hop_tac_96439db0",
+            "voc_de_nghi_gia_41c133ac"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_biz_l3_negotiation/P003",
+      "theme": "Lợi ích và ràng buộc",
+      "mode": "Biến đổi",
+      "learningOutcome": "Biến đổi cách báo giá khi điều kiện chiết khấu thay đổi.",
+      "newVocabIds": [
+        "voc_gia_thoa_thuan_48883e18",
+        "voc_bao_gia_chinh_thuc_3df276da",
+        "voc_chao_gia_ace1007c",
+        "voc_chao_hang_d4b5cdba",
+        "voc_muc_chao_gia_db4dc53d",
+        "voc_gia_de_xuat_d7a5cdb4",
+        "voc_muc_chiet_khau_d5017a8a",
+        "voc_chiet_khau_a30782db"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tính lại khi đổi số lượng",
+          "learningOutcome": "Biến đổi cách báo giá khi điều kiện chiết khấu thay đổi.",
+          "visual": {
+            "description": "Trên bàn có chào giá mẫu 100.000 đồng một bộ, giảm 10 phần trăm nếu đặt 50 bộ trở lên.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Khi chào hàng, bên tôi đã nêu mức chào giá 100.000 đồng mỗi bộ và mức chiết khấu 10 phần trăm từ 50 bộ."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Như vậy giá đề xuất cho 60 bộ là 90.000 đồng một bộ sau chiết khấu. Xin anh ghi rõ điều kiện trong báo giá chính thức; chúng ta chỉ gọi đó là giá thỏa thuận sau khi hai bên xác nhận."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_gia_thoa_thuan_48883e18",
+            "voc_bao_gia_chinh_thuc_3df276da",
+            "voc_chao_gia_ace1007c",
+            "voc_chao_hang_d4b5cdba",
+            "voc_muc_chao_gia_db4dc53d",
+            "voc_gia_de_xuat_d7a5cdb4",
+            "voc_muc_chiet_khau_d5017a8a",
+            "voc_chiet_khau_a30782db"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tính đơn giá theo điều kiện",
+          "learningOutcome": "Tính đơn giá theo điều kiện.",
+          "visual": {
+            "description": "Trên bàn có chào giá mẫu 100.000 đồng một bộ, giảm 10 phần trăm nếu đặt 50 bộ trở lên.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Khi chào hàng, bên tôi đã nêu mức chào giá 100.000 đồng mỗi bộ và mức chiết khấu 10 phần trăm từ 50 bộ."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Như vậy giá đề xuất cho 60 bộ là 90.000 đồng một bộ sau chiết khấu. Xin anh ghi rõ điều kiện trong báo giá chính thức; chúng ta chỉ gọi đó là giá thỏa thuận sau khi hai bên xác nhận."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Đơn giá chào cho 60 bộ sau giảm là bao nhiêu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "100.000 đồng."
+              },
+              {
+                "id": "o2",
+                "textVi": "90.000 đồng."
+              },
+              {
+                "id": "o3",
+                "textVi": "60.000 đồng."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "90.000 đồng.",
+            "feedbackVi": "60 bộ đạt ngưỡng; giảm 10.000 trên đơn giá 100.000."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ điều kiện qua biến thể",
+          "learningOutcome": "Giữ điều kiện qua biến thể.",
+          "visual": {
+            "description": "Trên bàn có chào giá mẫu 100.000 đồng một bộ, giảm 10 phần trăm nếu đặt 50 bộ trở lên.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu số lượng giảm còn 40 bộ nhưng quy tắc không đổi, nói sao?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đơn giá vẫn giảm 10 phần trăm vì đã bàn mức đó."
+              },
+              {
+                "id": "o2",
+                "textVi": "Giá còn 40.000 đồng vì đặt 40 bộ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đơn giá chào trở lại 100.000 đồng vì chưa đủ 50 bộ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Đơn giá chào trở lại 100.000 đồng vì chưa đủ 50 bộ.",
+            "feedbackVi": "Phải đối chiếu số lượng mới với ngưỡng, chưa có điều chỉnh riêng."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P003-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đặt ngưỡng trước mức giảm",
+          "learningOutcome": "Đặt ngưỡng trước mức giảm.",
+          "visual": {
+            "description": "Trên bàn có chào giá mẫu 100.000 đồng một bộ, giảm 10 phần trăm nếu đặt 50 bộ trở lên.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “nếu đặt từ 50 bộ / giảm 10 phần trăm”. Ngắt ở ranh giới điều kiện để không bỏ sót ngưỡng."
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "So hai mức giá",
+          "learningOutcome": "So hai mức giá.",
+          "visual": {
+            "description": "Trên bàn có chào giá mẫu 100.000 đồng một bộ, giảm 10 phần trăm nếu đặt 50 bộ trở lên.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Giải thích cho đối tác vì sao hai số lượng có thể nhận hai đơn giá khác nhau.",
+            "sampleResponseVi": "Mức giảm áp dụng từ 50 bộ, nên báo giá cho 60 bộ có giảm còn báo giá cho 40 bộ chưa áp dụng. Mong anh xác nhận lại số lượng trước khi chốt.",
+            "rubricVi": [
+              "Nêu ngưỡng.",
+              "Phân biệt giá đang chào với giá đã thỏa thuận."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Biến đổi cách báo giá khi điều kiện chiết khấu thay đổi.",
+          "visual": {
+            "description": "Trên bàn có chào giá mẫu 100.000 đồng một bộ, giảm 10 phần trăm nếu đặt 50 bộ trở lên.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bên mua cần 49 bộ. Theo chào giá mẫu, 49 bộ giá 100.000 đồng mỗi bộ, 50 bộ được giảm 10%. Trình bày tổng hai lựa chọn và điều cần xác nhận trước khi đặt.",
+            "rubricVi": [
+              "Tính đúng tổng dưới giả định áp dụng giảm toàn đơn.",
+              "Phân biệt giá chào với giá chốt và kiểm tra nhu cầu."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "49 bộ có tổng giá chào 4,9 triệu đồng. Nếu chiết khấu áp dụng cho toàn bộ đơn 50 bộ, tổng giá chào là 4,5 triệu đồng; xin xác nhận quy tắc giảm và nhu cầu nhận bộ thứ 50 trước khi chốt."
+          },
+          "vocabRefs": [
+            "voc_chao_gia_ace1007c",
+            "voc_chao_hang_d4b5cdba",
+            "voc_muc_chao_gia_db4dc53d",
+            "voc_muc_chiet_khau_d5017a8a",
+            "voc_chiet_khau_a30782db"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_biz_l3_negotiation/P004",
+      "theme": "Lợi ích và ràng buộc",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Ứng đáp khi đối tác muốn dùng văn bản chưa chốt.",
+      "newVocabIds": [
+        "voc_uu_dai_8c65e17d",
+        "voc_dieu_khoan_thuong_mai_011afabd",
+        "voc_dieu_kien_giao_dich_55418808",
+        "voc_nguyen_tac_hop_tac_e7a7d6b5",
+        "voc_thoa_thuan_hop_tac_1878e586",
+        "voc_thoa_thuan_so_bo_9c029e44",
+        "voc_thoa_thuan_cuoi_cung_56fddcd4",
+        "voc_ban_thoa_thuan_6a2df118"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Sơ bộ hay cuối cùng",
+          "learningOutcome": "Ứng đáp khi đối tác muốn dùng văn bản chưa chốt.",
+          "visual": {
+            "description": "Dự thảo hợp tác giả định tô vàng dòng ưu đãi và phần lịch giao chưa duyệt.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Bản thỏa thuận này ghi một ưu đãi có điều kiện, nhưng lịch giao vẫn mở. Hai bên mới thống nhất nguyên tắc hợp tác chứ chưa chốt các điều khoản thương mại."
+            },
+            {
+              "speakerId": "role_one",
+              "textVi": "Vậy tôi sẽ gửi với tiêu đề thỏa thuận sơ bộ. Trước khi gửi thỏa thuận cuối cùng, chúng ta cần đối chiếu điều kiện giao dịch và xác nhận một bản thỏa thuận hợp tác duy nhất."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_uu_dai_8c65e17d",
+            "voc_dieu_khoan_thuong_mai_011afabd",
+            "voc_dieu_kien_giao_dich_55418808",
+            "voc_nguyen_tac_hop_tac_e7a7d6b5",
+            "voc_thoa_thuan_hop_tac_1878e586",
+            "voc_thoa_thuan_so_bo_9c029e44",
+            "voc_thoa_thuan_cuoi_cung_56fddcd4",
+            "voc_ban_thoa_thuan_6a2df118"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P004-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tình trạng văn bản",
+          "learningOutcome": "Tình trạng văn bản.",
+          "visual": {
+            "description": "Dự thảo hợp tác giả định tô vàng dòng ưu đãi và phần lịch giao chưa duyệt.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Bản thỏa thuận này ghi một ưu đãi có điều kiện, nhưng lịch giao vẫn mở. Hai bên mới thống nhất nguyên tắc hợp tác chứ chưa chốt các điều khoản thương mại."
+            },
+            {
+              "speakerId": "role_one",
+              "textVi": "Vậy tôi sẽ gửi với tiêu đề thỏa thuận sơ bộ. Trước khi gửi thỏa thuận cuối cùng, chúng ta cần đối chiếu điều kiện giao dịch và xác nhận một bản thỏa thuận hợp tác duy nhất."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Bản đang xem thuộc loại nào trong lời trao đổi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thỏa thuận sơ bộ còn phần lịch giao mở."
+              },
+              {
+                "id": "o2",
+                "textVi": "Thỏa thuận cuối cùng đã được cả hai duyệt."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bản đã xác nhận mọi điều kiện giao dịch."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thỏa thuận sơ bộ còn phần lịch giao mở.",
+            "feedbackVi": "Các bên còn phải xác nhận lịch giao."
+          },
+          "vocabRefs": [
+            "voc_dieu_kien_giao_dich_55418808",
+            "voc_thoa_thuan_so_bo_9c029e44",
+            "voc_thoa_thuan_cuoi_cung_56fddcd4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Điều chỉnh kênh gửi",
+          "learningOutcome": "Điều chỉnh kênh gửi.",
+          "visual": {
+            "description": "Dự thảo hợp tác giả định tô vàng dòng ưu đãi và phần lịch giao chưa duyệt.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đối tác định gửi bản này cho kho làm lịch. Nên phản hồi thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Anh cứ gửi là lịch đã chốt vì có ưu đãi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Xin ghi dự kiến và chờ hai bên xác nhận lịch trước khi kho dùng để xếp người."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hãy xóa dòng chưa chốt rồi gửi cho kho như bản chính thức."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Xin ghi dự kiến và chờ hai bên xác nhận lịch trước khi kho dùng để xếp người.",
+            "feedbackVi": "Cần giữ trạng thái dự kiến để tránh kho triển khai theo lịch chưa duyệt."
+          },
+          "vocabRefs": [
+            "voc_uu_dai_8c65e17d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P004-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc từ đánh dấu mức độ chốt",
+          "learningOutcome": "Đọc từ đánh dấu mức độ chốt.",
+          "visual": {
+            "description": "Dự thảo hợp tác giả định tô vàng dòng ưu đãi và phần lịch giao chưa duyệt.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nguyen_tac_hop_tac_e7a7d6b5"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “mới thống nhất nguyên tắc hợp tác / chưa chốt điều khoản”. Nhấn “mới” và “chưa”, sau đó nêu ô còn mở."
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mời xác nhận bằng văn bản",
+          "learningOutcome": "Mời xác nhận bằng văn bản.",
+          "visual": {
+            "description": "Dự thảo hợp tác giả định tô vàng dòng ưu đãi và phần lịch giao chưa duyệt.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết lời nhắn mời đối chiếu điều khoản trước khi chốt bản cuối.",
+            "sampleResponseVi": "Xin anh rà lại điều kiện ưu đãi và xác nhận lịch giao. Khi hai nội dung đó thống nhất, hai bên mới phát hành bản cuối.",
+            "rubricVi": [
+              "Chỉ tên hai điểm cần xác nhận.",
+              "Không coi bản sơ bộ là lệnh thực hiện."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [
+            "voc_uu_dai_8c65e17d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Ứng đáp khi đối tác muốn dùng văn bản chưa chốt.",
+          "visual": {
+            "description": "Dự thảo hợp tác giả định tô vàng dòng ưu đãi và phần lịch giao chưa duyệt.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đối tác cho rằng ưu đãi đã chốt vì có chữ ký nháy, còn lịch vẫn để trống. Viết lời đề nghị xác nhận mà không suy ra hiệu lực của chữ ký nháy.",
+            "rubricVi": [
+              "Tách nội dung trên bản sơ bộ khỏi xác nhận của các bên.",
+              "Hỏi rõ phạm vi phê duyệt và lịch."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Bản sơ bộ đã ghi ưu đãi và còn để trống lịch giao. Xin hai bên xác nhận nội dung nào đã được phê duyệt và lịch nào sẽ đưa vào bản cuối."
+          },
+          "vocabRefs": [
+            "voc_dieu_kien_giao_dich_55418808",
+            "voc_thoa_thuan_hop_tac_1878e586",
+            "voc_thoa_thuan_so_bo_9c029e44",
+            "voc_thoa_thuan_cuoi_cung_56fddcd4",
+            "voc_ban_thoa_thuan_6a2df118"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_biz_l3_negotiation/P005",
+      "theme": "Điều kiện và đánh đổi",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận ra điều kiện để chuyển từ ghi nhớ sang hồ sơ ký.",
+      "newVocabIds": [
+        "voc_bien_ban_ghi_nho_01c394ca",
+        "voc_hop_dong_kinh_doanh_bd863705",
+        "voc_hop_dong_dich_vu_c0b4f454",
+        "voc_hop_dong_cung_cap_f52a8b6e",
+        "voc_ky_ket_b380a867",
+        "voc_chu_ky_2ebc1901",
+        "voc_nguoi_ky_10018adc",
+        "voc_dai_dien_10cd4c38"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tách buổi ghi nhớ và buổi ký hợp đồng",
+          "learningOutcome": "Nhận ra điều kiện để chuyển từ ghi nhớ sang hồ sơ ký.",
+          "visual": {
+            "description": "Trong kịch bản tập, hai bên đặt biên bản ghi nhớ cạnh hai dự thảo hợp đồng.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "đại diện điều phối"
+              },
+              {
+                "id": "role_two",
+                "role": "đại diện điều phối"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Hôm nay đại diện hai bên xem biên bản ghi nhớ. Hợp đồng dịch vụ sẽ ghi phần lắp đặt; hợp đồng cung cấp ghi việc giao thiết bị."
+            },
+            {
+              "speakerId": "role_one",
+              "textVi": "Trước khi ký kết hợp đồng kinh doanh, xin kiểm tra người ký của mỗi bên và xem chữ ký sẽ đặt trên văn bản nào. Cuộc họp này mới thống nhất lịch rà soát hồ sơ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_bien_ban_ghi_nho_01c394ca",
+            "voc_hop_dong_kinh_doanh_bd863705",
+            "voc_hop_dong_dich_vu_c0b4f454",
+            "voc_hop_dong_cung_cap_f52a8b6e",
+            "voc_ky_ket_b380a867",
+            "voc_chu_ky_2ebc1901",
+            "voc_nguoi_ky_10018adc",
+            "voc_dai_dien_10cd4c38"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P005-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn văn bản theo việc",
+          "learningOutcome": "Chọn văn bản theo việc.",
+          "visual": {
+            "description": "Trong kịch bản tập, hai bên đặt biên bản ghi nhớ cạnh hai dự thảo hợp đồng.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "đại diện điều phối"
+              },
+              {
+                "id": "role_two",
+                "role": "đại diện điều phối"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Hôm nay đại diện hai bên xem biên bản ghi nhớ. Hợp đồng dịch vụ sẽ ghi phần lắp đặt; hợp đồng cung cấp ghi việc giao thiết bị."
+            },
+            {
+              "speakerId": "role_one",
+              "textVi": "Trước khi ký kết hợp đồng kinh doanh, xin kiểm tra người ký của mỗi bên và xem chữ ký sẽ đặt trên văn bản nào. Cuộc họp này mới thống nhất lịch rà soát hồ sơ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Phần lắp đặt dự kiến ghi ở đâu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hợp đồng cung cấp thiết bị."
+              },
+              {
+                "id": "o2",
+                "textVi": "Lịch họp rà soát."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hợp đồng dịch vụ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Hợp đồng dịch vụ.",
+            "feedbackVi": "Cảnh phân việc theo hai dự thảo, dịch vụ gồm lắp đặt."
+          },
+          "vocabRefs": [
+            "voc_hop_dong_dich_vu_c0b4f454",
+            "voc_hop_dong_cung_cap_f52a8b6e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Điều kiện tiến bước",
+          "learningOutcome": "Điều kiện tiến bước.",
+          "visual": {
+            "description": "Trong kịch bản tập, hai bên đặt biên bản ghi nhớ cạnh hai dự thảo hợp đồng.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "đại diện điều phối"
+              },
+              {
+                "id": "role_two",
+                "role": "đại diện điều phối"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chủ trì muốn báo “đã ký hợp đồng”. Câu nào phản ánh đúng hồ sơ hiện tại?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hai bên đã thống nhất lịch rà soát; văn bản và người ký còn cần xác nhận."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai bên đã ký cả hai hợp đồng vì đã gặp đại diện."
+              },
+              {
+                "id": "o3",
+                "textVi": "Biên bản ghi nhớ thay được mọi chữ ký trên dự thảo."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Hai bên đã thống nhất lịch rà soát; văn bản và người ký còn cần xác nhận.",
+            "feedbackVi": "Cảnh chỉ xác nhận lịch rà soát, không xác nhận việc ký văn bản."
+          },
+          "vocabRefs": [
+            "voc_bien_ban_ghi_nho_01c394ca",
+            "voc_chu_ky_2ebc1901",
+            "voc_nguoi_ky_10018adc",
+            "voc_dai_dien_10cd4c38"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P005-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ngắt giữa hai văn bản",
+          "learningOutcome": "Ngắt giữa hai văn bản.",
+          "visual": {
+            "description": "Trong kịch bản tập, hai bên đặt biên bản ghi nhớ cạnh hai dự thảo hợp đồng.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "đại diện điều phối"
+              },
+              {
+                "id": "role_two",
+                "role": "đại diện điều phối"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_hop_dong_dich_vu_c0b4f454",
+            "voc_hop_dong_cung_cap_f52a8b6e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “hợp đồng dịch vụ ghi phần lắp đặt / hợp đồng cung cấp ghi việc giao thiết bị”. Ở lượt hai, bỏ tên hợp đồng và thử nhớ lại từ chức năng."
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xác nhận trước buổi ký",
+          "learningOutcome": "Xác nhận trước buổi ký.",
+          "visual": {
+            "description": "Trong kịch bản tập, hai bên đặt biên bản ghi nhớ cạnh hai dự thảo hợp đồng.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "đại diện điều phối"
+              },
+              {
+                "id": "role_two",
+                "role": "đại diện điều phối"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nêu hai điều cần đối chiếu trước khi mời bên kia ký.",
+            "sampleResponseVi": "Xin quý công ty xác nhận người ký và tên bản hợp đồng sẽ ký, để hai bên gửi cùng một bản trước cuộc hẹn.",
+            "rubricVi": [
+              "Nêu người ký và văn bản.",
+              "Giữ giọng lịch sự."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [
+            "voc_nguoi_ky_10018adc"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Nhận ra điều kiện để chuyển từ ghi nhớ sang hồ sơ ký.",
+          "visual": {
+            "description": "Trong kịch bản tập, hai bên đặt biên bản ghi nhớ cạnh hai dự thảo hợp đồng.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "đại diện điều phối"
+              },
+              {
+                "id": "role_two",
+                "role": "đại diện điều phối"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bên kia gửi hai bản hợp đồng dịch vụ khác số phụ lục. Viết lời hồi đáp giữ lịch rà soát nhưng chưa mời ký.",
+            "rubricVi": [
+              "Nêu khác biệt về phụ lục là việc phải xác nhận.",
+              "Giữ mốc rà soát, chưa chuyển thành lịch ký."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Cảm ơn anh đã gửi hai bản. Chúng tôi vẫn giữ lịch rà soát và xin xác nhận bản nào kèm đúng phụ lục lắp đặt trước khi hẹn ký."
+          },
+          "vocabRefs": [
+            "voc_bien_ban_ghi_nho_01c394ca",
+            "voc_hop_dong_dich_vu_c0b4f454",
+            "voc_hop_dong_cung_cap_f52a8b6e",
+            "voc_dai_dien_10cd4c38"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_biz_l3_negotiation/P006",
+      "theme": "Điều kiện và đánh đổi",
+      "mode": "Tái tạo",
+      "learningOutcome": "Nhắc lại hai điều kiện khác nhau ở chặng thanh toán.",
+      "newVocabIds": [
+        "voc_dai_dien_phap_ly_995d6c38",
+        "voc_dai_dien_doanh_nghiep_79990911",
+        "voc_nguoi_dai_dien_388b0309",
+        "voc_uy_quyen_76a2d893",
+        "voc_tham_quyen_ky_f3352717",
+        "voc_dieu_khoan_thanh_toan_995e51d9",
+        "voc_phuong_thuc_thanh_toan_8364f908",
+        "voc_ky_han_thanh_toan_03bb03f1"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Người dự họp và người được ký",
+          "learningOutcome": "Nhắc lại hai điều kiện khác nhau ở chặng thanh toán.",
+          "visual": {
+            "description": "Hồ sơ giả định ghi người dự họp và một dự thảo thanh toán qua chuyển khoản.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "đại diện bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "đại diện bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Tôi dự họp với tư cách đại diện doanh nghiệp. Bản ghi dùng cụm “đại diện pháp lý”; để tránh mơ hồ, hồ sơ giả định phải cho biết người nào là đại diện theo pháp luật hoặc người nào được ủy quyền ký giao dịch này."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Vậy ta kiểm tra thẩm quyền ký trước. Còn trong điều khoản thanh toán, phương thức thanh toán dự kiến là chuyển khoản và kỳ hạn thanh toán là trong 15 ngày sau khi nhận đủ hồ sơ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dai_dien_phap_ly_995d6c38",
+            "voc_dai_dien_doanh_nghiep_79990911",
+            "voc_nguoi_dai_dien_388b0309",
+            "voc_uy_quyen_76a2d893",
+            "voc_tham_quyen_ky_f3352717",
+            "voc_dieu_khoan_thanh_toan_995e51d9",
+            "voc_phuong_thuc_thanh_toan_8364f908",
+            "voc_ky_han_thanh_toan_03bb03f1"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P006-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt hai nội dung thanh toán",
+          "learningOutcome": "Phân biệt hai nội dung thanh toán.",
+          "visual": {
+            "description": "Hồ sơ giả định ghi người dự họp và một dự thảo thanh toán qua chuyển khoản.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "đại diện bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "đại diện bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Tôi dự họp với tư cách đại diện doanh nghiệp. Hồ sơ sẽ ghi ai là đại diện pháp lý và người đại diện nào được ủy quyền cho giao dịch này."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Vậy ta kiểm tra thẩm quyền ký trước. Còn trong điều khoản thanh toán, phương thức thanh toán dự kiến là chuyển khoản và kỳ hạn thanh toán là trong 15 ngày sau khi nhận đủ hồ sơ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Cụm nào nói cách trả tiền?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trong 15 ngày."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chuyển khoản."
+              },
+              {
+                "id": "o3",
+                "textVi": "Sau khi nhận đủ hồ sơ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chuyển khoản.",
+            "feedbackVi": "Chuyển khoản là phương thức; thời lượng và mốc bắt đầu thuộc về kỳ hạn."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tái tạo điều kiện tính thời gian",
+          "learningOutcome": "Tái tạo điều kiện tính thời gian.",
+          "visual": {
+            "description": "Hồ sơ giả định ghi người dự họp và một dự thảo thanh toán qua chuyển khoản.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "đại diện bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "đại diện bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu hồ sơ chưa đủ, bên mua nói thế nào theo dự thảo?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Kỳ hạn luôn tính ngay từ ngày dự họp."
+              },
+              {
+                "id": "o2",
+                "textVi": "Kỳ hạn tính từ khi người đại diện được giới thiệu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Kỳ hạn 15 ngày bắt đầu khi bên mua nhận đủ hồ sơ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Kỳ hạn 15 ngày bắt đầu khi bên mua nhận đủ hồ sơ.",
+            "feedbackVi": "Bản dự thảo xác định sự kiện nhận đủ hồ sơ là mốc bắt đầu."
+          },
+          "vocabRefs": [
+            "voc_nguoi_dai_dien_388b0309"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P006-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc mốc bắt đầu kỳ hạn",
+          "learningOutcome": "Đọc mốc bắt đầu kỳ hạn.",
+          "visual": {
+            "description": "Hồ sơ giả định ghi người dự họp và một dự thảo thanh toán qua chuyển khoản.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "đại diện bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "đại diện bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc liền “trong mười lăm ngày sau khi nhận đủ hồ sơ”. Nếu ngắt để chuyển ý, ngắt trước cả cụm."
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Làm rõ người ký",
+          "learningOutcome": "Làm rõ người ký.",
+          "visual": {
+            "description": "Hồ sơ giả định ghi người dự họp và một dự thảo thanh toán qua chuyển khoản.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "đại diện bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "đại diện bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hỏi về người ký và giấy tờ để nhóm tiếp tục rà soát.",
+            "sampleResponseVi": "Xin cho biết ai sẽ ký và hồ sơ nào xác nhận người đó có thẩm quyền trong giao dịch này.",
+            "rubricVi": [
+              "Tách việc dự họp và ký.",
+              "Hỏi căn cứ trong hồ sơ giả định."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Nhắc lại hai điều kiện khác nhau ở chặng thanh toán.",
+          "visual": {
+            "description": "Hồ sơ giả định ghi người dự họp và một dự thảo thanh toán qua chuyển khoản.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "đại diện bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "đại diện bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Kho đã nhận thiết bị nhưng thiếu biên bản kiểm tra theo danh mục hồ sơ mẫu. Phía bán đề nghị tính 15 ngày từ ngày giao. Trả lời theo dự thảo.",
+            "rubricVi": [
+              "Tách nhận thiết bị với nhận đủ hồ sơ.",
+              "Giữ quy tắc dự thảo và nêu giấy tờ thiếu."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Chúng tôi xác nhận đã nhận thiết bị. Theo dự thảo, thời hạn 15 ngày tính từ khi nhận đủ hồ sơ, nên xin anh gửi thêm biên bản kiểm tra để hai bên xác nhận mốc thanh toán."
+          },
+          "vocabRefs": [
+            "voc_tham_quyen_ky_f3352717",
+            "voc_dieu_khoan_thanh_toan_995e51d9",
+            "voc_phuong_thuc_thanh_toan_8364f908",
+            "voc_ky_han_thanh_toan_03bb03f1"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_biz_l3_negotiation/P007",
+      "theme": "Điều kiện và đánh đổi",
+      "mode": "Biến đổi",
+      "learningOutcome": "Biến đổi phương án khi một ràng buộc thời gian thay đổi.",
+      "newVocabIds": [
+        "voc_thoi_diem_giao_hang_f377e984",
+        "voc_thoi_gian_giao_hang_4e75445d",
+        "voc_dieu_khoan_bao_hanh_4282f7e6",
+        "voc_bao_hanh_1683736b",
+        "voc_doi_tra_20c05d79",
+        "voc_dieu_khoan_bao_mat_d96d9e86",
+        "voc_bao_mat_du_lieu_d94a1045",
+        "voc_chat_luong_dich_vu_6ccd30b2"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đánh đổi thời điểm giao và phạm vi hỗ trợ",
+          "learningOutcome": "Biến đổi phương án khi một ràng buộc thời gian thay đổi.",
+          "visual": {
+            "description": "Bên mua cần nhận máy trước trưa, bên cung cấp chỉ có người lắp đặt vào cuối ngày.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Bên tôi dự kiến giao trong khung 8 đến 11 giờ sáng thứ Sáu. Việc lắp đặt sẽ xếp riêng vào cuối ngày."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Nếu chất lượng dịch vụ vẫn theo phụ lục, chúng tôi có thể tách hai việc. Xin giữ điều khoản bảo hành, quy trình đổi trả và điều khoản bảo mật để bảo mật dữ liệu trên máy thử."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_thoi_diem_giao_hang_f377e984",
+            "voc_thoi_gian_giao_hang_4e75445d",
+            "voc_dieu_khoan_bao_hanh_4282f7e6",
+            "voc_bao_hanh_1683736b",
+            "voc_doi_tra_20c05d79",
+            "voc_dieu_khoan_bao_mat_d96d9e86",
+            "voc_bao_mat_du_lieu_d94a1045",
+            "voc_chat_luong_dich_vu_6ccd30b2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P007-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn điều kiện theo ưu tiên",
+          "learningOutcome": "Chọn điều kiện theo ưu tiên.",
+          "visual": {
+            "description": "Bên mua cần nhận máy trước trưa, bên cung cấp chỉ có người lắp đặt vào cuối ngày.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Thời điểm giao hàng có thể là sáng thứ Sáu, nhưng thời gian giao hàng thực tế kéo dài trong khung 8 đến 11 giờ. Việc lắp đặt sẽ phải xếp riêng vào cuối ngày."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Nếu chất lượng dịch vụ vẫn theo phụ lục, chúng tôi có thể tách hai việc. Xin giữ điều khoản bảo hành, quy trình đổi trả và điều khoản bảo mật để bảo mật dữ liệu trên máy thử."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Khách cần đưa máy vào kho trước trưa, còn lắp đặt được làm sau. Phương án nào khớp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Giao 8–11 giờ và lắp đặt cuối ngày."
+              },
+              {
+                "id": "o2",
+                "textVi": "Giao thiết bị cuối ngày và lắp ngay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chỉ giữ giờ sáng nếu bỏ bảo hành."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Giao 8–11 giờ và lắp đặt cuối ngày.",
+            "feedbackVi": "Phương án tách hai đầu việc nhưng giữ thời hạn nhận máy."
+          },
+          "vocabRefs": [
+            "voc_bao_hanh_1683736b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ phần không đem ra đánh đổi",
+          "learningOutcome": "Giữ phần không đem ra đánh đổi.",
+          "visual": {
+            "description": "Bên mua cần nhận máy trước trưa, bên cung cấp chỉ có người lắp đặt vào cuối ngày.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đổi lịch giao khiến điều khoản cấu hình bị hỏi lại. Nên nhắc điểm nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đổi lịch đồng nghĩa hủy bảo hành và bỏ bảo mật."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đổi lịch giao nhưng vẫn áp dụng các điều khoản bảo hành, đổi trả và bảo mật đã nêu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cấu hình mới đã được duyệt vì chuyển giờ lắp."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Đổi lịch giao nhưng vẫn áp dụng các điều khoản bảo hành, đổi trả và bảo mật đã nêu.",
+            "feedbackVi": "Bên mua chỉ chấp nhận tách hai việc nếu chất lượng được giữ và không sửa các điều khoản này."
+          },
+          "vocabRefs": [
+            "voc_dieu_khoan_bao_hanh_4282f7e6",
+            "voc_bao_hanh_1683736b",
+            "voc_doi_tra_20c05d79"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P007-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhấn điểm được đổi",
+          "learningOutcome": "Nhấn điểm được đổi.",
+          "visual": {
+            "description": "Bên mua cần nhận máy trước trưa, bên cung cấp chỉ có người lắp đặt vào cuối ngày.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_chat_luong_dich_vu_6ccd30b2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “chúng tôi có thể tách thời gian giao và lắp / nếu vẫn giữ chất lượng dịch vụ”. Nhấn phần được đổi rồi đọc rõ phần điều kiện."
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đề nghị phương án có điều kiện",
+          "learningOutcome": "Đề nghị phương án có điều kiện.",
+          "visual": {
+            "description": "Bên mua cần nhận máy trước trưa, bên cung cấp chỉ có người lắp đặt vào cuối ngày.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu buổi sáng hôm đó kho đóng cửa, đề xuất một phương án mới mà vẫn giữ bảo hành.",
+            "sampleResponseVi": "Chúng tôi có thể nhận máy chiều thứ Sáu nếu anh xác nhận khung giờ cụ thể và giữ nguyên điều khoản bảo hành đã bàn.",
+            "rubricVi": [
+              "Nêu khung thời gian mới.",
+              "Nêu điều kiện chấp nhận."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [
+            "voc_dieu_khoan_bao_hanh_4282f7e6",
+            "voc_bao_hanh_1683736b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Biến đổi phương án khi một ràng buộc thời gian thay đổi.",
+          "visual": {
+            "description": "Bên mua cần nhận máy trước trưa, bên cung cấp chỉ có người lắp đặt vào cuối ngày.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Kho có thể nhận máy 9–10 giờ hoặc sau 16 giờ. Đội lắp đặt chỉ còn lịch cuối ngày. Đề xuất lịch nhận và ghi rõ điều cần xác nhận.",
+            "rubricVi": [
+              "Tách giao máy và lắp đặt.",
+              "Giữ điều khoản dịch vụ và yêu cầu xác nhận."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Kho có thể nhận máy từ 9 đến 10 giờ rồi bố trí lắp đặt cuối ngày. Xin bên anh xác nhận xe có vào được đúng khung đó và giữ các điều khoản dịch vụ đã nêu."
+          },
+          "vocabRefs": [
+            "voc_thoi_diem_giao_hang_f377e984",
+            "voc_thoi_gian_giao_hang_4e75445d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_biz_l3_negotiation/P008",
+      "theme": "Nhượng bộ và phản hồi",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đọc phản hồi có nhượng bộ gắn với tiêu chí kiểm tra.",
+      "newVocabIds": [
+        "voc_muc_dich_vu_2b9efa03",
+        "voc_tieu_chuan_chat_luong_78885642",
+        "voc_cam_ket_2193f4f6",
+        "voc_cam_ket_chat_luong_c3c67402",
+        "voc_bao_dam_20695de0",
+        "voc_bao_dam_thuc_hien_90f6ac6a",
+        "voc_bao_lanh_5bc4cbbe",
+        "voc_tam_ung_db63c475"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Phân biệt cam kết với tiền tạm ứng",
+          "learningOutcome": "Đọc phản hồi có nhượng bộ gắn với tiêu chí kiểm tra.",
+          "visual": {
+            "description": "Phụ lục mẫu có dòng xử lý yêu cầu trong bốn giờ làm việc; dòng đặt cọc còn mở.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Mức dịch vụ này ghi trả lời trong bốn giờ làm việc. Chúng tôi có thể ghi tiêu chuẩn chất lượng và cam kết chất lượng vào phụ lục để hai bên đối chiếu."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Cam kết đó giúp bảo đảm việc xử lý có tiêu chí. Còn đề nghị tạm ứng, bảo lãnh hay bảo đảm thực hiện là các mục riêng; bên tôi chỉ xem xét mức tạm ứng thấp nếu có kế hoạch kiểm tra dịch vụ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_muc_dich_vu_2b9efa03",
+            "voc_tieu_chuan_chat_luong_78885642",
+            "voc_cam_ket_2193f4f6",
+            "voc_cam_ket_chat_luong_c3c67402",
+            "voc_bao_dam_20695de0",
+            "voc_bao_dam_thuc_hien_90f6ac6a",
+            "voc_bao_lanh_5bc4cbbe",
+            "voc_tam_ung_db63c475"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P008-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện điều đo được",
+          "learningOutcome": "Nhận diện điều đo được.",
+          "visual": {
+            "description": "Phụ lục mẫu có dòng xử lý yêu cầu trong bốn giờ làm việc; dòng đặt cọc còn mở.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Mức dịch vụ này ghi trả lời trong bốn giờ làm việc. Chúng tôi có thể ghi tiêu chuẩn chất lượng và cam kết chất lượng vào phụ lục để hai bên đối chiếu."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Cam kết đó giúp bảo đảm việc xử lý có tiêu chí. Còn đề nghị tạm ứng, bảo lãnh hay bảo đảm thực hiện là các mục riêng; bên tôi chỉ xem xét mức tạm ứng thấp nếu có kế hoạch kiểm tra dịch vụ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Thông tin nào kiểm tra trực tiếp được từ phụ lục?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chất lượng luôn hoàn hảo."
+              },
+              {
+                "id": "o2",
+                "textVi": "Khoản tạm ứng chắc chắn được chấp nhận."
+              },
+              {
+                "id": "o3",
+                "textVi": "Thời gian trả lời yêu cầu trong giờ làm việc."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Thời gian trả lời yêu cầu trong giờ làm việc.",
+            "feedbackVi": "Bốn giờ làm việc tạo một chuẩn có thể đối chiếu bằng thời điểm gửi và trả lời."
+          },
+          "vocabRefs": [
+            "voc_tam_ung_db63c475"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phản hồi nhượng bộ",
+          "learningOutcome": "Phản hồi nhượng bộ.",
+          "visual": {
+            "description": "Phụ lục mẫu có dòng xử lý yêu cầu trong bốn giờ làm việc; dòng đặt cọc còn mở.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bên cung cấp muốn tạm ứng ngay nhưng chưa có kế hoạch kiểm tra. Đáp thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chúng tôi có thể xem xét mức tạm ứng thấp khi có kế hoạch kiểm tra dịch vụ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đã đồng ý tạm ứng vì mức dịch vụ có nêu thời gian."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bỏ mọi cam kết để khỏi chậm việc thanh toán."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chúng tôi có thể xem xét mức tạm ứng thấp khi có kế hoạch kiểm tra dịch vụ.",
+            "feedbackVi": "Bên mua chỉ mở khả năng xem xét khi có điều kiện cụ thể."
+          },
+          "vocabRefs": [
+            "voc_muc_dich_vu_2b9efa03",
+            "voc_cam_ket_2193f4f6",
+            "voc_tam_ung_db63c475"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P008-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nêu tiêu chí và điều kiện",
+          "learningOutcome": "Nêu tiêu chí và điều kiện.",
+          "visual": {
+            "description": "Phụ lục mẫu có dòng xử lý yêu cầu trong bốn giờ làm việc; dòng đặt cọc còn mở.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tam_ung_db63c475"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “trả lời trong bốn giờ làm việc / chỉ xem xét tạm ứng nếu hai bên thống nhất kế hoạch kiểm tra”. Tách tiêu chí dịch vụ khỏi điều kiện tạm ứng."
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nêu phần có thể linh hoạt",
+          "learningOutcome": "Nêu phần có thể linh hoạt.",
+          "visual": {
+            "description": "Phụ lục mẫu có dòng xử lý yêu cầu trong bốn giờ làm việc; dòng đặt cọc còn mở.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phản hồi đề nghị tăng tạm ứng, đồng thời giữ yêu cầu kiểm tra dịch vụ.",
+            "sampleResponseVi": "Chúng tôi sẵn sàng bàn mức tạm ứng, với điều kiện hai bên có lịch và người chịu trách nhiệm kiểm tra dịch vụ.",
+            "rubricVi": [
+              "Dùng lời mở xem xét.",
+              "Giữ tiêu chí trước khi chấp nhận."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [
+            "voc_tam_ung_db63c475"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Đọc phản hồi có nhượng bộ gắn với tiêu chí kiểm tra.",
+          "visual": {
+            "description": "Phụ lục mẫu có dòng xử lý yêu cầu trong bốn giờ làm việc; dòng đặt cọc còn mở.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bên cung cấp đồng ý lập lịch kiểm tra nhưng chưa chỉ định người theo dõi. Phản hồi theo điều kiện xem xét tạm ứng.",
+            "rubricVi": [
+              "Ghi nhận tiến triển và nêu điểm còn thiếu.",
+              "Không chuyển điều kiện xem xét thành cam kết."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Cảm ơn anh đã đề xuất lịch. Xin ghi thêm người phụ trách kiểm tra theo từng mốc; khi có đủ hai thông tin, bên tôi mới có căn cứ xem xét mức tạm ứng thấp."
+          },
+          "vocabRefs": [
+            "voc_cam_ket_2193f4f6",
+            "voc_bao_dam_20695de0",
+            "voc_bao_dam_thuc_hien_90f6ac6a",
+            "voc_bao_lanh_5bc4cbbe",
+            "voc_tam_ung_db63c475"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_biz_l3_negotiation/P009",
+      "theme": "Nhượng bộ và phản hồi",
+      "mode": "Tái tạo",
+      "learningOutcome": "Khôi phục phép tính trong lời phản hồi về chi phí.",
+      "newVocabIds": [
+        "voc_dat_hang_ddcf4a9a",
+        "voc_don_dat_hang_910560e6",
+        "voc_don_gia_54ed5470",
+        "voc_tong_gia_tri_99d8cf95",
+        "voc_gia_tri_hop_dong_ad65605b",
+        "voc_phi_giao_hang_f09c2657",
+        "voc_chi_phi_van_chuyen_9024e4cd",
+        "voc_dieu_kien_giao_hang_04f84ca9"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tách đơn giá khỏi phí giao",
+          "learningOutcome": "Khôi phục phép tính trong lời phản hồi về chi phí.",
+          "visual": {
+            "description": "Đơn mẫu ghi 30 bộ, 80.000 đồng mỗi bộ, phí giao 150.000 đồng; nhận tại kho bên bán thì miễn phí.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người phụ trách đơn hàng"
+              },
+              {
+                "id": "role_two",
+                "role": "người phụ trách đơn hàng"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Đơn đặt hàng ghi đơn giá 80.000 và tổng giá trị hàng là 2.400.000 đồng. Phí giao hàng ghi riêng trong điều kiện giao hàng."
+            },
+            {
+              "speakerId": "role_one",
+              "textVi": "Nếu chọn giao tận nơi, giá trị hợp đồng trong bài này cộng thêm phí giao 150.000 đồng. Nếu đặt hàng và tự nhận, bên mua tự tính chi phí vận chuyển của mình."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dat_hang_ddcf4a9a",
+            "voc_don_dat_hang_910560e6",
+            "voc_don_gia_54ed5470",
+            "voc_tong_gia_tri_99d8cf95",
+            "voc_gia_tri_hop_dong_ad65605b",
+            "voc_phi_giao_hang_f09c2657",
+            "voc_chi_phi_van_chuyen_9024e4cd",
+            "voc_dieu_kien_giao_hang_04f84ca9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P009-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tính phương án giao hàng",
+          "learningOutcome": "Tính phương án giao hàng.",
+          "visual": {
+            "description": "Đơn mẫu ghi 30 bộ, 80.000 đồng mỗi bộ, phí giao 150.000 đồng; nhận tại kho bên bán thì miễn phí.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người phụ trách đơn hàng"
+              },
+              {
+                "id": "role_two",
+                "role": "người phụ trách đơn hàng"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Đơn đặt hàng ghi đơn giá 80.000 và tổng giá trị hàng là 2.400.000 đồng. Phí giao hàng ghi riêng trong điều kiện giao hàng."
+            },
+            {
+              "speakerId": "role_one",
+              "textVi": "Nếu chọn giao tận nơi, giá trị hợp đồng trong bài này cộng thêm phí giao 150.000 đồng. Nếu đặt hàng và tự nhận, bên mua tự tính chi phí vận chuyển của mình."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Tổng bên mua trả bên bán khi chọn giao tận nơi là bao nhiêu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "2.400.000 đồng."
+              },
+              {
+                "id": "o2",
+                "textVi": "2.550.000 đồng."
+              },
+              {
+                "id": "o3",
+                "textVi": "2.250.000 đồng."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "2.550.000 đồng.",
+            "feedbackVi": "Cộng phí giao riêng vào giá trị hàng."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ phép tính khi đổi phương án",
+          "learningOutcome": "Giữ phép tính khi đổi phương án.",
+          "visual": {
+            "description": "Đơn mẫu ghi 30 bộ, 80.000 đồng mỗi bộ, phí giao 150.000 đồng; nhận tại kho bên bán thì miễn phí.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người phụ trách đơn hàng"
+              },
+              {
+                "id": "role_two",
+                "role": "người phụ trách đơn hàng"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu chọn tự nhận, câu nào xác định đúng số đã biết?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trả bên bán 2.550.000 đồng và không phát sinh gì khác."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tổng mọi chi phí chắc chắn bằng đúng 2.400.000 đồng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Trả bên bán 2.400.000 đồng; chi phí tự vận chuyển chưa được nêu."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Trả bên bán 2.400.000 đồng; chi phí tự vận chuyển chưa được nêu.",
+            "feedbackVi": "Phí của bên bán được bỏ ở phương án tự nhận, nhưng chưa có số cho phần vận chuyển tự lo."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P009-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nói đơn giá và tổng giá",
+          "learningOutcome": "Nói đơn giá và tổng giá.",
+          "visual": {
+            "description": "Đơn mẫu ghi 30 bộ, 80.000 đồng mỗi bộ, phí giao 150.000 đồng; nhận tại kho bên bán thì miễn phí.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người phụ trách đơn hàng"
+              },
+              {
+                "id": "role_two",
+                "role": "người phụ trách đơn hàng"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “tám mươi nghìn một bộ / hai triệu bốn trăm nghìn tiền hàng / một trăm năm mươi nghìn phí giao”. Giữ danh từ chỉ khoản tiền sau mỗi số."
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhắc lại hai phương án",
+          "learningOutcome": "Nhắc lại hai phương án.",
+          "visual": {
+            "description": "Đơn mẫu ghi 30 bộ, 80.000 đồng mỗi bộ, phí giao 150.000 đồng; nhận tại kho bên bán thì miễn phí.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người phụ trách đơn hàng"
+              },
+              {
+                "id": "role_two",
+                "role": "người phụ trách đơn hàng"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết hai câu tóm tắt số trả bên bán và khoản chưa biết.",
+            "sampleResponseVi": "Nếu cần giao tận nơi, số trả bên anh là 2.550.000 đồng. Nếu tự nhận, số trả là 2.400.000 đồng và chúng tôi sẽ tính thêm chi phí vận chuyển riêng.",
+            "rubricVi": [
+              "Nêu đúng hai mức.",
+              "Không gộp khoản chưa biết vào số đã xác nhận."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [
+            "voc_chi_phi_van_chuyen_9024e4cd"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Khôi phục phép tính trong lời phản hồi về chi phí.",
+          "visual": {
+            "description": "Đơn mẫu ghi 30 bộ, 80.000 đồng mỗi bộ, phí giao 150.000 đồng; nhận tại kho bên bán thì miễn phí.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người phụ trách đơn hàng"
+              },
+              {
+                "id": "role_two",
+                "role": "người phụ trách đơn hàng"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu kho tự nhận, chi phí xe nội bộ dự kiến 120.000 đồng, còn giao tận nơi thu 150.000 đồng. Báo nhanh mức chênh và điều chưa chắc.",
+            "rubricVi": [
+              "So đúng chi phí cùng phạm vi.",
+              "Đánh dấu ước tính và yêu cầu xác nhận đầu vào."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Theo ước tính tiền xe, tự nhận rẻ hơn 30.000 đồng. Xin xác nhận khoản 120.000 đồng đã gồm bốc xếp và xe có sẵn hôm giao trước khi chọn."
+          },
+          "vocabRefs": [
+            "voc_dat_hang_ddcf4a9a",
+            "voc_don_dat_hang_910560e6",
+            "voc_don_gia_54ed5470",
+            "voc_tong_gia_tri_99d8cf95",
+            "voc_phi_giao_hang_f09c2657",
+            "voc_dieu_kien_giao_hang_04f84ca9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "planId": "node_biz_l3_negotiation/P010",
+      "theme": "Nhượng bộ và phản hồi",
+      "mode": "Biến đổi",
+      "learningOutcome": "Biến đổi lời phản hồi khi đổi ngày giao nhận.",
+      "newVocabIds": [
+        "voc_giao_nhan_6409397a",
+        "voc_nguoi_giao_d78b31e8",
+        "voc_nguoi_nhan_hang_d4648fdc",
+        "voc_thoi_han_bao_hanh_3a92401a",
+        "voc_thoi_han_hieu_luc_d1161c87",
+        "voc_hieu_luc_12a3a9c6",
+        "voc_hieu_luc_hop_dong_274c9418",
+        "voc_trach_nhiem_thuc_hien_9bffd5ca"
+      ],
+      "slides": [
+        {
+          "id": "P010-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai mốc hiệu lực khác nhau",
+          "learningOutcome": "Biến đổi lời phản hồi khi đổi ngày giao nhận.",
+          "visual": {
+            "description": "Văn bản mẫu hiệu lực từ 1 tháng 6, bảo hành 12 tháng kể từ ngày kho ký nhận.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người điều phối giao nhận"
+              },
+              {
+                "id": "role_two",
+                "role": "người điều phối giao nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Hiệu lực hợp đồng bắt đầu ngày 1 tháng 6; thời hạn hiệu lực ghi riêng. Thời hạn bảo hành là 12 tháng kể từ khi hoàn tất giao nhận tại kho."
+            },
+            {
+              "speakerId": "role_one",
+              "textVi": "Tôi sẽ ghi người giao và người nhận hàng trên phiếu. Nếu ngày giao lùi, trách nhiệm thực hiện phần ghi nhận ngày ký ở kho vẫn theo quy trình; cần xem mốc nào phải đổi."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_giao_nhan_6409397a",
+            "voc_nguoi_giao_d78b31e8",
+            "voc_nguoi_nhan_hang_d4648fdc",
+            "voc_thoi_han_bao_hanh_3a92401a",
+            "voc_thoi_han_hieu_luc_d1161c87",
+            "voc_hieu_luc_12a3a9c6",
+            "voc_hieu_luc_hop_dong_274c9418",
+            "voc_trach_nhiem_thuc_hien_9bffd5ca"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P010-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn mốc bắt đầu bảo hành",
+          "learningOutcome": "Chọn mốc bắt đầu bảo hành.",
+          "visual": {
+            "description": "Văn bản mẫu hiệu lực từ 1 tháng 6, bảo hành 12 tháng kể từ ngày kho ký nhận.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người điều phối giao nhận"
+              },
+              {
+                "id": "role_two",
+                "role": "người điều phối giao nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Hiệu lực hợp đồng bắt đầu ngày 1 tháng 6; thời hạn hiệu lực ghi riêng. Thời hạn bảo hành là 12 tháng kể từ khi hoàn tất giao nhận tại kho."
+            },
+            {
+              "speakerId": "role_one",
+              "textVi": "Tôi sẽ ghi người giao và người nhận hàng trên phiếu. Nếu ngày giao lùi, trách nhiệm thực hiện phần ghi nhận ngày ký ở kho vẫn theo quy trình; cần xem mốc nào phải đổi."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Ngày 1 tháng 6 có tự động là ngày tính bảo hành không?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Không, thời hạn bảo hành tính từ ngày kho ký nhận."
+              },
+              {
+                "id": "o2",
+                "textVi": "Có, vì hợp đồng bắt đầu có hiệu lực ngày đó."
+              },
+              {
+                "id": "o3",
+                "textVi": "Có, vì hai mốc bắt đầu luôn phải bằng nhau."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Không, thời hạn bảo hành tính từ ngày kho ký nhận.",
+            "feedbackVi": "Kịch bản nêu hai mốc với hai sự kiện khác nhau."
+          },
+          "vocabRefs": [
+            "voc_thoi_han_bao_hanh_3a92401a",
+            "voc_hieu_luc_12a3a9c6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P010-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Điều kiện mới",
+          "learningOutcome": "Điều kiện mới.",
+          "visual": {
+            "description": "Văn bản mẫu hiệu lực từ 1 tháng 6, bảo hành 12 tháng kể từ ngày kho ký nhận.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người điều phối giao nhận"
+              },
+              {
+                "id": "role_two",
+                "role": "người điều phối giao nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu kho ký nhận trễ hai ngày, bản lịch cần cập nhật chi tiết nào theo dữ kiện?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ngày bắt đầu hiệu lực hợp đồng đã ghi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ngày bắt đầu tính bảo hành."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tên người giao bắt buộc phải đổi."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ngày bắt đầu tính bảo hành.",
+            "feedbackVi": "Mốc bảo hành phụ thuộc ngày ký nhận, còn mốc hiệu lực được ghi riêng."
+          },
+          "vocabRefs": [
+            "voc_nguoi_giao_d78b31e8",
+            "voc_hieu_luc_12a3a9c6",
+            "voc_hieu_luc_hop_dong_274c9418"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P010-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc hai đồng hồ khác nhau",
+          "learningOutcome": "Đọc hai đồng hồ khác nhau.",
+          "visual": {
+            "description": "Văn bản mẫu hiệu lực từ 1 tháng 6, bảo hành 12 tháng kể từ ngày kho ký nhận.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người điều phối giao nhận"
+              },
+              {
+                "id": "role_two",
+                "role": "người điều phối giao nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_hieu_luc_12a3a9c6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “hiệu lực từ ngày một tháng sáu / bảo hành tính từ ngày ký nhận”. Nhấn hai sự kiện bắt đầu."
+        },
+        {
+          "id": "P010-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhượng bộ có giới hạn",
+          "learningOutcome": "Nhượng bộ có giới hạn.",
+          "visual": {
+            "description": "Văn bản mẫu hiệu lực từ 1 tháng 6, bảo hành 12 tháng kể từ ngày kho ký nhận.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người điều phối giao nhận"
+              },
+              {
+                "id": "role_two",
+                "role": "người điều phối giao nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chấp nhận đổi ngày giao nhưng yêu cầu xác nhận mốc bảo hành.",
+            "sampleResponseVi": "Chúng tôi có thể lùi ngày giao hai ngày, miễn là phiếu giao nhận ghi ngày ký thực tế để tính bảo hành.",
+            "rubricVi": [
+              "Chấp nhận thay đổi cụ thể.",
+              "Giữ đúng sự kiện kích hoạt bảo hành."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [
+            "voc_giao_nhan_6409397a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P010-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Biến đổi lời phản hồi khi đổi ngày giao nhận.",
+          "visual": {
+            "description": "Văn bản mẫu hiệu lực từ 1 tháng 6, bảo hành 12 tháng kể từ ngày kho ký nhận.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người điều phối giao nhận"
+              },
+              {
+                "id": "role_two",
+                "role": "người điều phối giao nhận"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Giao thiết bị ngày 4 tháng 6 nhưng kho ký nhận ngày 6. Theo phiếu mẫu, nhắc lại ngày hiệu lực và ngày tính bảo hành.",
+            "rubricVi": [
+              "Chỉ đúng hai mốc và sự kiện kích hoạt.",
+              "Không tính theo ngày giao khi phiếu quy định ngày ký nhận."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Hợp đồng có hiệu lực từ 1 tháng 6. Theo quy tắc trên phiếu, thời hạn bảo hành bắt đầu từ ngày kho ký nhận, tức ngày 6 tháng 6 trong tình huống này."
+          },
+          "vocabRefs": [
+            "voc_nguoi_giao_d78b31e8",
+            "voc_nguoi_nhan_hang_d4648fdc",
+            "voc_trach_nhiem_thuc_hien_9bffd5ca"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "planId": "node_biz_l3_negotiation/P011",
+      "theme": "Chốt điểm thống nhất",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện điều khoản đã thống nhất và câu hỏi còn mở.",
+      "newVocabIds": [
+        "voc_trach_nhiem_boi_thuong_e003a8a6",
+        "voc_nghia_vu_thanh_toan_bf9976fe",
+        "voc_quyen_loi_7b458159",
+        "voc_nghia_vu_a0db7a19",
+        "voc_quyen_han_e70166aa",
+        "voc_quyen_so_huu_750f8ac9",
+        "voc_dieu_kien_c31e73ea",
+        "voc_rang_buoc_1d5654a5"
+      ],
+      "slides": [
+        {
+          "id": "P011-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chốt quyền và nghĩa vụ theo điều kiện",
+          "learningOutcome": "Nhận diện điều khoản đã thống nhất và câu hỏi còn mở.",
+          "visual": {
+            "description": "Biên bản mẫu có hai cột, chi phí lắp đặt đã chốt và xử lý hư hỏng còn mở.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người ghi biên bản"
+              },
+              {
+                "id": "role_two",
+                "role": "người ghi biên bản"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Nghĩa vụ thanh toán của bên mua gắn với điều kiện nhận đủ hồ sơ; quyền lợi của bên mua gồm buổi lắp đặt đã ghi. Quyền sở hữu thiết bị sẽ đối chiếu theo văn bản cuối."
+            },
+            {
+              "speakerId": "role_one",
+              "textVi": "Tôi ghi riêng quyền hạn của người duyệt và nghĩa vụ của mỗi bên. Trách nhiệm bồi thường nếu có hư hỏng vẫn đang bàn; chưa thể ghi thêm ràng buộc về khoản tiền cụ thể."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_trach_nhiem_boi_thuong_e003a8a6",
+            "voc_nghia_vu_thanh_toan_bf9976fe",
+            "voc_quyen_loi_7b458159",
+            "voc_nghia_vu_a0db7a19",
+            "voc_quyen_han_e70166aa",
+            "voc_quyen_so_huu_750f8ac9",
+            "voc_dieu_kien_c31e73ea",
+            "voc_rang_buoc_1d5654a5"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P011-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Quyết định và nội dung mở",
+          "learningOutcome": "Quyết định và nội dung mở.",
+          "visual": {
+            "description": "Biên bản mẫu có hai cột, chi phí lắp đặt đã chốt và xử lý hư hỏng còn mở.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người ghi biên bản"
+              },
+              {
+                "id": "role_two",
+                "role": "người ghi biên bản"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Nghĩa vụ thanh toán của bên mua gắn với điều kiện nhận đủ hồ sơ; quyền lợi của bên mua gồm buổi lắp đặt đã ghi. Quyền sở hữu thiết bị sẽ đối chiếu theo văn bản cuối."
+            },
+            {
+              "speakerId": "role_one",
+              "textVi": "Tôi ghi riêng quyền hạn của người duyệt và nghĩa vụ của mỗi bên. Trách nhiệm bồi thường nếu có hư hỏng vẫn đang bàn; chưa thể ghi thêm ràng buộc về khoản tiền cụ thể."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chi tiết nào chưa được chốt trong biên bản?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Buổi lắp đặt dành cho bên mua."
+              },
+              {
+                "id": "o2",
+                "textVi": "Điều kiện nhận đủ hồ sơ trước thanh toán."
+              },
+              {
+                "id": "o3",
+                "textVi": "Khoản bồi thường nếu có hư hỏng."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Khoản bồi thường nếu có hư hỏng.",
+            "feedbackVi": "Cảnh xác định trách nhiệm và số tiền bồi thường còn đang bàn."
+          },
+          "vocabRefs": [
+            "voc_dieu_kien_c31e73ea"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P011-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Dùng từ theo vai",
+          "learningOutcome": "Dùng từ theo vai.",
+          "visual": {
+            "description": "Biên bản mẫu có hai cột, chi phí lắp đặt đã chốt và xử lý hư hỏng còn mở.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người ghi biên bản"
+              },
+              {
+                "id": "role_two",
+                "role": "người ghi biên bản"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Việc phải trả sau khi đủ hồ sơ thuộc mục nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nghĩa vụ thanh toán của bên mua."
+              },
+              {
+                "id": "o2",
+                "textVi": "Quyền hạn của người duyệt."
+              },
+              {
+                "id": "o3",
+                "textVi": "Trách nhiệm của người giao khi ký nhận."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nghĩa vụ thanh toán của bên mua.",
+            "feedbackVi": "Nghĩa vụ thanh toán là việc bên mua phải thực hiện khi điều kiện được đáp ứng."
+          },
+          "vocabRefs": [
+            "voc_nghia_vu_thanh_toan_bf9976fe",
+            "voc_nghia_vu_a0db7a19",
+            "voc_quyen_han_e70166aa",
+            "voc_dieu_kien_c31e73ea"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P011-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nói điểm đã chốt trước",
+          "learningOutcome": "Nói điểm đã chốt trước.",
+          "visual": {
+            "description": "Biên bản mẫu có hai cột, chi phí lắp đặt đã chốt và xử lý hư hỏng còn mở.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người ghi biên bản"
+              },
+              {
+                "id": "role_two",
+                "role": "người ghi biên bản"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dieu_kien_c31e73ea"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “đã chốt điều kiện thanh toán / chưa chốt mức bồi thường”. Đổi giọng ở từ chỉ trạng thái."
+        },
+        {
+          "id": "P011-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại tập trung",
+          "learningOutcome": "Đọc lại tập trung.",
+          "visual": {
+            "description": "Biên bản mẫu có hai cột, chi phí lắp đặt đã chốt và xử lý hư hỏng còn mở.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người ghi biên bản"
+              },
+              {
+                "id": "role_two",
+                "role": "người ghi biên bản"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết một câu đã chốt và một câu còn mở để đọc trước khi kết thúc.",
+            "sampleResponseVi": "Hai bên đã chốt buổi lắp đặt và điều kiện thanh toán khi nhận đủ hồ sơ. Phần bồi thường khi hư hỏng còn phải bàn tiếp.",
+            "rubricVi": [
+              "Phân biệt hai trạng thái.",
+              "Không tự điền mức bồi thường."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [
+            "voc_dieu_kien_c31e73ea"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P011-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Nhận diện điều khoản đã thống nhất và câu hỏi còn mở.",
+          "visual": {
+            "description": "Biên bản mẫu có hai cột, chi phí lắp đặt đã chốt và xử lý hư hỏng còn mở.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "người ghi biên bản"
+              },
+              {
+                "id": "role_two",
+                "role": "người ghi biên bản"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người duyệt đã chốt lịch lắp đặt nhưng yêu cầu kiểm tra lại khoản bồi thường. Viết ghi chú hai dòng cho nhóm tổ chức.",
+            "rubricVi": [
+              "Tách điều đã duyệt khỏi phần còn mở.",
+              "Không thêm mức hoặc cam kết bồi thường."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Đã duyệt lịch lắp đặt theo biên bản. Nội dung bồi thường tiếp tục rà soát; chưa thông báo một mức tiền hoặc điều kiện chưa được duyệt."
+          },
+          "vocabRefs": [
+            "voc_nghia_vu_thanh_toan_bf9976fe",
+            "voc_quyen_loi_7b458159",
+            "voc_nghia_vu_a0db7a19",
+            "voc_quyen_so_huu_750f8ac9",
+            "voc_dieu_kien_c31e73ea"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "planId": "node_biz_l3_negotiation/P012",
+      "theme": "Chốt điểm thống nhất",
+      "mode": "Tái tạo",
+      "learningOutcome": "Khôi phục lời thỏa thuận khi có đề nghị sửa phụ lục.",
+      "newVocabIds": [
+        "voc_chot_thoa_thuan_d75a7389",
+        "voc_mien_la_c80919d0",
+        "voc_phu_luc_bd20d7f0",
+        "voc_tru_khi_06ff2ebe",
+        "voc_sua_doi_6e15943d",
+        "voc_bo_sung_02a520fb",
+        "voc_voi_dieu_kien_5f259f24",
+        "voc_dam_phan_lai_2b64a324"
+      ],
+      "slides": [
+        {
+          "id": "P012-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tái tạo điều kiện chốt và ngoại lệ",
+          "learningOutcome": "Khôi phục lời thỏa thuận khi có đề nghị sửa phụ lục.",
+          "visual": {
+            "description": "Bản dự thảo ghi cho phép giao thứ Hai nếu kho xác nhận lịch trước thứ Sáu.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Chúng tôi đồng ý giao thứ Hai, với điều kiện kho xác nhận trước thứ Sáu. Hai bên có thể chốt thỏa thuận này miễn là phụ lục ghi rõ đầu mối xác nhận."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Vậy tôi sẽ bổ sung tên đầu mối, giữ thời hạn trừ khi kho đóng đột xuất. Nếu cần sửa đổi phần chi phí vì phát sinh, hai bên sẽ đàm phán lại rồi mới xác nhận."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_chot_thoa_thuan_d75a7389",
+            "voc_mien_la_c80919d0",
+            "voc_phu_luc_bd20d7f0",
+            "voc_tru_khi_06ff2ebe",
+            "voc_sua_doi_6e15943d",
+            "voc_bo_sung_02a520fb",
+            "voc_voi_dieu_kien_5f259f24",
+            "voc_dam_phan_lai_2b64a324"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P012-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Điều kiện tiên quyết",
+          "learningOutcome": "Điều kiện tiên quyết.",
+          "visual": {
+            "description": "Bản dự thảo ghi cho phép giao thứ Hai nếu kho xác nhận lịch trước thứ Sáu.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Chúng tôi đồng ý giao thứ Hai, với điều kiện kho xác nhận trước thứ Sáu. Hai bên có thể chốt thỏa thuận này miễn là phụ lục ghi rõ đầu mối xác nhận."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Vậy tôi sẽ bổ sung tên đầu mối, giữ thời hạn trừ khi kho đóng đột xuất. Nếu cần sửa đổi phần chi phí vì phát sinh, hai bên sẽ đàm phán lại rồi mới xác nhận."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Kho cần làm gì trước thứ Sáu để giữ lịch giao thứ Hai?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đàm phán lại mọi điều khoản."
+              },
+              {
+                "id": "o2",
+                "textVi": "Xác nhận lịch giao."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bổ sung phí phát sinh bất kể thực tế."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Xác nhận lịch giao.",
+            "feedbackVi": "Câu “với điều kiện” quy định việc kho xác nhận trước thứ Sáu."
+          },
+          "vocabRefs": [
+            "voc_bo_sung_02a520fb",
+            "voc_voi_dieu_kien_5f259f24",
+            "voc_dam_phan_lai_2b64a324"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P012-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt ngoại lệ với điều kiện",
+          "learningOutcome": "Phân biệt ngoại lệ với điều kiện.",
+          "visual": {
+            "description": "Bản dự thảo ghi cho phép giao thứ Hai nếu kho xác nhận lịch trước thứ Sáu.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm “trừ khi kho đóng đột xuất” làm gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Giao việc xác nhận cho bên vận chuyển."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chốt thêm một mức chi phí."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nêu ngoại lệ đối với việc giữ thời hạn."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nêu ngoại lệ đối với việc giữ thời hạn.",
+            "feedbackVi": "“Trừ khi” nêu tình huống có thể khiến thời hạn không giữ được."
+          },
+          "vocabRefs": [
+            "voc_tru_khi_06ff2ebe"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P012-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ngắt trước ngoại lệ",
+          "learningOutcome": "Ngắt trước ngoại lệ.",
+          "visual": {
+            "description": "Bản dự thảo ghi cho phép giao thứ Hai nếu kho xác nhận lịch trước thứ Sáu.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tru_khi_06ff2ebe"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “Giữ thời hạn / trừ khi kho đóng đột xuất”. Sau lượt đầu, thêm điều kiện xác nhận trước thứ Sáu vào một nhịp riêng."
+        },
+        {
+          "id": "P012-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết phần chốt",
+          "learningOutcome": "Viết phần chốt.",
+          "visual": {
+            "description": "Bản dự thảo ghi cho phép giao thứ Hai nếu kho xác nhận lịch trước thứ Sáu.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghi điều kiện nhận lịch, ngoại lệ, và cách xử lý nếu thêm chi phí.",
+            "sampleResponseVi": "Giao thứ Hai nếu kho xác nhận trước thứ Sáu, trừ khi kho đóng đột xuất. Nếu có chi phí phát sinh, hai bên sẽ bàn lại trước khi sửa phụ lục.",
+            "rubricVi": [
+              "Giữ đúng điều kiện và ngoại lệ.",
+              "Nêu việc phải bàn trước khi sửa."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [
+            "voc_phu_luc_bd20d7f0",
+            "voc_tru_khi_06ff2ebe"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P012-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại và kiểm tra cách diễn đạt",
+          "learningOutcome": "Khôi phục lời thỏa thuận khi có đề nghị sửa phụ lục.",
+          "visual": {
+            "description": "Bản dự thảo ghi cho phép giao thứ Hai nếu kho xác nhận lịch trước thứ Sáu.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên bán"
+              },
+              {
+                "id": "role_two",
+                "role": "bên mua"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Kho đã xác nhận thứ Năm nhưng đóng đột xuất sáng thứ Hai. Dùng cấu trúc ngoại lệ để báo hai việc xảy ra và bước tiếp theo.",
+            "rubricVi": [
+              "Ghi điều kiện ban đầu đã đáp ứng và ngoại lệ phát sinh.",
+              "Yêu cầu xác nhận lịch mới, chưa tự sửa chi phí."
+            ],
+            "feedbackVi": "So câu của bạn với mẫu và tiêu chí; có thể dùng cách diễn đạt khác.",
+            "sampleResponseVi": "Kho đã xác nhận đúng hạn, nên kế hoạch ban đầu là giao thứ Hai. Do kho đóng đột xuất, áp dụng ngoại lệ; xin hai bên xác nhận giờ giao mới và bàn riêng nếu phát sinh chi phí."
+          },
+          "vocabRefs": [
+            "voc_tru_khi_06ff2ebe",
+            "voc_sua_doi_6e15943d",
+            "voc_bo_sung_02a520fb",
+            "voc_dam_phan_lai_2b64a324"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        }
+      ]
+    },
+    {
+      "id": "P013",
+      "planId": "node_biz_l3_negotiation/P013",
+      "theme": "Chốt điểm thống nhất",
+      "mode": "Biến đổi",
+      "learningOutcome": "Đối chiếu hai đề xuất rồi kết luận một thỏa thuận có điều kiện.",
+      "newVocabIds": [
+        "voc_xem_xet_lai_72f4a5ae",
+        "voc_thoa_hiep_7f114327",
+        "voc_nhuong_bo_9051df52",
+        "voc_nhuong_quyen_5a5f4563",
+        "voc_nhuong_lai_cbb406db",
+        "voc_danh_doi_744db5c8",
+        "voc_muc_chap_nhan_f11e372f",
+        "voc_thoa_thuan_3622924d"
+      ],
+      "slides": [
+        {
+          "id": "P013-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chọn đánh đổi trong ngưỡng đã nêu",
+          "learningOutcome": "Đối chiếu hai đề xuất rồi kết luận một thỏa thuận có điều kiện.",
+          "visual": {
+            "description": "Hai đề xuất giả định: A lùi ba ngày, giữ phí; B giữ ngày, tăng phí 8 phần trăm. Bên mua chỉ có thể chấp nhận lùi tối đa hai ngày hoặc tăng phí tối đa 5 phần trăm.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên bán"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Chúng tôi có thể cân nhắc một trong hai thay đổi: lùi tối đa hai ngày hoặc tăng phí tối đa 5 phần trăm. Cả đề xuất A lùi ba ngày và đề xuất B tăng 8 phần trăm đều vượt giới hạn tương ứng."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Vậy tôi đề xuất lùi hai ngày, giữ phí. Bên anh được giữ chi phí ổn định, còn bên tôi có thêm thời gian giao. Xin ghi rõ việc đổi lịch này không thay đổi nội dung về nhượng lại thiết bị hay nhượng quyền sử dụng thương hiệu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_xem_xet_lai_72f4a5ae",
+            "voc_thoa_hiep_7f114327",
+            "voc_nhuong_bo_9051df52",
+            "voc_nhuong_quyen_5a5f4563",
+            "voc_nhuong_lai_cbb406db",
+            "voc_danh_doi_744db5c8",
+            "voc_muc_chap_nhan_f11e372f",
+            "voc_thoa_thuan_3622924d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
+        },
+        {
+          "id": "P013-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đối chiếu hai đề xuất",
+          "learningOutcome": "Đối chiếu hai đề xuất.",
+          "visual": {
+            "description": "Hai đề xuất giả định: A lùi ba ngày, giữ phí; B giữ ngày, tăng phí 8 phần trăm. Bên mua chỉ có thể chấp nhận lùi tối đa hai ngày hoặc tăng phí tối đa 5 phần trăm.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên bán"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "role_one",
+              "textVi": "Chúng tôi có mức chấp nhận tối đa hai ngày hoặc 5 phần trăm. Đề xuất A và B đều cần xem xét lại; hãy tìm một thỏa hiệp cụ thể thay vì nhượng bộ cả hai điểm."
+            },
+            {
+              "speakerId": "role_two",
+              "textVi": "Vậy tôi đề xuất lùi hai ngày, giữ phí. Đánh đổi ở đây là thời gian lấy chi phí ổn định. Xin ghi trong thỏa thuận rằng việc này không phải nhượng lại thiết bị hay nhượng quyền sử dụng thương hiệu."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Đề xuất gốc nào nằm trong giới hạn bên mua công bố?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cả A và B đều vượt giới hạn tương ứng."
+              },
+              {
+                "id": "o2",
+                "textVi": "A đạt vì ba ngày nhỏ hơn mức tăng 5 phần trăm."
+              },
+              {
+                "id": "o3",
+                "textVi": "B đạt vì giữ lịch nên 8 phần trăm không còn là ràng buộc."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cả A và B đều vượt giới hạn tương ứng.",
+            "feedbackVi": "A vượt giới hạn ngày, B vượt giới hạn phí."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scene_comprehension"
+        },
+        {
+          "id": "P013-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn phương án sửa",
+          "learningOutcome": "Chọn phương án sửa.",
+          "visual": {
+            "description": "Hai đề xuất giả định: A lùi ba ngày, giữ phí; B giữ ngày, tăng phí 8 phần trăm. Bên mua chỉ có thể chấp nhận lùi tối đa hai ngày hoặc tăng phí tối đa 5 phần trăm.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên bán"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phương án nào nằm trong giới hạn và giữ phí?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lùi ba ngày, giữ phí."
+              },
+              {
+                "id": "o2",
+                "textVi": "Lùi hai ngày, giữ phí."
+              },
+              {
+                "id": "o3",
+                "textVi": "Giữ ngày, tăng phí 8 phần trăm."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Lùi hai ngày, giữ phí.",
+            "feedbackVi": "Hai ngày đúng mức tối đa; phí không tăng."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "scenario_decision"
+        },
+        {
+          "id": "P013-S04",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc mức chấp nhận",
+          "learningOutcome": "Đọc mức chấp nhận.",
+          "visual": {
+            "description": "Hai đề xuất giả định: A lùi ba ngày, giữ phí; B giữ ngày, tăng phí 8 phần trăm. Bên mua chỉ có thể chấp nhận lùi tối đa hai ngày hoặc tăng phí tối đa 5 phần trăm.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên bán"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "guided_read_aloud",
+          "teachingNoteVi": "Đọc “lùi tối đa hai ngày / hoặc tăng phí tối đa năm phần trăm”. Ghép từng đơn vị với đúng điều khoản, rồi đọc tên phương án nằm trong giới hạn."
+        },
+        {
+          "id": "P013-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sửa điều khoản khi đổi điều kiện",
+          "learningOutcome": "Sửa điều khoản khi đổi điều kiện.",
+          "visual": {
+            "description": "Hai đề xuất giả định: A lùi ba ngày, giữ phí; B giữ ngày, tăng phí 8 phần trăm. Bên mua chỉ có thể chấp nhận lùi tối đa hai ngày hoặc tăng phí tối đa 5 phần trăm.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên bán"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu bên mua không thể lùi ngày nữa nhưng có thể tăng tối đa 5 phần trăm, phản hồi lịch sự với đề xuất B.",
+            "sampleResponseVi": "Cảm ơn anh đã giữ ngày giao. Chúng tôi có thể xem xét mức phí tăng tối đa 5 phần trăm; xin anh xác nhận liệu mức đó có khả thi không.",
+            "rubricVi": [
+              "Giữ lịch giao bắt buộc.",
+              "Nêu trần phí và mời xác nhận."
+            ],
+            "feedbackVi": "Đối chiếu câu của bạn với tiêu chí và câu mẫu."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "open_response"
+        },
+        {
+          "id": "P013-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Xem lại kết quả của node",
+          "learningOutcome": "Xem phần có điểm và tự đối chiếu bài thực hành.",
+          "visual": {
+            "description": "Hai đề xuất giả định: A lùi ba ngày, giữ phí; B giữ ngày, tăng phí 8 phần trăm. Bên mua chỉ có thể chấp nhận lùi tối đa hai ngày hoặc tăng phí tối đa 5 phần trăm.",
+            "characters": [
+              {
+                "id": "role_one",
+                "role": "bên mua"
+              },
+              {
+                "id": "role_two",
+                "role": "bên bán"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "authoringActivityType": "summary_score_report_only"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3048 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_life_grab_qr",
+    "arcId": "arc_urban_living",
+    "parentId": "node_life_time_schedule",
+    "layer": 2,
+    "cefrLevel": "A1",
+    "accessTier": "PRO",
+    "passThresholdPct": 75,
+    "titleVi": "Đặt xe công nghệ & Chuyển khoản QR",
+    "plannedSessions": 8,
+    "plannedSlides": 48,
+    "plannedNewVocabulary": 68,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "No audio is authored or linked.",
+    "visuals": "The matrix has no approved scene, character, or prop asset IDs for this node. Visuals are text-only production specifications for a simulated app; no real ride or payment is represented.",
+    "vocabulary": "Each new vocabulary ID is taken from the catalog and assigned to its listed session. No translations or audio are added.",
+    "assessment": "Biển số và tiền là dữ liệu mô phỏng, có đối chiếu cụ thể trong plateVerificationSpec/fareVerificationSpec. Chưa có audio cho đọc số và mã; không chấm nghe trước khi có mẫu đã xác minh. Không yêu cầu người học đọc hoặc chia sẻ mã xác nhận cá nhân với tài xế.",
+    "runtimeAlignment": "Interactions remain draft authoring data; implementation mapping and specialist review are pending."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_life_grab_qr/P001",
+      "theme": "Điểm đón và điểm đến",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện các loại phương tiện trong ứng dụng.",
+      "newVocabIds": [
+        "voc_xe_3c6353c6",
+        "voc_xe_may_d8d27d27",
+        "voc_xe_om_207570ed",
+        "voc_xe_om_cong_nghe_57567da3",
+        "voc_xe_cong_nghe_f7e8ed58",
+        "voc_o_to_995bef79",
+        "voc_xe_hoi_c992f07c",
+        "voc_xe_buyt_29badc56"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tình huống đặt chuyến",
+          "learningOutcome": "Theo dõi tình huống: Nhận diện các loại phương tiện trong ứng dụng.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về điểm đón và điểm đến trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "rider",
+              "textVi": "Chào anh, em muốn đi bằng xe máy."
+            },
+            {
+              "speakerId": "driver",
+              "textVi": "Dạ, em có thể chọn xe máy hoặc ô tô."
+            },
+            {
+              "speakerId": "driver",
+              "textVi": "Nếu đi một mình, em có thể chọn xe ôm công nghệ trên ứng dụng."
+            }
+          ],
+          "vocabRefs": [
+            "voc_xe_3c6353c6",
+            "voc_xe_may_d8d27d27"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "interaction": null,
+          "authoringActivityType": "intro_simulated_scene"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện thông tin",
+          "learningOutcome": "Nhận diện chi tiết trong lời nói hoặc màn hình giả lập.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về điểm đón và điểm đến trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Em muốn chọn xe nào?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Xe máy ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_xe_om_207570ed",
+            "voc_xe_om_cong_nghe_57567da3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách muốn đi bằng phương tiện nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "xe máy"
+              },
+              {
+                "id": "o2",
+                "textVi": "xe buýt"
+              },
+              {
+                "id": "o3",
+                "textVi": "xe hơi"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "xe máy",
+            "feedbackVi": "Khách chọn xe máy."
+          },
+          "answer": {
+            "textVi": "xe máy"
+          },
+          "authoringActivityType": "scene_detail_recognition"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn lời phù hợp",
+          "learningOutcome": "Chọn thông tin và phản hồi đúng mục tiêu.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về điểm đón và điểm đến trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Trong danh sách có ô tô."
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Dạ, em thấy rồi ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_xe_cong_nghe_f7e8ed58",
+            "voc_o_to_995bef79"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Từ nào chỉ loại xe bốn bánh?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "xe ôm"
+              },
+              {
+                "id": "o2",
+                "textVi": "ô tô"
+              },
+              {
+                "id": "o3",
+                "textVi": "xe buýt"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "ô tô",
+            "feedbackVi": "“Ô tô” là tên một loại phương tiện."
+          },
+          "answer": {
+            "textVi": "ô tô"
+          },
+          "authoringActivityType": "intentional_choice"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tạo câu theo mục tiêu",
+          "learningOutcome": "Dùng mẫu câu để trao đổi thông tin cụ thể.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về điểm đón và điểm đến trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Em đổi phương tiện được không?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Cho em đi xe buýt ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_xe_hoi_c992f07c",
+            "voc_xe_buyt_29badc56"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Nếu muốn đi bằng xe buýt, khách nói câu nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em là xe buýt ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Xe buýt ở đâu ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho em đi xe buýt ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cho em đi xe buýt ạ.",
+            "feedbackVi": "“Cho em đi…” nêu rõ phương tiện khách muốn chọn."
+          },
+          "answer": {
+            "textVi": "Cho em đi xe buýt ạ."
+          },
+          "authoringActivityType": "guided_request"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra và điều chỉnh",
+          "learningOutcome": "Kiểm tra và sửa thông tin trước khi tiếp tục.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về điểm đón và điểm đến trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Em muốn đi bằng gì?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Em muốn đi xe công nghệ ạ."
+            }
+          ],
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Chọn lời xác nhận phương tiện rõ ràng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em muốn đi xe công nghệ ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em là xe công nghệ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Xe công nghệ đi đâu?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em muốn đi xe công nghệ ạ.",
+            "feedbackVi": "Câu nói nêu phương tiện khách muốn đặt."
+          },
+          "answer": {
+            "textVi": "Em muốn đi xe công nghệ ạ."
+          },
+          "authoringActivityType": "verification_and_repair"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Vận dụng khi tình huống đổi",
+          "learningOutcome": "Vận dụng trong biến thể mới của tình huống.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về điểm đón và điểm đến trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Nếu đổi xe thì sao?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Em đổi sang ô tô nhé."
+            }
+          ],
+          "vocabRefs": [
+            "voc_xe_cong_nghe_f7e8ed58"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách đổi từ xe máy sang ô tô. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em ô tô đổi là."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em đổi sang ô tô nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ô tô em ở đâu?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Em đổi sang ô tô nhé.",
+            "feedbackVi": "“Em đổi sang…” báo rõ lựa chọn mới."
+          },
+          "answer": {
+            "textVi": "Em đổi sang ô tô nhé."
+          },
+          "authoringActivityType": "transfer_with_changed_condition"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_life_grab_qr/P002",
+      "theme": "Điểm đón và điểm đến",
+      "mode": "Tái tạo",
+      "learningOutcome": "Đặt chuyến và trao đổi với tài xế.",
+      "newVocabIds": [
+        "voc_tac_xi_3019e44b",
+        "voc_tai_xe_aa1c64a5",
+        "voc_lai_xe_2206cf70",
+        "voc_khach_hang_0a60cb09",
+        "voc_chuyen_xe_46932ebc",
+        "voc_dat_xe_199bf93e",
+        "voc_goi_xe_dae82fdf",
+        "voc_don_ba73cd49",
+        "voc_tra_khach_fbf6836d"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tình huống đặt chuyến",
+          "learningOutcome": "Theo dõi tình huống: Đặt chuyến và trao đổi với tài xế.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về điểm đón và điểm đến trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "rider",
+              "textVi": "Em gọi xe rồi ạ."
+            },
+            {
+              "speakerId": "driver",
+              "textVi": "Dạ, tài xế đã nhận chuyến."
+            },
+            {
+              "speakerId": "driver",
+              "textVi": "Em gọi xe máy rồi; tắc-xi ở mục ô tô của ứng dụng."
+            }
+          ],
+          "vocabRefs": [
+            "voc_tac_xi_3019e44b",
+            "voc_tai_xe_aa1c64a5"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "interaction": null,
+          "authoringActivityType": "intro_simulated_scene"
+        },
+        {
+          "id": "P002-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện thông tin",
+          "learningOutcome": "Nhận diện chi tiết trong lời nói hoặc màn hình giả lập.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về điểm đón và điểm đến trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Ai sẽ lái chuyến này?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Tài xế ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_lai_xe_2206cf70",
+            "voc_khach_hang_0a60cb09"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Ai điều khiển xe trong chuyến đi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "khách hàng"
+              },
+              {
+                "id": "o2",
+                "textVi": "người gửi"
+              },
+              {
+                "id": "o3",
+                "textVi": "tài xế"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "tài xế",
+            "feedbackVi": "Tài xế là người lái xe trong chuyến."
+          },
+          "answer": {
+            "textVi": "tài xế"
+          },
+          "authoringActivityType": "scene_detail_recognition"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn lời phù hợp",
+          "learningOutcome": "Chọn thông tin và phản hồi đúng mục tiêu.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về điểm đón và điểm đến trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Em vừa gọi xe phải không?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Dạ, em đặt xe ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_chuyen_xe_46932ebc",
+            "voc_dat_xe_199bf93e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách đang làm gì khi bấm gọi xe?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "đặt xe"
+              },
+              {
+                "id": "o2",
+                "textVi": "đổi điểm đón"
+              },
+              {
+                "id": "o3",
+                "textVi": "đánh giá"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "đặt xe",
+            "feedbackVi": "Khách đang yêu cầu một chuyến xe."
+          },
+          "answer": {
+            "textVi": "đặt xe"
+          },
+          "authoringActivityType": "intentional_choice"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tạo câu theo mục tiêu",
+          "learningOutcome": "Dùng mẫu câu để trao đổi thông tin cụ thể.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về điểm đón và điểm đến trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Tài xế tới chưa?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Tài xế đến đón em rồi ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_goi_xe_dae82fdf",
+            "voc_don_ba73cd49"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Chọn câu báo tài xế đã đến đón.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tài xế là em rồi ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tài xế đến đón em rồi ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em đến tài xế rồi ạ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Tài xế đến đón em rồi ạ.",
+            "feedbackVi": "Câu nêu rõ tài xế đã tới đón khách."
+          },
+          "answer": {
+            "textVi": "Tài xế đến đón em rồi ạ."
+          },
+          "authoringActivityType": "guided_request"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra và điều chỉnh",
+          "learningOutcome": "Kiểm tra và sửa thông tin trước khi tiếp tục.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về điểm đón và điểm đến trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Em cần làm gì để có xe?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Em muốn gọi xe ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_tra_khach_fbf6836d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Muốn gọi một chuyến xe, khách chọn lời nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em là chuyến xe ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Xe gọi em ở đâu?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Em muốn gọi xe ạ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Em muốn gọi xe ạ.",
+            "feedbackVi": "“Gọi xe” diễn tả yêu cầu đặt một chuyến."
+          },
+          "answer": {
+            "textVi": "Em muốn gọi xe ạ."
+          },
+          "authoringActivityType": "verification_and_repair"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Vận dụng khi tình huống đổi",
+          "learningOutcome": "Vận dụng trong biến thể mới của tình huống.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về điểm đón và điểm đến trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Chuyến kết thúc ở đâu?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Ở điểm trả khách ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_chuyen_xe_46932ebc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Nếu chuyến bị trả khách tại điểm đã chọn, thông tin nào quan trọng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "điểm trả khách"
+              },
+              {
+                "id": "o2",
+                "textVi": "màu xe"
+              },
+              {
+                "id": "o3",
+                "textVi": "mật khẩu"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "điểm trả khách",
+            "feedbackVi": "Điểm trả khách cho biết nơi chuyến xe kết thúc."
+          },
+          "answer": {
+            "textVi": "điểm trả khách"
+          },
+          "authoringActivityType": "transfer_with_changed_condition"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_life_grab_qr/P003",
+      "theme": "Biển số, tên người",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nêu điểm đón và điểm đến cụ thể.",
+      "newVocabIds": [
+        "voc_diem_don_62d71f65",
+        "voc_diem_den_a401af39",
+        "voc_vi_tri_e0d79617",
+        "voc_vi_tri_hien_tai_27e49159",
+        "voc_cong_ce2d6922",
+        "voc_cong_chinh_566c11ae",
+        "voc_cong_phu_e190f341",
+        "voc_sanh_fa27e55d"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tình huống đặt chuyến",
+          "learningOutcome": "Theo dõi tình huống: Nêu điểm đón và điểm đến cụ thể.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về biển số, tên người trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "rider",
+              "textVi": "Em đang chờ ở sảnh, gần cổng chính."
+            },
+            {
+              "speakerId": "driver",
+              "textVi": "Anh đến cổng chính. Em ra đó được không?"
+            }
+          ],
+          "vocabRefs": [
+            "voc_diem_don_62d71f65",
+            "voc_diem_den_a401af39"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "interaction": null,
+          "authoringActivityType": "intro_simulated_scene"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện thông tin",
+          "learningOutcome": "Nhận diện chi tiết trong lời nói hoặc màn hình giả lập.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về biển số, tên người trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Em đang ở đâu?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Em ở sảnh ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_vi_tri_e0d79617",
+            "voc_vi_tri_hien_tai_27e49159"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách đang chờ ở đâu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "cổng phụ"
+              },
+              {
+                "id": "o2",
+                "textVi": "sảnh"
+              },
+              {
+                "id": "o3",
+                "textVi": "đường đi"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "sảnh",
+            "feedbackVi": "Alex nói mình đang ở sảnh."
+          },
+          "answer": {
+            "textVi": "sảnh"
+          },
+          "authoringActivityType": "scene_detail_recognition"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn lời phù hợp",
+          "learningOutcome": "Chọn thông tin và phản hồi đúng mục tiêu.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về biển số, tên người trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Xe đón em ở đâu?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Ở cổng chính ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_cong_ce2d6922",
+            "voc_cong_chinh_566c11ae"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách cần cho tài xế biết nơi nào để bắt đầu chuyến?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "điểm đến"
+              },
+              {
+                "id": "o2",
+                "textVi": "lộ trình"
+              },
+              {
+                "id": "o3",
+                "textVi": "điểm đón"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "điểm đón",
+            "feedbackVi": "Điểm đón là nơi tài xế gặp khách."
+          },
+          "answer": {
+            "textVi": "điểm đón"
+          },
+          "authoringActivityType": "intentional_choice"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tạo câu theo mục tiêu",
+          "learningOutcome": "Dùng mẫu câu để trao đổi thông tin cụ thể.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về biển số, tên người trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Xe sẽ đưa em tới đâu?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Tới điểm đến ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_cong_phu_e190f341",
+            "voc_sanh_fa27e55d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách nói “điểm đến”. Thông tin đó cho biết gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "nơi muốn tới"
+              },
+              {
+                "id": "o2",
+                "textVi": "nơi đang đứng"
+              },
+              {
+                "id": "o3",
+                "textVi": "màu xe"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "nơi muốn tới",
+            "feedbackVi": "Điểm đến là nơi khách muốn đi tới."
+          },
+          "answer": {
+            "textVi": "nơi muốn tới"
+          },
+          "authoringActivityType": "guided_request"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra và điều chỉnh",
+          "learningOutcome": "Kiểm tra và sửa thông tin trước khi tiếp tục.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về biển số, tên người trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Em đang ở đâu?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Em đang ở cổng phụ ạ."
+            }
+          ],
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Chọn câu báo vị trí rõ ràng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em là cổng phụ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em đang ở cổng phụ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cổng phụ đang ở em."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Em đang ở cổng phụ.",
+            "feedbackVi": "Câu dùng “đang ở” để nêu vị trí hiện tại."
+          },
+          "answer": {
+            "textVi": "Em đang ở cổng phụ."
+          },
+          "authoringActivityType": "verification_and_repair"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Vận dụng khi tình huống đổi",
+          "learningOutcome": "Vận dụng trong biến thể mới của tình huống.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về biển số, tên người trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Cổng chính đông quá."
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Mình hẹn gặp ở sảnh nhé."
+            }
+          ],
+          "vocabRefs": [
+            "voc_cong_ce2d6922"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Nếu cổng chính đông, khách đổi nơi gặp thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình hẹn gặp ở điểm đến nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mình hẹn gặp ở màu xe nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình hẹn gặp ở sảnh nhé."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mình hẹn gặp ở sảnh nhé.",
+            "feedbackVi": "Khách đổi nơi gặp tài xế nên đổi điểm đón."
+          },
+          "answer": {
+            "textVi": "Mình hẹn gặp ở sảnh nhé."
+          },
+          "authoringActivityType": "transfer_with_changed_condition"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_life_grab_qr/P004",
+      "theme": "Biển số, tên người",
+      "mode": "Tái tạo",
+      "learningOutcome": "Đọc đặc điểm xe và nhận diện xe đúng.",
+      "newVocabIds": [
+        "voc_tang_a73a8833",
+        "voc_so_nha_eca393ef",
+        "voc_bien_so_08042933",
+        "voc_bien_so_xe_95280fd2",
+        "voc_mau_xe_93e0d966",
+        "voc_loai_xe_95cc5485",
+        "voc_hang_xe_9726c8e2",
+        "voc_duong_di_4afb10b6",
+        "voc_lo_trinh_26a3beb2"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tình huống đặt chuyến",
+          "learningOutcome": "Theo dõi tình huống: Đọc đặc điểm xe và nhận diện xe đúng.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về biển số, tên người trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Xe của anh màu xanh, biển số 51A-123.45."
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Dạ, em sẽ đối chiếu biển số trước khi lên xe."
+            },
+            {
+              "speakerId": "driver",
+              "textVi": "Trước khi lên xe, em kiểm tra số nhà, loại xe và hãng xe hiện trên ứng dụng."
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Dạ, em đối chiếu cả biển số với thông tin đó."
+            }
+          ],
+          "vocabRefs": [
+            "voc_tang_a73a8833",
+            "voc_so_nha_eca393ef"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "interaction": null,
+          "authoringActivityType": "intro_simulated_scene"
+        },
+        {
+          "id": "P004-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện thông tin",
+          "learningOutcome": "Nhận diện chi tiết trong lời nói hoặc màn hình giả lập.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về biển số, tên người trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Em nhìn thông tin nào trên xe?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Biển số xe ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_bien_so_08042933",
+            "voc_bien_so_xe_95280fd2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Thông tin nào giúp khách nhận ra đúng xe?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "biển số xe"
+              },
+              {
+                "id": "o2",
+                "textVi": "số dư"
+              },
+              {
+                "id": "o3",
+                "textVi": "mã thanh toán"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "biển số xe",
+            "feedbackVi": "Biển số xe giúp nhận diện chiếc xe cụ thể."
+          },
+          "answer": {
+            "textVi": "biển số xe"
+          },
+          "authoringActivityType": "scene_detail_recognition",
+          "plateVerificationSpec": {
+            "displayedPlate": "51A-123.45",
+            "options": [
+              "51A-123.45",
+              "51A-132.45",
+              "51A-123.54"
+            ],
+            "correctPlate": "51A-123.45",
+            "instructionVi": "Đối chiếu biển số trong ứng dụng với biển số xe trong cảnh giả lập.",
+            "status": "authoring_spec_mock_data"
+          }
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn lời phù hợp",
+          "learningOutcome": "Chọn thông tin và phản hồi đúng mục tiêu.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về biển số, tên người trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Xe có biển số nào?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "51A-123.45 ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_mau_xe_93e0d966",
+            "voc_loai_xe_95cc5485"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách cần đọc gì trước khi lên xe?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "mật khẩu"
+              },
+              {
+                "id": "o2",
+                "textVi": "biển số"
+              },
+              {
+                "id": "o3",
+                "textVi": "số tài khoản"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "biển số",
+            "feedbackVi": "Đối chiếu biển số giúp khách xác nhận đúng xe."
+          },
+          "answer": {
+            "textVi": "biển số"
+          },
+          "authoringActivityType": "intentional_choice"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tạo câu theo mục tiêu",
+          "learningOutcome": "Dùng mẫu câu để trao đổi thông tin cụ thể.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về biển số, tên người trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Em chưa thấy xe."
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Xe của anh màu gì ạ?"
+            }
+          ],
+          "vocabRefs": [
+            "voc_hang_xe_9726c8e2",
+            "voc_duong_di_4afb10b6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Câu nào hỏi màu xe tự nhiên?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Xe của anh là màu gì ở?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Màu gì xe anh?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Xe của anh màu gì ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Xe của anh màu gì ạ?",
+            "feedbackVi": "Đây là câu hỏi tự nhiên về màu xe."
+          },
+          "answer": {
+            "textVi": "Xe của anh màu gì ạ?"
+          },
+          "authoringActivityType": "guided_request"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra và điều chỉnh",
+          "learningOutcome": "Kiểm tra và sửa thông tin trước khi tiếp tục.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về biển số, tên người trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Xe đang ở đâu?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Xe ở tầng hai ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_lo_trinh_26a3beb2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Xe đang ở tầng hai. Câu nào báo đúng vị trí?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Xe ở tầng hai ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Xe là tầng hai ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tầng hai xe đi ạ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Xe ở tầng hai ạ.",
+            "feedbackVi": "“Ở tầng hai” nêu vị trí xe."
+          },
+          "answer": {
+            "textVi": "Xe ở tầng hai ạ."
+          },
+          "authoringActivityType": "verification_and_repair"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Vận dụng khi tình huống đổi",
+          "learningOutcome": "Vận dụng trong biến thể mới của tình huống.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về biển số, tên người trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Em muốn kiểm tra đường đi."
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Anh đang đi theo lộ trình nào ạ?"
+            }
+          ],
+          "vocabRefs": [
+            "voc_mau_xe_93e0d966"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Nếu xe đang đi đường khác, khách hỏi gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Anh đang đi theo số dư nào ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Anh đang đi theo lộ trình nào ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Anh đang đi theo mật khẩu nào ạ?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Anh đang đi theo lộ trình nào ạ?",
+            "feedbackVi": "Lộ trình cho biết đường đi của chuyến xe."
+          },
+          "answer": {
+            "textVi": "Anh đang đi theo lộ trình nào ạ?"
+          },
+          "authoringActivityType": "transfer_with_changed_condition"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_life_grab_qr/P005",
+      "theme": "Số tiền và mã xác nhận",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đọc cước và thao tác trên giao diện ứng dụng.",
+      "newVocabIds": [
+        "voc_cuoc_ad8acf8c",
+        "voc_cuoc_phi_9713bc23",
+        "voc_cuoc_xe_9053ac43",
+        "voc_gia_cuoc_6898ccb5",
+        "voc_phi_ce43dab8",
+        "voc_ung_dung_2169cee5",
+        "voc_man_hinh_a5d9f264",
+        "voc_nut_18c0e97f"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tình huống đặt chuyến",
+          "learningOutcome": "Theo dõi tình huống: Đọc cước và thao tác trên giao diện ứng dụng.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về số tiền và mã xác nhận trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "rider",
+              "textVi": "Ứng dụng hiện giá cước 75.000 đồng."
+            },
+            {
+              "speakerId": "driver",
+              "textVi": "Em kiểm tra lại số tiền trên màn hình trước khi xác nhận nhé."
+            }
+          ],
+          "vocabRefs": [
+            "voc_cuoc_ad8acf8c",
+            "voc_cuoc_phi_9713bc23"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "interaction": null,
+          "authoringActivityType": "intro_simulated_scene"
+        },
+        {
+          "id": "P005-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện thông tin",
+          "learningOutcome": "Nhận diện chi tiết trong lời nói hoặc màn hình giả lập.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về số tiền và mã xác nhận trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Em muốn xem tiền xe."
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Cước phí đây ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_cuoc_xe_9053ac43",
+            "voc_gia_cuoc_6898ccb5"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khoản tiền cho chuyến xe được gọi là gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "mật khẩu"
+              },
+              {
+                "id": "o2",
+                "textVi": "số dư"
+              },
+              {
+                "id": "o3",
+                "textVi": "cước phí"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "cước phí",
+            "feedbackVi": "Cước phí là khoản tiền phải trả cho chuyến xe."
+          },
+          "answer": {
+            "textVi": "cước phí"
+          },
+          "authoringActivityType": "scene_detail_recognition"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn lời phù hợp",
+          "learningOutcome": "Chọn thông tin và phản hồi đúng mục tiêu.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về số tiền và mã xác nhận trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Giá hiện ở đâu?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Trên màn hình ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_phi_ce43dab8",
+            "voc_ung_dung_2169cee5"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Thông tin nào hiện trên giao diện?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "màn hình"
+              },
+              {
+                "id": "o2",
+                "textVi": "điểm đến"
+              },
+              {
+                "id": "o3",
+                "textVi": "tài xế"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "màn hình",
+            "feedbackVi": "Màn hình là phần hiển thị thông tin trong ứng dụng."
+          },
+          "answer": {
+            "textVi": "màn hình"
+          },
+          "authoringActivityType": "intentional_choice"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tạo câu theo mục tiêu",
+          "learningOutcome": "Dùng mẫu câu để trao đổi thông tin cụ thể.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về số tiền và mã xác nhận trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Chuyến này bao nhiêu tiền?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Giá cước là 45.000 đồng ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_man_hinh_a5d9f264",
+            "voc_nut_18c0e97f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách muốn xem số tiền phải trả. Khách tìm gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "màu xe"
+              },
+              {
+                "id": "o2",
+                "textVi": "giá cước"
+              },
+              {
+                "id": "o3",
+                "textVi": "điểm đón"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "giá cước",
+            "feedbackVi": "Giá cước cho biết chi phí chuyến đi."
+          },
+          "answer": {
+            "textVi": "giá cước"
+          },
+          "authoringActivityType": "guided_request",
+          "fareVerificationSpec": {
+            "displayedFareVi": "75.000 đồng",
+            "optionsVi": [
+              "75.000 đồng",
+              "57.000 đồng",
+              "7.500 đồng"
+            ],
+            "correctFareVi": "75.000 đồng",
+            "instructionVi": "Chọn đúng số tiền hiển thị trên màn hình giả lập.",
+            "status": "authoring_spec_mock_data",
+            "plannedListeningStatus": "awaiting_verified_audio"
+          }
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra và điều chỉnh",
+          "learningOutcome": "Kiểm tra và sửa thông tin trước khi tiếp tục.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về số tiền và mã xác nhận trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Giá này ở đâu?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Mình kiểm tra cước xe trên ứng dụng nhé."
+            }
+          ],
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Chọn lời đề nghị kiểm tra cước xe.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình kiểm tra cước xe ở tài xế nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mình kiểm tra cước xe ở biển số nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình kiểm tra cước xe trên ứng dụng nhé."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mình kiểm tra cước xe trên ứng dụng nhé.",
+            "feedbackVi": "Câu nêu nơi phù hợp để xem cước chuyến xe."
+          },
+          "answer": {
+            "textVi": "Mình kiểm tra cước xe trên ứng dụng nhé."
+          },
+          "authoringActivityType": "verification_and_repair"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Vận dụng khi tình huống đổi",
+          "learningOutcome": "Vận dụng trong biến thể mới của tình huống.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về số tiền và mã xác nhận trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Em làm gì tiếp theo?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Em bấm nút xác nhận nhé."
+            }
+          ],
+          "vocabRefs": [
+            "voc_phi_ce43dab8"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách cần thao tác trên giao diện. Câu nào đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em bấm nút xác nhận nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em là nút xác nhận nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nút xác nhận đi em nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em bấm nút xác nhận nhé.",
+            "feedbackVi": "“Bấm nút” diễn tả thao tác chọn trên màn hình."
+          },
+          "answer": {
+            "textVi": "Em bấm nút xác nhận nhé."
+          },
+          "authoringActivityType": "transfer_with_changed_condition"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_life_grab_qr/P006",
+      "theme": "Số tiền và mã xác nhận",
+      "mode": "Tái tạo",
+      "learningOutcome": "Dùng mã và xác nhận chuyển khoản trong tình huống giả lập.",
+      "newVocabIds": [
+        "voc_tai_khoan_baf76349",
+        "voc_dang_nhap_b99bdfed",
+        "voc_mat_khau_aa83c51a",
+        "voc_ma_xac_nhan_50646852",
+        "voc_ma_thanh_toan_e605ee06",
+        "voc_quet_ma_25b9311a",
+        "voc_chuyen_khoan_1b6c94f8",
+        "voc_ngan_hang_f4ed90ad",
+        "voc_so_tai_khoan_6feb4ddb"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tình huống đặt chuyến",
+          "learningOutcome": "Theo dõi tình huống: Dùng mã và xác nhận chuyển khoản trong tình huống giả lập.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về số tiền và mã xác nhận trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "rider",
+              "textVi": "Em mở ứng dụng để quét mã thanh toán."
+            },
+            {
+              "speakerId": "driver",
+              "textVi": "Em tự kiểm tra thông tin và mã xác nhận trên điện thoại nhé; đừng đọc mã cho người khác."
+            },
+            {
+              "speakerId": "driver",
+              "textVi": "Trên màn hình có tên ngân hàng và số tài khoản nhận tiền; em đối chiếu trước khi thanh toán."
+            }
+          ],
+          "vocabRefs": [
+            "voc_tai_khoan_baf76349",
+            "voc_dang_nhap_b99bdfed"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "interaction": null,
+          "authoringActivityType": "intro_simulated_scene"
+        },
+        {
+          "id": "P006-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện thông tin",
+          "learningOutcome": "Nhận diện chi tiết trong lời nói hoặc màn hình giả lập.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về số tiền và mã xác nhận trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Em mở mục nào?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Tài khoản ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_mat_khau_aa83c51a",
+            "voc_ma_xac_nhan_50646852"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Trước khi chuyển tiền, khách cần vào đâu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "lộ trình"
+              },
+              {
+                "id": "o2",
+                "textVi": "tài khoản"
+              },
+              {
+                "id": "o3",
+                "textVi": "cổng chính"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "tài khoản",
+            "feedbackVi": "Tài khoản là nơi khách đăng nhập để dùng dịch vụ."
+          },
+          "answer": {
+            "textVi": "tài khoản"
+          },
+          "authoringActivityType": "scene_detail_recognition"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn lời phù hợp",
+          "learningOutcome": "Chọn thông tin và phản hồi đúng mục tiêu.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về số tiền và mã xác nhận trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Ứng dụng hỏi gì để đăng nhập?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Mật khẩu ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_ma_thanh_toan_e605ee06",
+            "voc_quet_ma_25b9311a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Màn hình yêu cầu một chuỗi bí mật để vào tài khoản. Đó là gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "biển số"
+              },
+              {
+                "id": "o2",
+                "textVi": "cước xe"
+              },
+              {
+                "id": "o3",
+                "textVi": "mật khẩu"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "mật khẩu",
+            "feedbackVi": "Mật khẩu dùng để xác thực quyền truy cập tài khoản."
+          },
+          "answer": {
+            "textVi": "mật khẩu"
+          },
+          "authoringActivityType": "intentional_choice"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tạo câu theo mục tiêu",
+          "learningOutcome": "Dùng mẫu câu để trao đổi thông tin cụ thể.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về số tiền và mã xác nhận trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Em đang làm gì với mã?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Em quét mã ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_chuyen_khoan_1b6c94f8",
+            "voc_ngan_hang_f4ed90ad"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách hướng camera vào hình QR. Thao tác nào đang diễn ra?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "quét mã"
+              },
+              {
+                "id": "o2",
+                "textVi": "gọi xe"
+              },
+              {
+                "id": "o3",
+                "textVi": "hủy chuyến"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "quét mã",
+            "feedbackVi": "Quét mã đọc thông tin từ mã QR hiển thị."
+          },
+          "answer": {
+            "textVi": "quét mã"
+          },
+          "authoringActivityType": "guided_request"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra và điều chỉnh",
+          "learningOutcome": "Kiểm tra và sửa thông tin trước khi tiếp tục.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về số tiền và mã xác nhận trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Em chọn cách trả tiền nào?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Em chuyển khoản ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_so_tai_khoan_6feb4ddb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách gửi tiền từ tài khoản này sang tài khoản khác. Đó là gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "điểm đón"
+              },
+              {
+                "id": "o2",
+                "textVi": "chuyển khoản"
+              },
+              {
+                "id": "o3",
+                "textVi": "đánh giá"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "chuyển khoản",
+            "feedbackVi": "Chuyển khoản là thao tác chuyển tiền giữa các tài khoản."
+          },
+          "answer": {
+            "textVi": "chuyển khoản"
+          },
+          "authoringActivityType": "verification_and_repair"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Vận dụng khi tình huống đổi",
+          "learningOutcome": "Vận dụng trong biến thể mới của tình huống.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về số tiền và mã xác nhận trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Em sẽ làm gì trước?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Em kiểm tra thông tin ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_ma_thanh_toan_e605ee06"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Trước khi nhập mã, khách nên làm gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "đọc biển số thành tiếng"
+              },
+              {
+                "id": "o2",
+                "textVi": "đổi điểm đến"
+              },
+              {
+                "id": "o3",
+                "textVi": "kiểm tra thông tin trên màn hình"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "kiểm tra thông tin trên màn hình",
+            "feedbackVi": "Kiểm tra thông tin trước khi xác nhận giúp tránh chọn nhầm."
+          },
+          "answer": {
+            "textVi": "kiểm tra thông tin trên màn hình"
+          },
+          "authoringActivityType": "transfer_with_changed_condition"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_life_grab_qr/P007",
+      "theme": "Đọc thông báo thanh toán mẫu",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đọc thông tin người nhận và trạng thái giao dịch mẫu.",
+      "newVocabIds": [
+        "voc_chu_tai_khoan_04ec29b5",
+        "voc_nguoi_nhan_c52e4ba5",
+        "voc_nguoi_gui_b7ef3e0b",
+        "voc_so_du_0f100797",
+        "voc_giao_dich_d7785d49",
+        "voc_thanh_cong_b6c510df",
+        "voc_that_bai_33df384c",
+        "voc_dang_xu_ly_33230136"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tình huống đặt chuyến",
+          "learningOutcome": "Theo dõi tình huống: Đọc thông tin người nhận và trạng thái giao dịch mẫu.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về đọc thông báo thanh toán mẫu trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "rider",
+              "textVi": "Ứng dụng đang hiện trạng thái xử lý giao dịch."
+            },
+            {
+              "speakerId": "driver",
+              "textVi": "Mình chờ thông báo thành công rồi mới xác nhận đã thanh toán nhé."
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Em sẽ xem tên chủ tài khoản trên màn hình có khớp với thông tin thanh toán không."
+            }
+          ],
+          "vocabRefs": [
+            "voc_chu_tai_khoan_04ec29b5",
+            "voc_nguoi_nhan_c52e4ba5"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "interaction": null,
+          "authoringActivityType": "intro_simulated_scene"
+        },
+        {
+          "id": "P007-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện thông tin",
+          "learningOutcome": "Nhận diện chi tiết trong lời nói hoặc màn hình giả lập.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về đọc thông báo thanh toán mẫu trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Ai sẽ nhận tiền?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Người nhận ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_nguoi_gui_b7ef3e0b",
+            "voc_so_du_0f100797"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Ai nhận khoản tiền trong ví dụ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "người nhận"
+              },
+              {
+                "id": "o2",
+                "textVi": "người gửi"
+              },
+              {
+                "id": "o3",
+                "textVi": "tài xế"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "người nhận",
+            "feedbackVi": "Người nhận là người được chuyển tiền tới."
+          },
+          "answer": {
+            "textVi": "người nhận"
+          },
+          "authoringActivityType": "scene_detail_recognition"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn lời phù hợp",
+          "learningOutcome": "Chọn thông tin và phản hồi đúng mục tiêu.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về đọc thông báo thanh toán mẫu trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Ai gửi khoản này?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Người gửi ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_giao_dich_d7785d49",
+            "voc_thanh_cong_b6c510df"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Ai bắt đầu gửi khoản tiền?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "người nhận"
+              },
+              {
+                "id": "o2",
+                "textVi": "người gửi"
+              },
+              {
+                "id": "o3",
+                "textVi": "khách hàng"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "người gửi",
+            "feedbackVi": "Người gửi là người khởi tạo việc chuyển tiền."
+          },
+          "answer": {
+            "textVi": "người gửi"
+          },
+          "authoringActivityType": "intentional_choice"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tạo câu theo mục tiêu",
+          "learningOutcome": "Dùng mẫu câu để trao đổi thông tin cụ thể.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về đọc thông báo thanh toán mẫu trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Giao dịch đã xong chưa?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Chưa, đang xử lý ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_that_bai_33df384c",
+            "voc_dang_xu_ly_33230136"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Trạng thái “đang xử lý” cho biết điều gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "giao dịch thành công"
+              },
+              {
+                "id": "o2",
+                "textVi": "giao dịch thất bại"
+              },
+              {
+                "id": "o3",
+                "textVi": "giao dịch chưa hoàn tất"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "giao dịch chưa hoàn tất",
+            "feedbackVi": "“Đang xử lý” nghĩa là hệ thống chưa báo kết quả cuối."
+          },
+          "answer": {
+            "textVi": "giao dịch chưa hoàn tất"
+          },
+          "authoringActivityType": "guided_request"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra và điều chỉnh",
+          "learningOutcome": "Kiểm tra và sửa thông tin trước khi tiếp tục.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về đọc thông báo thanh toán mẫu trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Em muốn xem tiền còn lại."
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Số dư ở đây ạ."
+            }
+          ],
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Thông tin nào cho biết còn bao nhiêu tiền trong tài khoản?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "số dư"
+              },
+              {
+                "id": "o2",
+                "textVi": "biển số"
+              },
+              {
+                "id": "o3",
+                "textVi": "điểm đến"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "số dư",
+            "feedbackVi": "Số dư cho biết số tiền còn trong tài khoản."
+          },
+          "answer": {
+            "textVi": "số dư"
+          },
+          "authoringActivityType": "verification_and_repair"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Vận dụng khi tình huống đổi",
+          "learningOutcome": "Vận dụng trong biến thể mới của tình huống.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về đọc thông báo thanh toán mẫu trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Kết quả hiện thế nào?"
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Giao dịch thành công rồi ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_giao_dich_d7785d49"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Chọn câu trả lời đúng khi ứng dụng báo thành công.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Giao dịch là thành công rồi ạ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Giao dịch thành công rồi ạ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Thành công giao dịch ở đâu ạ?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Giao dịch thành công rồi ạ.",
+            "feedbackVi": "Câu thông báo rõ trạng thái giao dịch."
+          },
+          "answer": {
+            "textVi": "Giao dịch thành công rồi ạ."
+          },
+          "authoringActivityType": "transfer_with_changed_condition"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_life_grab_qr/P008",
+      "theme": "Đọc thông báo thanh toán mẫu",
+      "mode": "Tái tạo",
+      "learningOutcome": "Xử lý thông báo và lựa chọn hỗ trợ cho chuyến xe mẫu.",
+      "newVocabIds": [
+        "voc_thong_bao_31a28772",
+        "voc_kiem_tra_lai_ea9587be",
+        "voc_sai_so_03409198",
+        "voc_gui_lai_0f3f294a",
+        "voc_huy_chuyen_767862e5",
+        "voc_doi_diem_don_8b0c7e8e",
+        "voc_danh_gia_44eee7f2",
+        "voc_lien_he_78e7c6a3",
+        "voc_nhan_tin_fd502e2d"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tình huống đặt chuyến",
+          "learningOutcome": "Theo dõi tình huống: Xử lý thông báo và lựa chọn hỗ trợ cho chuyến xe mẫu.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về đọc thông báo thanh toán mẫu trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "rider",
+              "textVi": "Có thông báo chuyến đi."
+            },
+            {
+              "speakerId": "driver",
+              "textVi": "Em kiểm tra lại điểm đón trước khi xác nhận."
+            },
+            {
+              "speakerId": "driver",
+              "textVi": "Nếu thấy sai số nhà hoặc điểm đón, em hãy liên hệ tài xế qua ứng dụng."
+            }
+          ],
+          "vocabRefs": [
+            "voc_thong_bao_31a28772",
+            "voc_kiem_tra_lai_ea9587be"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "interaction": null,
+          "authoringActivityType": "intro_simulated_scene"
+        },
+        {
+          "id": "P008-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện thông tin",
+          "learningOutcome": "Nhận diện chi tiết trong lời nói hoặc màn hình giả lập.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về đọc thông báo thanh toán mẫu trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Điểm đón có vẻ sai."
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Em kiểm tra lại ạ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_sai_so_03409198",
+            "voc_gui_lai_0f3f294a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Nếu thông tin sai, khách nên làm gì trước?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "đánh giá"
+              },
+              {
+                "id": "o2",
+                "textVi": "gửi lại"
+              },
+              {
+                "id": "o3",
+                "textVi": "kiểm tra lại"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "kiểm tra lại",
+            "feedbackVi": "Kiểm tra lại thông tin trước khi thao tác tiếp."
+          },
+          "answer": {
+            "textVi": "kiểm tra lại"
+          },
+          "authoringActivityType": "scene_detail_recognition"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn lời phù hợp",
+          "learningOutcome": "Chọn thông tin và phản hồi đúng mục tiêu.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về đọc thông báo thanh toán mẫu trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Em không đi chuyến này nữa."
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Em hủy chuyến nhé."
+            }
+          ],
+          "vocabRefs": [
+            "voc_huy_chuyen_767862e5",
+            "voc_doi_diem_don_8b0c7e8e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách không muốn đi chuyến đã đặt. Chọn thao tác phù hợp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "hủy chuyến"
+              },
+              {
+                "id": "o2",
+                "textVi": "đổi điểm đón"
+              },
+              {
+                "id": "o3",
+                "textVi": "đánh giá"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "hủy chuyến",
+            "feedbackVi": "Hủy chuyến kết thúc yêu cầu chuyến xe đã đặt."
+          },
+          "answer": {
+            "textVi": "hủy chuyến"
+          },
+          "authoringActivityType": "intentional_choice"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tạo câu theo mục tiêu",
+          "learningOutcome": "Dùng mẫu câu để trao đổi thông tin cụ thể.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về đọc thông báo thanh toán mẫu trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Em đang ở chỗ khác."
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Em đổi điểm đón nhé."
+            }
+          ],
+          "vocabRefs": [
+            "voc_danh_gia_44eee7f2",
+            "voc_lien_he_78e7c6a3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách muốn đổi nơi tài xế đón. Chọn thao tác phù hợp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "hủy chuyến"
+              },
+              {
+                "id": "o2",
+                "textVi": "đổi điểm đón"
+              },
+              {
+                "id": "o3",
+                "textVi": "đánh giá"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "đổi điểm đón",
+            "feedbackVi": "Đổi điểm đón cập nhật nơi khách muốn gặp tài xế."
+          },
+          "answer": {
+            "textVi": "đổi điểm đón"
+          },
+          "authoringActivityType": "guided_request"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra và điều chỉnh",
+          "learningOutcome": "Kiểm tra và sửa thông tin trước khi tiếp tục.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về đọc thông báo thanh toán mẫu trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "driver",
+              "textVi": "Em cần hỏi tài xế."
+            },
+            {
+              "speakerId": "rider",
+              "textVi": "Em nhắn tin nhé."
+            }
+          ],
+          "vocabRefs": [
+            "voc_nhan_tin_fd502e2d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed",
+          "interaction": {
+            "promptVi": "Khách muốn hỏi thêm thông tin với tài xế. Cách nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "đánh giá"
+              },
+              {
+                "id": "o2",
+                "textVi": "gửi lại"
+              },
+              {
+                "id": "o3",
+                "textVi": "nhắn tin"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "nhắn tin",
+            "feedbackVi": "Nhắn tin là cách gửi lời nhắn trong ứng dụng."
+          },
+          "answer": {
+            "textVi": "nhắn tin"
+          },
+          "authoringActivityType": "verification_and_repair"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết node",
+          "learningOutcome": "Xem kết quả các hoạt động được chấm điểm khi có dữ liệu hợp lệ.",
+          "visual": {
+            "description": "Mô phỏng cuộc trò chuyện về đọc thông báo thanh toán mẫu trong ứng dụng gọi xe và chuyển khoản. Các dòng chữ mô tả giao diện mẫu; không phải ảnh chụp ứng dụng thật.",
+            "characters": [
+              {
+                "id": "rider",
+                "role": "hành khách"
+              },
+              {
+                "id": "driver",
+                "role": "tài xế"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only_unverified"
+          },
+          "dialogue": [
+            {
+              "speakerId": "rider",
+              "textVi": "Em đã xem lại thông tin chuyến đi và thông báo mẫu."
+            },
+            {
+              "speakerId": "driver",
+              "textVi": "Cảm ơn em đã kiểm tra kỹ."
+            }
+          ],
+          "vocabRefs": [
+            "voc_huy_chuyen_767862e5"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "interaction": null,
+          "answer": {
+            "textVi": "đánh giá"
+          },
+          "authoringActivityType": "summary_score_report_only",
+          "summary": {
+            "messageVi": "Bạn đã luyện chọn phương tiện, nêu điểm đón, đối chiếu thông tin xe và đọc trạng thái thanh toán trong các tình huống giả lập. Điểm chỉ hiển thị khi Learning Engine cung cấp dữ liệu hợp lệ.",
+            "actualScore": null,
+            "maxScore": null,
+            "scorePct": null,
+            "passed": null,
+            "maxPoints": 0
+          }
+        }
+      ]
+    }
+  ]
+}

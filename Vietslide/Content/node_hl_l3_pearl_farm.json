@@ -1,0 +1,4211 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_hl_l3_pearl_farm",
+    "arcId": "arc_halong_bay",
+    "parentId": "node_hl_l2_kayaking_safety",
+    "layer": 3,
+    "cefrLevel": "B1",
+    "accessTier": "PRO",
+    "passThresholdPct": 75,
+    "titleVi": "Làng chài & Nuôi cấy ngọc trai",
+    "plannedSessions": 13,
+    "plannedSlides": 78,
+    "plannedNewVocabulary": 104,
+    "sceneAssetId": null,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Chưa có bản thu. Các lời thuyết minh là bản đọc để chuẩn bị nghe và xếp công đoạn khi có bản thu đã xác minh.",
+    "visuals": "Mô tả minh họa và vai trong cảnh dùng cho bản thảo; chưa gắn asset.",
+    "vocabulary": "Giữ mã và phiên giới thiệu theo catalog 27.",
+    "assessment": "Bài chọn đáp án có điểm tối đa quy định; phần tự nói, tự viết và tổng kết không tính điểm. Kết quả thực tế cần điểm hợp lệ từ runtime.",
+    "runtimeAlignment": "Đã rà soát giáo án tiếng Việt. Chưa kiểm định tích hợp runtime, hình ảnh, âm thanh hay bản dịch."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_hl_l3_pearl_farm/P001",
+      "theme": "Từ ngữ nuôi cấy",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện sinh vật, vỏ và lớp tạo nên viên ngọc trong lời giới thiệu.",
+      "newVocabIds": [
+        "voc_ngoc_trai_e0698732",
+        "voc_trai_ngoc_8774fa78",
+        "voc_vem_ngoc_a07c8b1a",
+        "voc_nhuyen_the_bb0791ff",
+        "voc_sinh_vat_bien_8d191e8c",
+        "voc_vo_trai_ce7232aa",
+        "voc_vo_nhuyen_the_92b173ac",
+        "voc_lop_ngoc_1613ceb7"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tủ mẫu ở trại ngọc",
+          "learningOutcome": "Nhận diện sinh vật, vỏ và lớp tạo nên viên ngọc trong lời giới thiệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ kính có ảnh trai ngọc sống, một chiếc vỏ mở và sơ đồ cắt ngang viên ngọc.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Trong tủ có ảnh một con trai ngọc, một mẫu vỏ trai và sơ đồ bên trong viên ngọc. Em thử tìm từng mẫu nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em thấy các mũi tên chỉ những lớp ngọc trên sơ đồ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ngoc_trai_e0698732",
+            "voc_trai_ngoc_8774fa78",
+            "voc_vo_trai_ce7232aa",
+            "voc_lop_ngoc_1613ceb7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chủ thể trong lời dẫn",
+          "learningOutcome": "Nhận diện sinh vật, vỏ và lớp tạo nên viên ngọc trong lời giới thiệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ kính có ảnh trai ngọc sống, một chiếc vỏ mở và sơ đồ cắt ngang viên ngọc. Thẻ đọc: chủ thể trong lời dẫn.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chị nói “Trai ngọc thuộc nhóm nhuyễn thể biển”. Nhãn nào đặt bên ảnh con vật còn sống, thay cho nhãn nhầm “ngọc trai”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trai ngọc"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ngọc trai"
+              },
+              {
+                "id": "o3",
+                "textVi": "Lớp ngọc"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Trai ngọc",
+            "feedbackVi": "“Trai ngọc” chỉ con vật; “ngọc trai” chỉ viên ngọc."
+          },
+          "vocabRefs": [
+            "voc_ngoc_trai_e0698732",
+            "voc_trai_ngoc_8774fa78",
+            "voc_nhuyen_the_bb0791ff"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhìn mũi tên trên sơ đồ",
+          "learningOutcome": "Nhận diện sinh vật, vỏ và lớp tạo nên viên ngọc trong lời giới thiệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ kính có ảnh trai ngọc sống, một chiếc vỏ mở và sơ đồ cắt ngang viên ngọc. Thẻ đọc: nhìn mũi tên trên sơ đồ.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mũi tên chỉ vào lớp bao ngoài lõi trong sơ đồ viên ngọc. Nhãn “lớp ngọc” dùng cho phần nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cả con vật trong ảnh."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chiếc vỏ trưng bày bên cạnh."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phần bao quanh lõi."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Phần bao quanh lõi.",
+            "feedbackVi": "Lớp ngọc là phần được đánh dấu trong viên ngọc, không phải vật mẫu ở ngăn bên."
+          },
+          "vocabRefs": [
+            "voc_lop_ngoc_1613ceb7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xếp nhãn vỏ",
+          "learningOutcome": "Nhận diện sinh vật, vỏ và lớp tạo nên viên ngọc trong lời giới thiệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ kính có ảnh trai ngọc sống, một chiếc vỏ mở và sơ đồ cắt ngang viên ngọc. Thẻ đọc: xếp nhãn vỏ.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một khách đọc được “vỏ nhuyễn thể” ở tiêu đề chung. Dưới mẫu ghi rõ lấy từ trai ngọc, nhãn cụ thể nên là gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vẹm ngọc"
+              },
+              {
+                "id": "o2",
+                "textVi": "Vỏ trai"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ngọc trai"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Vỏ trai",
+            "feedbackVi": "“Vỏ trai” gọi chính xác vỏ lấy từ con trai; tiêu đề chung bao gồm nhiều mẫu vỏ."
+          },
+          "vocabRefs": [
+            "voc_trai_ngoc_8774fa78",
+            "voc_nhuyen_the_bb0791ff",
+            "voc_vo_trai_ce7232aa",
+            "voc_vo_nhuyen_the_92b173ac"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc nhãn riêng",
+          "learningOutcome": "Nhận diện sinh vật, vỏ và lớp tạo nên viên ngọc trong lời giới thiệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ kính có ảnh trai ngọc sống, một chiếc vỏ mở và sơ đồ cắt ngang viên ngọc. Thẻ đọc: đọc nhãn riêng.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bên ảnh A ghi “trai ngọc”, bên ảnh B ghi “vẹm ngọc”; cả hai nằm trong mục “sinh vật biển”. Trên sơ đồ tủ, nhãn riêng của ảnh B là gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vẹm ngọc"
+              },
+              {
+                "id": "o2",
+                "textVi": "Trai ngọc"
+              },
+              {
+                "id": "o3",
+                "textVi": "Sinh vật biển"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Vẹm ngọc",
+            "feedbackVi": "“Sinh vật biển” là tên chung của mục. B mang tên riêng trên nhãn của nó."
+          },
+          "vocabRefs": [
+            "voc_trai_ngoc_8774fa78",
+            "voc_vem_ngoc_a07c8b1a",
+            "voc_sinh_vat_bien_8d191e8c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Dẫn khách qua ngăn khác",
+          "learningOutcome": "Nhận diện sinh vật, vỏ và lớp tạo nên viên ngọc trong lời giới thiệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ kính có ảnh trai ngọc sống, một chiếc vỏ mở và sơ đồ cắt ngang viên ngọc. Thẻ đọc: dẫn khách qua ngăn khác.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một bạn muốn xem nơi lớp ngọc nằm trong viên, nhưng đang đứng trước ngăn vỏ trai. Alex dẫn bạn đi đâu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đến ảnh vẹm ngọc ở cuối tủ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ở lại xem các mẫu vỏ nhuyễn thể."
+              },
+              {
+                "id": "o3",
+                "textVi": "Sang sơ đồ cắt ngang viên ngọc."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Sang sơ đồ cắt ngang viên ngọc.",
+            "feedbackVi": "Sơ đồ cắt ngang mới cho thấy lớp ngọc mà bạn đang hỏi."
+          },
+          "vocabRefs": [
+            "voc_vo_trai_ce7232aa",
+            "voc_lop_ngoc_1613ceb7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_hl_l3_pearl_farm/P002",
+      "theme": "Từ ngữ nuôi cấy",
+      "mode": "Tái tạo",
+      "learningOutcome": "Nhắc lại nghĩa của lớp xà cừ và thuật ngữ xuất hiện trên sơ đồ cấy mẫu.",
+      "newVocabIds": [
+        "voc_xa_cu_f32360cd",
+        "voc_lop_xa_cu_e7c3056e",
+        "voc_anh_ngoc_791635f1",
+        "voc_hat_nhan_ngoc_c6ec018f",
+        "voc_nhan_cay_b9bba0dc",
+        "voc_mo_d72ed964",
+        "voc_mo_cay_703ac3a3",
+        "voc_cay_12385cc4"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Lời thuyết minh cạnh mẫu xà cừ",
+          "learningOutcome": "Nhắc lại nghĩa của lớp xà cừ và thuật ngữ xuất hiện trên sơ đồ cấy mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Mẫu vỏ óng ở một bên, sơ đồ đơn giản đánh dấu hạt nhân và mô ở bên kia.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Em nghiêng mẫu vỏ dưới đèn sẽ thấy lớp xà cừ phía trong phản ánh sáng. Còn sơ đồ bên cạnh ghi riêng “nhân cấy” và “mô cấy”."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em sẽ thử nhắc lại bằng đúng tên trên sơ đồ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_xa_cu_f32360cd",
+            "voc_lop_xa_cu_e7c3056e",
+            "voc_nhan_cay_b9bba0dc",
+            "voc_mo_d72ed964",
+            "voc_mo_cay_703ac3a3",
+            "voc_cay_12385cc4"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đặt nhãn cho mặt trong",
+          "learningOutcome": "Nhắc lại nghĩa của lớp xà cừ và thuật ngữ xuất hiện trên sơ đồ cấy mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Mẫu vỏ óng ở một bên, sơ đồ đơn giản đánh dấu hạt nhân và mô ở bên kia. Thẻ đọc: đặt nhãn cho mặt trong.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mặt trong của chiếc vỏ dưới đèn ánh lên nhiều màu. Phiếu mô tả mẫu này yêu cầu gọi tên lớp vật liệu, không gọi hiện tượng ánh sáng. Ghi gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ánh ngọc"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhân cấy"
+              },
+              {
+                "id": "o3",
+                "textVi": "Lớp xà cừ"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Lớp xà cừ",
+            "feedbackVi": "“Lớp xà cừ” là vật liệu được chỉ vào; “ánh ngọc” miêu tả vẻ ánh lên."
+          },
+          "vocabRefs": [
+            "voc_xa_cu_f32360cd",
+            "voc_lop_xa_cu_e7c3056e",
+            "voc_anh_ngoc_791635f1",
+            "voc_mo_d72ed964"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sửa nhãn hạt và mô",
+          "learningOutcome": "Nhắc lại nghĩa của lớp xà cừ và thuật ngữ xuất hiện trên sơ đồ cấy mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Mẫu vỏ óng ở một bên, sơ đồ đơn giản đánh dấu hạt nhân và mô ở bên kia. Thẻ đọc: sửa nhãn hạt và mô.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bảng ghi “hạt nhân ngọc” ở chấm tròn, “mô cấy” ở hình nét mảnh. Nhãn từ chấm tròn bị rơi. Chép lại dòng nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mô cấy"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hạt nhân ngọc"
+              },
+              {
+                "id": "o3",
+                "textVi": "Vỏ trai"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Hạt nhân ngọc",
+            "feedbackVi": "Hạt nhân được đánh dấu bằng chấm tròn trong sơ đồ bài học."
+          },
+          "vocabRefs": [
+            "voc_hat_nhan_ngoc_c6ec018f",
+            "voc_mo_d72ed964",
+            "voc_mo_cay_703ac3a3",
+            "voc_cay_12385cc4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn cụm đầy đủ",
+          "learningOutcome": "Nhắc lại nghĩa của lớp xà cừ và thuật ngữ xuất hiện trên sơ đồ cấy mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Mẫu vỏ óng ở một bên, sơ đồ đơn giản đánh dấu hạt nhân và mô ở bên kia. Thẻ đọc: chọn cụm đầy đủ.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu thuyết minh “Phần … ở hình nét mảnh là một mẩu mô được dùng trong công đoạn cấy”. Từ nào gọi đầy đủ đối tượng trong câu này?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "mô cấy"
+              },
+              {
+                "id": "o2",
+                "textVi": "nhân cấy"
+              },
+              {
+                "id": "o3",
+                "textVi": "xà cừ"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "mô cấy",
+            "feedbackVi": "“Mô cấy” là phần mô được nói đến trong công đoạn cấy trên sơ đồ."
+          },
+          "vocabRefs": [
+            "voc_mo_d72ed964",
+            "voc_mo_cay_703ac3a3",
+            "voc_cay_12385cc4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kể lại thứ tự quan sát",
+          "learningOutcome": "Nhắc lại nghĩa của lớp xà cừ và thuật ngữ xuất hiện trên sơ đồ cấy mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Mẫu vỏ óng ở một bên, sơ đồ đơn giản đánh dấu hạt nhân và mô ở bên kia. Thẻ đọc: kể lại thứ tự quan sát.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chị chỉ mẫu xà cừ trước rồi mới chuyển sang sơ đồ về công đoạn cấy. Alex ghi nhật ký thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em xem sơ đồ cấy trước khi xem xà cừ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em chỉ xem ánh ngọc mà không thấy sơ đồ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em xem xà cừ ở vỏ trước, sau đó mới xem sơ đồ cấy."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Em xem xà cừ ở vỏ trước, sau đó mới xem sơ đồ cấy.",
+            "feedbackVi": "Cặp “trước – sau đó” giữ thứ tự tham quan chị vừa dẫn."
+          },
+          "vocabRefs": [
+            "voc_xa_cu_f32360cd",
+            "voc_cay_12385cc4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tóm tắt một ánh nhìn",
+          "learningOutcome": "Nhắc lại nghĩa của lớp xà cừ và thuật ngữ xuất hiện trên sơ đồ cấy mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Mẫu vỏ óng ở một bên, sơ đồ đơn giản đánh dấu hạt nhân và mô ở bên kia. Thẻ đọc: tóm tắt một ánh nhìn.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bạn kể: “Em thấy lớp này ánh lên dưới đèn.” Nếu bỏ chi tiết về màu sắc và gọi đúng tên lớp chị chỉ, Alex viết câu nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bạn thấy nhân cấy ánh lên dưới đèn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bạn thấy lớp xà cừ ánh lên dưới đèn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bạn thấy mô cấy ánh lên dưới đèn."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bạn thấy lớp xà cừ ánh lên dưới đèn.",
+            "feedbackVi": "Chị đang cầm mẫu vỏ có lớp xà cừ; hình nhân và mô nằm trên tờ sơ đồ."
+          },
+          "vocabRefs": [
+            "voc_xa_cu_f32360cd",
+            "voc_lop_xa_cu_e7c3056e",
+            "voc_mo_d72ed964"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_hl_l3_pearl_farm/P003",
+      "theme": "Từ ngữ nuôi cấy",
+      "mode": "Biến đổi",
+      "learningOutcome": "Thay góc nhìn của người kể và phân biệt sự lớn lên với mục đích nuôi.",
+      "newVocabIds": [
+        "voc_nuoi_cay_c29a8948",
+        "voc_nuoi_cay_ngoc_trai_06ff2985",
+        "voc_ke_lai_fe77eac1",
+        "voc_nuoi_duong_173cfff3",
+        "voc_tang_truong_6ffc8489",
+        "voc_phat_trien_ae4aab28",
+        "voc_sinh_truong_578d60c1",
+        "voc_vong_doi_e0945667"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai cách rút gọn lời giới thiệu",
+          "learningOutcome": "Thay góc nhìn của người kể và phân biệt sự lớn lên với mục đích nuôi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai bản ghi cùng cảnh, một bản kể sự lớn lên của trai, một bản giới thiệu nơi nuôi ngọc.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Nhóm trước hỏi về vòng đời của trai. Nhóm em muốn nghe về việc nuôi cấy ngọc trai, nên chị đổi phần nói mở đầu."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em sẽ kể lại lý do chị đổi nội dung."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ngoc_trai_e0698732",
+            "voc_cay_12385cc4",
+            "voc_nuoi_cay_c29a8948",
+            "voc_nuoi_cay_ngoc_trai_06ff2985",
+            "voc_ke_lai_fe77eac1",
+            "voc_vong_doi_e0945667"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn tiêu đề cho nhóm mới",
+          "learningOutcome": "Thay góc nhìn của người kể và phân biệt sự lớn lên với mục đích nuôi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai bản ghi cùng cảnh, một bản kể sự lớn lên của trai, một bản giới thiệu nơi nuôi ngọc. Thẻ đọc: chọn tiêu đề cho nhóm mới.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhóm sau hỏi cơ sở làm ra ngọc thế nào, không yêu cầu bài về vòng đời. Chọn tiêu đề mới.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vòng đời của trai qua từng giai đoạn"
+              },
+              {
+                "id": "o2",
+                "textVi": "Tìm hiểu việc nuôi cấy ngọc trai"
+              },
+              {
+                "id": "o3",
+                "textVi": "Các loài sinh vật sống gần bờ"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Tìm hiểu việc nuôi cấy ngọc trai",
+            "feedbackVi": "Tiêu đề mới gọi đúng đề tài nhóm sau hỏi."
+          },
+          "vocabRefs": [
+            "voc_ngoc_trai_e0698732",
+            "voc_cay_12385cc4",
+            "voc_nuoi_cay_c29a8948",
+            "voc_nuoi_cay_ngoc_trai_06ff2985",
+            "voc_vong_doi_e0945667"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ đúng người kể",
+          "learningOutcome": "Thay góc nhìn của người kể và phân biệt sự lớn lên với mục đích nuôi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai bản ghi cùng cảnh, một bản kể sự lớn lên của trai, một bản giới thiệu nơi nuôi ngọc. Thẻ đọc: giữ đúng người kể.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghi chú của chị viết “Chị đổi phần mở đầu”. Nếu Alex kể lại cho bạn bị lỡ chuyến, câu nào nói rõ người đổi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị thuyết minh đổi phần mở đầu vì nhóm em hỏi về ngọc."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em đổi phần mở đầu của chị để nói về vòng đời."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhóm trước đổi lời giới thiệu vì hỏi về ngọc."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chị thuyết minh đổi phần mở đầu vì nhóm em hỏi về ngọc.",
+            "feedbackVi": "Chủ thể đổi nội dung là chị thuyết minh; câu hỏi đến từ nhóm của Alex."
+          },
+          "vocabRefs": [
+            "voc_ke_lai_fe77eac1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Một nhận xét quan sát được",
+          "learningOutcome": "Thay góc nhìn của người kể và phân biệt sự lớn lên với mục đích nuôi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai bản ghi cùng cảnh, một bản kể sự lớn lên của trai, một bản giới thiệu nơi nuôi ngọc. Thẻ đọc: một nhận xét quan sát được.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sổ chỉ đo kích thước trai theo tháng. Khi rút gọn dòng “Theo dõi sự phát triển mọi mặt”, chọn cụm chính xác hơn.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Theo dõi tất cả thay đổi trong vòng đời."
+              },
+              {
+                "id": "o2",
+                "textVi": "Theo dõi hoạt động nuôi cấy ngọc."
+              },
+              {
+                "id": "o3",
+                "textVi": "Theo dõi sự tăng trưởng về kích thước."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Theo dõi sự tăng trưởng về kích thước.",
+            "feedbackVi": "Dữ kiện đo được chỉ là mức tăng kích thước, nên “tăng trưởng về kích thước” sát hơn."
+          },
+          "vocabRefs": [
+            "voc_tang_truong_6ffc8489",
+            "voc_phat_trien_ae4aab28"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép thích hợp với ảnh",
+          "learningOutcome": "Thay góc nhìn của người kể và phân biệt sự lớn lên với mục đích nuôi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai bản ghi cùng cảnh, một bản kể sự lớn lên của trai, một bản giới thiệu nơi nuôi ngọc. Thẻ đọc: ghép thích hợp với ảnh.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh A cho thấy người chăm sóc con giống. Ảnh B minh họa sinh trưởng qua các giai đoạn. Nếu đổi thứ tự hai ảnh, ảnh A vẫn giữ chú thích nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Sinh trưởng qua các giai đoạn"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nuôi dưỡng con giống"
+              },
+              {
+                "id": "o3",
+                "textVi": "Phát triển của viên ngọc"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nuôi dưỡng con giống",
+            "feedbackVi": "Nội dung ảnh A là việc con người chăm sóc; đổi vị trí không đổi nội dung ảnh."
+          },
+          "vocabRefs": [
+            "voc_nuoi_duong_173cfff3",
+            "voc_sinh_truong_578d60c1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Rút gọn cho thẻ treo",
+          "learningOutcome": "Thay góc nhìn của người kể và phân biệt sự lớn lên với mục đích nuôi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai bản ghi cùng cảnh, một bản kể sự lớn lên của trai, một bản giới thiệu nơi nuôi ngọc. Thẻ đọc: rút gọn cho thẻ treo.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ chỉ đủ chỗ cho một dòng. Lời dài là “cơ sở này giới thiệu việc nuôi cấy ngọc trai”. Dòng nào vẫn giữ đủ chủ đề chính?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nuôi cấy ngọc trai"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nuôi dưỡng sinh vật"
+              },
+              {
+                "id": "o3",
+                "textVi": "Tăng trưởng của con giống"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nuôi cấy ngọc trai",
+            "feedbackVi": "Dòng đúng giữ cụm nói rõ hình thức sản xuất và sản phẩm ngọc trai."
+          },
+          "vocabRefs": [
+            "voc_ngoc_trai_e0698732",
+            "voc_cay_12385cc4",
+            "voc_nuoi_cay_c29a8948",
+            "voc_nuoi_cay_ngoc_trai_06ff2985"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_hl_l3_pearl_farm/P004",
+      "theme": "Từ ngữ nuôi cấy",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Dùng thuật ngữ nuôi trồng để suy ra vị trí và công đoạn trên sơ đồ lạ.",
+      "newVocabIds": [
+        "voc_au_trung_221f808d",
+        "voc_con_giong_12c7b6f7",
+        "voc_giong_trai_1a279d01",
+        "voc_phan_loai_giong_ec46f168",
+        "voc_nuoi_trong_thuy_san_99e11f19",
+        "voc_uom_364c0da5",
+        "voc_long_nuoi_03b3eb8b",
+        "voc_gian_nuoi_baec7367"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Từ trại trai sang một sơ đồ mới",
+          "learningOutcome": "Dùng thuật ngữ nuôi trồng để suy ra vị trí và công đoạn trên sơ đồ lạ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng ươm có ô con giống và mô hình giàn nuôi với các lồng được đánh số.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Sơ đồ đặt bước ươm con giống trước bước đưa trai ra lồng nuôi. Chị có thêm sơ đồ của một trại khác để em đối chiếu."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em sẽ chú ý lời chú giải, nhất là đoạn phân loại giống."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_con_giong_12c7b6f7",
+            "voc_phan_loai_giong_ec46f168",
+            "voc_uom_364c0da5",
+            "voc_long_nuoi_03b3eb8b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gọi tên giai đoạn",
+          "learningOutcome": "Dùng thuật ngữ nuôi trồng để suy ra vị trí và công đoạn trên sơ đồ lạ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng ươm có ô con giống và mô hình giàn nuôi với các lồng được đánh số. Thẻ đọc: gọi tên giai đoạn.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sơ đồ mới có ô “Ấu trùng” ở đầu và ô “Con giống” dùng ở bước sau. Giải thích thế nào để học viên hiểu đây là hai ô khác nhau?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ấu trùng là giai đoạn sớm; bản này dùng “con giống” cho ô sau."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai ô đều chỉ giàn nuôi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai ô đều chỉ ngọc đã lấy ra."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ấu trùng là giai đoạn sớm; bản này dùng “con giống” cho ô sau.",
+            "feedbackVi": "Câu đúng bám vị trí và nghĩa của hai nhãn trên sơ đồ."
+          },
+          "vocabRefs": [
+            "voc_au_trung_221f808d",
+            "voc_con_giong_12c7b6f7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tìm bộ phận theo chú thích",
+          "learningOutcome": "Dùng thuật ngữ nuôi trồng để suy ra vị trí và công đoạn trên sơ đồ lạ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng ươm có ô con giống và mô hình giàn nuôi với các lồng được đánh số. Thẻ đọc: tìm bộ phận theo chú thích.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mô hình B có nhiều lồng nuôi treo trên cùng một khung. Khách hỏi tên cả khung giữ lồng. Alex chỉ dòng nào trong chú giải?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lồng nuôi số 1"
+              },
+              {
+                "id": "o2",
+                "textVi": "Giống trai"
+              },
+              {
+                "id": "o3",
+                "textVi": "Giàn nuôi"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Giàn nuôi",
+            "feedbackVi": "“Giàn nuôi” gọi cả kết cấu giữ các lồng trong mô hình."
+          },
+          "vocabRefs": [
+            "voc_mo_d72ed964",
+            "voc_long_nuoi_03b3eb8b",
+            "voc_gian_nuoi_baec7367"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tên việc ở bàn chép",
+          "learningOutcome": "Dùng thuật ngữ nuôi trồng để suy ra vị trí và công đoạn trên sơ đồ lạ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng ươm có ô con giống và mô hình giàn nuôi với các lồng được đánh số. Thẻ đọc: tên việc ở bàn chép.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trại mẫu ghi lại từng giống trai vào nhóm tương ứng. Alex phải viết tên thao tác trên nhãn trống, chọn gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ươm"
+              },
+              {
+                "id": "o2",
+                "textVi": "Phân loại giống"
+              },
+              {
+                "id": "o3",
+                "textVi": "Thu ngọc"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Phân loại giống",
+            "feedbackVi": "“Phân loại giống” chỉ việc xếp các giống vào nhóm."
+          },
+          "vocabRefs": [
+            "voc_giong_trai_1a279d01",
+            "voc_phan_loai_giong_ec46f168"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Suy ra thứ tự từ một động từ",
+          "learningOutcome": "Dùng thuật ngữ nuôi trồng để suy ra vị trí và công đoạn trên sơ đồ lạ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng ươm có ô con giống và mô hình giàn nuôi với các lồng được đánh số. Thẻ đọc: suy ra thứ tự từ một động từ.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trên sơ đồ mới, dòng “ươm” đứng ở trạm A, còn trạm B có chữ “chuyển ra lồng nuôi”. Chọn lời dẫn từ trạm A sang trạm B.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ở trạm A người ta ươm con giống, sau đó mới chuyển sang lồng nuôi ở trạm B."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ở trạm B người ta ươm rồi mới đưa ngược về trạm A."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai trạm đều là nơi trưng bày thành phẩm."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ở trạm A người ta ươm con giống, sau đó mới chuyển sang lồng nuôi ở trạm B.",
+            "feedbackVi": "Câu giữ hai địa điểm và động từ gắn với từng trạm."
+          },
+          "vocabRefs": [
+            "voc_con_giong_12c7b6f7",
+            "voc_uom_364c0da5",
+            "voc_long_nuoi_03b3eb8b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Dùng tên chung ở cơ sở khác",
+          "learningOutcome": "Dùng thuật ngữ nuôi trồng để suy ra vị trí và công đoạn trên sơ đồ lạ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng ươm có ô con giống và mô hình giàn nuôi với các lồng được đánh số. Thẻ đọc: dùng tên chung ở cơ sở khác.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tờ giới thiệu mới nói về một trại hàu, còn mẫu cũ nói về trại trai ngọc. Chọn đề mục rộng dùng cho cả hai tờ khi đang nói về hoạt động sản xuất dưới nước.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nuôi cấy ngọc trai"
+              },
+              {
+                "id": "o2",
+                "textVi": "Phân loại giống trai"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nuôi trồng thủy sản"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nuôi trồng thủy sản",
+            "feedbackVi": "“Nuôi trồng thủy sản” bao quát được cả hai cơ sở trong ví dụ."
+          },
+          "vocabRefs": [
+            "voc_trai_ngoc_8774fa78",
+            "voc_nuoi_trong_thuy_san_99e11f19"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_hl_l3_pearl_farm/P005",
+      "theme": "Trình tự sản xuất",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đọc lời dẫn để nhận ra thiết bị, địa điểm và thứ tự quan sát.",
+      "newVocabIds": [
+        "voc_be_nuoi_d94b0d03",
+        "voc_long_luoi_286b62cd",
+        "voc_day_treo_b84f4978",
+        "voc_long_be_ac5fb3df",
+        "voc_trai_nuoi_01ca9e99",
+        "voc_co_so_nuoi_3027e321",
+        "voc_vung_nuoi_02ff05b3",
+        "voc_vung_nuoc_d264d3c1"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Từ bờ đến bè nuôi",
+          "learningOutcome": "Đọc lời dẫn để nhận ra thiết bị, địa điểm và thứ tự quan sát.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản đồ từ cơ sở trên bờ đến bè có dây treo và lồng lưới.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Mình bắt đầu ở trại trên bờ rồi ra điểm quan sát gần bè. Ở cơ sở này, sau công đoạn cấy, trai được đưa vào lồng lưới treo dưới bè. Người nuôi theo dõi trai trong lồng trước khi thu hoạch."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em theo sơ đồ từ bờ ra bè rồi tìm chỗ được đánh dấu."
+            },
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Vùng nuôi nằm dưới mặt nước cạnh bè, còn trại làm việc ở trên bờ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_be_nuoi_d94b0d03",
+            "voc_long_luoi_286b62cd",
+            "voc_day_treo_b84f4978",
+            "voc_trai_nuoi_01ca9e99"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn thứ tự của lượt xem",
+          "learningOutcome": "Đọc lời dẫn để nhận ra thiết bị, địa điểm và thứ tự quan sát.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản đồ từ cơ sở trên bờ đến bè có dây treo và lồng lưới. Thẻ đọc: chọn thứ tự của lượt xem.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Lời dẫn nêu “trại nuôi trên bờ” rồi “điểm quan sát bên bè”. Dòng nào chép đúng thứ tự?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Điểm quan sát bên bè → trại nuôi trên bờ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chỉ quan sát lồng lưới ở trên bờ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Trại nuôi trên bờ → điểm quan sát bên bè."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Trại nuôi trên bờ → điểm quan sát bên bè.",
+            "feedbackVi": "Hai địa điểm được kể theo trật tự của chuyến đi."
+          },
+          "vocabRefs": [
+            "voc_trai_nuoi_01ca9e99"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhìn phần giữ lồng",
+          "learningOutcome": "Đọc lời dẫn để nhận ra thiết bị, địa điểm và thứ tự quan sát.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản đồ từ cơ sở trên bờ đến bè có dây treo và lồng lưới. Thẻ đọc: nhìn phần giữ lồng.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sơ đồ chỉ mũi tên vào đoạn nối lồng lưới với bè nuôi. Alex đọc nhãn nào gắn đúng phần nối?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vùng nước"
+              },
+              {
+                "id": "o2",
+                "textVi": "Dây treo"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cơ sở nuôi"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Dây treo",
+            "feedbackVi": "“Dây treo” là phần nối; cơ sở nuôi và vùng nước là địa điểm lớn hơn."
+          },
+          "vocabRefs": [
+            "voc_be_nuoi_d94b0d03",
+            "voc_long_luoi_286b62cd",
+            "voc_day_treo_b84f4978",
+            "voc_co_so_nuoi_3027e321",
+            "voc_vung_nuoc_d264d3c1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc tên kết cấu",
+          "learningOutcome": "Đọc lời dẫn để nhận ra thiết bị, địa điểm và thứ tự quan sát.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản đồ từ cơ sở trên bờ đến bè có dây treo và lồng lưới. Thẻ đọc: đọc tên kết cấu.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mục “lồng bè” trên bảng gồm ba ảnh. Người hướng dẫn mời khách nhìn ảnh thứ ba trong mục này. Alex chỉ đúng đâu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ảnh số ba dưới mục lồng bè."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ảnh số ba dưới mục cơ sở nuôi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ảnh đầu tiên dưới mục lồng bè."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ảnh số ba dưới mục lồng bè.",
+            "feedbackVi": "Chỉ dẫn có cả tên mục lẫn số ảnh; thiếu một phần có thể dẫn sang ảnh khác."
+          },
+          "vocabRefs": [
+            "voc_long_be_ac5fb3df"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Địa điểm và môi trường",
+          "learningOutcome": "Đọc lời dẫn để nhận ra thiết bị, địa điểm và thứ tự quan sát.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản đồ từ cơ sở trên bờ đến bè có dây treo và lồng lưới. Thẻ đọc: địa điểm và môi trường.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đọc lại lời giới thiệu của chị. Khi trai đã qua công đoạn cấy, lồng lưới được dùng ở giai đoạn nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Sau khi đã thu hoạch và phân hạng ngọc."
+              },
+              {
+                "id": "o2",
+                "textVi": "Khi nuôi và theo dõi trai trước lúc thu hoạch."
+              },
+              {
+                "id": "o3",
+                "textVi": "Trước khi có con giống."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Khi nuôi và theo dõi trai trước lúc thu hoạch.",
+            "feedbackVi": "Lời giới thiệu đặt công đoạn nuôi lồng sau cấy và trước thu hoạch."
+          },
+          "vocabRefs": [
+            "voc_vung_nuoi_02ff05b3",
+            "voc_vung_nuoc_d264d3c1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chỉnh lời dẫn theo vị trí xem",
+          "learningOutcome": "Đọc lời dẫn để nhận ra thiết bị, địa điểm và thứ tự quan sát.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản đồ từ cơ sở trên bờ đến bè có dây treo và lồng lưới. Thẻ đọc: chỉnh lời dẫn theo vị trí xem.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đoàn mới xem mô hình trên bờ thay vì ra cạnh bè. Alex mở lời thế nào để người nghe hiểu thay đổi và vẫn biết sẽ xem gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hôm nay mình ra bè trước rồi quay lại xem cơ sở nuôi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hôm nay mình xem dây treo và lồng lưới trên mô hình ở bờ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hôm nay mình không có chỗ xem lồng lưới."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Hôm nay mình xem dây treo và lồng lưới trên mô hình ở bờ.",
+            "feedbackVi": "Nơi quan sát đổi thành mô hình trên bờ; các bộ phận vẫn có trên mô hình."
+          },
+          "vocabRefs": [
+            "voc_mo_d72ed964",
+            "voc_long_luoi_286b62cd",
+            "voc_day_treo_b84f4978"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_hl_l3_pearl_farm/P006",
+      "theme": "Trình tự sản xuất",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo mối nối giữa tên chỉ số và thông tin được đọc trong lời thuyết minh.",
+      "newVocabIds": [
+        "voc_moi_truong_nuoc_3f4c0e8d",
+        "voc_chat_luong_nuoc_617dd1af",
+        "voc_do_trong_3f954cf3",
+        "voc_do_sach_61de9f8a",
+        "voc_nhiet_do_nuoc_89183bb3",
+        "voc_do_man_nuoc_6d1215ab",
+        "voc_duong_chat_110f72e7",
+        "voc_an_tuong_4856ba68"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc lại sổ theo dõi nước",
+          "learningOutcome": "Tái tạo mối nối giữa tên chỉ số và thông tin được đọc trong lời thuyết minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sổ có các cột nhiệt độ nước, độ mặn nước, độ trong và ghi chú riêng.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Trong sổ môi trường nước, mỗi chỉ số có một cột. Nhìn nước trong có thể để lại ấn tượng tốt, nhưng em hãy đọc riêng các chỉ số đã ghi."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em sẽ tách điều mình thấy với điều người thuyết minh đọc từ sổ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_moi_truong_nuoc_3f4c0e8d",
+            "voc_an_tuong_4856ba68"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn cột của số đo",
+          "learningOutcome": "Tái tạo mối nối giữa tên chỉ số và thông tin được đọc trong lời thuyết minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sổ có các cột nhiệt độ nước, độ mặn nước, độ trong và ghi chú riêng. Thẻ đọc: chọn cột của số đo.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dòng thuyết minh nói “Hôm nay đo nhiệt độ nước vào buổi sáng”. Từ cụm này, Alex nên tìm cột nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Độ mặn nước"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhiệt độ nước"
+              },
+              {
+                "id": "o3",
+                "textVi": "Dưỡng chất"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nhiệt độ nước",
+            "feedbackVi": "Tên chỉ số đã được nêu trực tiếp trong lời đọc."
+          },
+          "vocabRefs": [
+            "voc_nhiet_do_nuoc_89183bb3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục dòng bị mất",
+          "learningOutcome": "Tái tạo mối nối giữa tên chỉ số và thông tin được đọc trong lời thuyết minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sổ có các cột nhiệt độ nước, độ mặn nước, độ trong và ghi chú riêng. Thẻ đọc: khôi phục dòng bị mất.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghi chú “Nước nhìn trong hơn hôm trước” bị chép vào dòng “độ sạch”. Chuyển về dòng nào bám sát điều nhìn thấy?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Độ trong"
+              },
+              {
+                "id": "o2",
+                "textVi": "Độ sạch"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhiệt độ nước"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Độ trong",
+            "feedbackVi": "Nhìn thấy nước trong liên quan đến độ trong; một nhận xét này không đủ kết luận về độ sạch."
+          },
+          "vocabRefs": [
+            "voc_do_trong_3f954cf3",
+            "voc_do_sach_61de9f8a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nghĩa chung hay một cột?",
+          "learningOutcome": "Tái tạo mối nối giữa tên chỉ số và thông tin được đọc trong lời thuyết minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sổ có các cột nhiệt độ nước, độ mặn nước, độ trong và ghi chú riêng. Thẻ đọc: nghĩa chung hay một cột?.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trên tờ thuyết minh, tiêu đề “Chất lượng nước” bao gồm nhiệt độ, độ mặn và các mục khác. Nếu đọc mỗi “độ mặn nước” thì đã đọc phần nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Toàn bộ phần chất lượng nước."
+              },
+              {
+                "id": "o2",
+                "textVi": "Một lời nhận xét cá nhân."
+              },
+              {
+                "id": "o3",
+                "textVi": "Một chỉ số trong bảng."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Một chỉ số trong bảng.",
+            "feedbackVi": "Độ mặn là một chỉ số riêng dưới tiêu đề rộng hơn."
+          },
+          "vocabRefs": [
+            "voc_chat_luong_nuoc_617dd1af",
+            "voc_do_man_nuoc_6d1215ab"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách nhật ký khỏi số đo",
+          "learningOutcome": "Tái tạo mối nối giữa tên chỉ số và thông tin được đọc trong lời thuyết minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sổ có các cột nhiệt độ nước, độ mặn nước, độ trong và ghi chú riêng. Thẻ đọc: tách nhật ký khỏi số đo.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex viết “Em ấn tượng vì nhìn thấy lồng qua mặt nước”. Đưa câu này vào chỗ nào để người đọc không tưởng là số đo?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cột độ sạch."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ghi chú của khách tham quan."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cột nhiệt độ nước."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ghi chú của khách tham quan.",
+            "feedbackVi": "“Em ấn tượng” mở đầu lời nhận xét của khách, không nêu kết quả đo."
+          },
+          "vocabRefs": [
+            "voc_an_tuong_4856ba68"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhắc về mục chưa đo",
+          "learningOutcome": "Tái tạo mối nối giữa tên chỉ số và thông tin được đọc trong lời thuyết minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sổ có các cột nhiệt độ nước, độ mặn nước, độ trong và ghi chú riêng. Thẻ đọc: nhắc về mục chưa đo.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản thuyết minh nhắc việc kiểm tra dưỡng chất nhưng ca này để trống cột đó. Chọn lời thuật trung thực.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cột dưỡng chất chưa có kết quả cho ca này."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ca này có nhiều dưỡng chất."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ca này không có dưỡng chất."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cột dưỡng chất chưa có kết quả cho ca này.",
+            "feedbackVi": "Ô trống cho biết thiếu kết quả, không cho biết giá trị."
+          },
+          "vocabRefs": [
+            "voc_duong_chat_110f72e7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_hl_l3_pearl_farm/P007",
+      "theme": "Trình tự sản xuất",
+      "mode": "Biến đổi",
+      "learningOutcome": "Thay chi tiết trong lời thuyết minh khi đối tượng và thời điểm quan sát thay đổi.",
+      "newVocabIds": [
+        "voc_ky_niem_5be75050",
+        "voc_tao_5ba909bd",
+        "voc_tao_bien_446f94c7",
+        "voc_ha_e13bb515",
+        "voc_bam_587a1af3",
+        "voc_bam_ban_f3c094b2",
+        "voc_co_rua_22c0ce15",
+        "voc_rua_sach_f6540dee"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "So sánh hai lời dẫn ở bè",
+          "learningOutcome": "Thay chi tiết trong lời thuyết minh khi đối tượng và thời điểm quan sát thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai ảnh chụp lồng lưới trước và sau khi làm sạch, kèm nhật ký tham quan.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Các em nhìn hai ảnh cùng một lồng: ảnh cũ có hà bám, ảnh sau cho thấy lồng đã được cọ rửa."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em nhớ chuyến này vì lần đầu thấy hai ảnh chụp đúng một chỗ trước và sau khi làm sạch."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ha_e13bb515",
+            "voc_bam_587a1af3",
+            "voc_co_rua_22c0ce15"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi mốc ảnh",
+          "learningOutcome": "Thay chi tiết trong lời thuyết minh khi đối tượng và thời điểm quan sát thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai ảnh chụp lồng lưới trước và sau khi làm sạch, kèm nhật ký tham quan. Thẻ đọc: đổi mốc ảnh.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh mới được đưa lên trước, ảnh cũ chuyển sang sau. Đổi chú thích thứ nhất thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ảnh thứ nhất chụp lồng sau khi cọ rửa."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ảnh thứ nhất chụp lồng bám bẩn trước khi cọ rửa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ảnh thứ nhất chụp một giàn mới chưa dùng."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ảnh thứ nhất chụp lồng sau khi cọ rửa.",
+            "feedbackVi": "Chỉ thứ tự trình bày đổi; nội dung của ảnh mới vẫn là sau khi cọ rửa."
+          },
+          "vocabRefs": [
+            "voc_co_rua_22c0ce15"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt vật bám",
+          "learningOutcome": "Thay chi tiết trong lời thuyết minh khi đối tượng và thời điểm quan sát thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai ảnh chụp lồng lưới trước và sau khi làm sạch, kèm nhật ký tham quan. Thẻ đọc: phân biệt vật bám.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chú giải ảnh A ghi “tảo biển bám vào dây”; ảnh B ghi “hà bám trên lồng”. Nếu đổi từ mô tả ảnh A sang ảnh B, chọn dòng nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tảo bám vào dây."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hà bám vào dây."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hà bám trên lồng."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Hà bám trên lồng.",
+            "feedbackVi": "Ảnh B đổi cả tên vật bám lẫn vị trí."
+          },
+          "vocabRefs": [
+            "voc_mo_d72ed964",
+            "voc_tao_5ba909bd",
+            "voc_tao_bien_446f94c7",
+            "voc_ha_e13bb515",
+            "voc_bam_587a1af3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi chữ nhưng giữ kết quả",
+          "learningOutcome": "Thay chi tiết trong lời thuyết minh khi đối tượng và thời điểm quan sát thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai ảnh chụp lồng lưới trước và sau khi làm sạch, kèm nhật ký tham quan. Thẻ đọc: đổi chữ nhưng giữ kết quả.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ trước thao tác ghi “lồng bám bẩn”. Thẻ sau ghi “đã rửa sạch”. Chọn câu thể hiện được chuyển biến.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lồng lúc đầu đã rửa sạch, sau đó mới được cọ rửa."
+              },
+              {
+                "id": "o2",
+                "textVi": "Lồng lúc đầu bám bẩn, sau đó được rửa sạch."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lồng bám bẩn ở cả hai thời điểm."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Lồng lúc đầu bám bẩn, sau đó được rửa sạch.",
+            "feedbackVi": "“Lúc đầu – sau đó” giữ đúng cặp thay đổi trước và sau."
+          },
+          "vocabRefs": [
+            "voc_bam_587a1af3",
+            "voc_bam_ban_f3c094b2",
+            "voc_rua_sach_f6540dee"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giọng người kể trải nghiệm",
+          "learningOutcome": "Thay chi tiết trong lời thuyết minh khi đối tượng và thời điểm quan sát thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai ảnh chụp lồng lưới trước và sau khi làm sạch, kèm nhật ký tham quan. Thẻ đọc: giọng người kể trải nghiệm.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chị thuyết minh nói “Ảnh này chụp cùng một lồng”. Alex muốn viết một câu về kỷ niệm cá nhân. Chọn câu có góc nhìn của Alex.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em nhớ lúc nhận ra hai tấm ảnh chụp cùng một chiếc lồng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai tấm ảnh này chắc chắn chụp vào cùng một ngày."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lồng là dụng cụ có mắt lưới."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em nhớ lúc nhận ra hai tấm ảnh chụp cùng một chiếc lồng.",
+            "feedbackVi": "“Em nhớ lúc…” đưa một thời điểm cá nhân vào lời kể."
+          },
+          "vocabRefs": [
+            "voc_ky_niem_5be75050"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Lời giới thiệu không trộn hai ảnh",
+          "learningOutcome": "Thay chi tiết trong lời thuyết minh khi đối tượng và thời điểm quan sát thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai ảnh chụp lồng lưới trước và sau khi làm sạch, kèm nhật ký tham quan. Thẻ đọc: lời giới thiệu không trộn hai ảnh.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhóm mới chỉ được xem ảnh sau khi rửa; phần chú giải của ảnh này không nói còn hà hay tảo. Alex giới thiệu thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đây là ảnh lồng để nguyên hà và tảo từ hôm trước."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đây là ảnh chứng minh lồng chưa được cọ rửa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đây là ảnh lồng sau khi cọ rửa; ảnh này không ghi còn gì bám trên lồng."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Đây là ảnh lồng sau khi cọ rửa; ảnh này không ghi còn gì bám trên lồng.",
+            "feedbackVi": "Thông tin được xác nhận chỉ là thời điểm chụp sau khi cọ rửa."
+          },
+          "vocabRefs": [
+            "voc_tao_5ba909bd",
+            "voc_ha_e13bb515",
+            "voc_bam_587a1af3",
+            "voc_co_rua_22c0ce15"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_hl_l3_pearl_farm/P008",
+      "theme": "Đã từng/chưa từng",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Suy ra người nói đã làm gì và việc nào họ chưa có dịp làm.",
+      "newVocabIds": [
+        "voc_truoc_day_1918c111",
+        "voc_giam_sat_ec81bf53",
+        "voc_tung_949607ff",
+        "voc_chua_tung_26fa95d1",
+        "voc_tang_kich_thuoc_922c2508",
+        "voc_tang_truong_cham_1abf923e",
+        "voc_thoi_gian_nuoi_39c53f2c",
+        "voc_chu_ky_nuoi_4d426b3d"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Từng tới bè hay chỉ xem ảnh?",
+          "learningOutcome": "Suy ra người nói đã làm gì và việc nào họ chưa có dịp làm.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu giới thiệu có hai người kể về lần tới bè, kèm một bảng ghi thời gian nuôi.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Trước đây chị từng theo dõi sổ chăm sóc ở bè A, nhưng chưa từng làm việc ở bè B."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em thì mới xem ảnh cả hai bè; hôm nay em tới đây lần đầu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_truoc_day_1918c111",
+            "voc_giam_sat_ec81bf53",
+            "voc_tung_949607ff",
+            "voc_chua_tung_26fa95d1"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc phần khẳng định",
+          "learningOutcome": "Suy ra người nói đã làm gì và việc nào họ chưa có dịp làm.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu giới thiệu có hai người kể về lần tới bè, kèm một bảng ghi thời gian nuôi. Thẻ đọc: đọc phần khẳng định.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chị nói “Trước đây chị từng theo dõi sổ chăm sóc ở bè A”. Chọn nội dung được xác nhận.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị mới chỉ xem ảnh của bè A."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị đã có kinh nghiệm theo dõi sổ ở bè A."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hôm nay là lần đầu chị làm việc ở bè A."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chị đã có kinh nghiệm theo dõi sổ ở bè A.",
+            "feedbackVi": "“Từng” nêu việc chị đã có trải nghiệm trước thời điểm nói."
+          },
+          "vocabRefs": [
+            "voc_truoc_day_1918c111",
+            "voc_giam_sat_ec81bf53",
+            "voc_tung_949607ff"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Điều nào còn mới với chị?",
+          "learningOutcome": "Suy ra người nói đã làm gì và việc nào họ chưa có dịp làm.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu giới thiệu có hai người kể về lần tới bè, kèm một bảng ghi thời gian nuôi. Thẻ đọc: điều nào còn mới với chị?.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sau khi nói đã làm ở bè A, chị nhắc mình chưa từng làm ở bè B. Nếu hôm nay chị nhận việc ở bè B, Alex giới thiệu thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hôm nay là lần đầu chị làm bất kỳ việc gì ở trại."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hôm nay là lần đầu chị làm việc ở bè B."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị từng làm ở bè B trước đây rồi."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Hôm nay là lần đầu chị làm việc ở bè B.",
+            "feedbackVi": "Kinh nghiệm ở A vẫn có, còn kinh nghiệm ở B là điều mới."
+          },
+          "vocabRefs": [
+            "voc_tung_949607ff",
+            "voc_chua_tung_26fa95d1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Không suy diễn từ mốc ghi sổ",
+          "learningOutcome": "Suy ra người nói đã làm gì và việc nào họ chưa có dịp làm.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu giới thiệu có hai người kể về lần tới bè, kèm một bảng ghi thời gian nuôi. Thẻ đọc: không suy diễn từ mốc ghi sổ.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu có hai lần đo và ghi “đã tăng kích thước, tăng trưởng chậm”. Câu nào thuật đúng mức thay đổi trên phiếu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Kích thước có tăng, nhưng mức tăng chậm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Kích thước đứng yên suốt thời gian ghi sổ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Kích thước giảm ở cả hai lần đo."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Kích thước có tăng, nhưng mức tăng chậm.",
+            "feedbackVi": "“Tăng trưởng chậm” vẫn chỉ sự tăng, với tốc độ thấp."
+          },
+          "vocabRefs": [
+            "voc_tang_truong_6ffc8489",
+            "voc_tang_kich_thuoc_922c2508",
+            "voc_tang_truong_cham_1abf923e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận ra phạm vi thời gian",
+          "learningOutcome": "Suy ra người nói đã làm gì và việc nào họ chưa có dịp làm.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu giới thiệu có hai người kể về lần tới bè, kèm một bảng ghi thời gian nuôi. Thẻ đọc: nhận ra phạm vi thời gian.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người thuyết minh chỉ một mốc nhỏ nằm giữa hai đầu của chu kỳ nuôi. Cô đang nói về một lần giám sát. Câu nào tóm đúng quan hệ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lần giám sát bằng toàn bộ chu kỳ nuôi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Lần giám sát chỉ diễn ra sau khi chu kỳ đã kết thúc."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lần giám sát diễn ra trong thời gian nuôi."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Lần giám sát diễn ra trong thời gian nuôi.",
+            "feedbackVi": "Một mốc bên trong nằm trong quá trình, không bao trùm cả hai đầu."
+          },
+          "vocabRefs": [
+            "voc_giam_sat_ec81bf53",
+            "voc_thoi_gian_nuoi_39c53f2c",
+            "voc_chu_ky_nuoi_4d426b3d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi từ xem ảnh sang đến tận nơi",
+          "learningOutcome": "Suy ra người nói đã làm gì và việc nào họ chưa có dịp làm.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu giới thiệu có hai người kể về lần tới bè, kèm một bảng ghi thời gian nuôi. Thẻ đọc: đổi từ xem ảnh sang đến tận nơi.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sau chuyến này, Alex đã đến bè A, nhưng vẫn chỉ xem ảnh bè B. Bạn ấy cập nhật lời giới thiệu nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em từng đến cả hai bè vì đã xem ảnh cả hai."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em từng đến bè A rồi, còn bè B thì em chưa từng đến."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em chưa từng đến bè nào vì trước kia chỉ xem ảnh."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Em từng đến bè A rồi, còn bè B thì em chưa từng đến.",
+            "feedbackVi": "Một chuyến đi thật thay đổi kinh nghiệm ở bè A, còn xem ảnh không tính là đã đến."
+          },
+          "vocabRefs": [
+            "voc_tung_949607ff",
+            "voc_chua_tung_26fa95d1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_hl_l3_pearl_farm/P009",
+      "theme": "Đã từng/chưa từng",
+      "mode": "Tái tạo",
+      "learningOutcome": "Xếp công đoạn theo lời dẫn và kể đúng giới hạn của trải nghiệm cá nhân.",
+      "newVocabIds": [
+        "voc_trai_nghiem_7e6eda1d",
+        "voc_thu_lay_8e3dbd9a",
+        "voc_tach_vo_9796d67c",
+        "voc_mo_vo_7a8061cc",
+        "voc_lay_ngoc_702cfa14",
+        "voc_rua_ngoc_a78d8d9e",
+        "voc_phan_hang_f5549707",
+        "voc_kich_co_hat_7c2b00f3"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Kể lại công đoạn mình đã xem",
+          "learningOutcome": "Xếp công đoạn theo lời dẫn và kể đúng giới hạn của trải nghiệm cá nhân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Dãy ảnh mô tả mở vỏ, lấy ngọc, rửa và ghi kích cỡ từng hạt.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Trong đoạn thuyết minh, chị nói về việc mở vỏ, lấy ngọc, rửa ngọc rồi phân hạng. Còn hôm qua em chỉ xem người thợ rửa ngọc."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, vậy em có thể kể điều em từng xem mà không nói mình đã tự làm."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ke_lai_fe77eac1",
+            "voc_tung_949607ff",
+            "voc_mo_vo_7a8061cc",
+            "voc_lay_ngoc_702cfa14",
+            "voc_rua_ngoc_a78d8d9e",
+            "voc_phan_hang_f5549707"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục dãy công đoạn",
+          "learningOutcome": "Xếp công đoạn theo lời dẫn và kể đúng giới hạn của trải nghiệm cá nhân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Dãy ảnh mô tả mở vỏ, lấy ngọc, rửa và ghi kích cỡ từng hạt. Thẻ đọc: khôi phục dãy công đoạn.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Lời dẫn lần lượt nhắc mở vỏ, lấy ngọc, rửa ngọc và phân hạng. Sắp lại dãy thẻ nào để đọc theo lời dẫn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Rửa ngọc → phân hạng → mở vỏ → lấy ngọc."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mở vỏ → lấy ngọc → rửa ngọc → phân hạng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lấy ngọc → phân hạng → mở vỏ → rửa ngọc."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mở vỏ → lấy ngọc → rửa ngọc → phân hạng.",
+            "feedbackVi": "Dãy đúng đi theo bốn động từ trong lời thuyết minh."
+          },
+          "vocabRefs": [
+            "voc_mo_vo_7a8061cc",
+            "voc_lay_ngoc_702cfa14",
+            "voc_rua_ngoc_a78d8d9e",
+            "voc_phan_hang_f5549707"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn từ nói rõ phần được lấy",
+          "learningOutcome": "Xếp công đoạn theo lời dẫn và kể đúng giới hạn của trải nghiệm cá nhân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Dãy ảnh mô tả mở vỏ, lấy ngọc, rửa và ghi kích cỡ từng hạt. Thẻ đọc: chọn từ nói rõ phần được lấy.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nháp “sau khi tách vỏ, người thợ thu lấy …” cần nêu thứ được lấy để đem rửa ở công đoạn kế. Điền gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "ngọc"
+              },
+              {
+                "id": "o2",
+                "textVi": "lồng lưới"
+              },
+              {
+                "id": "o3",
+                "textVi": "vùng nước"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "ngọc",
+            "feedbackVi": "Đối tượng ở bước rửa tiếp theo là ngọc, nên điền “ngọc”."
+          },
+          "vocabRefs": [
+            "voc_thu_lay_8e3dbd9a",
+            "voc_tach_vo_9796d67c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kể việc đã xem",
+          "learningOutcome": "Xếp công đoạn theo lời dẫn và kể đúng giới hạn của trải nghiệm cá nhân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Dãy ảnh mô tả mở vỏ, lấy ngọc, rửa và ghi kích cỡ từng hạt. Thẻ đọc: kể việc đã xem.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex đứng bên thợ lúc rửa ngọc, nhưng không chạm vào viên nào. Chọn câu kể đúng trải nghiệm.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em từng tự rửa ngọc ở trại."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em chưa từng thấy ai rửa ngọc."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em từng xem người thợ rửa ngọc."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Em từng xem người thợ rửa ngọc.",
+            "feedbackVi": "“Từng xem” xác nhận trải nghiệm quan sát mà không nhận rằng mình thực hiện."
+          },
+          "vocabRefs": [
+            "voc_tung_949607ff",
+            "voc_trai_nghiem_7e6eda1d",
+            "voc_rua_ngoc_a78d8d9e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Rút gọn dữ kiện phân hạng",
+          "learningOutcome": "Xếp công đoạn theo lời dẫn và kể đúng giới hạn của trải nghiệm cá nhân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Dãy ảnh mô tả mở vỏ, lấy ngọc, rửa và ghi kích cỡ từng hạt. Thẻ đọc: rút gọn dữ kiện phân hạng.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Lời nói mẫu: “Ở bảng này, chúng tôi phân nhóm theo kích cỡ hạt”. Alex cần chọn tiêu đề ngắn cho bảng này.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phân hạng theo màu tự nhiên"
+              },
+              {
+                "id": "o2",
+                "textVi": "Phân hạng theo kích cỡ hạt"
+              },
+              {
+                "id": "o3",
+                "textVi": "Các dấu hiệu của vỏ trai"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Phân hạng theo kích cỡ hạt",
+            "feedbackVi": "Dùng lại đúng tiêu chí kích cỡ được nêu, chưa cần suy ra tiêu chí khác."
+          },
+          "vocabRefs": [
+            "voc_phan_hang_f5549707",
+            "voc_kich_co_hat_7c2b00f3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi điểm bắt đầu của buổi xem",
+          "learningOutcome": "Xếp công đoạn theo lời dẫn và kể đúng giới hạn của trải nghiệm cá nhân.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Dãy ảnh mô tả mở vỏ, lấy ngọc, rửa và ghi kích cỡ từng hạt. Thẻ đọc: đổi điểm bắt đầu của buổi xem.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hôm nay nhóm tới khi người thợ đã mở vỏ và đang lấy ngọc. Nếu nhật ký yêu cầu kể những gì thực sự nhìn thấy từ lúc tới, bắt đầu thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hôm nay em đến đúng lúc người thợ đang lấy ngọc."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hôm nay em đã xem người thợ mở vỏ từ đầu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hôm nay em đến sau khi tất cả ngọc đã được rửa."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Hôm nay em đến đúng lúc người thợ đang lấy ngọc.",
+            "feedbackVi": "Câu đúng bắt đầu ở công đoạn nhóm đã có mặt."
+          },
+          "vocabRefs": [
+            "voc_mo_vo_7a8061cc",
+            "voc_lay_ngoc_702cfa14"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "planId": "node_hl_l3_pearl_farm/P010",
+      "theme": "Đã từng/chưa từng",
+      "mode": "Biến đổi",
+      "learningOutcome": "Nói về kinh nghiệm đã có theo người kể và phân biệt các tiêu chí mô tả viên ngọc.",
+      "newVocabIds": [
+        "voc_do_tron_7e5b68af",
+        "voc_hinh_dang_hat_7c7e47b8",
+        "voc_do_bong_64475011",
+        "voc_anh_bong_4fce3de2",
+        "voc_mau_ngoc_3187191a",
+        "voc_mau_tu_nhien_188fa6ab",
+        "voc_be_mat_ngoc_650b4a97",
+        "voc_vet_xuoc_6d1d2074"
+      ],
+      "slides": [
+        {
+          "id": "P010-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi người đã xem mẫu ngọc",
+          "learningOutcome": "Nói về kinh nghiệm đã có theo người kể và phân biệt các tiêu chí mô tả viên ngọc.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai thẻ tên khách bên cạnh ba viên ngọc mẫu và phiếu mô tả bề mặt.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Hà từng xem viên màu kem rồi, còn Alex chưa từng xem viên đó dưới đèn. Chị sẽ đổi lượt xem để hai em đối chiếu độ bóng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em sẽ nói rõ ai đã xem mẫu và ai mới xem lần đầu."
+            },
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Bề mặt ngọc của mẫu này bóng hơn dưới đèn; em thử so sánh hai viên."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ha_e13bb515",
+            "voc_tung_949607ff",
+            "voc_chua_tung_26fa95d1",
+            "voc_do_bong_64475011"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi vai người kể",
+          "learningOutcome": "Nói về kinh nghiệm đã có theo người kể và phân biệt các tiêu chí mô tả viên ngọc.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai thẻ tên khách bên cạnh ba viên ngọc mẫu và phiếu mô tả bề mặt. Thẻ đọc: đổi vai người kể.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu Hà nói lại về chính mình trước khi đổi lượt xem, câu nào đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình từng xem viên màu kem rồi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mình chưa từng xem viên màu kem."
+              },
+              {
+                "id": "o3",
+                "textVi": "Alex từng xem viên màu kem dưới đèn rồi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mình từng xem viên màu kem rồi.",
+            "feedbackVi": "Đổi người kể sang Hà thì “mình” chỉ người vốn đã xem mẫu."
+          },
+          "vocabRefs": [
+            "voc_ha_e13bb515",
+            "voc_tung_949607ff"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi tiêu chí",
+          "learningOutcome": "Nói về kinh nghiệm đã có theo người kể và phân biệt các tiêu chí mô tả viên ngọc.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai thẻ tên khách bên cạnh ba viên ngọc mẫu và phiếu mô tả bề mặt. Thẻ đọc: đổi tiêu chí.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu cũ đánh giá độ tròn. Phiếu mới chỉ quan sát ánh phản chiếu dưới đèn. Điền tên tiêu chí mới.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Độ tròn"
+              },
+              {
+                "id": "o2",
+                "textVi": "Kích cỡ hạt"
+              },
+              {
+                "id": "o3",
+                "textVi": "Độ bóng"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Độ bóng",
+            "feedbackVi": "Ánh phản chiếu liên quan đến độ bóng; độ tròn là tiêu chí về hình dạng."
+          },
+          "vocabRefs": [
+            "voc_do_tron_7e5b68af",
+            "voc_do_bong_64475011"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ánh bóng và màu",
+          "learningOutcome": "Nói về kinh nghiệm đã có theo người kể và phân biệt các tiêu chí mô tả viên ngọc.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai thẻ tên khách bên cạnh ba viên ngọc mẫu và phiếu mô tả bề mặt. Thẻ đọc: ánh bóng và màu.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cùng một viên nhưng đèn yếu hơn nên ánh bóng nhìn kém rõ. Phiếu vẫn ghi màu tự nhiên của viên ngọc như cũ. Alex báo gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Màu tự nhiên của ngọc đã đổi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ánh bóng nhìn kém rõ hơn dưới đèn yếu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hình dạng hạt đã đổi vì tắt đèn."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ánh bóng nhìn kém rõ hơn dưới đèn yếu.",
+            "feedbackVi": "Dữ kiện thay đổi là điều kiện chiếu sáng và vẻ bóng nhìn thấy."
+          },
+          "vocabRefs": [
+            "voc_anh_bong_4fce3de2",
+            "voc_mau_tu_nhien_188fa6ab"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết lại lời so sánh",
+          "learningOutcome": "Nói về kinh nghiệm đã có theo người kể và phân biệt các tiêu chí mô tả viên ngọc.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai thẻ tên khách bên cạnh ba viên ngọc mẫu và phiếu mô tả bề mặt. Thẻ đọc: viết lại lời so sánh.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hai hạt có màu ngọc giống nhau trên phiếu, nhưng một tròn và một hình giọt. Bản tóm tắt nên nêu khác biệt nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khác hình dạng hạt."
+              },
+              {
+                "id": "o2",
+                "textVi": "Khác màu tự nhiên."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cùng hình dạng hạt nhưng khác màu."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Khác hình dạng hạt.",
+            "feedbackVi": "Tròn và hình giọt là hai mô tả hình dạng khác nhau."
+          },
+          "vocabRefs": [
+            "voc_mo_d72ed964",
+            "voc_hinh_dang_hat_7c7e47b8",
+            "voc_mau_ngoc_3187191a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cập nhật trải nghiệm có mốc",
+          "learningOutcome": "Nói về kinh nghiệm đã có theo người kể và phân biệt các tiêu chí mô tả viên ngọc.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai thẻ tên khách bên cạnh ba viên ngọc mẫu và phiếu mô tả bề mặt. Thẻ đọc: cập nhật trải nghiệm có mốc.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trước lượt đổi mẫu, Alex chưa từng thấy vết xước này. Sau lượt đổi, Alex thấy nó dưới đèn. Câu nào giữ đúng hai mốc và cùng một vết xước?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trước khi đổi lượt em đã nhìn rõ vết xước này, tới lượt sau thì không thấy nữa."
+              },
+              {
+                "id": "o2",
+                "textVi": "Trước đó em chưa từng nhìn thấy vết xước này. Đến lượt đổi mẫu em mới thấy nó dưới đèn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em chưa từng thấy vết xước này, kể cả khi đã xem mẫu dưới đèn."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Trước đó em chưa từng nhìn thấy vết xước này. Đến lượt đổi mẫu em mới thấy nó dưới đèn.",
+            "feedbackVi": "“Chưa từng” chỉ giai đoạn trước, còn “mới thấy” xác định lần quan sát sau."
+          },
+          "vocabRefs": [
+            "voc_tung_949607ff",
+            "voc_chua_tung_26fa95d1",
+            "voc_trai_nghiem_7e6eda1d",
+            "voc_be_mat_ngoc_650b4a97",
+            "voc_vet_xuoc_6d1d2074"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "planId": "node_hl_l3_pearl_farm/P011",
+      "theme": "Kể trải nghiệm và hỏi lại",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Tìm chi tiết quy trình trong lời kể và nhận ra câu hỏi tiếp nối phù hợp.",
+      "newVocabIds": [
+        "voc_ti_vet_37d45620",
+        "voc_do_hoan_thien_a13e2454",
+        "voc_che_tac_d4504f53",
+        "voc_mai_c3ddb7f3",
+        "voc_mai_bong_7f7166cd",
+        "voc_khoan_6ba9fc70",
+        "voc_lo_khoan_adfdd92f",
+        "voc_xau_d226633e"
+      ],
+      "slides": [
+        {
+          "id": "P011-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Theo dõi buổi xem thợ chế tác",
+          "learningOutcome": "Tìm chi tiết quy trình trong lời kể và nhận ra câu hỏi tiếp nối phù hợp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn trưng bày ảnh một viên ngọc trước và sau công đoạn chế tác, có hình phóng to lỗ khoan.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Ở gian chế tác chị chỉ cho em cả ảnh bề mặt trước khi mài bóng và ảnh lỗ khoan trước khi xâu."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn biết ảnh nào chụp trước lúc người thợ bắt đầu xâu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_che_tac_d4504f53",
+            "voc_mai_c3ddb7f3",
+            "voc_mai_bong_7f7166cd",
+            "voc_khoan_6ba9fc70",
+            "voc_lo_khoan_adfdd92f",
+            "voc_xau_d226633e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Việc nào tạo ra lỗ?",
+          "learningOutcome": "Tìm chi tiết quy trình trong lời kể và nhận ra câu hỏi tiếp nối phù hợp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn trưng bày ảnh một viên ngọc trước và sau công đoạn chế tác, có hình phóng to lỗ khoan. Thẻ đọc: việc nào tạo ra lỗ?.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đọc phần chú giải: “Ảnh A chụp đang mài, ảnh B chụp lúc khoan, ảnh C chụp lúc xâu”. Alex hỏi ảnh nào cho thấy thao tác tạo lỗ khoan.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ảnh A"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ảnh C"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ảnh B"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ảnh B",
+            "feedbackVi": "“Khoan” là động tác tạo lỗ trong mô tả; “xâu” dùng lỗ ở bước sau."
+          },
+          "vocabRefs": [
+            "voc_mo_d72ed964",
+            "voc_mai_c3ddb7f3",
+            "voc_khoan_6ba9fc70",
+            "voc_lo_khoan_adfdd92f",
+            "voc_xau_d226633e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Bề mặt trước và sau",
+          "learningOutcome": "Tìm chi tiết quy trình trong lời kể và nhận ra câu hỏi tiếp nối phù hợp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn trưng bày ảnh một viên ngọc trước và sau công đoạn chế tác, có hình phóng to lỗ khoan. Thẻ đọc: bề mặt trước và sau.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh A cho thấy người thợ đang mài. Ảnh B chụp bề mặt sau khi mài bóng. Câu nào giữ đúng quan hệ giữa ảnh và thao tác?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ảnh B cho thấy thao tác xâu hạt."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ảnh A cho thấy bề mặt sau khi hoàn tất cả chuỗi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ảnh B cho thấy bề mặt sau khi mài bóng."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ảnh B cho thấy bề mặt sau khi mài bóng.",
+            "feedbackVi": "Ảnh B ghi kết quả bề mặt, ảnh A ghi lúc thao tác đang diễn ra."
+          },
+          "vocabRefs": [
+            "voc_mai_c3ddb7f3",
+            "voc_mai_bong_7f7166cd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tìm điều còn thiếu",
+          "learningOutcome": "Tìm chi tiết quy trình trong lời kể và nhận ra câu hỏi tiếp nối phù hợp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn trưng bày ảnh một viên ngọc trước và sau công đoạn chế tác, có hình phóng to lỗ khoan. Thẻ đọc: tìm điều còn thiếu.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chị nói “Ảnh này có tì vết nhỏ” nhưng chưa chỉ chỗ. Hỏi sao để có thể tìm được trên ảnh phóng to?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị chỉ giúp em tì vết nằm ở phần nào của hạt được không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị mài bóng xong rồi phải không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị cho em xâu hạt được không ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chị chỉ giúp em tì vết nằm ở phần nào của hạt được không ạ?",
+            "feedbackVi": "Câu hỏi yêu cầu vị trí của dấu trên đúng ảnh đang xem."
+          },
+          "vocabRefs": [
+            "voc_ti_vet_37d45620"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc tiêu đề và dòng con",
+          "learningOutcome": "Tìm chi tiết quy trình trong lời kể và nhận ra câu hỏi tiếp nối phù hợp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn trưng bày ảnh một viên ngọc trước và sau công đoạn chế tác, có hình phóng to lỗ khoan. Thẻ đọc: đọc tiêu đề và dòng con.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bảng “Độ hoàn thiện” có dòng kiểm tra tì vết và dòng ghi độ bóng. Câu nào tóm đúng cách trình bày?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Độ bóng là tên của mọi loại tì vết."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai dòng ghi đúng cùng một nhận xét."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tì vết và độ bóng là hai mục trong bảng này."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Tì vết và độ bóng là hai mục trong bảng này.",
+            "feedbackVi": "Hai dòng ghi hai đặc điểm khác nhau dưới cùng tiêu đề."
+          },
+          "vocabRefs": [
+            "voc_do_bong_64475011",
+            "voc_ti_vet_37d45620",
+            "voc_do_hoan_thien_a13e2454"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi từ người kể sang người được hỏi",
+          "learningOutcome": "Tìm chi tiết quy trình trong lời kể và nhận ra câu hỏi tiếp nối phù hợp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn trưng bày ảnh một viên ngọc trước và sau công đoạn chế tác, có hình phóng to lỗ khoan. Thẻ đọc: đổi từ người kể sang người được hỏi.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex nhớ ảnh khoan nhưng không nhớ liệu bạn đã thấy công đoạn xâu. Đặt một câu tiếp nối cuộc trò chuyện.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bạn đã mài cả chuỗi cho mình chưa?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bạn đã xem ảnh xâu hạt sau khi khoan chưa?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ảnh khoan trong bài có đổi màu không?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bạn đã xem ảnh xâu hạt sau khi khoan chưa?",
+            "feedbackVi": "Câu đúng hỏi về trải nghiệm của bạn và đúng công đoạn Alex chưa biết."
+          },
+          "vocabRefs": [
+            "voc_trai_nghiem_7e6eda1d",
+            "voc_khoan_6ba9fc70",
+            "voc_xau_d226633e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "planId": "node_hl_l3_pearl_farm/P012",
+      "theme": "Kể trải nghiệm và hỏi lại",
+      "mode": "Tái tạo",
+      "learningOutcome": "Nhớ lại các vật đã xem và hỏi thêm chi tiết chưa có trong lời kể.",
+      "newVocabIds": [
+        "voc_xau_chuoi_f107f290",
+        "voc_chuoi_ngoc_4ae3d60c",
+        "voc_vong_co_67e918da",
+        "voc_vong_tay_11473328",
+        "voc_hoa_tai_3b8bb5a9",
+        "voc_nhan_ab473b5a",
+        "voc_trang_suc_a90f0ff4",
+        "voc_do_trang_suc_7764b5e6"
+      ],
+      "slides": [
+        {
+          "id": "P012-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Kể lại đoạn ở tủ trang sức",
+          "learningOutcome": "Nhớ lại các vật đã xem và hỏi thêm chi tiết chưa có trong lời kể.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ trang sức trưng vòng cổ, vòng tay, hoa tai và nhẫn cạnh thẻ mô tả.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Chị thấy em dừng lâu nhất ở tủ vòng cổ. Em nhớ chú thuyết minh nói gì về chuỗi ngọc ở đó không?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, chú nói người thợ xâu chuỗi từ các hạt đã chọn. Em còn xem một đôi hoa tai."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ke_lai_fe77eac1",
+            "voc_xau_d226633e",
+            "voc_xau_chuoi_f107f290",
+            "voc_chuoi_ngoc_4ae3d60c",
+            "voc_vong_co_67e918da",
+            "voc_hoa_tai_3b8bb5a9",
+            "voc_trang_suc_a90f0ff4"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục từ chỉ thao tác",
+          "learningOutcome": "Nhớ lại các vật đã xem và hỏi thêm chi tiết chưa có trong lời kể.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ trang sức trưng vòng cổ, vòng tay, hoa tai và nhẫn cạnh thẻ mô tả. Thẻ đọc: khôi phục từ chỉ thao tác.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex viết “Người thợ luồn dây qua các hạt để kết thành chuỗi”. Nếu rút gọn thành một tên công đoạn, nên ghi gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phân hạng"
+              },
+              {
+                "id": "o2",
+                "textVi": "Xâu chuỗi"
+              },
+              {
+                "id": "o3",
+                "textVi": "Mài bóng"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Xâu chuỗi",
+            "feedbackVi": "“Xâu chuỗi” chỉ việc kết các hạt lại thành chuỗi qua dây."
+          },
+          "vocabRefs": [
+            "voc_xau_d226633e",
+            "voc_xau_chuoi_f107f290"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tên đúng theo ảnh",
+          "learningOutcome": "Nhớ lại các vật đã xem và hỏi thêm chi tiết chưa có trong lời kể.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ trang sức trưng vòng cổ, vòng tay, hoa tai và nhẫn cạnh thẻ mô tả. Thẻ đọc: tên đúng theo ảnh.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh A ghi vòng cổ, ảnh B ghi vòng tay. Người nghe hỏi món nào được đeo quanh cổ trong lời kể của Alex.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vòng cổ ở ảnh A."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vòng tay ở ảnh B."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhẫn ở ngăn dưới."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Vòng cổ ở ảnh A.",
+            "feedbackVi": "Tên “vòng cổ” và nhãn ảnh A cùng xác định món được hỏi."
+          },
+          "vocabRefs": [
+            "voc_vong_co_67e918da",
+            "voc_vong_tay_11473328"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nói lại điều đã xem",
+          "learningOutcome": "Nhớ lại các vật đã xem và hỏi thêm chi tiết chưa có trong lời kể.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ trang sức trưng vòng cổ, vòng tay, hoa tai và nhẫn cạnh thẻ mô tả. Thẻ đọc: nói lại điều đã xem.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex nói “Em còn xem một đôi hoa tai”. Khi bạn thuật lại lời ấy, dùng câu nào để giữ đúng người và món đồ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Alex chỉ xem một chiếc nhẫn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị thuyết minh mua một đôi hoa tai."
+              },
+              {
+                "id": "o3",
+                "textVi": "Alex còn xem một đôi hoa tai."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Alex còn xem một đôi hoa tai.",
+            "feedbackVi": "Chủ thể vẫn là Alex và món đồ vẫn là một đôi hoa tai."
+          },
+          "vocabRefs": [
+            "voc_hoa_tai_3b8bb5a9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tìm đề mục chung",
+          "learningOutcome": "Nhớ lại các vật đã xem và hỏi thêm chi tiết chưa có trong lời kể.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ trang sức trưng vòng cổ, vòng tay, hoa tai và nhẫn cạnh thẻ mô tả. Thẻ đọc: tìm đề mục chung.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản ghi liệt kê vòng tay, hoa tai và nhẫn. Chọn một tên đủ bao quát để đặt lên đầu danh sách.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chuỗi ngọc"
+              },
+              {
+                "id": "o2",
+                "textVi": "Đồ trang sức"
+              },
+              {
+                "id": "o3",
+                "textVi": "Vòng cổ"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Đồ trang sức",
+            "feedbackVi": "“Đồ trang sức” bao quát cả ba loại có trong danh sách."
+          },
+          "vocabRefs": [
+            "voc_vong_tay_11473328",
+            "voc_hoa_tai_3b8bb5a9",
+            "voc_nhan_ab473b5a",
+            "voc_trang_suc_a90f0ff4",
+            "voc_do_trang_suc_7764b5e6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi thêm về vật chưa thấy",
+          "learningOutcome": "Nhớ lại các vật đã xem và hỏi thêm chi tiết chưa có trong lời kể.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ trang sức trưng vòng cổ, vòng tay, hoa tai và nhẫn cạnh thẻ mô tả. Thẻ đọc: hỏi thêm về vật chưa thấy.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bạn kể đã dừng ở tủ trang sức nhưng chỉ nhắc vòng cổ. Alex muốn biết bạn có thấy nhẫn không. Chọn câu hỏi đúng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ở tủ đó, bạn có xem chiếc nhẫn nào không?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bạn thấy vòng cổ dài bao nhiêu?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bạn nhớ chỗ cất lồng lưới không?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ở tủ đó, bạn có xem chiếc nhẫn nào không?",
+            "feedbackVi": "Câu này hỏi đúng vật còn thiếu trong lời kể và nhắc đúng địa điểm."
+          },
+          "vocabRefs": [
+            "voc_vong_co_67e918da",
+            "voc_nhan_ab473b5a",
+            "voc_trang_suc_a90f0ff4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P013",
+      "planId": "node_hl_l3_pearl_farm/P013",
+      "theme": "Kể trải nghiệm và hỏi lại",
+      "mode": "Biến đổi",
+      "learningOutcome": "Điều chỉnh lời kể về trải nghiệm và phân biệt câu hỏi về nguồn gốc với câu hỏi về giá.",
+      "newVocabIds": [
+        "voc_ngoc_tu_nhien_01205590",
+        "voc_ngoc_nuoi_cay_1950f11f",
+        "voc_ngoc_gia_0c01df1f",
+        "voc_dinh_gia_bd046b30",
+        "voc_giay_chung_nhan_8cc990a7",
+        "voc_chung_thu_d4e2e63e",
+        "voc_da_tung_f38a7dfd",
+        "voc_cong_nhan_22ba3361"
+      ],
+      "slides": [
+        {
+          "id": "P013-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Kể chuyến đi khi dữ kiện đổi",
+          "learningOutcome": "Điều chỉnh lời kể về trải nghiệm và phân biệt câu hỏi về nguồn gốc với câu hỏi về giá.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn đọc thẻ trưng bày về ngọc tự nhiên, ngọc nuôi cấy và mẫu mô phỏng, cạnh bản minh họa giấy tờ.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Chiều nay em xem một mẫu ngọc nuôi cấy có phiếu kèm theo. Em đã từng xem mẫu nào có giấy chứng nhận trước chuyến này chưa?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Trước đây thì chưa ạ. Em đã xem ngọc qua ảnh nhưng chưa từng xem một mẫu có giấy tờ kèm theo tại chỗ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cay_12385cc4",
+            "voc_nuoi_cay_c29a8948",
+            "voc_truoc_day_1918c111",
+            "voc_tung_949607ff",
+            "voc_chua_tung_26fa95d1",
+            "voc_ngoc_nuoi_cay_1950f11f",
+            "voc_giay_chung_nhan_8cc990a7",
+            "voc_da_tung_f38a7dfd"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ đúng mốc trải nghiệm",
+          "learningOutcome": "Điều chỉnh lời kể về trải nghiệm và phân biệt câu hỏi về nguồn gốc với câu hỏi về giá.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn đọc thẻ trưng bày về ngọc tự nhiên, ngọc nuôi cấy và mẫu mô phỏng, cạnh bản minh họa giấy tờ. Thẻ đọc: giữ đúng mốc trải nghiệm.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sau khi xem mẫu có giấy ở trại, Alex được hỏi “Trước chuyến này bạn từng xem mẫu có giấy tại chỗ chưa?” Câu trả lời nào giữ đúng mốc?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trước chuyến này thì chưa; hôm nay mình mới xem lần đầu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Trước chuyến này mình đã xem tại chỗ vì đã xem ảnh."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hôm nay mình vẫn chưa xem mẫu nào có giấy tại chỗ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Trước chuyến này thì chưa; hôm nay mình mới xem lần đầu.",
+            "feedbackVi": "“Trước chuyến này” thu hẹp phạm vi câu hỏi; lần xem hôm nay xảy ra sau mốc ấy."
+          },
+          "vocabRefs": [
+            "voc_tung_949607ff",
+            "voc_trai_nghiem_7e6eda1d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sửa tên nguồn gốc",
+          "learningOutcome": "Điều chỉnh lời kể về trải nghiệm và phân biệt câu hỏi về nguồn gốc với câu hỏi về giá.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn đọc thẻ trưng bày về ngọc tự nhiên, ngọc nuôi cấy và mẫu mô phỏng, cạnh bản minh họa giấy tờ. Thẻ đọc: sửa tên nguồn gốc.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh A ghi “ngọc tự nhiên”; phiếu ảnh B ghi “ngọc nuôi cấy”; ảnh C mới ghi “ngọc giả”. Khi tờ thuyết minh chuyển từ A sang B, sửa câu giới thiệu nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Theo phiếu, mẫu B là ngọc tự nhiên."
+              },
+              {
+                "id": "o2",
+                "textVi": "Theo phiếu, mẫu B là ngọc giả."
+              },
+              {
+                "id": "o3",
+                "textVi": "Theo phiếu, mẫu B là ngọc nuôi cấy."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Theo phiếu, mẫu B là ngọc nuôi cấy.",
+            "feedbackVi": "Nhãn của mẫu B mới là dữ kiện để gọi tên nguồn gốc trong bài."
+          },
+          "vocabRefs": [
+            "voc_cay_12385cc4",
+            "voc_nuoi_cay_c29a8948",
+            "voc_ngoc_tu_nhien_01205590",
+            "voc_ngoc_nuoi_cay_1950f11f",
+            "voc_ngoc_gia_0c01df1f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi đúng nội dung giấy tờ",
+          "learningOutcome": "Điều chỉnh lời kể về trải nghiệm và phân biệt câu hỏi về nguồn gốc với câu hỏi về giá.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn đọc thẻ trưng bày về ngọc tự nhiên, ngọc nuôi cấy và mẫu mô phỏng, cạnh bản minh họa giấy tờ. Thẻ đọc: hỏi đúng nội dung giấy tờ.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bạn nói “Mẫu này có chứng thư” nhưng chưa nói giấy ghi gì. Alex muốn biết thông tin về nguồn gốc chứ chưa hỏi định giá. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mẫu này được định giá bao nhiêu ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chứng thư này ghi nguồn gốc của mẫu như thế nào ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chứng thư in ở trang nào ạ?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chứng thư này ghi nguồn gốc của mẫu như thế nào ạ?",
+            "feedbackVi": "Cụm “ghi nguồn gốc” hỏi thẳng vào nội dung cần biết trên giấy."
+          },
+          "vocabRefs": [
+            "voc_dinh_gia_bd046b30",
+            "voc_chung_thu_d4e2e63e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi người trải nghiệm",
+          "learningOutcome": "Điều chỉnh lời kể về trải nghiệm và phân biệt câu hỏi về nguồn gốc với câu hỏi về giá.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn đọc thẻ trưng bày về ngọc tự nhiên, ngọc nuôi cấy và mẫu mô phỏng, cạnh bản minh họa giấy tờ. Thẻ đọc: đổi người trải nghiệm.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Công nhân nói “Tôi đã từng dẫn một nhóm xem các mẫu so sánh”. Alex chỉ là người đi xem. Khi Alex thuật lại lời của công nhân, câu nào giữ đúng vai?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chú công nhân nói chú đã từng dẫn một nhóm đi xem các mẫu so sánh."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em nói em đã từng dẫn các nhóm đi xem những mẫu này."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chú công nhân nói chú chưa từng dẫn bất kỳ nhóm nào."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chú công nhân nói chú đã từng dẫn một nhóm đi xem các mẫu so sánh.",
+            "feedbackVi": "Câu gián tiếp giữ người có kinh nghiệm dẫn nhóm là chú công nhân."
+          },
+          "vocabRefs": [
+            "voc_tung_949607ff",
+            "voc_trai_nghiem_7e6eda1d",
+            "voc_da_tung_f38a7dfd",
+            "voc_cong_nhan_22ba3361"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Kể một lần tham quan làng nghề khác",
+          "learningOutcome": "Tự đối chiếu lời nói với dữ kiện và lời mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bàn đọc thẻ trưng bày về ngọc tự nhiên, ngọc nuôi cấy và mẫu mô phỏng, cạnh bản minh họa giấy tờ. Thẻ tổng kết gồm yêu cầu tự nói và lời mẫu.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Chuyển sang tờ giới thiệu lò gốm giả định: buổi sáng bạn xem thợ tạo hình rồi xem thợ trang trí; bạn chưa được xem lúc nung, và tờ giấy không ghi giờ nung. Tự kể lại bằng vài câu, dùng “đã từng” hoặc “chưa từng” và hỏi một câu về chi tiết còn thiếu."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Gợi ý đối chiếu: Mình đã từng đến lò gốm này. Hôm đó mình xem thợ tạo hình trước rồi trang trí. Mình chưa từng xem thợ nung ở đây. Chị cho em hỏi thường có thể xem công đoạn nung vào lúc nào ạ?"
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ke_lai_fe77eac1",
+            "voc_tung_949607ff",
+            "voc_chua_tung_26fa95d1",
+            "voc_da_tung_f38a7dfd"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "selfAssessment": {
+            "promptVi": "Kể về một lần tham quan trại ngọc hoặc một làng nghề khác. Nêu hai công đoạn theo lời hướng dẫn và hỏi bạn đã từng xem một công đoạn tương tự chưa.",
+            "rubricVi": [
+              "Nêu đúng thứ tự hai công đoạn.",
+              "Phân biệt điều đã xem, điều đã làm và điều chưa từng trải nghiệm.",
+              "Đặt một câu hỏi nối tiếp phù hợp với lời kể của bạn."
+            ],
+            "scoring": "unscored"
+          }
+        }
+      ]
+    }
+  ]
+}

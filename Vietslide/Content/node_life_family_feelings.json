@@ -1,0 +1,3355 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_life_family_feelings",
+    "arcId": "arc_urban_living",
+    "parentId": "node_life_time_schedule",
+    "layer": 2,
+    "cefrLevel": "A2",
+    "accessTier": "PRO",
+    "passThresholdPct": 75,
+    "titleVi": "Gia đình, Cảm xúc & Thời tiết",
+    "plannedSessions": 9,
+    "plannedSlides": 54,
+    "plannedNewVocabulary": 74,
+    "sceneAssetId": "scene_family_feelings_weather",
+    "characterAssetIds": [
+      "mai",
+      "alex"
+    ],
+    "propAssetIds": [
+      "prop_family_photo",
+      "prop_weather_card"
+    ]
+  },
+  "authoringNotes": {
+    "audio": "Deferred; no URLs or generated audio are included.",
+    "visuals": "Asset IDs are unverified production briefs only.",
+    "vocabulary": "Tham chiếu theo phiên của catalog 27. Từ phát sinh trong hội thoại dùng ở mức tiếp nhận.",
+    "assessment": "Nhiệm vụ đọc, chọn lời đáp và áp dụng trong tình huống mới. Tổng kết chỉ hiển thị kết quả hợp lệ từ runtime.",
+    "runtimeAlignment": "Dữ liệu biên soạn tiếng Việt. Chưa kiểm định ánh xạ runtime, tài sản, audio hoặc dịch thuật."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_life_family_feelings/P001",
+      "theme": "Quan hệ gia đình",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Giới thiệu người trong nhà và nhận diện cách gọi bố, ba.",
+      "newVocabIds": [
+        "voc_gia_dinh_8a5c9bcf",
+        "voc_cha_fd8596fd",
+        "voc_bo_ec349adc",
+        "voc_me_0c3252d3",
+        "voc_me_nuoi_a00c2cbf",
+        "voc_cha_me_3976ee85",
+        "voc_bo_me_47b37c86",
+        "voc_ba_me_ec8c1c76"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Quan hệ gia đình",
+          "learningOutcome": "Giới thiệu người trong nhà và nhận diện cách gọi bố, ba.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Quan hệ gia đình; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Bạn sống cùng những ai?"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Mình sống với bố mẹ và em trai. Bạn mình ở miền Nam hay gọi bố là ba."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "À, cả bố và ba đều có thể dùng để gọi cha."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_gia_dinh_8a5c9bcf",
+            "voc_cha_fd8596fd"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Giới thiệu người trong nhà và nhận diện cách gọi bố, ba.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Quan hệ gia đình; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "“Bố”, “ba” và “cha” đều có thể chỉ người cha. “Ba” thường gặp trong cách gọi ở miền Nam."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: gia đình, cha, bố, mẹ, mẹ nuôi, cha mẹ, bố mẹ, ba mẹ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_gia_dinh_8a5c9bcf",
+            "voc_cha_fd8596fd",
+            "voc_bo_ec349adc",
+            "voc_me_0c3252d3",
+            "voc_me_nuoi_a00c2cbf",
+            "voc_cha_me_3976ee85",
+            "voc_bo_me_47b37c86",
+            "voc_ba_me_ec8c1c76"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Giới thiệu người trong nhà và nhận diện cách gọi bố, ba.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Quan hệ gia đình; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Bạn sống cùng những ai?"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Mình sống với bố mẹ và em trai. Bạn mình ở miền Nam hay gọi bố là ba."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "À, cả bố và ba đều có thể dùng để gọi cha."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong nhà bạn ấy có mấy người, kể cả bạn ấy?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bốn người"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ba người"
+              },
+              {
+                "id": "o3",
+                "textVi": "Năm người"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bốn người",
+            "feedbackVi": "Bạn ấy, bố, mẹ và em trai là bốn người."
+          },
+          "vocabRefs": [
+            "voc_gia_dinh_8a5c9bcf",
+            "voc_cha_fd8596fd",
+            "voc_bo_ec349adc",
+            "voc_me_0c3252d3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Giới thiệu người trong nhà và nhận diện cách gọi bố, ba.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Quan hệ gia đình; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Bạn sống cùng những ai?"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Mình sống với bố mẹ và em trai. Bạn mình ở miền Nam hay gọi bố là ba."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Mình sống với bố mẹ và em trai. Bạn mình ở miền Nam hay gọi bố là ba.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Với cha và mẹ của Quân."
+              },
+              {
+                "id": "o2",
+                "textVi": "À, cả bố và ba đều có thể dùng để gọi cha."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bạn sống cùng những ai?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "À, cả bố và ba đều có thể dùng để gọi cha.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “À, cả bố và ba đều có thể dùng để gọi cha.”"
+          },
+          "vocabRefs": [
+            "voc_cha_fd8596fd",
+            "voc_bo_ec349adc",
+            "voc_me_0c3252d3",
+            "voc_me_nuoi_a00c2cbf"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Giới thiệu người trong nhà và nhận diện cách gọi bố, ba.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Quan hệ gia đình; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Quân ở miền Nam nói: “Tối nay mình ăn cơm với ba mẹ.” Quân ăn với ai?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Với ba người mẹ của Quân."
+              },
+              {
+                "id": "o2",
+                "textVi": "Với ba người bạn của Quân."
+              },
+              {
+                "id": "o3",
+                "textVi": "Với cha và mẹ của Quân."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Với cha và mẹ của Quân.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Với cha và mẹ của Quân.”"
+          },
+          "vocabRefs": [
+            "voc_bo_ec349adc",
+            "voc_me_0c3252d3",
+            "voc_me_nuoi_a00c2cbf",
+            "voc_cha_me_3976ee85"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Giới thiệu người trong nhà và nhận diện cách gọi bố, ba.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Quan hệ gia đình; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nam nói với bố: “Mai con về nhà với ba.” Ai nói câu này?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nam, người con"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ba của Nam"
+              },
+              {
+                "id": "o3",
+                "textVi": "Mẹ của Nam"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nam, người con",
+            "feedbackVi": "“Bố”, “ba” và “cha” đều có thể chỉ người cha. “Ba” thường gặp trong cách gọi ở miền Nam."
+          },
+          "vocabRefs": [
+            "voc_gia_dinh_8a5c9bcf",
+            "voc_cha_fd8596fd",
+            "voc_bo_ec349adc",
+            "voc_me_0c3252d3",
+            "voc_me_nuoi_a00c2cbf",
+            "voc_cha_me_3976ee85",
+            "voc_bo_me_47b37c86",
+            "voc_ba_me_ec8c1c76"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_life_family_feelings/P002",
+      "theme": "Quan hệ gia đình",
+      "mode": "Tái tạo",
+      "learningOutcome": "Giới thiệu anh chị em theo vai và độ tuổi.",
+      "newVocabIds": [
+        "voc_anh_trai_29ccec62",
+        "voc_chi_gai_cc2c9c6c",
+        "voc_em_trai_ea9732ed",
+        "voc_em_gai_94003834",
+        "voc_anh_em_524a32a4",
+        "voc_chi_em_965a052f",
+        "voc_con_f08dd14b",
+        "voc_con_trai_d6dd6f71"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Quan hệ gia đình",
+          "learningOutcome": "Giới thiệu anh chị em theo vai và độ tuổi.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Quan hệ gia đình; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mai có anh chị em không?"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Mình có một chị gái và một em trai."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy Mai lớn hơn em trai nhưng nhỏ hơn chị gái."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_anh_trai_29ccec62",
+            "voc_chi_gai_cc2c9c6c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Giới thiệu anh chị em theo vai và độ tuổi.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Quan hệ gia đình; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "“Chị gái” lớn tuổi hơn người nói. “Em trai” nhỏ tuổi hơn người nói. Cả hai từ đều cho biết vai trong gia đình."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: anh trai, chị gái, em trai, em gái, anh em, chị em, con, con trai."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_anh_trai_29ccec62",
+            "voc_chi_gai_cc2c9c6c",
+            "voc_em_trai_ea9732ed",
+            "voc_em_gai_94003834",
+            "voc_anh_em_524a32a4",
+            "voc_chi_em_965a052f",
+            "voc_con_f08dd14b",
+            "voc_con_trai_d6dd6f71"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Giới thiệu anh chị em theo vai và độ tuổi.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Quan hệ gia đình; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mai có anh chị em không?"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Mình có một chị gái và một em trai."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy Mai lớn hơn em trai nhưng nhỏ hơn chị gái."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Trong ba chị em, ai lớn nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em trai"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị gái"
+              },
+              {
+                "id": "o3",
+                "textVi": "Mai"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chị gái",
+            "feedbackVi": "Chị gái của Mai lớn tuổi hơn Mai."
+          },
+          "vocabRefs": [
+            "voc_anh_trai_29ccec62",
+            "voc_chi_gai_cc2c9c6c",
+            "voc_em_trai_ea9732ed",
+            "voc_em_gai_94003834"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Giới thiệu anh chị em theo vai và độ tuổi.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Quan hệ gia đình; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mai có anh chị em không?"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Mình có một chị gái và một em trai."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Mình có một chị gái và một em trai.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mai có anh chị em không?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Đây là chị gái mình."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vậy Mai lớn hơn em trai nhưng nhỏ hơn chị gái."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Vậy Mai lớn hơn em trai nhưng nhỏ hơn chị gái.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Vậy Mai lớn hơn em trai nhưng nhỏ hơn chị gái.”"
+          },
+          "vocabRefs": [
+            "voc_chi_gai_cc2c9c6c",
+            "voc_em_trai_ea9732ed",
+            "voc_em_gai_94003834",
+            "voc_anh_em_524a32a4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Giới thiệu anh chị em theo vai và độ tuổi.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Quan hệ gia đình; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hà lớn hơn Mai nhưng nhỏ hơn người đang hỏi. Mai giới thiệu Hà với người đó thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đây là chị gái mình."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đây là em gái mình."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đây là anh trai mình."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đây là chị gái mình.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Đây là chị gái mình.”"
+          },
+          "vocabRefs": [
+            "voc_em_trai_ea9732ed",
+            "voc_em_gai_94003834",
+            "voc_anh_em_524a32a4",
+            "voc_chi_em_965a052f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Giới thiệu anh chị em theo vai và độ tuổi.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Quan hệ gia đình; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mai là chị của Nam. Nam gọi Mai thế nào khi nhờ lấy ảnh?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Anh Mai ơi, lấy ảnh giúp em với."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chị Mai ơi, lấy ảnh giúp em với."
+              },
+              {
+                "id": "o3",
+                "textVi": "Em Mai ơi, lấy ảnh giúp chị với."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chị Mai ơi, lấy ảnh giúp em với.",
+            "feedbackVi": "“Chị gái” lớn tuổi hơn người nói. “Em trai” nhỏ tuổi hơn người nói. Cả hai từ đều cho biết vai trong gia đình."
+          },
+          "vocabRefs": [
+            "voc_anh_trai_29ccec62",
+            "voc_chi_gai_cc2c9c6c",
+            "voc_em_trai_ea9732ed",
+            "voc_em_gai_94003834",
+            "voc_anh_em_524a32a4",
+            "voc_chi_em_965a052f",
+            "voc_con_f08dd14b",
+            "voc_con_trai_d6dd6f71"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_life_family_feelings/P003",
+      "theme": "Quan hệ gia đình",
+      "mode": "Biến đổi",
+      "learningOutcome": "Phân biệt bên nội và bên ngoại.",
+      "newVocabIds": [
+        "voc_con_gai_6e6a6f30",
+        "voc_con_cai_c4acb834",
+        "voc_chau_trai_8e279ce0",
+        "voc_chau_gai_13530ba7",
+        "voc_ong_noi_5ecef890",
+        "voc_ba_noi_ee62eaeb",
+        "voc_ong_ngoai_a7c52196",
+        "voc_ba_ngoai_59b10439"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Quan hệ gia đình",
+          "learningOutcome": "Phân biệt bên nội và bên ngoại.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Quan hệ gia đình; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Trong ảnh này là ông bà ngoại của bạn à?"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Không, đó là bố mẹ của bố mình. Ông bà ngoại đang ở quê."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "À, vậy đây là ông bà nội của bạn."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_con_gai_6e6a6f30",
+            "voc_con_cai_c4acb834"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Phân biệt bên nội và bên ngoại.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Quan hệ gia đình; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "“Nội” chỉ bên cha, “ngoại” chỉ bên mẹ. Khi nói trực tiếp, có thể gọi “ông ơi” hoặc “bà ơi”."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: con gái, con cái, cháu trai, cháu gái, ông nội, bà nội, ông ngoại, bà ngoại."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_con_gai_6e6a6f30",
+            "voc_con_cai_c4acb834",
+            "voc_chau_trai_8e279ce0",
+            "voc_chau_gai_13530ba7",
+            "voc_ong_noi_5ecef890",
+            "voc_ba_noi_ee62eaeb",
+            "voc_ong_ngoai_a7c52196",
+            "voc_ba_ngoai_59b10439"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Phân biệt bên nội và bên ngoại.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Quan hệ gia đình; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Trong ảnh này là ông bà ngoại của bạn à?"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Không, đó là bố mẹ của bố mình. Ông bà ngoại đang ở quê."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "À, vậy đây là ông bà nội của bạn."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Bố của mẹ Mai được gọi là gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ông nội"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bà ngoại"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ông ngoại"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ông ngoại",
+            "feedbackVi": "Bên ngoại là bên mẹ."
+          },
+          "vocabRefs": [
+            "voc_con_gai_6e6a6f30",
+            "voc_con_cai_c4acb834",
+            "voc_chau_trai_8e279ce0",
+            "voc_chau_gai_13530ba7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Phân biệt bên nội và bên ngoại.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Quan hệ gia đình; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Trong ảnh này là ông bà ngoại của bạn à?"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Không, đó là bố mẹ của bố mình. Ông bà ngoại đang ở quê."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Không, đó là bố mẹ của bố mình. Ông bà ngoại đang ở quê.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "À, vậy đây là ông bà nội của bạn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Trong ảnh này là ông bà ngoại của bạn à?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đây là bà ngoại mình."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "À, vậy đây là ông bà nội của bạn.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “À, vậy đây là ông bà nội của bạn.”"
+          },
+          "vocabRefs": [
+            "voc_con_cai_c4acb834",
+            "voc_chau_trai_8e279ce0",
+            "voc_chau_gai_13530ba7",
+            "voc_ong_noi_5ecef890"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Phân biệt bên nội và bên ngoại.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Quan hệ gia đình; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong ảnh khác có mẹ của mẹ Mai. Mai giới thiệu thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đây là ông ngoại mình."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đây là bà ngoại mình."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đây là bà nội mình."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Đây là bà ngoại mình.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Đây là bà ngoại mình.”"
+          },
+          "vocabRefs": [
+            "voc_chau_trai_8e279ce0",
+            "voc_chau_gai_13530ba7",
+            "voc_ong_noi_5ecef890",
+            "voc_ba_noi_ee62eaeb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Phân biệt bên nội và bên ngoại.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Quan hệ gia đình; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mai đang nói với bà nội. Mai xưng gì trong câu hỏi thăm?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chị"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bà"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cháu"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cháu",
+            "feedbackVi": "“Nội” chỉ bên cha, “ngoại” chỉ bên mẹ. Khi nói trực tiếp, có thể gọi “ông ơi” hoặc “bà ơi”."
+          },
+          "vocabRefs": [
+            "voc_con_gai_6e6a6f30",
+            "voc_con_cai_c4acb834",
+            "voc_chau_trai_8e279ce0",
+            "voc_chau_gai_13530ba7",
+            "voc_ong_noi_5ecef890",
+            "voc_ba_noi_ee62eaeb",
+            "voc_ong_ngoai_a7c52196",
+            "voc_ba_ngoai_59b10439"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_life_family_feelings/P004",
+      "theme": "Cảm xúc cơ bản",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nói cảm xúc và nêu nguyên nhân.",
+      "newVocabIds": [
+        "voc_ong_ba_97c95582",
+        "voc_cau_164beac8",
+        "voc_di_e51da64d",
+        "voc_duong_d630c3a5",
+        "voc_mo_e6321701",
+        "voc_thim_e2f93b1b",
+        "voc_co_chu_1aeb380d",
+        "voc_ho_hang_3f2afba9"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cảm xúc cơ bản",
+          "learningOutcome": "Nói cảm xúc và nêu nguyên nhân.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Cảm xúc cơ bản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mai, hôm nay bạn trông vui thế!"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Mình vui vì em trai sắp về thăm nhà."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Thảo nào bạn cười suốt từ sáng."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ong_ba_97c95582",
+            "voc_cau_164beac8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Nói cảm xúc và nêu nguyên nhân.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Cảm xúc cơ bản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "“Vui”, “buồn” và “lo” có thể đi sau “hơi” hoặc “rất” để nói mức độ. Dùng “vì” để nêu nguyên nhân."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: ông bà, cậu, dì, dượng, mợ, thím, cô chú, họ hàng."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ong_ba_97c95582",
+            "voc_cau_164beac8",
+            "voc_di_e51da64d",
+            "voc_duong_d630c3a5",
+            "voc_mo_e6321701",
+            "voc_thim_e2f93b1b",
+            "voc_co_chu_1aeb380d",
+            "voc_ho_hang_3f2afba9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Nói cảm xúc và nêu nguyên nhân.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Cảm xúc cơ bản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mai, hôm nay bạn trông vui thế!"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Mình vui vì em trai sắp về thăm nhà."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Thảo nào bạn cười suốt từ sáng."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Điều gì làm Mai vui?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Em trai sắp về."
+              },
+              {
+                "id": "o2",
+                "textVi": "Em trai vừa đi xa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mai sắp thi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Em trai sắp về.",
+            "feedbackVi": "Mai nối cảm xúc và lý do bằng vì."
+          },
+          "vocabRefs": [
+            "voc_ong_ba_97c95582",
+            "voc_cau_164beac8",
+            "voc_di_e51da64d",
+            "voc_duong_d630c3a5"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Nói cảm xúc và nêu nguyên nhân.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Cảm xúc cơ bản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Mai, hôm nay bạn trông vui thế!"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Mình vui vì em trai sắp về thăm nhà."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Mình vui vì em trai sắp về thăm nhà.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình lo vì chưa tìm thấy mèo."
+              },
+              {
+                "id": "o2",
+                "textVi": "Thảo nào bạn cười suốt từ sáng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mai, hôm nay bạn trông vui thế!"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Thảo nào bạn cười suốt từ sáng.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Thảo nào bạn cười suốt từ sáng.”"
+          },
+          "vocabRefs": [
+            "voc_cau_164beac8",
+            "voc_di_e51da64d",
+            "voc_duong_d630c3a5",
+            "voc_mo_e6321701"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Nói cảm xúc và nêu nguyên nhân.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Cảm xúc cơ bản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu Mai không tìm thấy mèo và muốn nói mình đang lo, Mai nói sao?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình vui vì chưa tìm thấy mèo."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mình lo vì em trai sắp về."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình lo vì chưa tìm thấy mèo."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mình lo vì chưa tìm thấy mèo.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Mình lo vì chưa tìm thấy mèo.”"
+          },
+          "vocabRefs": [
+            "voc_di_e51da64d",
+            "voc_duong_d630c3a5",
+            "voc_mo_e6321701",
+            "voc_thim_e2f93b1b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Nói cảm xúc và nêu nguyên nhân.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Cảm xúc cơ bản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bạn khá lo, nhưng chưa đến mức rất lo. Bạn nói sao để diễn tả nhẹ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình hơi lo."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mình rất lo."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình hết lo rồi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mình hơi lo.",
+            "feedbackVi": "“Vui”, “buồn” và “lo” có thể đi sau “hơi” hoặc “rất” để nói mức độ. Dùng “vì” để nêu nguyên nhân."
+          },
+          "vocabRefs": [
+            "voc_ong_ba_97c95582",
+            "voc_cau_164beac8",
+            "voc_di_e51da64d",
+            "voc_duong_d630c3a5",
+            "voc_mo_e6321701",
+            "voc_thim_e2f93b1b",
+            "voc_co_chu_1aeb380d",
+            "voc_ho_hang_3f2afba9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_life_family_feelings/P005",
+      "theme": "Cảm xúc cơ bản",
+      "mode": "Tái tạo",
+      "learningOutcome": "Đáp lại khi bạn muốn được lắng nghe.",
+      "newVocabIds": [
+        "voc_nguoi_than_046eeef4",
+        "voc_vo_c6783c1e",
+        "voc_chong_0d2b6c64",
+        "voc_vo_chong_131cb685",
+        "voc_cap_doi_ee4f45d1",
+        "voc_ket_hon_40d2f4b3",
+        "voc_dam_cuoi_5a7a3915",
+        "voc_doc_than_c125c8e8",
+        "voc_tinh_cam_b4c1123e"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cảm xúc cơ bản",
+          "learningOutcome": "Đáp lại khi bạn muốn được lắng nghe.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Cảm xúc cơ bản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Hôm nay bạn có vẻ buồn. Có chuyện gì vậy?"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Mình chưa muốn nói lúc này. Mai mình kể nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Ừ, khi nào muốn kể thì cứ gọi cho mình."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nguoi_than_046eeef4",
+            "voc_vo_c6783c1e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Đáp lại khi bạn muốn được lắng nghe.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Cảm xúc cơ bản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Khi bạn muốn kể sau, có thể nói “Khi nào muốn kể thì cứ gọi cho mình nhé.”"
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: người thân, vợ, chồng, vợ chồng, cặp đôi, kết hôn, đám cưới, độc thân, tình cảm."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nguoi_than_046eeef4",
+            "voc_vo_c6783c1e",
+            "voc_chong_0d2b6c64",
+            "voc_vo_chong_131cb685",
+            "voc_cap_doi_ee4f45d1",
+            "voc_ket_hon_40d2f4b3",
+            "voc_dam_cuoi_5a7a3915",
+            "voc_doc_than_c125c8e8",
+            "voc_tinh_cam_b4c1123e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Đáp lại khi bạn muốn được lắng nghe.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Cảm xúc cơ bản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Hôm nay bạn có vẻ buồn. Có chuyện gì vậy?"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Mình chưa muốn nói lúc này. Mai mình kể nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Ừ, khi nào muốn kể thì cứ gọi cho mình."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Mai muốn nói chuyện khi nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tối nay"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ngày mai"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ngay lúc này"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ngày mai",
+            "feedbackVi": "Bạn ấy nói mai mới muốn kể."
+          },
+          "vocabRefs": [
+            "voc_nguoi_than_046eeef4",
+            "voc_vo_c6783c1e",
+            "voc_chong_0d2b6c64",
+            "voc_vo_chong_131cb685"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Đáp lại khi bạn muốn được lắng nghe.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Cảm xúc cơ bản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Hôm nay bạn có vẻ buồn. Có chuyện gì vậy?"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Mình chưa muốn nói lúc này. Mai mình kể nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Mình chưa muốn nói lúc này. Mai mình kể nhé.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hôm nay bạn có vẻ buồn. Có chuyện gì vậy?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Mình nghe đây. Bạn cứ từ từ kể nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ừ, khi nào muốn kể thì cứ gọi cho mình."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ừ, khi nào muốn kể thì cứ gọi cho mình.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Ừ, khi nào muốn kể thì cứ gọi cho mình.”"
+          },
+          "vocabRefs": [
+            "voc_vo_c6783c1e",
+            "voc_chong_0d2b6c64",
+            "voc_vo_chong_131cb685",
+            "voc_cap_doi_ee4f45d1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Đáp lại khi bạn muốn được lắng nghe.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Cảm xúc cơ bản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu bạn đang buồn và muốn có người nghe ngay, em đáp thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình nghe đây. Bạn cứ từ từ kể nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mai kể cũng được, bây giờ đừng nói nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bạn vui thế, mình kể chuyện của mình nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mình nghe đây. Bạn cứ từ từ kể nhé.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Mình nghe đây. Bạn cứ từ từ kể nhé.”"
+          },
+          "vocabRefs": [
+            "voc_chong_0d2b6c64",
+            "voc_vo_chong_131cb685",
+            "voc_cap_doi_ee4f45d1",
+            "voc_ket_hon_40d2f4b3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Đáp lại khi bạn muốn được lắng nghe.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Cảm xúc cơ bản; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bạn ấy nói chưa muốn kể, em muốn tôn trọng lựa chọn đó. Em đáp gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mình sẽ kể chuyện này cho mọi người nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ừ, khi nào muốn kể thì nhắn mình nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Kể ngay đi, mình muốn biết bây giờ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ừ, khi nào muốn kể thì nhắn mình nhé.",
+            "feedbackVi": "Khi bạn muốn kể sau, có thể nói “Khi nào muốn kể thì cứ gọi cho mình nhé.”"
+          },
+          "vocabRefs": [
+            "voc_nguoi_than_046eeef4",
+            "voc_vo_c6783c1e",
+            "voc_chong_0d2b6c64",
+            "voc_vo_chong_131cb685",
+            "voc_cap_doi_ee4f45d1",
+            "voc_ket_hon_40d2f4b3",
+            "voc_dam_cuoi_5a7a3915",
+            "voc_doc_than_c125c8e8",
+            "voc_tinh_cam_b4c1123e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_life_family_feelings/P006",
+      "theme": "Thời tiết",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Mô tả thời tiết và nhiệt độ hiện tại.",
+      "newVocabIds": [
+        "voc_cam_xuc_d480b0c1",
+        "voc_tam_trang_39c19e7c",
+        "voc_buon_4672a015",
+        "voc_gian_ead4bcfa",
+        "voc_lo_4231c06c",
+        "voc_lo_lang_78c314f2",
+        "voc_so_b673d9b3",
+        "voc_met_e633b29b"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Thời tiết",
+          "learningOutcome": "Mô tả thời tiết và nhiệt độ hiện tại.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Thời tiết; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chỗ bạn sáng nay trời thế nào?"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Trời mưa nhỏ và hơi lạnh. Nhiệt độ khoảng mười tám độ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Thế thì mang theo áo khoác nhẹ nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cam_xuc_d480b0c1",
+            "voc_tam_trang_39c19e7c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Mô tả thời tiết và nhiệt độ hiện tại.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Thời tiết; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Có thể nói “trời mưa nhỏ”, “trời tạnh rồi” hoặc “trời hơi lạnh”. “Mười tám độ” là cách đọc 18 °C trong hội thoại này."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: cảm xúc, tâm trạng, buồn, giận, lo, lo lắng, sợ, mệt."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cam_xuc_d480b0c1",
+            "voc_tam_trang_39c19e7c",
+            "voc_buon_4672a015",
+            "voc_gian_ead4bcfa",
+            "voc_lo_4231c06c",
+            "voc_lo_lang_78c314f2",
+            "voc_so_b673d9b3",
+            "voc_met_e633b29b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Mô tả thời tiết và nhiệt độ hiện tại.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Thời tiết; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chỗ bạn sáng nay trời thế nào?"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Trời mưa nhỏ và hơi lạnh. Nhiệt độ khoảng mười tám độ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Thế thì mang theo áo khoác nhẹ nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Chi tiết nào đúng với thời tiết sáng nay?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trời nắng và hơi lạnh."
+              },
+              {
+                "id": "o2",
+                "textVi": "Có mưa và rất nóng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Có mưa và hơi lạnh."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Có mưa và hơi lạnh.",
+            "feedbackVi": "Thông tin gồm mưa nhỏ và khoảng 18 độ."
+          },
+          "vocabRefs": [
+            "voc_cam_xuc_d480b0c1",
+            "voc_tam_trang_39c19e7c",
+            "voc_buon_4672a015",
+            "voc_gian_ead4bcfa"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Mô tả thời tiết và nhiệt độ hiện tại.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Thời tiết; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chỗ bạn sáng nay trời thế nào?"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Trời mưa nhỏ và hơi lạnh. Nhiệt độ khoảng mười tám độ."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Trời mưa nhỏ và hơi lạnh. Nhiệt độ khoảng mười tám độ.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thế thì mang theo áo khoác nhẹ nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chỗ bạn sáng nay trời thế nào?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Trời tạnh rồi, bây giờ khoảng hai mươi tư độ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thế thì mang theo áo khoác nhẹ nhé.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Thế thì mang theo áo khoác nhẹ nhé.”"
+          },
+          "vocabRefs": [
+            "voc_tam_trang_39c19e7c",
+            "voc_buon_4672a015",
+            "voc_gian_ead4bcfa",
+            "voc_lo_4231c06c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Mô tả thời tiết và nhiệt độ hiện tại.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Thời tiết; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Buổi trưa trời tạnh mưa và lên 24 độ. Bạn cập nhật thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trời mưa to hơn, bây giờ khoảng hai mươi tư độ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Trời tạnh rồi, bây giờ khoảng hai mươi tư độ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Trời vẫn mưa, bây giờ khoảng mười tám độ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Trời tạnh rồi, bây giờ khoảng hai mươi tư độ.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Trời tạnh rồi, bây giờ khoảng hai mươi tư độ.”"
+          },
+          "vocabRefs": [
+            "voc_buon_4672a015",
+            "voc_gian_ead4bcfa",
+            "voc_lo_4231c06c",
+            "voc_lo_lang_78c314f2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Mô tả thời tiết và nhiệt độ hiện tại.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Thời tiết; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trời 18 °C lúc sáng và 24 °C lúc trưa. Nhiệt độ thay đổi thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Giảm sáu độ"
+              },
+              {
+                "id": "o2",
+                "textVi": "Giữ nguyên"
+              },
+              {
+                "id": "o3",
+                "textVi": "Tăng sáu độ"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Tăng sáu độ",
+            "feedbackVi": "Có thể nói “trời mưa nhỏ”, “trời tạnh rồi” hoặc “trời hơi lạnh”. “Mười tám độ” là cách đọc 18 °C trong hội thoại này."
+          },
+          "vocabRefs": [
+            "voc_cam_xuc_d480b0c1",
+            "voc_tam_trang_39c19e7c",
+            "voc_buon_4672a015",
+            "voc_gian_ead4bcfa",
+            "voc_lo_4231c06c",
+            "voc_lo_lang_78c314f2",
+            "voc_so_b673d9b3",
+            "voc_met_e633b29b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_life_family_feelings/P007",
+      "theme": "Thời tiết",
+      "mode": "Tái tạo",
+      "learningOutcome": "Đổi kế hoạch theo dự báo thời tiết.",
+      "newVocabIds": [
+        "voc_kho_chiu_6965e896",
+        "voc_cang_thang_e17eb43a",
+        "voc_hanh_phuc_403ffe8b",
+        "voc_bat_ngo_ddb35c82",
+        "voc_ngac_nhien_da6a47b3",
+        "voc_that_vong_df6b6ed2",
+        "voc_binh_tinh_e5900cbe",
+        "voc_yen_tam_05d07651"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Thời tiết",
+          "learningOutcome": "Đổi kế hoạch theo dự báo thời tiết.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Thời tiết; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chiều nay mình đi bộ ở công viên nhé?"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Dự báo chiều nay có mưa to. Hay mình gặp ở quán cà phê?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Được, trời mưa thì mình ngồi trong quán cho khô ráo."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_kho_chiu_6965e896",
+            "voc_cang_thang_e17eb43a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Đổi kế hoạch theo dự báo thời tiết.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Thời tiết; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "“Nếu” nêu điều kiện. Phần sau “thì” có thể nói kế hoạch mới hoặc điều sẽ xảy ra."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: khó chịu, căng thẳng, hạnh phúc, bất ngờ, ngạc nhiên, thất vọng, bình tĩnh, yên tâm."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_kho_chiu_6965e896",
+            "voc_cang_thang_e17eb43a",
+            "voc_hanh_phuc_403ffe8b",
+            "voc_bat_ngo_ddb35c82",
+            "voc_ngac_nhien_da6a47b3",
+            "voc_that_vong_df6b6ed2",
+            "voc_binh_tinh_e5900cbe",
+            "voc_yen_tam_05d07651"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Đổi kế hoạch theo dự báo thời tiết.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Thời tiết; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chiều nay mình đi bộ ở công viên nhé?"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Dự báo chiều nay có mưa to. Hay mình gặp ở quán cà phê?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Được, trời mưa thì mình ngồi trong quán cho khô ráo."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Vì sao hai bạn đổi chỗ gặp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dự báo có mưa to."
+              },
+              {
+                "id": "o2",
+                "textVi": "Công viên đóng cửa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Trời quá nắng."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dự báo có mưa to.",
+            "feedbackVi": "Dự báo mưa to là lý do đổi kế hoạch."
+          },
+          "vocabRefs": [
+            "voc_kho_chiu_6965e896",
+            "voc_cang_thang_e17eb43a",
+            "voc_hanh_phuc_403ffe8b",
+            "voc_bat_ngo_ddb35c82"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Đổi kế hoạch theo dự báo thời tiết.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Thời tiết; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Chiều nay mình đi bộ ở công viên nhé?"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Dự báo chiều nay có mưa to. Hay mình gặp ở quán cà phê?"
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Dự báo chiều nay có mưa to. Hay mình gặp ở quán cà phê?”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu trời nắng nhẹ, mình đi bộ ở công viên nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Được, trời mưa thì mình ngồi trong quán cho khô ráo."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chiều nay mình đi bộ ở công viên nhé?"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Được, trời mưa thì mình ngồi trong quán cho khô ráo.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Được, trời mưa thì mình ngồi trong quán cho khô ráo.”"
+          },
+          "vocabRefs": [
+            "voc_cang_thang_e17eb43a",
+            "voc_hanh_phuc_403ffe8b",
+            "voc_bat_ngo_ddb35c82",
+            "voc_ngac_nhien_da6a47b3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Đổi kế hoạch theo dự báo thời tiết.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Thời tiết; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu chiều mai nắng nhẹ và cả hai muốn đi bộ, em đề nghị gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu trời nắng nhẹ, mình hủy buổi đi bộ nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu trời mưa to, mình ra công viên đi bộ nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nếu trời nắng nhẹ, mình đi bộ ở công viên nhé."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nếu trời nắng nhẹ, mình đi bộ ở công viên nhé.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Nếu trời nắng nhẹ, mình đi bộ ở công viên nhé.”"
+          },
+          "vocabRefs": [
+            "voc_hanh_phuc_403ffe8b",
+            "voc_bat_ngo_ddb35c82",
+            "voc_ngac_nhien_da6a47b3",
+            "voc_that_vong_df6b6ed2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Đổi kế hoạch theo dự báo thời tiết.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Thời tiết; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hai bạn chốt phương án chỉ ra công viên khi trời tạnh. Câu nào khớp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu trời tạnh thì mình ra công viên nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu mưa to thì mình ra công viên nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dù mưa to mình vẫn ra công viên nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nếu trời tạnh thì mình ra công viên nhé.",
+            "feedbackVi": "“Nếu” nêu điều kiện. Phần sau “thì” có thể nói kế hoạch mới hoặc điều sẽ xảy ra."
+          },
+          "vocabRefs": [
+            "voc_kho_chiu_6965e896",
+            "voc_cang_thang_e17eb43a",
+            "voc_hanh_phuc_403ffe8b",
+            "voc_bat_ngo_ddb35c82",
+            "voc_ngac_nhien_da6a47b3",
+            "voc_that_vong_df6b6ed2",
+            "voc_binh_tinh_e5900cbe",
+            "voc_yen_tam_05d07651"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_life_family_feelings/P008",
+      "theme": "Hỏi thăm và chia sẻ",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Hỏi thăm người thân và chia sẻ cảm xúc.",
+      "newVocabIds": [
+        "voc_nho_7cbcf040",
+        "voc_thuong_7755b11d",
+        "voc_quan_tam_ffd045a5",
+        "voc_cham_soc_4acd5921",
+        "voc_giup_do_4a4d941f",
+        "voc_chia_se_ac508faa",
+        "voc_an_ui_146f4f52",
+        "voc_dong_vien_af0d9eb1"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi thăm và chia sẻ",
+          "learningOutcome": "Hỏi thăm người thân và chia sẻ cảm xúc.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Hỏi thăm và chia sẻ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Dạo này ông bà bạn có khỏe không?"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Ông bà vẫn khỏe. Mình đi xa nên nhớ ông bà lắm."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cuối tuần bạn gọi điện hỏi thăm ông bà nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nho_7cbcf040",
+            "voc_thuong_7755b11d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Hỏi thăm người thân và chia sẻ cảm xúc.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Hỏi thăm và chia sẻ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "“Hỏi thăm” là hỏi về sức khỏe hoặc tình hình. “Nhớ” có thể nói về cảm xúc khi ở xa người thân."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: nhớ, thương, quan tâm, chăm sóc, giúp đỡ, chia sẻ, an ủi, động viên."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nho_7cbcf040",
+            "voc_thuong_7755b11d",
+            "voc_quan_tam_ffd045a5",
+            "voc_cham_soc_4acd5921",
+            "voc_giup_do_4a4d941f",
+            "voc_chia_se_ac508faa",
+            "voc_an_ui_146f4f52",
+            "voc_dong_vien_af0d9eb1"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Hỏi thăm người thân và chia sẻ cảm xúc.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Hỏi thăm và chia sẻ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Dạo này ông bà bạn có khỏe không?"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Ông bà vẫn khỏe. Mình đi xa nên nhớ ông bà lắm."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cuối tuần bạn gọi điện hỏi thăm ông bà nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Bạn ấy nhớ ai?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Anh chị"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ông bà"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bố mẹ"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ông bà",
+            "feedbackVi": "Bạn ấy nhớ ông bà vì đang ở xa."
+          },
+          "vocabRefs": [
+            "voc_nho_7cbcf040",
+            "voc_thuong_7755b11d",
+            "voc_quan_tam_ffd045a5",
+            "voc_cham_soc_4acd5921"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Hỏi thăm người thân và chia sẻ cảm xúc.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Hỏi thăm và chia sẻ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Dạo này ông bà bạn có khỏe không?"
+            },
+            {
+              "speakerId": "mai",
+              "textVi": "Ông bà vẫn khỏe. Mình đi xa nên nhớ ông bà lắm."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Ông bà vẫn khỏe. Mình đi xa nên nhớ ông bà lắm.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dạo này ông bà bạn có khỏe không?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bà ơi, dạo này bà có khỏe không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cuối tuần bạn gọi điện hỏi thăm ông bà nhé."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cuối tuần bạn gọi điện hỏi thăm ông bà nhé.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Cuối tuần bạn gọi điện hỏi thăm ông bà nhé.”"
+          },
+          "vocabRefs": [
+            "voc_thuong_7755b11d",
+            "voc_quan_tam_ffd045a5",
+            "voc_cham_soc_4acd5921",
+            "voc_giup_do_4a4d941f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Hỏi thăm người thân và chia sẻ cảm xúc.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Hỏi thăm và chia sẻ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bạn sắp gọi cho bà để hỏi thăm sức khỏe. Bạn mở lời thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bà ơi, dạo này bà có khỏe không ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bà ơi, dạo này cháu có khỏe không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chị ơi, dạo này chị có khỏe không ạ?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bà ơi, dạo này bà có khỏe không ạ?",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Bà ơi, dạo này bà có khỏe không ạ?”"
+          },
+          "vocabRefs": [
+            "voc_quan_tam_ffd045a5",
+            "voc_cham_soc_4acd5921",
+            "voc_giup_do_4a4d941f",
+            "voc_chia_se_ac508faa"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra lại cách dùng",
+          "learningOutcome": "Hỏi thăm người thân và chia sẻ cảm xúc.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Hỏi thăm và chia sẻ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "mai",
+                "role": "bạn của Alex"
+              },
+              {
+                "id": "alex",
+                "role": "bạn của Mai"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bạn cần gọi ông để hỏi sức khỏe, nhưng chưa biết ông có rảnh không. Bạn nói gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ông ơi, ông đợi cháu ở quầy vé nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ông ơi, ông có tiện nói chuyện một lát không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Ông ơi, ông nhắn bạn cháu đi mua vé nhé."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ông ơi, ông có tiện nói chuyện một lát không ạ?",
+            "feedbackVi": "“Hỏi thăm” là hỏi về sức khỏe hoặc tình hình. “Nhớ” có thể nói về cảm xúc khi ở xa người thân."
+          },
+          "vocabRefs": [
+            "voc_nho_7cbcf040",
+            "voc_thuong_7755b11d",
+            "voc_quan_tam_ffd045a5",
+            "voc_cham_soc_4acd5921",
+            "voc_giup_do_4a4d941f",
+            "voc_chia_se_ac508faa",
+            "voc_an_ui_146f4f52",
+            "voc_dong_vien_af0d9eb1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_life_family_feelings/P009",
+      "theme": "Hỏi thăm và chia sẻ",
+      "mode": "Tái tạo",
+      "learningOutcome": "Hỏi thăm và động viên người thân trong một cuộc gọi.",
+      "newVocabIds": [
+        "voc_cai_nhau_e5af1b96",
+        "voc_lam_hoa_df4e8c51",
+        "voc_thoi_tiet_8cf01db5",
+        "voc_nhiet_do_b1c30299",
+        "voc_troi_nang_9ce14247",
+        "voc_troi_mua_24a8ac05",
+        "voc_troi_lanh_94527b8a",
+        "voc_mua_he_d0563c62",
+        "voc_may_dfe26135"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hỏi thăm và chia sẻ",
+          "learningOutcome": "Hỏi thăm và động viên người thân trong một cuộc gọi.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Hỏi thăm và chia sẻ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "cháu"
+              },
+              {
+                "id": "ba",
+                "role": "bà của Alex"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Bà ơi, hôm nay ở nhà trời thế nào ạ?"
+            },
+            {
+              "speakerId": "ba",
+              "textVi": "Trời mưa cả ngày cháu ạ. Bà hơi buồn vì không ra vườn được."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu gọi trò chuyện với bà một lát nhé."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cai_nhau_e5af1b96",
+            "voc_lam_hoa_df4e8c51"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S02",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách nói trong bài",
+          "learningOutcome": "Hỏi thăm và động viên người thân trong một cuộc gọi.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Hỏi thăm và chia sẻ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "cháu"
+              },
+              {
+                "id": "ba",
+                "role": "bà của Alex"
+              },
+              {
+                "id": "huong_dan",
+                "role": "giọng hướng dẫn trong bài đọc"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Khi gọi cho ông bà, có thể xưng cháu. Hỏi thăm, lắng nghe, rồi đưa ra lời động viên phù hợp."
+            },
+            {
+              "speakerId": "huong_dan",
+              "textVi": "Từ và cụm từ để tra cứu: cãi nhau, làm hòa, thời tiết, nhiệt độ, trời nắng, trời mưa, trời lạnh, mùa hè, mây."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cai_nhau_e5af1b96",
+            "voc_lam_hoa_df4e8c51",
+            "voc_thoi_tiet_8cf01db5",
+            "voc_nhiet_do_b1c30299",
+            "voc_troi_nang_9ce14247",
+            "voc_troi_mua_24a8ac05",
+            "voc_troi_lanh_94527b8a",
+            "voc_mua_he_d0563c62",
+            "voc_may_dfe26135"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc và kiểm tra thông tin",
+          "learningOutcome": "Hỏi thăm và động viên người thân trong một cuộc gọi.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Hỏi thăm và chia sẻ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "cháu"
+              },
+              {
+                "id": "ba",
+                "role": "bà của Alex"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Bà ơi, hôm nay ở nhà trời thế nào ạ?"
+            },
+            {
+              "speakerId": "ba",
+              "textVi": "Trời mưa cả ngày cháu ạ. Bà hơi buồn vì không ra vườn được."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu gọi trò chuyện với bà một lát nhé."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Vì sao bà hơi buồn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nắng nên bà phải tưới vườn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bà không liên lạc được với cháu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mưa nên bà không ra vườn được."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mưa nên bà không ra vườn được.",
+            "feedbackVi": "Trời mưa làm bà phải ở trong nhà."
+          },
+          "vocabRefs": [
+            "voc_cai_nhau_e5af1b96",
+            "voc_lam_hoa_df4e8c51",
+            "voc_thoi_tiet_8cf01db5",
+            "voc_nhiet_do_b1c30299"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S04",
+          "type": "PronounMapSlide",
+          "titleVi": "Nối lượt lời",
+          "learningOutcome": "Hỏi thăm và động viên người thân trong một cuộc gọi.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Hỏi thăm và chia sẻ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "cháu"
+              },
+              {
+                "id": "ba",
+                "role": "bà của Alex"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "alex",
+              "textVi": "Bà ơi, hôm nay ở nhà trời thế nào ạ?"
+            },
+            {
+              "speakerId": "ba",
+              "textVi": "Trời mưa cả ngày cháu ạ. Bà hơi buồn vì không ra vườn được."
+            }
+          ],
+          "interaction": {
+            "promptVi": "Sau lượt “Trời mưa cả ngày cháu ạ. Bà hơi buồn vì không ra vườn được.”, chọn lời đáp tiếp theo trong cảnh.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cháu gọi trò chuyện với bà một lát nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bà ơi, hôm nay ở nhà trời thế nào ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bà ơi, nếu mai trời tạnh, cháu đi dạo cùng bà nhé."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cháu gọi trò chuyện với bà một lát nhé.",
+            "feedbackVi": "Trong cảnh, lượt tiếp theo là: “Cháu gọi trò chuyện với bà một lát nhé.”"
+          },
+          "vocabRefs": [
+            "voc_lam_hoa_df4e8c51",
+            "voc_thoi_tiet_8cf01db5",
+            "voc_nhiet_do_b1c30299",
+            "voc_troi_nang_9ce14247"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thử với thông tin mới",
+          "learningOutcome": "Hỏi thăm và động viên người thân trong một cuộc gọi.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Hỏi thăm và chia sẻ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "cháu"
+              },
+              {
+                "id": "ba",
+                "role": "bà của Alex"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ngày mai trời tạnh, bà muốn đi dạo và cháu có thể đi cùng. Cháu nói thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bà ơi, đợi mưa to rồi cháu đưa bà đi dạo nhé."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bà ơi, nếu mai trời tạnh, cháu đi dạo cùng bà nhé."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bà ơi, nếu mai trời tạnh, bà cứ ở nhà một mình nhé."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bà ơi, nếu mai trời tạnh, cháu đi dạo cùng bà nhé.",
+            "feedbackVi": "Trong tình huống này, câu trả lời phù hợp là: “Bà ơi, nếu mai trời tạnh, cháu đi dạo cùng bà nhé.”"
+          },
+          "vocabRefs": [
+            "voc_thoi_tiet_8cf01db5",
+            "voc_nhiet_do_b1c30299",
+            "voc_troi_nang_9ce14247",
+            "voc_troi_mua_24a8ac05"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết: Gia đình, Cảm xúc & Thời tiết",
+          "learningOutcome": "Xem kết quả của các hoạt động đã hoàn thành.",
+          "visual": {
+            "sceneAssetId": "scene_family_feelings_weather",
+            "description": "Brief minh họa Hỏi thăm và chia sẻ; asset chưa xác minh và chỉ dùng cho authoring.",
+            "characters": [
+              {
+                "id": "alex",
+                "role": "cháu"
+              },
+              {
+                "id": "ba",
+                "role": "bà của Alex"
+              }
+            ],
+            "props": [
+              "prop_family_photo",
+              "prop_weather_card"
+            ],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "scorePct": null,
+          "actualScore": null,
+          "passed": null,
+          "messageVi": "Kết quả hiện khi hệ thống nhận được điểm hợp lệ từ các hoạt động."
+        }
+      ]
+    }
+  ]
+}
