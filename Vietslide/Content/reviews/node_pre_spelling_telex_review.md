@@ -3,7 +3,7 @@
 - Người duyệt: agent AI `/root/foundation_review`.
 - Thời điểm: 2026-12-26 22:39 UTC.
 - Quyết định: **Chấp thuận nội dung biên soạn và thiết kế hoạt động PRE_A1 tiếng Việt** để tiếp tục quy trình xuất bản, không cần chữ ký người thật.
-- Phiên bản duyệt: SHA-256 `b7ba1a5a85f08ad8c46d77197473831008af82cef0084637d274923a171a61f0` của `Vietslide/Content/node_pre_spelling_telex.json`.
+- Phiên bản duyệt: SHA-256 `0c2733c27bb2d0c608c875c3f168e7a87da469217f00581329e19cb7ff3dae7e` của `Vietslide/Content/node_pre_spelling_telex.json`.
 
 ## Nội dung đã review
 
@@ -17,3 +17,7 @@ Slide cuối P003 là SummaryScore không chấm điểm; bài sách/chữ đư�
 ## Phạm vi chấp thuận
 
 Đây là thiết kế hoạt động chọn đáp án và tự luyện; cần đối chiếu bằng bộ gõ Telex thật khi triển khai tương tác nhập chữ. Chưa xác nhận audio, ảnh, bản dịch hoặc ánh xạ runtime. Nếu văn bản hoặc đáp án thay đổi, chạy kiểm tra và review lại phiên bản mới.
+
+### Kiểm tra lại sau khi phân bố vị trí đáp án
+
+Agent AI `/root/b2_review_scoring` đã đối chiếu phiên bản trước và sau điều chỉnh thứ tự lựa chọn. Đề bài, đáp án, nội dung các phương án, phản hồi, điểm và lời thoại trùng khớp. Vị trí đáp án hiện phân bổ 5/5/4. Validator 28 báo 0 lỗi và 6 cảnh báo. SHA-256 ở đầu hồ sơ áp dụng cho bản đã kiểm tra lại.

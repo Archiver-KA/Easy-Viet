@@ -1,0 +1,4647 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_ha_l4_cham_heritage",
+    "arcId": "arc_heritage_central",
+    "parentId": "node_ha_l3_lantern_making",
+    "layer": 4,
+    "cefrLevel": "B2",
+    "accessTier": "PRO",
+    "passThresholdPct": 80,
+    "titleVi": "Thánh địa Mỹ Sơn & Di sản miền Trung",
+    "plannedSessions": 15,
+    "plannedSlides": 90,
+    "plannedNewVocabulary": 117,
+    "sceneAssetId": null,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Bản thảo đọc, chưa có bản thu.",
+    "visuals": "Mô tả minh họa và vai trong cảnh, chưa gắn tài nguyên.",
+    "vocabulary": "Mã từ và phiên giới thiệu theo danh mục 27.",
+    "assessment": "Câu có đáp án có điểm dự kiến. Tự luyện có mẫu và tiêu chí đối chiếu.",
+    "runtimeAlignment": "Đã duyệt bản biên soạn tiếng Việt ở cấp node. Còn chờ ánh xạ runtime và kiểm thử tích hợp.",
+    "sourceContext": "Thông tin về Mỹ Sơn, kỹ thuật gạch nung, phần trang trí bằng đá và mốc ghi danh UNESCO năm 1999 dựa trên hồ sơ UNESCO My Son Sanctuary. Các thẻ ký hiệu, tình huống du khách, số liệu và mô hình được đánh dấu là giả định."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_ha_l4_cham_heritage/P001",
+      "theme": "Từ ngữ kiến trúc",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt tên địa điểm, loại di tích và đối tượng mà lời giới thiệu đang nói tới.",
+      "newVocabIds": [
+        "voc_di_san_be2f6352",
+        "voc_thanh_dia_20ccc385",
+        "voc_di_tich_cd7393de",
+        "voc_di_tich_lich_su_7f6fa71c",
+        "voc_cong_trinh_4ca734bd",
+        "voc_kien_truc_53fca33d",
+        "voc_kien_truc_co_ee82f41b"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tên gọi trên bản đồ Mỹ Sơn",
+          "learningOutcome": "Phân biệt tên địa điểm, loại di tích và đối tượng mà lời giới thiệu đang nói tới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến tham quan minh họa với phiếu học tập giả lập. Bảng từ của phiên: di sản, thánh địa, di tích, di tích lịch sử, công trình, kiến trúc, kiến trúc cổ.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan_vien",
+              "textVi": "Theo hồ sơ UNESCO, Mỹ Sơn là di sản gắn với vương quốc Chăm Pa. Các đền tháp cho thấy kiến trúc cổ của người Chăm. Còn điểm A là ký hiệu do bài tập đặt trên sơ đồ mô phỏng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ giới thiệu di sản theo nguồn. Khi chỉ điểm A, em sẽ nói rõ đó là ký hiệu của bài tập."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_di_san_be2f6352",
+            "voc_thanh_dia_20ccc385",
+            "voc_di_tich_cd7393de",
+            "voc_di_tich_lich_su_7f6fa71c",
+            "voc_cong_trinh_4ca734bd",
+            "voc_kien_truc_53fca33d",
+            "voc_kien_truc_co_ee82f41b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phạm vi của tên gọi",
+          "learningOutcome": "Phân biệt tên địa điểm, loại di tích và đối tượng mà lời giới thiệu đang nói tới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ A chỉ vào hình một tháp, còn tiêu đề gọi tên cả khu. Nếu dẫn khách tới A, lời nào đúng phạm vi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đây là công trình được đánh dấu A trên sơ đồ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tiêu đề toàn khu chỉ áp dụng cho điểm A."
+              },
+              {
+                "id": "o3",
+                "textVi": "Điểm A là toàn bộ thánh địa."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đây là công trình được đánh dấu A trên sơ đồ.",
+            "feedbackVi": "Dấu A xác định một đối tượng trong khu."
+          },
+          "vocabRefs": [
+            "voc_thanh_dia_20ccc385",
+            "voc_cong_trinh_4ca734bd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đặt tiêu đề theo nội dung",
+          "learningOutcome": "Phân biệt tên địa điểm, loại di tích và đối tượng mà lời giới thiệu đang nói tới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản mô tả chỉ nói về hình dáng, vật liệu và cách bố trí các phần trên mô hình. Chọn tiêu đề sát nhất.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lịch sử khai quật của cả khu"
+              },
+              {
+                "id": "o2",
+                "textVi": "Kiến trúc của công trình trong mô hình"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nghi lễ đã diễn ra ở mọi công trình"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Kiến trúc của công trình trong mô hình",
+            "feedbackVi": "Ba chi tiết trên đều mô tả kiến trúc."
+          },
+          "vocabRefs": [
+            "voc_cong_trinh_4ca734bd",
+            "voc_kien_truc_53fca33d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép mệnh đề chỉ định",
+          "learningOutcome": "Phân biệt tên địa điểm, loại di tích và đối tượng mà lời giới thiệu đang nói tới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu có hai công trình. Đoàn cần đến công trình có thẻ A. Câu nào giúp phân biệt hai điểm?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mời đoàn đến một công trình trong khu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mời đoàn đến nơi được nhiều người biết."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mời đoàn đến công trình được đánh dấu A."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mời đoàn đến công trình được đánh dấu A.",
+            "feedbackVi": "Mệnh đề “được đánh dấu A” đủ để nhận ra điểm cần đến."
+          },
+          "vocabRefs": [
+            "voc_cong_trinh_4ca734bd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chấm mức chắc chắn",
+          "learningOutcome": "Phân biệt tên địa điểm, loại di tích và đối tượng mà lời giới thiệu đang nói tới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chú thích minh họa ghi “ảnh một di tích lịch sử” và không đề tên. Ghi lại thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ảnh minh họa một di tích lịch sử chưa được nêu tên trên phiếu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ảnh chứng minh đây là công trình lâu đời nhất khu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ảnh xác nhận đây là công trình A ở Mỹ Sơn."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ảnh minh họa một di tích lịch sử chưa được nêu tên trên phiếu.",
+            "feedbackVi": "Phiếu cho loại đối tượng, không cho danh tính hay thứ tự niên đại."
+          },
+          "vocabRefs": [
+            "voc_di_tich_cd7393de",
+            "voc_di_tich_lich_su_7f6fa71c",
+            "voc_cong_trinh_4ca734bd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chỉ cho bạn điểm khác",
+          "learningOutcome": "Phân biệt tên địa điểm, loại di tích và đối tượng mà lời giới thiệu đang nói tới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản đồ mới đánh dấu một công trình B bằng hình vuông. Viết câu chỉ điểm và giới hạn điều biết được.",
+            "answerVi": "Công trình được đánh dấu bằng hình vuông là B trên sơ đồ. Phiếu chưa cho biết niên đại.",
+            "feedbackVi": "Dùng mệnh đề để xác định B và chỉ nói điều sơ đồ cho phép."
+          },
+          "vocabRefs": [
+            "voc_cong_trinh_4ca734bd"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_ha_l4_cham_heritage/P002",
+      "theme": "Từ ngữ kiến trúc",
+      "mode": "Tái tạo",
+      "learningOutcome": "Khôi phục chú thích về vật liệu và từ chỉ cách tạo hình trong một mô hình tháp.",
+      "newVocabIds": [
+        "voc_thap_c5daf860",
+        "voc_thap_cham_252dc437",
+        "voc_gach_aa4f666e",
+        "voc_gach_nung_6e97e758",
+        "voc_da_sa_thach_ed189b19",
+        "voc_khoi_da_ff457502",
+        "voc_cham_khac_4bc4d19d",
+        "voc_dieu_khac_830c539b"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chỉ vật liệu, gọi đúng thao tác",
+          "learningOutcome": "Khôi phục chú thích về vật liệu và từ chỉ cách tạo hình trong một mô hình tháp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến tham quan minh họa với phiếu học tập giả lập. Bảng từ của phiên: tháp, tháp Chăm, gạch, gạch nung, đá sa thạch, khối đá, chạm khắc, điêu khắc.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan_vien",
+              "textVi": "Hồ sơ UNESCO mô tả đền tháp Mỹ Sơn xây bằng gạch nung, có trụ đá và phù điêu bằng đá sa thạch. Mẫu đá đặt cạnh mô hình ở đây chỉ để minh họa vết chạm."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em muốn tên vật liệu và mô tả bề mặt nằm ở hai dòng."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_thap_c5daf860",
+            "voc_thap_cham_252dc437",
+            "voc_gach_aa4f666e",
+            "voc_gach_nung_6e97e758",
+            "voc_da_sa_thach_ed189b19",
+            "voc_khoi_da_ff457502",
+            "voc_cham_khac_4bc4d19d",
+            "voc_dieu_khac_830c539b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhớ vật liệu của thân tháp",
+          "learningOutcome": "Khôi phục chú thích về vật liệu và từ chỉ cách tạo hình trong một mô hình tháp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hướng dẫn viên nói phần nào là dữ kiện trong hồ sơ UNESCO và phần nào thuộc mô hình bài học?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hồ sơ xác nhận mẫu đá cạnh mô hình được lấy từ một ngôi tháp cụ thể."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hồ sơ mô tả đền tháp xây bằng gạch nung. Mẫu đá đặt cạnh mô hình là đồ minh họa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mô hình cho phép kết luận mọi cấu kiện trong đền tháp đều bằng gạch, kể cả các trụ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Hồ sơ mô tả đền tháp xây bằng gạch nung. Mẫu đá đặt cạnh mô hình là đồ minh họa.",
+            "feedbackVi": "Tách thông tin về vật liệu trong hồ sơ với vai trò của mẫu giả lập."
+          },
+          "vocabRefs": [
+            "voc_thap_c5daf860",
+            "voc_gach_aa4f666e",
+            "voc_gach_nung_6e97e758",
+            "voc_da_sa_thach_ed189b19",
+            "voc_khoi_da_ff457502"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép nhãn với vật trưng bày",
+          "learningOutcome": "Khôi phục chú thích về vật liệu và từ chỉ cách tạo hình trong một mô hình tháp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Có hai vật là mẫu đá có vết chạm và mô hình tháp. Chú thích “Mẫu đá được dùng để minh họa vết chạm” chỉ vật nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Toàn bộ tháp Chăm"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hàng gạch trên mái của tháp"
+              },
+              {
+                "id": "o3",
+                "textVi": "Mẫu đá đặt cạnh mô hình"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mẫu đá đặt cạnh mô hình",
+            "feedbackVi": "Chủ thể của chú thích là mẫu đá."
+          },
+          "vocabRefs": [
+            "voc_thap_c5daf860",
+            "voc_gach_aa4f666e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ từ chỉ thao tác",
+          "learningOutcome": "Khôi phục chú thích về vật liệu và từ chỉ cách tạo hình trong một mô hình tháp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu yêu cầu ghi động tác tạo đường nét trực tiếp lên bề mặt đá. Cụm nào phù hợp nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chạm khắc trên đá"
+              },
+              {
+                "id": "o2",
+                "textVi": "Xếp gạch thành thân tháp"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nung gạch trong lò"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chạm khắc trên đá",
+            "feedbackVi": "Chạm khắc chỉ thao tác tạo nét trên bề mặt."
+          },
+          "vocabRefs": [
+            "voc_thap_c5daf860",
+            "voc_gach_aa4f666e",
+            "voc_cham_khac_4bc4d19d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận ra phần bị thêm",
+          "learningOutcome": "Khôi phục chú thích về vật liệu và từ chỉ cách tạo hình trong một mô hình tháp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mẫu chỉ có nhãn “khối đá minh họa điêu khắc”. Câu nào giữ nguyên thông tin được cấp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khối đá được chuyển từ chân một tháp Chăm cụ thể."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mẫu đá dùng để minh họa điêu khắc trong bài."
+              },
+              {
+                "id": "o3",
+                "textVi": "Khối đá chắc chắn cùng tuổi với thân tháp."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mẫu đá dùng để minh họa điêu khắc trong bài.",
+            "feedbackVi": "Phiếu nói chức năng của mẫu, chưa nêu nguồn gốc hoặc tuổi."
+          },
+          "vocabRefs": [
+            "voc_thap_c5daf860",
+            "voc_khoi_da_ff457502",
+            "voc_dieu_khac_830c539b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục hai nhãn",
+          "learningOutcome": "Khôi phục chú thích về vật liệu và từ chỉ cách tạo hình trong một mô hình tháp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết nhãn cho thân tháp và mẫu đá dựa trên lời mở đầu, dùng một mệnh đề bổ nghĩa.",
+            "answerVi": "Thân tháp trong mô hình được làm bằng gạch nung. Mẫu đá sa thạch được đặt bên cạnh dùng để minh họa vết chạm.",
+            "feedbackVi": "Kiểm tra hai vật liệu đã gắn đúng hai vật."
+          },
+          "vocabRefs": [
+            "voc_thap_c5daf860",
+            "voc_gach_aa4f666e",
+            "voc_gach_nung_6e97e758",
+            "voc_da_sa_thach_ed189b19"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_ha_l4_cham_heritage/P003",
+      "theme": "Từ ngữ kiến trúc",
+      "mode": "Biến đổi",
+      "learningOutcome": "Giữ đúng đối tượng của lời mô tả khi các chi tiết trên mô hình thay đổi.",
+      "newVocabIds": [
+        "voc_phu_dieu_5685a57f",
+        "voc_tuong_02abf535",
+        "voc_tuong_da_293d0ec1",
+        "voc_tuong_than_41f6707e",
+        "voc_hoa_van_trang_tri_3f26df3b",
+        "voc_hoa_tiet_co_5aa6d8e9",
+        "voc_mai_e7e02f36",
+        "voc_mai_thap_896bd1c7"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Mái và các chi tiết tạo hình",
+          "learningOutcome": "Giữ đúng đối tượng của lời mô tả khi các chi tiết trên mô hình thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến tham quan minh họa với phiếu học tập giả lập. Bảng từ của phiên: phù điêu, tượng, tượng đá, tượng thần, hoa văn trang trí, họa tiết cổ, mái, mái tháp.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan_vien",
+              "textVi": "Thẻ A chỉ phù điêu trên bề mặt mô hình. Thẻ B chỉ tượng đá đặt tách riêng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nếu mái tháp đổi hình dạng, em chỉ sửa phần chú thích về mái."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_phu_dieu_5685a57f",
+            "voc_tuong_02abf535",
+            "voc_tuong_da_293d0ec1",
+            "voc_tuong_than_41f6707e",
+            "voc_hoa_van_trang_tri_3f26df3b",
+            "voc_hoa_tiet_co_5aa6d8e9",
+            "voc_mai_e7e02f36",
+            "voc_mai_thap_896bd1c7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Định vị chi tiết",
+          "learningOutcome": "Giữ đúng đối tượng của lời mô tả khi các chi tiết trên mô hình thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Lời chú thích nào giúp phân biệt A với B bằng vị trí?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "A là tượng đá được đặt riêng."
+              },
+              {
+                "id": "o2",
+                "textVi": "A là phần mái nhìn từ xa."
+              },
+              {
+                "id": "o3",
+                "textVi": "A là phù điêu nằm trên bề mặt mô hình."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "A là phù điêu nằm trên bề mặt mô hình.",
+            "feedbackVi": "Phiếu gắn A với bề mặt. B chỉ vật đặt riêng."
+          },
+          "vocabRefs": [
+            "voc_phu_dieu_5685a57f",
+            "voc_tuong_02abf535",
+            "voc_tuong_da_293d0ec1",
+            "voc_mai_e7e02f36"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cập nhật khi đổi chi tiết",
+          "learningOutcome": "Giữ đúng đối tượng của lời mô tả khi các chi tiết trên mô hình thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bây giờ B được dời vào tủ, phần còn lại giữ nguyên. Chọn chú thích mới.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tượng đá vốn đặt cạnh mô hình nay ở trong tủ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mái tháp được dựng bên trong tủ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phù điêu trên mô hình nay chuyển vào tủ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tượng đá vốn đặt cạnh mô hình nay ở trong tủ.",
+            "feedbackVi": "Mệnh đề “vốn đặt cạnh mô hình” giúp nhận lại đúng vật B."
+          },
+          "vocabRefs": [
+            "voc_phu_dieu_5685a57f",
+            "voc_tuong_02abf535",
+            "voc_tuong_da_293d0ec1",
+            "voc_mai_e7e02f36",
+            "voc_mai_thap_896bd1c7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn từ thận trọng",
+          "learningOutcome": "Giữ đúng đối tượng của lời mô tả khi các chi tiết trên mô hình thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một nhãn chỉ ghi “tượng đá, chưa xác định nhân vật”. Lời nào phù hợp khi khách hỏi đó có phải tượng thần không?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tên tượng thần đã được khắc ở mọi mặt."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phiếu chỉ gọi là tượng đá, chưa xác định nhân vật."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hễ tượng bằng đá thì đó là tượng thần."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Phiếu chỉ gọi là tượng đá, chưa xác định nhân vật.",
+            "feedbackVi": "Vật liệu đã được mô tả, danh tính chưa được xác định."
+          },
+          "vocabRefs": [
+            "voc_tuong_02abf535",
+            "voc_tuong_da_293d0ec1",
+            "voc_tuong_than_41f6707e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ giới hạn của ảnh",
+          "learningOutcome": "Giữ đúng đối tượng của lời mô tả khi các chi tiết trên mô hình thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh mới chỉ thấy mái và hoa văn trang trí trên mô hình. Nên giới thiệu gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ảnh xác định niên đại của mọi họa tiết cổ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ảnh xác nhận phòng dưới mái từng để tượng thần."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ảnh cho thấy mái và các chi tiết trang trí nhìn được."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ảnh cho thấy mái và các chi tiết trang trí nhìn được.",
+            "feedbackVi": "Ảnh cho phép mô tả phần nhìn thấy."
+          },
+          "vocabRefs": [
+            "voc_tuong_02abf535",
+            "voc_tuong_than_41f6707e",
+            "voc_hoa_van_trang_tri_3f26df3b",
+            "voc_hoa_tiet_co_5aa6d8e9",
+            "voc_mai_e7e02f36"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết lại theo dữ kiện mới",
+          "learningOutcome": "Giữ đúng đối tượng của lời mô tả khi các chi tiết trên mô hình thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh thay thế chỉ có một góc mái, phù điêu không nằm trong khung hình. Viết một câu mô tả và một câu giới hạn.",
+            "answerVi": "Ảnh cho thấy một góc mái tháp có chi tiết trang trí. Ảnh chưa cho thấy phù điêu ở thẻ A.",
+            "feedbackVi": "Nêu đúng phần quan sát được và không suy từ ngoài khung."
+          },
+          "vocabRefs": [
+            "voc_phu_dieu_5685a57f",
+            "voc_mai_e7e02f36",
+            "voc_mai_thap_896bd1c7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_ha_l4_cham_heritage/P004",
+      "theme": "Từ ngữ kiến trúc",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Dùng tên bộ phận và mệnh đề bổ nghĩa để chỉ đường khi tuyến tham quan đổi.",
+      "newVocabIds": [
+        "voc_vom_7417f064",
+        "voc_vom_cua_ef852443",
+        "voc_cot_062cb3bf",
+        "voc_tru_181b3412",
+        "voc_nen_1853e01a",
+        "voc_mong_5285b0fe",
+        "voc_bac_them_bc6507bd",
+        "voc_bac_da_2afe2385"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Dẫn khách theo bản vẽ",
+          "learningOutcome": "Dùng tên bộ phận và mệnh đề bổ nghĩa để chỉ đường khi tuyến tham quan đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến tham quan minh họa với phiếu học tập giả lập. Bảng từ của phiên: vòm, vòm cửa, cột, trụ, nền, móng, bậc thềm, bậc đá.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan_vien",
+              "textVi": "Sơ đồ bài tập đánh dấu vòm cửa bên phải, bậc đá ở lối giữa và hai trụ trước cửa."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ dựa vào đúng các dấu trên sơ đồ để chỉ lối khác."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_vom_7417f064",
+            "voc_vom_cua_ef852443",
+            "voc_cot_062cb3bf",
+            "voc_tru_181b3412",
+            "voc_nen_1853e01a",
+            "voc_mong_5285b0fe",
+            "voc_bac_them_bc6507bd",
+            "voc_bac_da_2afe2385"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chỉ đường bằng mốc nhìn thấy",
+          "learningOutcome": "Dùng tên bộ phận và mệnh đề bổ nghĩa để chỉ đường khi tuyến tham quan đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cần dẫn đoàn tới lối bên phải. Chỉ dẫn nào có mốc rõ nhất từ sơ đồ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đi theo lối có vòm cửa được đánh dấu bên phải."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đi theo chỗ có nền và móng ở dưới."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đi theo lối giữa có bậc đá."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đi theo lối có vòm cửa được đánh dấu bên phải.",
+            "feedbackVi": "Mệnh đề nêu dấu hiệu đủ cụ thể và đúng hướng."
+          },
+          "vocabRefs": [
+            "voc_vom_7417f064",
+            "voc_vom_cua_ef852443",
+            "voc_nen_1853e01a",
+            "voc_mong_5285b0fe",
+            "voc_bac_da_2afe2385"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi lối đi",
+          "learningOutcome": "Dùng tên bộ phận và mệnh đề bổ nghĩa để chỉ đường khi tuyến tham quan đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu mới đóng lối giữa. Biển dẫn nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vui lòng đi qua bậc đá ở lối giữa."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vui lòng dùng lối có vòm cửa bên phải."
+              },
+              {
+                "id": "o3",
+                "textVi": "Vui lòng bước lên móng bên dưới nền."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Vui lòng dùng lối có vòm cửa bên phải.",
+            "feedbackVi": "Biển mới phải tránh lối đóng và chỉ đúng lối còn lại."
+          },
+          "vocabRefs": [
+            "voc_vom_7417f064",
+            "voc_vom_cua_ef852443",
+            "voc_nen_1853e01a",
+            "voc_mong_5285b0fe",
+            "voc_bac_da_2afe2385"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc chú thích mặt cắt",
+          "learningOutcome": "Dùng tên bộ phận và mệnh đề bổ nghĩa để chỉ đường khi tuyến tham quan đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản cắt ghi “móng dưới nền”. Câu nào giữ đúng quan hệ vị trí?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nền là phần dưới móng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bậc thềm nằm dưới móng theo phiếu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phần được đánh dấu dưới nền là móng."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Phần được đánh dấu dưới nền là móng.",
+            "feedbackVi": "Câu đúng đặt móng dưới nền theo chú thích."
+          },
+          "vocabRefs": [
+            "voc_nen_1853e01a",
+            "voc_mong_5285b0fe",
+            "voc_bac_them_bc6507bd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt mốc chỉ đường",
+          "learningOutcome": "Dùng tên bộ phận và mệnh đề bổ nghĩa để chỉ đường khi tuyến tham quan đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hai cột đứng trong mô hình, hai trụ ở ngoài cửa. Khách cần đợi trước cửa. Lời hẹn nào đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hẹn ở chỗ có hai trụ trước cửa."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hẹn ở lối giữa, trên bậc thềm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hẹn giữa hai cột trong mô hình."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Hẹn ở chỗ có hai trụ trước cửa.",
+            "feedbackVi": "Trụ trước cửa là mốc đúng với nơi hẹn."
+          },
+          "vocabRefs": [
+            "voc_cot_062cb3bf",
+            "voc_tru_181b3412",
+            "voc_bac_them_bc6507bd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Lập lời dẫn cho lối mới",
+          "learningOutcome": "Dùng tên bộ phận và mệnh đề bổ nghĩa để chỉ đường khi tuyến tham quan đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sơ đồ B mở lối có bậc đá và đóng vòm cửa bên phải. Viết một câu hướng dẫn và một câu báo lối đóng.",
+            "answerVi": "Mời đoàn đi theo lối có bậc đá. Lối có vòm cửa bên phải đang đóng theo sơ đồ B.",
+            "feedbackVi": "Dùng hai mệnh đề để xác định rõ hai lối."
+          },
+          "vocabRefs": [
+            "voc_vom_7417f064",
+            "voc_vom_cua_ef852443",
+            "voc_bac_da_2afe2385"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_ha_l4_cham_heritage/P005",
+      "theme": "Mốc thời gian",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đọc bố cục của các sơ đồ ghi ở hai thời điểm và tránh suy từ ngày ghi sang tuổi công trình.",
+      "newVocabIds": [
+        "voc_bo_cuc_0e184029",
+        "voc_khong_gian_e3afa5f0",
+        "voc_quan_the_ae6d86bf",
+        "voc_khu_di_tich_17c2655c",
+        "voc_phe_tich_7f63f2be",
+        "voc_dau_tich_3c32ee57",
+        "voc_tan_tich_4cd8e8d7",
+        "voc_vet_tich_4e151f6a"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai sơ đồ và hai mốc ghi nhận",
+          "learningOutcome": "Đọc bố cục của các sơ đồ ghi ở hai thời điểm và tránh suy từ ngày ghi sang tuổi công trình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến tham quan minh họa với phiếu học tập giả lập. Bảng từ của phiên: bố cục, không gian, quần thể, khu di tích, phế tích, dấu tích, tàn tích, vết tích.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan_vien",
+              "textVi": "Sơ đồ bài tập vẽ cùng một khu di tích trong hai đợt khảo sát giả lập. Bản tháng ba để trống góc nam, bản tháng sáu đánh dấu dấu tích ở đó."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ phân biệt ngày vẽ sơ đồ và thời điểm hình thành phần được vẽ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_bo_cuc_0e184029",
+            "voc_khong_gian_e3afa5f0",
+            "voc_quan_the_ae6d86bf",
+            "voc_khu_di_tich_17c2655c",
+            "voc_phe_tich_7f63f2be",
+            "voc_dau_tich_3c32ee57",
+            "voc_tan_tich_4cd8e8d7",
+            "voc_vet_tich_4e151f6a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xác định lần xuất hiện trên giấy",
+          "learningOutcome": "Đọc bố cục của các sơ đồ ghi ở hai thời điểm và tránh suy từ ngày ghi sang tuổi công trình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo hai sơ đồ, dấu ở góc nam có trên bản nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bản tháng ba"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bản tháng sáu"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả hai bản đều có dấu"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bản tháng sáu",
+            "feedbackVi": "Chỉ bản tháng sáu có dấu ghi nhận."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn động từ có căn cứ",
+          "learningOutcome": "Đọc bố cục của các sơ đồ ghi ở hai thời điểm và tránh suy từ ngày ghi sang tuổi công trình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tháng sáu xuất hiện thẻ “dấu tích” trên sơ đồ. Nên tóm tắt bằng động từ nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tháng sáu người ta xây dấu tích ở góc nam."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tháng sáu toàn bộ khu di tích trở thành phế tích."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bản tháng sáu ghi nhận dấu tích ở góc nam."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bản tháng sáu ghi nhận dấu tích ở góc nam.",
+            "feedbackVi": "Sơ đồ xác nhận có ghi, chưa xác định thời điểm hình thành hay biến đổi."
+          },
+          "vocabRefs": [
+            "voc_khu_di_tich_17c2655c",
+            "voc_phe_tich_7f63f2be",
+            "voc_dau_tich_3c32ee57"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giới hạn không gian",
+          "learningOutcome": "Đọc bố cục của các sơ đồ ghi ở hai thời điểm và tránh suy từ ngày ghi sang tuổi công trình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mẩu mô tả ghi “tàn tích ở góc nam”. Dòng nào đúng phạm vi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một góc được mô tả có tàn tích."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mọi không gian trong khu đều bị phá hủy."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả quần thể là tàn tích."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Một góc được mô tả có tàn tích.",
+            "feedbackVi": "Chú thích nêu một vị trí cụ thể."
+          },
+          "vocabRefs": [
+            "voc_khong_gian_e3afa5f0",
+            "voc_quan_the_ae6d86bf",
+            "voc_tan_tich_4cd8e8d7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn lời thuyết minh cho bản thiếu",
+          "learningOutcome": "Đọc bố cục của các sơ đồ ghi ở hai thời điểm và tránh suy từ ngày ghi sang tuổi công trình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khách chỉ có bản tháng ba. Có thể nói gì về góc nam khi chưa xem bản mới?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Góc nam chưa tồn tại vào tháng ba."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bản này không có chú thích ở góc nam."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mọi vết tích ở góc nam chắc chắn có từ tháng sáu."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bản này không có chú thích ở góc nam.",
+            "feedbackVi": "Ô trống chỉ nói về bố cục và mức ghi chép của bản đồ."
+          },
+          "vocabRefs": [
+            "voc_bo_cuc_0e184029",
+            "voc_vet_tich_4e151f6a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt hai mốc",
+          "learningOutcome": "Đọc bố cục của các sơ đồ ghi ở hai thời điểm và tránh suy từ ngày ghi sang tuổi công trình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết một câu so sánh hai bản và một câu hỏi dành cho người lập sơ đồ.",
+            "answerVi": "Bản tháng sáu có đánh dấu dấu tích ở góc nam, còn bản tháng ba để trống. Có hồ sơ nào cho biết dấu tích ấy được nhìn thấy lần đầu khi nào không?",
+            "feedbackVi": "Câu so sánh ghi đúng hai bản, câu hỏi yêu cầu thêm căn cứ."
+          },
+          "vocabRefs": [
+            "voc_dau_tich_3c32ee57"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_ha_l4_cham_heritage/P006",
+      "theme": "Mốc thời gian",
+      "mode": "Tái tạo",
+      "learningOutcome": "Dựng lại câu có hai mốc và phân biệt hiện vật, văn bia cùng nội dung còn đọc được.",
+      "newVocabIds": [
+        "voc_hien_vat_37649ec4",
+        "voc_co_vat_93c045b2",
+        "voc_di_vat_05b5873d",
+        "voc_chung_tich_8185916a",
+        "voc_van_bia_19b697e4",
+        "voc_bia_da_5253484f",
+        "voc_ky_tu_7ff557f0"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ngày ghi trên thẻ hiện vật",
+          "learningOutcome": "Dựng lại câu có hai mốc và phân biệt hiện vật, văn bia cùng nội dung còn đọc được.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến tham quan minh họa với phiếu học tập giả lập. Bảng từ của phiên: hiện vật, cổ vật, di vật, chứng tích, văn bia, bia đá, ký tự.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan_vien",
+              "textVi": "Thẻ học tập của bia đá ghi “chụp năm 2019, nhập hồ sơ năm 2021”. Phần ký tự minh họa chưa được giải đọc."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ tóm tắt hai sự kiện theo đúng thứ tự. Nếu nhãn chỉ nói “bia đá”, em chưa thể tự gắn các nhãn cổ vật, di vật hay chứng tích của một sự kiện cụ thể."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_hien_vat_37649ec4",
+            "voc_co_vat_93c045b2",
+            "voc_di_vat_05b5873d",
+            "voc_chung_tich_8185916a",
+            "voc_van_bia_19b697e4",
+            "voc_bia_da_5253484f",
+            "voc_ky_tu_7ff557f0"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép mốc với sự kiện",
+          "learningOutcome": "Dựng lại câu có hai mốc và phân biệt hiện vật, văn bia cùng nội dung còn đọc được.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Điền phần sau của câu “Ảnh bia được chụp năm 2019 và ___.”",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "bia được tạo tác năm 2021"
+              },
+              {
+                "id": "o2",
+                "textVi": "ký tự được dịch hết năm 2019"
+              },
+              {
+                "id": "o3",
+                "textVi": "được nhập hồ sơ năm 2021"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "được nhập hồ sơ năm 2021",
+            "feedbackVi": "2021 là mốc nhập hồ sơ trên thẻ."
+          },
+          "vocabRefs": [
+            "voc_ky_tu_7ff557f0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân loại thứ được trưng bày",
+          "learningOutcome": "Dựng lại câu có hai mốc và phân biệt hiện vật, văn bia cùng nội dung còn đọc được.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ chú thích chỉ vào tấm đá có ký tự. Cụm nào chỉ vật được chụp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bia đá"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ngày nhập hồ sơ"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nội dung bản dịch"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bia đá",
+            "feedbackVi": "Bia đá là vật. Ký tự và ngày là các thông tin khác."
+          },
+          "vocabRefs": [
+            "voc_bia_da_5253484f",
+            "voc_ky_tu_7ff557f0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn câu có giới hạn",
+          "learningOutcome": "Dựng lại câu có hai mốc và phân biệt hiện vật, văn bia cùng nội dung còn đọc được.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Không có năm tạo tác trên thẻ. Chọn lời đáp khi khách hỏi tuổi của hiện vật.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hiện vật có niên đại năm 2019."
+              },
+              {
+                "id": "o2",
+                "textVi": "Thẻ cho biết ngày chụp và nhập hồ sơ, chưa nêu tuổi của hiện vật."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hiện vật có niên đại năm 2021."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Thẻ cho biết ngày chụp và nhập hồ sơ, chưa nêu tuổi của hiện vật.",
+            "feedbackVi": "Mốc hồ sơ khác mốc tạo tác."
+          },
+          "vocabRefs": [
+            "voc_hien_vat_37649ec4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gắn hai tên với hai phần",
+          "learningOutcome": "Dựng lại câu có hai mốc và phân biệt hiện vật, văn bia cùng nội dung còn đọc được.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ mới tách “bia đá” và “phần văn bia chép lại”. Nên chỉ thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cả hai thẻ đều ghi ngày tạo tác."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phần văn bia chép lại là tên của khối đá."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bia đá là vật, phần văn bia chép lại là nội dung chữ trên vật."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bia đá là vật, phần văn bia chép lại là nội dung chữ trên vật.",
+            "feedbackVi": "Một nhãn chỉ vật mang chữ, nhãn kia chỉ nội dung được chép."
+          },
+          "vocabRefs": [
+            "voc_van_bia_19b697e4",
+            "voc_bia_da_5253484f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục tóm tắt",
+          "learningOutcome": "Dựng lại câu có hai mốc và phân biệt hiện vật, văn bia cùng nội dung còn đọc được.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Từ ba ghi chú chụp 2019, vào hồ sơ 2021, chưa giải đọc ký tự, viết hai câu thuyết minh.",
+            "answerVi": "Ảnh bia được chụp năm 2019 và được nhập hồ sơ năm 2021. Phiếu chưa cho biết nội dung các ký tự.",
+            "feedbackVi": "Không nhầm hai mốc và không tự thêm nội dung."
+          },
+          "vocabRefs": [
+            "voc_ky_tu_7ff557f0"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_ha_l4_cham_heritage/P007",
+      "theme": "Mốc thời gian",
+      "mode": "Biến đổi",
+      "learningOutcome": "Điều chỉnh lời tóm tắt khi hai nguồn tư liệu cung cấp những thông tin khác nhau.",
+      "newVocabIds": [
+        "voc_chu_khac_6bfd4054",
+        "voc_tu_lieu_f1c67e64",
+        "voc_tai_lieu_a6d983ef",
+        "voc_tu_lieu_lich_su_6d386e5e",
+        "voc_ghi_chep_01dc6ee1",
+        "voc_van_ban_ffe37693",
+        "voc_nguon_tu_lieu_b535b687",
+        "voc_tai_lieu_tham_khao_e15175c8"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi nguồn, đổi cách nói",
+          "learningOutcome": "Điều chỉnh lời tóm tắt khi hai nguồn tư liệu cung cấp những thông tin khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến tham quan minh họa với phiếu học tập giả lập. Bảng từ của phiên: chữ khắc, tư liệu, tài liệu, tư liệu lịch sử, ghi chép, văn bản, nguồn tư liệu, tài liệu tham khảo.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan_vien",
+              "textVi": "Tư liệu A là bản chép chữ khắc. Văn bản B chỉ ghi ngày lập hồ sơ cho bản chép."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ nêu rõ mỗi nguồn cho biết gì. Em sẽ ghi rõ đâu là nguồn tư liệu cho nội dung chữ, đâu là tài liệu tham khảo về việc lập hồ sơ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_chu_khac_6bfd4054",
+            "voc_tu_lieu_f1c67e64",
+            "voc_tai_lieu_a6d983ef",
+            "voc_tu_lieu_lich_su_6d386e5e",
+            "voc_ghi_chep_01dc6ee1",
+            "voc_van_ban_ffe37693",
+            "voc_nguon_tu_lieu_b535b687",
+            "voc_tai_lieu_tham_khao_e15175c8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn nguồn theo câu hỏi",
+          "learningOutcome": "Điều chỉnh lời tóm tắt khi hai nguồn tư liệu cung cấp những thông tin khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khách hỏi ngày lập hồ sơ. Trong hai tài liệu đã nêu, dùng nguồn nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Văn bản B"
+              },
+              {
+                "id": "o2",
+                "textVi": "Không thể dùng văn bản nào"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bản chép chữ khắc A"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Văn bản B",
+            "feedbackVi": "B ghi chính ngày lập hồ sơ."
+          },
+          "vocabRefs": [
+            "voc_chu_khac_6bfd4054",
+            "voc_tai_lieu_a6d983ef",
+            "voc_van_ban_ffe37693"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cập nhật khi có nguồn mới",
+          "learningOutcome": "Điều chỉnh lời tóm tắt khi hai nguồn tư liệu cung cấp những thông tin khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tài liệu C thay B và ghi ngày chuyển bản chép đến kho, không ghi ngày lập hồ sơ. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "C xác nhận ngày lập hồ sơ trùng ngày chuyển kho."
+              },
+              {
+                "id": "o2",
+                "textVi": "C cho biết ngày chuyển kho, chưa cho ngày lập hồ sơ."
+              },
+              {
+                "id": "o3",
+                "textVi": "C cho biết ngày khắc chữ lên đá."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "C cho biết ngày chuyển kho, chưa cho ngày lập hồ sơ.",
+            "feedbackVi": "Phạm vi của mốc mới là việc chuyển kho."
+          },
+          "vocabRefs": [
+            "voc_tai_lieu_a6d983ef"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sửa mệnh đề bổ nghĩa",
+          "learningOutcome": "Điều chỉnh lời tóm tắt khi hai nguồn tư liệu cung cấp những thông tin khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Muốn nói đến tài liệu chuyên dùng để dựa vào khi đọc phần chữ, câu nào rõ nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tài liệu mà đoàn dùng để đối chiếu chữ là ngày trên hồ sơ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mọi tư liệu lịch sử đều có bản chữ giống nhau."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tài liệu mà đoàn dùng để đối chiếu chữ là bản chép A."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Tài liệu mà đoàn dùng để đối chiếu chữ là bản chép A.",
+            "feedbackVi": "Câu đầu xác định tài liệu qua mục đích sử dụng."
+          },
+          "vocabRefs": [
+            "voc_tu_lieu_f1c67e64",
+            "voc_tai_lieu_a6d983ef",
+            "voc_tu_lieu_lich_su_6d386e5e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "So hai ghi chép",
+          "learningOutcome": "Điều chỉnh lời tóm tắt khi hai nguồn tư liệu cung cấp những thông tin khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "A ghi “ký tự cuối không rõ”, B không nhắc ký tự. Lời nào giữ được mức chắc chắn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "A cho biết ký tự cuối không rõ. B không cung cấp thêm thông tin về ký tự ấy."
+              },
+              {
+                "id": "o2",
+                "textVi": "B phủ nhận sự tồn tại của ký tự cuối."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả A và B xác nhận nội dung ký tự cuối."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "A cho biết ký tự cuối không rõ. B không cung cấp thêm thông tin về ký tự ấy.",
+            "feedbackVi": "Việc B không đề cập không bác bỏ ghi chép của A."
+          },
+          "vocabRefs": [
+            "voc_ghi_chep_01dc6ee1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi lời dẫn khi mất bản chép",
+          "learningOutcome": "Điều chỉnh lời tóm tắt khi hai nguồn tư liệu cung cấp những thông tin khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chỉ còn văn bản ngày lập hồ sơ, bản chép chữ đã được cất. Viết lời đáp cho khách muốn biết chữ khắc nói gì.",
+            "answerVi": "Văn bản này chỉ cho biết ngày lập hồ sơ. Muốn biết nội dung chữ khắc, cần tìm lại bản chép hoặc bản đọc có nguồn.",
+            "feedbackVi": "Câu trả lời phân biệt nội dung với mốc và chỉ rõ cần bổ sung nguồn nào."
+          },
+          "vocabRefs": [
+            "voc_chu_khac_6bfd4054",
+            "voc_van_ban_ffe37693"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_ha_l4_cham_heritage/P008",
+      "theme": "Mốc thời gian",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Tóm tắt niên đại theo phạm vi nguồn và chuyển cách nói sang một nguồn khác.",
+      "newVocabIds": [
+        "voc_lich_su_1535e629",
+        "voc_nien_dai_825b5ca5",
+        "voc_thoi_ky_746616ab",
+        "voc_giai_doan_0385ee22",
+        "voc_the_ky_63666f68",
+        "voc_trieu_dai_8f7503f5",
+        "voc_vuong_quoc_d209db15",
+        "voc_vuong_trieu_4feea2e2"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Từ thế kỷ đến lần ghi nhận",
+          "learningOutcome": "Tóm tắt niên đại theo phạm vi nguồn và chuyển cách nói sang một nguồn khác.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến tham quan minh họa với phiếu học tập giả lập. Bảng từ của phiên: lịch sử, niên đại, thời kỳ, giai đoạn, thế kỷ, triều đại, vương quốc, vương triều.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan_vien",
+              "textVi": "Phiếu hư cấu về một công trình mô hình ghi “ước định thuộc thế kỷ XII”. Dòng khác ghi “lập bản vẽ năm 2020”. Trong lịch sử ghi danh, UNESCO đưa Mỹ Sơn vào Danh sách Di sản Thế giới năm 1999. Đó là mốc công nhận, khác với thời điểm xây đền tháp."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ giữ chữ “ước định” khi nhắc tới thế kỷ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_lich_su_1535e629",
+            "voc_nien_dai_825b5ca5",
+            "voc_thoi_ky_746616ab",
+            "voc_giai_doan_0385ee22",
+            "voc_the_ky_63666f68",
+            "voc_trieu_dai_8f7503f5",
+            "voc_vuong_quoc_d209db15",
+            "voc_vuong_trieu_4feea2e2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn bản tóm tắt trung thành",
+          "learningOutcome": "Tóm tắt niên đại theo phạm vi nguồn và chuyển cách nói sang một nguồn khác.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu về công trình mô hình ước định thế kỷ XII và ghi bản vẽ lập năm 2020. Hồ sơ thật ghi UNESCO ghi danh Mỹ Sơn năm 1999. Dòng nào phân biệt đúng ba mốc?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mỹ Sơn được xây đúng năm 1999, sau đó mới có ước định lịch sử cho thế kỷ XII."
+              },
+              {
+                "id": "o2",
+                "textVi": "Thế kỷ XII là niên đại ước định trong bài tập, 2020 là năm lập bản vẽ trên phiếu, còn 1999 là mốc UNESCO ghi danh Mỹ Sơn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mốc 2020 trên phiếu cho biết UNESCO ghi danh Mỹ Sơn sau khi bản vẽ hoàn tất."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Thế kỷ XII là niên đại ước định trong bài tập, 2020 là năm lập bản vẽ trên phiếu, còn 1999 là mốc UNESCO ghi danh Mỹ Sơn.",
+            "feedbackVi": "Ba mốc thuộc ba sự kiện khác nhau. Mốc ước định ở mô hình vẫn là dữ liệu giả lập."
+          },
+          "vocabRefs": [
+            "voc_the_ky_63666f68"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Bỏ phần không có nguồn",
+          "learningOutcome": "Tóm tắt niên đại theo phạm vi nguồn và chuyển cách nói sang một nguồn khác.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản tóm tắt viết thêm tên một vương triều không nêu trong phiếu. Nên sửa thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thay bằng tên một triều đại quen thuộc."
+              },
+              {
+                "id": "o2",
+                "textVi": "Giữ tên vì thế kỷ đủ suy ra vương quốc."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bỏ tên vương triều và giữ thế kỷ được ước định."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bỏ tên vương triều và giữ thế kỷ được ước định.",
+            "feedbackVi": "Không có căn cứ để gắn một tên triều đại từ phiếu."
+          },
+          "vocabRefs": [
+            "voc_the_ky_63666f68",
+            "voc_trieu_dai_8f7503f5",
+            "voc_vuong_quoc_d209db15",
+            "voc_vuong_trieu_4feea2e2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc mốc theo giai đoạn",
+          "learningOutcome": "Tóm tắt niên đại theo phạm vi nguồn và chuyển cách nói sang một nguồn khác.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ giả lập ghi “giai đoạn một lập bản vẽ, giai đoạn hai kiểm tra chú thích”. Lời nào giữ đúng trật tự?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bản vẽ được lập ở giai đoạn một rồi mới kiểm tra chú thích."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả hai giai đoạn đều là thời kỳ xây công trình."
+              },
+              {
+                "id": "o3",
+                "textVi": "Kiểm tra chú thích xong mới lập bản vẽ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bản vẽ được lập ở giai đoạn một rồi mới kiểm tra chú thích.",
+            "feedbackVi": "Hai giai đoạn mô tả việc làm hồ sơ."
+          },
+          "vocabRefs": [
+            "voc_thoi_ky_746616ab",
+            "voc_giai_doan_0385ee22"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chuyển sang mốc rộng hơn",
+          "learningOutcome": "Tóm tắt niên đại theo phạm vi nguồn và chuyển cách nói sang một nguồn khác.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nguồn mới chỉ ước định “khoảng thế kỷ XII đến XIII”. Dòng nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nguồn mới xác định chính xác năm ở cuối thế kỷ XII."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nguồn mới đưa khoảng ước định từ thế kỷ XII đến XIII."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nguồn mới chứng minh mọi công trình cùng niên đại."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nguồn mới đưa khoảng ước định từ thế kỷ XII đến XIII.",
+            "feedbackVi": "Giữ độ rộng của khoảng được nêu."
+          },
+          "vocabRefs": [
+            "voc_nien_dai_825b5ca5",
+            "voc_the_ky_63666f68"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tóm tắt dữ kiện thiếu",
+          "learningOutcome": "Tóm tắt niên đại theo phạm vi nguồn và chuyển cách nói sang một nguồn khác.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu khác chỉ ghi một ước định về thời kỳ, không có mốc lập bản vẽ. Viết lời giới thiệu hai câu.",
+            "answerVi": "Phiếu ước định công trình thuộc thời kỳ được nêu trong chú thích. Phiếu chưa ghi thời điểm lập bản vẽ.",
+            "feedbackVi": "Giữ tính ước định và nói rõ thông tin còn thiếu."
+          },
+          "vocabRefs": [
+            "voc_thoi_ky_746616ab"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_ha_l4_cham_heritage/P009",
+      "theme": "Di sản và bảo tồn",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt thực hành được mô tả với suy đoán về cả cộng đồng.",
+      "newVocabIds": [
+        "voc_van_minh_8152b9cc",
+        "voc_van_hoa_907591c0",
+        "voc_cong_dong_4b2d060d",
+        "voc_toc_nguoi_43102658",
+        "voc_tin_nguong_1e0ea867",
+        "voc_ton_giao_0b0f0b9f",
+        "voc_nghi_thuc_a9e6f7df",
+        "voc_le_nghi_a8ed302a"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Văn hóa, cộng đồng và lời kể",
+          "learningOutcome": "Phân biệt thực hành được mô tả với suy đoán về cả cộng đồng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến tham quan minh họa với phiếu học tập giả lập. Bảng từ của phiên: văn minh, văn hóa, cộng đồng, tộc người, tín ngưỡng, tôn giáo, nghi thức, lễ nghi.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan_vien",
+              "textVi": "Phiếu minh họa trích lời một người kể về cách gia đình chuẩn bị cho một buổi lễ. Phiếu chỉ ghi lời kể ấy."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ ghi tên nguồn kể trước khi tóm tắt. Em sẽ không lấy lời kể về lễ nghi của gia đình đó làm quy tắc cho các gia đình khác."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_van_minh_8152b9cc",
+            "voc_van_hoa_907591c0",
+            "voc_cong_dong_4b2d060d",
+            "voc_toc_nguoi_43102658",
+            "voc_tin_nguong_1e0ea867",
+            "voc_ton_giao_0b0f0b9f",
+            "voc_nghi_thuc_a9e6f7df",
+            "voc_le_nghi_a8ed302a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn phạm vi phát biểu",
+          "learningOutcome": "Phân biệt thực hành được mô tả với suy đoán về cả cộng đồng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tài liệu có lời một người kể về gia đình. Dòng nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mọi người cùng tộc người đều giữ đúng một cách chuẩn bị."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cách chuẩn bị ấy đại diện cho mọi tôn giáo."
+              },
+              {
+                "id": "o3",
+                "textVi": "Theo người kể, gia đình họ có cách chuẩn bị như lời trích."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Theo người kể, gia đình họ có cách chuẩn bị như lời trích.",
+            "feedbackVi": "Lời kể có phạm vi một gia đình."
+          },
+          "vocabRefs": [
+            "voc_toc_nguoi_43102658",
+            "voc_ton_giao_0b0f0b9f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn từ theo ngữ cảnh",
+          "learningOutcome": "Phân biệt thực hành được mô tả với suy đoán về cả cộng đồng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ ghi “các bước thực hiện trong buổi lễ”. Cụm nào chỉ đúng nội dung này?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nghi thức trong buổi lễ"
+              },
+              {
+                "id": "o2",
+                "textVi": "Danh sách mọi tộc người"
+              },
+              {
+                "id": "o3",
+                "textVi": "Toàn bộ nền văn minh"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nghi thức trong buổi lễ",
+            "feedbackVi": "“Nghi thức” phù hợp với các bước của một buổi lễ."
+          },
+          "vocabRefs": [
+            "voc_van_minh_8152b9cc",
+            "voc_toc_nguoi_43102658",
+            "voc_nghi_thuc_a9e6f7df"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gắn mệnh đề đúng đối tượng",
+          "learningOutcome": "Phân biệt thực hành được mô tả với suy đoán về cả cộng đồng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hồ sơ có ba lời kể. Cần dẫn lời người đã mô tả việc chuẩn bị. Câu nào đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mọi cộng đồng đều đã mô tả cùng một nghi thức."
+              },
+              {
+                "id": "o2",
+                "textVi": "Người kể đã mô tả cách gia đình chuẩn bị cho buổi lễ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Buổi lễ là văn bản ghi tiểu sử người kể."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Người kể đã mô tả cách gia đình chuẩn bị cho buổi lễ.",
+            "feedbackVi": "Câu tập trung vào đúng người đưa ra lời kể."
+          },
+          "vocabRefs": [
+            "voc_cong_dong_4b2d060d",
+            "voc_nghi_thuc_a9e6f7df"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc mục đích bảo tồn",
+          "learningOutcome": "Phân biệt thực hành được mô tả với suy đoán về cả cộng đồng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu muốn giữ lại bản ghi lời kể. Tuyên bố nào bám mục đích ấy?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lưu bản ghi để quy định một nghi thức chung cho tất cả."
+              },
+              {
+                "id": "o2",
+                "textVi": "Lưu bản ghi để khẳng định mọi gia đình có cùng tín ngưỡng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lưu bản ghi để người đọc sau này tìm hiểu lời kể về thực hành văn hóa."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Lưu bản ghi để người đọc sau này tìm hiểu lời kể về thực hành văn hóa.",
+            "feedbackVi": "Lưu tư liệu giúp duy trì khả năng tìm hiểu, không tạo quy tắc đại diện."
+          },
+          "vocabRefs": [
+            "voc_van_hoa_907591c0",
+            "voc_tin_nguong_1e0ea867",
+            "voc_nghi_thuc_a9e6f7df"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết giới thiệu có nguồn",
+          "learningOutcome": "Phân biệt thực hành được mô tả với suy đoán về cả cộng đồng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết hai câu giới thiệu phiếu và điều phiếu chưa cho phép kết luận.",
+            "answerVi": "Phiếu trích lời một người về cách gia đình họ chuẩn bị cho buổi lễ. Chưa thể từ lời kể này suy rộng ra toàn cộng đồng.",
+            "feedbackVi": "Nêu ai kể, kể về ai và giới hạn của thông tin."
+          },
+          "vocabRefs": [
+            "voc_cong_dong_4b2d060d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "planId": "node_ha_l4_cham_heritage/P010",
+      "theme": "Di sản và bảo tồn",
+      "mode": "Tái tạo",
+      "learningOutcome": "Khôi phục thuật ngữ và phân biệt mô tả chức năng với cảm nhận về sự linh thiêng.",
+      "newVocabIds": [
+        "voc_nghi_le_565d35d4",
+        "voc_tho_0c29ffa4",
+        "voc_tho_cung_daf35022",
+        "voc_tho_phung_c45d5ab0",
+        "voc_den_tho_e79f5118",
+        "voc_noi_tho_tu_db4605ef",
+        "voc_bieu_tuong_8af43852",
+        "voc_linh_thieng_09f52d9c"
+      ],
+      "slides": [
+        {
+          "id": "P010-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Cách gọi nơi thờ tự",
+          "learningOutcome": "Khôi phục thuật ngữ và phân biệt mô tả chức năng với cảm nhận về sự linh thiêng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến tham quan minh họa với phiếu học tập giả lập. Bảng từ của phiên: nghi lễ, thờ, thờ cúng, thờ phụng, đền thờ, nơi thờ tự, biểu tượng, linh thiêng.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan_vien",
+              "textVi": "Trong tình huống minh họa, thẻ gắn cho mô hình A ghi “đền thờ”. Người xem nói nơi ấy gợi cho họ cảm giác linh thiêng. Thẻ bài tập ghi nơi này dùng để thờ cúng, nhưng không xác định đối tượng được thờ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ tách tên trên thẻ và cảm nhận của người xem."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nghi_le_565d35d4",
+            "voc_tho_0c29ffa4",
+            "voc_tho_cung_daf35022",
+            "voc_tho_phung_c45d5ab0",
+            "voc_den_tho_e79f5118",
+            "voc_noi_tho_tu_db4605ef",
+            "voc_bieu_tuong_8af43852",
+            "voc_linh_thieng_09f52d9c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Điền tên theo thẻ",
+          "learningOutcome": "Khôi phục thuật ngữ và phân biệt mô tả chức năng với cảm nhận về sự linh thiêng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dòng nào khôi phục đúng tên loại công trình ở mô hình A?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đền thờ"
+              },
+              {
+                "id": "o2",
+                "textVi": "Biểu tượng trên tủ"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bản ghi nghi lễ"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đền thờ",
+            "feedbackVi": "Thẻ gọi tên nơi thờ tự."
+          },
+          "vocabRefs": [
+            "voc_nghi_le_565d35d4",
+            "voc_tho_0c29ffa4",
+            "voc_den_tho_e79f5118",
+            "voc_noi_tho_tu_db4605ef",
+            "voc_bieu_tuong_8af43852"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện lời đánh giá",
+          "learningOutcome": "Khôi phục thuật ngữ và phân biệt mô tả chức năng với cảm nhận về sự linh thiêng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dòng nào là cảm nhận cá nhân trong tình huống trên?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thẻ A ghi đền thờ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Người xem cảm thấy nơi ấy linh thiêng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phiếu có một thẻ cho mô hình A."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Người xem cảm thấy nơi ấy linh thiêng.",
+            "feedbackVi": "“Cảm thấy” gắn điều nói với trải nghiệm của người xem."
+          },
+          "vocabRefs": [
+            "voc_tho_0c29ffa4",
+            "voc_den_tho_e79f5118",
+            "voc_linh_thieng_09f52d9c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phục hồi động từ",
+          "learningOutcome": "Khôi phục thuật ngữ và phân biệt mô tả chức năng với cảm nhận về sự linh thiêng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu ghi nghi lễ được tổ chức tại một nơi thờ tự. Chọn câu giữ nguyên quan hệ nơi chốn.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mỗi biểu tượng đều tổ chức nghi lễ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mọi nghi lễ diễn ra cùng ngày trong mọi đền."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nơi thờ tự là địa điểm được nêu cho nghi lễ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nơi thờ tự là địa điểm được nêu cho nghi lễ.",
+            "feedbackVi": "Phiếu chỉ nối một địa điểm với một nghi lễ."
+          },
+          "vocabRefs": [
+            "voc_nghi_le_565d35d4",
+            "voc_tho_0c29ffa4",
+            "voc_noi_tho_tu_db4605ef",
+            "voc_bieu_tuong_8af43852"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ nội dung khi rút gọn",
+          "learningOutcome": "Khôi phục thuật ngữ và phân biệt mô tả chức năng với cảm nhận về sự linh thiêng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ chỉ ghi “biểu tượng trong mô hình” và không nêu người được thờ. Câu nào sát nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thẻ giới thiệu một biểu tượng và chưa nêu đối tượng được thờ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mỗi biểu tượng chứng tỏ một nghi lễ khác nhau."
+              },
+              {
+                "id": "o3",
+                "textVi": "Biểu tượng xác nhận danh tính người được thờ phụng."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thẻ giới thiệu một biểu tượng và chưa nêu đối tượng được thờ.",
+            "feedbackVi": "Chú thích không đủ để xác định đối tượng thờ."
+          },
+          "vocabRefs": [
+            "voc_nghi_le_565d35d4",
+            "voc_tho_0c29ffa4",
+            "voc_tho_phung_c45d5ab0",
+            "voc_bieu_tuong_8af43852"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nói lại từ trí nhớ",
+          "learningOutcome": "Khôi phục thuật ngữ và phân biệt mô tả chức năng với cảm nhận về sự linh thiêng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết một câu nhắc lại nội dung thẻ và một câu thuật cảm nhận của người xem.",
+            "answerVi": "Thẻ mô hình A ghi “đền thờ”. Người xem nói nơi ấy gợi cho họ cảm giác linh thiêng.",
+            "feedbackVi": "Mỗi câu cần giữ nguồn riêng của thông tin."
+          },
+          "vocabRefs": [
+            "voc_tho_0c29ffa4",
+            "voc_den_tho_e79f5118",
+            "voc_linh_thieng_09f52d9c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "planId": "node_ha_l4_cham_heritage/P011",
+      "theme": "Di sản và bảo tồn",
+      "mode": "Biến đổi",
+      "learningOutcome": "Thay đổi luận điểm về giá trị di sản khi bộ tư liệu quan sát thay đổi.",
+      "newVocabIds": [
+        "voc_thieng_lieng_287aa81d",
+        "voc_di_san_van_hoa_30dbe0f9",
+        "voc_di_san_vat_the_de5d3044",
+        "voc_trach_nhiem_c4c51e00",
+        "voc_gia_tri_lich_su_8d95d151",
+        "voc_gia_tri_van_hoa_7354e348",
+        "voc_gia_tri_kien_truc_c7884f55"
+      ],
+      "slides": [
+        {
+          "id": "P011-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nêu giá trị từ bằng chứng",
+          "learningOutcome": "Thay đổi luận điểm về giá trị di sản khi bộ tư liệu quan sát thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến tham quan minh họa với phiếu học tập giả lập. Bảng từ của phiên: thiêng liêng, di sản văn hóa, di sản vật thể, trách nhiệm, giá trị lịch sử, giá trị văn hóa, giá trị kiến trúc.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan_vien",
+              "textVi": "Phiếu A mô tả mặt bằng của mô hình. Phiếu B trích lời người kể về một sinh hoạt được ghi lại. Khi trình bày về di sản văn hóa, cần phân biệt di sản vật thể với tư liệu về thực hành và dẫn đúng nguồn cho giá trị lịch sử mình nêu."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ chọn bằng chứng theo từng loại giá trị muốn trình bày. Trách nhiệm của người thuyết minh là nói rõ phần nào còn thiếu chứng cứ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_thieng_lieng_287aa81d",
+            "voc_di_san_van_hoa_30dbe0f9",
+            "voc_di_san_vat_the_de5d3044",
+            "voc_trach_nhiem_c4c51e00",
+            "voc_gia_tri_lich_su_8d95d151",
+            "voc_gia_tri_van_hoa_7354e348",
+            "voc_gia_tri_kien_truc_c7884f55"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép nguồn với luận điểm",
+          "learningOutcome": "Thay đổi luận điểm về giá trị di sản khi bộ tư liệu quan sát thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Muốn giải thích sơ bộ giá trị kiến trúc từ dữ liệu hiện có, nên chọn phiếu nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phiếu B về lời kể"
+              },
+              {
+                "id": "o2",
+                "textVi": "Phiếu A về mặt bằng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chỉ cần một lời khen công trình"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Phiếu A về mặt bằng",
+            "feedbackVi": "Mặt bằng là căn cứ trực tiếp hơn cho nhận xét kiến trúc."
+          },
+          "vocabRefs": [
+            "voc_gia_tri_kien_truc_c7884f55"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi trọng tâm",
+          "learningOutcome": "Thay đổi luận điểm về giá trị di sản khi bộ tư liệu quan sát thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu đổi sang thảo luận một thực hành văn hóa được ghi lại, nguồn nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đường đi trên sơ đồ sân"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bản đo độ nghiêng của mô hình"
+              },
+              {
+                "id": "o3",
+                "textVi": "Lời kể trong phiếu B"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Lời kể trong phiếu B",
+            "feedbackVi": "Phiếu B có nội dung về sinh hoạt."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt vật và câu chuyện",
+          "learningOutcome": "Thay đổi luận điểm về giá trị di sản khi bộ tư liệu quan sát thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dữ liệu gồm một đồ vật trưng bày và lời kể về cách dùng. Phát biểu nào cho biết đâu là phần vật thể trong bài?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đồ vật là phần có thể quan sát trực tiếp trong trưng bày."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đồ vật không thể thuộc di sản vì có lời kể kèm theo."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lời kể chính là đồ vật trong tủ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đồ vật là phần có thể quan sát trực tiếp trong trưng bày.",
+            "feedbackVi": "Có thể phân biệt vật với thông tin về vật."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sửa lời khái quát",
+          "learningOutcome": "Thay đổi luận điểm về giá trị di sản khi bộ tư liệu quan sát thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu chỉ nói một người coi địa điểm là thiêng liêng. Câu nào thích hợp khi giới thiệu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mọi khách đều phải có cùng cảm nhận."
+              },
+              {
+                "id": "o2",
+                "textVi": "Người được phỏng vấn xem địa điểm là thiêng liêng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tất cả người dân ở mọi nơi đều gọi địa điểm như vậy."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Người được phỏng vấn xem địa điểm là thiêng liêng.",
+            "feedbackVi": "Phạm vi lời kể xác định ai có nhận xét."
+          },
+          "vocabRefs": [
+            "voc_thieng_lieng_287aa81d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết hai dẫn chứng",
+          "learningOutcome": "Thay đổi luận điểm về giá trị di sản khi bộ tư liệu quan sát thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dùng một câu nói về kiến trúc từ A và một câu trình bày giá trị văn hóa ở phạm vi B.",
+            "answerVi": "Mặt bằng trong phiếu A giúp quan sát cách bố trí công trình. Lời kể ở phiếu B giúp tìm hiểu một sinh hoạt được ghi lại.",
+            "feedbackVi": "Mỗi nhận xét cần đi cùng nguồn phù hợp và có phạm vi rõ."
+          },
+          "vocabRefs": [
+            "voc_gia_tri_van_hoa_7354e348"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "planId": "node_ha_l4_cham_heritage/P012",
+      "theme": "Di sản và bảo tồn",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Dùng từ chỉ hoạt động nghiên cứu và chuyển cách đọc bằng chứng sang một điểm giả định.",
+      "newVocabIds": [
+        "voc_gia_tri_nghe_thuat_0a4a2561",
+        "voc_khao_co_c26577d4",
+        "voc_khao_co_hoc_cf4b60a0",
+        "voc_khai_quat_0ff79a8f",
+        "voc_phat_hien_19b1f50e",
+        "voc_nghien_cuu_80ebec32",
+        "voc_khao_sat_a83d0754",
+        "voc_dinh_nien_dai_e5091af1"
+      ],
+      "slides": [
+        {
+          "id": "P012-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc phiếu khảo sát ở điểm khác",
+          "learningOutcome": "Dùng từ chỉ hoạt động nghiên cứu và chuyển cách đọc bằng chứng sang một điểm giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến tham quan minh họa với phiếu học tập giả lập. Bảng từ của phiên: giá trị nghệ thuật, khảo cổ, khảo cổ học, khai quật, phát hiện, nghiên cứu, khảo sát, định niên đại.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan_vien",
+              "textVi": "Nhật ký giả lập ghi nhóm khảo sát đã chụp vị trí một mảnh vật liệu. Bảng chưa có kết quả định niên đại. Đây là nhật ký khảo cổ giả lập. Người đọc học cách khảo cổ học tách việc ghi nhận vị trí khỏi kết luận về niên đại."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ viết đúng việc đã thực hiện thay vì tự bổ sung kết luận."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_gia_tri_nghe_thuat_0a4a2561",
+            "voc_khao_co_c26577d4",
+            "voc_khao_co_hoc_cf4b60a0",
+            "voc_khai_quat_0ff79a8f",
+            "voc_phat_hien_19b1f50e",
+            "voc_nghien_cuu_80ebec32",
+            "voc_khao_sat_a83d0754",
+            "voc_dinh_nien_dai_e5091af1"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn cách gọi hoạt động",
+          "learningOutcome": "Dùng từ chỉ hoạt động nghiên cứu và chuyển cách đọc bằng chứng sang một điểm giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhóm chỉ đi ghi vị trí và chụp bề mặt, chưa đào. Từ nào phù hợp nhất trong phiếu này?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khai quật"
+              },
+              {
+                "id": "o2",
+                "textVi": "Phục dựng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Khảo sát"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Khảo sát",
+            "feedbackVi": "Khảo sát bao quát việc quan sát và ghi lại ở đây."
+          },
+          "vocabRefs": [
+            "voc_khai_quat_0ff79a8f",
+            "voc_khao_sat_a83d0754"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ độ chắc chắn",
+          "learningOutcome": "Dùng từ chỉ hoạt động nghiên cứu và chuyển cách đọc bằng chứng sang một điểm giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tìm thấy một mảnh vật liệu nhưng chưa có kết quả đo. Dòng nào đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhóm đã ghi nhận phát hiện, chưa có kết quả định niên đại."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhóm đã khai quật và khôi phục toàn bộ kiến trúc."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhóm đã xác định chính xác tuổi của di tích."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nhóm đã ghi nhận phát hiện, chưa có kết quả định niên đại.",
+            "feedbackVi": "Hồ sơ chỉ xác nhận việc tìm thấy và ghi lại."
+          },
+          "vocabRefs": [
+            "voc_khai_quat_0ff79a8f",
+            "voc_phat_hien_19b1f50e",
+            "voc_dinh_nien_dai_e5091af1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn câu chuyển giao",
+          "learningOutcome": "Dùng từ chỉ hoạt động nghiên cứu và chuyển cách đọc bằng chứng sang một điểm giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Điểm B có phác họa nét chạm, chưa xác định tác giả. Nên nêu gì khi nói về giá trị nghệ thuật?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nét chạm đủ để khẳng định tên tác giả."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phác họa cho phép mô tả nét chạm. Danh tính tác giả cần thêm nguồn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Điểm B không có giá trị vì phiếu chưa biết tác giả."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Phác họa cho phép mô tả nét chạm. Danh tính tác giả cần thêm nguồn.",
+            "feedbackVi": "Có thể mô tả chi tiết trực tiếp và giữ mở câu hỏi về tác giả."
+          },
+          "vocabRefs": [
+            "voc_gia_tri_nghe_thuat_0a4a2561"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đặt câu hỏi nghiên cứu",
+          "learningOutcome": "Dùng từ chỉ hoạt động nghiên cứu và chuyển cách đọc bằng chứng sang một điểm giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Muốn biết một mảnh vật liệu có liên hệ với công trình hay không, câu hỏi nào hữu ích nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khách thích màu nào nhất trong bảng?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Có thể tự chọn niên đại hợp với màu không?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Hồ sơ ghi vị trí và bối cảnh phát hiện mảnh vật liệu ra sao?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Hồ sơ ghi vị trí và bối cảnh phát hiện mảnh vật liệu ra sao?",
+            "feedbackVi": "Vị trí và bối cảnh giúp đánh giá mối liên hệ."
+          },
+          "vocabRefs": [
+            "voc_phat_hien_19b1f50e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tóm tắt điểm B",
+          "learningOutcome": "Dùng từ chỉ hoạt động nghiên cứu và chuyển cách đọc bằng chứng sang một điểm giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết hai câu dẫn về phác họa điểm B và điều nghiên cứu thêm.",
+            "answerVi": "Phác họa điểm B cho thấy các nét chạm đã được ghi lại. Cần nguồn bổ sung để tìm hiểu tác giả và niên đại.",
+            "feedbackVi": "Một câu nêu quan sát, câu kia nêu thông tin chưa có."
+          },
+          "vocabRefs": [
+            "voc_nghien_cuu_80ebec32"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P013",
+      "planId": "node_ha_l4_cham_heritage/P013",
+      "theme": "Thảo luận trách nhiệm du khách",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện chỉ dẫn có lý do và phân biệt dữ kiện với sự diễn giải trong lời hướng dẫn.",
+      "newVocabIds": [
+        "voc_phan_tich_c202181b",
+        "voc_dien_giai_7dfee3b3",
+        "voc_thuyet_minh_bb808f10",
+        "voc_loi_thuyet_minh_f89fb31a",
+        "voc_huong_dan_a21d891c",
+        "voc_diem_tham_quan_1d0b3524",
+        "voc_bao_ton_a9c29d9a",
+        "voc_bao_ton_di_tich_27ef8977"
+      ],
+      "slides": [
+        {
+          "id": "P013-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Lời thuyết minh và việc du khách làm",
+          "learningOutcome": "Nhận diện chỉ dẫn có lý do và phân biệt dữ kiện với sự diễn giải trong lời hướng dẫn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến tham quan minh họa với phiếu học tập giả lập. Bảng từ của phiên: phân tích, diễn giải, thuyết minh, lời thuyết minh, hướng dẫn, điểm tham quan, bảo tồn, bảo tồn di tích.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan_vien",
+              "textVi": "Trong kịch bản tập, biển tạm ở điểm tham quan yêu cầu đứng sau vạch. Người hướng dẫn gợi ý có thể đọc bảng từ vị trí đó. Trong bài tập, đây là một ví dụ về cách khách hỗ trợ bảo tồn bằng việc tuân thủ biển tại chỗ. Hướng dẫn bảo tồn di tích có thể khác nhau theo địa điểm và thời điểm."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ nhắc cả điều biển yêu cầu và lý do được đưa ra trong kịch bản."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_phan_tich_c202181b",
+            "voc_dien_giai_7dfee3b3",
+            "voc_thuyet_minh_bb808f10",
+            "voc_loi_thuyet_minh_f89fb31a",
+            "voc_huong_dan_a21d891c",
+            "voc_diem_tham_quan_1d0b3524",
+            "voc_bao_ton_a9c29d9a",
+            "voc_bao_ton_di_tich_27ef8977"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tìm câu chỉ hành động",
+          "learningOutcome": "Nhận diện chỉ dẫn có lý do và phân biệt dữ kiện với sự diễn giải trong lời hướng dẫn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Du khách muốn biết phải đứng ở đâu. Dòng nào có thể làm theo ngay?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Xin đứng sau vạch theo biển tạm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Điểm tham quan có một cách diễn giải."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lời thuyết minh có thể phân tích nhiều vấn đề."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Xin đứng sau vạch theo biển tạm.",
+            "feedbackVi": "Dòng đầu nêu hành động và mốc cụ thể."
+          },
+          "vocabRefs": [
+            "voc_phan_tich_c202181b",
+            "voc_dien_giai_7dfee3b3",
+            "voc_thuyet_minh_bb808f10",
+            "voc_loi_thuyet_minh_f89fb31a",
+            "voc_diem_tham_quan_1d0b3524"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ nguồn khi nhắc lại",
+          "learningOutcome": "Nhận diện chỉ dẫn có lý do và phân biệt dữ kiện với sự diễn giải trong lời hướng dẫn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo kịch bản, khách có thể đọc bảng từ sau vạch. Câu nào nhắc đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mọi khách chắc chắn đọc rõ bảng từ mọi khoảng cách."
+              },
+              {
+                "id": "o2",
+                "textVi": "Theo lời hướng dẫn, khách vẫn có thể đọc bảng từ phía sau vạch."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chỉ đứng trước vạch mới đọc được bảng."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Theo lời hướng dẫn, khách vẫn có thể đọc bảng từ phía sau vạch.",
+            "feedbackVi": "Kịch bản gắn nhận xét với vị trí và người nói."
+          },
+          "vocabRefs": [
+            "voc_huong_dan_a21d891c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt hướng dẫn và ý kiến",
+          "learningOutcome": "Nhận diện chỉ dẫn có lý do và phân biệt dữ kiện với sự diễn giải trong lời hướng dẫn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Biển ghi “đi theo lối bên trái”, một khách nói “lối đó đẹp hơn”. Dòng nào là chỉ dẫn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lối đó đẹp hơn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mọi khách thích lối bên trái."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đi theo lối bên trái."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Đi theo lối bên trái.",
+            "feedbackVi": "Biển nêu việc cần làm, lời khách nói đánh giá vẻ đẹp."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn diễn giải có căn cứ",
+          "learningOutcome": "Nhận diện chỉ dẫn có lý do và phân biệt dữ kiện với sự diễn giải trong lời hướng dẫn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Biển nói đi sau vạch để giữ khoảng trống cho người kiểm tra. Chọn lời thuyết minh giữ đúng lý do.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Xin đi sau vạch để chừa khoảng trống cho người kiểm tra."
+              },
+              {
+                "id": "o2",
+                "textVi": "Xin đi sau vạch vì đường bên phải luôn trơn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Xin đi sau vạch vì mọi công trình đều sắp đổ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Xin đi sau vạch để chừa khoảng trống cho người kiểm tra.",
+            "feedbackVi": "Chỉ lý do đầu có trên biển trong bài."
+          },
+          "vocabRefs": [
+            "voc_thuyet_minh_bb808f10",
+            "voc_loi_thuyet_minh_f89fb31a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hướng dẫn đoàn mới",
+          "learningOutcome": "Nhận diện chỉ dẫn có lý do và phân biệt dữ kiện với sự diễn giải trong lời hướng dẫn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Biển mới cho phép đứng ở sân nhưng yêu cầu tránh khu vực có dây. Nói một lời hướng dẫn ngắn.",
+            "answerVi": "Đoàn có thể đứng ở sân. Xin tránh phần được căng dây theo biển tạm.",
+            "feedbackVi": "Phân biệt chỗ được đứng và phần cần tránh."
+          },
+          "vocabRefs": [
+            "voc_huong_dan_a21d891c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P014",
+      "planId": "node_ha_l4_cham_heritage/P014",
+      "theme": "Thảo luận trách nhiệm du khách",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo đúng thuật ngữ và diễn đạt việc du khách có thể làm theo phiếu giả lập.",
+      "newVocabIds": [
+        "voc_bao_quan_hien_vat_ecc2bf1f",
+        "voc_trung_tu_7d983c2c",
+        "voc_phuc_dung_e832274b",
+        "voc_phuc_hoi_8af378c5",
+        "voc_gia_co_cong_trinh_a36b1f3c",
+        "voc_sua_chua_e1b77763",
+        "voc_xuong_cap_4cc3f4fa",
+        "voc_hu_hai_8ba92fef"
+      ],
+      "slides": [
+        {
+          "id": "P014-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc thẻ công việc bảo tồn",
+          "learningOutcome": "Tái tạo đúng thuật ngữ và diễn đạt việc du khách có thể làm theo phiếu giả lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến tham quan minh họa với phiếu học tập giả lập. Bảng từ của phiên: bảo quản hiện vật, trùng tu, phục dựng, phục hồi, gia cố công trình, sửa chữa, xuống cấp, hư hại.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan_vien",
+              "textVi": "Phiếu tập huấn ghi một phần tường được gia cố. Nhóm trưng bày bảo quản hiện vật trong tủ. Phiếu chỉ ghi việc gia cố này, chưa mô tả cả một đợt trùng tu."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ không gọi cả hai việc bằng cùng một từ nếu trên phiếu đã phân biệt."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_bao_quan_hien_vat_ecc2bf1f",
+            "voc_trung_tu_7d983c2c",
+            "voc_phuc_dung_e832274b",
+            "voc_phuc_hoi_8af378c5",
+            "voc_gia_co_cong_trinh_a36b1f3c",
+            "voc_sua_chua_e1b77763",
+            "voc_xuong_cap_4cc3f4fa",
+            "voc_hu_hai_8ba92fef"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P014-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn việc ổn định kết cấu",
+          "learningOutcome": "Tái tạo đúng thuật ngữ và diễn đạt việc du khách có thể làm theo phiếu giả lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu nói xử lý để phần tường ổn định hơn. Cụm nào khớp nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bảo quản hiện vật trong tủ"
+              },
+              {
+                "id": "o2",
+                "textVi": "Gia cố công trình"
+              },
+              {
+                "id": "o3",
+                "textVi": "Phục dựng cả công trình"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Gia cố công trình",
+            "feedbackVi": "Gia cố hướng vào việc tăng độ ổn định của phần tường."
+          },
+          "vocabRefs": [
+            "voc_bao_quan_hien_vat_ecc2bf1f",
+            "voc_phuc_dung_e832274b",
+            "voc_gia_co_cong_trinh_a36b1f3c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P014-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép đối tượng với hành động",
+          "learningOutcome": "Tái tạo đúng thuật ngữ và diễn đạt việc du khách có thể làm theo phiếu giả lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu A ghi gia cố một đoạn tường để ổn định, phiếu B ghi bảo quản một hiện vật bằng tủ trưng bày. Chưa có kế hoạch trùng tu. Lời thuyết minh nào giữ đúng sự khác nhau?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cả di tích đã được trùng tu bằng cùng một phương pháp vì cả hai phiếu đều ghi công việc bảo tồn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tường được bảo quản trong tủ, còn hiện vật được gia cố tại chỗ theo phiếu A."
+              },
+              {
+                "id": "o3",
+                "textVi": "Theo các phiếu, một đoạn tường được gia cố và một hiện vật được bảo quản trong tủ. Tài liệu chưa nêu kế hoạch trùng tu."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Theo các phiếu, một đoạn tường được gia cố và một hiện vật được bảo quản trong tủ. Tài liệu chưa nêu kế hoạch trùng tu.",
+            "feedbackVi": "Gia cố kết cấu và bảo quản hiện vật là hai việc được nêu. Phạm vi chưa đủ để kết luận có kế hoạch trùng tu."
+          },
+          "vocabRefs": [
+            "voc_bao_quan_hien_vat_ecc2bf1f",
+            "voc_phuc_dung_e832274b",
+            "voc_phuc_hoi_8af378c5"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P014-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giới hạn thuật ngữ",
+          "learningOutcome": "Tái tạo đúng thuật ngữ và diễn đạt việc du khách có thể làm theo phiếu giả lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu đánh dấu một chỗ hư hại và ghi “đã sửa chữa điểm này”. Lời nào chính xác?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phiếu ghi đã sửa một chỗ hư hại."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phiếu xác nhận công trình đã được trả về đúng diện mạo ban đầu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phiếu ghi toàn bộ khu đã được phục dựng."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Phiếu ghi đã sửa một chỗ hư hại.",
+            "feedbackVi": "Một lần sửa cục bộ không đủ để nói về toàn bộ diện mạo."
+          },
+          "vocabRefs": [
+            "voc_phuc_dung_e832274b",
+            "voc_sua_chua_e1b77763",
+            "voc_hu_hai_8ba92fef"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P014-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn lời nhắc theo biển",
+          "learningOutcome": "Tái tạo đúng thuật ngữ và diễn đạt việc du khách có thể làm theo phiếu giả lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Biển giả lập giới hạn lối đi cạnh tường xuống cấp. Nên nhắc thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Xin tự sửa chữa chỗ tường hư hại nếu đi qua."
+              },
+              {
+                "id": "o2",
+                "textVi": "Xin dùng lối có biển chỉ dẫn và tránh phần đang rào cạnh tường."
+              },
+              {
+                "id": "o3",
+                "textVi": "Xin gỡ dây để nhìn kỹ phần phục dựng."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Xin dùng lối có biển chỉ dẫn và tránh phần đang rào cạnh tường.",
+            "feedbackVi": "Lời nhắc chuyển giới hạn trên biển thành hành động cụ thể."
+          },
+          "vocabRefs": [
+            "voc_phuc_dung_e832274b",
+            "voc_sua_chua_e1b77763",
+            "voc_xuong_cap_4cc3f4fa",
+            "voc_hu_hai_8ba92fef"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P014-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nói lại khi không nhìn phiếu",
+          "learningOutcome": "Tái tạo đúng thuật ngữ và diễn đạt việc du khách có thể làm theo phiếu giả lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhắc hai việc được ghi đầu phiên và một việc du khách có thể làm theo biển.",
+            "answerVi": "Phiếu ghi phần tường được gia cố và hiện vật được bảo quản trong tủ. Khách đi theo lối được chỉ dẫn.",
+            "feedbackVi": "Nêu đủ việc của nhóm chuyên trách và hành động theo chỉ dẫn."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P015",
+      "planId": "node_ha_l4_cham_heritage/P015",
+      "theme": "Thảo luận trách nhiệm du khách",
+      "mode": "Biến đổi",
+      "learningOutcome": "Điều chỉnh lời thuyết minh khi chỉ dấu quan sát và nguồn giải thích thay đổi.",
+      "newVocabIds": [
+        "voc_hu_hong_7e222c65",
+        "voc_mai_mon_84e6865c",
+        "voc_phong_hoa_93951f59",
+        "voc_nut_vo_9800ae8d",
+        "voc_tac_nhan_853e7ce7",
+        "voc_thien_tai_aeb39a32",
+        "voc_tac_dong_moi_truong_c080e712",
+        "voc_nhan_xet_8743b6e1"
+      ],
+      "slides": [
+        {
+          "id": "P015-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Dấu hư hỏng và lời nhận xét",
+          "learningOutcome": "Điều chỉnh lời thuyết minh khi chỉ dấu quan sát và nguồn giải thích thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh chuyến tham quan minh họa với phiếu học tập giả lập. Bảng từ của phiên: hư hỏng, mài mòn, phong hóa, nứt vỡ, tác nhân, thiên tai, tác động môi trường, nhận xét.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan_vien",
+              "textVi": "Ảnh trong bài có một vết nứt trên nền mô hình. Phiếu quan sát không ghi nguyên nhân."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em chỉ mô tả vết nứt cho đến khi có tài liệu giải thích."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_hu_hong_7e222c65",
+            "voc_mai_mon_84e6865c",
+            "voc_phong_hoa_93951f59",
+            "voc_nut_vo_9800ae8d",
+            "voc_tac_nhan_853e7ce7",
+            "voc_thien_tai_aeb39a32",
+            "voc_tac_dong_moi_truong_c080e712",
+            "voc_nhan_xet_8743b6e1"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P015-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc ảnh có giới hạn",
+          "learningOutcome": "Điều chỉnh lời thuyết minh khi chỉ dấu quan sát và nguồn giải thích thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dòng nào tóm tắt đúng ảnh và phiếu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vết nứt chắc chắn do một trận thiên tai."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phong hóa là nguyên nhân duy nhất được xác nhận."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ảnh cho thấy một vết nứt. Phiếu chưa nêu tác nhân."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ảnh cho thấy một vết nứt. Phiếu chưa nêu tác nhân.",
+            "feedbackVi": "Tình trạng quan sát được khác nguyên nhân cần xác minh."
+          },
+          "vocabRefs": [
+            "voc_phong_hoa_93951f59",
+            "voc_tac_nhan_853e7ce7",
+            "voc_thien_tai_aeb39a32"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P015-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cập nhật theo nguồn mới",
+          "learningOutcome": "Điều chỉnh lời thuyết minh khi chỉ dấu quan sát và nguồn giải thích thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tài liệu bổ sung ghi tác động môi trường “có thể liên quan” đến hiện tượng mài mòn. Câu nào giữ đúng mức chắc chắn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tài liệu nêu tác động môi trường như một khả năng liên quan đến mài mòn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tài liệu ghi mài mòn không thể do tác động môi trường."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tài liệu xác nhận tác động môi trường là nguyên nhân duy nhất."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tài liệu nêu tác động môi trường như một khả năng liên quan đến mài mòn.",
+            "feedbackVi": "“Có thể” chỉ khả năng, chưa phải kết luận."
+          },
+          "vocabRefs": [
+            "voc_mai_mon_84e6865c",
+            "voc_tac_dong_moi_truong_c080e712"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P015-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách quan sát và nhận xét",
+          "learningOutcome": "Điều chỉnh lời thuyết minh khi chỉ dấu quan sát và nguồn giải thích thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một khách nói vết hư hỏng “trông nghiêm trọng”. Ảnh chỉ cho thấy mặt ngoài. Nên ghi gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ảnh xác nhận công trình mất an toàn toàn bộ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Khách nhận xét vết hư hỏng trông nghiêm trọng. Ảnh chỉ cho thấy mặt ngoài."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mọi người đều nhận xét công trình sắp đổ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Khách nhận xét vết hư hỏng trông nghiêm trọng. Ảnh chỉ cho thấy mặt ngoài.",
+            "feedbackVi": "Nêu nguồn của nhận xét và phạm vi quan sát."
+          },
+          "vocabRefs": [
+            "voc_hu_hong_7e222c65",
+            "voc_nhan_xet_8743b6e1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P015-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi điểm dừng",
+          "learningOutcome": "Điều chỉnh lời thuyết minh khi chỉ dấu quan sát và nguồn giải thích thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tuyến giả lập đóng gần phần nền nứt vỡ. Biển mở sân bên cạnh để đọc chú thích. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mời đoàn bước qua phần nền nứt để xem gần."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mời đoàn đo vết nứt để xác định thiên tai."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mời đoàn sang sân bên cạnh để đọc chú thích, theo biển hướng dẫn."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mời đoàn sang sân bên cạnh để đọc chú thích, theo biển hướng dẫn.",
+            "feedbackVi": "Chỉ dẫn mới giữ đúng lối mở và mục đích đọc chú thích."
+          },
+          "vocabRefs": [
+            "voc_nut_vo_9800ae8d",
+            "voc_thien_tai_aeb39a32"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P015-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết lời giới thiệu có nguồn",
+          "learningOutcome": "Điều chỉnh lời thuyết minh khi chỉ dấu quan sát và nguồn giải thích thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu tự đối chiếu sau chuyến tham quan minh họa với phiếu học tập giả lập.",
+            "characters": [
+              {
+                "id": "huong_dan_vien",
+                "role": "người hướng dẫn tham quan"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "huong_dan_vien",
+              "textVi": "Ở một di tích giả định khác, phiếu ghi: “Tấm ảnh được chụp năm 2021, đưa vào hồ sơ năm 2023. Ảnh cho thấy một vệt nứt, chưa xác định nguyên nhân.” Hướng dẫn viên nói: “Tôi thấy vết nứt trông nghiêm trọng.” Hãy dùng một mệnh đề bổ nghĩa để tóm tắt hai mốc, rồi phân biệt quan sát, nhận xét và điều chưa xác định."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Gợi ý đối chiếu: Tấm ảnh được đưa vào hồ sơ năm 2023 là ảnh chụp năm 2021. Phiếu ghi ảnh cho thấy một vệt nứt và chưa xác định nguyên nhân. “Trông nghiêm trọng” là nhận xét của hướng dẫn viên."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "selfAssessment": {
+            "promptVi": "Ở một di tích giả định khác, phiếu ghi: “Tấm ảnh được chụp năm 2021, đưa vào hồ sơ năm 2023. Ảnh cho thấy một vệt nứt, chưa xác định nguyên nhân.” Hướng dẫn viên nói: “Tôi thấy vết nứt trông nghiêm trọng.” Hãy dùng một mệnh đề bổ nghĩa để tóm tắt hai mốc, rồi phân biệt quan sát, nhận xét và điều chưa xác định.",
+            "sampleResponseVi": "Tấm ảnh được đưa vào hồ sơ năm 2023 là ảnh chụp năm 2021. Phiếu ghi ảnh cho thấy một vệt nứt và chưa xác định nguyên nhân. “Trông nghiêm trọng” là nhận xét của hướng dẫn viên.",
+            "rubricVi": [
+              "Dùng mệnh đề bổ nghĩa để xác định đúng tấm ảnh.",
+              "Gắn mỗi mốc với đúng sự kiện.",
+              "Phân biệt mô tả ảnh với nhận xét và giữ giới hạn của nguồn."
+            ],
+            "scoring": "unscored"
+          },
+          "authoringActivityType": "summary_score_report_only"
+        }
+      ]
+    }
+  ]
+}

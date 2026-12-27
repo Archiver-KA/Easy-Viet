@@ -179,6 +179,7 @@ if (!isObject(content) || !isObject(content.node) || !Array.isArray(content.sess
         if (slide.interaction) errorsAt(`${q}.interaction`, 'SummaryScoreSlide must not carry a scoring interaction');
       }
       if (slide.type === 'IntroSceneSlide' && slide.maxPoints !== 0) errorsAt(`${q}.maxPoints`, 'IntroSceneSlide must have maxPoints 0');
+      if (!['IntroSceneSlide', 'SummaryScoreSlide'].includes(slide.type) && slide.interaction?.correctOptionId && !(slide.maxPoints > 0)) errorsAt(`${q}.maxPoints`, 'keyed activity must have positive planned maxPoints');
       if (slide.audio !== null && slide.audio !== undefined && slide.audio !== '') errorsAt(`${q}.audio`, 'must remain null/empty; audio is not authored here');
     }
     const referenced = new Set((session.slides ?? []).flatMap(slide => slide.vocabRefs ?? []));

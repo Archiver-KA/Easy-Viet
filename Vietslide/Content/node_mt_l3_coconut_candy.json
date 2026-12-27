@@ -21,7 +21,7 @@
     "audio": "Chưa có bản thu. Bản đọc dùng để chuẩn bị luyện nói đuổi ở tốc độ vừa khi có bản thu đã xác minh.",
     "visuals": "Mô tả minh họa và vai trong cảnh dùng cho bản thảo; chưa gắn asset.",
     "vocabulary": "Giữ mã và phiên giới thiệu theo catalog 27.",
-    "assessment": "Hoạt động làm quen, câu chọn có phản hồi và tự luyện cuối bài; chưa ghi điểm. Chỉ chấm nói hoặc viết tự do khi có minh chứng phù hợp.",
+    "assessment": "Bài chọn đáp án có điểm tối đa quy định; phần tự nói, tự viết và tổng kết không tính điểm. Kết quả thực tế cần điểm hợp lệ từ runtime.",
     "runtimeAlignment": "Đã rà soát giáo án tiếng Việt. Chưa kiểm định tích hợp runtime, hình ảnh, âm thanh hay bản dịch."
   },
   "sessions": [
@@ -133,8 +133,8 @@
             "voc_com_dua_nao_e90e83aa"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -184,8 +184,8 @@
             "voc_com_dua_d7ce3a70"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -235,8 +235,8 @@
             "voc_com_dua_nao_e90e83aa"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -287,8 +287,8 @@
             "voc_lo_nau_02eec3c7"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -339,8 +339,8 @@
             "voc_com_dua_nao_e90e83aa"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -452,8 +452,8 @@
             "voc_duong_cat_c31ffe8c"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -503,8 +503,8 @@
             "voc_mat_ong_bc76ba2b"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -554,8 +554,8 @@
             "voc_duong_thot_not_1d989df2"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -605,8 +605,8 @@
             "voc_dau_dua_433a1a17"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -656,8 +656,8 @@
             "voc_bo_thuc_vat_395e3063"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -768,8 +768,8 @@
             "voc_me_rang_412157a2"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -818,8 +818,8 @@
             "voc_bot_sua_e0b556e9"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -870,8 +870,8 @@
             "voc_bao_soi_ca0fede5"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -922,8 +922,8 @@
             "voc_nao_18665f0d"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -977,8 +977,8 @@
             "voc_vat_cot_b224734a"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -1087,8 +1087,8 @@
             "voc_loc_cot_5159477b"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1139,8 +1139,8 @@
             "voc_xay_nhuyen_549ab834"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1189,8 +1189,8 @@
             "voc_tron_deu_7349ea49"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1239,8 +1239,8 @@
             "voc_khuay_lien_tuc_ff150c5a"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1291,8 +1291,8 @@
             "voc_nau_keo_003de14e"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -1405,8 +1405,8 @@
             "voc_bay_hoi_43f1a699"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1456,8 +1456,8 @@
             "voc_sen_dcec36e2"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1508,8 +1508,8 @@
             "voc_bep_cui_561c75db"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1560,8 +1560,8 @@
             "voc_noi_nau_8b6ba26d"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1612,8 +1612,8 @@
             "voc_bay_hoi_43f1a699"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -1727,8 +1727,8 @@
             "voc_bep_ga_48f6cdbe"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1779,8 +1779,8 @@
             "voc_dinh_tay_e937779e"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1831,8 +1831,8 @@
             "voc_do_set_445a5fa9"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1883,8 +1883,8 @@
             "voc_dinh_tay_e937779e"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1935,8 +1935,8 @@
             "voc_me_keo_8ce32aac"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -2046,8 +2046,8 @@
             "voc_deo_quanh_115a2272"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -2098,8 +2098,8 @@
             "voc_keo_cung_572bf209"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -2149,8 +2149,8 @@
             "voc_keo_mem_0c177cf7"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -2201,8 +2201,8 @@
             "voc_hieu_suat_8d125aa3"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -2251,8 +2251,8 @@
             "voc_ket_tinh_4b9aba62"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -2366,8 +2366,8 @@
             "voc_khet_6b0b888b"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -2420,8 +2420,8 @@
             "voc_chay_khet_8b8ab7d2"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -2471,8 +2471,8 @@
             "voc_chay_ra_26979d9f"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -2523,8 +2523,8 @@
             "voc_khuon_keo_c8dca84e"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -2574,8 +2574,8 @@
             "voc_khuon_keo_c8dca84e"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -2682,8 +2682,8 @@
             "voc_khay_go_6c083622"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -2733,8 +2733,8 @@
             "voc_tam_lot_f43d3346"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -2784,8 +2784,8 @@
             "voc_can_mong_f615be78"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -2836,8 +2836,8 @@
             "voc_dao_ee4f31bb"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -2888,8 +2888,8 @@
             "voc_cat_vuong_68ec22ad"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -3002,8 +3002,8 @@
             "voc_thanh_keo_f8f46e3b"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -3055,8 +3055,8 @@
             "voc_luoi_dao_808ede1f"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -3108,8 +3108,8 @@
             "voc_giay_kieng_75b14b1d"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -3160,8 +3160,8 @@
             "voc_goi_keo_88b6baaf"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -3213,8 +3213,8 @@
             "voc_giay_goi_c5ae69e6"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -3331,8 +3331,8 @@
             "voc_dong_hop_4ab5df03"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -3382,8 +3382,8 @@
             "voc_boi_vi_ec787665"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -3436,8 +3436,8 @@
             "voc_tui_bao_b7970b54"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -3488,8 +3488,8 @@
             "voc_dong_hop_4ab5df03"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -3541,8 +3541,8 @@
             "voc_dong_hop_4ab5df03"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -3660,8 +3660,8 @@
             "voc_tem_c001f90d"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -3716,8 +3716,8 @@
             "voc_nhan_mac_5f0e3399"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -3768,8 +3768,8 @@
             "voc_cot_day_faba6eb6"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -3822,8 +3822,8 @@
             "voc_dong_kin_f5025578"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {

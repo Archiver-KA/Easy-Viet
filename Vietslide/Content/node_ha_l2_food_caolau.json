@@ -26,9 +26,9 @@
   "authoringNotes": {
     "audio": "Deferred; no URLs or generated audio are included.",
     "visuals": "Matrix asset IDs are referenced only as unverified production briefs.",
-    "vocabulary": "New IDs follow the catalog assignments; all content remains draft.",
-    "assessment": "Each session contains six distinct activities: scene context, listening/recognition, focused retrieval, response choice, sentence building, and transfer. Final slide is report-only with no score.",
-    "runtimeAlignment": "Interaction payloads are draft authoring data; runtime mapping and specialist review remain pending."
+    "vocabulary": "Mục từ mới theo phân bổ theo phiên trong catalog 27.",
+    "assessment": "Câu hỏi có đáp án định sẵn dùng điểm tối đa biên soạn. Phần tự luyện và màn hình tổng kết không chấm điểm.",
+    "runtimeAlignment": "Đã duyệt bản biên soạn tiếng Việt ở cấp node. Còn chờ ánh xạ runtime và kiểm thử tích hợp."
   },
   "sessions": [
     {
@@ -79,7 +79,7 @@
             },
             {
               "speakerId": "chi_mai",
-              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
+              "textVi": "Ở quán chị, cao lầu có sợi dai, thịt, rau và một ít nước chan. Mì Quảng gà có sợi dẹt, thịt gà, rau và bánh tráng ăn kèm."
             },
             {
               "speakerId": "alex",
@@ -99,11 +99,11 @@
         {
           "id": "P001-S02",
           "type": "IntroSceneSlide",
-          "titleVi": "Tên món và thành phần: Nghe và nhận diện",
-          "learningOutcome": "Nhận diện tên món, thành phần và khẩu phần trong thực đơn.",
+          "titleVi": "Đọc thêm một lượt trao đổi",
+          "learningOutcome": "Nhận diện từ của phiên trong một lượt trao đổi khác.",
           "visual": {
             "sceneAssetId": "scene_hoian_eatery",
-            "description": "Bản nháp minh họa cho Tên món và thành phần; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "description": "Lượt trao đổi minh họa bằng văn bản, dùng từ mới của phiên trong bối cảnh.",
             "characters": [
               {
                 "id": "chi_mai",
@@ -123,15 +123,11 @@
           "dialogue": [
             {
               "speakerId": "alex",
-              "textVi": "Cho em hỏi cao lầu và mì Quảng khác nhau ở thành phần nào ạ?"
+              "textVi": "Em muốn thử một đặc sản Hội An. Chị gợi ý giúp em nhé."
             },
             {
               "speakerId": "chi_mai",
-              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn biết khẩu phần trước khi chọn món ạ."
+              "textVi": "Em thử cao lầu xem. Mỗi quán có cách nêm riêng."
             }
           ],
           "interaction": null,
@@ -143,11 +139,12 @@
           "audio": null,
           "maxPoints": 0,
           "penaltyOnRetry": 0,
-          "status": "draft_unreviewed"
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
         },
         {
           "id": "P001-S03",
-          "type": "ToneVisualizerSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Tên món và thành phần: Phân biệt từ khóa",
           "learningOutcome": "Nhận diện tên món, thành phần và khẩu phần trong thực đơn.",
           "visual": {
@@ -169,39 +166,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Cho em hỏi cao lầu và mì Quảng khác nhau ở thành phần nào ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn biết khẩu phần trước khi chọn món ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Ở quán cao lầu, câu nào nhắc đúng đến “đặc sản”?",
+            "promptVi": "Khách mới tới Hội An muốn thử món đặc trưng ở đây. Hỏi người bán thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Cao lầu là đặc sản của Hội An phải không ạ."
+                "textVi": "Chị gợi ý giúp em một món đặc sản Hội An được không ạ?"
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Chị cho em hỏi quán mở đến mấy giờ ạ?"
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Chị cho em hỏi phần nhỏ giá bao nhiêu ạ?"
               }
             ],
             "correctOptionId": "o1",
-            "answerVi": "Cao lầu là đặc sản của Hội An phải không ạ.",
-            "feedbackVi": "Câu đúng dùng “đặc sản” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "answerVi": "Chị gợi ý giúp em một món đặc sản Hội An được không ạ?",
+            "feedbackVi": "Hỏi món đặc sản để chọn món đặc trưng của địa phương."
           },
           "vocabRefs": [
             "voc_cao_lau_4044c63a",
@@ -210,13 +194,13 @@
             "voc_am_thuc_6177841d"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
           "id": "P001-S04",
-          "type": "PronounMapSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Tên món và thành phần: Chọn đáp lời phù hợp",
           "learningOutcome": "Nhận diện tên món, thành phần và khẩu phần trong thực đơn.",
           "visual": {
@@ -238,39 +222,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Cho em hỏi cao lầu và mì Quảng khác nhau ở thành phần nào ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn biết khẩu phần trước khi chọn món ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Câu nào cho thấy thực khách đang hỏi hoặc nói về “ẩm thực”?",
+            "promptVi": "Alex đã ăn cao lầu và muốn tìm hiểu thêm về các món địa phương. Nói thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em muốn tìm hiểu về ẩm thực Hội An ạ."
+                "textVi": "Em chỉ muốn biết quán bán đến mấy giờ ạ."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Em muốn tìm hiểu thêm về ẩm thực Hội An ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Em muốn đổi sang bàn gần cửa ra vào ạ."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Em muốn tìm hiểu về ẩm thực Hội An ạ.",
-            "feedbackVi": "Câu đúng dùng “ẩm thực” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "correctOptionId": "o2",
+            "answerVi": "Em muốn tìm hiểu thêm về ẩm thực Hội An ạ.",
+            "feedbackVi": "“Ẩm thực” có phạm vi rộng hơn một món cụ thể."
           },
           "vocabRefs": [
             "voc_mi_quang_a18ac824",
@@ -279,8 +250,8 @@
             "voc_mon_an_8ea56c76"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -307,39 +278,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Cho em hỏi cao lầu và mì Quảng khác nhau ở thành phần nào ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn biết khẩu phần trước khi chọn món ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Chọn câu tự nhiên để trao đổi với quán về “món ăn”.",
+            "promptVi": "Thực đơn ghi cao lầu ở mục món ăn và trà đá ở mục đồ uống. Alex muốn gọi món ăn trước. Nói gì?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Cao lầu là món ăn đặc trưng của Hội An ạ."
+                "textVi": "Cho em một ly trà đá trước ạ."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Chị mang thực đơn đồ uống ra trước nhé."
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Cho em một phần cao lầu trước ạ."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Cao lầu là món ăn đặc trưng của Hội An ạ.",
-            "feedbackVi": "Câu đúng dùng “món ăn” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "correctOptionId": "o3",
+            "answerVi": "Cho em một phần cao lầu trước ạ.",
+            "feedbackVi": "“Một phần cao lầu” gọi món ăn."
           },
           "vocabRefs": [
             "voc_dac_san_a9d0490a",
@@ -348,8 +306,8 @@
             "voc_nguyen_lieu_5bec269b"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -376,39 +334,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Cho em hỏi cao lầu và mì Quảng khác nhau ở thành phần nào ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn biết khẩu phần trước khi chọn món ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Khi gọi món, bạn nói câu nào để diễn đạt “nguyên liệu”?",
+            "promptVi": "Khách chưa biết món cao lầu có những gì. Chọn câu hỏi phù hợp.",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Cao lầu có những nguyên liệu nào vậy ạ."
+                "textVi": "Cao lầu ở quán mình có những nguyên liệu nào vậy chị?"
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Một phần cao lầu giá bao nhiêu vậy chị?"
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Một phần cao lầu có đủ cho hai người không chị?"
               }
             ],
             "correctOptionId": "o1",
-            "answerVi": "Cao lầu có những nguyên liệu nào vậy ạ.",
-            "feedbackVi": "Câu đúng dùng “nguyên liệu” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "answerVi": "Cao lầu ở quán mình có những nguyên liệu nào vậy chị?",
+            "feedbackVi": "Khách hỏi thành phần, chưa hỏi giá hay khẩu phần."
           },
           "vocabRefs": [
             "voc_cao_lau_4044c63a",
@@ -421,8 +366,8 @@
             "voc_khau_phan_d5022c91"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -475,7 +420,7 @@
             },
             {
               "speakerId": "chi_mai",
-              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
+              "textVi": "Ở quán chị, cao lầu có sợi dai, thịt, rau và một ít nước chan. Mì Quảng gà có sợi dẹt, thịt gà, rau và bánh tráng ăn kèm."
             },
             {
               "speakerId": "alex",
@@ -495,11 +440,11 @@
         {
           "id": "P002-S02",
           "type": "IntroSceneSlide",
-          "titleVi": "Tên món và thành phần: Nghe và nhận diện",
-          "learningOutcome": "Hỏi lại thành phần của cao lầu hoặc mì Quảng.",
+          "titleVi": "Đối chiếu cách viết",
+          "learningOutcome": "Nhận diện cách viết trong ví dụ bằng văn bản.",
           "visual": {
             "sceneAssetId": "scene_hoian_eatery",
-            "description": "Bản nháp minh họa cho Tên món và thành phần; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "description": "Lượt trao đổi minh họa bằng văn bản, dùng từ mới của phiên trong bối cảnh.",
             "characters": [
               {
                 "id": "chi_mai",
@@ -518,16 +463,20 @@
           },
           "dialogue": [
             {
+              "speakerId": "chi_mai",
+              "textVi": "Trên thực đơn có “tép”, “thịt” và “lạc”. Từ nào có âm cuối viết bằng -p?"
+            },
+            {
               "speakerId": "alex",
-              "textVi": "Cho em hỏi cao lầu và mì Quảng khác nhau ở thành phần nào ạ?"
+              "textVi": "Từ đó là “tép”. “Thịt” viết với -t và “lạc” viết với -c."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Trên thực đơn có ghi “mì sợi”. Sợi mì này có rắc vừng không ạ?"
             },
             {
               "speakerId": "chi_mai",
-              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn biết khẩu phần trước khi chọn món ạ."
+              "textVi": "Có một ít vừng, quán chị còn gọi là mè."
             }
           ],
           "interaction": null,
@@ -539,11 +488,12 @@
           "audio": null,
           "maxPoints": 0,
           "penaltyOnRetry": 0,
-          "status": "draft_unreviewed"
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_unscored_orthography_example"
         },
         {
           "id": "P002-S03",
-          "type": "ToneVisualizerSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Tên món và thành phần: Phân biệt từ khóa",
           "learningOutcome": "Hỏi lại thành phần của cao lầu hoặc mì Quảng.",
           "visual": {
@@ -565,39 +515,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Cho em hỏi cao lầu và mì Quảng khác nhau ở thành phần nào ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn biết khẩu phần trước khi chọn món ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Ở quán cao lầu, câu nào nhắc đúng đến “bánh đa”?",
+            "promptVi": "Trên đĩa có miếng bánh đa giòn bên cạnh rau. Alex muốn để bánh riêng. Nói thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Cao lầu có thêm bánh đa không ạ."
+                "textVi": "Chị để rau riêng giúp em nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Chị để bánh đa riêng giúp em nhé."
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Chị chan nước dùng riêng giúp em nhé."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Cao lầu có thêm bánh đa không ạ.",
-            "feedbackVi": "Câu đúng dùng “bánh đa” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "correctOptionId": "o2",
+            "answerVi": "Chị để bánh đa riêng giúp em nhé.",
+            "feedbackVi": "Tách bánh đa ra để khách thêm sau."
           },
           "vocabRefs": [
             "voc_mi_soi_f2a6c001",
@@ -606,13 +543,13 @@
             "voc_banh_da_dcabe694"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
           "id": "P002-S04",
-          "type": "PronounMapSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Tên món và thành phần: Chọn đáp lời phù hợp",
           "learningOutcome": "Hỏi lại thành phần của cao lầu hoặc mì Quảng.",
           "visual": {
@@ -634,39 +571,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Cho em hỏi cao lầu và mì Quảng khác nhau ở thành phần nào ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn biết khẩu phần trước khi chọn món ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Câu nào cho thấy thực khách đang hỏi hoặc nói về “đậu phộng”?",
+            "promptVi": "Khách muốn biết mì Quảng có đậu phộng trước khi gọi. Hỏi thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Cao lầu có thêm đậu phộng không ạ."
+                "textVi": "Mì Quảng ở đây có rắc hành phi không ạ?"
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Mì Quảng ở đây có ăn kèm rau không ạ?"
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Mì Quảng ở đây có rắc đậu phộng không ạ?"
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Cao lầu có thêm đậu phộng không ạ.",
-            "feedbackVi": "Câu đúng dùng “đậu phộng” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "correctOptionId": "o3",
+            "answerVi": "Mì Quảng ở đây có rắc đậu phộng không ạ?",
+            "feedbackVi": "Câu hỏi xác định món này có đậu phộng hay không."
           },
           "vocabRefs": [
             "voc_soi_mi_c7d72e6b",
@@ -675,8 +599,8 @@
             "voc_dau_phong_a34c0562"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -703,39 +627,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Cho em hỏi cao lầu và mì Quảng khác nhau ở thành phần nào ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn biết khẩu phần trước khi chọn món ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Chọn câu tự nhiên để trao đổi với quán về “lạc”.",
+            "promptVi": "Thực đơn ghi “lạc rang”. Khách quen cách gọi “đậu phộng”. Câu nào xác nhận đúng?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Cao lầu có thêm lạc không ạ."
+                "textVi": "Lạc rang ở đây là đậu phộng rang phải không ạ?"
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Lạc rang ở đây là mè rang phải không ạ?"
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Lạc rang ở đây là hành phi phải không ạ?"
               }
             ],
             "correctOptionId": "o1",
-            "answerVi": "Cao lầu có thêm lạc không ạ.",
-            "feedbackVi": "Câu đúng dùng “lạc” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "answerVi": "Lạc rang ở đây là đậu phộng rang phải không ạ?",
+            "feedbackVi": "“Lạc” và “đậu phộng” là hai cách gọi cùng một loại hạt."
           },
           "vocabRefs": [
             "voc_banh_trang_2322348c",
@@ -744,8 +655,8 @@
             "voc_lac_5f0b2647"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -772,39 +683,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Cho em hỏi cao lầu và mì Quảng khác nhau ở thành phần nào ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Cao lầu có sợi mì, rau và nước chan; mì Quảng thường có nhiều nguyên liệu khác nhau."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn biết khẩu phần trước khi chọn món ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Khi gọi món, bạn nói câu nào để diễn đạt “mè”?",
+            "promptVi": "Khách muốn bỏ mè nhưng vẫn ăn đậu phộng. Nói thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Cao lầu có thêm mè không ạ."
+                "textVi": "Chị đừng rắc đậu phộng, mè cứ để như thường ạ."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Chị đừng rắc mè, đậu phộng cứ để như thường ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Chị bỏ cả mè lẫn đậu phộng giúp em nhé."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Cao lầu có thêm mè không ạ.",
-            "feedbackVi": "Câu đúng dùng “mè” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "correctOptionId": "o2",
+            "answerVi": "Chị đừng rắc mè, đậu phộng cứ để như thường ạ.",
+            "feedbackVi": "Chỉ thay đổi phần mè."
           },
           "vocabRefs": [
             "voc_mi_soi_f2a6c001",
@@ -817,8 +715,8 @@
             "voc_vung_5cf0738d"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -871,7 +769,7 @@
             },
             {
               "speakerId": "chi_mai",
-              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
+              "textVi": "Sợi mì dai, miếng bánh tráng ăn kèm giòn, còn nước chan có vị đậm đà."
             },
             {
               "speakerId": "alex",
@@ -891,11 +789,11 @@
         {
           "id": "P003-S02",
           "type": "IntroSceneSlide",
-          "titleVi": "Mùi vị và kết cấu: Nghe và nhận diện",
-          "learningOutcome": "Mô tả kết cấu và mùi vị của món ăn.",
+          "titleVi": "Đọc thêm một lượt trao đổi",
+          "learningOutcome": "Nhận diện từ của phiên trong một lượt trao đổi khác.",
           "visual": {
             "sceneAssetId": "scene_hoian_eatery",
-            "description": "Bản nháp minh họa cho Mùi vị và kết cấu; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "description": "Lượt trao đổi minh họa bằng văn bản, dùng từ mới của phiên trong bối cảnh.",
             "characters": [
               {
                 "id": "chi_mai",
@@ -915,15 +813,11 @@
           "dialogue": [
             {
               "speakerId": "alex",
-              "textVi": "Món cao lầu này có vị và kết cấu như thế nào ạ?"
+              "textVi": "Quán có rau cải, rau diếp hay rau răm ăn kèm không ạ?"
             },
             {
               "speakerId": "chi_mai",
-              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Nghe hấp dẫn quá, em muốn thử một phần ạ."
+              "textVi": "Hôm nay chị có rau diếp, còn gọi là xà lách. Rau răm để riêng, còn rau cải đã hết."
             }
           ],
           "interaction": null,
@@ -935,11 +829,12 @@
           "audio": null,
           "maxPoints": 0,
           "penaltyOnRetry": 0,
-          "status": "draft_unreviewed"
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
         },
         {
           "id": "P003-S03",
-          "type": "ToneVisualizerSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Mùi vị và kết cấu: Phân biệt từ khóa",
           "learningOutcome": "Mô tả kết cấu và mùi vị của món ăn.",
           "visual": {
@@ -961,39 +856,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Món cao lầu này có vị và kết cấu như thế nào ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Nghe hấp dẫn quá, em muốn thử một phần ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Ở quán cao lầu, câu nào nhắc đúng đến “ngò gai”?",
+            "promptVi": "Alex nhìn đĩa rau có ngò gai và rau sống khác. Alex muốn thêm riêng ngò gai. Nói gì?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Món này có ngò gai không ạ."
+                "textVi": "Chị bỏ ngò gai và thêm các loại rau khác nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Chị cho em xin thêm hành phi ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Chị cho em xin thêm một ít ngò gai ạ."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Món này có ngò gai không ạ.",
-            "feedbackVi": "Câu đúng dùng “ngò gai” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "correctOptionId": "o3",
+            "answerVi": "Chị cho em xin thêm một ít ngò gai ạ.",
+            "feedbackVi": "Lời gọi chỉ thêm ngò gai."
           },
           "vocabRefs": [
             "voc_rau_cai_b0a6ef32",
@@ -1002,13 +884,13 @@
             "voc_rau_ram_499a7919"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
           "id": "P003-S04",
-          "type": "PronounMapSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Mùi vị và kết cấu: Chọn đáp lời phù hợp",
           "learningOutcome": "Mô tả kết cấu và mùi vị của món ăn.",
           "visual": {
@@ -1030,39 +912,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Món cao lầu này có vị và kết cấu như thế nào ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Nghe hấp dẫn quá, em muốn thử một phần ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Câu nào cho thấy thực khách đang hỏi hoặc nói về “hành phi”?",
+            "promptVi": "Khách thích hành phi giòn nhưng không muốn hành trộn sẵn vào món. Nói thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Món này có hành phi không ạ."
+                "textVi": "Chị để hành phi riêng giúp em nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Chị bỏ hẳn hành phi giúp em nhé."
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Chị trộn thêm hành phi vào tô giúp em nhé."
               }
             ],
             "correctOptionId": "o1",
-            "answerVi": "Món này có hành phi không ạ.",
-            "feedbackVi": "Câu đúng dùng “hành phi” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "answerVi": "Chị để hành phi riêng giúp em nhé.",
+            "feedbackVi": "Để riêng cho khách tự thêm khi ăn."
           },
           "vocabRefs": [
             "voc_rau_diep_379bc565",
@@ -1071,8 +940,8 @@
             "voc_ngo_gai_e1a7310f"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1099,39 +968,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Món cao lầu này có vị và kết cấu như thế nào ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Nghe hấp dẫn quá, em muốn thử một phần ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Chọn câu tự nhiên để trao đổi với quán về “tóp mỡ”.",
+            "promptVi": "Khách muốn thêm tóp mỡ giòn nhưng giữ nguyên phần thịt. Chọn lời nhờ.",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Món này có tóp mỡ không ạ."
+                "textVi": "Chị thay hết thịt bằng tóp mỡ giúp em nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Chị thêm một ít tóp mỡ, phần thịt cứ giữ nguyên ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Chị thêm thịt, bỏ phần tóp mỡ giúp em nhé."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Món này có tóp mỡ không ạ.",
-            "feedbackVi": "Câu đúng dùng “tóp mỡ” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "correctOptionId": "o2",
+            "answerVi": "Chị thêm một ít tóp mỡ, phần thịt cứ giữ nguyên ạ.",
+            "feedbackVi": "Chỉ thêm tóp mỡ, giữ phần thịt như cũ."
           },
           "vocabRefs": [
             "voc_xa_lach_86402f4b",
@@ -1140,8 +996,8 @@
             "voc_hanh_phi_891a8678"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1168,39 +1024,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Món cao lầu này có vị và kết cấu như thế nào ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Nghe hấp dẫn quá, em muốn thử một phần ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Khi gọi món, bạn nói câu nào để diễn đạt “thịt heo”?",
+            "promptVi": "Khách thấy có mì Quảng gà và mì Quảng heo. Khách muốn thịt heo. Gọi món thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Món này có thịt heo không ạ."
+                "textVi": "Cho em một phần mì Quảng gà ạ."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Cho em mì Quảng không có thịt ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Cho em một phần mì Quảng thịt heo ạ."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Món này có thịt heo không ạ.",
-            "feedbackVi": "Câu đúng dùng “thịt heo” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "correctOptionId": "o3",
+            "answerVi": "Cho em một phần mì Quảng thịt heo ạ.",
+            "feedbackVi": "Tên món cần nói rõ thịt heo."
           },
           "vocabRefs": [
             "voc_rau_cai_b0a6ef32",
@@ -1213,8 +1056,8 @@
             "voc_thit_heo_3bc3b0c2"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -1267,7 +1110,7 @@
             },
             {
               "speakerId": "chi_mai",
-              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
+              "textVi": "Sợi mì dai, miếng bánh tráng ăn kèm giòn, còn nước chan có vị đậm đà."
             },
             {
               "speakerId": "alex",
@@ -1287,11 +1130,11 @@
         {
           "id": "P004-S02",
           "type": "IntroSceneSlide",
-          "titleVi": "Mùi vị và kết cấu: Nghe và nhận diện",
-          "learningOutcome": "Chọn món theo mô tả về độ giòn, dai và nước chan.",
+          "titleVi": "Đọc thêm một lượt trao đổi",
+          "learningOutcome": "Nhận diện từ của phiên trong một lượt trao đổi khác.",
           "visual": {
             "sceneAssetId": "scene_hoian_eatery",
-            "description": "Bản nháp minh họa cho Mùi vị và kết cấu; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "description": "Lượt trao đổi minh họa bằng văn bản, dùng từ mới của phiên trong bối cảnh.",
             "characters": [
               {
                 "id": "chi_mai",
@@ -1311,15 +1154,11 @@
           "dialogue": [
             {
               "speakerId": "alex",
-              "textVi": "Món cao lầu này có vị và kết cấu như thế nào ạ?"
+              "textVi": "Em thích tôm nhưng không ăn trứng cút. Quán có món nào hợp khẩu vị của em không ạ?"
             },
             {
               "speakerId": "chi_mai",
-              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Nghe hấp dẫn quá, em muốn thử một phần ạ."
+              "textVi": "Có mì Quảng tôm. Chị hỏi bếp xem có thể để trứng riêng không nhé."
             }
           ],
           "interaction": null,
@@ -1331,11 +1170,12 @@
           "audio": null,
           "maxPoints": 0,
           "penaltyOnRetry": 0,
-          "status": "draft_unreviewed"
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
         },
         {
           "id": "P004-S03",
-          "type": "ToneVisualizerSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Mùi vị và kết cấu: Phân biệt từ khóa",
           "learningOutcome": "Chọn món theo mô tả về độ giòn, dai và nước chan.",
           "visual": {
@@ -1357,39 +1197,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Món cao lầu này có vị và kết cấu như thế nào ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Nghe hấp dẫn quá, em muốn thử một phần ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Ở quán cao lầu, câu nào nhắc đúng đến “nước lèo”?",
+            "promptVi": "Một quán gọi phần nước chan là “nước lèo”. Khách muốn xin thêm một chút. Nói thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Cao lầu dùng nước lèo hay không ạ."
+                "textVi": "Chị cho em xin thêm một ít nước lèo được không ạ?"
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Chị cho em xin thêm một ít nước mắm được không ạ?"
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Chị cho em xin thêm một ly nước lọc được không ạ?"
               }
             ],
             "correctOptionId": "o1",
-            "answerVi": "Cao lầu dùng nước lèo hay không ạ.",
-            "feedbackVi": "Câu đúng dùng “nước lèo” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "answerVi": "Chị cho em xin thêm một ít nước lèo được không ạ?",
+            "feedbackVi": "Gọi đúng tên trên thực đơn của quán."
           },
           "vocabRefs": [
             "voc_thit_lon_a3c6f6f7",
@@ -1398,13 +1225,13 @@
             "voc_trung_cut_f254400a"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
           "id": "P004-S04",
-          "type": "PronounMapSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Mùi vị và kết cấu: Chọn đáp lời phù hợp",
           "learningOutcome": "Chọn món theo mô tả về độ giòn, dai và nước chan.",
           "visual": {
@@ -1426,39 +1253,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Món cao lầu này có vị và kết cấu như thế nào ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Nghe hấp dẫn quá, em muốn thử một phần ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Câu nào cho thấy thực khách đang hỏi hoặc nói về “nước xốt”?",
+            "promptVi": "Món mẫu có tô mì và chén nước xốt để bên ngoài. Khách chưa muốn trộn lúc bưng ra. Nói gì?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Cao lầu dùng nước xốt hay không ạ."
+                "textVi": "Chị rưới hết nước xốt vào tô giúp em nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Chị để nước xốt riêng giúp em nhé."
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Chị bỏ chén nước xốt giúp em nhé."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Cao lầu dùng nước xốt hay không ạ.",
-            "feedbackVi": "Câu đúng dùng “nước xốt” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "correctOptionId": "o2",
+            "answerVi": "Chị để nước xốt riêng giúp em nhé.",
+            "feedbackVi": "Khách muốn phần xốt riêng để tự thêm."
           },
           "vocabRefs": [
             "voc_hop_khau_vi_a504a1d8",
@@ -1467,8 +1281,8 @@
             "voc_nuoc_chan_cdc6d39f"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1495,39 +1309,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Món cao lầu này có vị và kết cấu như thế nào ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Nghe hấp dẫn quá, em muốn thử một phần ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Chọn câu tự nhiên để trao đổi với quán về “nước sốt”.",
+            "promptVi": "Bảng ghi “nước sốt cay”, còn phiếu gọi món ghi “nước xốt cay”. Alex chỉ muốn xác nhận hai cách viết. Hỏi sao?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Cao lầu dùng nước sốt hay không ạ."
+                "textVi": "Hai chỗ này đều ghi nước lèo phải không ạ?"
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Em muốn đổi cả hai sang nước lọc được không ạ?"
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Nước sốt cay trên bảng và nước xốt cay trên phiếu là cùng một loại phải không ạ?"
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Cao lầu dùng nước sốt hay không ạ.",
-            "feedbackVi": "Câu đúng dùng “nước sốt” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "correctOptionId": "o3",
+            "answerVi": "Nước sốt cay trên bảng và nước xốt cay trên phiếu là cùng một loại phải không ạ?",
+            "feedbackVi": "Hai cách viết vẫn chỉ cùng phần sốt trong cảnh này."
           },
           "vocabRefs": [
             "voc_tom_baee0c48",
@@ -1536,8 +1337,8 @@
             "voc_nuoc_leo_c778e750"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1564,39 +1365,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Món cao lầu này có vị và kết cấu như thế nào ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Sợi mì dai, phần topping có thể giòn, nước chan đậm đà vừa phải."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Nghe hấp dẫn quá, em muốn thử một phần ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Khi gọi món, bạn nói câu nào để diễn đạt “thịt lợn”?",
+            "promptVi": "Khách quen nói “thịt lợn”, thực đơn dùng “thịt heo”. Câu nào giữ đúng nghĩa?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Cao lầu có thịt lợn không ạ."
+                "textVi": "Thịt heo trong món này là thịt lợn phải không ạ?"
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Thịt heo trong món này là thịt gà phải không ạ?"
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Thịt heo trong món này là thịt bò phải không ạ?"
               }
             ],
             "correctOptionId": "o1",
-            "answerVi": "Cao lầu có thịt lợn không ạ.",
-            "feedbackVi": "Câu đúng dùng “thịt lợn” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "answerVi": "Thịt heo trong món này là thịt lợn phải không ạ?",
+            "feedbackVi": "“Thịt lợn” và “thịt heo” cùng chỉ thịt của một loại vật nuôi."
           },
           "vocabRefs": [
             "voc_thit_lon_a3c6f6f7",
@@ -1609,8 +1397,8 @@
             "voc_nuoc_sot_416a6675"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -1663,7 +1451,7 @@
             },
             {
               "speakerId": "chi_mai",
-              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
+              "textVi": "Chị gợi ý cao lầu. Chị có thể để gia vị riêng để em tự nêm."
             },
             {
               "speakerId": "alex",
@@ -1683,11 +1471,11 @@
         {
           "id": "P005-S02",
           "type": "IntroSceneSlide",
-          "titleVi": "Sở thích và không thích: Nghe và nhận diện",
-          "learningOutcome": "Nói món mình thích và giải thích khẩu vị.",
+          "titleVi": "Đọc thêm một lượt trao đổi",
+          "learningOutcome": "Nhận diện từ của phiên trong một lượt trao đổi khác.",
           "visual": {
             "sceneAssetId": "scene_hoian_eatery",
-            "description": "Bản nháp minh họa cho Sở thích và không thích; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "description": "Lượt trao đổi minh họa bằng văn bản, dùng từ mới của phiên trong bối cảnh.",
             "characters": [
               {
                 "id": "chi_mai",
@@ -1707,15 +1495,11 @@
           "dialogue": [
             {
               "speakerId": "alex",
-              "textVi": "Em thích món không quá cay và có vị thanh. Quán có gợi ý nào không ạ?"
+              "textVi": "Em thích sợi mì dai và rau ăn sần sật. Món nào có vị nhẹ hơn ạ?"
             },
             {
               "speakerId": "chi_mai",
-              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em không thích món quá mặn, nên chị giúp em nói rõ với bếp nhé."
+              "textVi": "Món đầu có miếng thịt mỡ màng, còn món thứ hai ăn với rau thơm nên có vị thanh mát hơn."
             }
           ],
           "interaction": null,
@@ -1727,11 +1511,12 @@
           "audio": null,
           "maxPoints": 0,
           "penaltyOnRetry": 0,
-          "status": "draft_unreviewed"
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
         },
         {
           "id": "P005-S03",
-          "type": "ToneVisualizerSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Sở thích và không thích: Phân biệt từ khóa",
           "learningOutcome": "Nói món mình thích và giải thích khẩu vị.",
           "visual": {
@@ -1753,39 +1538,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em thích món không quá cay và có vị thanh. Quán có gợi ý nào không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em không thích món quá mặn, nên chị giúp em nói rõ với bếp nhé."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Ở quán cao lầu, câu nào nhắc đúng đến “đậm đà”?",
+            "promptVi": "Quán có nước chan vị nhẹ và nước chan đậm đà. Alex muốn vị đậm hơn. Nói gì?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em thích món đậm đà ạ."
+                "textVi": "Em thích nước chan nhạt hơn một chút ạ."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Em thích nước chan đậm đà hơn một chút ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Em muốn phần gia vị cay hơn một chút ạ."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Em thích món đậm đà ạ.",
-            "feedbackVi": "Câu đúng dùng “đậm đà” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "correctOptionId": "o2",
+            "answerVi": "Em thích nước chan đậm đà hơn một chút ạ.",
+            "feedbackVi": "Khách muốn vị đậm hơn, chưa nói tới độ cay."
           },
           "vocabRefs": [
             "voc_gion_a3180449",
@@ -1794,13 +1566,13 @@
             "voc_san_sat_60052647"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
           "id": "P005-S04",
-          "type": "PronounMapSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Sở thích và không thích: Chọn đáp lời phù hợp",
           "learningOutcome": "Nói món mình thích và giải thích khẩu vị.",
           "visual": {
@@ -1822,39 +1594,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em thích món không quá cay và có vị thanh. Quán có gợi ý nào không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em không thích món quá mặn, nên chị giúp em nói rõ với bếp nhé."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Câu nào cho thấy thực khách đang hỏi hoặc nói về “chua ngọt”?",
+            "promptVi": "Trên thực đơn có nước chấm chua ngọt và nước chấm cay. Khách muốn chua ngọt, để riêng. Dặn gì?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em thích món chua ngọt ạ."
+                "textVi": "Chị chan nước chấm chua ngọt vào tô luôn nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Chị để nước chấm cay riêng giúp em nhé."
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Chị cho em nước chấm chua ngọt để riêng nhé."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Em thích món chua ngọt ạ.",
-            "feedbackVi": "Câu đúng dùng “chua ngọt” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "correctOptionId": "o3",
+            "answerVi": "Chị cho em nước chấm chua ngọt để riêng nhé.",
+            "feedbackVi": "Giữ cả loại nước chấm và yêu cầu để riêng."
           },
           "vocabRefs": [
             "voc_bui_7cb67dc7",
@@ -1863,8 +1622,8 @@
             "voc_mo_mang_e12d15f3"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1891,39 +1650,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em thích món không quá cay và có vị thanh. Quán có gợi ý nào không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em không thích món quá mặn, nên chị giúp em nói rõ với bếp nhé."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Chọn câu tự nhiên để trao đổi với quán về “giòn”.",
+            "promptVi": "Khách không thích bánh mềm. Quán có bánh nướng giòn và bánh hấp mềm. Chọn lời gọi.",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em thích món giòn ạ."
+                "textVi": "Em lấy bánh nướng giòn ạ."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Em lấy bánh hấp mềm ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Cho em một phần mỗi loại bánh ạ."
               }
             ],
             "correctOptionId": "o1",
-            "answerVi": "Em thích món giòn ạ.",
-            "feedbackVi": "Câu đúng dùng “giòn” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "answerVi": "Em lấy bánh nướng giòn ạ.",
+            "feedbackVi": "Bánh nướng đúng kết cấu khách thích."
           },
           "vocabRefs": [
             "voc_dai_f44f3b2d",
@@ -1932,8 +1678,8 @@
             "voc_thanh_mat_78ea50c0"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1960,39 +1706,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em thích món không quá cay và có vị thanh. Quán có gợi ý nào không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em không thích món quá mặn, nên chị giúp em nói rõ với bếp nhé."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Khi gọi món, bạn nói câu nào để diễn đạt “bùi”?",
+            "promptVi": "Alex ăn thử một miếng đậu rang, thấy có vị bùi. Câu nào tả đúng cảm nhận?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em thích món bùi ạ."
+                "textVi": "Miếng đậu này chua quá ạ."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Miếng đậu này ăn bùi lắm ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Miếng đậu này cay quá ạ."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Em thích món bùi ạ.",
-            "feedbackVi": "Câu đúng dùng “bùi” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "correctOptionId": "o2",
+            "answerVi": "Miếng đậu này ăn bùi lắm ạ.",
+            "feedbackVi": "“Bùi” là cảm nhận Alex dùng để tả vị đậu."
           },
           "vocabRefs": [
             "voc_gion_a3180449",
@@ -2005,8 +1738,8 @@
             "voc_chua_ngot_15ef29ae"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -2059,7 +1792,7 @@
             },
             {
               "speakerId": "chi_mai",
-              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
+              "textVi": "Chị gợi ý cao lầu. Chị có thể để gia vị riêng để em tự nêm."
             },
             {
               "speakerId": "alex",
@@ -2079,11 +1812,11 @@
         {
           "id": "P006-S02",
           "type": "IntroSceneSlide",
-          "titleVi": "Sở thích và không thích: Nghe và nhận diện",
-          "learningOutcome": "Nói món mình không thích dựa trên mùi vị.",
+          "titleVi": "Đọc thêm một lượt trao đổi",
+          "learningOutcome": "Nhận diện từ của phiên trong một lượt trao đổi khác.",
           "visual": {
             "sceneAssetId": "scene_hoian_eatery",
-            "description": "Bản nháp minh họa cho Sở thích và không thích; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "description": "Lượt trao đổi minh họa bằng văn bản, dùng từ mới của phiên trong bối cảnh.",
             "characters": [
               {
                 "id": "chi_mai",
@@ -2103,15 +1836,11 @@
           "dialogue": [
             {
               "speakerId": "alex",
-              "textVi": "Em thích món không quá cay và có vị thanh. Quán có gợi ý nào không ạ?"
+              "textVi": "Hương vị món này thế nào chị? Em không quen vị cay."
             },
             {
               "speakerId": "chi_mai",
-              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em không thích món quá mặn, nên chị giúp em nói rõ với bếp nhé."
+              "textVi": "Món này có mùi vị đậm, nước chan mặn mà. Ớt chị để riêng nhé."
             }
           ],
           "interaction": null,
@@ -2123,11 +1852,12 @@
           "audio": null,
           "maxPoints": 0,
           "penaltyOnRetry": 0,
-          "status": "draft_unreviewed"
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
         },
         {
           "id": "P006-S03",
-          "type": "ToneVisualizerSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Sở thích và không thích: Phân biệt từ khóa",
           "learningOutcome": "Nói món mình không thích dựa trên mùi vị.",
           "visual": {
@@ -2149,39 +1879,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em thích món không quá cay và có vị thanh. Quán có gợi ý nào không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em không thích món quá mặn, nên chị giúp em nói rõ với bếp nhé."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Ở quán cao lầu, câu nào nhắc đúng đến “vị ngọt”?",
+            "promptVi": "Alex muốn đồ uống hơi ngọt, không ngọt gắt. Chọn lời dặn.",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em thích món có vị ngọt vừa phải ạ."
+                "textVi": "Em muốn đồ uống ngọt đậm ạ."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Em muốn đồ uống không thêm đường ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Em muốn đồ uống có vị ngọt nhẹ thôi ạ."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Em thích món có vị ngọt vừa phải ạ.",
-            "feedbackVi": "Câu đúng dùng “vị ngọt” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "correctOptionId": "o3",
+            "answerVi": "Em muốn đồ uống có vị ngọt nhẹ thôi ạ.",
+            "feedbackVi": "“Ngọt nhẹ” giữ chút vị ngọt."
           },
           "vocabRefs": [
             "voc_man_ma_d25c5036",
@@ -2190,13 +1907,13 @@
             "voc_huong_vi_353cc0f2"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
           "id": "P006-S04",
-          "type": "PronounMapSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Sở thích và không thích: Chọn đáp lời phù hợp",
           "learningOutcome": "Nói món mình không thích dựa trên mùi vị.",
           "visual": {
@@ -2218,39 +1935,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em thích món không quá cay và có vị thanh. Quán có gợi ý nào không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em không thích món quá mặn, nên chị giúp em nói rõ với bếp nhé."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Câu nào cho thấy thực khách đang hỏi hoặc nói về “mặn mà”?",
+            "promptVi": "Sau khi ăn, Alex thích vị đậm và hơi mặn của món này. Câu nào tả đúng?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em thích món đậm đà, mặn mà ạ."
+                "textVi": "Món này đậm đà, vị mặn vừa với em ạ."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Món này nhạt quá, em muốn thêm muối ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Món này ngọt quá, em không ăn được ạ."
               }
             ],
             "correctOptionId": "o1",
-            "answerVi": "Em thích món đậm đà, mặn mà ạ.",
-            "feedbackVi": "Câu đúng dùng “mặn mà” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "answerVi": "Món này đậm đà, vị mặn vừa với em ạ.",
+            "feedbackVi": "Giữ cả vị đậm và lượng mặn vừa khẩu vị."
           },
           "vocabRefs": [
             "voc_ngot_thanh_7f80d31a",
@@ -2259,8 +1963,8 @@
             "voc_mui_vi_ba56c50d"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -2287,39 +1991,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em thích món không quá cay và có vị thanh. Quán có gợi ý nào không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em không thích món quá mặn, nên chị giúp em nói rõ với bếp nhé."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Chọn câu tự nhiên để trao đổi với quán về “ngọt thanh”.",
+            "promptVi": "Hai món tráng miệng được tả là “ngọt thanh” và “ngọt đậm”. Alex muốn món đầu vì thích vị nhẹ. Chọn câu nói.",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em thích món ngọt thanh ạ."
+                "textVi": "Em chọn món ngọt đậm ạ."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Em chọn món ngọt thanh ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Em chọn món không ngọt chút nào ạ."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Em thích món ngọt thanh ạ.",
-            "feedbackVi": "Câu đúng dùng “ngọt thanh” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "correctOptionId": "o2",
+            "answerVi": "Em chọn món ngọt thanh ạ.",
+            "feedbackVi": "“Ngọt thanh” vẫn có vị ngọt, nhưng nhẹ."
           },
           "vocabRefs": [
             "voc_thom_ngon_085778bb",
@@ -2328,8 +2019,8 @@
             "voc_mui_thom_9fe1c3e8"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -2356,39 +2047,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em thích món không quá cay và có vị thanh. Quán có gợi ý nào không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Em gợi ý cao lầu; mình có thể điều chỉnh phần gia vị theo khẩu vị."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em không thích món quá mặn, nên chị giúp em nói rõ với bếp nhé."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Khi gọi món, bạn nói câu nào để diễn đạt “thơm ngon”?",
+            "promptVi": "Khách thích cả mùi lẫn vị của món. Nói câu khen nào hợp?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em thích món thơm ngon ạ."
+                "textVi": "Món này đẹp mắt nhưng vị hơi nhạt ạ."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Món này vị ngon nhưng em không thích mùi ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Món này thơm ngon quá chị ạ."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Em thích món thơm ngon ạ.",
-            "feedbackVi": "Câu đúng dùng “thơm ngon” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "correctOptionId": "o3",
+            "answerVi": "Món này thơm ngon quá chị ạ.",
+            "feedbackVi": "“Thơm ngon” khen cả mùi thơm và vị ngon."
           },
           "vocabRefs": [
             "voc_man_ma_d25c5036",
@@ -2401,8 +2079,8 @@
             "voc_vi_ngot_6abd9168"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -2452,15 +2130,15 @@
           "dialogue": [
             {
               "speakerId": "alex",
-              "textVi": "Em ăn chay và bị dị ứng đậu phộng. Quán có thể đổi thành phần này không ạ?"
+              "textVi": "Em ăn chay và bị dị ứng đậu phộng. Chị kiểm tra giúp em thành phần và xem bếp có dùng chung dụng cụ với đậu phộng không ạ?"
             },
             {
               "speakerId": "chi_mai",
-              "textVi": "Được, chị sẽ báo bếp bỏ đậu phộng và tư vấn món ăn kèm phù hợp."
+              "textVi": "Để chị hỏi bếp. Bỏ đậu phộng trên mặt tô chưa đủ nếu bếp dùng chung dụng cụ."
             },
             {
               "speakerId": "alex",
-              "textVi": "Cảm ơn chị, em muốn xác nhận lại món trước khi gọi ạ."
+              "textVi": "Cảm ơn chị. Nếu chưa kiểm tra được, em sẽ không gọi món đó ạ."
             }
           ],
           "interaction": null,
@@ -2476,11 +2154,11 @@
         {
           "id": "P007-S02",
           "type": "IntroSceneSlide",
-          "titleVi": "Yêu cầu thay đổi món: Nghe và nhận diện",
-          "learningOutcome": "Đề nghị thay đổi món khi ăn chay, dị ứng hoặc kiêng một thành phần.",
+          "titleVi": "Đọc thêm một lượt trao đổi",
+          "learningOutcome": "Nhận diện từ của phiên trong một lượt trao đổi khác.",
           "visual": {
             "sceneAssetId": "scene_hoian_eatery",
-            "description": "Bản nháp minh họa cho Yêu cầu thay đổi món; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "description": "Lượt trao đổi minh họa bằng văn bản, dùng từ mới của phiên trong bối cảnh.",
             "characters": [
               {
                 "id": "chi_mai",
@@ -2500,15 +2178,11 @@
           "dialogue": [
             {
               "speakerId": "alex",
-              "textVi": "Em ăn chay và bị dị ứng đậu phộng. Quán có thể đổi thành phần này không ạ?"
+              "textVi": "Em kiêng đồ quá mặn và muốn tránh lạc. Chị gợi ý món khác giúp em nhé."
             },
             {
               "speakerId": "chi_mai",
-              "textVi": "Được, chị sẽ báo bếp bỏ đậu phộng và tư vấn món ăn kèm phù hợp."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Cảm ơn chị, em muốn xác nhận lại món trước khi gọi ạ."
+              "textVi": "Chị sẽ hỏi bếp món nào có vị mặn nhẹ và kiểm tra xem món đó có lạc không."
             }
           ],
           "interaction": null,
@@ -2520,11 +2194,12 @@
           "audio": null,
           "maxPoints": 0,
           "penaltyOnRetry": 0,
-          "status": "draft_unreviewed"
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
         },
         {
           "id": "P007-S03",
-          "type": "ToneVisualizerSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Yêu cầu thay đổi món: Phân biệt từ khóa",
           "learningOutcome": "Đề nghị thay đổi món khi ăn chay, dị ứng hoặc kiêng một thành phần.",
           "visual": {
@@ -2546,39 +2221,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em ăn chay và bị dị ứng đậu phộng. Quán có thể đổi thành phần này không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Được, chị sẽ báo bếp bỏ đậu phộng và tư vấn món ăn kèm phù hợp."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Cảm ơn chị, em muốn xác nhận lại món trước khi gọi ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Ở quán cao lầu, câu nào nhắc đúng đến “tránh”?",
+            "promptVi": "Khách bị dị ứng đậu phộng. Người bán chưa biết bếp dùng chung dụng cụ hay không. Khách nên nói gì?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em muốn tránh đậu phộng vì bị dị ứng ạ."
+                "textVi": "Chị hỏi bếp giúp em có dùng chung dụng cụ với đậu phộng không ạ?"
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Chị chỉ cần bỏ đậu phộng trên mặt tô là được ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Em ăn thử một ít rồi xem có sao không ạ."
               }
             ],
             "correctOptionId": "o1",
-            "answerVi": "Em muốn tránh đậu phộng vì bị dị ứng ạ.",
-            "feedbackVi": "Câu đúng dùng “tránh” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "answerVi": "Chị hỏi bếp giúp em có dùng chung dụng cụ với đậu phộng không ạ?",
+            "feedbackVi": "Cần kiểm tra cả nguy cơ tiếp xúc từ dụng cụ dùng chung. Nếu quán chưa xác nhận được, khách có thể chọn không gọi món."
           },
           "vocabRefs": [
             "voc_vi_chua_9c475f97",
@@ -2587,13 +2249,13 @@
             "voc_khong_thich_0bbf4bc9"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
           "id": "P007-S04",
-          "type": "PronounMapSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Yêu cầu thay đổi món: Chọn đáp lời phù hợp",
           "learningOutcome": "Đề nghị thay đổi món khi ăn chay, dị ứng hoặc kiêng một thành phần.",
           "visual": {
@@ -2615,39 +2277,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em ăn chay và bị dị ứng đậu phộng. Quán có thể đổi thành phần này không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Được, chị sẽ báo bếp bỏ đậu phộng và tư vấn món ăn kèm phù hợp."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Cảm ơn chị, em muốn xác nhận lại món trước khi gọi ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Câu nào cho thấy thực khách đang hỏi hoặc nói về “vị chua”?",
+            "promptVi": "Quán có phần chanh ăn kèm. Alex không thích món chua. Dặn thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em muốn món không có vị chua ạ."
+                "textVi": "Em rất thích vị chua. Chị vắt thêm chanh vào tô nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Em không thích vị chua. Chị để chanh riêng giúp em nhé."
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Em không thích vị cay. Chị để ớt riêng nhé."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Em muốn món không có vị chua ạ.",
-            "feedbackVi": "Câu đúng dùng “vị chua” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "correctOptionId": "o2",
+            "answerVi": "Em không thích vị chua. Chị để chanh riêng giúp em nhé.",
+            "feedbackVi": "Để chanh riêng giúp khách tự chọn vị chua."
           },
           "vocabRefs": [
             "voc_vi_man_4f034520",
@@ -2656,8 +2305,8 @@
             "voc_an_chay_3638bdd9"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -2684,39 +2333,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em ăn chay và bị dị ứng đậu phộng. Quán có thể đổi thành phần này không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Được, chị sẽ báo bếp bỏ đậu phộng và tư vấn món ăn kèm phù hợp."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Cảm ơn chị, em muốn xác nhận lại món trước khi gọi ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Chọn câu tự nhiên để trao đổi với quán về “vị mặn”.",
+            "promptVi": "Ở quán bún khác, Alex không thích vị quá mặn. Quán có nước mắm ăn kèm. Nói thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em muốn món không có vị mặn ạ."
+                "textVi": "Em ăn mặn. Chị thêm nước mắm vào tô giúp em nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá món này ạ."
+                "textVi": "Em ăn ít cay. Chị để ớt riêng giúp em nhé."
               },
               {
                 "id": "o3",
-                "textVi": "Cho em một ly nước lọc trước nhé."
+                "textVi": "Em ăn nhạt. Chị để nước mắm riêng giúp em nhé."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Em muốn món không có vị mặn ạ.",
-            "feedbackVi": "Câu đúng dùng “vị mặn” tự nhiên và phù hợp với ngữ cảnh quán cao lầu."
+            "correctOptionId": "o3",
+            "answerVi": "Em ăn nhạt. Chị để nước mắm riêng giúp em nhé.",
+            "feedbackVi": "Chuyển cách nói sở thích sang món mới và yêu cầu để nước mắm riêng."
           },
           "vocabRefs": [
             "voc_an_kem_f058d7de",
@@ -2725,8 +2361,8 @@
             "voc_goi_y_mon_a21e7d1f"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -2755,12 +2391,12 @@
           },
           "dialogue": [
             {
-              "speakerId": "alex",
-              "textVi": "Em đã luyện yêu cầu thay đổi món qua nhiều tình huống."
+              "speakerId": "chi_mai",
+              "textVi": "Ở một quán bún khác, em thích ăn ít cay và muốn hỏi món có đậu phộng không. Tự nói sở thích, hỏi thành phần và nhờ để ớt riêng."
             },
             {
-              "speakerId": "chi_mai",
-              "textVi": "Hãy tự nói lại yêu cầu của em; màn hình này chỉ ghi nhận tổng kết, không chấm điểm."
+              "speakerId": "alex",
+              "textVi": "Gợi ý đối chiếu: Em thích món ít cay. Món này có đậu phộng không ạ? Chị để ớt riêng giúp em nhé."
             }
           ],
           "interaction": null,
@@ -2778,7 +2414,8 @@
           "audio": null,
           "maxPoints": 0,
           "penaltyOnRetry": 0,
-          "status": "draft_unreviewed"
+          "status": "draft_unreviewed",
+          "authoringActivityType": "summary_score_report_only"
         }
       ]
     }

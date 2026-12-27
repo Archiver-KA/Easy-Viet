@@ -1,0 +1,5097 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_hl_l4_karst_geology",
+    "arcId": "arc_halong_bay",
+    "parentId": "node_hl_l3_pearl_farm",
+    "layer": 4,
+    "cefrLevel": "B2",
+    "accessTier": "PRO",
+    "passThresholdPct": 80,
+    "titleVi": "Truyền thuyết & Địa chất Vịnh Hạ Long",
+    "plannedSessions": 16,
+    "plannedSlides": 96,
+    "plannedNewVocabulary": 124,
+    "sceneAssetId": null,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Chưa có bản thu. Sơ đồ, nhật ký và các mẩu kể là tài liệu minh họa. Quan sát, giả thuyết và lời kể được ghi rõ nguồn trong nhiệm vụ.",
+    "visuals": "Mô tả minh họa và vai trong cảnh dùng cho bản thảo; chưa gắn asset.",
+    "vocabulary": "Giữ mã và phiên giới thiệu theo catalog 27.",
+    "assessment": "Câu chọn có đáp án dùng điểm tối đa biên soạn. Tự luyện nói hoặc viết cuối bài dùng đối chiếu với lời mẫu; màn hình tổng kết không chấm điểm.",
+    "runtimeAlignment": "Đã duyệt bản biên soạn tiếng Việt ở cấp node. Còn chờ ánh xạ runtime và kiểm thử tích hợp.",
+    "scope": "Bài phân biệt truyền thuyết Hạ Long, chuyện hư cấu ghi rõ trong thẻ bài tập, mô hình địa chất và quan sát tư liệu. Mô hình hòa tan đá vôi minh họa một cơ chế; không dùng ảnh đơn lẻ để kết luận toàn bộ quá trình hình thành vịnh."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_hl_l4_karst_geology/P001",
+      "theme": "Địa hình và cảnh quan",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện từ chỉ đối tượng quan sát và phạm vi thông tin trong hai hình.",
+      "newVocabIds": [
+        "voc_da_voi_e65aa82a",
+        "voc_voi_7c1e0d2a",
+        "voc_dia_chat_db362616",
+        "voc_dia_hinh_9c40ba2e",
+        "voc_dia_mao_97d848f3",
+        "voc_dia_tang_29149242",
+        "voc_cau_tao_d3059678"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Bản đồ, mặt cắt và lời giới thiệu",
+          "learningOutcome": "Nhận diện từ chỉ đối tượng quan sát và phạm vi thông tin trong hai hình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản đồ nổi của một vùng vịnh minh họa, mặt cắt các lớp và nhãn mẫu đá vôi trong tủ.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Ảnh chụp cho thấy địa hình nhìn từ mặt nước. Mặt cắt bên cạnh minh họa địa tầng của một mô hình, chứ không phải là ảnh chụp bên trong núi."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em sẽ đọc riêng chú thích của ảnh, mặt cắt và mẫu đá."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dia_hinh_9c40ba2e",
+            "voc_dia_tang_29149242"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn nguồn mô tả dáng núi",
+          "learningOutcome": "Nhận diện từ chỉ đối tượng quan sát và phạm vi thông tin trong hai hình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản đồ nổi của một vùng vịnh minh họa, mặt cắt các lớp và nhãn mẫu đá vôi trong tủ. Thẻ đọc: chọn nguồn mô tả dáng núi.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Alex muốn viết về các chỗ cao thấp nhìn thấy trên mặt vịnh trong hình. Tài liệu nào thích hợp nhất để bắt đầu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ảnh cho thấy địa hình nhìn từ mặt nước."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mặt cắt địa tầng ghi cấu tạo bên dưới."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhãn hóa chất của một mẫu vôi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ảnh cho thấy địa hình nhìn từ mặt nước.",
+            "feedbackVi": "Ảnh nhìn từ mặt nước cho thấy dáng địa hình bên ngoài. Mặt cắt phục vụ câu hỏi khác."
+          },
+          "vocabRefs": [
+            "voc_dia_hinh_9c40ba2e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ tên đúng từ phiếu",
+          "learningOutcome": "Nhận diện từ chỉ đối tượng quan sát và phạm vi thông tin trong hai hình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản đồ nổi của một vùng vịnh minh họa, mặt cắt các lớp và nhãn mẫu đá vôi trong tủ. Thẻ đọc: giữ tên đúng từ phiếu.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhãn trong tủ viết “Mẫu đá vôi dùng để quan sát bề mặt”. Cụm nào giữ đúng tên vật mẫu, không nhầm chất vật liệu khác?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "vôi"
+              },
+              {
+                "id": "o2",
+                "textVi": "đá vôi"
+              },
+              {
+                "id": "o3",
+                "textVi": "địa tầng"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "đá vôi",
+            "feedbackVi": "Trên nhãn tên đầy đủ là “đá vôi”. Rút còn “vôi” là đổi tên vật được chỉ."
+          },
+          "vocabRefs": [
+            "voc_da_voi_e65aa82a",
+            "voc_voi_7c1e0d2a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tên cho mặt cắt",
+          "learningOutcome": "Nhận diện từ chỉ đối tượng quan sát và phạm vi thông tin trong hai hình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản đồ nổi của một vùng vịnh minh họa, mặt cắt các lớp và nhãn mẫu đá vôi trong tủ. Thẻ đọc: tên cho mặt cắt.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chú thích nói hình B cho thấy các lớp nối tiếp từ dưới lên, còn hình A là ảnh sống núi. Chọn tiêu đề mô tả đúng nội dung hình B.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bức ảnh địa hình nhìn từ nước"
+              },
+              {
+                "id": "o2",
+                "textVi": "Đường đi giữa các núi"
+              },
+              {
+                "id": "o3",
+                "textVi": "Mặt cắt địa tầng"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mặt cắt địa tầng",
+            "feedbackVi": "“Địa tầng” đưa người đọc tới các lớp trong mặt cắt."
+          },
+          "vocabRefs": [
+            "voc_dia_tang_29149242"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhóm chuyên môn và một chi tiết",
+          "learningOutcome": "Nhận diện từ chỉ đối tượng quan sát và phạm vi thông tin trong hai hình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản đồ nổi của một vùng vịnh minh họa, mặt cắt các lớp và nhãn mẫu đá vôi trong tủ. Thẻ đọc: nhóm chuyên môn và một chi tiết.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ trên bảng ghi “Địa chất”. Dưới thẻ có dòng về cấu tạo, loại đá và mặt cắt. Nếu chỉ muốn dẫn vào một dòng về cấu tạo, Alex nói thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dòng này nói riêng về cấu tạo trong mô hình."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dòng này bao quát toàn bộ địa chất vùng vịnh."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dòng này chỉ viết về phong cảnh nhìn từ thuyền."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dòng này nói riêng về cấu tạo trong mô hình.",
+            "feedbackVi": "Câu chọn đúng một mục thay vì mở rộng ra cả bảng."
+          },
+          "vocabRefs": [
+            "voc_dia_chat_db362616",
+            "voc_cau_tao_d3059678"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thay ảnh nhưng giữ phạm vi",
+          "learningOutcome": "Nhận diện từ chỉ đối tượng quan sát và phạm vi thông tin trong hai hình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bản đồ nổi của một vùng vịnh minh họa, mặt cắt các lớp và nhãn mẫu đá vôi trong tủ. Thẻ đọc: thay ảnh nhưng giữ phạm vi.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tủ chuyển sang ảnh chụp một vũng khác, chỉ cho thấy mặt đất bên ngoài và không có mặt cắt. Chọn lời dẫn mới.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ảnh mới xác nhận toàn bộ địa tầng bên dưới."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ảnh mới cho phép mô tả địa mạo nhìn thấy, chưa cho biết các lớp bên dưới."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ảnh mới chứng minh loại đá dùng để sản xuất vôi."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ảnh mới cho phép mô tả địa mạo nhìn thấy, chưa cho biết các lớp bên dưới.",
+            "feedbackVi": "Ảnh cảnh bề mặt hỗ trợ mô tả hình dạng, chưa đủ để kết luận về phần bên trong hoặc công dụng."
+          },
+          "vocabRefs": [
+            "voc_dia_mao_97d848f3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_hl_l4_karst_geology/P002",
+      "theme": "Địa hình và cảnh quan",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo từ chỉ bộ phận địa hình và phân biệt cấu trúc bên trong với dáng nhìn thấy.",
+      "newVocabIds": [
+        "voc_cau_truc_dia_chat_a3ad9484",
+        "voc_hien_tuong_tu_nhien_0b33aa2d",
+        "voc_nui_da_aba854be",
+        "voc_nui_da_voi_5d0ad15b",
+        "voc_dinh_nui_4c57feea",
+        "voc_chan_nui_66c7b621",
+        "voc_suon_nui_e5f6d20e",
+        "voc_vach_da_c28068d3"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Gắn lại nhãn núi",
+          "learningOutcome": "Tái tạo từ chỉ bộ phận địa hình và phân biệt cấu trúc bên trong với dáng nhìn thấy.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ núi ba điểm cao, nghiêng, thấp và một vách đá bên cạnh; mặt cắt để riêng.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Chị chỉ lần lượt đỉnh núi, sườn núi rồi chân núi trong hình. Ở hình cắt bên cạnh, nước mưa thấm theo các khe trong đá vôi và từ từ hòa tan đá. Đây là một quá trình tạo hang và góp phần tạo địa hình karst. Mặt cắt này minh họa một núi đá vôi."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em sẽ gắn lại ba nhãn theo đúng thứ tự chị vừa chỉ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dia_chat_db362616",
+            "voc_cau_truc_dia_chat_a3ad9484",
+            "voc_dinh_nui_4c57feea",
+            "voc_chan_nui_66c7b621",
+            "voc_suon_nui_e5f6d20e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhắc lại thứ tự chỉ tay",
+          "learningOutcome": "Tái tạo từ chỉ bộ phận địa hình và phân biệt cấu trúc bên trong với dáng nhìn thấy.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ núi ba điểm cao, nghiêng, thấp và một vách đá bên cạnh; mặt cắt để riêng. Thẻ đọc: nhắc lại thứ tự chỉ tay.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chọn dãy đúng trong lời dẫn của chị.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chân núi → đỉnh núi → sườn núi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Sườn núi → chân núi → đỉnh núi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đỉnh núi → sườn núi → chân núi."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Đỉnh núi → sườn núi → chân núi.",
+            "feedbackVi": "Chị bắt đầu ở đỉnh, qua sườn rồi xuống chân núi."
+          },
+          "vocabRefs": [
+            "voc_dinh_nui_4c57feea",
+            "voc_chan_nui_66c7b621",
+            "voc_suon_nui_e5f6d20e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách hai tỉ lệ mô tả",
+          "learningOutcome": "Tái tạo từ chỉ bộ phận địa hình và phân biệt cấu trúc bên trong với dáng nhìn thấy.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ núi ba điểm cao, nghiêng, thấp và một vách đá bên cạnh; mặt cắt để riêng. Thẻ đọc: tách hai tỉ lệ mô tả.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ ghi “vách đá” đặt vào mặt gần thẳng đứng. “Núi đá” chỉ cả khối núi. Dòng nào áp dụng cho chi tiết sát mặt nước trong ảnh?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vách đá sát mặt nước."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cấu trúc địa chất của toàn khu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả ngọn núi đá."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Vách đá sát mặt nước.",
+            "feedbackVi": "Chú thích cần gọi phần vách cụ thể trong ảnh."
+          },
+          "vocabRefs": [
+            "voc_nui_da_aba854be",
+            "voc_vach_da_c28068d3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thêm một từ làm rõ loại đá",
+          "learningOutcome": "Tái tạo từ chỉ bộ phận địa hình và phân biệt cấu trúc bên trong với dáng nhìn thấy.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ núi ba điểm cao, nghiêng, thấp và một vách đá bên cạnh; mặt cắt để riêng. Thẻ đọc: thêm một từ làm rõ loại đá.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hình cắt minh họa nước mưa đi theo khe trong đá vôi. Câu nào giải thích đúng vai trò của nước trong việc tạo hang?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nước thấm qua khe và bồi lắng đá vôi, làm các khe mở rộng ngay."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nước thấm qua khe và hòa tan dần đá vôi. Qua thời gian, khe có thể mở rộng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nước tích lại trong khe và chỉ có thể tạo hang khi cuốn hết đá ra biển."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nước thấm qua khe và hòa tan dần đá vôi. Qua thời gian, khe có thể mở rộng.",
+            "feedbackVi": "Nước có thể hòa tan đá vôi dần theo các khe. Hình minh họa một cơ chế tạo hang, không định tuổi của hang cụ thể."
+          },
+          "vocabRefs": [
+            "voc_da_voi_e65aa82a",
+            "voc_voi_7c1e0d2a",
+            "voc_nui_da_aba854be",
+            "voc_nui_da_voi_5d0ad15b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tái tạo lời dẫn hai hình",
+          "learningOutcome": "Tái tạo từ chỉ bộ phận địa hình và phân biệt cấu trúc bên trong với dáng nhìn thấy.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ núi ba điểm cao, nghiêng, thấp và một vách đá bên cạnh; mặt cắt để riêng. Thẻ đọc: tái tạo lời dẫn hai hình.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trên bàn, ảnh A là núi đá nhìn ngang; hình B là mặt cắt cấu trúc địa chất. Bạn đã đảo A và B trong lời chép. Chọn lời chép đúng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ảnh A minh họa cấu trúc địa chất. Hình B chỉ cho thấy mặt ngoài."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả hai đều là ảnh chụp bên trong núi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ảnh A cho thấy núi đá bên ngoài. Hình B minh họa cấu trúc địa chất."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ảnh A cho thấy núi đá bên ngoài. Hình B minh họa cấu trúc địa chất.",
+            "feedbackVi": "Lời dẫn phải giữ đúng cả mã hình và loại thông tin."
+          },
+          "vocabRefs": [
+            "voc_dia_chat_db362616",
+            "voc_cau_truc_dia_chat_a3ad9484",
+            "voc_nui_da_aba854be"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Từ hiện tượng tới câu hỏi",
+          "learningOutcome": "Tái tạo từ chỉ bộ phận địa hình và phân biệt cấu trúc bên trong với dáng nhìn thấy.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ núi ba điểm cao, nghiêng, thấp và một vách đá bên cạnh; mặt cắt để riêng. Thẻ đọc: từ hiện tượng tới câu hỏi.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một phiếu mới chỉ gọi hình các khối đá là “hiện tượng tự nhiên”, không ghi nguyên nhân hình thành. Nếu muốn mở phần tìm hiểu, chọn câu nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phiếu gọi đây là hiện tượng tự nhiên. Vậy có thông tin gì về quá trình hình thành không?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Phiếu gọi đây là hiện tượng tự nhiên nên đã chứng minh nguyên nhân cụ thể."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phiếu gọi đây là hiện tượng tự nhiên nên ta không thể tìm hiểu gì thêm."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Phiếu gọi đây là hiện tượng tự nhiên. Vậy có thông tin gì về quá trình hình thành không?",
+            "feedbackVi": "Câu mở giữ đúng giới hạn của phiếu và đặt câu hỏi cần thêm dữ liệu."
+          },
+          "vocabRefs": [
+            "voc_hien_tuong_tu_nhien_0b33aa2d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_hl_l4_karst_geology/P003",
+      "theme": "Địa hình và cảnh quan",
+      "mode": "Biến đổi",
+      "learningOutcome": "Điều chỉnh tên chi tiết đá theo khung hình và giữ mức chắc chắn của nhận xét.",
+      "newVocabIds": [
+        "voc_vach_nui_2b42b5b4",
+        "voc_mom_da_a21b353e",
+        "voc_tang_da_5704f737",
+        "voc_hoc_da_03939cbb",
+        "voc_khe_da_7052480d",
+        "voc_khe_nut_aa096832",
+        "voc_hang_c7ba33d9",
+        "voc_hang_dong_12b8b222"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi từ ảnh xa sang ảnh gần",
+          "learningOutcome": "Điều chỉnh tên chi tiết đá theo khung hình và giữ mức chắc chắn của nhận xét.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai ảnh vách núi, ảnh gần có tảng đá, một khe nứt, hốc đá và cửa hang đánh dấu.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Nhìn từ xa, nhóm tưởng chấm tối là cửa hang động. Ảnh gần chỉ cho thấy một hốc đá nông, còn cửa hang nằm ở góc khác."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em sẽ sửa lời dẫn theo ảnh gần và không dùng vệt tối làm bằng chứng một mình."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_hoc_da_03939cbb",
+            "voc_hang_c7ba33d9",
+            "voc_hang_dong_12b8b222"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mở đầu mới",
+          "learningOutcome": "Điều chỉnh tên chi tiết đá theo khung hình và giữ mức chắc chắn của nhận xét.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai ảnh vách núi, ảnh gần có tảng đá, một khe nứt, hốc đá và cửa hang đánh dấu. Thẻ đọc: mở đầu mới.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản cũ gọi chấm tối ở giữa là cửa hang. Chọn câu sửa theo ảnh gần.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chấm tối ở giữa chắc chắn là hang lớn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chấm tối ở giữa là một hốc đá theo ảnh gần."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cửa hang và hốc đá nằm cùng một điểm."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chấm tối ở giữa là một hốc đá theo ảnh gần.",
+            "feedbackVi": "Ảnh gần làm rõ hình dạng và tách được hốc với cửa hang."
+          },
+          "vocabRefs": [
+            "voc_hoc_da_03939cbb",
+            "voc_hang_c7ba33d9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ranh giới vòng khoanh",
+          "learningOutcome": "Điều chỉnh tên chi tiết đá theo khung hình và giữ mức chắc chắn của nhận xét.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai ảnh vách núi, ảnh gần có tảng đá, một khe nứt, hốc đá và cửa hang đánh dấu. Thẻ đọc: ranh giới vòng khoanh.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ X khoanh một khối rời ghi “tảng đá”; thẻ Y chỉ phần nhô liền vách ghi “mỏm đá”. Nếu đổi mũi tên từ X sang Y, nhãn nào dùng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tảng đá"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hang động"
+              },
+              {
+                "id": "o3",
+                "textVi": "Mỏm đá"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mỏm đá",
+            "feedbackVi": "Y là phần nhô trên vách, khác khối đá rời ở X."
+          },
+          "vocabRefs": [
+            "voc_mom_da_a21b353e",
+            "voc_tang_da_5704f737"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sửa khi còn chưa rõ",
+          "learningOutcome": "Điều chỉnh tên chi tiết đá theo khung hình và giữ mức chắc chắn của nhận xét.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai ảnh vách núi, ảnh gần có tảng đá, một khe nứt, hốc đá và cửa hang đánh dấu. Thẻ đọc: sửa khi còn chưa rõ.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh xa chỉ thấy vệt hẹp giữa hai bề mặt, chú giải ghi “khe đá, chưa rõ có phải khe nứt”. Chọn bản tóm tắt đúng độ chắc chắn.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ảnh cho thấy một khe đá, chưa xác định đây là khe nứt."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ảnh đã chứng minh toàn bộ vách núi nứt sâu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Khe đá chắc chắn là cửa hang."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ảnh cho thấy một khe đá, chưa xác định đây là khe nứt.",
+            "feedbackVi": "Câu đúng giữ ghi chú chưa xác định trên ảnh."
+          },
+          "vocabRefs": [
+            "voc_khe_da_7052480d",
+            "voc_khe_nut_aa096832"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi tiêu đề sang ảnh rộng",
+          "learningOutcome": "Điều chỉnh tên chi tiết đá theo khung hình và giữ mức chắc chắn của nhận xét.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai ảnh vách núi, ảnh gần có tảng đá, một khe nứt, hốc đá và cửa hang đánh dấu. Thẻ đọc: đổi tiêu đề sang ảnh rộng.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh mới thu cả mặt vách núi thay vì chỉ hốc đá. Dòng mở nào có phạm vi thích hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một hốc đá nông nhìn rất gần."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vách núi nhìn từ mặt nước."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cửa hang động đã được đo chiều sâu."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Vách núi nhìn từ mặt nước.",
+            "feedbackVi": "Ảnh rộng dời trọng tâm từ chi tiết hốc sang cả mặt vách."
+          },
+          "vocabRefs": [
+            "voc_vach_nui_2b42b5b4",
+            "voc_hoc_da_03939cbb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nêu dị biệt giữa ảnh và chữ",
+          "learningOutcome": "Điều chỉnh tên chi tiết đá theo khung hình và giữ mức chắc chắn của nhận xét.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai ảnh vách núi, ảnh gần có tảng đá, một khe nứt, hốc đá và cửa hang đánh dấu. Thẻ đọc: nêu dị biệt giữa ảnh và chữ.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một ảnh khác chú giải “cửa hang phía nam”, nhưng không ghi phần trong hang. Thuyết minh viên nên đặt câu hỏi nào về phần chưa biết?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cửa phía nam chứng minh có bao nhiêu nhánh hang ạ?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chắc chắn không có gì phía sau cửa hang, đúng không ạ?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình có hình hoặc sơ đồ nào về bên trong hang không ạ?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mình có hình hoặc sơ đồ nào về bên trong hang không ạ?",
+            "feedbackVi": "Vị trí cửa không cho biết cấu tạo bên trong. Câu hỏi đúng tìm thêm nguồn mô tả."
+          },
+          "vocabRefs": [
+            "voc_cau_tao_d3059678",
+            "voc_hang_c7ba33d9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_hl_l4_karst_geology/P004",
+      "theme": "Địa hình và cảnh quan",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Áp dụng chú giải hình dạng vào mô hình hang mới và tránh phỏng đoán từ tên gọi.",
+      "newVocabIds": [
+        "voc_hang_da_92eb35ad",
+        "voc_hang_ngam_98bbcd60",
+        "voc_hang_nuoc_ff1fb6f3",
+        "voc_dong_0679a7ac",
+        "voc_nhu_da_da02bc38",
+        "voc_mang_da_38064c80",
+        "voc_cot_da_8c34956f",
+        "voc_thach_nhu_8f868c5a"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc sơ đồ một động khác",
+          "learningOutcome": "Áp dụng chú giải hình dạng vào mô hình hang mới và tránh phỏng đoán từ tên gọi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Mô hình bài tập có hang trên khô, hang nước, ảnh nhũ đá, măng đá và một cột đá.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Trong sơ đồ mới, hình A là hang đá khô. Hình B có dòng nước và tên “hang nước” theo chú giải. Em dựa vào hình, đừng chỉ dựa vào tên."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, phần trong động cũng có nhãn để em phân biệt những hình mọc từ sàn và những hình treo xuống."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_hang_c7ba33d9",
+            "voc_hang_da_92eb35ad",
+            "voc_hang_nuoc_ff1fb6f3",
+            "voc_dong_0679a7ac"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi mặt cắt",
+          "learningOutcome": "Áp dụng chú giải hình dạng vào mô hình hang mới và tránh phỏng đoán từ tên gọi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Mô hình bài tập có hang trên khô, hang nước, ảnh nhũ đá, măng đá và một cột đá. Thẻ đọc: đổi mặt cắt.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản mới ghi điểm X là hang ngầm; bản cũ ghi điểm X là hang đá nhìn được từ ngoài. Chọn lời dẫn giữ đúng thông tin mới.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Theo mặt cắt mới, X đánh dấu một hang ngầm."
+              },
+              {
+                "id": "o2",
+                "textVi": "X luôn là cửa hang nhìn thấy được từ ngoài."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mặt cắt mới chứng minh X thuộc hang nước của sơ đồ khác."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Theo mặt cắt mới, X đánh dấu một hang ngầm.",
+            "feedbackVi": "Lời dẫn dùng tên và phạm vi của bản mới."
+          },
+          "vocabRefs": [
+            "voc_hang_c7ba33d9",
+            "voc_hang_da_92eb35ad",
+            "voc_hang_ngam_98bbcd60"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhìn hướng trên mô hình",
+          "learningOutcome": "Áp dụng chú giải hình dạng vào mô hình hang mới và tránh phỏng đoán từ tên gọi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Mô hình bài tập có hang trên khô, hang nước, ảnh nhũ đá, măng đá và một cột đá. Thẻ đọc: nhìn hướng trên mô hình.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hình minh họa ghi “nhũ đá” cho hình hướng xuống từ trần và “măng đá” cho hình nhô lên từ sàn. Chọn nhãn cho hình bắt đầu từ sàn.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhũ đá"
+              },
+              {
+                "id": "o2",
+                "textVi": "Măng đá"
+              },
+              {
+                "id": "o3",
+                "textVi": "Hang nước"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Măng đá",
+            "feedbackVi": "Theo chú giải, hình hướng lên từ sàn mang nhãn “măng đá”."
+          },
+          "vocabRefs": [
+            "voc_nhu_da_da02bc38",
+            "voc_mang_da_38064c80"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cụm nối hai phía",
+          "learningOutcome": "Áp dụng chú giải hình dạng vào mô hình hang mới và tránh phỏng đoán từ tên gọi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Mô hình bài tập có hang trên khô, hang nước, ảnh nhũ đá, măng đá và một cột đá. Thẻ đọc: cụm nối hai phía.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong mô hình, hình giữa được gắn nhãn “cột đá”, kéo từ sàn lên tới trần. Bạn dán nhầm “thạch nhũ treo từ trần”. Cần thay bằng dòng nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thạch nhũ treo từ trần trên mô hình."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hang ngầm dưới mô hình."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cột đá nối sàn và trần trên mô hình."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cột đá nối sàn và trần trên mô hình.",
+            "feedbackVi": "Nhãn “cột đá” ở sơ đồ gọi hình nối hai phía."
+          },
+          "vocabRefs": [
+            "voc_cot_da_8c34956f",
+            "voc_thach_nhu_8f868c5a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tên gọi địa điểm có sẵn",
+          "learningOutcome": "Áp dụng chú giải hình dạng vào mô hình hang mới và tránh phỏng đoán từ tên gọi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Mô hình bài tập có hang trên khô, hang nước, ảnh nhũ đá, măng đá và một cột đá. Thẻ đọc: tên gọi địa điểm có sẵn.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Biển bài tập gọi nơi ghé là “động C”, chưa ghi điều kiện bên trong. Câu nào giới thiệu đúng mà không tự suy ra có nước?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Điểm C mang tên động C trên biển mẫu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Động C chắc chắn là hang nước."
+              },
+              {
+                "id": "o3",
+                "textVi": "Động C có nước quanh năm vì gọi là động."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Điểm C mang tên động C trên biển mẫu.",
+            "feedbackVi": "Tên riêng trên biển chưa đủ để kết luận về nước bên trong."
+          },
+          "vocabRefs": [
+            "voc_dong_0679a7ac"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chuyển cách nhìn sang mô hình khác",
+          "learningOutcome": "Áp dụng chú giải hình dạng vào mô hình hang mới và tránh phỏng đoán từ tên gọi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Mô hình bài tập có hang trên khô, hang nước, ảnh nhũ đá, măng đá và một cột đá. Thẻ đọc: chuyển cách nhìn sang mô hình khác.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ở mô hình D, một tấm che khuất chỗ cấu trúc bắt đầu, dù phần nhìn thấy giống măng đá. Lời nào nên dùng trước khi gắn nhãn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hình này chắc chắn là măng đá vì chỉ thấy một phần."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hình này trông giống măng đá, nhưng em cần xem chỗ nó bắt đầu từ đâu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hình này là cột đá vì không nhìn thấy chân."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Hình này trông giống măng đá, nhưng em cần xem chỗ nó bắt đầu từ đâu.",
+            "feedbackVi": "Câu trả lời giữ quan sát ban đầu và chỉ ra điều cần kiểm."
+          },
+          "vocabRefs": [
+            "voc_mang_da_38064c80"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_hl_l4_karst_geology/P005",
+      "theme": "Truyền thuyết",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Tách nhãn mẫu đá khỏi đoạn truyện tưởng tượng đi cùng cuộc trưng bày.",
+      "newVocabIds": [
+        "voc_tram_tich_811d407d",
+        "voc_da_tram_tich_1c6cb37d",
+        "voc_da_goc_e71a27a2",
+        "voc_chat_khoang_53f18e7d",
+        "voc_khoang_vat_6241fba2",
+        "voc_khoang_chat_6407a085",
+        "voc_lop_da_67591526"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Một tủ mẫu, hai kiểu kể",
+          "learningOutcome": "Tách nhãn mẫu đá khỏi đoạn truyện tưởng tượng đi cùng cuộc trưng bày.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ mẫu có nhãn đá trầm tích và một thẻ chuyện kể về ngọn núi đổi màu.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Thẻ chuyện tưởng tượng tả núi khoác áo mới. Bên cạnh, nhãn mẫu ghi riêng đá trầm tích và có ảnh lớp đá để quan sát."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em sẽ không gộp hình ảnh “áo mới” với tên các lớp trong nhãn mẫu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tram_tich_811d407d",
+            "voc_da_tram_tich_1c6cb37d",
+            "voc_lop_da_67591526"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Từ nào thuộc nhãn mẫu?",
+          "learningOutcome": "Tách nhãn mẫu đá khỏi đoạn truyện tưởng tượng đi cùng cuộc trưng bày.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ mẫu có nhãn đá trầm tích và một thẻ chuyện kể về ngọn núi đổi màu. Thẻ đọc: từ nào thuộc nhãn mẫu?.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chú giải mẫu A ghi “đá gốc”; thẻ kể bên cạnh gọi núi là “chiếc áo”. Cụm nào có trên nhãn mẫu chứ không phải hình ảnh truyện?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "chiếc áo"
+              },
+              {
+                "id": "o2",
+                "textVi": "núi biết nói"
+              },
+              {
+                "id": "o3",
+                "textVi": "đá gốc"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "đá gốc",
+            "feedbackVi": "“Đá gốc” là chữ trên nhãn mẫu. “Chiếc áo” là hình ảnh ở thẻ kể."
+          },
+          "vocabRefs": [
+            "voc_da_goc_e71a27a2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Câu dẫn chuyển nguồn",
+          "learningOutcome": "Tách nhãn mẫu đá khỏi đoạn truyện tưởng tượng đi cùng cuộc trưng bày.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ mẫu có nhãn đá trầm tích và một thẻ chuyện kể về ngọn núi đổi màu. Thẻ đọc: câu dẫn chuyển nguồn.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đang kể câu chuyện ngọn núi thay áo, hướng dẫn viên chuyển sang ảnh lớp đá. Câu nối nào đánh dấu rõ sự chuyển nguồn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Còn trong ảnh mẫu, mình có thể quan sát các lớp đá."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vì truyện nói áo mới nên lớp đá hình thành đúng như truyện."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ảnh mẫu cho biết nhân vật núi đã thay áo lúc nào."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Còn trong ảnh mẫu, mình có thể quan sát các lớp đá.",
+            "feedbackVi": "“Trong ảnh mẫu” báo từ lời kể sang những gì có thể quan sát."
+          },
+          "vocabRefs": [
+            "voc_lop_da_67591526"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc phạm vi tên gọi",
+          "learningOutcome": "Tách nhãn mẫu đá khỏi đoạn truyện tưởng tượng đi cùng cuộc trưng bày.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ mẫu có nhãn đá trầm tích và một thẻ chuyện kể về ngọn núi đổi màu. Thẻ đọc: đọc phạm vi tên gọi.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bảng từ có dòng “trầm tích” và một nhãn mẫu ghi “đá trầm tích”. Em cần trích đúng tên loại đá trên nhãn. Chọn gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trầm tích"
+              },
+              {
+                "id": "o2",
+                "textVi": "Đá trầm tích"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đá gốc của mọi núi"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Đá trầm tích",
+            "feedbackVi": "Nhãn gọi tên loại đá bằng cụm đầy đủ, khác mục từ rộng đứng riêng."
+          },
+          "vocabRefs": [
+            "voc_tram_tich_811d407d",
+            "voc_da_tram_tich_1c6cb37d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Không hoán đổi tấm nhãn",
+          "learningOutcome": "Tách nhãn mẫu đá khỏi đoạn truyện tưởng tượng đi cùng cuộc trưng bày.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ mẫu có nhãn đá trầm tích và một thẻ chuyện kể về ngọn núi đổi màu. Thẻ đọc: không hoán đổi tấm nhãn.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu mẫu gọi hạt X là “khoáng vật”, dòng kế dùng “chất khoáng” trong câu mô tả chung. Nếu chép nhãn X, chọn chính xác từ nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chất khoáng"
+              },
+              {
+                "id": "o2",
+                "textVi": "Thẻ chuyện kể"
+              },
+              {
+                "id": "o3",
+                "textVi": "Khoáng vật"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Khoáng vật",
+            "feedbackVi": "Nhiệm vụ ở đây là chép nhãn riêng của X, không đồng nhất các thuật ngữ."
+          },
+          "vocabRefs": [
+            "voc_chat_khoang_53f18e7d",
+            "voc_khoang_vat_6241fba2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ nguồn ở trạm mới",
+          "learningOutcome": "Tách nhãn mẫu đá khỏi đoạn truyện tưởng tượng đi cùng cuộc trưng bày.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ mẫu có nhãn đá trầm tích và một thẻ chuyện kể về ngọn núi đổi màu. Thẻ đọc: giữ nguồn ở trạm mới.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ở trạm mới, câu chuyện nói núi nuốt một viên ngọc, còn phiếu chỉ ghi “quan sát khoáng chất trong mẫu”. Chọn câu chuyển trạm giữ hai loại thông tin.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Truyện kể núi nuốt ngọc. Phiếu mẫu chỉ nêu việc quan sát khoáng chất."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phiếu khoa học đã xác nhận chuyện núi nuốt ngọc."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả hai thẻ đều mô tả cùng một quan sát về viên ngọc."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Truyện kể núi nuốt ngọc. Phiếu mẫu chỉ nêu việc quan sát khoáng chất.",
+            "feedbackVi": "Câu đúng dẫn rõ câu nào là chuyện kể và câu nào đến từ phiếu mẫu."
+          },
+          "vocabRefs": [
+            "voc_khoang_chat_6407a085"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_hl_l4_karst_geology/P006",
+      "theme": "Truyền thuyết",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo các động từ và đánh dấu đâu là suy luận khi chuyển sang mô tả địa chất.",
+      "newVocabIds": [
+        "voc_tang_da_1f081dab",
+        "voc_dut_gay_3d38543c",
+        "voc_suy_luan_dd624358",
+        "voc_hoa_tan_da_e965665d",
+        "voc_xam_thuc_79fa06ba",
+        "voc_xoi_mon_da_9815058e",
+        "voc_bao_mon_150c9513",
+        "voc_boi_lang_58d148dd"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Khôi phục lời dẫn sau câu chuyện",
+          "learningOutcome": "Tái tạo các động từ và đánh dấu đâu là suy luận khi chuyển sang mô tả địa chất.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng kể một nhân vật vạch đường trên đá, cạnh hai sơ đồ giả định có nhãn đứt gãy và bồi lắng.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Câu chuyện tưởng tượng bảo một người khổng lồ vạch đường lên núi. Sơ đồ minh họa riêng ghi “đứt gãy”, chứ không có người khổng lồ trong chú giải."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, khi kể lại em sẽ ghi rõ phần nào thuộc câu chuyện, phần nào thuộc sơ đồ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dut_gay_3d38543c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục cặp lời riêng",
+          "learningOutcome": "Tái tạo các động từ và đánh dấu đâu là suy luận khi chuyển sang mô tả địa chất.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng kể một nhân vật vạch đường trên đá, cạnh hai sơ đồ giả định có nhãn đứt gãy và bồi lắng. Thẻ đọc: khôi phục cặp lời riêng.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hai ghi chú “người khổng lồ vạch đường” và “sơ đồ ghi đứt gãy” bị nhập thành một. Chọn dạng đúng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Sơ đồ xác nhận người khổng lồ làm đứt gãy đá."
+              },
+              {
+                "id": "o2",
+                "textVi": "Theo truyện, người khổng lồ vạch đường. Sơ đồ riêng dùng nhãn “đứt gãy”."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người khổng lồ là cách gọi khoa học của đứt gãy."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Theo truyện, người khổng lồ vạch đường. Sơ đồ riêng dùng nhãn “đứt gãy”.",
+            "feedbackVi": "Mỗi câu giữ một nguồn. Không dùng nguồn này để xác nhận nguồn kia."
+          },
+          "vocabRefs": [
+            "voc_dut_gay_3d38543c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc tên quá trình trong chú giải",
+          "learningOutcome": "Tái tạo các động từ và đánh dấu đâu là suy luận khi chuyển sang mô tả địa chất.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng kể một nhân vật vạch đường trên đá, cạnh hai sơ đồ giả định có nhãn đứt gãy và bồi lắng. Thẻ đọc: đọc tên quá trình trong chú giải.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ A ghi “xâm thực”, thẻ B “bồi lắng”. Người hướng dẫn đang trỏ vào thẻ B. Từ nào phải giữ nguyên khi thuật lại?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "xâm thực"
+              },
+              {
+                "id": "o2",
+                "textVi": "xói mòn đá"
+              },
+              {
+                "id": "o3",
+                "textVi": "bồi lắng"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "bồi lắng",
+            "feedbackVi": "Chú giải của B cho tên cần chép. Những từ kia ở thẻ khác hoặc ở bảng thuật ngữ."
+          },
+          "vocabRefs": [
+            "voc_xam_thuc_79fa06ba",
+            "voc_boi_lang_58d148dd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận ra câu suy luận",
+          "learningOutcome": "Tái tạo các động từ và đánh dấu đâu là suy luận khi chuyển sang mô tả địa chất.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng kể một nhân vật vạch đường trên đá, cạnh hai sơ đồ giả định có nhãn đứt gãy và bồi lắng. Thẻ đọc: nhận ra câu suy luận.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh chỉ cho thấy phần rãnh. Người xem nói “Có thể đã có quá trình bào mòn.” Dòng biên tập nào giữ đúng mức chắc chắn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Từ hình rãnh, người xem suy luận rằng có thể đã xảy ra bào mòn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ảnh chứng minh chính xác tốc độ bào mòn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Có hình rãnh nên truyện người khổng lồ chắc chắn đúng."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Từ hình rãnh, người xem suy luận rằng có thể đã xảy ra bào mòn.",
+            "feedbackVi": "“Có thể” cùng nguồn “người xem” giữ phát biểu ở mức suy luận."
+          },
+          "vocabRefs": [
+            "voc_suy_luan_dd624358",
+            "voc_bao_mon_150c9513"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách nhãn của hai cơ chế",
+          "learningOutcome": "Tái tạo các động từ và đánh dấu đâu là suy luận khi chuyển sang mô tả địa chất.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng kể một nhân vật vạch đường trên đá, cạnh hai sơ đồ giả định có nhãn đứt gãy và bồi lắng. Thẻ đọc: tách nhãn của hai cơ chế.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mô hình A cho thấy nước hòa tan đá vôi dọc theo khe. Mô hình B cho thấy dòng nước cuốn các hạt đã rời khỏi mặt đá. Dòng thuyết minh nào giữ đúng hai cơ chế?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cả A và B đều minh họa bồi lắng vật liệu bên trong khe."
+              },
+              {
+                "id": "o2",
+                "textVi": "A minh họa hòa tan đá. B minh họa sự cuốn đi của vật liệu đã rời khỏi mặt đá."
+              },
+              {
+                "id": "o3",
+                "textVi": "A minh họa vật liệu bị cuốn đi. B minh họa hòa tan đá ngay trong khe."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "A minh họa hòa tan đá. B minh họa sự cuốn đi của vật liệu đã rời khỏi mặt đá.",
+            "feedbackVi": "Một mô hình mô tả đá hòa tan, mô hình còn lại mô tả các hạt vật liệu bị dòng nước cuốn đi."
+          },
+          "vocabRefs": [
+            "voc_hoa_tan_da_e965665d",
+            "voc_xoi_mon_da_9815058e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ tên lớp trên hình khác",
+          "learningOutcome": "Tái tạo các động từ và đánh dấu đâu là suy luận khi chuyển sang mô tả địa chất.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng kể một nhân vật vạch đường trên đá, cạnh hai sơ đồ giả định có nhãn đứt gãy và bồi lắng. Thẻ đọc: giữ tên lớp trên hình khác.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sơ đồ mới thêm một “tầng đá” dưới vệt đánh dấu, không thêm chi tiết cho câu chuyện tưởng tượng. Câu nào nối hai phần mà không trộn nguồn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tầng đá mới trong hình làm câu chuyện trở thành sự thật."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhân vật trong truyện đã nâng tầng đá mới lên."
+              },
+              {
+                "id": "o3",
+                "textVi": "Truyện vẫn kể như cũ. Hình mới đưa thêm nhãn tầng đá dưới vệt đánh dấu."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Truyện vẫn kể như cũ. Hình mới đưa thêm nhãn tầng đá dưới vệt đánh dấu.",
+            "feedbackVi": "Nhãn mới chỉ bổ sung chi tiết của hình, không xác nhận diễn biến truyện."
+          },
+          "vocabRefs": [
+            "voc_tang_da_1f081dab"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_hl_l4_karst_geology/P007",
+      "theme": "Truyền thuyết",
+      "mode": "Biến đổi",
+      "learningOutcome": "Phân biệt thay đổi trong cốt truyện với thay đổi dữ liệu trong tờ thuyết minh.",
+      "newVocabIds": [
+        "voc_tram_lang_bca3bbe7",
+        "voc_hu_cau_6e5becc2",
+        "voc_kien_tao_b4cd6e9c",
+        "voc_bang_chung_88a0432e",
+        "voc_nang_len_f6caf61a",
+        "voc_ha_xuong_71fcefbb",
+        "voc_xam_nhap_fe7e1a61",
+        "voc_nuoc_ngam_c6a48c38"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi lời kể mà giữ vai trò bằng chứng",
+          "learningOutcome": "Phân biệt thay đổi trong cốt truyện với thay đổi dữ liệu trong tờ thuyết minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai bản truyện hư cấu và ba phiếu từ khóa kiến tạo, nước ngầm, trầm lắng.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Ở bản truyện cũ, ngọn núi hạ xuống. Bản mới kể núi được nâng lên. Phiếu kiến tạo bên cạnh chỉ minh họa hai hướng chuyển động."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, chuyện đổi chi tiết chưa phải là bằng chứng rằng địa hình thật đã đổi theo cách ấy."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dia_hinh_9c40ba2e",
+            "voc_dong_0679a7ac",
+            "voc_kien_tao_b4cd6e9c",
+            "voc_bang_chung_88a0432e",
+            "voc_nang_len_f6caf61a",
+            "voc_ha_xuong_71fcefbb"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khi chỉ bản truyện đổi",
+          "learningOutcome": "Phân biệt thay đổi trong cốt truyện với thay đổi dữ liệu trong tờ thuyết minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai bản truyện hư cấu và ba phiếu từ khóa kiến tạo, nước ngầm, trầm lắng. Thẻ đọc: khi chỉ bản truyện đổi.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tờ phiếu kiến tạo được giữ nguyên. Chọn câu phản ánh đúng thay đổi trong bản kể mới.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trong truyện mới, núi được nâng lên thay vì hạ xuống."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phiếu kiến tạo mới chứng minh núi đã nâng lên."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mặt đất thật đổi hướng vì lời kể đổi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Trong truyện mới, núi được nâng lên thay vì hạ xuống.",
+            "feedbackVi": "Dữ kiện thay đổi thuộc cốt truyện, không thuộc phiếu minh họa."
+          },
+          "vocabRefs": [
+            "voc_kien_tao_b4cd6e9c",
+            "voc_nang_len_f6caf61a",
+            "voc_ha_xuong_71fcefbb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Dấu hiệu của lời hư cấu",
+          "learningOutcome": "Phân biệt thay đổi trong cốt truyện với thay đổi dữ liệu trong tờ thuyết minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai bản truyện hư cấu và ba phiếu từ khóa kiến tạo, nước ngầm, trầm lắng. Thẻ đọc: dấu hiệu của lời hư cấu.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản chép ghi “ngọn núi tự mở cửa mời khách”. Cách dẫn nào minh bạch?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Theo bằng chứng địa chất, ngọn núi tự mở cửa."
+              },
+              {
+                "id": "o2",
+                "textVi": "Trong đoạn hư cấu, ngọn núi tự mở cửa mời khách."
+              },
+              {
+                "id": "o3",
+                "textVi": "Theo số liệu nước ngầm, núi mời khách vào."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Trong đoạn hư cấu, ngọn núi tự mở cửa mời khách.",
+            "feedbackVi": "Nguồn cần được nêu là đoạn hư cấu."
+          },
+          "vocabRefs": [
+            "voc_hu_cau_6e5becc2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Một từ có bối cảnh riêng",
+          "learningOutcome": "Phân biệt thay đổi trong cốt truyện với thay đổi dữ liệu trong tờ thuyết minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai bản truyện hư cấu và ba phiếu từ khóa kiến tạo, nước ngầm, trầm lắng. Thẻ đọc: một từ có bối cảnh riêng.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tờ thuật ngữ bài học ghi “xâm nhập” ở chú giải mũi tên vào ô nước ngầm. Truyện kể “nhân vật bước vào hang”. Chọn câu không lẫn hai phần.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhân vật bước vào hang chứng minh nước ngầm đã xâm nhập."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai cụm đều mô tả cùng một hiện tượng địa chất."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mũi tên trên tờ thuật ngữ mang nhãn “xâm nhập”; việc nhân vật vào hang thuộc truyện."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mũi tên trên tờ thuật ngữ mang nhãn “xâm nhập”; việc nhân vật vào hang thuộc truyện.",
+            "feedbackVi": "Hai bối cảnh dùng động từ khác nhau và có nguồn khác nhau."
+          },
+          "vocabRefs": [
+            "voc_hang_c7ba33d9",
+            "voc_dong_0679a7ac",
+            "voc_xam_nhap_fe7e1a61",
+            "voc_nuoc_ngam_c6a48c38"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cần loại chứng cứ nào?",
+          "learningOutcome": "Phân biệt thay đổi trong cốt truyện với thay đổi dữ liệu trong tờ thuyết minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai bản truyện hư cấu và ba phiếu từ khóa kiến tạo, nước ngầm, trầm lắng. Thẻ đọc: cần loại chứng cứ nào?.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ngày trước người kể nói đá lơ lửng, giờ đổi thành vật liệu trầm lắng. Nếu muốn nói một lớp vật liệu có thật ở địa điểm đó, cần bổ sung gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Quan sát hoặc tài liệu khảo sát về lớp vật liệu ở chính địa điểm đó."
+              },
+              {
+                "id": "o2",
+                "textVi": "Một phiên bản truyện được kể sinh động hơn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhiều người thuộc lòng cùng phiên bản."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Quan sát hoặc tài liệu khảo sát về lớp vật liệu ở chính địa điểm đó.",
+            "feedbackVi": "Xác nhận đặc điểm vật chất cần dữ liệu về vật chất tại nơi đang nói."
+          },
+          "vocabRefs": [
+            "voc_tram_lang_bca3bbe7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thêm một bản ghi có điều kiện",
+          "learningOutcome": "Phân biệt thay đổi trong cốt truyện với thay đổi dữ liệu trong tờ thuyết minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai bản truyện hư cấu và ba phiếu từ khóa kiến tạo, nước ngầm, trầm lắng. Thẻ đọc: thêm một bản ghi có điều kiện.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản ghi mới viết “nếu có dấu dịch chuyển, có thể xem xét khả năng nâng lên”. Cách kể nào giữ điều kiện này?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bản ghi xác nhận địa hình đã nâng lên."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bản ghi chỉ nêu khả năng nâng lên nếu có dấu dịch chuyển."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bản ghi chứng minh nhân vật truyện đã nâng núi."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bản ghi chỉ nêu khả năng nâng lên nếu có dấu dịch chuyển.",
+            "feedbackVi": "“Nếu” đặt điều kiện, còn “có thể” cho biết đây chưa phải kết luận."
+          },
+          "vocabRefs": [
+            "voc_nang_len_f6caf61a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_hl_l4_karst_geology/P008",
+      "theme": "Truyền thuyết",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Phân loại một đoạn kể, một chú giải dòng nước và một sơ đồ mực biển ở ngữ cảnh mới.",
+      "newVocabIds": [
+        "voc_dong_ngam_c1d624a7",
+        "voc_mach_nuoc_fc542c04",
+        "voc_muc_nuoc_bien_4d3d54d8",
+        "voc_muc_bien_1b604884",
+        "voc_bien_tien_e4d6eccd",
+        "voc_bien_lui_2cf2f7df",
+        "voc_dao_e3552606",
+        "voc_hon_dao_e3ff1e8a"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Mang cách phân nguồn sang một chuyện về đảo",
+          "learningOutcome": "Phân loại một đoạn kể, một chú giải dòng nước và một sơ đồ mực biển ở ngữ cảnh mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ tư liệu giả định có truyện một hòn đảo xuất hiện sau tiếng hát, chú giải nước và hai hình bờ biển.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Tấm truyện tưởng tượng nói tiếng hát gọi một hòn đảo lên. Hình khác mô phỏng mực nước biển thay đổi với hai nhãn “biển tiến” và “biển lùi”."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ tóm hai phần với hai câu dẫn khác nhau để ai cũng biết mình đang dựa vào đâu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_muc_nuoc_bien_4d3d54d8",
+            "voc_bien_tien_e4d6eccd",
+            "voc_bien_lui_2cf2f7df",
+            "voc_dao_e3552606",
+            "voc_hon_dao_e3ff1e8a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tóm câu chuyện cho trẻ nhỏ",
+          "learningOutcome": "Phân loại một đoạn kể, một chú giải dòng nước và một sơ đồ mực biển ở ngữ cảnh mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ tư liệu giả định có truyện một hòn đảo xuất hiện sau tiếng hát, chú giải nước và hai hình bờ biển. Thẻ đọc: tóm câu chuyện cho trẻ nhỏ.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chọn mở đầu giữ hình ảnh câu chuyện và mức độ xác nhận của nó.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Theo số liệu, tiếng hát làm đảo xuất hiện."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nghiên cứu đo được tiếng hát làm mực biển dâng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Theo truyện kể trong tủ, tiếng hát gọi một hòn đảo lên."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Theo truyện kể trong tủ, tiếng hát gọi một hòn đảo lên.",
+            "feedbackVi": "Cụm “theo truyện kể” đưa đúng hình ảnh vào lời tóm tắt."
+          },
+          "vocabRefs": [
+            "voc_dao_e3552606",
+            "voc_hon_dao_e3ff1e8a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chép đúng mặt của mô hình",
+          "learningOutcome": "Phân loại một đoạn kể, một chú giải dòng nước và một sơ đồ mực biển ở ngữ cảnh mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ tư liệu giả định có truyện một hòn đảo xuất hiện sau tiếng hát, chú giải nước và hai hình bờ biển. Thẻ đọc: chép đúng mặt của mô hình.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hình A ghi “biển tiến”, hình B ghi “biển lùi”. Hướng dẫn viên nói ở hình B. Biên tập viên giữ cụm nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Biển lùi"
+              },
+              {
+                "id": "o2",
+                "textVi": "Biển tiến"
+              },
+              {
+                "id": "o3",
+                "textVi": "Hòn đảo mới do tiếng hát tạo ra"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Biển lùi",
+            "feedbackVi": "Hình B mang nhãn “biển lùi”, còn nguyên nhân địa phương chưa nằm trong mô hình."
+          },
+          "vocabRefs": [
+            "voc_bien_tien_e4d6eccd",
+            "voc_bien_lui_2cf2f7df"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Các đường chỉ khác nhau",
+          "learningOutcome": "Phân loại một đoạn kể, một chú giải dòng nước và một sơ đồ mực biển ở ngữ cảnh mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ tư liệu giả định có truyện một hòn đảo xuất hiện sau tiếng hát, chú giải nước và hai hình bờ biển. Thẻ đọc: các đường chỉ khác nhau.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tờ chú giải A ghi “dòng ngầm”; tờ B đánh dấu một điểm “mạch nước”. Người xem cần đọc đúng chữ bên điểm trong tờ B. Chọn gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "dòng ngầm"
+              },
+              {
+                "id": "o2",
+                "textVi": "mạch nước"
+              },
+              {
+                "id": "o3",
+                "textVi": "mực biển"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "mạch nước",
+            "feedbackVi": "Các thuật ngữ được buộc theo đúng ký hiệu đã chỉ, không gộp hai sơ đồ."
+          },
+          "vocabRefs": [
+            "voc_dong_ngam_c1d624a7",
+            "voc_mach_nuoc_fc542c04"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Một câu chưa có dữ kiện",
+          "learningOutcome": "Phân loại một đoạn kể, một chú giải dòng nước và một sơ đồ mực biển ở ngữ cảnh mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ tư liệu giả định có truyện một hòn đảo xuất hiện sau tiếng hát, chú giải nước và hai hình bờ biển. Thẻ đọc: một câu chưa có dữ kiện.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ mực biển không có ngày, tên đảo hay số đo. Một câu trên bản thảo lại khẳng định mực biển quanh đảo đã tăng trong năm qua. Cần xử lý thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Giữ câu vì truyện kể cũng có một hòn đảo."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đổi “năm qua” thành “trăm năm qua” cho phù hợp."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghi mô hình minh họa mực biển thay đổi và bỏ nhận định về năm qua nếu chưa có dữ liệu."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ghi mô hình minh họa mực biển thay đổi và bỏ nhận định về năm qua nếu chưa có dữ liệu.",
+            "feedbackVi": "Mô hình không chứa mốc hoặc số liệu địa phương mà câu khẳng định đòi hỏi."
+          },
+          "vocabRefs": [
+            "voc_muc_bien_1b604884",
+            "voc_dao_e3552606"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi truyền thuyết lấy ghi chép có ngày",
+          "learningOutcome": "Phân loại một đoạn kể, một chú giải dòng nước và một sơ đồ mực biển ở ngữ cảnh mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Tủ tư liệu giả định có truyện một hòn đảo xuất hiện sau tiếng hát, chú giải nước và hai hình bờ biển. Thẻ đọc: đổi truyền thuyết lấy ghi chép có ngày.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trạm mới có lời kể rằng đảo xuất hiện một đêm và ghi chép chỉ xác nhận người ta nhìn thấy đảo vào sáng hôm sau. Chọn câu ghép đúng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Truyện nói đảo xuất hiện một đêm. Ghi chép chỉ nói có người nhìn thấy đảo vào sáng hôm sau."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ghi chép chứng minh đảo được tạo ra trong một đêm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người nhìn thấy đảo đã tạo ra nó trước bình minh."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Truyện nói đảo xuất hiện một đêm. Ghi chép chỉ nói có người nhìn thấy đảo vào sáng hôm sau.",
+            "feedbackVi": "Thời điểm ghi nhận một vật chưa phải là thời điểm vật đó hình thành."
+          },
+          "vocabRefs": [
+            "voc_dao_e3552606"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_hl_l4_karst_geology/P009",
+      "theme": "Mô tả thông tin địa chất",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đọc các tên dạng địa hình từ sơ đồ và nhận biết điều bản đồ chưa chứng minh.",
+      "newVocabIds": [
+        "voc_quan_dao_4516c75b",
+        "voc_dao_da_8021c7c8",
+        "voc_da_ngam_415ea776",
+        "voc_vinh_b07af390",
+        "voc_dam_pha_4c43d40f",
+        "voc_eo_bien_ce244d67",
+        "voc_ban_dao_a974a253"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Bảy kiểu nhãn trên bản đồ",
+          "learningOutcome": "Đọc các tên dạng địa hình từ sơ đồ và nhận biết điều bản đồ chưa chứng minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ giả định có vịnh A, eo biển B, đầm phá C, bán đảo D, quần đảo E, đảo đá F và đá ngầm G.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Chị sẽ đọc tên ký hiệu, mỗi tên chỉ đúng một vị trí trên sơ đồ học. Các chữ cái giúp mình tìm chỗ đã được mô tả."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em sẽ ghi tên dạng địa hình theo chú giải, không suy đoán độ sâu từ ký hiệu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dia_hinh_9c40ba2e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gọi cả nhóm đảo",
+          "learningOutcome": "Đọc các tên dạng địa hình từ sơ đồ và nhận biết điều bản đồ chưa chứng minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ giả định có vịnh A, eo biển B, đầm phá C, bán đảo D, quần đảo E, đảo đá F và đá ngầm G. Thẻ đọc: gọi cả nhóm đảo.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sơ đồ ghi E là một nhóm đảo; F là một đảo đá riêng nằm trong cụm hình. Tên nào dành cho toàn bộ nhóm E?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đảo đá"
+              },
+              {
+                "id": "o2",
+                "textVi": "Quần đảo"
+              },
+              {
+                "id": "o3",
+                "textVi": "Đá ngầm"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Quần đảo",
+            "feedbackVi": "“Quần đảo” là nhãn cả nhóm trên sơ đồ hôm nay."
+          },
+          "vocabRefs": [
+            "voc_dao_e3552606",
+            "voc_quan_dao_4516c75b",
+            "voc_dao_da_8021c7c8"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhãn chỗ nối hai dải nước",
+          "learningOutcome": "Đọc các tên dạng địa hình từ sơ đồ và nhận biết điều bản đồ chưa chứng minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ giả định có vịnh A, eo biển B, đầm phá C, bán đảo D, quần đảo E, đảo đá F và đá ngầm G. Thẻ đọc: nhãn chỗ nối hai dải nước.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bảng phân mục ghi “eo biển B” cho dải nước hẹp giữa hai bờ, “vịnh A” cho phần nước lõm vào bờ. Tên nào đúng cho B?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vịnh"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bán đảo"
+              },
+              {
+                "id": "o3",
+                "textVi": "Eo biển"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Eo biển",
+            "feedbackVi": "Chú giải gắn B với dải nước hẹp và tên “eo biển”."
+          },
+          "vocabRefs": [
+            "voc_vinh_b07af390",
+            "voc_eo_bien_ce244d67"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Vị trí gạch chân",
+          "learningOutcome": "Đọc các tên dạng địa hình từ sơ đồ và nhận biết điều bản đồ chưa chứng minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ giả định có vịnh A, eo biển B, đầm phá C, bán đảo D, quần đảo E, đảo đá F và đá ngầm G. Thẻ đọc: vị trí gạch chân.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dòng bài tập “Chặng tiếp theo dừng ở đầm phá C, không đi tới bán đảo D.” Nếu nhóm ghi nơi dừng vào lịch, ghi gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đầm phá C"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bán đảo D"
+              },
+              {
+                "id": "o3",
+                "textVi": "Quần đảo E"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đầm phá C",
+            "feedbackVi": "Cụm sau “dừng ở” cho tên đích; “không đi tới” loại D khỏi chặng đó."
+          },
+          "vocabRefs": [
+            "voc_dao_e3552606",
+            "voc_dam_pha_4c43d40f",
+            "voc_ban_dao_a974a253"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc thông tin chưa có",
+          "learningOutcome": "Đọc các tên dạng địa hình từ sơ đồ và nhận biết điều bản đồ chưa chứng minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ giả định có vịnh A, eo biển B, đầm phá C, bán đảo D, quần đảo E, đảo đá F và đá ngầm G. Thẻ đọc: đọc thông tin chưa có.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tại G chú giải chỉ ghi “đá ngầm”, không ghi độ sâu. Bản tóm tắt nên giữ dữ kiện nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đá ngầm G chắc chắn lộ toàn bộ trên mặt nước."
+              },
+              {
+                "id": "o2",
+                "textVi": "G được đánh dấu là đá ngầm, chưa ghi độ sâu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đá ngầm G có độ sâu đúng bằng eo biển B."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "G được đánh dấu là đá ngầm, chưa ghi độ sâu.",
+            "feedbackVi": "Vị trí và tên trên sơ đồ là đủ để ghi nhãn, nhưng chưa có con số độ sâu."
+          },
+          "vocabRefs": [
+            "voc_da_ngam_415ea776"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Bản mới đổi chữ cái",
+          "learningOutcome": "Đọc các tên dạng địa hình từ sơ đồ và nhận biết điều bản đồ chưa chứng minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Sơ đồ giả định có vịnh A, eo biển B, đầm phá C, bán đảo D, quần đảo E, đảo đá F và đá ngầm G. Thẻ đọc: bản mới đổi chữ cái.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản hôm nay chuyển nhãn “vịnh” từ A sang H, còn A mang nhãn “đầm phá”. Chọn dòng bàn giao đúng dữ kiện mới.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bản hôm nay vẫn ghi vịnh A."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bản hôm nay ghi cả A và H là eo biển."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bản hôm nay ghi vịnh H và đầm phá A."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bản hôm nay ghi vịnh H và đầm phá A.",
+            "feedbackVi": "Đọc cả hai nhãn mới giúp tránh giữ sót tên từ bản cũ."
+          },
+          "vocabRefs": [
+            "voc_vinh_b07af390",
+            "voc_dam_pha_4c43d40f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "planId": "node_hl_l4_karst_geology/P010",
+      "theme": "Mô tả thông tin địa chất",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo một lời chỉ đường trên bản đồ mẫu, phân biệt đường, vùng và phần dưới nước.",
+      "newVocabIds": [
+        "voc_bo_bien_7a5f57b4",
+        "voc_duong_bo_bien_3593dcf3",
+        "voc_ven_bien_537da33a",
+        "voc_vung_ven_bien_b0175a1a",
+        "voc_them_luc_dia_06291010",
+        "voc_bien_khoi_e58ae63e",
+        "voc_mat_bien_3d33bd75",
+        "voc_he_sinh_thai_daa8278c"
+      ],
+      "slides": [
+        {
+          "id": "P010-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Thuật lại phần đất giáp biển",
+          "learningOutcome": "Tái tạo một lời chỉ đường trên bản đồ mẫu, phân biệt đường, vùng và phần dưới nước.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ba hình chú giải gồm đường bờ biển, vùng ven biển và mặt cắt có thềm lục địa.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Đường bờ biển được vẽ bằng nét đậm. Mặt cắt bên phải chỉ thềm lục địa bằng đường chỉ xuống phía dưới mặt biển."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em sẽ dùng chữ “đường” hay “vùng” tùy đúng hình mình nói tới."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_bo_bien_7a5f57b4",
+            "voc_duong_bo_bien_3593dcf3",
+            "voc_them_luc_dia_06291010",
+            "voc_mat_bien_3d33bd75"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nét hay vùng?",
+          "learningOutcome": "Tái tạo một lời chỉ đường trên bản đồ mẫu, phân biệt đường, vùng và phần dưới nước.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ba hình chú giải gồm đường bờ biển, vùng ven biển và mặt cắt có thềm lục địa. Thẻ đọc: nét hay vùng?.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh chú giải có nét đậm chạy theo bờ và một dải tô màu bên trong. Chữ nào dùng riêng cho nét đậm?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đường bờ biển"
+              },
+              {
+                "id": "o2",
+                "textVi": "Vùng ven biển"
+              },
+              {
+                "id": "o3",
+                "textVi": "Biển khơi"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đường bờ biển",
+            "feedbackVi": "“Đường bờ biển” đúng với ký hiệu dạng đường trong chú giải."
+          },
+          "vocabRefs": [
+            "voc_bo_bien_7a5f57b4",
+            "voc_duong_bo_bien_3593dcf3",
+            "voc_vung_ven_bien_b0175a1a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Rút gọn câu chỉ nơi quan sát",
+          "learningOutcome": "Tái tạo một lời chỉ đường trên bản đồ mẫu, phân biệt đường, vùng và phần dưới nước.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ba hình chú giải gồm đường bờ biển, vùng ven biển và mặt cắt có thềm lục địa. Thẻ đọc: rút gọn câu chỉ nơi quan sát.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhật ký ghi “đoàn đứng ở một điểm ven biển để nhìn ra biển khơi”. Chọn câu rút gọn vẫn giữ nơi đứng và hướng nhìn.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đoàn đứng giữa biển khơi để nhìn vào ven biển."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đoàn đứng ven biển và nhìn ra biển khơi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đoàn đứng dưới thềm lục địa."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Đoàn đứng ven biển và nhìn ra biển khơi.",
+            "feedbackVi": "Câu đúng giữ nguyên nơi đứng ở ven bờ và hướng ra xa bờ."
+          },
+          "vocabRefs": [
+            "voc_ven_bien_537da33a",
+            "voc_bien_khoi_e58ae63e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Vị trí mũi tên",
+          "learningOutcome": "Tái tạo một lời chỉ đường trên bản đồ mẫu, phân biệt đường, vùng và phần dưới nước.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ba hình chú giải gồm đường bờ biển, vùng ven biển và mặt cắt có thềm lục địa. Thẻ đọc: vị trí mũi tên.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trên mặt cắt, mũi tên X tới thềm lục địa; mũi tên Y chạm vạch mặt biển. Nếu thuật lại mũi tên Y thì viết gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mũi tên Y chỉ thềm lục địa."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mũi tên Y chỉ bờ biển ở góc trái."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mũi tên Y chỉ mặt biển."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mũi tên Y chỉ mặt biển.",
+            "feedbackVi": "Hai mũi tên chỉ hai phần khác nhau, nên không đổi chữ cho nhau."
+          },
+          "vocabRefs": [
+            "voc_them_luc_dia_06291010",
+            "voc_mat_bien_3d33bd75"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giới hạn của đề mục",
+          "learningOutcome": "Tái tạo một lời chỉ đường trên bản đồ mẫu, phân biệt đường, vùng và phần dưới nước.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ba hình chú giải gồm đường bờ biển, vùng ven biển và mặt cắt có thềm lục địa. Thẻ đọc: giới hạn của đề mục.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tài liệu có hai mục “dáng bờ biển” và “hệ sinh thái”. Dòng ghi sinh vật quan sát được nằm ở mục nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hệ sinh thái"
+              },
+              {
+                "id": "o2",
+                "textVi": "Dáng bờ biển"
+              },
+              {
+                "id": "o3",
+                "textVi": "Độ rộng thềm lục địa"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Hệ sinh thái",
+            "feedbackVi": "Thông tin về sinh vật phù hợp với mục hệ sinh thái của tài liệu."
+          },
+          "vocabRefs": [
+            "voc_bo_bien_7a5f57b4",
+            "voc_he_sinh_thai_daa8278c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi nơi đứng trong bản tường thuật",
+          "learningOutcome": "Tái tạo một lời chỉ đường trên bản đồ mẫu, phân biệt đường, vùng và phần dưới nước.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Ba hình chú giải gồm đường bờ biển, vùng ven biển và mặt cắt có thềm lục địa. Thẻ đọc: đổi nơi đứng trong bản tường thuật.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản mới ghi khách đứng ở điểm quan sát phía trên bờ biển, không đứng gần mé nước. Sửa câu nào cho đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đoàn quan sát từ mé nước như cũ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đoàn quan sát bờ biển từ điểm cao."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đoàn đứng trên mặt biển ở đúng đường vẽ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Đoàn quan sát bờ biển từ điểm cao.",
+            "feedbackVi": "Câu cập nhật vị trí quan sát, không diễn giải thêm về hệ sinh thái."
+          },
+          "vocabRefs": [
+            "voc_bo_bien_7a5f57b4",
+            "voc_he_sinh_thai_daa8278c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "planId": "node_hl_l4_karst_geology/P011",
+      "theme": "Mô tả thông tin địa chất",
+      "mode": "Biến đổi",
+      "learningOutcome": "Phân biệt nhận xét thẩm mỹ với giả thuyết hoặc mô tả có phạm vi cụ thể.",
+      "newVocabIds": [
+        "voc_canh_quan_1c07d6c6",
+        "voc_ky_quan_3b2a8f9c",
+        "voc_gia_thuyet_a9f481bf",
+        "voc_hung_trang_d4328e73",
+        "voc_hung_vi_890e88b2",
+        "voc_ngoan_muc_f250bc93",
+        "voc_ky_thu_78227c4d",
+        "voc_ky_bi_2ca3f17c"
+      ],
+      "slides": [
+        {
+          "id": "P011-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi giọng quảng bá sang giọng thuyết minh",
+          "learningOutcome": "Phân biệt nhận xét thẩm mỹ với giả thuyết hoặc mô tả có phạm vi cụ thể.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai bản giới thiệu cùng một ảnh cảnh quan, một bản có tính từ quảng bá, một bản có chú thích nguồn.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Bản quảng bá gọi cảnh quan “ngoạn mục, kỳ bí”. Bản thuyết minh chỉ nêu điểm đứng và một giả thuyết có ghi nguồn."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em sẽ không biến cảm giác kỳ thú của du khách thành kết luận về nguồn gốc đá."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_canh_quan_1c07d6c6",
+            "voc_gia_thuyet_a9f481bf",
+            "voc_ngoan_muc_f250bc93",
+            "voc_ky_thu_78227c4d",
+            "voc_ky_bi_2ca3f17c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn câu dùng cho chú thích ảnh",
+          "learningOutcome": "Phân biệt nhận xét thẩm mỹ với giả thuyết hoặc mô tả có phạm vi cụ thể.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai bản giới thiệu cùng một ảnh cảnh quan, một bản có tính từ quảng bá, một bản có chú thích nguồn. Thẻ đọc: chọn câu dùng cho chú thích ảnh.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một ảnh chỉ cho thấy ba khối đá trong sương. Chú thích thuyết minh cần mô tả phần nhìn thấy, không đánh giá. Chọn câu nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cảnh quan kỳ bí này chứng minh một giả thuyết."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đây chắc chắn là kỳ quan lớn nhất vùng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Trong ảnh có ba khối đá nhìn qua sương."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Trong ảnh có ba khối đá nhìn qua sương.",
+            "feedbackVi": "Câu mô tả giữ chi tiết đếm được và điều kiện nhìn."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tìm từ đổi giọng",
+          "learningOutcome": "Phân biệt nhận xét thẩm mỹ với giả thuyết hoặc mô tả có phạm vi cụ thể.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai bản giới thiệu cùng một ảnh cảnh quan, một bản có tính từ quảng bá, một bản có chú thích nguồn. Thẻ đọc: tìm từ đổi giọng.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản A viết “vách đá cao”; bản B thay “cao” bằng “hùng vĩ”. Người đọc nhận ra thay đổi gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bản B thêm sắc thái ngợi ca cảnh quan."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bản B đưa chiều cao đo được."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bản B bổ sung bằng chứng về nguồn gốc vách đá."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bản B thêm sắc thái ngợi ca cảnh quan.",
+            "feedbackVi": "“Hùng vĩ” là đánh giá cảm nhận, không phải số đo mới."
+          },
+          "vocabRefs": [
+            "voc_vach_da_c28068d3",
+            "voc_canh_quan_1c07d6c6",
+            "voc_hung_vi_890e88b2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hai lời khen không đo được",
+          "learningOutcome": "Phân biệt nhận xét thẩm mỹ với giả thuyết hoặc mô tả có phạm vi cụ thể.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai bản giới thiệu cùng một ảnh cảnh quan, một bản có tính từ quảng bá, một bản có chú thích nguồn. Thẻ đọc: hai lời khen không đo được.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một khách viết “dáng núi hùng tráng”, người thứ hai viết “góc nhìn ngoạn mục”. Sửa lời tóm tắt để không đổi thành bằng chứng.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hai khách đã đo và xác nhận cùng một độ cao."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai khách dùng lời ngợi ca khác nhau để tả cảnh họ thấy."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lời khen của khách chứng minh giả thuyết địa chất."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Hai khách dùng lời ngợi ca khác nhau để tả cảnh họ thấy.",
+            "feedbackVi": "Cả hai lời bộc lộ cảm nhận cá nhân."
+          },
+          "vocabRefs": [
+            "voc_bang_chung_88a0432e",
+            "voc_hung_trang_d4328e73",
+            "voc_ngoan_muc_f250bc93"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ đúng nhãn giả thuyết",
+          "learningOutcome": "Phân biệt nhận xét thẩm mỹ với giả thuyết hoặc mô tả có phạm vi cụ thể.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai bản giới thiệu cùng một ảnh cảnh quan, một bản có tính từ quảng bá, một bản có chú thích nguồn. Thẻ đọc: giữ đúng nhãn giả thuyết.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản mới ghi “giả thuyết về cách vệt đá hình thành” nhưng chưa kèm kiểm chứng. Lời dẫn nào giữ trạng thái đó?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tờ mới đã xác nhận cách vệt đá hình thành."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tờ mới gọi vệt đá là một kỳ quan nên đủ chứng cứ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tờ mới đưa ra một khả năng cần đối chiếu thêm về vệt đá."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Tờ mới đưa ra một khả năng cần đối chiếu thêm về vệt đá.",
+            "feedbackVi": "Gọi là giả thuyết chưa đồng nghĩa với việc đã xác nhận."
+          },
+          "vocabRefs": [
+            "voc_gia_thuyet_a9f481bf"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thay nguồn trích dẫn",
+          "learningOutcome": "Phân biệt nhận xét thẩm mỹ với giả thuyết hoặc mô tả có phạm vi cụ thể.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai bản giới thiệu cùng một ảnh cảnh quan, một bản có tính từ quảng bá, một bản có chú thích nguồn. Thẻ đọc: thay nguồn trích dẫn.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu lời “kỳ thú” là của khách, còn chữ “kỳ quan” là tiêu đề quảng bá, tách hai nguồn trong câu nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khách gọi cảnh này kỳ thú. Tờ quảng bá dùng chữ kỳ quan ở tiêu đề."
+              },
+              {
+                "id": "o2",
+                "textVi": "Khách xác nhận địa hình là kỳ quan đã được công nhận."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tiêu đề quảng bá là kết luận khoa học của khách."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Khách gọi cảnh này kỳ thú. Tờ quảng bá dùng chữ kỳ quan ở tiêu đề.",
+            "feedbackVi": "Câu đúng nói ai dùng từ nào và trong loại văn bản nào."
+          },
+          "vocabRefs": [
+            "voc_ky_quan_3b2a8f9c",
+            "voc_ky_thu_78227c4d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "planId": "node_hl_l4_karst_geology/P012",
+      "theme": "Mô tả thông tin địa chất",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Chọn từ sắc thái theo điều thực sự nhìn thấy và đánh dấu nhận xét về địa hình.",
+      "newVocabIds": [
+        "voc_huyen_ao_4f8ac03c",
+        "voc_trung_diep_1fc8f25e",
+        "voc_sung_sung_63cd8321",
+        "voc_chenh_venh_86f57700",
+        "voc_cheo_leo_9f45e1e2",
+        "voc_nhap_nho_cacc46f8",
+        "voc_lo_nho_97785047",
+        "voc_go_ghe_5abcfe89"
+      ],
+      "slides": [
+        {
+          "id": "P012-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Mô tả một khung hình khác",
+          "learningOutcome": "Chọn từ sắc thái theo điều thực sự nhìn thấy và đánh dấu nhận xét về địa hình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bộ ảnh giả định có dãy núi liên tiếp, khối đá đứng riêng, lối mép dốc và bề mặt đá không phẳng.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Ảnh cũ có nhiều dãy núi trùng điệp. Ảnh mới chỉ thấy một khối đá sừng sững, vì người chụp đã đổi góc."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, khi chuyển ảnh em sẽ đổi từ mô tả thay vì chép nguyên dòng cũ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_trung_diep_1fc8f25e",
+            "voc_sung_sung_63cd8321"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Một khối hay nhiều dãy?",
+          "learningOutcome": "Chọn từ sắc thái theo điều thực sự nhìn thấy và đánh dấu nhận xét về địa hình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bộ ảnh giả định có dãy núi liên tiếp, khối đá đứng riêng, lối mép dốc và bề mặt đá không phẳng. Thẻ đọc: một khối hay nhiều dãy?.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chú thích nào phù hợp với góc mới chỉ thấy một khối đứng lớn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Các dãy núi trùng điệp kéo kín khung hình."
+              },
+              {
+                "id": "o2",
+                "textVi": "Một khối đá sừng sững trong khung hình."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mặt biển phẳng lặng rộng khắp."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Một khối đá sừng sững trong khung hình.",
+            "feedbackVi": "“Sừng sững” hợp với khối lớn đứng rõ một mình theo mô tả ảnh."
+          },
+          "vocabRefs": [
+            "voc_sung_sung_63cd8321"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn từ theo đường viền",
+          "learningOutcome": "Chọn từ sắc thái theo điều thực sự nhìn thấy và đánh dấu nhận xét về địa hình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bộ ảnh giả định có dãy núi liên tiếp, khối đá đứng riêng, lối mép dốc và bề mặt đá không phẳng. Thẻ đọc: chọn từ theo đường viền.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh A có các mỏm đá thấp nhấp nhô, còn ảnh B có những khối đá lô nhô dày. Khi chú giải đang trỏ A, dùng cụm nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Các khối đá lô nhô dày."
+              },
+              {
+                "id": "o2",
+                "textVi": "Một vách đá đứng đơn độc."
+              },
+              {
+                "id": "o3",
+                "textVi": "Các mỏm đá thấp nhấp nhô."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Các mỏm đá thấp nhấp nhô.",
+            "feedbackVi": "Ảnh A được phân biệt bằng các mỏm thấp lên xuống; B mới có các khối dày."
+          },
+          "vocabRefs": [
+            "voc_mom_da_a21b353e",
+            "voc_nhap_nho_cacc46f8",
+            "voc_lo_nho_97785047"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mép dốc và mặt đá",
+          "learningOutcome": "Chọn từ sắc thái theo điều thực sự nhìn thấy và đánh dấu nhận xét về địa hình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bộ ảnh giả định có dãy núi liên tiếp, khối đá đứng riêng, lối mép dốc và bề mặt đá không phẳng. Thẻ đọc: mép dốc và mặt đá.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản ghi gọi lối hẹp sát mép là “chênh vênh” và mặt đá không phẳng là “gồ ghề”. Người viết muốn mô tả bề mặt, không tả vị trí. Chọn từ nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Gồ ghề"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chênh vênh"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cheo leo"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Gồ ghề",
+            "feedbackVi": "“Gồ ghề” cho biết trạng thái của bề mặt."
+          },
+          "vocabRefs": [
+            "voc_chenh_venh_86f57700",
+            "voc_go_ghe_5abcfe89"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ nguồn của cảm giác",
+          "learningOutcome": "Chọn từ sắc thái theo điều thực sự nhìn thấy và đánh dấu nhận xét về địa hình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bộ ảnh giả định có dãy núi liên tiếp, khối đá đứng riêng, lối mép dốc và bề mặt đá không phẳng. Thẻ đọc: giữ nguồn của cảm giác.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh lối hẹp được một khách gọi “cheo leo”, một khách khác nói cảnh ánh đèn trông “huyền ảo”. Dòng nào giữ cả hai nguồn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hai khách xác nhận lối đi nguy hiểm theo kết quả khảo sát."
+              },
+              {
+                "id": "o2",
+                "textVi": "Một khách tả lối đi cheo leo, người kia tả ánh đèn làm cảnh trông huyền ảo."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ánh đèn chứng minh lối đi đã bị xói mòn."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Một khách tả lối đi cheo leo, người kia tả ánh đèn làm cảnh trông huyền ảo.",
+            "feedbackVi": "Câu đúng tách lời về vị trí lối đi khỏi cảm giác do ánh sáng."
+          },
+          "vocabRefs": [
+            "voc_huyen_ao_4f8ac03c",
+            "voc_cheo_leo_9f45e1e2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chuyển sang ảnh chỉ có bóng",
+          "learningOutcome": "Chọn từ sắc thái theo điều thực sự nhìn thấy và đánh dấu nhận xét về địa hình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bộ ảnh giả định có dãy núi liên tiếp, khối đá đứng riêng, lối mép dốc và bề mặt đá không phẳng. Thẻ đọc: chuyển sang ảnh chỉ có bóng.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh mới mờ đến mức không phân biệt được đỉnh núi thấp hay cao. Chọn chú thích chấp nhận thiếu dữ kiện.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ảnh cho thấy bề mặt đá chắc chắn gồ ghề."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ảnh cho thấy mọi sườn núi đều cheo leo."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chỉ thấy vài bóng đá. Ảnh chưa đủ rõ để tả đường viền."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chỉ thấy vài bóng đá. Ảnh chưa đủ rõ để tả đường viền.",
+            "feedbackVi": "Mô tả giới hạn phần thấy được, thay vì gán một hình dạng chưa nhìn rõ."
+          },
+          "vocabRefs": [
+            "voc_dinh_nui_4c57feea"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P013",
+      "planId": "node_hl_l4_karst_geology/P013",
+      "theme": "So sánh cách lý giải",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện câu tả cảm nhận, câu mô tả có căn cứ và điều cần số đo.",
+      "newVocabIds": [
+        "voc_tham_tham_fa8db933",
+        "voc_sau_tham_b5608ca9",
+        "voc_trong_xanh_fca459b8",
+        "voc_xanh_biec_ef0ae1f3",
+        "voc_bao_la_f50761fc",
+        "voc_mit_mu_95b5b933",
+        "voc_mo_ao_b5fa1a1f"
+      ],
+      "slides": [
+        {
+          "id": "P013-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc độ mạnh của lời tả",
+          "learningOutcome": "Nhận diện câu tả cảm nhận, câu mô tả có căn cứ và điều cần số đo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai tờ lời bình về nước và sương, cạnh một ảnh xám không có số liệu.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Người viết gọi khoảng nước trước mặt “sâu thẳm”, nhưng ảnh không có thước đo. Chị sẽ ghi đó là lời tả cảm nhận của người viết."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em cũng thấy một bản dùng “mờ ảo”, bản kia dùng “mịt mù” cho lúc sương dày hơn."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_sau_tham_b5608ca9",
+            "voc_mit_mu_95b5b933",
+            "voc_mo_ao_b5fa1a1f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Một từ không phải số đo",
+          "learningOutcome": "Nhận diện câu tả cảm nhận, câu mô tả có căn cứ và điều cần số đo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai tờ lời bình về nước và sương, cạnh một ảnh xám không có số liệu. Thẻ đọc: một từ không phải số đo.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu “nước sâu thẳm” trong lời bình cho biết trực tiếp điều gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cảm giác về độ sâu trong lời tả."
+              },
+              {
+                "id": "o2",
+                "textVi": "Độ sâu đã được đo đến đơn vị mét."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tuổi của khối đá ở dưới nước."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cảm giác về độ sâu trong lời tả.",
+            "feedbackVi": "Từ gợi cảm giác không tự mang kèm thông số."
+          },
+          "vocabRefs": [
+            "voc_sau_tham_b5608ca9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sương ở hai thời điểm",
+          "learningOutcome": "Nhận diện câu tả cảm nhận, câu mô tả có căn cứ và điều cần số đo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai tờ lời bình về nước và sương, cạnh một ảnh xám không có số liệu. Thẻ đọc: sương ở hai thời điểm.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản A ghi đường xa còn hiện mờ ảo; bản B ghi quanh điểm nhìn mịt mù. Nếu tả theo A, giữ cụm nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Quanh điểm nhìn mịt mù."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đường xa hiện mờ ảo."
+              },
+              {
+                "id": "o3",
+                "textVi": "Trời trong xanh và thấy hết mọi phía."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Đường xa hiện mờ ảo.",
+            "feedbackVi": "A còn nhìn được đường xa, dù đường nét mờ."
+          },
+          "vocabRefs": [
+            "voc_mit_mu_95b5b933",
+            "voc_mo_ao_b5fa1a1f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn nguồn của màu sắc",
+          "learningOutcome": "Nhận diện câu tả cảm nhận, câu mô tả có căn cứ và điều cần số đo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai tờ lời bình về nước và sương, cạnh một ảnh xám không có số liệu. Thẻ đọc: chọn nguồn của màu sắc.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một ảnh được chú thích “bầu trời trong xanh”; một lời bình riêng khen “mặt nước xanh biếc”. Tóm hai câu thế nào để không đổi đối tượng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chú thích ảnh nói mặt nước trong xanh, lời bình nói trời xanh biếc."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả hai đều có số đo chất lượng nước."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chú thích ảnh nói trời trong xanh, còn lời bình nói mặt nước xanh biếc."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chú thích ảnh nói trời trong xanh, còn lời bình nói mặt nước xanh biếc.",
+            "feedbackVi": "Hai màu gắn với hai đối tượng khác nhau trong nguồn."
+          },
+          "vocabRefs": [
+            "voc_trong_xanh_fca459b8",
+            "voc_xanh_biec_ef0ae1f3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xác định cách dùng thăm thẳm",
+          "learningOutcome": "Nhận diện câu tả cảm nhận, câu mô tả có căn cứ và điều cần số đo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai tờ lời bình về nước và sương, cạnh một ảnh xám không có số liệu. Thẻ đọc: xác định cách dùng thăm thẳm.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người viết nói “con đường thăm thẳm về phía chân trời”. Cụm này mô tả điều gì trong lời văn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cảm giác con đường kéo dài, xa hút."
+              },
+              {
+                "id": "o2",
+                "textVi": "Độ mặn đã đo trên đường."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tuổi của con đường theo thống kê."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cảm giác con đường kéo dài, xa hút.",
+            "feedbackVi": "Ở đây “thăm thẳm” diễn tả cảm giác xa, sâu theo tầm nhìn."
+          },
+          "vocabRefs": [
+            "voc_tham_tham_fa8db933"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giới hạn lời kể khác",
+          "learningOutcome": "Nhận diện câu tả cảm nhận, câu mô tả có căn cứ và điều cần số đo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai tờ lời bình về nước và sương, cạnh một ảnh xám không có số liệu. Thẻ đọc: giới hạn lời kể khác.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tờ mới chỉ còn câu “mặt nước bao la” và không có ảnh. Khi viết chú thích cho tờ, nên mở đầu thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mặt nước đã được đo diện tích chính xác."
+              },
+              {
+                "id": "o2",
+                "textVi": "Người viết cảm nhận mặt nước rất rộng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mặt nước xanh biếc và trong tới đáy."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Người viết cảm nhận mặt nước rất rộng.",
+            "feedbackVi": "Chỉ nên thuật cảm giác về độ rộng đã có trong lời, không thêm màu hoặc số liệu."
+          },
+          "vocabRefs": [
+            "voc_bao_la_f50761fc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P014",
+      "planId": "node_hl_l4_karst_geology/P014",
+      "theme": "So sánh cách lý giải",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo lời giới thiệu theo mốc thời gian và gọi riêng thể loại của các trích đoạn.",
+      "newVocabIds": [
+        "voc_hoang_so_830fbdf0",
+        "voc_binh_minh_358a3633",
+        "voc_hoang_hon_2fcc34ad",
+        "voc_truyen_thuyet_17335bcf",
+        "voc_huyen_thoai_409e4575",
+        "voc_than_thoai_7009efe7",
+        "voc_chuyen_ke_8ee511d9",
+        "voc_chuyen_dan_gian_42a2e8f4"
+      ],
+      "slides": [
+        {
+          "id": "P014-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ghép mốc quan sát và thể loại",
+          "learningOutcome": "Tái tạo lời giới thiệu theo mốc thời gian và gọi riêng thể loại của các trích đoạn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng có hai bức ảnh lúc bình minh, hoàng hôn và ba thẻ lời kể thuộc các mục khác nhau.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Bức bình minh có ngày chụp. Thẻ truyền thuyết có dòng dẫn chuyện dân gian, còn thẻ thần thoại ghi nhân vật thuộc thế giới các vị thần."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em sẽ giữ mốc cho ảnh và giữ tên thể loại cho từng thẻ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_binh_minh_358a3633",
+            "voc_truyen_thuyet_17335bcf",
+            "voc_than_thoai_7009efe7",
+            "voc_chuyen_dan_gian_42a2e8f4"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P014-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép một mốc đúng",
+          "learningOutcome": "Tái tạo lời giới thiệu theo mốc thời gian và gọi riêng thể loại của các trích đoạn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng có hai bức ảnh lúc bình minh, hoàng hôn và ba thẻ lời kể thuộc các mục khác nhau. Thẻ đọc: ghép một mốc đúng.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh A ghi “bình minh” và B ghi “hoàng hôn”. Khi bạn nói “ánh cuối ngày”, bạn đang chỉ ảnh nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ảnh A."
+              },
+              {
+                "id": "o2",
+                "textVi": "Thẻ truyền thuyết."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ảnh B."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ảnh B.",
+            "feedbackVi": "“Ánh cuối ngày” khớp với mốc hoàng hôn trên ảnh B."
+          },
+          "vocabRefs": [
+            "voc_binh_minh_358a3633",
+            "voc_hoang_hon_2fcc34ad"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P014-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gọi thể loại từ chú giải",
+          "learningOutcome": "Tái tạo lời giới thiệu theo mốc thời gian và gọi riêng thể loại của các trích đoạn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng có hai bức ảnh lúc bình minh, hoàng hôn và ba thẻ lời kể thuộc các mục khác nhau. Thẻ đọc: gọi thể loại từ chú giải.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một thẻ ghi “huyền thoại” và thẻ kế bên ghi “thần thoại”. Người thuyết minh đang đọc thẻ thứ nhất. Biên tập viên chọn từ nào để ghi đúng mục?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Huyền thoại"
+              },
+              {
+                "id": "o2",
+                "textVi": "Thần thoại"
+              },
+              {
+                "id": "o3",
+                "textVi": "Địa tầng"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Huyền thoại",
+            "feedbackVi": "Nhãn thứ nhất quyết định tên mục trong bản chép."
+          },
+          "vocabRefs": [
+            "voc_huyen_thoai_409e4575",
+            "voc_than_thoai_7009efe7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P014-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mở câu có nguồn",
+          "learningOutcome": "Tái tạo lời giới thiệu theo mốc thời gian và gọi riêng thể loại của các trích đoạn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng có hai bức ảnh lúc bình minh, hoàng hôn và ba thẻ lời kể thuộc các mục khác nhau. Thẻ đọc: mở câu có nguồn.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trích đoạn về một người hóa thành đá nằm trong mục chuyện kể dân gian. Dòng nào phục hồi đúng cách dẫn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Theo ngày chụp của ảnh, một người đã hóa thành đá."
+              },
+              {
+                "id": "o2",
+                "textVi": "Theo chuyện dân gian ở mục này, có một người hóa thành đá."
+              },
+              {
+                "id": "o3",
+                "textVi": "Theo số đo đá, nhân vật trong chuyện đã xuất hiện."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Theo chuyện dân gian ở mục này, có một người hóa thành đá.",
+            "feedbackVi": "Dòng dẫn nêu đúng nguồn kể thay vì gán cho ảnh hay số đo."
+          },
+          "vocabRefs": [
+            "voc_chuyen_ke_8ee511d9",
+            "voc_chuyen_dan_gian_42a2e8f4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P014-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Một tính từ, một dữ kiện",
+          "learningOutcome": "Tái tạo lời giới thiệu theo mốc thời gian và gọi riêng thể loại của các trích đoạn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng có hai bức ảnh lúc bình minh, hoàng hôn và ba thẻ lời kể thuộc các mục khác nhau. Thẻ đọc: một tính từ, một dữ kiện.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu ảnh ghi “ảnh lúc hoàng hôn”, lời của khách gọi cảnh “hoang sơ”. Chọn lời thuyết minh không biến cảm giác thành mốc chụp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cảnh hoang sơ chứng minh ảnh chụp thời chưa có người."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hoàng hôn là một thể loại chuyện kể."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phiếu có mốc hoàng hôn, còn “hoang sơ” là cảm nhận của khách."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Phiếu có mốc hoàng hôn, còn “hoang sơ” là cảm nhận của khách.",
+            "feedbackVi": "Hai nguồn cung cấp hai loại thông tin khác nhau."
+          },
+          "vocabRefs": [
+            "voc_hoang_so_830fbdf0",
+            "voc_hoang_hon_2fcc34ad"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P014-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đặt lại mục sau khi chuyển thẻ",
+          "learningOutcome": "Tái tạo lời giới thiệu theo mốc thời gian và gọi riêng thể loại của các trích đoạn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng có hai bức ảnh lúc bình minh, hoàng hôn và ba thẻ lời kể thuộc các mục khác nhau. Thẻ đọc: đặt lại mục sau khi chuyển thẻ.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tủ chỉ đổi vị trí thẻ truyền thuyết từ giữa sang bên phải, còn nội dung giữ nguyên. Câu bàn giao nào hợp lý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thẻ truyền thuyết giờ ở bên phải. Nội dung chuyện kể không đổi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Truyền thuyết đã biến thành ảnh hoàng hôn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Thẻ giữa vẫn là thẻ truyền thuyết như cũ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thẻ truyền thuyết giờ ở bên phải. Nội dung chuyện kể không đổi.",
+            "feedbackVi": "Vị trí đổi, thể loại và nội dung không đổi theo vị trí."
+          },
+          "vocabRefs": [
+            "voc_truyen_thuyet_17335bcf",
+            "voc_chuyen_ke_8ee511d9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P015",
+      "planId": "node_hl_l4_karst_geology/P015",
+      "theme": "So sánh cách lý giải",
+      "mode": "Biến đổi",
+      "learningOutcome": "Thuật lại điểm khác giữa các dị bản và giữ riêng diễn giải dựa trên tư liệu.",
+      "newVocabIds": [
+        "voc_loi_truyen_2f280bf0",
+        "voc_dan_gian_5f88c45e",
+        "voc_rong_baafa049",
+        "voc_rong_me_25747471",
+        "voc_rong_con_25b4d4c1",
+        "voc_hoa_than_4ee5aa75",
+        "voc_hoa_da_ade64837",
+        "voc_phun_ngoc_0ba2ef61"
+      ],
+      "slides": [
+        {
+          "id": "P015-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đối chiếu hai bản kể về rồng",
+          "learningOutcome": "Thuật lại điểm khác giữa các dị bản và giữ riêng diễn giải dựa trên tư liệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ A kể lại một mô típ trong truyền thuyết Hạ Long. Thẻ B ghi rõ là chuyện hư cấu dùng so sánh cách dẫn nguồn.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Bản A kể lại một mô típ của truyền thuyết Hạ Long: rồng mẹ và rồng con phun ngọc. Bản B là chuyện giả định cho bài tập, kể một con rồng hóa đá. Chị ghi rõ nguồn để người đọc phân biệt."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em sẽ không ghép hai bản thành một rồi gán cho địa chất."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dia_chat_db362616",
+            "voc_loi_truyen_2f280bf0",
+            "voc_dan_gian_5f88c45e",
+            "voc_rong_baafa049",
+            "voc_rong_me_25747471",
+            "voc_rong_con_25b4d4c1",
+            "voc_hoa_da_ade64837",
+            "voc_phun_ngoc_0ba2ef61"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P015-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi dị bản đang thuật",
+          "learningOutcome": "Thuật lại điểm khác giữa các dị bản và giữ riêng diễn giải dựa trên tư liệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai bản truyện minh họa có cột nhân vật và chi tiết rồng phun ngọc hoặc hóa đá. Thẻ đọc: đổi dị bản đang thuật.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ A kể lại chuyện rồng phun ngọc trong truyền thuyết Hạ Long. Thẻ B là chuyện hư cấu về một con rồng hóa đá. Khi chuyển sang thẻ B, nên dẫn thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Truyền thuyết Hạ Long kể rồng mẹ phun ngọc rồi hóa đá."
+              },
+              {
+                "id": "o2",
+                "textVi": "Trong chuyện hư cấu ở thẻ B, một con rồng hóa đá."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phiếu địa chất ghi một con rồng đã hóa đá."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Trong chuyện hư cấu ở thẻ B, một con rồng hóa đá.",
+            "feedbackVi": "Cách dẫn “trong chuyện hư cấu” giữ rõ xuất xứ của chi tiết hóa đá."
+          },
+          "vocabRefs": [
+            "voc_rong_baafa049",
+            "voc_hoa_da_ade64837",
+            "voc_phun_ngoc_0ba2ef61"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P015-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Một vai hay hai vai?",
+          "learningOutcome": "Thuật lại điểm khác giữa các dị bản và giữ riêng diễn giải dựa trên tư liệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai bản truyện minh họa có cột nhân vật và chi tiết rồng phun ngọc hoặc hóa đá. Thẻ đọc: một vai hay hai vai?.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khi chép bản A, bạn bỏ nhân vật “rồng con”. Sửa câu nào để giữ đủ hai vai trong lời truyền?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bản A chỉ kể một con rồng mẹ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bản A không có rồng, chỉ có đá."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bản A kể rồng mẹ và rồng con cùng xuất hiện."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bản A kể rồng mẹ và rồng con cùng xuất hiện.",
+            "feedbackVi": "Bản A nêu hai vai theo phần dẫn."
+          },
+          "vocabRefs": [
+            "voc_loi_truyen_2f280bf0",
+            "voc_rong_baafa049",
+            "voc_rong_me_25747471",
+            "voc_rong_con_25b4d4c1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P015-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi “hóa thân” thành đúng sự kiện",
+          "learningOutcome": "Thuật lại điểm khác giữa các dị bản và giữ riêng diễn giải dựa trên tư liệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai bản truyện minh họa có cột nhân vật và chi tiết rồng phun ngọc hoặc hóa đá. Thẻ đọc: đổi “hóa thân” thành đúng sự kiện.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mục ghi chú chung dùng từ “hóa thân”, nhưng câu trong bản B nói rõ rồng biến thành đá. Chọn cách viết cụ thể hơn cho bản B.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trong bản B, rồng hóa đá."
+              },
+              {
+                "id": "o2",
+                "textVi": "Trong bản B, rồng phun ngọc."
+              },
+              {
+                "id": "o3",
+                "textVi": "Trong bản B, rồng đổi thành một đàn chim."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Trong bản B, rồng hóa đá.",
+            "feedbackVi": "“Hóa đá” giữ đúng kết quả biến đổi đã ghi."
+          },
+          "vocabRefs": [
+            "voc_rong_baafa049",
+            "voc_hoa_than_4ee5aa75",
+            "voc_hoa_da_ade64837"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P015-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ đúng thể loại sau khi thêm ảnh",
+          "learningOutcome": "Thuật lại điểm khác giữa các dị bản và giữ riêng diễn giải dựa trên tư liệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai bản truyện minh họa có cột nhân vật và chi tiết rồng phun ngọc hoặc hóa đá. Thẻ đọc: giữ đúng thể loại sau khi thêm ảnh.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản trưng bày mới thêm ảnh đá và giữ nguyên lời truyền về rồng. Câu nào giới thiệu đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ảnh chứng minh rồng đã hóa thành đá."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ảnh cho thấy những khối đá. Bên cạnh là lời truyền dân gian về rồng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lời truyền là một báo cáo quan trắc về ảnh."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ảnh cho thấy những khối đá. Bên cạnh là lời truyền dân gian về rồng.",
+            "feedbackVi": "Thêm ảnh không đổi nguồn và mức độ xác nhận của câu chuyện."
+          },
+          "vocabRefs": [
+            "voc_loi_truyen_2f280bf0",
+            "voc_dan_gian_5f88c45e",
+            "voc_rong_baafa049"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P015-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "So với bản thứ ba",
+          "learningOutcome": "Thuật lại điểm khác giữa các dị bản và giữ riêng diễn giải dựa trên tư liệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai bản truyện minh họa có cột nhân vật và chi tiết rồng phun ngọc hoặc hóa đá. Thẻ đọc: so với bản thứ ba.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản C không nói hóa đá hay phun ngọc; chỉ kể rồng bay qua vịnh. Thêm ghi chú nào cho người so sánh dị bản?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bản C kể đủ cả phun ngọc và hóa đá."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bản C xác nhận khoa học toàn bộ các bản trước."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bản C có chi tiết rồng bay qua vịnh. Hai chi tiết kia không có trong bản C."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bản C có chi tiết rồng bay qua vịnh. Hai chi tiết kia không có trong bản C.",
+            "feedbackVi": "Câu đúng nêu phần có trong văn bản mới và không tự ghép thêm nội dung."
+          },
+          "vocabRefs": [
+            "voc_vinh_b07af390",
+            "voc_rong_baafa049",
+            "voc_hoa_da_ade64837",
+            "voc_phun_ngoc_0ba2ef61"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P016",
+      "planId": "node_hl_l4_karst_geology/P016",
+      "theme": "So sánh cách lý giải",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Tóm tắt riêng lời truyền và mô tả khoa học, rồi chuyển cách làm sang một địa điểm khác.",
+      "newVocabIds": [
+        "voc_danh_giac_f31c33e9",
+        "voc_giac_ngoai_xam_76a17cdc",
+        "voc_nhan_vat_8e606140",
+        "voc_xoi_mon_67562eb8",
+        "voc_ten_goi_54792ea0",
+        "voc_cach_ly_giai_52f21edf",
+        "voc_ly_giai_fe95847a",
+        "voc_giai_thich_khoa_hoc_80333ebc"
+      ],
+      "slides": [
+        {
+          "id": "P016-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Hai cách lý giải tên gọi",
+          "learningOutcome": "Tóm tắt riêng lời truyền và mô tả khoa học, rồi chuyển cách làm sang một địa điểm khác.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng hai cột ghi một chuyện mẫu về rồng đánh giặc, bên cạnh thẻ mô tả xói mòn có nguồn ghi rõ.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Theo truyền thuyết Hạ Long, rồng xuống giúp người dân chống giặc ngoại xâm. Chuyện gắn tên Hạ Long với hình ảnh rồng đáp xuống. Phần địa chất nói về đá vôi và các quá trình như hòa tan đá. Thẻ mẫu bên cạnh chỉ mô tả một dấu hiệu xói mòn."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Dạ, em sẽ tách chuyện về tên gọi khỏi phần giải thích sự hình thành cảnh quan. Hai cách lý giải phục vụ hai câu hỏi khác nhau."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dia_chat_db362616",
+            "voc_loi_truyen_2f280bf0",
+            "voc_rong_baafa049",
+            "voc_danh_giac_f31c33e9",
+            "voc_giac_ngoai_xam_76a17cdc",
+            "voc_nhan_vat_8e606140",
+            "voc_xoi_mon_67562eb8",
+            "voc_ten_goi_54792ea0",
+            "voc_cach_ly_giai_52f21edf",
+            "voc_ly_giai_fe95847a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P016-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Câu nào gắn với nhân vật?",
+          "learningOutcome": "Tóm tắt riêng lời truyền và mô tả khoa học, rồi chuyển cách làm sang một địa điểm khác.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng hai cột ghi một chuyện mẫu về rồng đánh giặc, bên cạnh thẻ mô tả xói mòn có nguồn ghi rõ. Thẻ đọc: câu nào gắn với nhân vật?.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khi đề mục yêu cầu tóm tắt hành động của nhân vật trong bản kể, em chọn dòng nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Theo lời truyền, rồng giúp đánh giặc."
+              },
+              {
+                "id": "o2",
+                "textVi": "Theo thẻ địa chất, vệt đá được đem ra quan sát."
+              },
+              {
+                "id": "o3",
+                "textVi": "Theo bản đồ, tên gọi nằm gần ký hiệu bến."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Theo lời truyền, rồng giúp đánh giặc.",
+            "feedbackVi": "Câu đầu có nguồn là lời truyền và nêu hành động của nhân vật."
+          },
+          "vocabRefs": [
+            "voc_dong_0679a7ac",
+            "voc_loi_truyen_2f280bf0",
+            "voc_rong_baafa049",
+            "voc_danh_giac_f31c33e9",
+            "voc_nhan_vat_8e606140"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P016-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ thuật ngữ từ thẻ khoa học",
+          "learningOutcome": "Tóm tắt riêng lời truyền và mô tả khoa học, rồi chuyển cách làm sang một địa điểm khác.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng hai cột ghi một chuyện mẫu về rồng đánh giặc, bên cạnh thẻ mô tả xói mòn có nguồn ghi rõ. Thẻ đọc: giữ thuật ngữ từ thẻ khoa học.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ bài tập viết “Phiếu địa chất mô tả dấu hiệu xói mòn trên bề mặt đá”. Từ khóa nào cho biết thẻ đang nói về quá trình được mô tả?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "đánh giặc"
+              },
+              {
+                "id": "o2",
+                "textVi": "xói mòn"
+              },
+              {
+                "id": "o3",
+                "textVi": "tên gọi"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "xói mòn",
+            "feedbackVi": "Quá trình ở thẻ địa chất là “xói mòn”. Hai cụm còn lại nằm ở mạch hỏi về lời truyền."
+          },
+          "vocabRefs": [
+            "voc_dia_chat_db362616",
+            "voc_loi_truyen_2f280bf0",
+            "voc_xoi_mon_67562eb8"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P016-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hai câu trả lời cho hai câu hỏi",
+          "learningOutcome": "Tóm tắt riêng lời truyền và mô tả khoa học, rồi chuyển cách làm sang một địa điểm khác.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng hai cột ghi một chuyện mẫu về rồng đánh giặc, bên cạnh thẻ mô tả xói mòn có nguồn ghi rõ. Thẻ đọc: hai câu trả lời cho hai câu hỏi.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một khách hỏi chuyện dân gian lý giải tên Hạ Long thế nào và địa chất giải thích hang đá vôi ra sao. Câu đáp nào tách đúng hai nguồn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Truyền thuyết kể rồng đáp xuống, nên các hõm đá trong vùng có thể xem là dấu vết rồng để lại."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nước làm mở rộng khe đá vôi, nên địa chất cũng giải thích rằng tên Hạ Long có từ chuyện rồng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Truyền thuyết gắn tên Hạ Long với việc rồng đáp xuống. Về địa chất, nước thấm theo khe có thể hòa tan đá vôi và góp phần tạo hang."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Truyền thuyết gắn tên Hạ Long với việc rồng đáp xuống. Về địa chất, nước thấm theo khe có thể hòa tan đá vôi và góp phần tạo hang.",
+            "feedbackVi": "Phần chuyện kể giải thích tên gọi theo truyền thuyết; cơ chế hòa tan đá giải thích một phần quá trình tạo hang."
+          },
+          "vocabRefs": [
+            "voc_dia_chat_db362616",
+            "voc_chuyen_ke_8ee511d9",
+            "voc_loi_truyen_2f280bf0",
+            "voc_rong_baafa049",
+            "voc_xoi_mon_67562eb8",
+            "voc_cach_ly_giai_52f21edf",
+            "voc_ly_giai_fe95847a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P016-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khi lời giải thích còn hẹp",
+          "learningOutcome": "Tóm tắt riêng lời truyền và mô tả khoa học, rồi chuyển cách làm sang một địa điểm khác.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng hai cột ghi một chuyện mẫu về rồng đánh giặc, bên cạnh thẻ mô tả xói mòn có nguồn ghi rõ. Thẻ đọc: khi lời giải thích còn hẹp.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản mẫu mới chỉ có ảnh bề mặt và chú giải địa chất, không có dữ liệu về toàn bộ vịnh. Sửa câu “Đây là giải thích khoa học đầy đủ cho cả vịnh” thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phiếu đưa một giải thích khoa học cho dấu hiệu trên mẫu ảnh, chưa lý giải toàn bộ vịnh."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phiếu chứng minh mọi địa hình trong vịnh hình thành giống nhau."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phiếu thay thế được mọi lời truyền về vịnh."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Phiếu đưa một giải thích khoa học cho dấu hiệu trên mẫu ảnh, chưa lý giải toàn bộ vịnh.",
+            "feedbackVi": "Phạm vi nguồn là dấu hiệu đang được mô tả trong ảnh."
+          },
+          "vocabRefs": [
+            "voc_dia_chat_db362616",
+            "voc_vinh_b07af390",
+            "voc_ly_giai_fe95847a",
+            "voc_giai_thich_khoa_hoc_80333ebc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P016-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tóm hai cách kể ở một vách đá khác",
+          "learningOutcome": "Tự đối chiếu lời nói với dữ kiện và lời mẫu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Bảng hai cột ghi một chuyện mẫu về rồng đánh giặc, bên cạnh thẻ mô tả xói mòn có nguồn ghi rõ. Thẻ tổng kết gồm yêu cầu tự nói và lời mẫu.",
+            "characters": [
+              {
+                "id": "chi_thuyet_minh",
+                "role": "người thuyết minh"
+              },
+              {
+                "id": "alex",
+                "role": "khách tham quan"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "chi_thuyet_minh",
+              "textVi": "Văn bản giả định A kể dấu chân trên vách do một người khổng lồ để lại. Phiếu B chỉ mô tả một hõm đá nhìn thấy và nêu cần khảo sát thêm để giải thích nguồn gốc. Tự nói hai câu, dẫn rõ nguồn và giữ nguyên điều chưa xác định."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Gợi ý đối chiếu: Theo truyện, người khổng lồ để lại dấu chân trên vách. Phiếu quan sát chỉ ghi có một hõm đá và nói cần thêm khảo sát để lý giải nguồn gốc."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_vach_da_c28068d3",
+            "voc_ly_giai_fe95847a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    }
+  ]
+}

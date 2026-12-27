@@ -27,9 +27,9 @@
   "authoringNotes": {
     "audio": "Deferred; no URLs or generated audio are included.",
     "visuals": "Matrix asset IDs are referenced only as unverified production briefs.",
-    "vocabulary": "New IDs follow the catalog assignments; all content remains draft.",
-    "assessment": "Each session contains six distinct activities: scene context, listening/recognition, focused retrieval, response choice, sentence building, and transfer. Final slide is report-only with no score.",
-    "runtimeAlignment": "Interaction payloads are draft authoring data; runtime mapping and specialist review remain pending."
+    "vocabulary": "Mục từ mới theo phân bổ theo phiên trong catalog 27.",
+    "assessment": "Câu hỏi có đáp án định sẵn dùng điểm tối đa biên soạn. Phần tự luyện và màn hình tổng kết không chấm điểm.",
+    "runtimeAlignment": "Đã duyệt bản biên soạn tiếng Việt ở cấp node. Còn chờ ánh xạ runtime và kiểm thử tích hợp."
   },
   "sessions": [
     {
@@ -101,11 +101,11 @@
         {
           "id": "P001-S02",
           "type": "IntroSceneSlide",
-          "titleVi": "Màu sắc và kiểu dáng: Nghe và nhận diện",
-          "learningOutcome": "Nhận diện màu và kiểu dáng trong yêu cầu may áo dài.",
+          "titleVi": "Đọc thêm một lượt trao đổi",
+          "learningOutcome": "Nhận diện từ của phiên trong một lượt trao đổi khác.",
           "visual": {
             "sceneAssetId": "scene_tailor_shop",
-            "description": "Bản nháp minh họa cho Màu sắc và kiểu dáng; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "description": "Lượt trao đổi minh họa bằng văn bản, dùng từ mới của phiên trong bối cảnh.",
             "characters": [
               {
                 "id": "chi_mai",
@@ -126,15 +126,11 @@
           "dialogue": [
             {
               "speakerId": "alex",
-              "textVi": "Em muốn may một chiếc áo dài. Chị tư vấn giúp em màu và kiểu dáng được không ạ?"
+              "textVi": "Em muốn may áo theo mẫu này. Chị có phải là thợ may ở đây không ạ?"
             },
             {
               "speakerId": "chi_mai",
-              "textVi": "Được chứ. Em thích màu nào và muốn kiểu dáng như thế nào?"
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em thích kiểu đơn giản, màu nhã và có họa tiết nhỏ ạ."
+              "textVi": "Đúng rồi. Chị sẽ đo để kiểm tra kích thước của áo mẫu."
             }
           ],
           "interaction": null,
@@ -146,11 +142,12 @@
           "audio": null,
           "maxPoints": 0,
           "penaltyOnRetry": 0,
-          "status": "draft_unreviewed"
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
         },
         {
           "id": "P001-S03",
-          "type": "ToneVisualizerSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Màu sắc và kiểu dáng: Phân biệt từ khóa",
           "learningOutcome": "Nhận diện màu và kiểu dáng trong yêu cầu may áo dài.",
           "visual": {
@@ -173,39 +170,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn may một chiếc áo dài. Chị tư vấn giúp em màu và kiểu dáng được không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Được chứ. Em thích màu nào và muốn kiểu dáng như thế nào?"
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em thích kiểu đơn giản, màu nhã và có họa tiết nhỏ ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Nghe câu nào có thể dùng khi nói về “tiệm may” trong tiệm may?",
+            "promptVi": "Alex mới đến Hội An, cần tìm nơi may áo. Hỏi người đi đường thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em đang tìm một tiệm may gần đây ạ."
+                "textVi": "Cho em hỏi gần đây có tiệm may không ạ?"
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Cho em hỏi gần đây có cửa hàng vải không ạ?"
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Cho em hỏi gần đây có chỗ giặt áo không ạ?"
               }
             ],
             "correctOptionId": "o1",
-            "answerVi": "Em đang tìm một tiệm may gần đây ạ.",
-            "feedbackVi": "Câu đúng dùng “tiệm may” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "answerVi": "Cho em hỏi gần đây có tiệm may không ạ?",
+            "feedbackVi": "Tiệm may nhận may áo; cửa hàng vải bán vải."
           },
           "vocabRefs": [
             "voc_may_d6a2e186",
@@ -214,13 +198,13 @@
             "voc_do_60217f29"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
           "id": "P001-S04",
-          "type": "PronounMapSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Màu sắc và kiểu dáng: Chọn đáp lời phù hợp",
           "learningOutcome": "Nhận diện màu và kiểu dáng trong yêu cầu may áo dài.",
           "visual": {
@@ -243,39 +227,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn may một chiếc áo dài. Chị tư vấn giúp em màu và kiểu dáng được không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Được chứ. Em thích màu nào và muốn kiểu dáng như thế nào?"
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em thích kiểu đơn giản, màu nhã và có họa tiết nhỏ ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Thợ may đang tư vấn. Câu nào diễn đạt đúng ý “đo”?",
+            "promptVi": "Thợ cần biết áo mới dài bằng áo mẫu hay dài hơn. Alex muốn dài bằng mẫu. Nói thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Chị đo giúp em chiếc áo này được không ạ?"
+                "textVi": "Chị đo chiều dài áo mẫu giúp em. Em muốn áo mới dài hơn ạ."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Chị đo chiều dài áo mẫu này giúp em nhé. Em muốn áo mới dài bằng áo này ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Chị đo tay áo mẫu giúp em. Em muốn tay áo mới ngắn hơn ạ."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Chị đo giúp em chiếc áo này được không ạ?",
-            "feedbackVi": "Câu đúng dùng động từ “đo” tự nhiên trong ngữ cảnh tiệm may."
+            "correctOptionId": "o2",
+            "answerVi": "Chị đo chiều dài áo mẫu này giúp em nhé. Em muốn áo mới dài bằng áo này ạ.",
+            "feedbackVi": "Đo chiều dài áo mẫu để giữ nguyên chiều dài."
           },
           "vocabRefs": [
             "voc_tho_may_9b4f8db7",
@@ -284,8 +255,8 @@
             "voc_so_do_36586273"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -313,39 +284,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn may một chiếc áo dài. Chị tư vấn giúp em màu và kiểu dáng được không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Được chứ. Em thích màu nào và muốn kiểu dáng như thế nào?"
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em thích kiểu đơn giản, màu nhã và có họa tiết nhỏ ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Chọn câu tự nhiên để trao đổi với thợ may về “số đo”.",
+            "promptVi": "Thợ hỏi vai và eo của khách. Câu nào đề nghị đo cả hai?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em muốn hỏi số đo của chiếc áo này ạ."
+                "textVi": "Chị đo eo thôi rồi ghi số đo giúp em nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Chị đo vai và chiều dài áo rồi ghi lại giúp em nhé."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Chị đo vai và eo rồi ghi lại số đo giúp em nhé."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Em muốn hỏi số đo của chiếc áo này ạ.",
-            "feedbackVi": "Câu đúng dùng “số đo” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "correctOptionId": "o3",
+            "answerVi": "Chị đo vai và eo rồi ghi lại số đo giúp em nhé.",
+            "feedbackVi": "Số đo cần ghi cho cả vai và eo."
           },
           "vocabRefs": [
             "voc_tiem_may_033878cb",
@@ -354,8 +312,8 @@
             "voc_kich_co_3e88a47e"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -383,39 +341,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn may một chiếc áo dài. Chị tư vấn giúp em màu và kiểu dáng được không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Được chứ. Em thích màu nào và muốn kiểu dáng như thế nào?"
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em thích kiểu đơn giản, màu nhã và có họa tiết nhỏ ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Khi cần hỏi hoặc yêu cầu về “kích cỡ”, bạn nói câu nào?",
+            "promptVi": "Ở quầy áo may sẵn, Alex muốn biết có cỡ M không. Hỏi thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em muốn hỏi kích cỡ của chiếc áo này ạ."
+                "textVi": "Mẫu áo này có cỡ M không chị?"
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Áo cỡ M có màu gì vậy chị?"
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Áo cỡ M có sửa được không chị?"
               }
             ],
             "correctOptionId": "o1",
-            "answerVi": "Em muốn hỏi kích cỡ của chiếc áo này ạ.",
-            "feedbackVi": "Câu đúng dùng “kích cỡ” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "answerVi": "Mẫu áo này có cỡ M không chị?",
+            "feedbackVi": "Câu đúng hỏi còn kích cỡ cần tìm."
           },
           "vocabRefs": [
             "voc_may_d6a2e186",
@@ -428,8 +373,8 @@
             "voc_co_d833cfc9"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -503,11 +448,11 @@
         {
           "id": "P002-S02",
           "type": "IntroSceneSlide",
-          "titleVi": "Màu sắc và kiểu dáng: Nghe và nhận diện",
-          "learningOutcome": "Ghép yêu cầu về vải và họa tiết cho một chiếc áo dài.",
+          "titleVi": "Đối chiếu cách viết",
+          "learningOutcome": "Nhận diện cách viết trong ví dụ bằng văn bản.",
           "visual": {
             "sceneAssetId": "scene_tailor_shop",
-            "description": "Bản nháp minh họa cho Màu sắc và kiểu dáng; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "description": "Lượt trao đổi minh họa bằng văn bản, dùng từ mới của phiên trong bối cảnh.",
             "characters": [
               {
                 "id": "chi_mai",
@@ -527,16 +472,20 @@
           },
           "dialogue": [
             {
+              "speakerId": "chi_mai",
+              "textVi": "Trên biển có “tiệm may” và “biển hiệu”. Từ nào bắt đầu bằng iê sau âm đầu t?"
+            },
+            {
               "speakerId": "alex",
-              "textVi": "Em muốn may một chiếc áo dài. Chị tư vấn giúp em màu và kiểu dáng được không ạ?"
+              "textVi": "Từ đó là “tiệm”. “Biển” cũng có iê, nhưng iê đứng sau b."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Chị có vải bông trơn không ạ? Em cũng muốn xem một mẫu có hoa văn nhỏ."
             },
             {
               "speakerId": "chi_mai",
-              "textVi": "Được chứ. Em thích màu nào và muốn kiểu dáng như thế nào?"
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em thích kiểu đơn giản, màu nhã và có họa tiết nhỏ ạ."
+              "textVi": "Có. Mẫu bên trái là vải bông trơn. Mẫu bên phải có hoa văn nhỏ."
             }
           ],
           "interaction": null,
@@ -548,11 +497,12 @@
           "audio": null,
           "maxPoints": 0,
           "penaltyOnRetry": 0,
-          "status": "draft_unreviewed"
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_unscored_orthography_example"
         },
         {
           "id": "P002-S03",
-          "type": "ToneVisualizerSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Màu sắc và kiểu dáng: Phân biệt từ khóa",
           "learningOutcome": "Ghép yêu cầu về vải và họa tiết cho một chiếc áo dài.",
           "visual": {
@@ -575,39 +525,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn may một chiếc áo dài. Chị tư vấn giúp em màu và kiểu dáng được không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Được chứ. Em thích màu nào và muốn kiểu dáng như thế nào?"
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em thích kiểu đơn giản, màu nhã và có họa tiết nhỏ ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Nghe câu nào có thể dùng khi nói về “vải lanh” trong tiệm may?",
+            "promptVi": "Khách muốn áo trơn bằng vải lanh để mặc trời nóng. Chọn lời đặt may.",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em thích vải lanh này, đường may có chắc không ạ."
+                "textVi": "Em muốn may áo bằng vải lanh hoa ạ."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Em muốn may áo bằng vải lanh trơn ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Em muốn may áo trơn bằng vải lụa ạ."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Em thích vải lanh này, đường may có chắc không ạ.",
-            "feedbackVi": "Câu đúng dùng “vải lanh” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "correctOptionId": "o2",
+            "answerVi": "Em muốn may áo bằng vải lanh trơn ạ.",
+            "feedbackVi": "Giữ cả loại vải và yêu cầu không có hoa."
           },
           "vocabRefs": [
             "voc_vai_e6e50015",
@@ -616,13 +553,13 @@
             "voc_vai_lanh_2c3f8c8e"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
           "id": "P002-S04",
-          "type": "PronounMapSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Màu sắc và kiểu dáng: Chọn đáp lời phù hợp",
           "learningOutcome": "Ghép yêu cầu về vải và họa tiết cho một chiếc áo dài.",
           "visual": {
@@ -645,39 +582,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn may một chiếc áo dài. Chị tư vấn giúp em màu và kiểu dáng được không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Được chứ. Em thích màu nào và muốn kiểu dáng như thế nào?"
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em thích kiểu đơn giản, màu nhã và có họa tiết nhỏ ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Thợ may đang tư vấn. Câu nào diễn đạt đúng ý “vải hoa”?",
+            "promptVi": "Khách chỉ thích mẫu vải có hoa nhỏ trong hai mẫu trơn và hoa. Câu nào chọn đúng mẫu?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em thích vải hoa này, đường may có chắc không ạ."
+                "textVi": "Em lấy mẫu vải trơn này nhé chị."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Em lấy mẫu vải hoa to này nhé chị."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Em lấy mẫu vải hoa nhỏ này nhé chị."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Em thích vải hoa này, đường may có chắc không ạ.",
-            "feedbackVi": "Câu đúng dùng “vải hoa” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "correctOptionId": "o3",
+            "answerVi": "Em lấy mẫu vải hoa nhỏ này nhé chị.",
+            "feedbackVi": "Chọn vải có hoa nhỏ, đúng sở thích khách."
           },
           "vocabRefs": [
             "voc_lua_39b34891",
@@ -686,8 +610,8 @@
             "voc_vai_hoa_9b9f52ad"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -715,39 +639,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn may một chiếc áo dài. Chị tư vấn giúp em màu và kiểu dáng được không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Được chứ. Em thích màu nào và muốn kiểu dáng như thế nào?"
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em thích kiểu đơn giản, màu nhã và có họa tiết nhỏ ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Chọn câu tự nhiên để trao đổi với thợ may về “đường may”.",
+            "promptVi": "Alex thấy đường may ở tay áo bị bung. Câu nào báo đúng chỗ cần sửa?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em thích đường may này, đường may có chắc không ạ."
+                "textVi": "Đường may ở tay áo bị bung rồi, chị sửa giúp em nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Tay áo dài quá, chị cắt bớt giúp em nhé."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Đường may ở gấu áo bị bung rồi, chị sửa giúp em nhé."
               }
             ],
             "correctOptionId": "o1",
-            "answerVi": "Em thích đường may này, đường may có chắc không ạ.",
-            "feedbackVi": "Câu đúng dùng “đường may” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "answerVi": "Đường may ở tay áo bị bung rồi, chị sửa giúp em nhé.",
+            "feedbackVi": "Cần sửa đường may ở tay áo."
           },
           "vocabRefs": [
             "voc_vai_bong_573adad6",
@@ -756,8 +667,8 @@
             "voc_duong_may_3d7a84f9"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -785,39 +696,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn may một chiếc áo dài. Chị tư vấn giúp em màu và kiểu dáng được không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Được chứ. Em thích màu nào và muốn kiểu dáng như thế nào?"
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em thích kiểu đơn giản, màu nhã và có họa tiết nhỏ ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Khi cần hỏi hoặc yêu cầu về “họa tiết”, bạn nói câu nào?",
+            "promptVi": "Khách thích áo đơn giản, màu nhã, hoa nhỏ. Chọn câu xác nhận đúng mẫu.",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em thích họa tiết này, đường may có chắc không ạ."
+                "textVi": "Mẫu màu nhã, hoa to này hợp ý em ạ."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Mẫu màu nhã, họa tiết nhỏ này hợp ý em ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Mẫu màu rực, họa tiết nhỏ này hợp ý em ạ."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Em thích họa tiết này, đường may có chắc không ạ.",
-            "feedbackVi": "Câu đúng dùng “họa tiết” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "correctOptionId": "o2",
+            "answerVi": "Mẫu màu nhã, họa tiết nhỏ này hợp ý em ạ.",
+            "feedbackVi": "Mẫu cần có màu nhã và họa tiết nhỏ."
           },
           "vocabRefs": [
             "voc_vai_e6e50015",
@@ -830,8 +728,8 @@
             "voc_hoa_van_14d14574"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -905,11 +803,11 @@
         {
           "id": "P003-S02",
           "type": "IntroSceneSlide",
-          "titleVi": "Kích cỡ và số đo: Nghe và nhận diện",
-          "learningOutcome": "Hỏi và xác nhận số đo, kích cỡ của áo dài.",
+          "titleVi": "Đọc thêm một lượt trao đổi",
+          "learningOutcome": "Nhận diện từ của phiên trong một lượt trao đổi khác.",
           "visual": {
             "sceneAssetId": "scene_tailor_shop",
-            "description": "Bản nháp minh họa cho Kích cỡ và số đo; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "description": "Lượt trao đổi minh họa bằng văn bản, dùng từ mới của phiên trong bối cảnh.",
             "characters": [
               {
                 "id": "chi_mai",
@@ -930,15 +828,11 @@
           "dialogue": [
             {
               "speakerId": "alex",
-              "textVi": "Chị có thể đo giúp em để chọn kích cỡ phù hợp không ạ?"
+              "textVi": "Màu sắc của ba mẫu vải này khác nhau thế nào ạ?"
             },
             {
               "speakerId": "chi_mai",
-              "textVi": "Chị sẽ đo vai, ngực và eo rồi ghi lại số đo cho em."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn áo vừa người, không rộng quá cũng không chật quá ạ."
+              "textVi": "Mẫu đầu màu hồng, mẫu giữa màu tím, mẫu cuối màu cam."
             }
           ],
           "interaction": null,
@@ -950,11 +844,12 @@
           "audio": null,
           "maxPoints": 0,
           "penaltyOnRetry": 0,
-          "status": "draft_unreviewed"
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
         },
         {
           "id": "P003-S03",
-          "type": "ToneVisualizerSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Kích cỡ và số đo: Phân biệt từ khóa",
           "learningOutcome": "Hỏi và xác nhận số đo, kích cỡ của áo dài.",
           "visual": {
@@ -977,39 +872,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Chị có thể đo giúp em để chọn kích cỡ phù hợp không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Chị sẽ đo vai, ngực và eo rồi ghi lại số đo cho em."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn áo vừa người, không rộng quá cũng không chật quá ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Nghe câu nào có thể dùng khi nói về “màu nâu” trong tiệm may?",
+            "promptVi": "Phiếu ghi muốn áo nâu và quần trắng. Chọn lời dặn đúng.",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em muốn áo màu nâu ạ."
+                "textVi": "Chị may quần màu nâu, áo màu trắng giúp em nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Chị may cả áo và quần màu nâu giúp em nhé."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Chị may áo màu nâu, quần màu trắng giúp em nhé."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Em muốn áo màu nâu ạ.",
-            "feedbackVi": "Câu đúng dùng “màu nâu” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "correctOptionId": "o3",
+            "answerVi": "Chị may áo màu nâu, quần màu trắng giúp em nhé.",
+            "feedbackVi": "Áo màu nâu, quần màu trắng."
           },
           "vocabRefs": [
             "voc_mau_sac_02d1067c",
@@ -1018,13 +900,13 @@
             "voc_mau_cam_080d2acc"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
           "id": "P003-S04",
-          "type": "PronounMapSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Kích cỡ và số đo: Chọn đáp lời phù hợp",
           "learningOutcome": "Hỏi và xác nhận số đo, kích cỡ của áo dài.",
           "visual": {
@@ -1047,39 +929,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Chị có thể đo giúp em để chọn kích cỡ phù hợp không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Chị sẽ đo vai, ngực và eo rồi ghi lại số đo cho em."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn áo vừa người, không rộng quá cũng không chật quá ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Thợ may đang tư vấn. Câu nào diễn đạt đúng ý “màu xám”?",
+            "promptVi": "Khách đang cầm vải nâu, nhưng muốn xem loại màu xám cùng chất vải. Hỏi thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em muốn áo màu xám ạ."
+                "textVi": "Chị có loại vải này màu xám không ạ?"
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Chị có loại vải này màu nâu sáng hơn không ạ?"
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Chị có loại khác cũng màu nâu không ạ?"
               }
             ],
             "correctOptionId": "o1",
-            "answerVi": "Em muốn áo màu xám ạ.",
-            "feedbackVi": "Câu đúng dùng “màu xám” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "answerVi": "Chị có loại vải này màu xám không ạ?",
+            "feedbackVi": "Giữ loại vải và đổi sang màu xám."
           },
           "vocabRefs": [
             "voc_mau_hong_e5478d13",
@@ -1088,8 +957,8 @@
             "voc_mau_nau_426d7ef4"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1117,39 +986,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Chị có thể đo giúp em để chọn kích cỡ phù hợp không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Chị sẽ đo vai, ngực và eo rồi ghi lại số đo cho em."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn áo vừa người, không rộng quá cũng không chật quá ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Chọn câu tự nhiên để trao đổi với thợ may về “màu be”.",
+            "promptVi": "Tiệm chỉ còn màu be và màu nâu. Alex muốn màu be cho áo, chưa chọn màu quần. Xác nhận thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em muốn áo màu be ạ."
+                "textVi": "Em chọn màu be cho quần. Màu áo em chọn sau ạ."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Em chọn màu be cho áo. Màu quần em chọn sau ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Em chọn màu nâu cho cả áo lẫn quần ạ."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Em muốn áo màu be ạ.",
-            "feedbackVi": "Câu đúng dùng “màu be” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "correctOptionId": "o2",
+            "answerVi": "Em chọn màu be cho áo. Màu quần em chọn sau ạ.",
+            "feedbackVi": "Màu be chỉ dành cho áo ở bước này."
           },
           "vocabRefs": [
             "voc_mau_tim_b9711005",
@@ -1158,8 +1014,8 @@
             "voc_mau_xam_f4c3378d"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1187,39 +1043,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Chị có thể đo giúp em để chọn kích cỡ phù hợp không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Chị sẽ đo vai, ngực và eo rồi ghi lại số đo cho em."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn áo vừa người, không rộng quá cũng không chật quá ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Khi cần hỏi hoặc yêu cầu về “xanh lá”, bạn nói câu nào?",
+            "promptVi": "Khách muốn áo xanh lá nhưng không muốn màu quá đậm. Lời yêu cầu nào rõ nhất?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em muốn áo xanh lá ạ."
+                "textVi": "Em muốn áo xanh lá đậm ạ."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Em muốn áo xanh dương nhạt ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Em muốn áo xanh lá nhạt ạ."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Em muốn áo xanh lá ạ.",
-            "feedbackVi": "Câu đúng dùng “xanh lá” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "correctOptionId": "o3",
+            "answerVi": "Em muốn áo xanh lá nhạt ạ.",
+            "feedbackVi": "“Nhạt” diễn tả màu xanh lá không quá đậm."
           },
           "vocabRefs": [
             "voc_mau_sac_02d1067c",
@@ -1232,8 +1075,8 @@
             "voc_xanh_la_c63b57a3"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -1308,11 +1151,11 @@
         {
           "id": "P004-S02",
           "type": "IntroSceneSlide",
-          "titleVi": "Kích cỡ và số đo: Nghe và nhận diện",
-          "learningOutcome": "Chọn cách mô tả áo dài rộng, chật, dài hoặc ngắn.",
+          "titleVi": "Đọc thêm một lượt trao đổi",
+          "learningOutcome": "Nhận diện từ của phiên trong một lượt trao đổi khác.",
           "visual": {
             "sceneAssetId": "scene_tailor_shop",
-            "description": "Bản nháp minh họa cho Kích cỡ và số đo; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "description": "Lượt trao đổi minh họa bằng văn bản, dùng từ mới của phiên trong bối cảnh.",
             "characters": [
               {
                 "id": "chi_mai",
@@ -1333,15 +1176,11 @@
           "dialogue": [
             {
               "speakerId": "alex",
-              "textVi": "Chị có thể đo giúp em để chọn kích cỡ phù hợp không ạ?"
+              "textVi": "Tiệm mình may đo hay chỉ bán áo may sẵn ạ? Em có thể thử đồ trước không?"
             },
             {
               "speakerId": "chi_mai",
-              "textVi": "Chị sẽ đo vai, ngực và eo rồi ghi lại số đo cho em."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn áo vừa người, không rộng quá cũng không chật quá ạ."
+              "textVi": "Tiệm có may đo. Em thử hai áo xanh dương này nhé. Áo xanh đậm ở bên trái, áo xanh nhạt ở bên phải."
             }
           ],
           "interaction": null,
@@ -1353,11 +1192,12 @@
           "audio": null,
           "maxPoints": 0,
           "penaltyOnRetry": 0,
-          "status": "draft_unreviewed"
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
         },
         {
           "id": "P004-S03",
-          "type": "ToneVisualizerSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Kích cỡ và số đo: Phân biệt từ khóa",
           "learningOutcome": "Chọn cách mô tả áo dài rộng, chật, dài hoặc ngắn.",
           "visual": {
@@ -1380,39 +1220,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Chị có thể đo giúp em để chọn kích cỡ phù hợp không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Chị sẽ đo vai, ngực và eo rồi ghi lại số đo cho em."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn áo vừa người, không rộng quá cũng không chật quá ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Nghe câu nào có thể dùng khi nói về “dài” trong tiệm may?",
+            "promptVi": "Gấu áo che gần hết bàn chân. Khách muốn gấu cao hơn một chút. Nói thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Áo này hơi dài, chị tư vấn giúp em được không ạ."
+                "textVi": "Áo hơi dài, chị lên gấu giúp em nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Áo hơi ngắn, chị hạ gấu giúp em nhé."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Áo hơi rộng, chị bó eo giúp em nhé."
               }
             ],
             "correctOptionId": "o1",
-            "answerVi": "Áo này hơi dài, chị tư vấn giúp em được không ạ.",
-            "feedbackVi": "Câu đúng dùng “dài” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "answerVi": "Áo hơi dài, chị lên gấu giúp em nhé.",
+            "feedbackVi": "Lên gấu giúp thân áo ngắn hơn."
           },
           "vocabRefs": [
             "voc_xanh_duong_dc649cc8",
@@ -1421,13 +1248,13 @@
             "voc_thu_do_f432db0c"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
           "id": "P004-S04",
-          "type": "PronounMapSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Kích cỡ và số đo: Chọn đáp lời phù hợp",
           "learningOutcome": "Chọn cách mô tả áo dài rộng, chật, dài hoặc ngắn.",
           "visual": {
@@ -1450,39 +1277,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Chị có thể đo giúp em để chọn kích cỡ phù hợp không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Chị sẽ đo vai, ngực và eo rồi ghi lại số đo cho em."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn áo vừa người, không rộng quá cũng không chật quá ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Thợ may đang tư vấn. Câu nào diễn đạt đúng ý “ngắn”?",
+            "promptVi": "Tay áo chỉ đến giữa cẳng tay, nhưng khách muốn tới cổ tay. Nói thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Áo này hơi ngắn, chị tư vấn giúp em được không ạ."
+                "textVi": "Tay áo hơi dài. Chị rút ngắn giúp em nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Tay áo hơi ngắn. Chị có thể nới cho dài thêm không ạ?"
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Tay áo hơi rộng. Chị bó lại giúp em nhé."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Áo này hơi ngắn, chị tư vấn giúp em được không ạ.",
-            "feedbackVi": "Câu đúng dùng “ngắn” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "correctOptionId": "o2",
+            "answerVi": "Tay áo hơi ngắn. Chị có thể nới cho dài thêm không ạ?",
+            "feedbackVi": "Khách cần tay áo dài hơn để tới cổ tay."
           },
           "vocabRefs": [
             "voc_xanh_dam_e863e079",
@@ -1491,8 +1305,8 @@
             "voc_may_do_19f7cea2"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1520,39 +1334,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Chị có thể đo giúp em để chọn kích cỡ phù hợp không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Chị sẽ đo vai, ngực và eo rồi ghi lại số đo cho em."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn áo vừa người, không rộng quá cũng không chật quá ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Chọn câu tự nhiên để trao đổi với thợ may về “rộng”.",
+            "promptVi": "Vải thừa ở hai bên eo, phần vai vừa. Alex nên nói gì?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Áo này hơi rộng, chị tư vấn giúp em được không ạ."
+                "textVi": "Vai hơi rộng. Chị thu vai và giữ nguyên eo giúp em nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Eo hơi chật. Chị nới eo và giữ nguyên vai giúp em nhé."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Eo hơi rộng. Chị thu eo một chút và giữ nguyên vai giúp em nhé."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Áo này hơi rộng, chị tư vấn giúp em được không ạ.",
-            "feedbackVi": "Câu đúng dùng “rộng” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "correctOptionId": "o3",
+            "answerVi": "Eo hơi rộng. Chị thu eo một chút và giữ nguyên vai giúp em nhé.",
+            "feedbackVi": "Chỉ thu eo vì phần vai đã vừa."
           },
           "vocabRefs": [
             "voc_xanh_nhat_a0a4632f",
@@ -1561,8 +1362,8 @@
             "voc_dai_c98e6900"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1590,39 +1391,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Chị có thể đo giúp em để chọn kích cỡ phù hợp không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Chị sẽ đo vai, ngực và eo rồi ghi lại số đo cho em."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Em muốn áo vừa người, không rộng quá cũng không chật quá ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Khi cần hỏi hoặc yêu cầu về “chật”, bạn nói câu nào?",
+            "promptVi": "Khi cài khuy, ngực áo căng khó cử động. Chọn lời nhờ thích hợp.",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Áo này hơi chật, chị tư vấn giúp em được không ạ."
+                "textVi": "Áo hơi chật ở ngực, chị nới giúp em một chút nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Áo hơi rộng ở ngực, chị thu giúp em một chút nhé."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Áo hơi dài ở tay, chị cắt bớt giúp em nhé."
               }
             ],
             "correctOptionId": "o1",
-            "answerVi": "Áo này hơi chật, chị tư vấn giúp em được không ạ.",
-            "feedbackVi": "Câu đúng dùng “chật” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "answerVi": "Áo hơi chật ở ngực, chị nới giúp em một chút nhé.",
+            "feedbackVi": "Nới phần ngực giúp áo bớt chật."
           },
           "vocabRefs": [
             "voc_xanh_duong_dc649cc8",
@@ -1636,8 +1424,8 @@
             "voc_chat_59b22ed7"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -1711,11 +1499,11 @@
         {
           "id": "P005-S02",
           "type": "IntroSceneSlide",
-          "titleVi": "Thử, chỉnh sửa: Nghe và nhận diện",
-          "learningOutcome": "Đánh giá áo vừa vặn và chất liệu khi thử.",
+          "titleVi": "Đọc thêm một lượt trao đổi",
+          "learningOutcome": "Nhận diện từ của phiên trong một lượt trao đổi khác.",
           "visual": {
             "sceneAssetId": "scene_tailor_shop",
-            "description": "Bản nháp minh họa cho Thử, chỉnh sửa; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "description": "Lượt trao đổi minh họa bằng văn bản, dùng từ mới của phiên trong bối cảnh.",
             "characters": [
               {
                 "id": "chi_mai",
@@ -1736,15 +1524,11 @@
           "dialogue": [
             {
               "speakerId": "alex",
-              "textVi": "Em thử áo rồi. Tay áo hơi dài, chị chỉnh giúp em được không ạ?"
+              "textVi": "Em thử hai áo rồi. Áo vải dày hơi lỏng ở eo, còn áo vải mỏng lại khít quá."
             },
             {
               "speakerId": "chi_mai",
-              "textVi": "Được. Em đứng thẳng để chị xem chỗ cần sửa nhé."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Cảm ơn chị, em muốn áo vừa vặn và mặc thoải mái ạ."
+              "textVi": "Vậy chị sẽ chỉnh áo vải dày cho vừa eo nhé."
             }
           ],
           "interaction": null,
@@ -1756,11 +1540,12 @@
           "audio": null,
           "maxPoints": 0,
           "penaltyOnRetry": 0,
-          "status": "draft_unreviewed"
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
         },
         {
           "id": "P005-S03",
-          "type": "ToneVisualizerSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Thử, chỉnh sửa: Phân biệt từ khóa",
           "learningOutcome": "Đánh giá áo vừa vặn và chất liệu khi thử.",
           "visual": {
@@ -1783,39 +1568,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em thử áo rồi. Tay áo hơi dài, chị chỉnh giúp em được không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Được. Em đứng thẳng để chị xem chỗ cần sửa nhé."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Cảm ơn chị, em muốn áo vừa vặn và mặc thoải mái ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Nghe câu nào có thể dùng khi nói về “mềm” trong tiệm may?",
+            "promptVi": "Alex sờ hai mảnh vải. Mảnh A mềm, mảnh B cứng. Alex chọn mảnh dễ rũ. Nói gì?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em muốn áo mềm hơn một chút ạ."
+                "textVi": "Em lấy mảnh B, em thích vải cứng ạ."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Em lấy mảnh A, vải mềm hơn ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Em lấy mảnh B, màu này hợp hơn ạ."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Em muốn áo mềm hơn một chút ạ.",
-            "feedbackVi": "Câu đúng dùng “mềm” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "correctOptionId": "o2",
+            "answerVi": "Em lấy mảnh A, vải mềm hơn ạ.",
+            "feedbackVi": "Trong hai mẫu, A mềm hơn."
           },
           "vocabRefs": [
             "voc_vua_van_8e589fee",
@@ -1824,13 +1596,13 @@
             "voc_khit_5b0274ff"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
           "id": "P005-S04",
-          "type": "PronounMapSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Thử, chỉnh sửa: Chọn đáp lời phù hợp",
           "learningOutcome": "Đánh giá áo vừa vặn và chất liệu khi thử.",
           "visual": {
@@ -1853,39 +1625,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em thử áo rồi. Tay áo hơi dài, chị chỉnh giúp em được không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Được. Em đứng thẳng để chị xem chỗ cần sửa nhé."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Cảm ơn chị, em muốn áo vừa vặn và mặc thoải mái ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Thợ may đang tư vấn. Câu nào diễn đạt đúng ý “cứng”?",
+            "promptVi": "Thợ hỏi khách thích cổ đứng hay cổ mềm. Khách muốn cổ đứng giữ dáng. Nói thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em muốn áo cứng hơn một chút ạ."
+                "textVi": "Em muốn cổ mềm hơn để rũ xuống ạ."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Em muốn vai áo rộng hơn để dễ mặc ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Em muốn phần cổ cứng hơn một chút để đứng dáng ạ."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Em muốn áo cứng hơn một chút ạ.",
-            "feedbackVi": "Câu đúng dùng “cứng” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "correctOptionId": "o3",
+            "answerVi": "Em muốn phần cổ cứng hơn một chút để đứng dáng ạ.",
+            "feedbackVi": "Yêu cầu chỉ nói tới độ cứng của cổ áo."
           },
           "vocabRefs": [
             "voc_om_430816ca",
@@ -1894,8 +1653,8 @@
             "voc_day_d98e8230"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1923,39 +1682,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em thử áo rồi. Tay áo hơi dài, chị chỉnh giúp em được không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Được. Em đứng thẳng để chị xem chỗ cần sửa nhé."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Cảm ơn chị, em muốn áo vừa vặn và mặc thoải mái ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Chọn câu tự nhiên để trao đổi với thợ may về “vừa vặn”.",
+            "promptVi": "Áo mẫu vừa vai và vừa eo. Alex muốn chiếc mới có số đo giống hệt. Nói thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em muốn áo vừa vặn hơn một chút ạ."
+                "textVi": "Áo này vừa vặn rồi. Chị giữ số đo này cho áo mới nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Áo này hơi rộng. Chị giảm cả vai và eo cho áo mới nhé."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Áo này hơi chật. Chị tăng cả vai và eo cho áo mới nhé."
               }
             ],
             "correctOptionId": "o1",
-            "answerVi": "Em muốn áo vừa vặn hơn một chút ạ.",
-            "feedbackVi": "Câu đúng dùng “vừa vặn” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "answerVi": "Áo này vừa vặn rồi. Chị giữ số đo này cho áo mới nhé.",
+            "feedbackVi": "Giữ nguyên số đo khi áo mẫu đã vừa vặn."
           },
           "vocabRefs": [
             "voc_long_cde4ef73",
@@ -1964,8 +1710,8 @@
             "voc_mong_c8bc85b2"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -1993,39 +1739,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em thử áo rồi. Tay áo hơi dài, chị chỉnh giúp em được không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Được. Em đứng thẳng để chị xem chỗ cần sửa nhé."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Cảm ơn chị, em muốn áo vừa vặn và mặc thoải mái ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Khi cần hỏi hoặc yêu cầu về “ôm”, bạn nói câu nào?",
+            "promptVi": "Alex muốn áo ôm nhẹ ở eo, vai vẫn thoải mái. Chọn lời nhờ.",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em muốn áo ôm hơn một chút ạ."
+                "textVi": "Chị chỉnh vai ôm hơn, còn eo giữ nguyên giúp em nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Chị chỉnh eo ôm hơn một chút, vai giữ nguyên giúp em nhé."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Chị nới eo và vai cho rộng hơn giúp em nhé."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Em muốn áo ôm hơn một chút ạ.",
-            "feedbackVi": "Câu đúng dùng “ôm” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "correctOptionId": "o2",
+            "answerVi": "Chị chỉnh eo ôm hơn một chút, vai giữ nguyên giúp em nhé.",
+            "feedbackVi": "Khách chỉ muốn áo ôm hơn ở eo."
           },
           "vocabRefs": [
             "voc_vua_van_8e589fee",
@@ -2038,8 +1771,8 @@
             "voc_cung_fb42fa8e"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -2113,11 +1846,11 @@
         {
           "id": "P006-S02",
           "type": "IntroSceneSlide",
-          "titleVi": "Thử, chỉnh sửa: Nghe và nhận diện",
-          "learningOutcome": "Nói rõ cảm giác về độ dày, mỏng, mềm hoặc cứng của vải.",
+          "titleVi": "Đọc thêm một lượt trao đổi",
+          "learningOutcome": "Nhận diện từ của phiên trong một lượt trao đổi khác.",
           "visual": {
             "sceneAssetId": "scene_tailor_shop",
-            "description": "Bản nháp minh họa cho Thử, chỉnh sửa; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "description": "Lượt trao đổi minh họa bằng văn bản, dùng từ mới của phiên trong bối cảnh.",
             "characters": [
               {
                 "id": "chi_mai",
@@ -2138,15 +1871,11 @@
           "dialogue": [
             {
               "speakerId": "alex",
-              "textVi": "Em thử áo rồi. Tay áo hơi dài, chị chỉnh giúp em được không ạ?"
+              "textVi": "Cổ áo hơi cao và ngực áo hơi chật. Chị sửa cả hai chỗ giúp em được không ạ?"
             },
             {
               "speakerId": "chi_mai",
-              "textVi": "Được. Em đứng thẳng để chị xem chỗ cần sửa nhé."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Cảm ơn chị, em muốn áo vừa vặn và mặc thoải mái ạ."
+              "textVi": "Được. Chị sẽ hạ cổ áo và nới phần ngực một chút."
             }
           ],
           "interaction": null,
@@ -2158,11 +1887,12 @@
           "audio": null,
           "maxPoints": 0,
           "penaltyOnRetry": 0,
-          "status": "draft_unreviewed"
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
         },
         {
           "id": "P006-S03",
-          "type": "ToneVisualizerSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Thử, chỉnh sửa: Phân biệt từ khóa",
           "learningOutcome": "Nói rõ cảm giác về độ dày, mỏng, mềm hoặc cứng của vải.",
           "visual": {
@@ -2185,39 +1915,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em thử áo rồi. Tay áo hơi dài, chị chỉnh giúp em được không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Được. Em đứng thẳng để chị xem chỗ cần sửa nhé."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Cảm ơn chị, em muốn áo vừa vặn và mặc thoải mái ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Nghe câu nào có thể dùng khi nói về “eo” trong tiệm may?",
+            "promptVi": "Alex đứng thử trước gương. Eo chật, tay áo đã vừa. Nói thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Chị có thể làm phần eo như vậy được không ạ."
+                "textVi": "Chị nới tay áo giúp em. Eo vừa rồi ạ."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Chị bó phần eo giúp em. Tay áo vừa rồi ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Chị nới phần eo giúp em. Tay áo vừa rồi ạ."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Chị có thể làm phần eo như vậy được không ạ.",
-            "feedbackVi": "Câu đúng dùng “eo” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "correctOptionId": "o3",
+            "answerVi": "Chị nới phần eo giúp em. Tay áo vừa rồi ạ.",
+            "feedbackVi": "Chỉ nới eo và giữ nguyên tay áo."
           },
           "vocabRefs": [
             "voc_nhe_5ebcc106",
@@ -2226,13 +1943,13 @@
             "voc_tay_ao_febb44d7"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
           "id": "P006-S04",
-          "type": "PronounMapSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Thử, chỉnh sửa: Chọn đáp lời phù hợp",
           "learningOutcome": "Nói rõ cảm giác về độ dày, mỏng, mềm hoặc cứng của vải.",
           "visual": {
@@ -2255,39 +1972,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em thử áo rồi. Tay áo hơi dài, chị chỉnh giúp em được không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Được. Em đứng thẳng để chị xem chỗ cần sửa nhé."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Cảm ơn chị, em muốn áo vừa vặn và mặc thoải mái ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Thợ may đang tư vấn. Câu nào diễn đạt đúng ý “nhẹ”?",
+            "promptVi": "Áo mẫu A dày và nặng. Alex cần áo dễ mang theo khi đi xa. Hỏi thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Chị có thể làm phần nhẹ như vậy được không ạ."
+                "textVi": "Chị có loại vải nào nhẹ hơn mẫu A không ạ?"
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Chị có loại vải nào dày hơn mẫu A không ạ?"
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Chị có loại vải nào nặng hơn mẫu A không ạ?"
               }
             ],
             "correctOptionId": "o1",
-            "answerVi": "Chị có thể làm phần nhẹ như vậy được không ạ.",
-            "feedbackVi": "Câu đúng dùng “nhẹ” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "answerVi": "Chị có loại vải nào nhẹ hơn mẫu A không ạ?",
+            "feedbackVi": "Chất vải nhẹ giúp áo dễ mang theo."
           },
           "vocabRefs": [
             "voc_nang_a0db9d89",
@@ -2296,8 +2000,8 @@
             "voc_co_ao_3757fc8f"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -2325,39 +2029,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em thử áo rồi. Tay áo hơi dài, chị chỉnh giúp em được không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Được. Em đứng thẳng để chị xem chỗ cần sửa nhé."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Cảm ơn chị, em muốn áo vừa vặn và mặc thoải mái ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Chọn câu tự nhiên để trao đổi với thợ may về “nặng”.",
+            "promptVi": "Alex thử áo đính nhiều hạt và thấy nặng vai. Nói thế nào để thợ hiểu vấn đề?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Chị có thể làm phần nặng như vậy được không ạ."
+                "textVi": "Áo này hơi chật ở eo, chị nới giúp em nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Áo này hơi nặng vai, chị có mẫu ít hạt hơn không ạ?"
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Áo này hơi dài ở tay, chị rút ngắn giúp em nhé."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Chị có thể làm phần nặng như vậy được không ạ.",
-            "feedbackVi": "Câu đúng dùng “nặng” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "correctOptionId": "o2",
+            "answerVi": "Áo này hơi nặng vai, chị có mẫu ít hạt hơn không ạ?",
+            "feedbackVi": "Lời nhờ gắn đúng cảm giác nặng với mẫu nhiều hạt."
           },
           "vocabRefs": [
             "voc_thoang_14a63a0e",
@@ -2366,8 +2057,8 @@
             "voc_vai_9125f2c3"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -2395,39 +2086,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Em thử áo rồi. Tay áo hơi dài, chị chỉnh giúp em được không ạ?"
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Được. Em đứng thẳng để chị xem chỗ cần sửa nhé."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Cảm ơn chị, em muốn áo vừa vặn và mặc thoải mái ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Khi cần hỏi hoặc yêu cầu về “thoáng”, bạn nói câu nào?",
+            "promptVi": "Khách sẽ mặc áo cả buổi ngoài trời nóng. Câu nào nêu nhu cầu về chất vải?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Chị có thể làm phần thoáng như vậy được không ạ."
+                "textVi": "Chị chọn giúp em loại vải dày để giữ ấm nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Chị may phần eo ôm sát hơn giúp em nhé."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Chị tư vấn giúp em loại vải thoáng để mặc ngoài trời nóng nhé."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Chị có thể làm phần thoáng như vậy được không ạ.",
-            "feedbackVi": "Câu đúng dùng “thoáng” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "correctOptionId": "o3",
+            "answerVi": "Chị tư vấn giúp em loại vải thoáng để mặc ngoài trời nóng nhé.",
+            "feedbackVi": "“Vải thoáng” nói tới nhu cầu mặc dễ chịu khi nóng."
           },
           "vocabRefs": [
             "voc_nhe_5ebcc106",
@@ -2440,8 +2118,8 @@
             "voc_eo_421a671d"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -2499,7 +2177,7 @@
             },
             {
               "speakerId": "alex",
-              "textVi": "Vậy em xác nhận đặt may và sẽ quay lại nhận đúng hẹn ạ."
+              "textVi": "Vậy chị chỉnh áo giúp em nhé. Em sẽ quay lại nhận áo chiều nay ạ."
             }
           ],
           "interaction": null,
@@ -2515,11 +2193,11 @@
         {
           "id": "P007-S02",
           "type": "IntroSceneSlide",
-          "titleVi": "Hẹn nhận và xác nhận: Nghe và nhận diện",
-          "learningOutcome": "Mô tả phần cần chỉnh và xác nhận cách đặt may.",
+          "titleVi": "Đọc thêm một lượt trao đổi",
+          "learningOutcome": "Nhận diện từ của phiên trong một lượt trao đổi khác.",
           "visual": {
             "sceneAssetId": "scene_tailor_shop",
-            "description": "Bản nháp minh họa cho Hẹn nhận và xác nhận; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "description": "Lượt trao đổi minh họa bằng văn bản, dùng từ mới của phiên trong bối cảnh.",
             "characters": [
               {
                 "id": "chi_mai",
@@ -2540,15 +2218,11 @@
           "dialogue": [
             {
               "speakerId": "alex",
-              "textVi": "Áo của em khi nào nhận được ạ? Em cần lấy trong hôm nay."
+              "textVi": "Em muốn giữ kiểu dáng cũ, chỉ thay khuy thôi. Chị hẹn nhận áo lúc mấy giờ ạ?"
             },
             {
               "speakerId": "chi_mai",
-              "textVi": "Nếu chỉ chỉnh nhẹ, tiệm có thể làm lấy liền; chị hẹn em chiều nay."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Vậy em xác nhận đặt may và sẽ quay lại nhận đúng hẹn ạ."
+              "textVi": "Chị hẹn em đến nhận áo lúc bốn giờ nhé."
             }
           ],
           "interaction": null,
@@ -2560,11 +2234,12 @@
           "audio": null,
           "maxPoints": 0,
           "penaltyOnRetry": 0,
-          "status": "draft_unreviewed"
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
         },
         {
           "id": "P007-S03",
-          "type": "ToneVisualizerSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Hẹn nhận và xác nhận: Phân biệt từ khóa",
           "learningOutcome": "Mô tả phần cần chỉnh và xác nhận cách đặt may.",
           "visual": {
@@ -2587,39 +2262,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Áo của em khi nào nhận được ạ? Em cần lấy trong hôm nay."
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Nếu chỉ chỉnh nhẹ, tiệm có thể làm lấy liền; chị hẹn em chiều nay."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Vậy em xác nhận đặt may và sẽ quay lại nhận đúng hẹn ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Nghe câu nào có thể dùng khi nói về “hông” trong tiệm may?",
+            "promptVi": "Khi ngồi, phần hông bị chật; eo vẫn vừa. Nhờ thợ thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Chị có thể chỉnh phần hông giúp em không ạ."
+                "textVi": "Chị nới phần hông, giữ nguyên eo giúp em nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Chị nới phần eo, giữ nguyên hông giúp em nhé."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Chị thu phần hông, giữ nguyên eo giúp em nhé."
               }
             ],
             "correctOptionId": "o1",
-            "answerVi": "Chị có thể chỉnh phần hông giúp em không ạ.",
-            "feedbackVi": "Câu đúng dùng “hông” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "answerVi": "Chị nới phần hông, giữ nguyên eo giúp em nhé.",
+            "feedbackVi": "Hông cần nới và eo cần giữ nguyên."
           },
           "vocabRefs": [
             "voc_hong_45d60136",
@@ -2628,13 +2290,13 @@
             "voc_dat_may_a0ac0ede"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
           "id": "P007-S04",
-          "type": "PronounMapSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Hẹn nhận và xác nhận: Chọn đáp lời phù hợp",
           "learningOutcome": "Mô tả phần cần chỉnh và xác nhận cách đặt may.",
           "visual": {
@@ -2657,39 +2319,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Áo của em khi nào nhận được ạ? Em cần lấy trong hôm nay."
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Nếu chỉ chỉnh nhẹ, tiệm có thể làm lấy liền; chị hẹn em chiều nay."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Vậy em xác nhận đặt may và sẽ quay lại nhận đúng hẹn ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Thợ may đang tư vấn. Câu nào diễn đạt đúng ý “ống quần”?",
+            "promptVi": "Khách đi thử quần và thấy ống quần chạm đất. Cần sửa gì?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Chị có thể chỉnh phần ống quần giúp em không ạ."
+                "textVi": "Chị nới rộng ống quần một chút giúp em nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Chị cắt ngắn ống quần một chút giúp em nhé."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Chị sửa gấu áo ngắn hơn một chút nhé."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Chị có thể chỉnh phần ống quần giúp em không ạ.",
-            "feedbackVi": "Câu đúng dùng “ống quần” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "correctOptionId": "o2",
+            "answerVi": "Chị cắt ngắn ống quần một chút giúp em nhé.",
+            "feedbackVi": "Khách cần thay đổi chiều dài ống quần."
           },
           "vocabRefs": [
             "voc_ong_quan_ddc1891a",
@@ -2698,8 +2347,8 @@
             "voc_kieu_dang_3eefd783"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -2727,39 +2376,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Áo của em khi nào nhận được ạ? Em cần lấy trong hôm nay."
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Nếu chỉ chỉnh nhẹ, tiệm có thể làm lấy liền; chị hẹn em chiều nay."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Vậy em xác nhận đặt may và sẽ quay lại nhận đúng hẹn ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Chọn câu tự nhiên để trao đổi với thợ may về “gấu áo”.",
+            "promptVi": "Tiệm có thể lên gấu áo xong lúc bốn giờ. Chọn lời xác nhận đúng việc và giờ.",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Chị có thể chỉnh phần gấu áo giúp em không ạ."
+                "textVi": "Chị lên gấu áo giúp em nhé. Em sẽ quay lại lúc sáu giờ ạ."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Chị sửa ống quần giúp em nhé. Em sẽ quay lại lúc bốn giờ ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Chị lên gấu áo giúp em nhé. Em sẽ quay lại lúc bốn giờ ạ."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Chị có thể chỉnh phần gấu áo giúp em không ạ.",
-            "feedbackVi": "Câu đúng dùng “gấu áo” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "correctOptionId": "o3",
+            "answerVi": "Chị lên gấu áo giúp em nhé. Em sẽ quay lại lúc bốn giờ ạ.",
+            "feedbackVi": "Xác nhận gấu áo và bốn giờ."
           },
           "vocabRefs": [
             "voc_gau_ao_fb176508",
@@ -2768,8 +2404,8 @@
             "voc_khuy_5f5335f0"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -2797,39 +2433,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Áo của em khi nào nhận được ạ? Em cần lấy trong hôm nay."
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Nếu chỉ chỉnh nhẹ, tiệm có thể làm lấy liền; chị hẹn em chiều nay."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Vậy em xác nhận đặt may và sẽ quay lại nhận đúng hẹn ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Khi cần hỏi hoặc yêu cầu về “đặt may”, bạn nói câu nào?",
+            "promptVi": "Khách muốn may một áo mới theo số đo đã ghi, lấy vào thứ sáu. Nói thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em muốn đặt may chiếc áo này ạ."
+                "textVi": "Em muốn đặt may theo số đo này. Em lấy áo thứ sáu được không ạ?"
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Em muốn sửa áo cũ theo số đo này rồi lấy hôm nay ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Em muốn thử áo may sẵn và lấy luôn ạ."
               }
             ],
             "correctOptionId": "o1",
-            "answerVi": "Em muốn đặt may chiếc áo này ạ.",
-            "feedbackVi": "Câu đúng dùng “đặt may” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "answerVi": "Em muốn đặt may theo số đo này. Em lấy áo thứ sáu được không ạ?",
+            "feedbackVi": "“Đặt may” dùng khi yêu cầu may áo mới."
           },
           "vocabRefs": [
             "voc_hong_45d60136",
@@ -2842,8 +2465,8 @@
             "voc_hen_nhan_79cc93a9"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         }
       ]
@@ -2902,7 +2525,7 @@
             },
             {
               "speakerId": "alex",
-              "textVi": "Vậy em xác nhận đặt may và sẽ quay lại nhận đúng hẹn ạ."
+              "textVi": "Vậy chị chỉnh áo giúp em nhé. Em sẽ quay lại nhận áo chiều nay ạ."
             }
           ],
           "interaction": null,
@@ -2918,11 +2541,11 @@
         {
           "id": "P008-S02",
           "type": "IntroSceneSlide",
-          "titleVi": "Hẹn nhận và xác nhận: Nghe và nhận diện",
-          "learningOutcome": "Hẹn thời điểm nhận áo và xác nhận dịch vụ lấy liền.",
+          "titleVi": "Đọc thêm một lượt trao đổi",
+          "learningOutcome": "Nhận diện từ của phiên trong một lượt trao đổi khác.",
           "visual": {
             "sceneAssetId": "scene_tailor_shop",
-            "description": "Bản nháp minh họa cho Hẹn nhận và xác nhận; bố cục và asset chỉ là brief sản xuất, chưa xác minh.",
+            "description": "Lượt trao đổi minh họa bằng văn bản, dùng từ mới của phiên trong bối cảnh.",
             "characters": [
               {
                 "id": "chi_mai",
@@ -2943,15 +2566,11 @@
           "dialogue": [
             {
               "speakerId": "alex",
-              "textVi": "Áo của em khi nào nhận được ạ? Em cần lấy trong hôm nay."
+              "textVi": "Em vào phòng thử đồ được chưa chị?"
             },
             {
               "speakerId": "chi_mai",
-              "textVi": "Nếu chỉ chỉnh nhẹ, tiệm có thể làm lấy liền; chị hẹn em chiều nay."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Vậy em xác nhận đặt may và sẽ quay lại nhận đúng hẹn ạ."
+              "textVi": "Được. Chị sẽ lấy thước dây để đo lại chỗ cần sửa, rồi lấy kim và chỉ cùng màu áo."
             }
           ],
           "interaction": null,
@@ -2963,11 +2582,12 @@
           "audio": null,
           "maxPoints": 0,
           "penaltyOnRetry": 0,
-          "status": "draft_unreviewed"
+          "status": "draft_unreviewed",
+          "authoringActivityType": "read_scene_dialogue"
         },
         {
           "id": "P008-S03",
-          "type": "ToneVisualizerSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Hẹn nhận và xác nhận: Phân biệt từ khóa",
           "learningOutcome": "Hẹn thời điểm nhận áo và xác nhận dịch vụ lấy liền.",
           "visual": {
@@ -2990,39 +2610,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Áo của em khi nào nhận được ạ? Em cần lấy trong hôm nay."
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Nếu chỉ chỉnh nhẹ, tiệm có thể làm lấy liền; chị hẹn em chiều nay."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Vậy em xác nhận đặt may và sẽ quay lại nhận đúng hẹn ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Nghe câu nào có thể dùng khi nói về “kéo” trong tiệm may?",
+            "promptVi": "Thợ đã đánh dấu đường cắt, nhưng khách muốn kiểm tra lần cuối. Khách nên nói gì?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Chị dùng kéo để sửa áo giúp em được không ạ."
+                "textVi": "Chị cắt vải theo dấu ngay giúp em nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Chị khoan dùng kéo cắt vải nhé. Em muốn thử lại chiều dài ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Chị bỏ dấu cắt đi. Em không muốn thử lại ạ."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Chị dùng kéo để sửa áo giúp em được không ạ.",
-            "feedbackVi": "Câu đúng dùng “kéo” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "correctOptionId": "o2",
+            "answerVi": "Chị khoan dùng kéo cắt vải nhé. Em muốn thử lại chiều dài ạ.",
+            "feedbackVi": "“Khoan” tạm dừng việc cắt để khách thử lại."
           },
           "vocabRefs": [
             "voc_keo_74ba94e2",
@@ -3031,13 +2638,13 @@
             "voc_chinh_c50092db"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
           "id": "P008-S04",
-          "type": "PronounMapSlide",
+          "type": "SentenceBuilderSlide",
           "titleVi": "Hẹn nhận và xác nhận: Chọn đáp lời phù hợp",
           "learningOutcome": "Hẹn thời điểm nhận áo và xác nhận dịch vụ lấy liền.",
           "visual": {
@@ -3060,39 +2667,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Áo của em khi nào nhận được ạ? Em cần lấy trong hôm nay."
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Nếu chỉ chỉnh nhẹ, tiệm có thể làm lấy liền; chị hẹn em chiều nay."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Vậy em xác nhận đặt may và sẽ quay lại nhận đúng hẹn ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Thợ may đang tư vấn. Câu nào diễn đạt đúng ý “thử”?",
+            "promptVi": "Thợ hẹn thử áo thứ năm và nhận áo đã sửa thứ sáu. Chọn lời xác nhận.",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Em muốn thử áo này trước ạ."
+                "textVi": "Em sẽ đến nhận áo thứ năm và thử áo thứ sáu ạ."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Em sẽ đến thử và nhận áo luôn thứ năm ạ."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Em sẽ đến thử áo thứ năm và nhận áo thứ sáu ạ."
               }
             ],
-            "correctOptionId": "o1",
-            "answerVi": "Em muốn thử áo này trước ạ.",
-            "feedbackVi": "Câu đúng dùng “thử” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "correctOptionId": "o3",
+            "answerVi": "Em sẽ đến thử áo thứ năm và nhận áo thứ sáu ạ.",
+            "feedbackVi": "Giữ đúng thứ tự và cả hai ngày hẹn."
           },
           "vocabRefs": [
             "voc_thu_3c2a4b34",
@@ -3101,8 +2695,8 @@
             "voc_sua_1e829754"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -3130,39 +2724,26 @@
             ],
             "assetStatus": "specification_only"
           },
-          "dialogue": [
-            {
-              "speakerId": "alex",
-              "textVi": "Áo của em khi nào nhận được ạ? Em cần lấy trong hôm nay."
-            },
-            {
-              "speakerId": "chi_mai",
-              "textVi": "Nếu chỉ chỉnh nhẹ, tiệm có thể làm lấy liền; chị hẹn em chiều nay."
-            },
-            {
-              "speakerId": "alex",
-              "textVi": "Vậy em xác nhận đặt may và sẽ quay lại nhận đúng hẹn ạ."
-            }
-          ],
+          "dialogue": [],
           "interaction": {
-            "promptVi": "Chọn câu tự nhiên để trao đổi với thợ may về “chỉ”.",
+            "promptVi": "Thợ có hai cuộn chỉ, một cuộn trắng và một cuộn xanh. Alex muốn đường may cùng màu áo xanh. Nhờ thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Chị dùng chỉ màu này để sửa áo giúp em được không ạ."
+                "textVi": "Chị dùng chỉ xanh cùng màu áo giúp em nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Em muốn hỏi giá may chiếc áo này ạ."
+                "textVi": "Chị dùng chỉ trắng cho đường may nổi bật giúp em nhé."
               },
               {
                 "id": "o3",
-                "textVi": "Chị cho em xem mẫu áo dài khác được không ạ."
+                "textVi": "Chị thay vải áo sang màu trắng giúp em nhé."
               }
             ],
             "correctOptionId": "o1",
-            "answerVi": "Chị dùng chỉ màu này để sửa áo giúp em được không ạ.",
-            "feedbackVi": "Câu đúng dùng “chỉ” tự nhiên và phù hợp với ngữ cảnh tiệm may."
+            "answerVi": "Chị dùng chỉ xanh cùng màu áo giúp em nhé.",
+            "feedbackVi": "Chọn chỉ xanh để đường may cùng màu áo."
           },
           "vocabRefs": [
             "voc_chi_5556e785",
@@ -3171,8 +2752,8 @@
             "voc_kim_73f7c63c"
           ],
           "audio": null,
-          "maxPoints": 0,
-          "penaltyOnRetry": 0,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
           "status": "draft_unreviewed"
         },
         {
@@ -3202,12 +2783,12 @@
           },
           "dialogue": [
             {
-              "speakerId": "alex",
-              "textVi": "Em đã luyện hẹn nhận và xác nhận qua nhiều tình huống."
+              "speakerId": "chi_mai",
+              "textVi": "Chiếc áo vừa eo, tay áo hơi dài. Tiệm hẹn bốn giờ. Tự nói một lời nhờ sửa áo rồi xác nhận giờ sẽ nhận."
             },
             {
-              "speakerId": "chi_mai",
-              "textVi": "Hãy tự nói lại yêu cầu của em; màn hình này chỉ ghi nhận tổng kết, không chấm điểm."
+              "speakerId": "alex",
+              "textVi": "Gợi ý đối chiếu: Chị chỉnh tay áo ngắn hơn một chút và giữ nguyên phần eo giúp em nhé. Em sẽ quay lại nhận áo lúc bốn giờ ạ."
             }
           ],
           "interaction": null,
@@ -3225,7 +2806,8 @@
           "audio": null,
           "maxPoints": 0,
           "penaltyOnRetry": 0,
-          "status": "draft_unreviewed"
+          "status": "draft_unreviewed",
+          "authoringActivityType": "summary_score_report_only"
         }
       ]
     }

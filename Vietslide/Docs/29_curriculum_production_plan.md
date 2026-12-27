@@ -6,6 +6,8 @@ Chương trình có 50 node, 576 phiên, 3.456 slide kế hoạch và 4.535 mụ
 
 Chạy `node Vietslide/Docs/30_curriculum_coverage.mjs --markdown` từ gốc repository để xem số node/phiên/slide thực sự đã biên soạn, trạng thái kiểm tra và SHA review còn khớp file hay không. Báo cáo được tính từ dữ liệu hiện có; không điền số hoàn thành theo quota kế hoạch.
 
+Trước khi khóa bản thảo, chạy `node Vietslide/Docs/31_balance_option_positions.mjs` để xem phân bố vị trí đáp án. Tùy chọn `--apply` sắp xếp lại lựa chọn theo thứ tự cân bằng và đưa file đã được duyệt về `validated_unreviewed`; agent phải kiểm tra lại file sau thay đổi rồi ghi SHA chấp thuận mới. Không dùng vị trí đáp án cố định làm gợi ý cho người học.
+
 ## Trình tự cho mỗi node
 
 1. Đối chiếu ID, release, cấp, quan hệ cha, ấn định số phiên, slide và từ mới từ các nguồn trên. Ghi rõ xung đột nếu có; không tự sửa graph hoặc quota.

@@ -1,0 +1,3403 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_sp_l3_phuquoc_eco",
+    "arcId": "arc_mekong_delta",
+    "parentId": "node_mt_l4_flood_season",
+    "layer": 4,
+    "cefrLevel": "C1",
+    "accessTier": "PRO",
+    "passThresholdPct": 80,
+    "titleVi": "Phú Quốc: Du lịch sinh thái & Bảo tồn biển",
+    "plannedSessions": 11,
+    "plannedSlides": 66,
+    "plannedNewVocabulary": 88,
+    "sceneAssetId": null,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Bản thảo đọc, chưa có bản thu.",
+    "visuals": "Mô tả minh họa và vai trong cảnh, chưa gắn tài nguyên.",
+    "vocabulary": "Mã từ và phiên giới thiệu theo danh mục 27.",
+    "assessment": "Câu có đáp án có điểm dự kiến. Tự luyện có mẫu và tiêu chí đối chiếu.",
+    "runtimeAlignment": "Đã duyệt bản biên soạn tiếng Việt ở cấp node. Còn chờ ánh xạ runtime và kiểm thử tích hợp.",
+    "sourceContext": "Các hội thoại, phiếu tình huống và chi tiết trong dự án du lịch giả định ở Phú Quốc được dựng cho bài tập."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_sp_l3_phuquoc_eco/P001",
+      "theme": "Hệ sinh thái biển",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt tên địa điểm, loại hình du lịch và cam kết có thể kiểm tra.",
+      "newVocabIds": [
+        "voc_phu_quoc_1640a64d",
+        "voc_dao_phu_quoc_9aa88fee",
+        "voc_du_lich_sinh_thai_71bb55a0",
+        "voc_dao_bien_a1ffc6b2",
+        "voc_bai_cat_604d7055",
+        "voc_bai_tam_b2195189",
+        "voc_bo_cat_f740f3dc",
+        "voc_vung_bien_371d5031"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Giới hạn lời giới thiệu tuyến đảo",
+          "learningOutcome": "Phân biệt tên địa điểm, loại hình du lịch và cam kết có thể kiểm tra.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh dự án du lịch giả định ở Phú Quốc. Bảng từ của phiên: Phú Quốc, đảo Phú Quốc, du lịch sinh thái, đảo biển, bãi cát, bãi tắm, bờ cát, vùng biển.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Đề bài về Phú Quốc dùng một bản đồ giả định. Tuyến A có bãi cát và điểm đọc bảng về vùng biển. Chú giải gọi bối cảnh chung là đảo biển và không dùng để xác nhận điểm bơi thật."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi sẽ giữ lời giới thiệu trong phạm vi bản đồ đã cho."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_phu_quoc_1640a64d",
+            "voc_dao_phu_quoc_9aa88fee",
+            "voc_du_lich_sinh_thai_71bb55a0",
+            "voc_dao_bien_a1ffc6b2",
+            "voc_bai_cat_604d7055",
+            "voc_bai_tam_b2195189",
+            "voc_bo_cat_f740f3dc",
+            "voc_vung_bien_371d5031"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn phạm vi địa điểm",
+          "learningOutcome": "Phân biệt tên địa điểm, loại hình du lịch và cam kết có thể kiểm tra.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tên nào gọi đúng điểm đến bao quát trên đề bài?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đảo Phú Quốc"
+              },
+              {
+                "id": "o2",
+                "textVi": "Một điểm đọc bảng"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bãi cát của tuyến A"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đảo Phú Quốc",
+            "feedbackVi": "Tên đảo bao quát hơn hai điểm mô phỏng trên tuyến."
+          },
+          "vocabRefs": [
+            "voc_bai_cat_604d7055"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gọi đúng chức năng",
+          "learningOutcome": "Phân biệt tên địa điểm, loại hình du lịch và cam kết có thể kiểm tra.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản đồ chỉ ghi bãi cát, không có ký hiệu bãi tắm. Lời giới thiệu nào bám sát bản đồ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đây là bãi tắm mở cho mọi hoạt động."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tuyến qua bãi cát để quan sát theo hướng dẫn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Khách có thể bơi ở tất cả các điểm của đảo."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Tuyến qua bãi cát để quan sát theo hướng dẫn.",
+            "feedbackVi": "Loại bề mặt không xác nhận hoạt động được phép."
+          },
+          "vocabRefs": [
+            "voc_bai_cat_604d7055",
+            "voc_bai_tam_b2195189"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra nhãn dự án",
+          "learningOutcome": "Phân biệt tên địa điểm, loại hình du lịch và cam kết có thể kiểm tra.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tờ giới thiệu tự gọi là du lịch sinh thái, nhưng mới mô tả một chuyến đi bộ. Cần hỏi thêm điều gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tên tuyến có đủ hấp dẫn để in lớn không?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Có thể coi mọi chuyến đi ở đảo đều là du lịch sinh thái không?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Tuyến có mục tiêu sinh thái và cách theo dõi tác động nào?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Tuyến có mục tiêu sinh thái và cách theo dõi tác động nào?",
+            "feedbackVi": "Cần xem mục tiêu và cách vận hành thay vì chỉ dựa vào tên."
+          },
+          "vocabRefs": [
+            "voc_du_lich_sinh_thai_71bb55a0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn câu định hướng",
+          "learningOutcome": "Phân biệt tên địa điểm, loại hình du lịch và cam kết có thể kiểm tra.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Biển minh họa chỉ đường từ bờ cát đến bảng thông tin. Câu nào dùng được?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Từ bờ cát, đi theo lối đánh dấu đến bảng giới thiệu vùng biển."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bảng thông tin ở mọi điểm của đảo."
+              },
+              {
+                "id": "o3",
+                "textVi": "Từ bờ cát, tự xuống nước ở bất kỳ chỗ nào."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Từ bờ cát, đi theo lối đánh dấu đến bảng giới thiệu vùng biển.",
+            "feedbackVi": "Câu nói đúng vị trí và hành động."
+          },
+          "vocabRefs": [
+            "voc_bo_cat_f740f3dc",
+            "voc_vung_bien_371d5031"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tóm tắt cho khách",
+          "learningOutcome": "Phân biệt tên địa điểm, loại hình du lịch và cam kết có thể kiểm tra.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết hai câu giới thiệu tuyến A, giữ một thông tin chắc chắn và một điểm cần hỏi trước khi đi.",
+            "answerVi": "Tuyến A trong bản đồ giả định đi qua bãi cát và bảng giới thiệu vùng biển. Khách cần xác nhận hoạt động được phép trước khi xuống nước.",
+            "feedbackVi": "Lời giới thiệu không biến mô hình thành thông tin hiện hành."
+          },
+          "vocabRefs": [
+            "voc_bai_cat_604d7055",
+            "voc_vung_bien_371d5031"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_sp_l3_phuquoc_eco/P002",
+      "theme": "Hệ sinh thái biển",
+      "mode": "Tái tạo",
+      "learningOutcome": "Khôi phục vị trí của vùng nước và rạn theo mặt cắt giả lập.",
+      "newVocabIds": [
+        "voc_vung_nuoc_nong_be4eab46",
+        "voc_vung_nuoc_sau_acb2aa89",
+        "voc_vung_nuoc_ven_bo_214fea81",
+        "voc_vung_trieu_8cbe0c08",
+        "voc_ran_783850b6",
+        "voc_ran_san_ho_64aae23c",
+        "voc_san_ho_2dc45fe3",
+        "voc_san_ho_cung_426e8e22"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Mặt cắt và phạm vi khảo sát",
+          "learningOutcome": "Khôi phục vị trí của vùng nước và rạn theo mặt cắt giả lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh dự án du lịch giả định ở Phú Quốc. Bảng từ của phiên: vùng nước nông, vùng nước sâu, vùng nước ven bờ, vùng triều, rạn, rạn san hô, san hô, san hô cứng.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Mặt cắt mẫu đánh dấu vùng nước nông ở A, vùng nước sâu ở B. Phiếu quan sát chỉ ghi ảnh tại A."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi sẽ nói rõ phần có ảnh trước khi nói về rạn."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_vung_nuoc_nong_be4eab46",
+            "voc_vung_nuoc_sau_acb2aa89",
+            "voc_vung_nuoc_ven_bo_214fea81",
+            "voc_vung_trieu_8cbe0c08",
+            "voc_ran_783850b6",
+            "voc_ran_san_ho_64aae23c",
+            "voc_san_ho_2dc45fe3",
+            "voc_san_ho_cung_426e8e22"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục nhãn vùng",
+          "learningOutcome": "Khôi phục vị trí của vùng nước và rạn theo mặt cắt giả lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo mặt cắt, A ứng với nhãn nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vùng nước sâu"
+              },
+              {
+                "id": "o2",
+                "textVi": "Vùng nước nông"
+              },
+              {
+                "id": "o3",
+                "textVi": "Tất cả vùng triều"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Vùng nước nông",
+            "feedbackVi": "A được đặt tên cụ thể trong đề."
+          },
+          "vocabRefs": [
+            "voc_vung_nuoc_nong_be4eab46",
+            "voc_vung_nuoc_sau_acb2aa89",
+            "voc_vung_trieu_8cbe0c08"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép dữ kiện với nguồn",
+          "learningOutcome": "Khôi phục vị trí của vùng nước và rạn theo mặt cắt giả lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu có một ảnh ghi “rạn san hô ở A”. Tóm tắt nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phiếu xác nhận B cũng có rạn tương tự."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mặt cắt chứng minh mọi vùng ven bờ có cùng rạn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phiếu có ảnh một rạn san hô ở A."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Phiếu có ảnh một rạn san hô ở A.",
+            "feedbackVi": "Ảnh gắn với điểm A, không đại diện điểm B."
+          },
+          "vocabRefs": [
+            "voc_ran_783850b6",
+            "voc_ran_san_ho_64aae23c",
+            "voc_san_ho_2dc45fe3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục cấp thuật ngữ",
+          "learningOutcome": "Khôi phục vị trí của vùng nước và rạn theo mặt cắt giả lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ chi tiết ghi “san hô cứng”. Cụm nào chỉ đối tượng trong thẻ, không gọi cả khu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "San hô cứng"
+              },
+              {
+                "id": "o2",
+                "textVi": "Toàn bộ rạn"
+              },
+              {
+                "id": "o3",
+                "textVi": "Vùng nước ven bờ"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "San hô cứng",
+            "feedbackVi": "San hô cứng là đối tượng chi tiết trong mô hình."
+          },
+          "vocabRefs": [
+            "voc_vung_nuoc_ven_bo_214fea81",
+            "voc_ran_783850b6",
+            "voc_ran_san_ho_64aae23c",
+            "voc_san_ho_2dc45fe3",
+            "voc_san_ho_cung_426e8e22"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sửa lời dẫn",
+          "learningOutcome": "Khôi phục vị trí của vùng nước và rạn theo mặt cắt giả lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Lời thuyết minh đổi mốc A thành vùng triều dù sơ đồ chỉ ghi độ sâu. Chỉnh ra sao?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Coi hai nhãn luôn giống nhau."
+              },
+              {
+                "id": "o2",
+                "textVi": "Giữ nhãn “vùng nước nông” và hỏi nguồn nếu cần xác định vùng triều."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đổi B thành vùng triều cho cân đối."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Giữ nhãn “vùng nước nông” và hỏi nguồn nếu cần xác định vùng triều.",
+            "feedbackVi": "Nhãn độ sâu không tự cho biết vị trí theo thủy triều."
+          },
+          "vocabRefs": [
+            "voc_vung_nuoc_nong_be4eab46",
+            "voc_vung_trieu_8cbe0c08"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Bàn giao hai điểm",
+          "learningOutcome": "Khôi phục vị trí của vùng nước và rạn theo mặt cắt giả lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết hai câu tóm tắt cho nhóm khảo sát về ảnh của A và khoảng trống ở B.",
+            "answerVi": "A là vùng nước nông có ảnh quan sát trên phiếu. B là vùng nước sâu và chưa có ảnh trong hồ sơ này.",
+            "feedbackVi": "Gắn đúng vùng và mức dữ liệu."
+          },
+          "vocabRefs": [
+            "voc_vung_nuoc_nong_be4eab46",
+            "voc_vung_nuoc_sau_acb2aa89"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_sp_l3_phuquoc_eco/P003",
+      "theme": "Hệ sinh thái biển",
+      "mode": "Biến đổi",
+      "learningOutcome": "Cập nhật bản tóm tắt hệ sinh thái khi tên sinh cảnh hoặc nhận định về tình trạng thay đổi.",
+      "newVocabIds": [
+        "voc_san_ho_mem_e079c9de",
+        "voc_tay_trang_san_ho_6a254da1",
+        "voc_co_bien_6e5e1511",
+        "voc_tham_co_bien_c45f7f17",
+        "voc_rung_ngap_man_7c6f0da7",
+        "voc_rung_ven_bien_0f9695fc",
+        "voc_rung_phong_ho_90f641a3",
+        "voc_he_sinh_thai_bien_41241438"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Khi chú thích sinh cảnh thay đổi",
+          "learningOutcome": "Cập nhật bản tóm tắt hệ sinh thái khi tên sinh cảnh hoặc nhận định về tình trạng thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh dự án du lịch giả định ở Phú Quốc. Bảng từ của phiên: san hô mềm, tẩy trắng san hô, cỏ biển, thảm cỏ biển, rừng ngập mặn, rừng ven biển, rừng phòng hộ, hệ sinh thái biển.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Sơ đồ bài tập có thảm cỏ biển ở A và rừng ngập mặn ở B. Ghi chú ở C chỉ ghi “màu nhạt trên ảnh”."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Chúng ta cần tra thêm trước khi gọi đó là tẩy trắng san hô."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_san_ho_mem_e079c9de",
+            "voc_tay_trang_san_ho_6a254da1",
+            "voc_co_bien_6e5e1511",
+            "voc_tham_co_bien_c45f7f17",
+            "voc_rung_ngap_man_7c6f0da7",
+            "voc_rung_ven_bien_0f9695fc",
+            "voc_rung_phong_ho_90f641a3",
+            "voc_he_sinh_thai_bien_41241438"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sửa đúng nhãn",
+          "learningOutcome": "Cập nhật bản tóm tắt hệ sinh thái khi tên sinh cảnh hoặc nhận định về tình trạng thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản mới đổi tên A thành “vùng khảo sát cỏ biển”. Dòng nào hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "A được xác nhận là rừng phòng hộ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mọi phần của A đều có cỏ biển phủ kín."
+              },
+              {
+                "id": "o3",
+                "textVi": "A là vùng khảo sát cỏ biển trong bản mới."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "A là vùng khảo sát cỏ biển trong bản mới.",
+            "feedbackVi": "Tên mới cho phạm vi khảo sát, không cho độ phủ."
+          },
+          "vocabRefs": [
+            "voc_co_bien_6e5e1511",
+            "voc_rung_phong_ho_90f641a3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc dấu hiệu và chẩn đoán",
+          "learningOutcome": "Cập nhật bản tóm tắt hệ sinh thái khi tên sinh cảnh hoặc nhận định về tình trạng thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh C nhạt màu, chưa có xác nhận nguyên nhân. Dòng nào chuẩn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ảnh có vùng màu nhạt. Chưa đủ dữ liệu để gọi đó là tẩy trắng san hô."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ảnh đủ phân biệt chắc chắn san hô mềm và cứng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ảnh nhạt chứng minh toàn bộ rạn bị tẩy trắng."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ảnh có vùng màu nhạt. Chưa đủ dữ liệu để gọi đó là tẩy trắng san hô.",
+            "feedbackVi": "Một dấu hiệu hình ảnh chưa chốt được hiện tượng."
+          },
+          "vocabRefs": [
+            "voc_san_ho_mem_e079c9de",
+            "voc_tay_trang_san_ho_6a254da1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi điểm dừng",
+          "learningOutcome": "Cập nhật bản tóm tắt hệ sinh thái khi tên sinh cảnh hoặc nhận định về tình trạng thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tuyến chuyển sang B để đọc bảng về rừng ngập mặn. Nên nói gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tuyến mới đi qua thảm cỏ biển ở A như cũ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tuyến mới dừng ở bảng B về rừng ngập mặn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Điểm B minh họa chính xác mọi rừng ven biển."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Tuyến mới dừng ở bảng B về rừng ngập mặn.",
+            "feedbackVi": "Lời giới thiệu cần cập nhật vị trí và đề mục."
+          },
+          "vocabRefs": [
+            "voc_co_bien_6e5e1511",
+            "voc_tham_co_bien_c45f7f17",
+            "voc_rung_ngap_man_7c6f0da7",
+            "voc_rung_ven_bien_0f9695fc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn thông tin để lập hồ sơ",
+          "learningOutcome": "Cập nhật bản tóm tắt hệ sinh thái khi tên sinh cảnh hoặc nhận định về tình trạng thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh A chụp một rạn trong nước trong tháng 4; ảnh C được chụp qua nước đục tháng 5 và có vùng nhạt màu. Nhóm đề xuất dùng hai ảnh đó làm bằng chứng tẩy trắng tăng lên. Nên phản hồi thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Độ sáng khác nhau cho thấy tẩy trắng tăng trong tháng 5, dù ảnh chụp ở địa điểm khác và trong nước đục."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nước đục chứng minh rạn C chưa có dấu hiệu tẩy trắng nên không cần kiểm tra thêm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Có thể ghi nhận vùng nhạt trong ảnh C. Để đánh giá thay đổi, cần khảo sát có thể đối chiếu ở cùng điểm và xác minh hiện tượng thay vì suy ra từ độ sáng ảnh."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Có thể ghi nhận vùng nhạt trong ảnh C. Để đánh giá thay đổi, cần khảo sát có thể đối chiếu ở cùng điểm và xác minh hiện tượng thay vì suy ra từ độ sáng ảnh.",
+            "feedbackVi": "Khác vị trí và điều kiện chụp khiến hai ảnh chưa đủ để kết luận xu hướng. Phần nhạt màu vẫn là quan sát hữu ích khi ghi kèm điều kiện."
+          },
+          "vocabRefs": [
+            "voc_he_sinh_thai_bien_41241438"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết bản sửa phát hiện",
+          "learningOutcome": "Cập nhật bản tóm tắt hệ sinh thái khi tên sinh cảnh hoặc nhận định về tình trạng thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "C đã được ghi thêm là ảnh chụp qua nước đục, chẩn đoán vẫn bỏ trống. Viết một câu thay ghi chú cũ.",
+            "answerVi": "Ảnh ở C có vùng màu nhạt và được chụp qua nước đục. Phiếu vẫn chưa xác nhận nguyên nhân.",
+            "feedbackVi": "Giữ điều kiện chụp và trạng thái chưa kết luận."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_sp_l3_phuquoc_eco/P004",
+      "theme": "Tác động và bảo tồn",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện điều kiện hạn chế khách và phân biệt loại sinh vật với tình trạng xâm lấn.",
+      "newVocabIds": [
+        "voc_gioi_han_khach_db79878f",
+        "voc_sinh_canh_52d80895",
+        "voc_sinh_canh_bien_8667300f",
+        "voc_ke_hoach_bao_ton_e06f0c41",
+        "voc_loai_ce422877",
+        "voc_loai_ban_dia_b387acbf",
+        "voc_loai_ngoai_lai_e1c94b77",
+        "voc_loai_xam_lan_86249a39"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Phạm vi của kế hoạch bảo tồn",
+          "learningOutcome": "Nhận diện điều kiện hạn chế khách và phân biệt loại sinh vật với tình trạng xâm lấn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh dự án du lịch giả định ở Phú Quốc. Bảng từ của phiên: giới hạn khách, sinh cảnh, sinh cảnh biển, kế hoạch bảo tồn, loài, loài bản địa, loài ngoại lai, loài xâm lấn.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Đề xuất mô phỏng giới hạn khách ở một sinh cảnh biển trong tháng thử nghiệm. Phiếu loài có nhãn “ngoại lai”, chưa có đánh giá tác động. Trong kế hoạch bảo tồn giả định, giới hạn này sẽ được xem xét lại sau khi có dữ liệu."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi sẽ không dùng một nhãn thay cho toàn bộ đánh giá."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_gioi_han_khach_db79878f",
+            "voc_sinh_canh_52d80895",
+            "voc_sinh_canh_bien_8667300f",
+            "voc_ke_hoach_bao_ton_e06f0c41",
+            "voc_loai_ce422877",
+            "voc_loai_ban_dia_b387acbf",
+            "voc_loai_ngoai_lai_e1c94b77",
+            "voc_loai_xam_lan_86249a39"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc điều kiện áp dụng",
+          "learningOutcome": "Nhận diện điều kiện hạn chế khách và phân biệt loại sinh vật với tình trạng xâm lấn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Giới hạn trên phiếu áp dụng ở đâu và khi nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tại sinh cảnh được nêu, trong tháng thử nghiệm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tại toàn đảo, trong mọi mùa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tại mọi bãi biển, vĩnh viễn."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tại sinh cảnh được nêu, trong tháng thử nghiệm.",
+            "feedbackVi": "Giữ phạm vi địa điểm và thời gian."
+          },
+          "vocabRefs": [
+            "voc_sinh_canh_52d80895"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách hai thuật ngữ",
+          "learningOutcome": "Nhận diện điều kiện hạn chế khách và phân biệt loại sinh vật với tình trạng xâm lấn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu loài chỉ ghi “ngoại lai”. Lời nào chính xác nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mọi loài ngoại lai đều là loài xâm lấn trên phiếu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phiếu ghi nguồn gốc ngoại lai, chưa xác nhận đây là loài xâm lấn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Loài đã ghi ngoại lai được xác nhận là loài bản địa."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Phiếu ghi nguồn gốc ngoại lai, chưa xác nhận đây là loài xâm lấn.",
+            "feedbackVi": "Tình trạng xâm lấn cần thông tin về sự lan rộng và tác động."
+          },
+          "vocabRefs": [
+            "voc_loai_ce422877",
+            "voc_loai_ban_dia_b387acbf",
+            "voc_loai_ngoai_lai_e1c94b77",
+            "voc_loai_xam_lan_86249a39"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc mục tiêu và biện pháp",
+          "learningOutcome": "Nhận diện điều kiện hạn chế khách và phân biệt loại sinh vật với tình trạng xâm lấn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đề xuất nêu mục tiêu giảm ảnh hưởng tới sinh cảnh. Mục nào là biện pháp thử đề xuất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tuyên bố mọi loài đã phục hồi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chỉ đổi tên tuyến tham quan."
+              },
+              {
+                "id": "o3",
+                "textVi": "Giới hạn khách tại điểm thử."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Giới hạn khách tại điểm thử.",
+            "feedbackVi": "Giới hạn là biện pháp có phạm vi cụ thể."
+          },
+          "vocabRefs": [
+            "voc_gioi_han_khach_db79878f",
+            "voc_sinh_canh_52d80895",
+            "voc_loai_ce422877"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xác định tiêu chí kiểm tra",
+          "learningOutcome": "Nhận diện điều kiện hạn chế khách và phân biệt loại sinh vật với tình trạng xâm lấn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Để kiểm tra giới hạn khách được thực hiện, cần ghi gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Số khách vào theo khung giờ và giới hạn áp dụng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Số ảnh đăng trên mạng, không cần địa điểm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tên tất cả loài tại đảo, không cần số khách."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Số khách vào theo khung giờ và giới hạn áp dụng.",
+            "feedbackVi": "Dữ liệu phải có số thực tế và mốc để so với giới hạn."
+          },
+          "vocabRefs": [
+            "voc_gioi_han_khach_db79878f",
+            "voc_loai_ce422877"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mô tả phạm vi cho quản lý",
+          "learningOutcome": "Nhận diện điều kiện hạn chế khách và phân biệt loại sinh vật với tình trạng xâm lấn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết hai câu nêu giới hạn và điểm chưa biết về loài đang theo dõi.",
+            "answerVi": "Đề xuất đặt giới hạn khách ở sinh cảnh mẫu trong tháng thử. Phiếu ghi một loài ngoại lai, chưa kết luận tác động của loài.",
+            "feedbackVi": "Phân biệt điều kiện hoạt động và trạng thái đánh giá."
+          },
+          "vocabRefs": [
+            "voc_gioi_han_khach_db79878f",
+            "voc_sinh_canh_52d80895",
+            "voc_loai_ce422877",
+            "voc_loai_ngoai_lai_e1c94b77"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_sp_l3_phuquoc_eco/P005",
+      "theme": "Tác động và bảo tồn",
+      "mode": "Tái tạo",
+      "learningOutcome": "Dùng chính xác nhãn sinh học trên thẻ và nhận ra điều hồ sơ bảo tồn chưa chứng minh.",
+      "newVocabIds": [
+        "voc_loai_quy_hiem_7bc0503d",
+        "voc_loai_nguy_cap_5b358278",
+        "voc_loai_duoc_bao_ve_727d5ee1",
+        "voc_quan_xa_da606f3f",
+        "voc_quan_the_sinh_vat_bf287458",
+        "voc_quan_xa_sinh_vat_1e8b82d8",
+        "voc_nguon_gen_fd1a29a6",
+        "voc_nguon_loi_thuy_san_da76dde8"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Dựng lại thẻ về mức bảo vệ",
+          "learningOutcome": "Dùng chính xác nhãn sinh học trên thẻ và nhận ra điều hồ sơ bảo tồn chưa chứng minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh dự án du lịch giả định ở Phú Quốc. Bảng từ của phiên: loài quý hiếm, loài nguy cấp, loài được bảo vệ, quần xã, quần thể sinh vật, quần xã sinh vật, nguồn gen, nguồn lợi thủy sản.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Phiếu A ghi “loài được bảo vệ”. Phiếu B nói nhóm nghiên cứu đang theo dõi một quần thể sinh vật."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi sẽ không gán thêm mức nguy cấp khi không có căn cứ trong phiếu. Việc theo dõi một quần thể cũng chưa cho biết toàn bộ nguồn lợi thủy sản của khu vực."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_loai_quy_hiem_7bc0503d",
+            "voc_loai_nguy_cap_5b358278",
+            "voc_loai_duoc_bao_ve_727d5ee1",
+            "voc_quan_xa_da606f3f",
+            "voc_quan_the_sinh_vat_bf287458",
+            "voc_quan_xa_sinh_vat_1e8b82d8",
+            "voc_nguon_gen_fd1a29a6",
+            "voc_nguon_loi_thuy_san_da76dde8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục nhãn A",
+          "learningOutcome": "Dùng chính xác nhãn sinh học trên thẻ và nhận ra điều hồ sơ bảo tồn chưa chứng minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Từ dữ liệu được cho, dùng nhãn nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Loài nguy cấp"
+              },
+              {
+                "id": "o2",
+                "textVi": "Loài được bảo vệ"
+              },
+              {
+                "id": "o3",
+                "textVi": "Loài quý hiếm"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Loài được bảo vệ",
+            "feedbackVi": "Giữ đúng nhãn ghi trên thẻ."
+          },
+          "vocabRefs": [
+            "voc_loai_quy_hiem_7bc0503d",
+            "voc_loai_nguy_cap_5b358278",
+            "voc_loai_duoc_bao_ve_727d5ee1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn đơn vị theo dõi",
+          "learningOutcome": "Dùng chính xác nhãn sinh học trên thẻ và nhận ra điều hồ sơ bảo tồn chưa chứng minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu B nói về các cá thể cùng loài trong một khu mẫu. Thuật ngữ nào sát nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Quần xã sinh vật"
+              },
+              {
+                "id": "o2",
+                "textVi": "Toàn bộ vùng biển"
+              },
+              {
+                "id": "o3",
+                "textVi": "Quần thể sinh vật"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Quần thể sinh vật",
+            "feedbackVi": "Quần thể trong bài là nhóm cùng loài."
+          },
+          "vocabRefs": [
+            "voc_quan_xa_da606f3f",
+            "voc_quan_the_sinh_vat_bf287458",
+            "voc_quan_xa_sinh_vat_1e8b82d8"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc danh mục khác",
+          "learningOutcome": "Dùng chính xác nhãn sinh học trên thẻ và nhận ra điều hồ sơ bảo tồn chưa chứng minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu C liệt kê nhiều loài cùng sống ở một điểm. Tên nào phù hợp nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Quần xã sinh vật ở điểm khảo sát"
+              },
+              {
+                "id": "o2",
+                "textVi": "Một cá thể đại diện cho cả biển"
+              },
+              {
+                "id": "o3",
+                "textVi": "Một quần thể của duy nhất một loài"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Quần xã sinh vật ở điểm khảo sát",
+            "feedbackVi": "Quần xã ở đây gồm các nhóm loài ghi cùng một điểm."
+          },
+          "vocabRefs": [
+            "voc_quan_xa_da606f3f",
+            "voc_quan_xa_sinh_vat_1e8b82d8"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ giới hạn của số liệu",
+          "learningOutcome": "Dùng chính xác nhãn sinh học trên thẻ và nhận ra điều hồ sơ bảo tồn chưa chứng minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bảng chỉ đếm một quần thể trong một đợt. Có thể kết luận gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Số lượng sẽ tăng trong mọi đợt sau."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bảng cho số ghi nhận ở đợt ấy, chưa đủ để kết luận xu hướng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nguồn gen của cả vùng đã được đo đầy đủ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bảng cho số ghi nhận ở đợt ấy, chưa đủ để kết luận xu hướng.",
+            "feedbackVi": "Một lần đếm không xác lập xu hướng hay đo nguồn gen."
+          },
+          "vocabRefs": [
+            "voc_nguon_gen_fd1a29a6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghi lại cho nhóm",
+          "learningOutcome": "Dùng chính xác nhãn sinh học trên thẻ và nhận ra điều hồ sơ bảo tồn chưa chứng minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tóm tắt nhãn A và mục tiêu theo dõi B trong hai câu.",
+            "answerVi": "A ghi một loài được bảo vệ. B theo dõi quần thể sinh vật của một loài trong khu mẫu.",
+            "feedbackVi": "Không tự bổ sung mức nguy cấp."
+          },
+          "vocabRefs": [
+            "voc_loai_duoc_bao_ve_727d5ee1",
+            "voc_quan_the_sinh_vat_bf287458"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_sp_l3_phuquoc_eco/P006",
+      "theme": "Tác động và bảo tồn",
+      "mode": "Biến đổi",
+      "learningOutcome": "Điều chỉnh tóm tắt về đa dạng sinh học theo loại dữ liệu thực sự được thu.",
+      "newVocabIds": [
+        "voc_da_dang_loai_315d6fc5",
+        "voc_da_dang_di_truyen_653f9f7b",
+        "voc_dong_vat_hoang_da_46e84f5d",
+        "voc_dong_vat_bien_9f049e69",
+        "voc_sinh_vat_day_d17ebbbd",
+        "voc_rua_bien_f0dac6b9",
+        "voc_ca_heo_c1e223c1",
+        "voc_bo_bien_2467646f"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Thay chỉ số, thay kết luận",
+          "learningOutcome": "Điều chỉnh tóm tắt về đa dạng sinh học theo loại dữ liệu thực sự được thu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh dự án du lịch giả định ở Phú Quốc. Bảng từ của phiên: đa dạng loài, đa dạng di truyền, động vật hoang dã, động vật biển, sinh vật đáy, rùa biển, cá heo, bò biển.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Đề bài có danh sách các loài được ghi nhận. Phiếu không có dữ liệu di truyền."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi sẽ kiểm tra xem thay chỉ số có buộc đổi cách đánh giá hay không."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_da_dang_loai_315d6fc5",
+            "voc_da_dang_di_truyen_653f9f7b",
+            "voc_dong_vat_hoang_da_46e84f5d",
+            "voc_dong_vat_bien_9f049e69",
+            "voc_sinh_vat_day_d17ebbbd",
+            "voc_rua_bien_f0dac6b9",
+            "voc_ca_heo_c1e223c1",
+            "voc_bo_bien_2467646f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn kết luận theo dữ liệu",
+          "learningOutcome": "Điều chỉnh tóm tắt về đa dạng sinh học theo loại dữ liệu thực sự được thu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Danh sách nhiều loài cho phép mô tả trực tiếp phần nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đa dạng di truyền của từng loài."
+              },
+              {
+                "id": "o2",
+                "textVi": "Toàn bộ động vật hoang dã ở đảo."
+              },
+              {
+                "id": "o3",
+                "textVi": "Các loài được ghi nhận tại điểm khảo sát."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Các loài được ghi nhận tại điểm khảo sát.",
+            "feedbackVi": "Danh sách mô tả thành phần ghi nhận, chưa cho dữ liệu gen."
+          },
+          "vocabRefs": [
+            "voc_da_dang_di_truyen_653f9f7b",
+            "voc_dong_vat_hoang_da_46e84f5d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi chỉ số khi có mẫu mới",
+          "learningOutcome": "Điều chỉnh tóm tắt về đa dạng sinh học theo loại dữ liệu thực sự được thu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu bổ sung có dữ liệu khác biệt di truyền trong một loài. Thuật ngữ nào phù hợp hơn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đa dạng di truyền trong loài được nghiên cứu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Số khách trong ngày khảo sát."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đa dạng loài của cả đảo."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đa dạng di truyền trong loài được nghiên cứu.",
+            "feedbackVi": "Loại dữ liệu mới chỉ nói về biến thiên trong phạm vi loài nghiên cứu."
+          },
+          "vocabRefs": [
+            "voc_da_dang_loai_315d6fc5",
+            "voc_da_dang_di_truyen_653f9f7b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ nhãn ảnh minh họa",
+          "learningOutcome": "Điều chỉnh tóm tắt về đa dạng sinh học theo loại dữ liệu thực sự được thu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tờ học tập dùng ảnh minh họa rùa biển, cá heo và bò biển, không nói đã thấy chúng tại điểm. Chú thích thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhóm đã gặp đủ ba loài vào cùng ngày."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ảnh minh họa các động vật biển, không phải danh sách ghi nhận tại điểm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ba ảnh chứng minh mọi động vật biển xuất hiện ở điểm này."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ảnh minh họa các động vật biển, không phải danh sách ghi nhận tại điểm.",
+            "feedbackVi": "Ảnh minh họa và dữ liệu quan sát có vai trò khác nhau."
+          },
+          "vocabRefs": [
+            "voc_dong_vat_bien_9f049e69",
+            "voc_rua_bien_f0dac6b9",
+            "voc_ca_heo_c1e223c1",
+            "voc_bo_bien_2467646f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cập nhật khi thêm khu vực",
+          "learningOutcome": "Điều chỉnh tóm tắt về đa dạng sinh học theo loại dữ liệu thực sự được thu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Điểm B khảo sát sinh vật đáy, điểm A quan sát mặt nước. Muốn so sánh, cần làm gì trước?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Gộp số loài và coi nỗ lực quan sát bằng nhau."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dùng kết quả A để suy ra toàn bộ sinh vật đáy ở B."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghi rõ sự khác biệt cách lấy mẫu trước khi đối chiếu."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ghi rõ sự khác biệt cách lấy mẫu trước khi đối chiếu.",
+            "feedbackVi": "Cách thu mẫu chi phối phạm vi phát hiện."
+          },
+          "vocabRefs": [
+            "voc_sinh_vat_day_d17ebbbd"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết kết luận có điều kiện",
+          "learningOutcome": "Điều chỉnh tóm tắt về đa dạng sinh học theo loại dữ liệu thực sự được thu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết hai câu về danh sách loài đã có và điều cần bổ sung để nói về đa dạng di truyền.",
+            "answerVi": "Danh sách cho biết những loài được ghi nhận ở điểm khảo sát. Cần dữ liệu trong từng loài để đánh giá đa dạng di truyền.",
+            "feedbackVi": "Chỉ nêu đúng mức kết luận của từng loại dữ liệu."
+          },
+          "vocabRefs": [
+            "voc_da_dang_di_truyen_653f9f7b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_sp_l3_phuquoc_eco/P007",
+      "theme": "Đề xuất du lịch",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện hoạt động cho phép và câu hỏi về tác động trong một đề xuất du lịch.",
+      "newVocabIds": [
+        "voc_khu_bao_ton_bien_702da174",
+        "voc_cau_gai_ce14bdb1",
+        "voc_hai_quy_bb1cfab0",
+        "voc_tom_ca_1d301960",
+        "voc_luoi_cau_4d5d660b",
+        "voc_danh_bat_ben_vung_4f94e7cf",
+        "voc_khai_thac_qua_muc_8d8e10c6",
+        "voc_san_bat_e8ac2f1e"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc nội quy của tuyến tham quan mẫu",
+          "learningOutcome": "Nhận diện hoạt động cho phép và câu hỏi về tác động trong một đề xuất du lịch.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh dự án du lịch giả định ở Phú Quốc. Bảng từ của phiên: khu bảo tồn biển, cầu gai, hải quỳ, tôm cá, lưỡi câu, đánh bắt bền vững, khai thác quá mức, săn bắt.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Đề xuất giả định cho khách quan sát từ thuyền bên ngoài khu vực thử. Nội quy mô phỏng ghi không đánh bắt trong chuyến khách."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi sẽ tách nội quy chuyến đi và nhận định về sinh vật biển. Thẻ minh họa có ảnh hải quỳ, không phải ghi nhận tại điểm. Chủ đề đánh bắt bền vững nằm ở mục đọc khác với nội quy dành cho khách."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_khu_bao_ton_bien_702da174",
+            "voc_cau_gai_ce14bdb1",
+            "voc_hai_quy_bb1cfab0",
+            "voc_tom_ca_1d301960",
+            "voc_luoi_cau_4d5d660b",
+            "voc_danh_bat_ben_vung_4f94e7cf",
+            "voc_khai_thac_qua_muc_8d8e10c6",
+            "voc_san_bat_e8ac2f1e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn việc được phép",
+          "learningOutcome": "Nhận diện hoạt động cho phép và câu hỏi về tác động trong một đề xuất du lịch.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo đề xuất mẫu, hành động nào có thể làm?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Quan sát từ thuyền ngoài khu vực thử."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tự xuống khu vực thử để bắt cầu gai."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dùng lưỡi câu trong chuyến khách."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Quan sát từ thuyền ngoài khu vực thử.",
+            "feedbackVi": "Phương án cho phép quan sát ở vị trí xác định."
+          },
+          "vocabRefs": [
+            "voc_cau_gai_ce14bdb1",
+            "voc_luoi_cau_4d5d660b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra cách gọi khu",
+          "learningOutcome": "Nhận diện hoạt động cho phép và câu hỏi về tác động trong một đề xuất du lịch.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đề cương dùng cụm “khu bảo tồn biển” cho mô hình học tập. Lời nào bám phạm vi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mô hình xác nhận ranh giới pháp lý hiện hành ở Phú Quốc."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đây là tên khu trong mô hình của đề bài."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mọi vùng biển quanh đảo có cùng ranh giới này."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Đây là tên khu trong mô hình của đề bài.",
+            "feedbackVi": "Tài liệu học không phải văn bản xác nhận ranh giới thật."
+          },
+          "vocabRefs": [
+            "voc_khu_bao_ton_bien_702da174"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt cấm và đánh giá",
+          "learningOutcome": "Nhận diện hoạt động cho phép và câu hỏi về tác động trong một đề xuất du lịch.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nội quy nói “không đánh bắt trong chuyến khách”. Câu nào giữ đúng phạm vi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mọi cách đánh bắt đều là khai thác quá mức."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chuyến tham quan có giấy phép săn bắt."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nội quy của chuyến cấm đánh bắt trong hoạt động tham quan."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nội quy của chuyến cấm đánh bắt trong hoạt động tham quan.",
+            "feedbackVi": "Mệnh đề không nói về tất cả hoạt động khai thác."
+          },
+          "vocabRefs": [
+            "voc_khai_thac_qua_muc_8d8e10c6",
+            "voc_san_bat_e8ac2f1e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn chỉ số theo dõi",
+          "learningOutcome": "Nhận diện hoạt động cho phép và câu hỏi về tác động trong một đề xuất du lịch.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Muốn biết thuyền có giữ đúng phạm vi tuyến, cần dữ liệu nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhật ký vị trí dừng và tuyến được duyệt trong đề bài."
+              },
+              {
+                "id": "o2",
+                "textVi": "Lời khách về món tôm cá."
+              },
+              {
+                "id": "o3",
+                "textVi": "Số tên động vật in lên tờ rơi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nhật ký vị trí dừng và tuyến được duyệt trong đề bài.",
+            "feedbackVi": "Nhật ký vị trí có thể so với ranh tuyến."
+          },
+          "vocabRefs": [
+            "voc_tom_ca_1d301960"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giới thiệu cho khách",
+          "learningOutcome": "Nhận diện hoạt động cho phép và câu hỏi về tác động trong một đề xuất du lịch.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết hai câu cho khách về vị trí quan sát và một điều không được làm trong chuyến mô phỏng.",
+            "answerVi": "Khách quan sát từ thuyền bên ngoài khu vực thử. Nội quy chuyến không cho phép đánh bắt.",
+            "feedbackVi": "Nói hành vi cụ thể và đúng phạm vi."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_sp_l3_phuquoc_eco/P008",
+      "theme": "Đề xuất du lịch",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo cách đọc bảng ô nhiễm và phân biệt vật thấy được với chất cần xác minh.",
+      "newVocabIds": [
+        "voc_da_dang_sinh_hoc_3a6cc265",
+        "voc_o_nhiem_bien_6c11c9ac",
+        "voc_he_sinh_thai_ven_bien_011c799f",
+        "voc_rac_nhua_819bc2ab",
+        "voc_vi_nhua_4fcbb17c",
+        "voc_chat_o_nhiem_8f76d168",
+        "voc_tran_dau_cfa16815",
+        "voc_dau_loang_ae8e4798"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Khôi phục bảng rủi ro trên tuyến",
+          "learningOutcome": "Tái tạo cách đọc bảng ô nhiễm và phân biệt vật thấy được với chất cần xác minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh dự án du lịch giả định ở Phú Quốc. Bảng từ của phiên: đa dạng sinh học, ô nhiễm biển, hệ sinh thái ven biển, rác nhựa, vi nhựa, chất ô nhiễm, tràn dầu, dầu loang.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Ảnh thực tập có vài vật giống rác nhựa nổi. Hồ sơ chưa có kiểm tra vi nhựa hay thành phần hóa học."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi sẽ dùng các mục riêng cho quan sát và kiểm định. Một vệt trông như dầu loang là chi tiết cần kiểm tra khi bàn về ô nhiễm biển; chưa thể suy ra tác động lên đa dạng sinh học chỉ từ ảnh."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_da_dang_sinh_hoc_3a6cc265",
+            "voc_o_nhiem_bien_6c11c9ac",
+            "voc_he_sinh_thai_ven_bien_011c799f",
+            "voc_rac_nhua_819bc2ab",
+            "voc_vi_nhua_4fcbb17c",
+            "voc_chat_o_nhiem_8f76d168",
+            "voc_tran_dau_cfa16815",
+            "voc_dau_loang_ae8e4798"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghi điều nhìn thấy",
+          "learningOutcome": "Tái tạo cách đọc bảng ô nhiễm và phân biệt vật thấy được với chất cần xác minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào giữ đúng mức quan sát?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ảnh đo được nồng độ vi nhựa."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ảnh cho thấy vật nổi trông giống rác nhựa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ảnh xác nhận thành phần mọi chất ô nhiễm."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ảnh cho thấy vật nổi trông giống rác nhựa.",
+            "feedbackVi": "Ảnh cho dấu hiệu thị giác, chưa xác nhận thành phần."
+          },
+          "vocabRefs": [
+            "voc_rac_nhua_819bc2ab",
+            "voc_vi_nhua_4fcbb17c",
+            "voc_chat_o_nhiem_8f76d168"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục câu hỏi kiểm định",
+          "learningOutcome": "Tái tạo cách đọc bảng ô nhiễm và phân biệt vật thấy được với chất cần xác minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Muốn xác nhận có vi nhựa trong mẫu nước. Câu hỏi nào đúng hướng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Có thể đếm chai trên ảnh để thay kiểm tra không?"
+              },
+              {
+                "id": "o2",
+                "textVi": "Tên tuyến có ghi cái gì màu xanh không?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Mẫu nước đã được kiểm tra bằng phương pháp nào?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mẫu nước đã được kiểm tra bằng phương pháp nào?",
+            "feedbackVi": "Thông tin kiểm tra cần gắn với mẫu nước và phương pháp."
+          },
+          "vocabRefs": [
+            "voc_vi_nhua_4fcbb17c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn cách ghi về vệt trên nước",
+          "learningOutcome": "Tái tạo cách đọc bảng ô nhiễm và phân biệt vật thấy được với chất cần xác minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh khác chỉ ghi “vệt loang chưa rõ nguồn”. Lời nào trung thành?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phiếu ghi vệt loang chưa rõ nguồn, chưa xác nhận tràn dầu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Vệt loang đủ xác định nguồn dầu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phiếu kết luận chắc chắn có tràn dầu."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Phiếu ghi vệt loang chưa rõ nguồn, chưa xác nhận tràn dầu.",
+            "feedbackVi": "Nguồn và chất trong vệt chưa được xác nhận."
+          },
+          "vocabRefs": [
+            "voc_tran_dau_cfa16815"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi rủi ro thành biện pháp",
+          "learningOutcome": "Tái tạo cách đọc bảng ô nhiễm và phân biệt vật thấy được với chất cần xác minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đề bài yêu cầu giảm khả năng khách tạo rác nhựa. Mục nào liên hệ trực tiếp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đổi bìa tờ giới thiệu sang tên mới."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bố trí điểm thu gom và nhắc khách mang vật dụng dùng lại."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tăng số ảnh về hệ sinh thái ven biển."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bố trí điểm thu gom và nhắc khách mang vật dụng dùng lại.",
+            "feedbackVi": "Biện pháp tác động đến cách dùng và xử lý đồ nhựa."
+          },
+          "vocabRefs": [
+            "voc_he_sinh_thai_ven_bien_011c799f",
+            "voc_rac_nhua_819bc2ab"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết ghi chú hai cột",
+          "learningOutcome": "Tái tạo cách đọc bảng ô nhiễm và phân biệt vật thấy được với chất cần xác minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết một câu cho cột “Đã quan sát” và một câu cho cột “Cần kiểm tra”.",
+            "answerVi": "Đã thấy vài vật nổi nghi là rác nhựa trên ảnh. Cần lấy hoặc kiểm tra mẫu phù hợp nếu muốn đánh giá vi nhựa.",
+            "feedbackVi": "Đừng dùng quan sát bề mặt làm kết quả kiểm tra."
+          },
+          "vocabRefs": [
+            "voc_rac_nhua_819bc2ab",
+            "voc_vi_nhua_4fcbb17c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_sp_l3_phuquoc_eco/P009",
+      "theme": "Đề xuất du lịch",
+      "mode": "Biến đổi",
+      "learningOutcome": "Cập nhật kế hoạch giám sát khi đội dự án thay vật dụng hoặc thay tần suất ghi nhận.",
+      "newVocabIds": [
+        "voc_xa_thai_48571e08",
+        "voc_xa_rac_51c8fbee",
+        "voc_phan_huy_6d460de1",
+        "voc_phan_huy_sinh_hoc_e1082321",
+        "voc_tai_che_nhua_a77a0197",
+        "voc_giam_sat_sinh_thai_5b2ed25f",
+        "voc_nhua_dung_mot_lan_45481dac",
+        "voc_quan_trac_moi_truong_36903a82"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi điều kiện vận hành",
+          "learningOutcome": "Cập nhật kế hoạch giám sát khi đội dự án thay vật dụng hoặc thay tần suất ghi nhận.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh dự án du lịch giả định ở Phú Quốc. Bảng từ của phiên: xả thải, xả rác, phân hủy, phân hủy sinh học, tái chế nhựa, giám sát sinh thái, nhựa dùng một lần, quan trắc môi trường.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Đề xuất A giảm nhựa dùng một lần và ghi rác sau mỗi chuyến. Kịch bản mới chuyển sang ghi cuối ngày. Ở bảng giám sát sinh thái, các mục tái chế nhựa và theo dõi xả thải được ghi riêng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi sẽ xem thay đổi ấy có làm mất chi tiết theo từng chuyến không."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_xa_thai_48571e08",
+            "voc_xa_rac_51c8fbee",
+            "voc_phan_huy_6d460de1",
+            "voc_phan_huy_sinh_hoc_e1082321",
+            "voc_tai_che_nhua_a77a0197",
+            "voc_giam_sat_sinh_thai_5b2ed25f",
+            "voc_nhua_dung_mot_lan_45481dac",
+            "voc_quan_trac_moi_truong_36903a82"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận ra độ phân giải",
+          "learningOutcome": "Cập nhật kế hoạch giám sát khi đội dự án thay vật dụng hoặc thay tần suất ghi nhận.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ghi cuối ngày thay cho từng chuyến thì dễ mất chi tiết nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ngày có ghi nhận hay không."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tên mục nhựa dùng một lần trên phiếu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chuyến cụ thể phát sinh lượng rác nào."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Chuyến cụ thể phát sinh lượng rác nào.",
+            "feedbackVi": "Tổng cuối ngày không tự phân bổ cho từng chuyến."
+          },
+          "vocabRefs": [
+            "voc_nhua_dung_mot_lan_45481dac"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi cách mô tả",
+          "learningOutcome": "Cập nhật kế hoạch giám sát khi đội dự án thay vật dụng hoặc thay tần suất ghi nhận.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một vật được quảng cáo “có thể phân hủy”, không nêu điều kiện. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cần làm rõ điều kiện và thời gian phân hủy trước khi đánh giá."
+              },
+              {
+                "id": "o2",
+                "textVi": "Có thể khuyến khích xả rác vì vật sẽ biến mất."
+              },
+              {
+                "id": "o3",
+                "textVi": "Có thể cam kết vật phân hủy sinh học ngay trong mọi môi trường."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cần làm rõ điều kiện và thời gian phân hủy trước khi đánh giá.",
+            "feedbackVi": "Nhãn cần có điều kiện đi kèm để đánh giá."
+          },
+          "vocabRefs": [
+            "voc_xa_rac_51c8fbee",
+            "voc_phan_huy_6d460de1",
+            "voc_phan_huy_sinh_hoc_e1082321"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn hành động đối với nguồn rác",
+          "learningOutcome": "Cập nhật kế hoạch giám sát khi đội dự án thay vật dụng hoặc thay tần suất ghi nhận.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu mục tiêu giảm đồ nhựa dùng một lần, thay đổi nào sát nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chỉ thay màu túi nhựa dùng một lần."
+              },
+              {
+                "id": "o2",
+                "textVi": "Thử dùng chai tiếp nước và cốc dùng lại trong tuyến mẫu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chỉ chuyển rác sang địa điểm không ghi trong phiếu."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Thử dùng chai tiếp nước và cốc dùng lại trong tuyến mẫu.",
+            "feedbackVi": "Thay cách phục vụ giảm số vật dụng dùng một lần."
+          },
+          "vocabRefs": [
+            "voc_nhua_dung_mot_lan_45481dac"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi chỉ số quan trắc",
+          "learningOutcome": "Cập nhật kế hoạch giám sát khi đội dự án thay vật dụng hoặc thay tần suất ghi nhận.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong đề xuất, bên A cân rác sau từng chuyến. Bên B chỉ cân tổng mỗi ngày. Hôm có nhiều khách nhất, tổng rác tăng nhưng một số khách dùng lại chai. Muốn phát biểu về lượng rác trên mỗi khách và truy nguồn theo chuyến, nhóm nên làm gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dùng tổng rác ngày đông khách làm bằng chứng lượng rác trung bình của mỗi khách đã tăng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chỉ đếm số chai dùng lại vì số chai đó cho biết toàn bộ lượng rác phát sinh của từng chuyến."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghi khối lượng rác và số khách cho từng chuyến, sau đó tính lượng bình quân và giữ số liệu theo chuyến để đối chiếu."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ghi khối lượng rác và số khách cho từng chuyến, sau đó tính lượng bình quân và giữ số liệu theo chuyến để đối chiếu.",
+            "feedbackVi": "Cần mẫu số là số khách và dữ liệu theo chuyến. Tổng ngày không đủ để trả lời cả hai câu hỏi."
+          },
+          "vocabRefs": [
+            "voc_quan_trac_moi_truong_36903a82"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tóm tắt thay đổi vận hành",
+          "learningOutcome": "Cập nhật kế hoạch giám sát khi đội dự án thay vật dụng hoặc thay tần suất ghi nhận.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nêu một ưu điểm của ghi cuối ngày theo giả định dễ tổng hợp và một chi tiết cần giữ riêng theo chuyến.",
+            "answerVi": "Ghi cuối ngày dễ tổng hợp lượng rác cả ngày. Nếu cần truy nguyên, vẫn phải giữ số liệu theo chuyến.",
+            "feedbackVi": "Nêu rõ sự đánh đổi giữa tổng hợp và truy nguyên."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "planId": "node_sp_l3_phuquoc_eco/P010",
+      "theme": "Trình bày điều kiện và đánh giá",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện mục tiêu bảo tồn, giới hạn môi trường và cách diễn đạt lợi ích cộng đồng có chỉ số.",
+      "newVocabIds": [
+        "voc_du_lich_ben_vung_bd63a23b",
+        "voc_muc_tieu_bao_ton_6ded7337",
+        "voc_loi_ich_cong_dong_b5c0ea95",
+        "voc_suc_tai_moi_truong_52fa6a5c",
+        "voc_phuc_hoi_sinh_canh_b4541a0f",
+        "voc_du_lich_bien_26c18bf0",
+        "voc_lan_52369e6e",
+        "voc_lan_bien_106a852a"
+      ],
+      "slides": [
+        {
+          "id": "P010-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc điều kiện trước khi chấm đề xuất",
+          "learningOutcome": "Nhận diện mục tiêu bảo tồn, giới hạn môi trường và cách diễn đạt lợi ích cộng đồng có chỉ số.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh dự án du lịch giả định ở Phú Quốc. Bảng từ của phiên: du lịch bền vững, mục tiêu bảo tồn, lợi ích cộng đồng, sức tải môi trường, phục hồi sinh cảnh, du lịch biển, lặn, lặn biển.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Phiếu đánh giá giả lập yêu cầu ba mục là giới hạn khách, theo dõi sinh cảnh và cách chia lợi ích cộng đồng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Phương án có thể hấp dẫn nhưng vẫn thiếu mục bắt buộc. Để gọi đề xuất là du lịch bền vững, cần nêu biện pháp và cách kiểm chứng theo các tiêu chí của phiếu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_du_lich_ben_vung_bd63a23b",
+            "voc_muc_tieu_bao_ton_6ded7337",
+            "voc_loi_ich_cong_dong_b5c0ea95",
+            "voc_suc_tai_moi_truong_52fa6a5c",
+            "voc_phuc_hoi_sinh_canh_b4541a0f",
+            "voc_du_lich_bien_26c18bf0",
+            "voc_lan_52369e6e",
+            "voc_lan_bien_106a852a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc tiêu chí bắt buộc",
+          "learningOutcome": "Nhận diện mục tiêu bảo tồn, giới hạn môi trường và cách diễn đạt lợi ích cộng đồng có chỉ số.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đề xuất nói có lặn biển, có điểm thu tiền và không nêu theo dõi sinh cảnh. Tiêu chí nào chắc chắn thiếu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Theo dõi sinh cảnh"
+              },
+              {
+                "id": "o2",
+                "textVi": "Điểm thu tiền"
+              },
+              {
+                "id": "o3",
+                "textVi": "Hoạt động lặn biển"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Theo dõi sinh cảnh",
+            "feedbackVi": "Thiếu mục giám sát trong ba mục đánh giá."
+          },
+          "vocabRefs": [
+            "voc_lan_52369e6e",
+            "voc_lan_bien_106a852a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc giai đoạn thử",
+          "learningOutcome": "Nhận diện mục tiêu bảo tồn, giới hạn môi trường và cách diễn đạt lợi ích cộng đồng có chỉ số.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đề xuất ghi “sẽ thử giới hạn khách để điều chỉnh theo quan sát”. Câu nào đúng mức chắc chắn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Sức tải môi trường đã được xác định vĩnh viễn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Giới hạn sẽ được thử và điều chỉnh theo dữ liệu quan sát."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phục hồi sinh cảnh đã được hoàn thành."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Giới hạn sẽ được thử và điều chỉnh theo dữ liệu quan sát.",
+            "feedbackVi": "Phiếu ghi điều sẽ thử, chưa cho kết quả."
+          },
+          "vocabRefs": [
+            "voc_suc_tai_moi_truong_52fa6a5c",
+            "voc_phuc_hoi_sinh_canh_b4541a0f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn chỉ số lợi ích",
+          "learningOutcome": "Nhận diện mục tiêu bảo tồn, giới hạn môi trường và cách diễn đạt lợi ích cộng đồng có chỉ số.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Muốn đánh giá lợi ích cộng đồng, dữ liệu nào sát tiêu chí nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Số lượt xem quảng cáo du lịch biển."
+              },
+              {
+                "id": "o2",
+                "textVi": "Số ảnh khách chụp dưới nước."
+              },
+              {
+                "id": "o3",
+                "textVi": "Khoản lợi ích và cách phân bổ được thống nhất với bên tham gia."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Khoản lợi ích và cách phân bổ được thống nhất với bên tham gia.",
+            "feedbackVi": "Cần nhìn cách lợi ích quay lại bên tham gia."
+          },
+          "vocabRefs": [
+            "voc_loi_ich_cong_dong_b5c0ea95",
+            "voc_du_lich_bien_26c18bf0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc quan hệ mục tiêu và biện pháp",
+          "learningOutcome": "Nhận diện mục tiêu bảo tồn, giới hạn môi trường và cách diễn đạt lợi ích cộng đồng có chỉ số.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phương án A quy định tối đa 12 khách mỗi lượt và có nhật ký quan sát rạn, chưa có thỏa thuận lợi ích với hộ tham gia. B có thỏa thuận lợi ích nhưng thiếu giới hạn và cách theo dõi. Phiếu yêu cầu đủ ba tiêu chí trước khi mở thử. Kiến nghị nào hợp lý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hoàn thiện A bằng cách thống nhất lợi ích với các hộ, hoặc bổ sung giới hạn và theo dõi cho B. Chỉ xem xét mở thử sau khi phương án được chọn đáp ứng đủ ba mục."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chọn A và mở ngay vì có hai trong ba tiêu chí. Giá trị lợi ích có thể giả định từ số khách."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chọn B và mở ngay vì đã thỏa thuận lợi ích. Khách đi thuyền nên không cần giới hạn hay theo dõi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Hoàn thiện A bằng cách thống nhất lợi ích với các hộ, hoặc bổ sung giới hạn và theo dõi cho B. Chỉ xem xét mở thử sau khi phương án được chọn đáp ứng đủ ba mục.",
+            "feedbackVi": "Nêu thiếu sót theo từng phương án và áp dụng đúng điều kiện mở thử, không biến đề xuất thành quyết định đã được duyệt."
+          },
+          "vocabRefs": [
+            "voc_muc_tieu_bao_ton_6ded7337"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đánh giá có điều kiện",
+          "learningOutcome": "Nhận diện mục tiêu bảo tồn, giới hạn môi trường và cách diễn đạt lợi ích cộng đồng có chỉ số.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết một câu chấp thuận thử có điều kiện và một câu nêu dữ liệu cần bổ sung.",
+            "answerVi": "Có thể xem xét thử sau khi đề xuất nêu rõ giới hạn khách và cách theo dõi sinh cảnh. Cần bổ sung cách ghi và chia lợi ích cộng đồng.",
+            "feedbackVi": "Chỉ ra các điều kiện của phiếu chấm."
+          },
+          "vocabRefs": [
+            "voc_loi_ich_cong_dong_b5c0ea95"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "planId": "node_sp_l3_phuquoc_eco/P011",
+      "theme": "Trình bày điều kiện và đánh giá",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tóm tắt một đề xuất cho khách và người quản lý với cùng điều kiện, chỉ số và mức chắc chắn.",
+      "newVocabIds": [
+        "voc_ngam_san_ho_593e6984",
+        "voc_thuyen_tham_quan_f2cddbb7",
+        "voc_bao_ve_sinh_vat_bien_cdcfbdb9",
+        "voc_suc_chua_21e9379b",
+        "voc_khu_bao_ton_ebf42968",
+        "voc_tac_dong_du_lich_bbc51ae3",
+        "voc_ben_vung_9fb378f6",
+        "voc_vuon_quoc_gia_127f379d"
+      ],
+      "slides": [
+        {
+          "id": "P011-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tái tạo hai bản tóm tắt",
+          "learningOutcome": "Tóm tắt một đề xuất cho khách và người quản lý với cùng điều kiện, chỉ số và mức chắc chắn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh dự án du lịch giả định ở Phú Quốc. Bảng từ của phiên: ngắm san hô, thuyền tham quan, bảo vệ sinh vật biển, sức chứa, khu bảo tồn, tác động du lịch, bền vững, vườn quốc gia.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Phương án tập cho thuyền tham quan dừng ngoài khu bảo tồn mô hình, giới hạn số khách mỗi lượt và ghi phản hồi sau chuyến."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi cần một bản chỉ dẫn cho khách và một bản yêu cầu dữ liệu cho nhóm quản lý. Chữ “vườn quốc gia” chỉ dùng khi có nguồn xác nhận phạm vi; sơ đồ mô phỏng không cung cấp ranh giới pháp lý."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_ngam_san_ho_593e6984",
+            "voc_thuyen_tham_quan_f2cddbb7",
+            "voc_bao_ve_sinh_vat_bien_cdcfbdb9",
+            "voc_suc_chua_21e9379b",
+            "voc_khu_bao_ton_ebf42968",
+            "voc_tac_dong_du_lich_bbc51ae3",
+            "voc_ben_vung_9fb378f6",
+            "voc_vuon_quoc_gia_127f379d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn bản cho khách",
+          "learningOutcome": "Tóm tắt một đề xuất cho khách và người quản lý với cùng điều kiện, chỉ số và mức chắc chắn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dòng nào cần thiết nhất trong chỉ dẫn lên thuyền?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Gửi báo cáo sức chứa và tần suất giám sát trước khi lập tuyến."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đi theo nhóm đã đăng ký và quan sát từ vị trí dừng được hướng dẫn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phân tích phương pháp ước lượng tác động du lịch theo chu kỳ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Đi theo nhóm đã đăng ký và quan sát từ vị trí dừng được hướng dẫn.",
+            "feedbackVi": "Khách cần biết hành động phải làm trong chuyến."
+          },
+          "vocabRefs": [
+            "voc_suc_chua_21e9379b",
+            "voc_tac_dong_du_lich_bbc51ae3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn bản cho quản lý",
+          "learningOutcome": "Tóm tắt một đề xuất cho khách và người quản lý với cùng điều kiện, chỉ số và mức chắc chắn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dòng nào đủ cụ thể cho quản lý kiểm tra sức chứa?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ghi chuyến đi “rất bền vững” theo tên sản phẩm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đếm câu khen điểm ngắm san hô mà bỏ số khách."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đối chiếu số khách thực tế từng lượt với giới hạn trên phiếu."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Đối chiếu số khách thực tế từng lượt với giới hạn trên phiếu.",
+            "feedbackVi": "Chỉ số và ngưỡng cùng có trong cách kiểm tra."
+          },
+          "vocabRefs": [
+            "voc_ngam_san_ho_593e6984",
+            "voc_suc_chua_21e9379b",
+            "voc_ben_vung_9fb378f6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ điều kiện chưa chạy thử",
+          "learningOutcome": "Tóm tắt một đề xuất cho khách và người quản lý với cùng điều kiện, chỉ số và mức chắc chắn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tuyến còn là đề xuất. Câu nào đưa vào báo cáo?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Biện pháp bảo vệ sinh vật biển dự kiến được thử, chưa có kết quả tác động."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hoạt động ngắm san hô đã được công nhận ở mọi khu bảo tồn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tuyến đã bảo vệ thành công mọi sinh vật biển."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Biện pháp bảo vệ sinh vật biển dự kiến được thử, chưa có kết quả tác động.",
+            "feedbackVi": "Phải giữ trạng thái đề xuất và khoảng trống đánh giá."
+          },
+          "vocabRefs": [
+            "voc_ngam_san_ho_593e6984",
+            "voc_bao_ve_sinh_vat_bien_cdcfbdb9",
+            "voc_khu_bao_ton_ebf42968"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục điều kiện sửa đổi",
+          "learningOutcome": "Tóm tắt một đề xuất cho khách và người quản lý với cùng điều kiện, chỉ số và mức chắc chắn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Quản lý quyết định chưa đón đoàn cho đến khi có nhật ký vị trí. Lời nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Có thể bỏ điều kiện nếu khách thích ngắm san hô."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chỉ mở chuyến thử sau khi có cách ghi vị trí dừng của thuyền."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đã đón đoàn nên không cần ghi nhật ký."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chỉ mở chuyến thử sau khi có cách ghi vị trí dừng của thuyền.",
+            "feedbackVi": "Điều kiện mới phải xuất hiện ở bản tóm tắt."
+          },
+          "vocabRefs": [
+            "voc_ngam_san_ho_593e6984"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết đánh giá đề xuất",
+          "learningOutcome": "Tóm tắt một đề xuất cho khách và người quản lý với cùng điều kiện, chỉ số và mức chắc chắn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu tự đối chiếu sau dự án du lịch giả định ở Phú Quốc.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối buổi góp ý"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Một tuyến giả định giới hạn tối đa 12 khách mỗi chuyến, quan sát từ thuyền ngoài khu vực thử, ghi số khách và vị trí dừng. Nhóm quản lý yêu cầu có cách ghi vị trí trước khi mở thử. Số liệu tác động chưa có. Viết một chỉ dẫn cho khách và một ghi chú cho quản lý. Giải thích vì sao cần tách chỉ số tuân thủ khỏi kết luận về tác động."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Gợi ý đối chiếu: Khách đăng ký trước và quan sát từ thuyền tại điểm dừng được hướng dẫn. Quản lý chỉ mở chuyến thử sau khi có nhật ký vị trí; mỗi chuyến đối chiếu số khách với giới hạn 12 người và ghi vị trí dừng. Hai số liệu này giúp kiểm tra việc tuân thủ, còn muốn kết luận về tác động đến sinh cảnh thì cần dữ liệu sinh thái phù hợp."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "selfAssessment": {
+            "promptVi": "Một tuyến giả định giới hạn tối đa 12 khách mỗi chuyến, quan sát từ thuyền ngoài khu vực thử, ghi số khách và vị trí dừng. Nhóm quản lý yêu cầu có cách ghi vị trí trước khi mở thử. Số liệu tác động chưa có. Viết một chỉ dẫn cho khách và một ghi chú cho quản lý. Giải thích vì sao cần tách chỉ số tuân thủ khỏi kết luận về tác động.",
+            "sampleResponseVi": "Khách đăng ký trước và quan sát từ thuyền tại điểm dừng được hướng dẫn. Quản lý chỉ mở chuyến thử sau khi có nhật ký vị trí; mỗi chuyến đối chiếu số khách với giới hạn 12 người và ghi vị trí dừng. Hai số liệu này giúp kiểm tra việc tuân thủ, còn muốn kết luận về tác động đến sinh cảnh thì cần dữ liệu sinh thái phù hợp.",
+            "rubricVi": [
+              "Điều chỉnh nội dung và mức chi tiết cho hai nhóm người đọc.",
+              "Giữ đúng giới hạn, điều kiện mở thử và dữ liệu cần ghi.",
+              "Phân biệt theo dõi tuân thủ với đánh giá tác động sinh thái."
+            ],
+            "scoring": "unscored"
+          },
+          "authoringActivityType": "summary_score_report_only"
+        }
+      ]
+    }
+  ]
+}

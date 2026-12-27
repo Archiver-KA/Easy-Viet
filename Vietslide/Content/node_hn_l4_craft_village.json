@@ -1,0 +1,5001 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_hn_l4_craft_village",
+    "arcId": "arc_hanoi_pho",
+    "parentId": "node_hn_l3_local_market",
+    "layer": 4,
+    "cefrLevel": "B2",
+    "accessTier": "PRO",
+    "passThresholdPct": 80,
+    "titleVi": "Làng nghề bánh phở truyền thống",
+    "plannedSessions": 16,
+    "plannedSlides": 96,
+    "plannedNewVocabulary": 125,
+    "sceneAssetId": null,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Bản thảo đọc, chưa có bản thu.",
+    "visuals": "Mô tả minh họa và vai trong cảnh, chưa gắn tài nguyên.",
+    "vocabulary": "Mã từ và phiên giới thiệu theo danh mục 27.",
+    "assessment": "Câu có đáp án có điểm dự kiến. Tự luyện có mẫu và tiêu chí đối chiếu.",
+    "runtimeAlignment": "Đã duyệt bản biên soạn tiếng Việt ở cấp node. Còn chờ ánh xạ runtime và kiểm thử tích hợp.",
+    "sourceContext": "Các hội thoại, phiếu tình huống và chi tiết trong xưởng bánh phở giả định được dựng cho bài tập."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_hn_l4_craft_village/P001",
+      "theme": "Nguyên liệu và dụng cụ",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt tên nghề, người làm và dụng cụ qua ngữ cảnh tại xưởng.",
+      "newVocabIds": [
+        "voc_lang_nghe_2252eb9e",
+        "voc_nghe_truyen_thong_14659e98",
+        "voc_nghe_thu_cong_5de9ffb0",
+        "voc_nghe_nhan_e98e94fb",
+        "voc_nguoi_tho_483d7565",
+        "voc_tho_ca_93133090",
+        "voc_tho_hoc_nghe_c00c2bde"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Từ làng đến bàn làm bánh",
+          "learningOutcome": "Phân biệt tên nghề, người làm và dụng cụ qua ngữ cảnh tại xưởng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh xưởng bánh phở giả định. Bảng từ của phiên: làng nghề, nghề truyền thống, nghề thủ công, nghệ nhân, người thợ, thợ cả, thợ học nghề.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "nghe_nhan",
+              "textVi": "Ở làng nghề trong bài, bác Liên là nghệ nhân. Bác giao cho thợ cả hướng dẫn người mới."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu sẽ ghi rõ ai làm mẫu, ai tập làm và dùng đồ gì."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_lang_nghe_2252eb9e",
+            "voc_nghe_truyen_thong_14659e98",
+            "voc_nghe_thu_cong_5de9ffb0",
+            "voc_nghe_nhan_e98e94fb",
+            "voc_nguoi_tho_483d7565",
+            "voc_tho_ca_93133090",
+            "voc_tho_hoc_nghe_c00c2bde"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Vai trong buổi thực hành",
+          "learningOutcome": "Phân biệt tên nghề, người làm và dụng cụ qua ngữ cảnh tại xưởng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bác Liên làm mẫu, bác Lâm phụ trách nhóm, Mai mới vào học. Ai là thợ học nghề?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mai"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bác Liên"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bác Lâm"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mai",
+            "feedbackVi": "Mai là người đang học. Người làm mẫu và người phụ trách giữ hai vai khác nhau."
+          },
+          "vocabRefs": [
+            "voc_tho_hoc_nghe_c00c2bde"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tên cho tủ đồ",
+          "learningOutcome": "Phân biệt tên nghề, người làm và dụng cụ qua ngữ cảnh tại xưởng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong tủ mô phỏng có vá, nồi, vải tráng. Tiêu đề nào chỉ đúng thứ được trưng bày?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Người thợ làm bánh phở"
+              },
+              {
+                "id": "o2",
+                "textVi": "Dụng cụ làm bánh phở"
+              },
+              {
+                "id": "o3",
+                "textVi": "Các nghề truyền thống trong làng"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Dụng cụ làm bánh phở",
+            "feedbackVi": "Tủ giới thiệu vật dùng trong công việc."
+          },
+          "vocabRefs": [
+            "voc_nghe_truyen_thong_14659e98",
+            "voc_nguoi_tho_483d7565"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Vai và danh hiệu",
+          "learningOutcome": "Phân biệt tên nghề, người làm và dụng cụ qua ngữ cảnh tại xưởng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bảng giới thiệu chỉ cho biết ông Lâm là người thợ phụ trách nhóm. Dòng nào giữ đúng phạm vi thông tin?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ông Lâm là nghệ nhân được công nhận."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ông Lâm là người lập ra làng nghề."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ông Lâm là thợ cả của nhóm."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ông Lâm là thợ cả của nhóm.",
+            "feedbackVi": "Vai phụ trách nhóm phù hợp với thợ cả. Các chi tiết khác cần căn cứ riêng."
+          },
+          "vocabRefs": [
+            "voc_lang_nghe_2252eb9e",
+            "voc_nghe_nhan_e98e94fb",
+            "voc_nguoi_tho_483d7565",
+            "voc_tho_ca_93133090"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi mẫu giới thiệu",
+          "learningOutcome": "Phân biệt tên nghề, người làm và dụng cụ qua ngữ cảnh tại xưởng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bảng ghi “Nghề truyền thống: làm bánh phở bằng tay”. Nếu đổi sang tiêu đề nhấn mạnh cách làm, nên chọn cụm nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nghề thủ công làm bánh phở"
+              },
+              {
+                "id": "o2",
+                "textVi": "Làng nghề chuyên sản xuất máy"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nghệ nhân trong làng"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nghề thủ công làm bánh phở",
+            "feedbackVi": "“Nghề thủ công” làm nổi bật thao tác bằng tay."
+          },
+          "vocabRefs": [
+            "voc_lang_nghe_2252eb9e",
+            "voc_nghe_truyen_thong_14659e98",
+            "voc_nghe_thu_cong_5de9ffb0",
+            "voc_nghe_nhan_e98e94fb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Một câu giới thiệu",
+          "learningOutcome": "Phân biệt tên nghề, người làm và dụng cụ qua ngữ cảnh tại xưởng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Giới thiệu Mai và bác Lâm bằng một câu, dùng đúng hai vai.",
+            "answerVi": "Mai là thợ học nghề được bác Lâm, thợ cả của nhóm, hướng dẫn.",
+            "feedbackVi": "Kiểm tra xem câu đã nêu rõ người học và người hướng dẫn chưa."
+          },
+          "vocabRefs": [
+            "voc_tho_ca_93133090",
+            "voc_tho_hoc_nghe_c00c2bde"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_hn_l4_craft_village/P002",
+      "theme": "Nguyên liệu và dụng cụ",
+      "mode": "Tái tạo",
+      "learningOutcome": "Dùng đúng vai trong câu có “được” khi thuật lại việc học nghề.",
+      "newVocabIds": [
+        "voc_hoc_nghe_442d565d",
+        "voc_truyen_nghe_5de73a72",
+        "voc_to_nghe_7958365a",
+        "voc_bi_quyet_24961a62",
+        "voc_ky_thuat_903be0e7",
+        "voc_kinh_nghiem_b892c981",
+        "voc_tay_nghe_0af43faf",
+        "voc_tay_nghe_cao_5a8d038a"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Người dạy và người học",
+          "learningOutcome": "Dùng đúng vai trong câu có “được” khi thuật lại việc học nghề.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh xưởng bánh phở giả định. Bảng từ của phiên: học nghề, truyền nghề, tổ nghề, bí quyết, kỹ thuật, kinh nghiệm, tay nghề, tay nghề cao.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "nghe_nhan",
+              "textVi": "Bác chỉ cho cháu cách giữ tay khi tráng bánh. Phải tập nhiều lần mới quen. Chuyện về tổ nghề mà bà kể lại là phần truyền miệng của nhà mình, không phải hồ sơ ghi ngày nghề ra đời."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy hôm nay bác truyền nghề cho cháu qua một thao tác cụ thể."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_hoc_nghe_442d565d",
+            "voc_truyen_nghe_5de73a72",
+            "voc_to_nghe_7958365a",
+            "voc_bi_quyet_24961a62",
+            "voc_ky_thuat_903be0e7",
+            "voc_kinh_nghiem_b892c981",
+            "voc_tay_nghe_0af43faf",
+            "voc_tay_nghe_cao_5a8d038a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Điền vai",
+          "learningOutcome": "Dùng đúng vai trong câu có “được” khi thuật lại việc học nghề.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mai đến xưởng học. Bổ sung vào câu “Mai được ___ chỉ cách giữ tay.”",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "tay nghề cao"
+              },
+              {
+                "id": "o2",
+                "textVi": "người thợ"
+              },
+              {
+                "id": "o3",
+                "textVi": "bí quyết"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "người thợ",
+            "feedbackVi": "Vị trí sau “được” ở đây cần người thực hiện hành động chỉ dẫn."
+          },
+          "vocabRefs": [
+            "voc_bi_quyet_24961a62",
+            "voc_tay_nghe_0af43faf",
+            "voc_tay_nghe_cao_5a8d038a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép với động từ",
+          "learningOutcome": "Dùng đúng vai trong câu có “được” khi thuật lại việc học nghề.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cụm nào chỉ việc người làm lâu năm dạy lại kỹ thuật cho người mới?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "học nghề"
+              },
+              {
+                "id": "o2",
+                "textVi": "thử tay nghề"
+              },
+              {
+                "id": "o3",
+                "textVi": "truyền nghề"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "truyền nghề",
+            "feedbackVi": "“Truyền nghề” nhìn từ phía người dạy."
+          },
+          "vocabRefs": [
+            "voc_hoc_nghe_442d565d",
+            "voc_truyen_nghe_5de73a72",
+            "voc_ky_thuat_903be0e7",
+            "voc_tay_nghe_0af43faf"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhớ lại lời bác",
+          "learningOutcome": "Dùng đúng vai trong câu có “được” khi thuật lại việc học nghề.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo lời bác, muốn quen động tác, Mai cần làm gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tập động tác nhiều lần."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chờ người khác làm thay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghi tên người sáng lập nghề."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tập động tác nhiều lần.",
+            "feedbackVi": "Lời bác nhấn mạnh luyện tập để có kinh nghiệm."
+          },
+          "vocabRefs": [
+            "voc_kinh_nghiem_b892c981"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ chủ thể",
+          "learningOutcome": "Dùng đúng vai trong câu có “được” khi thuật lại việc học nghề.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào chuyển “Bác Liên truyền nghề cho Mai” sang cách nói lấy Mai làm chủ đề?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mai truyền nghề cho bác Liên."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mai được bác Liên truyền nghề."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bác Liên được Mai truyền nghề."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mai được bác Liên truyền nghề.",
+            "feedbackVi": "Mai vẫn là người nhận sự chỉ dẫn."
+          },
+          "vocabRefs": [
+            "voc_truyen_nghe_5de73a72"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghi sổ học",
+          "learningOutcome": "Dùng đúng vai trong câu có “được” khi thuật lại việc học nghề.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết một dòng cho nhật ký của Mai, nói rõ một kỹ thuật được dạy và một việc cần luyện.",
+            "answerVi": "Mai được bác Liên hướng dẫn cách giữ tay khi tráng bánh. Mai cần tập lại động tác đó.",
+            "feedbackVi": "Câu đầu nêu nội dung được dạy. Câu sau phải ghi việc Mai sẽ tự làm."
+          },
+          "vocabRefs": [
+            "voc_ky_thuat_903be0e7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_hn_l4_craft_village/P003",
+      "theme": "Nguyên liệu và dụng cụ",
+      "mode": "Biến đổi",
+      "learningOutcome": "Điều chỉnh lời giới thiệu khi quy mô và công cụ ở cơ sở thay đổi.",
+      "newVocabIds": [
+        "voc_co_so_san_xuat_621b322d",
+        "voc_xuong_26ffc4f5",
+        "voc_xuong_lam_banh_d755fbe9",
+        "voc_gian_bep_53587f4f",
+        "voc_day_chuyen_f85854f4",
+        "voc_san_xuat_cd2368a7",
+        "voc_san_pham_4af0804b",
+        "voc_banh_tuoi_fc4d5748"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Từ gian bếp đến dây chuyền",
+          "learningOutcome": "Điều chỉnh lời giới thiệu khi quy mô và công cụ ở cơ sở thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh xưởng bánh phở giả định. Bảng từ của phiên: cơ sở sản xuất, xưởng, xưởng làm bánh, gian bếp, dây chuyền, sản xuất, sản phẩm, bánh tươi.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "nghe_nhan",
+              "textVi": "Gian bếp bên trái làm từng mẻ nhỏ. Xưởng phía sau chia công việc thành các trạm."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu sẽ hỏi công đoạn nào làm bằng máy trước khi viết lời giới thiệu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_co_so_san_xuat_621b322d",
+            "voc_xuong_26ffc4f5",
+            "voc_xuong_lam_banh_d755fbe9",
+            "voc_gian_bep_53587f4f",
+            "voc_day_chuyen_f85854f4",
+            "voc_san_xuat_cd2368a7",
+            "voc_san_pham_4af0804b",
+            "voc_banh_tuoi_fc4d5748"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn sơ đồ",
+          "learningOutcome": "Điều chỉnh lời giới thiệu khi quy mô và công cụ ở cơ sở thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một cơ sở bố trí lần lượt trạm chuẩn bị, trạm làm bánh, trạm xếp bánh. Tiêu đề nào nêu đúng cách tổ chức?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Các gian bếp của ba hộ khác nhau"
+              },
+              {
+                "id": "o2",
+                "textVi": "Danh sách sản phẩm theo giá bán"
+              },
+              {
+                "id": "o3",
+                "textVi": "Các trạm trên dây chuyền sản xuất"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Các trạm trên dây chuyền sản xuất",
+            "feedbackVi": "Các trạm nối nhau theo công đoạn."
+          },
+          "vocabRefs": [
+            "voc_gian_bep_53587f4f",
+            "voc_day_chuyen_f85854f4",
+            "voc_san_xuat_cd2368a7",
+            "voc_san_pham_4af0804b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách sản phẩm và nơi làm",
+          "learningOutcome": "Điều chỉnh lời giới thiệu khi quy mô và công cụ ở cơ sở thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong phiếu giao hàng mô phỏng, mục “Sản phẩm” nên ghi gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bánh tươi"
+              },
+              {
+                "id": "o2",
+                "textVi": "Cơ sở sản xuất"
+              },
+              {
+                "id": "o3",
+                "textVi": "Xưởng làm bánh"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bánh tươi",
+            "feedbackVi": "Mục này gọi tên thứ được giao."
+          },
+          "vocabRefs": [
+            "voc_co_so_san_xuat_621b322d",
+            "voc_xuong_26ffc4f5",
+            "voc_xuong_lam_banh_d755fbe9",
+            "voc_san_xuat_cd2368a7",
+            "voc_san_pham_4af0804b",
+            "voc_banh_tuoi_fc4d5748"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thay công cụ",
+          "learningOutcome": "Điều chỉnh lời giới thiệu khi quy mô và công cụ ở cơ sở thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu cũ ghi “Máy cắt bánh”. Hôm nay người thợ cắt bằng tay. Câu nào cập nhật đúng và vẫn lấy bánh làm chủ đề?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bánh được máy cắt như hôm qua."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bánh được người thợ cắt bằng tay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người thợ được bánh cắt bằng tay."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bánh được người thợ cắt bằng tay.",
+            "feedbackVi": "“Được” đặt bánh ở đầu câu và giữ đúng người làm."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giới hạn so sánh",
+          "learningOutcome": "Điều chỉnh lời giới thiệu khi quy mô và công cụ ở cơ sở thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bảng giới thiệu chỉ nói xưởng lớn chia thành nhiều trạm. Có thể rút ra điều gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mọi sản phẩm ở xưởng lớn đều mới hơn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Gian bếp nhỏ làm bánh kém hơn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Xưởng lớn chia công việc thành nhiều trạm."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Xưởng lớn chia công việc thành nhiều trạm.",
+            "feedbackVi": "Cách chia việc không cho biết chất lượng hay độ mới."
+          },
+          "vocabRefs": [
+            "voc_xuong_26ffc4f5",
+            "voc_gian_bep_53587f4f",
+            "voc_san_pham_4af0804b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi bảng phân công",
+          "learningOutcome": "Điều chỉnh lời giới thiệu khi quy mô và công cụ ở cơ sở thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trạm cắt chuyển vào gian bếp, trạm xếp vẫn ở cạnh cửa. Viết hai câu cập nhật, mỗi câu mở đầu bằng “Bánh”.",
+            "answerVi": "Bánh được cắt trong gian bếp. Bánh được xếp ở trạm cạnh cửa.",
+            "feedbackVi": "Giữ đúng vị trí mới của trạm cắt và vị trí cũ của trạm xếp."
+          },
+          "vocabRefs": [
+            "voc_gian_bep_53587f4f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_hn_l4_craft_village/P004",
+      "theme": "Nguyên liệu và dụng cụ",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Phân biệt nguyên liệu, hỗn hợp và sản phẩm rồi vận dụng khi nhãn bị thiếu.",
+      "newVocabIds": [
+        "voc_banh_kho_d619d6c3",
+        "voc_bot_gao_6e3ebf79",
+        "voc_bot_nep_561a8d4d",
+        "voc_tinh_bot_bf7c3cb3",
+        "voc_ho_bot_c218107f",
+        "voc_bot_nuoc_3a10bf04",
+        "voc_hon_hop_712af6d9",
+        "voc_hoa_bot_82bccd49"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc nhãn nguyên liệu",
+          "learningOutcome": "Phân biệt nguyên liệu, hỗn hợp và sản phẩm rồi vận dụng khi nhãn bị thiếu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh xưởng bánh phở giả định. Bảng từ của phiên: bánh khô, bột gạo, bột nếp, tinh bột, hồ bột, bột nước, hỗn hợp, hòa bột.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "nghe_nhan",
+              "textVi": "Phiếu thử của xưởng ghi bột gạo và nước. Bột nếp để riêng cho buổi thực hành khác. Khi hòa bột, người thợ rót nước từ từ theo phiếu mẻ thử."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nếu một túi bị mất nhãn, cháu sẽ kiểm tra lại phiếu trước khi dùng."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_banh_kho_d619d6c3",
+            "voc_bot_gao_6e3ebf79",
+            "voc_bot_nep_561a8d4d",
+            "voc_tinh_bot_bf7c3cb3",
+            "voc_ho_bot_c218107f",
+            "voc_bot_nuoc_3a10bf04",
+            "voc_hon_hop_712af6d9",
+            "voc_hoa_bot_82bccd49"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhãn cho sản phẩm",
+          "learningOutcome": "Phân biệt nguyên liệu, hỗn hợp và sản phẩm rồi vận dụng khi nhãn bị thiếu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Kho có một gói ghi cách dùng là ngâm trước khi nấu. Phiếu kho xếp gói này vào nhóm thành phẩm đã hong khô. Mục nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bánh khô"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bột nếp"
+              },
+              {
+                "id": "o3",
+                "textVi": "Tinh bột"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bánh khô",
+            "feedbackVi": "Phiếu mô tả thành phẩm đã làm khô."
+          },
+          "vocabRefs": [
+            "voc_banh_kho_d619d6c3",
+            "voc_bot_nep_561a8d4d",
+            "voc_tinh_bot_bf7c3cb3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghi trạng thái sau khi pha",
+          "learningOutcome": "Phân biệt nguyên liệu, hỗn hợp và sản phẩm rồi vận dụng khi nhãn bị thiếu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu mẫu ghi bột gạo được hòa với nước. Cần đặt nhãn nào cho phần mới pha, khi chưa tráng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bánh khô đã đóng gói"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hỗn hợp bột và nước"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bột nếp chưa pha"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Hỗn hợp bột và nước",
+            "feedbackVi": "Nhãn phải phản ánh cả thành phần lẫn trạng thái."
+          },
+          "vocabRefs": [
+            "voc_banh_kho_d619d6c3",
+            "voc_bot_gao_6e3ebf79",
+            "voc_bot_nep_561a8d4d",
+            "voc_hon_hop_712af6d9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đối chiếu phiếu",
+          "learningOutcome": "Phân biệt nguyên liệu, hỗn hợp và sản phẩm rồi vận dụng khi nhãn bị thiếu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ công thức mẫu ghi bột gạo. Người mới xin thay bằng bột nếp vì cả hai túi đều màu trắng. Nên đáp thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cứ thay vì màu trắng giống nhau."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chỉ cần đổi tên trên nhãn là được."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cần kiểm tra công thức trước khi đổi loại bột."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cần kiểm tra công thức trước khi đổi loại bột.",
+            "feedbackVi": "Màu sắc chưa đủ để xác định nguyên liệu có thể thay thế."
+          },
+          "vocabRefs": [
+            "voc_bot_gao_6e3ebf79",
+            "voc_bot_nep_561a8d4d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn câu báo sự cố",
+          "learningOutcome": "Phân biệt nguyên liệu, hỗn hợp và sản phẩm rồi vận dụng khi nhãn bị thiếu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người mới lỡ lấy nhầm túi. Câu nào dùng “bị” và nêu đúng sự cố?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Túi bột gạo bị lấy nhầm sang bàn bên."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bột gạo được hòa theo phiếu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Túi bột gạo được ghi tên trong phiếu."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Túi bột gạo bị lấy nhầm sang bàn bên.",
+            "feedbackVi": "“Bị” làm nổi bật việc chuyển nhầm ngoài dự tính."
+          },
+          "vocabRefs": [
+            "voc_bot_gao_6e3ebf79"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gắn nhãn ở xưởng khác",
+          "learningOutcome": "Phân biệt nguyên liệu, hỗn hợp và sản phẩm rồi vận dụng khi nhãn bị thiếu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tại xưởng khác, một bình ghi “hồ bột” nhưng phiếu ca mới chỉ xác nhận đây là bột nước vừa pha. Viết cách xử lý trước khi chuyển bình đi.",
+            "answerVi": "Tạm để riêng bình. Hỏi lại người pha để xác nhận tên hỗn hợp rồi mới sửa nhãn.",
+            "feedbackVi": "Câu trả lời phải giữ thông tin đã xác nhận và nói rõ cách kiểm tra phần còn thiếu."
+          },
+          "vocabRefs": [
+            "voc_ho_bot_c218107f",
+            "voc_bot_nuoc_3a10bf04",
+            "voc_hon_hop_712af6d9"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_hn_l4_craft_village/P005",
+      "theme": "Các công đoạn",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đọc trình tự được ghi và nhận diện động từ chỉ từng thao tác với gạo.",
+      "newVocabIds": [
+        "voc_quay_7750e631",
+        "voc_ngam_1fba7b17",
+        "voc_ngam_gao_3b78716e",
+        "voc_vo_gao_c42b0c8b",
+        "voc_dai_gao_84883225",
+        "voc_rua_gao_e4213a42",
+        "voc_xay_gao_004b6488",
+        "voc_may_xay_63c0a47c"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhật ký chuẩn bị gạo",
+          "learningOutcome": "Đọc trình tự được ghi và nhận diện động từ chỉ từng thao tác với gạo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh xưởng bánh phở giả định. Bảng từ của phiên: quậy, ngâm, ngâm gạo, vo gạo, đãi gạo, rửa gạo, xay gạo, máy xay.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "nghe_nhan",
+              "textVi": "Trong nhật ký mẫu, gạo tẻ được vo, ngâm rồi xay. Mẻ hôm nay được chuyển sang một máy xay khác."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu sẽ đối chiếu các công đoạn trước khi ghi tên máy."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_quay_7750e631",
+            "voc_ngam_1fba7b17",
+            "voc_ngam_gao_3b78716e",
+            "voc_vo_gao_c42b0c8b",
+            "voc_dai_gao_84883225",
+            "voc_rua_gao_e4213a42",
+            "voc_xay_gao_004b6488",
+            "voc_may_xay_63c0a47c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn thứ tự theo phiếu",
+          "learningOutcome": "Đọc trình tự được ghi và nhận diện động từ chỉ từng thao tác với gạo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu ghi “vo gạo, ngâm gạo, xay gạo”. Dòng nào thuật lại đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Gạo được xay trước khi vo và ngâm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Gạo được vo rồi ngâm trước khi xay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Gạo được ngâm sau khi xay."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Gạo được vo rồi ngâm trước khi xay.",
+            "feedbackVi": "“Trước khi xay” đặt việc xay sau hai bước kia."
+          },
+          "vocabRefs": [
+            "voc_ngam_1fba7b17",
+            "voc_ngam_gao_3b78716e",
+            "voc_vo_gao_c42b0c8b",
+            "voc_xay_gao_004b6488"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép dụng cụ với việc",
+          "learningOutcome": "Đọc trình tự được ghi và nhận diện động từ chỉ từng thao tác với gạo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu giao ca ghi máy chỉ dùng sau khi gạo đã được ngâm. Ô trống “Dùng máy để ___” nên điền gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "vo gạo"
+              },
+              {
+                "id": "o2",
+                "textVi": "ngâm gạo"
+              },
+              {
+                "id": "o3",
+                "textVi": "xay gạo"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "xay gạo",
+            "feedbackVi": "Tên máy và vị trí của nó trong nhật ký đều chỉ bước xay."
+          },
+          "vocabRefs": [
+            "voc_ngam_1fba7b17",
+            "voc_ngam_gao_3b78716e",
+            "voc_vo_gao_c42b0c8b",
+            "voc_xay_gao_004b6488"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc hai thao tác",
+          "learningOutcome": "Đọc trình tự được ghi và nhận diện động từ chỉ từng thao tác với gạo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tấm thẻ viết “đãi gạo để loại hạt lép, rồi rửa gạo”. Phiếu nào giữ đúng sự khác biệt?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đãi để loại hạt lép, rửa sau đó."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đãi và rửa đều diễn ra sau khi xay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Rửa để xay, đãi sau đó."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đãi để loại hạt lép, rửa sau đó.",
+            "feedbackVi": "Cần giữ mục đích đã nêu và trật tự trên thẻ."
+          },
+          "vocabRefs": [
+            "voc_dai_gao_84883225",
+            "voc_rua_gao_e4213a42"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi đối tượng",
+          "learningOutcome": "Đọc trình tự được ghi và nhận diện động từ chỉ từng thao tác với gạo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chậu đã chứa bột nước, phiếu ghi phải khuấy đều trước khi múc. Nên dán thẻ nào lên chậu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ngâm gạo trong chậu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Quậy bột trước khi múc."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đãi gạo sau khi múc."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Quậy bột trước khi múc.",
+            "feedbackVi": "“Quậy bột” chỉ động tác khuấy hỗn hợp trong chậu."
+          },
+          "vocabRefs": [
+            "voc_quay_7750e631",
+            "voc_ngam_1fba7b17",
+            "voc_ngam_gao_3b78716e",
+            "voc_dai_gao_84883225"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Báo thiếu thông tin",
+          "learningOutcome": "Đọc trình tự được ghi và nhận diện động từ chỉ từng thao tác với gạo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sổ ghi gạo đã vo và đã xay nhưng bỏ trống ô ngâm. Viết một câu xác nhận và một câu hỏi.",
+            "answerVi": "Sổ ghi gạo đã được vo và xay. Mẻ này đã được ngâm chưa?",
+            "feedbackVi": "Chỉ nêu hai bước có ghi. Hỏi về bước còn thiếu thay vì đoán."
+          },
+          "vocabRefs": [
+            "voc_ngam_1fba7b17"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_hn_l4_craft_village/P006",
+      "theme": "Các công đoạn",
+      "mode": "Tái tạo",
+      "learningOutcome": "Dựng lại chuỗi thao tác sau khi xay và phân biệt lắng với gạn.",
+      "newVocabIds": [
+        "voc_coi_xay_f3cee3a6",
+        "voc_coi_da_2139b416",
+        "voc_loc_bot_b9d34e94",
+        "voc_ray_3f42f9c4",
+        "voc_ray_bot_c4056de7",
+        "voc_lang_306f8713",
+        "voc_gan_6b5044d1"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Lọc qua rây, chờ phần bột lắng",
+          "learningOutcome": "Dựng lại chuỗi thao tác sau khi xay và phân biệt lắng với gạn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh xưởng bánh phở giả định. Bảng từ của phiên: cối xay, cối đá, lọc bột, rây, rây bột, lắng, gạn.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "nghe_nhan",
+              "textVi": "Ở bàn mẫu có ảnh cối đá. Sau khi xay, bột được đưa qua rây rồi để yên. Theo phiếu, lọc bột qua rây để giữ lại phần thô."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu sẽ ghi tên thao tác bên cạnh từng hình."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_coi_xay_f3cee3a6",
+            "voc_coi_da_2139b416",
+            "voc_loc_bot_b9d34e94",
+            "voc_ray_3f42f9c4",
+            "voc_ray_bot_c4056de7",
+            "voc_lang_306f8713",
+            "voc_gan_6b5044d1"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gọi đúng dụng cụ",
+          "learningOutcome": "Dựng lại chuỗi thao tác sau khi xay và phân biệt lắng với gạn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Vật trong ảnh có hai thớt đá, được ghi là dùng để nghiền gạo. Cụm nào gọi đúng loại cối trong ảnh?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "rây bột"
+              },
+              {
+                "id": "o2",
+                "textVi": "máy cắt"
+              },
+              {
+                "id": "o3",
+                "textVi": "cối đá"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "cối đá",
+            "feedbackVi": "“Cối đá” gọi tên loại cối xay theo vật liệu."
+          },
+          "vocabRefs": [
+            "voc_coi_xay_f3cee3a6",
+            "voc_coi_da_2139b416",
+            "voc_ray_3f42f9c4",
+            "voc_ray_bot_c4056de7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Điền vào câu bị động",
+          "learningOutcome": "Dựng lại chuỗi thao tác sau khi xay và phân biệt lắng với gạn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bột được đưa qua vật có lưới để giữ phần thô. Câu rút gọn nào đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bột được lọc qua rây."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bột được gạn sau khi lắng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bột được xay bằng cối đá."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bột được lọc qua rây.",
+            "feedbackVi": "Đưa qua lưới là lọc. Lắng và gạn là hai thao tác khác."
+          },
+          "vocabRefs": [
+            "voc_coi_da_2139b416",
+            "voc_ray_3f42f9c4",
+            "voc_lang_306f8713",
+            "voc_gan_6b5044d1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ai làm, vật tự đổi",
+          "learningOutcome": "Dựng lại chuỗi thao tác sau khi xay và phân biệt lắng với gạn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu ghi “để yên, chờ bột lắng, rồi gạn phần nước phía trên”. Việc nào cần người thợ trực tiếp làm sau thời gian chờ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chờ bột tự lắng xuống lần nữa."
+              },
+              {
+                "id": "o2",
+                "textVi": "Gạn phần nước phía trên."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cho cối xay quay ở bước đầu."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Gạn phần nước phía trên.",
+            "feedbackVi": "Gạn là việc tách lớp nước sau khi đã có sự phân lớp."
+          },
+          "vocabRefs": [
+            "voc_coi_xay_f3cee3a6",
+            "voc_lang_306f8713",
+            "voc_gan_6b5044d1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Dựng lại hai bước",
+          "learningOutcome": "Dựng lại chuỗi thao tác sau khi xay và phân biệt lắng với gạn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hai thẻ “rây bột” và “chờ bột lắng” bị rơi. Xếp chúng theo ghi chép đầu bài.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chờ bột lắng → rây bột."
+              },
+              {
+                "id": "o2",
+                "textVi": "Rây bột → xay gạo."
+              },
+              {
+                "id": "o3",
+                "textVi": "Rây bột → chờ bột lắng."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Rây bột → chờ bột lắng.",
+            "feedbackVi": "“Qua rây rồi để yên” xác định trình tự trên phiếu."
+          },
+          "vocabRefs": [
+            "voc_ray_3f42f9c4",
+            "voc_ray_bot_c4056de7",
+            "voc_lang_306f8713"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hướng dẫn người thay ca",
+          "learningOutcome": "Dựng lại chuỗi thao tác sau khi xay và phân biệt lắng với gạn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người thay ca hỏi làm gì sau khi bột qua rây. Trả lời bằng hai câu có từ “lắng” và “gạn”.",
+            "answerVi": "Để bột lắng. Sau đó gạn phần nước phía trên theo phiếu.",
+            "feedbackVi": "Giữ đúng thứ tự và dùng “lắng” cho bột, “gạn” cho thao tác của người làm."
+          },
+          "vocabRefs": [
+            "voc_ray_3f42f9c4",
+            "voc_lang_306f8713",
+            "voc_gan_6b5044d1"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_hn_l4_craft_village/P007",
+      "theme": "Các công đoạn",
+      "mode": "Biến đổi",
+      "learningOutcome": "Cập nhật câu quy trình khi bước chuẩn bị hoặc thời điểm lấy bánh thay đổi.",
+      "newVocabIds": [
+        "voc_gan_nuoc_5336f49b",
+        "voc_chat_4dad9ec5",
+        "voc_chat_nuoc_bcf125af",
+        "voc_trang_f29dd3cd",
+        "voc_trang_banh_96c4a68c",
+        "voc_noi_hap_84d77788",
+        "voc_hap_d5ddd7f2",
+        "voc_hap_chin_9bd595a2"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tráng và hấp khi điều kiện đổi",
+          "learningOutcome": "Cập nhật câu quy trình khi bước chuẩn bị hoặc thời điểm lấy bánh thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh xưởng bánh phở giả định. Bảng từ của phiên: gạn nước, chắt, chắt nước, tráng, tráng bánh, nồi hấp, hấp, hấp chín.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "nghe_nhan",
+              "textVi": "Phiếu mẻ thử ghi chắt bớt nước, tráng bánh rồi đậy nồi hấp."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nếu đổi thứ tự, cháu sẽ đối chiếu từng dòng với bác."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_gan_nuoc_5336f49b",
+            "voc_chat_4dad9ec5",
+            "voc_chat_nuoc_bcf125af",
+            "voc_trang_f29dd3cd",
+            "voc_trang_banh_96c4a68c",
+            "voc_noi_hap_84d77788",
+            "voc_hap_d5ddd7f2",
+            "voc_hap_chin_9bd595a2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn tên thao tác",
+          "learningOutcome": "Cập nhật câu quy trình khi bước chuẩn bị hoặc thời điểm lấy bánh thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người thợ nghiêng chậu để bỏ phần nước trong phía trên. Câu nào gọi đúng việc vừa làm?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Người thợ gạn nước."
+              },
+              {
+                "id": "o2",
+                "textVi": "Người thợ hấp chín bánh."
+              },
+              {
+                "id": "o3",
+                "textVi": "Người thợ tráng bánh."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Người thợ gạn nước.",
+            "feedbackVi": "Gạn hoặc chắt nước nói đến việc bỏ phần nước phía trên."
+          },
+          "vocabRefs": [
+            "voc_gan_nuoc_5336f49b",
+            "voc_chat_4dad9ec5",
+            "voc_chat_nuoc_bcf125af",
+            "voc_trang_f29dd3cd",
+            "voc_trang_banh_96c4a68c",
+            "voc_hap_d5ddd7f2",
+            "voc_hap_chin_9bd595a2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi yêu cầu của phiếu",
+          "learningOutcome": "Cập nhật câu quy trình khi bước chuẩn bị hoặc thời điểm lấy bánh thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu mới yêu cầu giữ nguyên nước, sau đó vẫn tráng và hấp. Cách sửa nào đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bỏ tráng và chỉ chắt nước."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bỏ bước chắt nước, giữ bước tráng và hấp."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đổi hấp lên trước tráng."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bỏ bước chắt nước, giữ bước tráng và hấp.",
+            "feedbackVi": "Điều kiện mới chỉ đổi cách xử lý nước."
+          },
+          "vocabRefs": [
+            "voc_chat_4dad9ec5",
+            "voc_chat_nuoc_bcf125af",
+            "voc_trang_f29dd3cd",
+            "voc_hap_d5ddd7f2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đưa bánh lên đầu câu",
+          "learningOutcome": "Cập nhật câu quy trình khi bước chuẩn bị hoặc thời điểm lấy bánh thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đổi “Người thợ đậy vung để hấp lớp bánh đã tráng trên mặt vải” sang lời bàn giao lấy bánh làm chủ đề.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Sau khi được hấp dưới vung, bánh mới được tráng trên mặt vải."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bánh được đặt vào nước trong nồi rồi được hấp."
+              },
+              {
+                "id": "o3",
+                "textVi": "Sau khi được tráng trên mặt vải, bánh được hấp dưới vung."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Sau khi được tráng trên mặt vải, bánh được hấp dưới vung.",
+            "feedbackVi": "Lớp bánh nằm trên mặt vải. Hơi từ nồi làm chín bánh khi đã đậy vung theo phiếu mẫu."
+          },
+          "vocabRefs": [
+            "voc_trang_f29dd3cd",
+            "voc_noi_hap_84d77788",
+            "voc_hap_d5ddd7f2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Hỏi về độ chín",
+          "learningOutcome": "Cập nhật câu quy trình khi bước chuẩn bị hoặc thời điểm lấy bánh thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu kiểm tra chỉ có dấu ở mục “đã cho vào nồi hấp”. Dòng nào phân biệt đúng quá trình và kết quả?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phiếu chưa xác nhận bánh đã được hấp chín."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phiếu xác nhận bánh chưa từng được hấp."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phiếu xác nhận bánh đã chín hoàn toàn."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Phiếu chưa xác nhận bánh đã được hấp chín.",
+            "feedbackVi": "Đưa vào nồi chưa xác nhận kết quả hấp chín."
+          },
+          "vocabRefs": [
+            "voc_noi_hap_84d77788",
+            "voc_hap_d5ddd7f2",
+            "voc_hap_chin_9bd595a2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giải thích một lần làm lại",
+          "learningOutcome": "Cập nhật câu quy trình khi bước chuẩn bị hoặc thời điểm lấy bánh thay đổi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mẻ A đã tráng, nhưng bị lấy khỏi nồi quá sớm theo sổ thử. Tóm tắt sự cố với “được” và “bị”.",
+            "answerVi": "Mẻ A đã được tráng, nhưng bị lấy ra khỏi nồi trước thời điểm ghi trên phiếu.",
+            "feedbackVi": "Một vế nói việc đã làm. Vế kia cho thấy thao tác ngoài dự tính."
+          },
+          "vocabRefs": [
+            "voc_trang_f29dd3cd"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_hn_l4_craft_village/P008",
+      "theme": "Các công đoạn",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Chuyển hướng dẫn từ một sơ đồ dụng cụ sang một bàn làm khác.",
+      "newVocabIds": [
+        "voc_hoi_nuoc_652f573b",
+        "voc_vung_b4e2c32b",
+        "voc_mat_vai_601b89a1",
+        "voc_vai_trang_45e6895f",
+        "voc_cai_vi_4f697c91",
+        "voc_vi_hap_44b57d55",
+        "voc_gao_3e5444fe",
+        "voc_gao_muc_81f9511a"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Khi bàn tráng thay dụng cụ",
+          "learningOutcome": "Chuyển hướng dẫn từ một sơ đồ dụng cụ sang một bàn làm khác.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh xưởng bánh phở giả định. Bảng từ của phiên: hơi nước, vung, mặt vải, vải tráng, cái vỉ, vỉ hấp, gáo, gáo múc.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "nghe_nhan",
+              "textVi": "Trên sơ đồ A, gáo dùng để múc bột, mặt vải đỡ lớp bột. Vung được đặt lên nồi sau đó."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nếu người xem nhầm vải tráng với vỉ hấp, cháu sẽ chỉ lại bằng chức năng."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_hoi_nuoc_652f573b",
+            "voc_vung_b4e2c32b",
+            "voc_mat_vai_601b89a1",
+            "voc_vai_trang_45e6895f",
+            "voc_cai_vi_4f697c91",
+            "voc_vi_hap_44b57d55",
+            "voc_gao_3e5444fe",
+            "voc_gao_muc_81f9511a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gọi tên theo chức năng",
+          "learningOutcome": "Chuyển hướng dẫn từ một sơ đồ dụng cụ sang một bàn làm khác.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người học cần lấy một lượng bột từ chậu. Sơ đồ A chỉ vật nào cho việc này?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vỉ hấp"
+              },
+              {
+                "id": "o2",
+                "textVi": "Gáo múc"
+              },
+              {
+                "id": "o3",
+                "textVi": "Vung"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Gáo múc",
+            "feedbackVi": "Gáo lấy bột từ chậu. Vung che nồi, vỉ đỡ vật trong nồi."
+          },
+          "vocabRefs": [
+            "voc_vung_b4e2c32b",
+            "voc_vi_hap_44b57d55",
+            "voc_gao_3e5444fe",
+            "voc_gao_muc_81f9511a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc sơ đồ thay thế",
+          "learningOutcome": "Chuyển hướng dẫn từ một sơ đồ dụng cụ sang một bàn làm khác.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bàn B chỉ có gáo nhỏ hơn và không đổi mặt vải. Chỉ dẫn nào cập nhật đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thay mặt vải bằng cái vỉ, giữ gáo cũ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dùng vung múc bột lên mặt vải."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dùng gáo nhỏ hơn, vẫn đổ bột lên mặt vải."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Dùng gáo nhỏ hơn, vẫn đổ bột lên mặt vải.",
+            "feedbackVi": "Giữ chức năng của dụng cụ và chỉ sửa chi tiết đã đổi."
+          },
+          "vocabRefs": [
+            "voc_vung_b4e2c32b",
+            "voc_mat_vai_601b89a1",
+            "voc_cai_vi_4f697c91",
+            "voc_gao_3e5444fe"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gắn nhãn trên hình",
+          "learningOutcome": "Chuyển hướng dẫn từ một sơ đồ dụng cụ sang một bàn làm khác.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mũi tên hình mẫu đi từ nước nóng lên dưới lớp vải. Phiếu ghi mũi tên chỉ phần bốc lên, nên ghi nhãn nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hơi nước"
+              },
+              {
+                "id": "o2",
+                "textVi": "Gáo múc"
+              },
+              {
+                "id": "o3",
+                "textVi": "Vải tráng"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Hơi nước",
+            "feedbackVi": "Mũi tên biểu thị hơi đi lên, không trỏ một vật dụng."
+          },
+          "vocabRefs": [
+            "voc_hoi_nuoc_652f573b",
+            "voc_vai_trang_45e6895f",
+            "voc_gao_3e5444fe",
+            "voc_gao_muc_81f9511a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "So sánh cách chuyển động",
+          "learningOutcome": "Chuyển hướng dẫn từ một sơ đồ dụng cụ sang một bàn làm khác.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ở quầy pha phin minh họa, nước chảy qua phin xuống ly. Câu nào giữ đúng khác biệt với sơ đồ tráng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hơi nước đi xuống ở cả hai sơ đồ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nước chảy xuống ở phin, còn hơi nước đi lên ở sơ đồ tráng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bột được múc qua phin ở cả hai bàn."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nước chảy xuống ở phin, còn hơi nước đi lên ở sơ đồ tráng.",
+            "feedbackVi": "Hai sơ đồ ghi hai chuyển động khác hướng."
+          },
+          "vocabRefs": [
+            "voc_hoi_nuoc_652f573b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chỉ ra lỗi gắn nhãn",
+          "learningOutcome": "Chuyển hướng dẫn từ một sơ đồ dụng cụ sang một bàn làm khác.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một sơ đồ mới ghi “vỉ hấp” vào phần vải đỡ lớp bột, còn vung bị mất nhãn. Viết lời sửa hai chỗ.",
+            "answerVi": "Chỗ đỡ lớp bột trên sơ đồ này phải ghi “mặt vải” hoặc “vải tráng”. Chỗ đậy nồi ghi “vung”.",
+            "feedbackVi": "Phải nêu đúng vị trí và chức năng của cả hai đồ vật."
+          },
+          "vocabRefs": [
+            "voc_vung_b4e2c32b",
+            "voc_mat_vai_601b89a1",
+            "voc_vai_trang_45e6895f",
+            "voc_vi_hap_44b57d55"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_hn_l4_craft_village/P009",
+      "theme": "Điều kiện chất lượng",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận biết cách nhấc, gỡ và xếp bánh trong phiếu theo dõi chất lượng.",
+      "newVocabIds": [
+        "voc_va_c448fef8",
+        "voc_va_muc_e51374f4",
+        "voc_que_tre_773d1013",
+        "voc_go_banh_26b0fdd4",
+        "voc_nhac_b069d57b",
+        "voc_nhac_banh_4bfa24ee",
+        "voc_lay_banh_c3509b88",
+        "voc_xep_banh_e66c9b33"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Gỡ nguyên tấm trước khi xếp",
+          "learningOutcome": "Nhận biết cách nhấc, gỡ và xếp bánh trong phiếu theo dõi chất lượng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh xưởng bánh phở giả định. Bảng từ của phiên: vá, vá múc, que tre, gỡ bánh, nhấc, nhấc bánh, lấy bánh, xếp bánh.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "nghe_nhan",
+              "textVi": "Phiếu mẫu yêu cầu gỡ bánh nguyên tấm bằng que tre, rồi nhấc lên khay."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu sẽ ghi riêng việc lấy bánh khỏi mặt vải và việc đặt bánh lên khay."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_va_c448fef8",
+            "voc_va_muc_e51374f4",
+            "voc_que_tre_773d1013",
+            "voc_go_banh_26b0fdd4",
+            "voc_nhac_b069d57b",
+            "voc_nhac_banh_4bfa24ee",
+            "voc_lay_banh_c3509b88",
+            "voc_xep_banh_e66c9b33"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Dụng cụ gỡ bánh",
+          "learningOutcome": "Nhận biết cách nhấc, gỡ và xếp bánh trong phiếu theo dõi chất lượng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tại bàn thử, que tre dùng để tách mép bánh khỏi vải. Dụng cụ nào cần đưa cho người thực hành bước này?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vá múc"
+              },
+              {
+                "id": "o2",
+                "textVi": "Máy xay"
+              },
+              {
+                "id": "o3",
+                "textVi": "Que tre"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Que tre",
+            "feedbackVi": "Phiếu gắn động tác tách mép với que tre."
+          },
+          "vocabRefs": [
+            "voc_va_c448fef8",
+            "voc_va_muc_e51374f4",
+            "voc_que_tre_773d1013"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách các bước",
+          "learningOutcome": "Nhận biết cách nhấc, gỡ và xếp bánh trong phiếu theo dõi chất lượng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu ghi “tách tấm đã chín khỏi vải rồi chuyển lên khay”. Câu nào thuật lại đầy đủ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bánh được gỡ khỏi vải rồi nhấc lên khay."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bánh được múc bằng vá rồi đưa lên vải."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bánh được xếp lên khay rồi mới gỡ khỏi vải."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bánh được gỡ khỏi vải rồi nhấc lên khay.",
+            "feedbackVi": "“Gỡ” và “nhấc” lần lượt chỉ tách và nâng."
+          },
+          "vocabRefs": [
+            "voc_va_c448fef8",
+            "voc_nhac_b069d57b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tìm điểm phát sinh lỗi",
+          "learningOutcome": "Nhận biết cách nhấc, gỡ và xếp bánh trong phiếu theo dõi chất lượng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu quan sát ghi bánh nguyên tấm khi nhấc, nhưng bị rách lúc xếp. Nên xem lại bước nào trước?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Gỡ bánh"
+              },
+              {
+                "id": "o2",
+                "textVi": "Xếp bánh"
+              },
+              {
+                "id": "o3",
+                "textVi": "Tráng bánh"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Xếp bánh",
+            "feedbackVi": "Dòng ghi nhận khoanh thời điểm phát sinh trong bước xếp."
+          },
+          "vocabRefs": [
+            "voc_go_banh_26b0fdd4",
+            "voc_nhac_b069d57b",
+            "voc_xep_banh_e66c9b33"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi cách ghi",
+          "learningOutcome": "Nhận biết cách nhấc, gỡ và xếp bánh trong phiếu theo dõi chất lượng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mẻ tiếp theo bị rách ngay khi lấy bánh khỏi vải. Cách ghi nào đúng cho ca mới?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bánh bị rách khi được xếp lên khay."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bánh nguyên tấm khi được gỡ khỏi vải."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bánh bị rách khi được gỡ khỏi vải."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bánh bị rách khi được gỡ khỏi vải.",
+            "feedbackVi": "Câu mới phải dời thời điểm lỗi về bước gỡ."
+          },
+          "vocabRefs": [
+            "voc_lay_banh_c3509b88"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết tiêu chí quan sát",
+          "learningOutcome": "Nhận biết cách nhấc, gỡ và xếp bánh trong phiếu theo dõi chất lượng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết một dòng cho người phụ việc tự kiểm tra trước và sau khi nhấc bánh.",
+            "answerVi": "Xem mép bánh có bị rách khi gỡ và tấm bánh có còn nguyên khi đặt lên khay hay không.",
+            "feedbackVi": "Nêu ít nhất hai thời điểm có thể quan sát trực tiếp."
+          },
+          "vocabRefs": [
+            "voc_nhac_b069d57b",
+            "voc_nhac_banh_4bfa24ee"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "planId": "node_hn_l4_craft_village/P010",
+      "theme": "Điều kiện chất lượng",
+      "mode": "Tái tạo",
+      "learningOutcome": "Dựng lại phiếu làm mát, hong và thái theo yêu cầu của từng mẻ.",
+      "newVocabIds": [
+        "voc_lam_mat_9ed3be56",
+        "voc_phoi_banh_4d010372",
+        "voc_hong_c0cae4cf",
+        "voc_hong_kho_6490bc7e",
+        "voc_cat_banh_326caae8",
+        "voc_thai_dedb1fbb",
+        "voc_thai_soi_79b62012",
+        "voc_may_cat_0e3a53b0"
+      ],
+      "slides": [
+        {
+          "id": "P010-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Làm mát và cắt thành sợi",
+          "learningOutcome": "Dựng lại phiếu làm mát, hong và thái theo yêu cầu của từng mẻ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh xưởng bánh phở giả định. Bảng từ của phiên: làm mát, phơi bánh, hong, hong khô, cắt bánh, thái, thái sợi, máy cắt.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "nghe_nhan",
+              "textVi": "Hai mẻ thử theo hai phiếu khác nhau. Mẻ A để nguội rồi cắt, mẻ B được hong khô theo yêu cầu riêng. Ở mẻ A, người thợ sẽ cắt bánh thành sợi sau khi bánh nguội."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu sẽ tách phiếu A và B để ca sau khỏi nhầm."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_lam_mat_9ed3be56",
+            "voc_phoi_banh_4d010372",
+            "voc_hong_c0cae4cf",
+            "voc_hong_kho_6490bc7e",
+            "voc_cat_banh_326caae8",
+            "voc_thai_dedb1fbb",
+            "voc_thai_soi_79b62012",
+            "voc_may_cat_0e3a53b0"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhớ lại bước trước khi cắt",
+          "learningOutcome": "Dựng lại phiếu làm mát, hong và thái theo yêu cầu của từng mẻ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo phiếu A, điều gì xảy ra ngay trước khi cắt?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bánh được để nguội."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bánh được ngâm lại."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bánh được hong khô hoàn toàn."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bánh được để nguội.",
+            "feedbackVi": "Phiếu A chỉ yêu cầu làm mát trước khi cắt."
+          },
+          "vocabRefs": [
+            "voc_lam_mat_9ed3be56",
+            "voc_hong_c0cae4cf",
+            "voc_hong_kho_6490bc7e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn động từ",
+          "learningOutcome": "Dựng lại phiếu làm mát, hong và thái theo yêu cầu của từng mẻ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hướng dẫn ghi “đưa tấm bánh qua máy để thành những dải dài”. Động từ nào chỉ kết quả mong muốn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "phơi bánh"
+              },
+              {
+                "id": "o2",
+                "textVi": "thái sợi"
+              },
+              {
+                "id": "o3",
+                "textVi": "làm mát"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "thái sợi",
+            "feedbackVi": "“Thái sợi” nêu hình dạng cần có sau khi cắt."
+          },
+          "vocabRefs": [
+            "voc_lam_mat_9ed3be56",
+            "voc_phoi_banh_4d010372",
+            "voc_thai_dedb1fbb",
+            "voc_thai_soi_79b62012"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chỉnh câu về công cụ",
+          "learningOutcome": "Dựng lại phiếu làm mát, hong và thái theo yêu cầu của từng mẻ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu A trước đây dùng máy cắt, ca này chuyển sang dao. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bánh được máy cắt thái sợi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Dao được thái thành sợi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bánh được thái sợi bằng dao."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bánh được thái sợi bằng dao.",
+            "feedbackVi": "Công cụ thay đổi, thao tác và chủ đề của câu giữ nguyên."
+          },
+          "vocabRefs": [
+            "voc_thai_dedb1fbb",
+            "voc_thai_soi_79b62012",
+            "voc_may_cat_0e3a53b0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giới hạn kết luận",
+          "learningOutcome": "Dựng lại phiếu làm mát, hong và thái theo yêu cầu của từng mẻ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sổ chỉ ghi “đã hong 20 phút” ở mẻ B. Ô kiểm tra còn trống. Câu báo nào chính xác?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mẻ B đã được hong, chưa có kết quả kiểm tra độ khô."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mẻ B chưa được hong lần nào."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mẻ B đã được hong khô đạt yêu cầu."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mẻ B đã được hong, chưa có kết quả kiểm tra độ khô.",
+            "feedbackVi": "Thời gian hong không thay thế kết quả kiểm tra."
+          },
+          "vocabRefs": [
+            "voc_hong_c0cae4cf",
+            "voc_hong_kho_6490bc7e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giao hai phiếu",
+          "learningOutcome": "Dựng lại phiếu làm mát, hong và thái theo yêu cầu của từng mẻ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhắc người thay ca về khác biệt giữa hai mẻ trong hai câu mở đầu bằng tên mẻ.",
+            "answerVi": "Mẻ A được làm mát rồi thái sợi. Mẻ B được hong khô theo phiếu riêng.",
+            "feedbackVi": "Đúng thứ tự ở A, đúng mục đích ở B."
+          },
+          "vocabRefs": [
+            "voc_lam_mat_9ed3be56",
+            "voc_hong_c0cae4cf",
+            "voc_hong_kho_6490bc7e",
+            "voc_thai_dedb1fbb",
+            "voc_thai_soi_79b62012"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "planId": "node_hn_l4_craft_village/P011",
+      "theme": "Điều kiện chất lượng",
+      "mode": "Biến đổi",
+      "learningOutcome": "Tách độ dày, độ dẻo và cảm nhận khi ăn để cập nhật mô tả.",
+      "newVocabIds": [
+        "voc_soi_banh_e3db10c5",
+        "voc_banh_day_7d11b9c9",
+        "voc_banh_mong_4345d329",
+        "voc_banh_dai_92514c5c",
+        "voc_do_deo_7549caad",
+        "voc_deo_26973815",
+        "voc_bo_f234a44e"
+      ],
+      "slides": [
+        {
+          "id": "P011-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc phản hồi về sợi bánh",
+          "learningOutcome": "Tách độ dày, độ dẻo và cảm nhận khi ăn để cập nhật mô tả.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh xưởng bánh phở giả định. Bảng từ của phiên: sợi bánh, bánh dày, bánh mỏng, bánh dai, độ dẻo, dẻo, bở.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "nghe_nhan",
+              "textVi": "Theo thẻ thử, A mỏng nhưng bở. B dày hơn và dai. Khi kéo thử mẫu B, thấy bánh dai và không đứt ngay."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu sẽ không lấy độ dày để đoán độ dẻo."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_soi_banh_e3db10c5",
+            "voc_banh_day_7d11b9c9",
+            "voc_banh_mong_4345d329",
+            "voc_banh_dai_92514c5c",
+            "voc_do_deo_7549caad",
+            "voc_deo_26973815",
+            "voc_bo_f234a44e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc hai thuộc tính",
+          "learningOutcome": "Tách độ dày, độ dẻo và cảm nhận khi ăn để cập nhật mô tả.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dòng nào giữ đủ hai quan sát về A?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bánh mỏng và dai."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bánh mỏng nhưng bở."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bánh dày nhưng bở."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bánh mỏng nhưng bở.",
+            "feedbackVi": "Phiếu ghi cả độ mỏng và hiện tượng bở."
+          },
+          "vocabRefs": [
+            "voc_banh_day_7d11b9c9",
+            "voc_banh_mong_4345d329",
+            "voc_bo_f234a44e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cập nhật sau mẻ thử khác",
+          "learningOutcome": "Tách độ dày, độ dẻo và cảm nhận khi ăn để cập nhật mô tả.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mẫu C mỏng như A nhưng uốn nhẹ mà không gãy. Có thể ghi gì theo phép thử này?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "C dày và dai khi nhai."
+              },
+              {
+                "id": "o2",
+                "textVi": "C bở như A vì cùng độ dày."
+              },
+              {
+                "id": "o3",
+                "textVi": "C mỏng và dẻo khi uốn nhẹ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "C mỏng và dẻo khi uốn nhẹ.",
+            "feedbackVi": "Phép thử chỉ kiểm tra khi uốn nhẹ, chưa thử khi nhai."
+          },
+          "vocabRefs": [
+            "voc_deo_26973815",
+            "voc_bo_f234a44e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Mô tả không tự gán nguyên nhân",
+          "learningOutcome": "Tách độ dày, độ dẻo và cảm nhận khi ăn để cập nhật mô tả.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bánh dày hơn mẫu đối chiếu, chưa biết vì sao. Dòng nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Sợi bánh của mẻ này dày hơn mẫu đối chiếu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Sợi bánh dày nên chắc chắn bị bở."
+              },
+              {
+                "id": "o3",
+                "textVi": "Sợi bánh dày do người thợ đổ nhiều bột."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Sợi bánh của mẻ này dày hơn mẫu đối chiếu.",
+            "feedbackVi": "Chỉ độ dày đã được quan sát."
+          },
+          "vocabRefs": [
+            "voc_soi_banh_e3db10c5",
+            "voc_banh_day_7d11b9c9",
+            "voc_bo_f234a44e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thêm điều kiện vào câu",
+          "learningOutcome": "Tách độ dày, độ dẻo và cảm nhận khi ăn để cập nhật mô tả.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu mẫu ghi nếu cắt quá rộng thì sợi không đạt kích thước đặt trước. Chọn câu nói về rủi ro.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Sợi bánh được loại dù cắt đúng kích thước."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nếu cắt quá rộng, sợi bánh có thể bị loại vì sai kích thước."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nếu cắt rộng, bánh chắc chắn bị bở."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nếu cắt quá rộng, sợi bánh có thể bị loại vì sai kích thước.",
+            "feedbackVi": "Lý do nêu trên phiếu là kích thước, không phải độ bở."
+          },
+          "vocabRefs": [
+            "voc_soi_banh_e3db10c5",
+            "voc_bo_f234a44e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "So sánh ba mẫu",
+          "learningOutcome": "Tách độ dày, độ dẻo và cảm nhận khi ăn để cập nhật mô tả.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết hai câu so sánh A với C, giữ rõ thuộc tính chung và khác biệt khi uốn hoặc xử lý.",
+            "answerVi": "A và C đều mỏng. Phiếu ghi A bở, còn C dẻo khi uốn nhẹ.",
+            "feedbackVi": "Hai câu phải ghi đúng độ mỏng và giữ điều kiện thử của C."
+          },
+          "vocabRefs": [
+            "voc_deo_26973815",
+            "voc_bo_f234a44e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "planId": "node_hn_l4_craft_village/P012",
+      "theme": "Điều kiện chất lượng",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Dùng từ miêu tả lỗi và phân biệt dấu hiệu quan sát với nguyên nhân cần thử.",
+      "newVocabIds": [
+        "voc_nut_0e193934",
+        "voc_rach_ff15635f",
+        "voc_dinh_8a5dc8bc",
+        "voc_dinh_nhau_58b6ec34",
+        "voc_von_cuc_7e71f2f5",
+        "voc_nhao_6a46a505",
+        "voc_loang_fa87252a",
+        "voc_dac_f723a8b6"
+      ],
+      "slides": [
+        {
+          "id": "P012-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chẩn đoán có căn cứ",
+          "learningOutcome": "Dùng từ miêu tả lỗi và phân biệt dấu hiệu quan sát với nguyên nhân cần thử.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh xưởng bánh phở giả định. Bảng từ của phiên: nứt, rách, dính, dính nhau, vón cục, nhão, loãng, đặc.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "nghe_nhan",
+              "textVi": "Ở bài thử này, hai tấm dính nhau khi xếp. Một tấm bị rách lúc tách ra."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu cần biết hỗn hợp ban đầu ra sao trước khi giải thích nguyên nhân."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nut_0e193934",
+            "voc_rach_ff15635f",
+            "voc_dinh_8a5dc8bc",
+            "voc_dinh_nhau_58b6ec34",
+            "voc_von_cuc_7e71f2f5",
+            "voc_nhao_6a46a505",
+            "voc_loang_fa87252a",
+            "voc_dac_f723a8b6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn từ theo quan sát",
+          "learningOutcome": "Dùng từ miêu tả lỗi và phân biệt dấu hiệu quan sát với nguyên nhân cần thử.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu ghi đường rách xuất hiện trong lúc tách hai tấm. Cụm nào tóm tắt đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bột bị vón cục trong chậu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tấm bánh bị nứt từ lúc hong."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bánh bị rách lúc tách."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bánh bị rách lúc tách.",
+            "feedbackVi": "Chỉ hiện tượng rách khi tách đã được ghi."
+          },
+          "vocabRefs": [
+            "voc_nut_0e193934",
+            "voc_rach_ff15635f",
+            "voc_von_cuc_7e71f2f5"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách lỗi của bột và bánh",
+          "learningOutcome": "Dùng từ miêu tả lỗi và phân biệt dấu hiệu quan sát với nguyên nhân cần thử.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong chậu có những cục bột nhỏ, hai tấm trên khay lại bám vào nhau. Dòng nào ghi đúng cả hai vị trí?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bột trong chậu vón cục, bánh trên khay dính nhau."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bột trong chậu loãng, bánh trên khay được hong."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bánh trong chậu dính nhau, bột trên khay bị nứt."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bột trong chậu vón cục, bánh trên khay dính nhau.",
+            "feedbackVi": "“Vón cục” nói về hỗn hợp, “dính nhau” nói về hai tấm."
+          },
+          "vocabRefs": [
+            "voc_nut_0e193934",
+            "voc_dinh_8a5dc8bc",
+            "voc_dinh_nhau_58b6ec34",
+            "voc_von_cuc_7e71f2f5",
+            "voc_loang_fa87252a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt hai mẫu bột",
+          "learningOutcome": "Dùng từ miêu tả lỗi và phân biệt dấu hiệu quan sát với nguyên nhân cần thử.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu ghi M chảy nhanh khỏi vá, N chảy chậm và giữ vệt. Cặp từ tương đối nào phù hợp với ghi chép?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "M đặc hơn N, N loãng hơn M."
+              },
+              {
+                "id": "o2",
+                "textVi": "M loãng hơn N, N đặc hơn M."
+              },
+              {
+                "id": "o3",
+                "textVi": "M và N đều vón cục."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "M loãng hơn N, N đặc hơn M.",
+            "feedbackVi": "Tốc độ chảy và vệt để lại là dấu hiệu so sánh trong phép thử."
+          },
+          "vocabRefs": [
+            "voc_von_cuc_7e71f2f5",
+            "voc_loang_fa87252a",
+            "voc_dac_f723a8b6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn kiểm tra bổ sung",
+          "learningOutcome": "Dùng từ miêu tả lỗi và phân biệt dấu hiệu quan sát với nguyên nhân cần thử.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bánh bị nứt, nhưng chưa biết lỗi xuất hiện lúc hong hay lúc gỡ. Nên làm gì với mẻ mới?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Kết luận ngay là bột quá nhão."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chỉ đếm số bánh sau khi đóng gói."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghi tình trạng trước và sau mỗi bước để xác định thời điểm nứt."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ghi tình trạng trước và sau mỗi bước để xác định thời điểm nứt.",
+            "feedbackVi": "Quan sát theo mốc mới giúp phân biệt hai khả năng."
+          },
+          "vocabRefs": [
+            "voc_nut_0e193934",
+            "voc_nhao_6a46a505"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Báo lỗi ở mẻ mới",
+          "learningOutcome": "Dùng từ miêu tả lỗi và phân biệt dấu hiệu quan sát với nguyên nhân cần thử.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mẻ mới có bột đặc, nhưng chưa có kết quả sau khi tráng. Viết một quan sát và một câu hỏi kiểm tra.",
+            "answerVi": "Bột mẻ mới đặc hơn mẫu đối chiếu. Sau khi tráng, tấm bánh có bị nứt hay rách không?",
+            "feedbackVi": "Đừng biến giả thuyết về bánh thành kết quả. Nêu rõ bước cần quan sát."
+          },
+          "vocabRefs": [
+            "voc_nut_0e193934",
+            "voc_rach_ff15635f",
+            "voc_dac_f723a8b6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P013",
+      "planId": "node_hn_l4_craft_village/P013",
+      "theme": "Truyền nghề và thay đổi sản xuất",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Hiểu dấu hiệu cảm quan và dấu hiệu đo được khi thợ cả hướng dẫn người mới.",
+      "newVocabIds": [
+        "voc_set_0f1ac8f1",
+        "voc_min_d0157ae5",
+        "voc_tho_250dd0ff",
+        "voc_deu_ee3e3b36",
+        "voc_khong_deu_8256f8c4",
+        "voc_do_am_bot_5fb451e4",
+        "voc_nhiet_dbbef175",
+        "voc_nhiet_luong_6344b35f"
+      ],
+      "slides": [
+        {
+          "id": "P013-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Bác thợ mô tả độ bột",
+          "learningOutcome": "Hiểu dấu hiệu cảm quan và dấu hiệu đo được khi thợ cả hướng dẫn người mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh xưởng bánh phở giả định. Bảng từ của phiên: sệt, mịn, thô, đều, không đều, độ ẩm bột, nhiệt, nhiệt lượng.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "nghe_nhan",
+              "textVi": "Bác nhìn xem bột có sệt và mặt bánh có mịn đều hay không. Em ghi riêng số đo trên phiếu thử."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu sẽ tách lời bác nhận xét và số ghi trên phiếu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_set_0f1ac8f1",
+            "voc_min_d0157ae5",
+            "voc_tho_250dd0ff",
+            "voc_deu_ee3e3b36",
+            "voc_khong_deu_8256f8c4",
+            "voc_do_am_bot_5fb451e4",
+            "voc_nhiet_dbbef175",
+            "voc_nhiet_luong_6344b35f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nghe theo nghĩa khi đọc",
+          "learningOutcome": "Hiểu dấu hiệu cảm quan và dấu hiệu đo được khi thợ cả hướng dẫn người mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bác nói bột “sền sệt”. Cách diễn đạt nào gần nghĩa trong đoạn hướng dẫn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bột hơi sệt, vẫn có thể chảy."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bột loãng như nước."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bột đã khô thành cục cứng."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bột hơi sệt, vẫn có thể chảy.",
+            "feedbackVi": "Từ láy làm rõ cảm nhận về độ sệt."
+          },
+          "vocabRefs": [
+            "voc_set_0f1ac8f1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đối chiếu bề mặt",
+          "learningOutcome": "Hiểu dấu hiệu cảm quan và dấu hiệu đo được khi thợ cả hướng dẫn người mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh mẫu A cho thấy mặt mịn, B có những chỗ sần và chưa đều. Ghi chú nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "A thô hơn mọi mẫu, B nhẵn đều."
+              },
+              {
+                "id": "o2",
+                "textVi": "A mịn, B có bề mặt không đều."
+              },
+              {
+                "id": "o3",
+                "textVi": "A và B có độ ẩm bột như nhau."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "A mịn, B có bề mặt không đều.",
+            "feedbackVi": "Ảnh dùng để mô tả bề mặt. Phiếu đo độ ẩm là nguồn riêng."
+          },
+          "vocabRefs": [
+            "voc_min_d0157ae5",
+            "voc_tho_250dd0ff",
+            "voc_deu_ee3e3b36",
+            "voc_khong_deu_8256f8c4",
+            "voc_do_am_bot_5fb451e4"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt hai đại lượng",
+          "learningOutcome": "Hiểu dấu hiệu cảm quan và dấu hiệu đo được khi thợ cả hướng dẫn người mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu ghi nhiệt độ của nồi. Alex muốn đổi tên ô thành “nhiệt lượng truyền vào bánh”. Nên góp ý gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đổi tên vì hai đại lượng luôn bằng nhau."
+              },
+              {
+                "id": "o2",
+                "textVi": "Xóa số đo vì thợ chỉ cần nhìn bột."
+              },
+              {
+                "id": "o3",
+                "textVi": "Giữ tên nhiệt độ nồi theo thứ đã đo."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Giữ tên nhiệt độ nồi theo thứ đã đo.",
+            "feedbackVi": "Tên mục cần đúng với đại lượng đang được theo dõi."
+          },
+          "vocabRefs": [
+            "voc_nhiet_dbbef175",
+            "voc_nhiet_luong_6344b35f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghi lại lời truyền nghề",
+          "learningOutcome": "Hiểu dấu hiệu cảm quan và dấu hiệu đo được khi thợ cả hướng dẫn người mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bác bảo nhìn mặt bánh trước. Người mới viết “Mọi mẻ đều phải có đúng một độ ẩm”. Cách sửa nào phản ánh lời bác?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bác hướng dẫn quan sát độ mịn và độ đều của mặt bánh."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bác đã yêu cầu bỏ mọi số đo."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bác đã xác định một độ ẩm bắt buộc cho mọi mẻ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bác hướng dẫn quan sát độ mịn và độ đều của mặt bánh.",
+            "feedbackVi": "Mẩu lời chỉ nói đến dấu hiệu quan sát."
+          },
+          "vocabRefs": [
+            "voc_min_d0157ae5",
+            "voc_deu_ee3e3b36"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tạo ghi chú hai nguồn",
+          "learningOutcome": "Hiểu dấu hiệu cảm quan và dấu hiệu đo được khi thợ cả hướng dẫn người mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết một nhận xét dùng “sền sệt” và một mục cần đối chiếu sổ đo.",
+            "answerVi": "Theo người thợ, bột sền sệt. Độ ẩm bột cần đối chiếu với phiếu thử.",
+            "feedbackVi": "Cần có người đưa ra nhận xét và thông tin cần đo hoặc tra."
+          },
+          "vocabRefs": [
+            "voc_set_0f1ac8f1",
+            "voc_do_am_bot_5fb451e4"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P014",
+      "planId": "node_hn_l4_craft_village/P014",
+      "theme": "Truyền nghề và thay đổi sản xuất",
+      "mode": "Tái tạo",
+      "learningOutcome": "Thuật lại tiêu chuẩn nội bộ của mẻ thử và cách truyền lại thao tác.",
+      "newVocabIds": [
+        "voc_lua_nho_fa51758e",
+        "voc_lua_lon_1b1906dc",
+        "voc_lua_vua_3f7423bf",
+        "voc_dun_nong_ffca90f5",
+        "voc_do_day_77672558",
+        "voc_do_ben_cde826ae",
+        "voc_do_dan_hoi_d20ae0da",
+        "voc_tieu_chuan_197f9336"
+      ],
+      "slides": [
+        {
+          "id": "P014-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Giao lại cách kiểm tra mẻ",
+          "learningOutcome": "Thuật lại tiêu chuẩn nội bộ của mẻ thử và cách truyền lại thao tác.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh xưởng bánh phở giả định. Bảng từ của phiên: lửa nhỏ, lửa lớn, lửa vừa, đun nóng, độ dày, độ bền, độ đàn hồi, tiêu chuẩn.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "nghe_nhan",
+              "textVi": "Ở buổi thử này, bác dặn dùng lửa vừa. Sau đó người mới đo độ dày rồi ghi kết quả."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu sẽ viết hướng dẫn theo đúng phiếu của buổi thử."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_lua_nho_fa51758e",
+            "voc_lua_lon_1b1906dc",
+            "voc_lua_vua_3f7423bf",
+            "voc_dun_nong_ffca90f5",
+            "voc_do_day_77672558",
+            "voc_do_ben_cde826ae",
+            "voc_do_dan_hoi_d20ae0da",
+            "voc_tieu_chuan_197f9336"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P014-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục chỉ dẫn",
+          "learningOutcome": "Thuật lại tiêu chuẩn nội bộ của mẻ thử và cách truyền lại thao tác.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bảng ca bị mất thẻ mức lửa. Theo lời dặn trong đoạn mở đầu, cần gắn lại thẻ nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lửa lớn"
+              },
+              {
+                "id": "o2",
+                "textVi": "Lửa vừa"
+              },
+              {
+                "id": "o3",
+                "textVi": "Lửa nhỏ"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Lửa vừa",
+            "feedbackVi": "Bác đã nêu cụ thể mức lửa cho buổi thử."
+          },
+          "vocabRefs": [
+            "voc_lua_nho_fa51758e",
+            "voc_lua_lon_1b1906dc",
+            "voc_lua_vua_3f7423bf"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P014-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Dựng câu bàn giao",
+          "learningOutcome": "Thuật lại tiêu chuẩn nội bộ của mẻ thử và cách truyền lại thao tác.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ca mới cần đun nóng nồi trước và đo bánh sau. Lời bàn giao nào giữ đúng thứ tự?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Độ dày bánh được đo trước khi đun nóng nồi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bánh được đo rồi mới bắt đầu mọi công đoạn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nồi được đun nóng trước, độ dày bánh được đo sau."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nồi được đun nóng trước, độ dày bánh được đo sau.",
+            "feedbackVi": "Phiếu phân biệt thao tác chuẩn bị với phép kiểm tra kết quả."
+          },
+          "vocabRefs": [
+            "voc_dun_nong_ffca90f5",
+            "voc_do_day_77672558"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P014-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân phép thử",
+          "learningOutcome": "Thuật lại tiêu chuẩn nội bộ của mẻ thử và cách truyền lại thao tác.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mẫu có thể uốn và trở gần về hình dạng ban đầu. Thuộc tính nào phù hợp nhất với quan sát này?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Độ đàn hồi"
+              },
+              {
+                "id": "o2",
+                "textVi": "Mức lửa"
+              },
+              {
+                "id": "o3",
+                "textVi": "Độ dày"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Độ đàn hồi",
+            "feedbackVi": "Phép thử uốn rồi thả cho thấy khả năng trở lại hình dạng."
+          },
+          "vocabRefs": [
+            "voc_do_day_77672558",
+            "voc_do_dan_hoi_d20ae0da"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P014-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thu hẹp phạm vi tiêu chuẩn",
+          "learningOutcome": "Thuật lại tiêu chuẩn nội bộ của mẻ thử và cách truyền lại thao tác.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu ghi tiêu chuẩn nội bộ, chưa đối chiếu quy định bên ngoài. Giới thiệu thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đây là tiêu chuẩn bắt buộc của mọi làng nghề."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đây là tiêu chuẩn dùng trong buổi thử tại xưởng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đây là kết quả đo độ bền của từng mẻ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Đây là tiêu chuẩn dùng trong buổi thử tại xưởng.",
+            "feedbackVi": "Phạm vi nêu trong phiếu là buổi thử."
+          },
+          "vocabRefs": [
+            "voc_do_ben_cde826ae",
+            "voc_tieu_chuan_197f9336"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P014-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhắc lại để xác nhận",
+          "learningOutcome": "Thuật lại tiêu chuẩn nội bộ của mẻ thử và cách truyền lại thao tác.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người mới nhắc “lửa lớn, đo độ đàn hồi”. Viết hai ý chỉnh lại theo lời bác đầu bài.",
+            "answerVi": "Buổi này dùng lửa vừa. Người mới đo độ dày sau khi làm bánh.",
+            "feedbackVi": "Cả mức lửa và tên phép đo đều phải được sửa."
+          },
+          "vocabRefs": [
+            "voc_lua_lon_1b1906dc",
+            "voc_lua_vua_3f7423bf",
+            "voc_do_day_77672558",
+            "voc_do_dan_hoi_d20ae0da"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P015",
+      "planId": "node_hn_l4_craft_village/P015",
+      "theme": "Truyền nghề và thay đổi sản xuất",
+      "mode": "Biến đổi",
+      "learningOutcome": "Điều chỉnh lời mô tả quy trình khi thay công cụ và giữ các yêu cầu của mẻ thử.",
+      "newVocabIds": [
+        "voc_tieu_chi_4f78fcb5",
+        "voc_khuon_915ac0ab",
+        "voc_khuon_banh_26fb737e",
+        "voc_khuon_mau_8e279868",
+        "voc_dinh_hinh_a9be62cb",
+        "voc_gia_cong_774af918",
+        "voc_hoan_thien_9663c00c",
+        "voc_dong_goi_c2509cc3"
+      ],
+      "slides": [
+        {
+          "id": "P015-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Thêm khuôn, giữ tiêu chí",
+          "learningOutcome": "Điều chỉnh lời mô tả quy trình khi thay công cụ và giữ các yêu cầu của mẻ thử.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh xưởng bánh phở giả định. Bảng từ của phiên: tiêu chí, khuôn, khuôn bánh, khuôn mẫu, định hình, gia công, hoàn thiện, đóng gói.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "nghe_nhan",
+              "textVi": "Xưởng mẫu đang thử khuôn bánh mới ở bước định hình. Khâu hoàn thiện và đóng gói vẫn như phiếu cũ. Từ khuôn mẫu, xưởng cắt thử các phần bánh có kích thước bằng nhau để so với cách làm bằng tay."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu sẽ ghi rõ bước thay đổi và tiêu chí cần đối chiếu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tieu_chi_4f78fcb5",
+            "voc_khuon_915ac0ab",
+            "voc_khuon_banh_26fb737e",
+            "voc_khuon_mau_8e279868",
+            "voc_dinh_hinh_a9be62cb",
+            "voc_gia_cong_774af918",
+            "voc_hoan_thien_9663c00c",
+            "voc_dong_goi_c2509cc3"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P015-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gắn công cụ với công đoạn",
+          "learningOutcome": "Điều chỉnh lời mô tả quy trình khi thay công cụ và giữ các yêu cầu của mẻ thử.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo phiếu mới, khuôn bánh được đưa vào bước nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đóng gói"
+              },
+              {
+                "id": "o2",
+                "textVi": "Đọc nhãn"
+              },
+              {
+                "id": "o3",
+                "textVi": "Định hình"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Định hình",
+            "feedbackVi": "Khuôn mới liên quan trực tiếp đến hình dạng."
+          },
+          "vocabRefs": [
+            "voc_khuon_915ac0ab",
+            "voc_khuon_banh_26fb737e",
+            "voc_dinh_hinh_a9be62cb",
+            "voc_dong_goi_c2509cc3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P015-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chỉnh sơ đồ xưởng",
+          "learningOutcome": "Điều chỉnh lời mô tả quy trình khi thay công cụ và giữ các yêu cầu của mẻ thử.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khi chỉ đổi khuôn, lời tóm tắt nào bám đúng dữ kiện?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bánh được định hình bằng khuôn mới, khâu đóng gói dùng phiếu cũ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tất cả các bước gia công đã được thay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bánh được đóng gói trong khuôn mới."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bánh được định hình bằng khuôn mới, khâu đóng gói dùng phiếu cũ.",
+            "feedbackVi": "Câu đúng giới hạn thay đổi ở bước định hình."
+          },
+          "vocabRefs": [
+            "voc_khuon_915ac0ab",
+            "voc_dinh_hinh_a9be62cb",
+            "voc_gia_cong_774af918",
+            "voc_dong_goi_c2509cc3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P015-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc lại tiêu chí",
+          "learningOutcome": "Điều chỉnh lời mô tả quy trình khi thay công cụ và giữ các yêu cầu của mẻ thử.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tiêu chí cũ là các phần có kích thước gần nhau. Phiếu mới thêm yêu cầu ghi rõ loại khuôn. Cần sửa mục nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bỏ kiểm tra kích thước, chỉ ghi người đứng máy."
+              },
+              {
+                "id": "o2",
+                "textVi": "Giữ kiểm tra kích thước, thêm ô ghi loại khuôn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghi rằng khuôn mới luôn đạt chuẩn."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Giữ kiểm tra kích thước, thêm ô ghi loại khuôn.",
+            "feedbackVi": "Thông tin mới bổ sung một mục theo dõi."
+          },
+          "vocabRefs": [
+            "voc_tieu_chi_4f78fcb5",
+            "voc_khuon_915ac0ab"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P015-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Báo khi thiếu số liệu",
+          "learningOutcome": "Điều chỉnh lời mô tả quy trình khi thay công cụ và giữ các yêu cầu của mẻ thử.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Xưởng đã thử khuôn mới, nhưng phiếu chưa có số đo. Người phụ trách định nói “khuôn mới làm các phần đều hơn”. Chọn lời báo phù hợp và bước kiểm tra trực tiếp.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khuôn mới đã được dùng thử, vậy có thể thông báo các phần đều hơn dù chưa đo."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chỉ cần nhìn bao bì để kết luận kích thước các phần bánh đã đồng đều."
+              },
+              {
+                "id": "o3",
+                "textVi": "Khuôn mới đã được dùng thử. Cần đo các phần làm bằng khuôn mới và các phần làm theo cách cũ trước khi nhận xét độ đồng đều."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Khuôn mới đã được dùng thử. Cần đo các phần làm bằng khuôn mới và các phần làm theo cách cũ trước khi nhận xét độ đồng đều.",
+            "feedbackVi": "Kết luận so sánh cần số đo của cả hai cách làm, thay vì chỉ xác nhận việc đã đổi khuôn."
+          },
+          "vocabRefs": [
+            "voc_tieu_chi_4f78fcb5",
+            "voc_khuon_915ac0ab",
+            "voc_dong_goi_c2509cc3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P015-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chuyển nội dung sang xưởng khác",
+          "learningOutcome": "Điều chỉnh lời mô tả quy trình khi thay công cụ và giữ các yêu cầu của mẻ thử.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Xưởng mới vẫn định hình bằng tay nhưng đổi cách đóng gói. Viết một câu so sánh với phiếu mở đầu.",
+            "answerVi": "Xưởng mới giữ bước định hình bằng tay và thay cách đóng gói. Xưởng mẫu thử khuôn mới và giữ cách đóng gói cũ.",
+            "feedbackVi": "Chỉ rõ xưởng nào thay từng bước."
+          },
+          "vocabRefs": [
+            "voc_khuon_915ac0ab",
+            "voc_dinh_hinh_a9be62cb",
+            "voc_dong_goi_c2509cc3"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P016",
+      "planId": "node_hn_l4_craft_village/P016",
+      "theme": "Truyền nghề và thay đổi sản xuất",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Tổng hợp quy trình làm bánh và giải thích một sai lệch trong hồ sơ giao hàng.",
+      "newVocabIds": [
+        "voc_bao_bi_7e0e49d5",
+        "voc_nhan_6946a372",
+        "voc_nhan_hieu_7df6a06d",
+        "voc_han_su_dung_ecd01ca8",
+        "voc_ngay_san_xuat_f7b5da15",
+        "voc_san_pham_loi_fd409cbb",
+        "voc_kiem_dinh_6de110c1",
+        "voc_thu_cong_dcb67b3e"
+      ],
+      "slides": [
+        {
+          "id": "P016-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Từ mẻ bánh đến phiếu giao",
+          "learningOutcome": "Tổng hợp quy trình làm bánh và giải thích một sai lệch trong hồ sơ giao hàng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh xưởng bánh phở giả định. Bảng từ của phiên: bao bì, nhãn, nhãn hiệu, hạn sử dụng, ngày sản xuất, sản phẩm lỗi, kiểm định, thủ công.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "nghe_nhan",
+              "textVi": "Phiếu mô phỏng ghi mẻ bánh được làm thủ công. Có một gói bị dán nhầm ngày sản xuất, còn kết quả kiểm tra bánh chưa được ghi."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cháu sẽ giữ riêng lỗi ở nhãn và tình trạng thực tế của bánh."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_bao_bi_7e0e49d5",
+            "voc_nhan_6946a372",
+            "voc_nhan_hieu_7df6a06d",
+            "voc_han_su_dung_ecd01ca8",
+            "voc_ngay_san_xuat_f7b5da15",
+            "voc_san_pham_loi_fd409cbb",
+            "voc_kiem_dinh_6de110c1",
+            "voc_thu_cong_dcb67b3e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P016-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Soát thông tin trên gói",
+          "learningOutcome": "Tổng hợp quy trình làm bánh và giải thích một sai lệch trong hồ sơ giao hàng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu ghi bánh làm ngày 5, nhãn in ngày 6 trong mục “ngày sản xuất”. Cần sửa mục nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ngày sản xuất"
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhãn hiệu"
+              },
+              {
+                "id": "o3",
+                "textVi": "Hạn sử dụng"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ngày sản xuất",
+            "feedbackVi": "Vị trí sai đã được ghi rõ, nên sửa theo phiếu mẻ."
+          },
+          "vocabRefs": [
+            "voc_nhan_6946a372",
+            "voc_nhan_hieu_7df6a06d",
+            "voc_han_su_dung_ecd01ca8",
+            "voc_ngay_san_xuat_f7b5da15"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P016-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân loại lỗi có chứng cứ",
+          "learningOutcome": "Tổng hợp quy trình làm bánh và giải thích một sai lệch trong hồ sơ giao hàng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mép bao bì còn nguyên. Phiếu xác nhận sai ngày nhưng chưa đến bước kiểm tra bánh. Câu nào báo đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bánh bị hỏng vì bao bì đã rách."
+              },
+              {
+                "id": "o2",
+                "textVi": "Gói bị dán nhầm nhãn ngày sản xuất, chưa có kết quả kiểm tra bánh."
+              },
+              {
+                "id": "o3",
+                "textVi": "Sản phẩm lỗi đã qua kiểm định chất lượng bánh."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Gói bị dán nhầm nhãn ngày sản xuất, chưa có kết quả kiểm tra bánh.",
+            "feedbackVi": "Cần tách lỗi ghi nhãn đã thấy và chất lượng còn chờ kiểm tra."
+          },
+          "vocabRefs": [
+            "voc_bao_bi_7e0e49d5",
+            "voc_nhan_6946a372",
+            "voc_ngay_san_xuat_f7b5da15",
+            "voc_san_pham_loi_fd409cbb",
+            "voc_kiem_dinh_6de110c1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P016-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tóm tắt mẻ thủ công",
+          "learningOutcome": "Tổng hợp quy trình làm bánh và giải thích một sai lệch trong hồ sơ giao hàng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sơ đồ mẫu ghi ngâm gạo, xay, tráng, rồi kiểm tra và đóng gói. Lời bàn giao nào giữ đúng thứ tự?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bánh được đóng gói trước, sau đó gạo mới được xay."
+              },
+              {
+                "id": "o2",
+                "textVi": "Gạo được tráng rồi ngâm. Nhãn được kiểm tra trước khi xay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Gạo được ngâm rồi xay. Bánh được tráng, kiểm tra và đóng gói theo phiếu."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Gạo được ngâm rồi xay. Bánh được tráng, kiểm tra và đóng gói theo phiếu.",
+            "feedbackVi": "Tóm tắt cần nêu đúng đối tượng của từng thao tác và giữ trình tự."
+          },
+          "vocabRefs": [
+            "voc_nhan_6946a372"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P016-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi tình huống giao hàng",
+          "learningOutcome": "Tổng hợp quy trình làm bánh và giải thích một sai lệch trong hồ sơ giao hàng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Gói khác ghi ngày đúng, nhưng chưa có hạn sử dụng trên nhãn. Chọn hướng xử lý phù hợp với phiếu kiểm tra yêu cầu đủ cả hai mục.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Giữ ngày sản xuất, xác minh hạn sử dụng để bổ sung trước khi giao."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ghi hạn sử dụng theo gói bất kỳ trong kho."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đổi ngày sản xuất thành hạn sử dụng mà không kiểm tra."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Giữ ngày sản xuất, xác minh hạn sử dụng để bổ sung trước khi giao.",
+            "feedbackVi": "Phiếu yêu cầu đủ hai mục riêng. Thông tin còn thiếu cần được xác minh."
+          },
+          "vocabRefs": [
+            "voc_nhan_6946a372",
+            "voc_han_su_dung_ecd01ca8",
+            "voc_ngay_san_xuat_f7b5da15"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P016-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết quy trình và sai lệch",
+          "learningOutcome": "Tổng hợp quy trình làm bánh và giải thích một sai lệch trong hồ sơ giao hàng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu tự đối chiếu sau xưởng bánh phở giả định.",
+            "characters": [
+              {
+                "id": "nghe_nhan",
+                "role": "người hướng dẫn tại xưởng"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "nghe_nhan",
+              "textVi": "Phiếu giả định ghi gạo được ngâm rồi xay; bột được tráng thành lớp mỏng và làm chín bằng hơi nước trước khi cắt sợi. Một gói bị in nhầm ngày, chưa kiểm tra bánh. Hãy nói ba câu về quy trình, điểm khác với pha cà phê phin và điều có thể xác nhận về gói đó."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Gợi ý đối chiếu: Gạo được ngâm và xay lấy bột, sau đó bột được tráng và làm chín bằng hơi nước trước khi bánh được cắt thành sợi. Khi tráng bánh, hơi nước đi lên tới lớp bột; khi pha phin, nước đi xuống qua lớp cà phê. Một gói bị in nhầm ngày, nhưng chưa có kết quả kiểm tra bánh trong gói."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "selfAssessment": {
+            "promptVi": "Phiếu giả định ghi gạo được ngâm rồi xay; bột được tráng thành lớp mỏng và làm chín bằng hơi nước trước khi cắt sợi. Một gói bị in nhầm ngày, chưa kiểm tra bánh. Hãy nói ba câu về quy trình, điểm khác với pha cà phê phin và điều có thể xác nhận về gói đó.",
+            "sampleResponseVi": "Gạo được ngâm và xay lấy bột, sau đó bột được tráng và làm chín bằng hơi nước trước khi bánh được cắt thành sợi. Khi tráng bánh, hơi nước đi lên tới lớp bột; khi pha phin, nước đi xuống qua lớp cà phê. Một gói bị in nhầm ngày, nhưng chưa có kết quả kiểm tra bánh trong gói.",
+            "rubricVi": [
+              "Giữ trình tự công đoạn trong phiếu.",
+              "Nêu một điểm khác biệt đúng giữa tráng bánh và pha phin.",
+              "Dùng “được” cho thao tác, “bị” cho lỗi và giữ rõ phần chưa biết."
+            ],
+            "scoring": "unscored"
+          },
+          "authoringActivityType": "summary_score_report_only"
+        }
+      ]
+    }
+  ]
+}

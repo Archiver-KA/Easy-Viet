@@ -1,0 +1,3735 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_sp_l1_hue_royal",
+    "arcId": "arc_heritage_central",
+    "parentId": "node_ha_l4_cham_heritage",
+    "layer": 4,
+    "cefrLevel": "C1",
+    "accessTier": "PRO",
+    "passThresholdPct": 80,
+    "titleVi": "Cố đô Huế: Nhã nhạc & Phương ngữ Trung",
+    "plannedSessions": 12,
+    "plannedSlides": 72,
+    "plannedNewVocabulary": 95,
+    "sceneAssetId": null,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Bản thảo đọc, chưa có bản thu.",
+    "visuals": "Mô tả minh họa và vai trong cảnh, chưa gắn tài nguyên.",
+    "vocabulary": "Mã từ và phiên giới thiệu theo danh mục 27.",
+    "assessment": "Câu có đáp án có điểm dự kiến. Tự luyện có mẫu và tiêu chí đối chiếu.",
+    "runtimeAlignment": "Đã duyệt bản biên soạn tiếng Việt ở cấp node. Còn chờ ánh xạ runtime và kiểm thử tích hợp.",
+    "sourceContext": "Mốc năm 1802 và 1945 dựa trên hồ sơ UNESCO về Quần thể di tích Cố đô Huế. Các sơ đồ, lời thoại địa phương, vai, chương trình và hiện vật minh họa là bài tập. Chỉ giải thích từ theo trích đoạn; phần thanh điệu cần thu âm và thẩm định riêng."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_sp_l1_hue_royal/P001",
+      "theme": "Từ ngữ di sản",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Lựa chọn từ di sản theo quy mô không gian và tình huống phát ngôn.",
+      "newVocabIds": [
+        "voc_hue_399c15bb",
+        "voc_co_do_8c46b73e",
+        "voc_kinh_do_30165618",
+        "voc_kinh_thanh_a4baf28d",
+        "voc_hoang_thanh_b18b1255",
+        "voc_me_0a324fad",
+        "voc_cung_dien_30ef0c05"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Huế trong nhan đề và chú thích",
+          "learningOutcome": "Lựa chọn từ di sản theo quy mô không gian và tình huống phát ngôn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh góc trưng bày minh họa về Huế. Bảng từ của phiên: Huế, cố đô, kinh đô, kinh thành, hoàng thành, mệ, cung điện.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "thuyet_minh_vien",
+              "textVi": "Theo hồ sơ UNESCO về Quần thể di tích Cố đô Huế, Huế trở thành kinh đô năm 1802 và là trung tâm chính trị, văn hóa, tôn giáo dưới triều Nguyễn đến năm 1945. Trên sơ đồ học tập, mình sẽ phân biệt kinh thành, hoàng thành và một cung điện được đặt làm ví dụ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ giữ ba cấp trong lời dẫn."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_hue_399c15bb",
+            "voc_co_do_8c46b73e",
+            "voc_kinh_do_30165618",
+            "voc_kinh_thanh_a4baf28d",
+            "voc_hoang_thanh_b18b1255",
+            "voc_me_0a324fad",
+            "voc_cung_dien_30ef0c05"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc cấp độ",
+          "learningOutcome": "Lựa chọn từ di sản theo quy mô không gian và tình huống phát ngôn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Muốn gọi riêng công trình trong sơ đồ, nên chọn nhãn nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cung điện"
+              },
+              {
+                "id": "o2",
+                "textVi": "Kinh thành"
+              },
+              {
+                "id": "o3",
+                "textVi": "Cố đô"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cung điện",
+            "feedbackVi": "“Cung điện” có phạm vi một công trình."
+          },
+          "vocabRefs": [
+            "voc_co_do_8c46b73e",
+            "voc_kinh_thanh_a4baf28d",
+            "voc_cung_dien_30ef0c05"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn nghĩa lịch sử",
+          "learningOutcome": "Lựa chọn từ di sản theo quy mô không gian và tình huống phát ngôn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bạn có hai chú thích: “Huế trở thành kinh đô năm 1802” từ hồ sơ UNESCO và “mẫu số 4: cung điện” từ sơ đồ học. Một khách lấy năm 1802 làm năm xây mẫu số 4. Bạn sửa lời dẫn thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mẫu số 4 được xây năm 1802, vì lúc đó Huế trở thành kinh đô."
+              },
+              {
+                "id": "o2",
+                "textVi": "Năm 1802 là mốc Huế trở thành kinh đô. Sơ đồ học chỉ dùng mẫu số 4 để minh họa một cung điện và không ghi niên đại xây dựng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Năm 1802 chỉ là số hiệu trên sơ đồ, không phải mốc lịch sử trong hồ sơ UNESCO."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Năm 1802 là mốc Huế trở thành kinh đô. Sơ đồ học chỉ dùng mẫu số 4 để minh họa một cung điện và không ghi niên đại xây dựng.",
+            "feedbackVi": "Gắn mốc lịch sử với việc trở thành kinh đô, đồng thời giữ giới hạn của mô hình học tập."
+          },
+          "vocabRefs": [
+            "voc_co_do_8c46b73e",
+            "voc_kinh_do_30165618",
+            "voc_cung_dien_30ef0c05"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khoanh lời kể",
+          "learningOutcome": "Lựa chọn từ di sản theo quy mô không gian và tình huống phát ngôn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mẩu hồi ức giả lập viết “mệ tôi kể”. Biên tập thế nào nếu đoạn trích không xác định vai vế?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đổi thành một chức danh trong hoàng thành."
+              },
+              {
+                "id": "o2",
+                "textVi": "Khẳng định mọi gia đình dùng “mệ” cho cùng một vai."
+              },
+              {
+                "id": "o3",
+                "textVi": "Giữ nguyên lời và hỏi thêm về cách xưng hô trong gia đình người kể."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Giữ nguyên lời và hỏi thêm về cách xưng hô trong gia đình người kể.",
+            "feedbackVi": "Chức năng xưng hô trong mẩu lời cần được xác nhận theo ngữ cảnh."
+          },
+          "vocabRefs": [
+            "voc_hoang_thanh_b18b1255",
+            "voc_me_0a324fad"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi đối tượng giới thiệu",
+          "learningOutcome": "Lựa chọn từ di sản theo quy mô không gian và tình huống phát ngôn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bảng lớn thành nhãn dán cho một cung điện mô hình. Dòng nào đủ chính xác?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cung điện được đánh dấu trên sơ đồ minh họa."
+              },
+              {
+                "id": "o2",
+                "textVi": "Sơ đồ xác nhận năm dựng mọi cung điện."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cung điện này là toàn bộ kinh đô."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Cung điện được đánh dấu trên sơ đồ minh họa.",
+            "feedbackVi": "Chú thích nhãn dán giữ phạm vi công trình."
+          },
+          "vocabRefs": [
+            "voc_kinh_do_30165618",
+            "voc_cung_dien_30ef0c05"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Diễn giải sơ đồ",
+          "learningOutcome": "Lựa chọn từ di sản theo quy mô không gian và tình huống phát ngôn.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết lời dẫn du khách phân biệt nhan đề của bộ thẻ và vật mẫu đang xem.",
+            "answerVi": "Bộ thẻ giới thiệu Cố đô Huế nói chung. Vật mẫu trước mặt minh họa một cung điện trong sơ đồ.",
+            "feedbackVi": "Dùng từ đúng ở hai cấp."
+          },
+          "vocabRefs": [
+            "voc_co_do_8c46b73e",
+            "voc_cung_dien_30ef0c05"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_sp_l1_hue_royal/P002",
+      "theme": "Từ ngữ di sản",
+      "mode": "Tái tạo",
+      "learningOutcome": "Khôi phục tên bộ phận kiến trúc và chú thích biến thể theo mẩu lời.",
+      "newVocabIds": [
+        "voc_dien_tho_e4271465",
+        "voc_lau_390f67a3",
+        "voc_gac_3a543eb2",
+        "voc_cong_thanh_50f0b818",
+        "voc_o_ea0c329e",
+        "voc_thanh_luy_5ae057f3",
+        "voc_no_ee278e5e",
+        "voc_hao_0afeaf0e"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhãn ở cổng và trên lầu",
+          "learningOutcome": "Khôi phục tên bộ phận kiến trúc và chú thích biến thể theo mẩu lời.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh góc trưng bày minh họa về Huế. Bảng từ của phiên: điện thờ, lầu, gác, cổng thành, o, thành lũy, nớ, hào.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "thuyet_minh_vien",
+              "textVi": "Thẻ sơ đồ chỉ cổng thành, hào và lầu. Trong đoạn hội thoại minh họa, nhân vật chỉ cổng ở xa và nói “cổng nớ”."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy em sẽ chú giải theo vật mà nhân vật đang chỉ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dien_tho_e4271465",
+            "voc_lau_390f67a3",
+            "voc_gac_3a543eb2",
+            "voc_cong_thanh_50f0b818",
+            "voc_o_ea0c329e",
+            "voc_thanh_luy_5ae057f3",
+            "voc_no_ee278e5e",
+            "voc_hao_0afeaf0e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn nhãn theo chức năng",
+          "learningOutcome": "Khôi phục tên bộ phận kiến trúc và chú thích biến thể theo mẩu lời.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chú thích nói phần đào thấp dọc ngoài thành. Nhãn nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Gác"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hào"
+              },
+              {
+                "id": "o3",
+                "textVi": "Điện thờ"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Hào",
+            "feedbackVi": "Hào là phần trũng được mô tả ở ngoài thành."
+          },
+          "vocabRefs": [
+            "voc_dien_tho_e4271465",
+            "voc_gac_3a543eb2",
+            "voc_hao_0afeaf0e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục từ chỉ định",
+          "learningOutcome": "Khôi phục tên bộ phận kiến trúc và chú thích biến thể theo mẩu lời.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhân vật chỉ lầu ở xa rồi nói “lầu nớ”. Lời chú thích trung tính trong bối cảnh này là gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lầu của tôi"
+              },
+              {
+                "id": "o2",
+                "textVi": "Lầu nào?"
+              },
+              {
+                "id": "o3",
+                "textVi": "Lầu đó"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Lầu đó",
+            "feedbackVi": "Cử chỉ trong đoạn cho thấy đối tượng đã được chỉ."
+          },
+          "vocabRefs": [
+            "voc_lau_390f67a3",
+            "voc_no_ee278e5e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt chính lời gọi",
+          "learningOutcome": "Khôi phục tên bộ phận kiến trúc và chú thích biến thể theo mẩu lời.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một nhân vật gọi “o” khi nói với người bán trong kịch bản. Bản chú giải cần làm gì trước khi dịch sắc thái?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Xác định quan hệ và cách hai người đang xưng hô."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ghi đó là tên một loại cổng thành."
+              },
+              {
+                "id": "o3",
+                "textVi": "Suy ra quê quán chính xác của tất cả người dùng từ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Xác định quan hệ và cách hai người đang xưng hô.",
+            "feedbackVi": "Cách gọi có sắc thái theo quan hệ và bối cảnh."
+          },
+          "vocabRefs": [
+            "voc_cong_thanh_50f0b818",
+            "voc_o_ea0c329e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép biển theo vị trí",
+          "learningOutcome": "Khôi phục tên bộ phận kiến trúc và chú thích biến thể theo mẩu lời.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trên sơ đồ, thẻ “cổng thành” nằm ở chỗ đường xuyên qua thành lũy. Câu nào đủ rõ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hào được đánh dấu ngay trên lầu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cổng được đánh dấu tại lối đi qua thành lũy."
+              },
+              {
+                "id": "o3",
+                "textVi": "Điện thờ là tên khác của cái hào."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cổng được đánh dấu tại lối đi qua thành lũy.",
+            "feedbackVi": "Mệnh đề vị trí nhận diện đúng chỗ cổng."
+          },
+          "vocabRefs": [
+            "voc_dien_tho_e4271465",
+            "voc_lau_390f67a3",
+            "voc_cong_thanh_50f0b818",
+            "voc_thanh_luy_5ae057f3",
+            "voc_hao_0afeaf0e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tạo lời dẫn hai tầng",
+          "learningOutcome": "Khôi phục tên bộ phận kiến trúc và chú thích biến thể theo mẩu lời.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết một câu dẫn đến cổng trên sơ đồ, rồi giải thích “cổng nớ” trong mẩu lời.",
+            "answerVi": "Cổng thành nằm ở lối đi trên sơ đồ. Trong mẩu lời, “cổng nớ” chỉ cổng mà người nói đang trỏ đến.",
+            "feedbackVi": "Giữ cử chỉ làm căn cứ cho cách hiểu."
+          },
+          "vocabRefs": [
+            "voc_cong_thanh_50f0b818",
+            "voc_no_ee278e5e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_sp_l1_hue_royal/P003",
+      "theme": "Từ ngữ di sản",
+      "mode": "Biến đổi",
+      "learningOutcome": "Thay mệnh đề chỉ định và giữ giới hạn về chức năng của từng kiến trúc.",
+      "newVocabIds": [
+        "voc_hao_nuoc_f997dd7a",
+        "voc_tuong_thanh_88123849",
+        "voc_ni_5c366688",
+        "voc_chinh_dien_57eab162",
+        "voc_dinh_33cfe296",
+        "voc_mieu_475f1053",
+        "voc_lang_bb406f3f",
+        "voc_lang_tam_c3406961"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chỉnh nhãn khi đổi mô hình",
+          "learningOutcome": "Thay mệnh đề chỉ định và giữ giới hạn về chức năng của từng kiến trúc.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh góc trưng bày minh họa về Huế. Bảng từ của phiên: hào nước, tường thành, ni, chính điện, đình, miếu, lăng, lăng tẩm.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "thuyet_minh_vien",
+              "textVi": "Mô hình A có tường thành và hào nước. Mô hình B chỉ có sân dẫn vào chính điện."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ chỉnh lời dẫn khi đoàn chuyển từ A sang B."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_hao_nuoc_f997dd7a",
+            "voc_tuong_thanh_88123849",
+            "voc_ni_5c366688",
+            "voc_chinh_dien_57eab162",
+            "voc_dinh_33cfe296",
+            "voc_mieu_475f1053",
+            "voc_lang_bb406f3f",
+            "voc_lang_tam_c3406961"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ đúng đối tượng",
+          "learningOutcome": "Thay mệnh đề chỉ định và giữ giới hạn về chức năng của từng kiến trúc.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đoàn đang ở B. Câu chỉ đường nào dựa vào thông tin đã cho?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Xin tìm hào nước bao quanh B."
+              },
+              {
+                "id": "o2",
+                "textVi": "Xin đi qua tường thành ở cả hai mô hình."
+              },
+              {
+                "id": "o3",
+                "textVi": "Xin đi qua sân dẫn vào chính điện trên mô hình B."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Xin đi qua sân dẫn vào chính điện trên mô hình B.",
+            "feedbackVi": "B chỉ cho biết sân và chính điện."
+          },
+          "vocabRefs": [
+            "voc_hao_nuoc_f997dd7a",
+            "voc_tuong_thanh_88123849",
+            "voc_chinh_dien_57eab162"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi từ chỉ định",
+          "learningOutcome": "Thay mệnh đề chỉ định và giữ giới hạn về chức năng của từng kiến trúc.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong mẩu tập, người nói chạm tay vào hình và nói “hình ni”. Khi chú giải, cụm nào hợp ngữ cảnh?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hình này"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hình của người khác"
+              },
+              {
+                "id": "o3",
+                "textVi": "Hình ở đằng kia"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Hình này",
+            "feedbackVi": "Cử chỉ chỉ vật ngay trước người nói."
+          },
+          "vocabRefs": [
+            "voc_ni_5c366688"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn tên theo phạm vi",
+          "learningOutcome": "Thay mệnh đề chỉ định và giữ giới hạn về chức năng của từng kiến trúc.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chú thích nói cả một khu gồm nhiều bộ phận thuộc nơi an táng. Cụm nào có phạm vi phù hợp nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mỗi mảnh tường thành"
+              },
+              {
+                "id": "o2",
+                "textVi": "Khu lăng tẩm"
+              },
+              {
+                "id": "o3",
+                "textVi": "Một hào nước"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Khu lăng tẩm",
+            "feedbackVi": "Nhãn phải bao quát cả khu, không thu hẹp đến chi tiết."
+          },
+          "vocabRefs": [
+            "voc_hao_nuoc_f997dd7a",
+            "voc_tuong_thanh_88123849",
+            "voc_lang_bb406f3f",
+            "voc_lang_tam_c3406961"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tránh suy từ hình dạng",
+          "learningOutcome": "Thay mệnh đề chỉ định và giữ giới hạn về chức năng của từng kiến trúc.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ảnh chỉ cho thấy mái và cột, không có nhãn cho biết là đình hay miếu. Viết chú thích thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thấy mái và cột là có thể xác định đây là đình."
+              },
+              {
+                "id": "o2",
+                "textVi": "Các công trình có cột đều là miếu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ảnh cho thấy mái và cột, chưa đủ thông tin để gọi tên loại công trình."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ảnh cho thấy mái và cột, chưa đủ thông tin để gọi tên loại công trình.",
+            "feedbackVi": "Hình thức chung chưa xác định được chức năng."
+          },
+          "vocabRefs": [
+            "voc_dinh_33cfe296",
+            "voc_mieu_475f1053"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chỉnh lời dẫn cho trẻ",
+          "learningOutcome": "Thay mệnh đề chỉ định và giữ giới hạn về chức năng của từng kiến trúc.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Giới thiệu B cho trẻ em bằng hai câu, dùng từ “chính điện” và giải thích bằng sơ đồ.",
+            "answerVi": "Đây là sân dẫn vào chính điện. Trên sơ đồ, chính điện là tòa nhà được đánh dấu ở cuối sân.",
+            "feedbackVi": "Câu giải thích dùng mốc trên sơ đồ."
+          },
+          "vocabRefs": [
+            "voc_chinh_dien_57eab162"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_sp_l1_hue_royal/P004",
+      "theme": "Văn phong trang trọng",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện lựa chọn từ trang trọng theo mục đích thay vì suy ra từ quê quán.",
+      "newVocabIds": [
+        "voc_lang_mo_ebf33dbb",
+        "voc_mo_ec322073",
+        "voc_khu_lang_b419ed49",
+        "voc_vua_91578f8f",
+        "voc_hoang_de_cfe25fb1",
+        "voc_hoang_hau_3244d759",
+        "voc_chu_735716bf",
+        "voc_hoang_tu_2053f7a2"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Giọng nghi thức và lời trò chuyện",
+          "learningOutcome": "Nhận diện lựa chọn từ trang trọng theo mục đích thay vì suy ra từ quê quán.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh góc trưng bày minh họa về Huế. Bảng từ của phiên: lăng mộ, mộ, khu lăng, vua, hoàng đế, hoàng hậu, chừ, hoàng tử.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "thuyet_minh_vien",
+              "textVi": "Kịch bản đọc có nhãn “lời dẫn trang trọng” và “trò chuyện giữa người quen”. Một nhân vật trong đoạn trò chuyện hỏi “chừ đi mô?”. Một thẻ ghi “vua” cho vai nhân vật trong đoạn diễn thử."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ giải thích chỗ khác nhau về tình huống."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_lang_mo_ebf33dbb",
+            "voc_mo_ec322073",
+            "voc_khu_lang_b419ed49",
+            "voc_vua_91578f8f",
+            "voc_hoang_de_cfe25fb1",
+            "voc_hoang_hau_3244d759",
+            "voc_chu_735716bf",
+            "voc_hoang_tu_2053f7a2"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc vai giao tiếp",
+          "learningOutcome": "Nhận diện lựa chọn từ trang trọng theo mục đích thay vì suy ra từ quê quán.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dòng nào hợp khi mở lời với khách dự buổi giới thiệu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Kính mời quý vị xem sơ đồ khu lăng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mau lại coi cái này."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chừ đi mô?"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Kính mời quý vị xem sơ đồ khu lăng.",
+            "feedbackVi": "Lời mời trang trọng xưng gọi tập thể khách."
+          },
+          "vocabRefs": [
+            "voc_khu_lang_b419ed49",
+            "voc_chu_735716bf"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc dấu hiệu thời điểm",
+          "learningOutcome": "Nhận diện lựa chọn từ trang trọng theo mục đích thay vì suy ra từ quê quán.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong câu hỏi mẫu “chừ đi mô?”, nhân vật hỏi ngay trước lúc khởi hành. Từ “chừ” chỉ gì ở đây?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hôm qua"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bây giờ"
+              },
+              {
+                "id": "o3",
+                "textVi": "Năm sau"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Bây giờ",
+            "feedbackVi": "Mốc được xác định nhờ bối cảnh khởi hành."
+          },
+          "vocabRefs": [
+            "voc_chu_735716bf"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi mức trang trọng",
+          "learningOutcome": "Nhận diện lựa chọn từ trang trọng theo mục đích thay vì suy ra từ quê quán.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đang trao đổi với bạn đồng hành về nội dung cùng một tấm thẻ. Dòng nào tự nhiên hơn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bẩm báo công chúa về lăng mộ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Kính cáo toàn thể triều đình."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mình xem phần nói về lăng mộ nhé."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mình xem phần nói về lăng mộ nhé.",
+            "feedbackVi": "Người nghe là bạn đồng hành của hiện tại."
+          },
+          "vocabRefs": [
+            "voc_lang_mo_ebf33dbb",
+            "voc_mo_ec322073"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn từ cho nhãn",
+          "learningOutcome": "Nhận diện lựa chọn từ trang trọng theo mục đích thay vì suy ra từ quê quán.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu chỉ gọi tên vai của một nhân vật bằng “hoàng hậu”. Khi rút gọn, giữ từ nào để không đổi vai?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hoàng hậu"
+              },
+              {
+                "id": "o2",
+                "textVi": "Hoàng tử"
+              },
+              {
+                "id": "o3",
+                "textVi": "Hoàng đế"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Hoàng hậu",
+            "feedbackVi": "Từ trên phiếu xác định vai cần giữ."
+          },
+          "vocabRefs": [
+            "voc_hoang_de_cfe25fb1",
+            "voc_hoang_hau_3244d759",
+            "voc_hoang_tu_2053f7a2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết hai lời mời",
+          "learningOutcome": "Nhận diện lựa chọn từ trang trọng theo mục đích thay vì suy ra từ quê quán.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mời cùng xem hình khu lăng, một câu cho đoàn khách và một câu cho bạn.",
+            "answerVi": "Kính mời quý vị xem hình khu lăng. Cậu xem hình khu lăng cùng mình nhé.",
+            "feedbackVi": "Giữ mục đích và đổi cách gọi người nghe."
+          },
+          "vocabRefs": [
+            "voc_khu_lang_b419ed49"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_sp_l1_hue_royal/P005",
+      "theme": "Văn phong trang trọng",
+      "mode": "Tái tạo",
+      "learningOutcome": "Khôi phục chức danh trong thẻ minh họa, rồi đặt vào lời dẫn phù hợp với khách.",
+      "newVocabIds": [
+        "voc_cong_chua_cdcde6ed",
+        "voc_hoang_gia_48d0041c",
+        "voc_tu_cam_thanh_8674687b",
+        "voc_hoang_toc_ad4d267f",
+        "voc_trieu_dinh_65b2999b",
+        "voc_cung_dinh_3cb64bc5",
+        "voc_quan_5d9b3190",
+        "voc_quan_lai_52d54512"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Từ vai cung đình đến lời dẫn hiện đại",
+          "learningOutcome": "Khôi phục chức danh trong thẻ minh họa, rồi đặt vào lời dẫn phù hợp với khách.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh góc trưng bày minh họa về Huế. Bảng từ của phiên: công chúa, hoàng gia, tử cấm thành, hoàng tộc, triều đình, cung đình, quan, quan lại.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "thuyet_minh_vien",
+              "textVi": "Thẻ nhân vật trong cảnh giả lập ghi “công chúa”. Thẻ bối cảnh ghi “sinh hoạt cung đình”."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ tách vai nhân vật khỏi nhãn bối cảnh."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cong_chua_cdcde6ed",
+            "voc_hoang_gia_48d0041c",
+            "voc_tu_cam_thanh_8674687b",
+            "voc_hoang_toc_ad4d267f",
+            "voc_trieu_dinh_65b2999b",
+            "voc_cung_dinh_3cb64bc5",
+            "voc_quan_5d9b3190",
+            "voc_quan_lai_52d54512"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục thẻ",
+          "learningOutcome": "Khôi phục chức danh trong thẻ minh họa, rồi đặt vào lời dẫn phù hợp với khách.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ vai và thẻ bối cảnh bị trộn. Từ nào phải về ô vai cá nhân?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cung đình"
+              },
+              {
+                "id": "o2",
+                "textVi": "Công chúa"
+              },
+              {
+                "id": "o3",
+                "textVi": "Triều đình"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Công chúa",
+            "feedbackVi": "“Công chúa” chỉ một vai trong câu chuyện."
+          },
+          "vocabRefs": [
+            "voc_cong_chua_cdcde6ed",
+            "voc_trieu_dinh_65b2999b",
+            "voc_cung_dinh_3cb64bc5"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn phạm vi phát biểu",
+          "learningOutcome": "Khôi phục chức danh trong thẻ minh họa, rồi đặt vào lời dẫn phù hợp với khách.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hồ sơ mô tả hoạt động của một viên quan trong cảnh dựng. Nên giới thiệu ra sao?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mọi quan lại từng thực hiện đúng việc đó."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cảnh dựng mô tả đủ thành viên hoàng tộc."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cảnh dựng kể việc của một viên quan."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cảnh dựng kể việc của một viên quan.",
+            "feedbackVi": "Một cảnh không đại diện toàn bộ nhóm."
+          },
+          "vocabRefs": [
+            "voc_hoang_toc_ad4d267f",
+            "voc_quan_5d9b3190",
+            "voc_quan_lai_52d54512"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ đúng nhãn không gian",
+          "learningOutcome": "Khôi phục chức danh trong thẻ minh họa, rồi đặt vào lời dẫn phù hợp với khách.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sơ đồ giả lập đánh dấu “tử cấm thành” ở một ô cụ thể. Cách giới thiệu ổn nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ô này mang nhãn “tử cấm thành” trên sơ đồ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tử cấm thành là tên nhóm quan lại."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mọi phần của kinh thành đều là tử cấm thành."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ô này mang nhãn “tử cấm thành” trên sơ đồ.",
+            "feedbackVi": "Nhãn trên sơ đồ gắn với một phần không gian."
+          },
+          "vocabRefs": [
+            "voc_tu_cam_thanh_8674687b",
+            "voc_quan_5d9b3190",
+            "voc_quan_lai_52d54512"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Biên tập câu kể",
+          "learningOutcome": "Khôi phục chức danh trong thẻ minh họa, rồi đặt vào lời dẫn phù hợp với khách.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào giữ rõ sự khác biệt giữa gia đình hoàng gia và hoạt động điều hành được nêu trong hai mục?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mục A và B đều là tên của một người."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mục A nói về hoàng tộc, mục B nói về hoạt động của triều đình trong cảnh dựng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai mục đều mô tả cùng một cổng."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mục A nói về hoàng tộc, mục B nói về hoạt động của triều đình trong cảnh dựng.",
+            "feedbackVi": "Mỗi nhóm từ có đối tượng khác nhau trong tài liệu."
+          },
+          "vocabRefs": [
+            "voc_hoang_gia_48d0041c",
+            "voc_hoang_toc_ad4d267f",
+            "voc_trieu_dinh_65b2999b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục lời giới thiệu",
+          "learningOutcome": "Khôi phục chức danh trong thẻ minh họa, rồi đặt vào lời dẫn phù hợp với khách.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết hai câu giữ tên nhân vật và nhãn bối cảnh mà khách không hiểu nhầm đoạn dựng là lời kể lịch sử.",
+            "answerVi": "Trong cảnh dựng, nhân vật được ghi là công chúa. Khung cảnh minh họa sinh hoạt cung đình.",
+            "feedbackVi": "Câu phải giữ dấu hiệu cho biết đó là minh họa."
+          },
+          "vocabRefs": [
+            "voc_cong_chua_cdcde6ed",
+            "voc_cung_dinh_3cb64bc5"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_sp_l1_hue_royal/P006",
+      "theme": "Văn phong trang trọng",
+      "mode": "Biến đổi",
+      "learningOutcome": "Biến đổi lời giải thích từ vai và thuật ngữ cung đình sang tiếng Việt dễ hiểu.",
+      "newVocabIds": [
+        "voc_van_quan_daf73765",
+        "voc_vo_quan_19d67df1",
+        "voc_than_tu_b70a597f",
+        "voc_be_toi_3e2a8a7f",
+        "voc_ngu_96c7ae69",
+        "voc_ngu_gia_c83e9822",
+        "voc_nha_nhac_cung_dinh_43c8c8ec",
+        "voc_ngu_y_da86b9d6"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi người nghe của chú giải",
+          "learningOutcome": "Biến đổi lời giải thích từ vai và thuật ngữ cung đình sang tiếng Việt dễ hiểu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh góc trưng bày minh họa về Huế. Bảng từ của phiên: văn quan, võ quan, thần tử, bề tôi, ngự, ngự giá, nhã nhạc cung đình, ngự y.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "thuyet_minh_vien",
+              "textVi": "Bảng tập có ba vai là văn quan, võ quan và ngự y. Mỗi vai có một nhãn mô tả riêng. Một nhãn phụ dùng “thần tử” khi nhân vật nói về quan hệ bề tôi với nhà vua trong kịch bản."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ đặt từ chuyên biệt cạnh diễn giải khi khách mới gặp."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_van_quan_daf73765",
+            "voc_vo_quan_19d67df1",
+            "voc_than_tu_b70a597f",
+            "voc_be_toi_3e2a8a7f",
+            "voc_ngu_96c7ae69",
+            "voc_ngu_gia_c83e9822",
+            "voc_nha_nhac_cung_dinh_43c8c8ec",
+            "voc_ngu_y_da86b9d6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giải nghĩa theo vai",
+          "learningOutcome": "Biến đổi lời giải thích từ vai và thuật ngữ cung đình sang tiếng Việt dễ hiểu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thẻ ghi “ngự y, người chăm sóc sức khỏe cho nhà vua” trong cảnh tập. Lời nào dễ hiểu và đủ nghĩa?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ngự y là người điều khiển dàn nhạc."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ngự y là tên gọi tất cả bề tôi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ngự y là thầy thuốc phục vụ nhà vua trong cảnh này."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ngự y là thầy thuốc phục vụ nhà vua trong cảnh này.",
+            "feedbackVi": "Diễn giải giữ đối tượng phục vụ ghi trong thẻ."
+          },
+          "vocabRefs": [
+            "voc_be_toi_3e2a8a7f",
+            "voc_ngu_96c7ae69",
+            "voc_ngu_y_da86b9d6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi văn bản theo đối tượng",
+          "learningOutcome": "Biến đổi lời giải thích từ vai và thuật ngữ cung đình sang tiếng Việt dễ hiểu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhãn học sinh cần dễ đọc, nhưng vẫn giữ từ “võ quan”. Biên tập nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Võ quan là viên quan làm việc về quân sự trong cảnh dựng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bất cứ ai mặc lễ phục đều là võ quan."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lược toàn bộ nội dung, chỉ ghi “ngự giá”."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Võ quan là viên quan làm việc về quân sự trong cảnh dựng.",
+            "feedbackVi": "Câu nêu từ gốc và chức năng giúp người mới đọc."
+          },
+          "vocabRefs": [
+            "voc_vo_quan_19d67df1",
+            "voc_ngu_96c7ae69",
+            "voc_ngu_gia_c83e9822"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn quan hệ từ",
+          "learningOutcome": "Biến đổi lời giải thích từ vai và thuật ngữ cung đình sang tiếng Việt dễ hiểu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một câu cổ trong kịch bản viết “vua ngự ở điện”. Chú giải hiện đại nào sát nội dung?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhà vua cưỡi ngựa ra khỏi điện."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nhà vua có mặt ở điện trong cảnh đó."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhạc công chuyển vào đại điện."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nhà vua có mặt ở điện trong cảnh đó.",
+            "feedbackVi": "“Ngự” gắn với nhà vua, không tự thêm hành động di chuyển."
+          },
+          "vocabRefs": [
+            "voc_ngu_96c7ae69"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ nhãn biểu diễn",
+          "learningOutcome": "Biến đổi lời giải thích từ vai và thuật ngữ cung đình sang tiếng Việt dễ hiểu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chương trình chỉ ghi “minh họa nhã nhạc cung đình”. Lời giới thiệu nào tránh xác nhận thêm dữ kiện?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đây là bản phục dựng chính xác một lễ cụ thể đã biết năm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đây là bản thu chính thức của triều đình."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đây là phần minh họa nhã nhạc cung đình theo chương trình tập."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Đây là phần minh họa nhã nhạc cung đình theo chương trình tập.",
+            "feedbackVi": "Chương trình nêu loại hình, không xác nhận một buổi lễ lịch sử."
+          },
+          "vocabRefs": [
+            "voc_nha_nhac_cung_dinh_43c8c8ec"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chú giải kép",
+          "learningOutcome": "Biến đổi lời giải thích từ vai và thuật ngữ cung đình sang tiếng Việt dễ hiểu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Giới thiệu một vai cho khách mới và gợi ý cách tìm đúng nhãn trên bảng.",
+            "answerVi": "Trong cảnh dựng, ngự y là thầy thuốc phục vụ nhà vua. Quý vị có thể tìm nhãn “ngự y” ở cột chức năng.",
+            "feedbackVi": "Giữ cả từ gốc và giải thích thông dụng."
+          },
+          "vocabRefs": [
+            "voc_ngu_96c7ae69",
+            "voc_ngu_y_da86b9d6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_sp_l1_hue_royal/P007",
+      "theme": "Biến thể địa phương",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Giải thích biến thể từ chỉ định cùng ngữ cảnh và tránh suy ra giọng từ chữ viết.",
+      "newVocabIds": [
+        "voc_te_bf4479eb",
+        "voc_thanh_chi_effa8cb8",
+        "voc_chieu_chi_6f345d93",
+        "voc_sac_phong_d3e21956",
+        "voc_trieu_chinh_356c75b4",
+        "voc_thiet_trieu_4b67af34",
+        "voc_chau_5cc13e1a",
+        "voc_kien_truc_cung_dinh_1c374dab"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc từ chỉ xa trong mẩu lời",
+          "learningOutcome": "Giải thích biến thể từ chỉ định cùng ngữ cảnh và tránh suy ra giọng từ chữ viết.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh góc trưng bày minh họa về Huế. Bảng từ của phiên: tê, thánh chỉ, chiếu chỉ, sắc phong, triều chính, thiết triều, chầu, kiến trúc cung đình.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "thuyet_minh_vien",
+              "textVi": "Người nói trong đoạn đọc chỉ một bản sao và nói “tờ tê”. Bản sao mang nhãn “chiếu chỉ” trong kịch bản."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ giải thích từ chỉ định theo cử chỉ ghi trong đoạn. Ở phiếu khác, nhân vật dùng từ “thánh chỉ” khi diễn cảnh triều chính. Đó là lời thoại mẫu; bảng kiến trúc cung đình chỉ giải thích nơi đặt cảnh."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_te_bf4479eb",
+            "voc_thanh_chi_effa8cb8",
+            "voc_chieu_chi_6f345d93",
+            "voc_sac_phong_d3e21956",
+            "voc_trieu_chinh_356c75b4",
+            "voc_thiet_trieu_4b67af34",
+            "voc_chau_5cc13e1a",
+            "voc_kien_truc_cung_dinh_1c374dab"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giải nghĩa theo cử chỉ",
+          "learningOutcome": "Giải thích biến thể từ chỉ định cùng ngữ cảnh và tránh suy ra giọng từ chữ viết.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Từ “tê” trong mẩu lời có thể viết lại thế nào cho khách dễ hiểu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Kia"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ở đây"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bây giờ"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Kia",
+            "feedbackVi": "Cử chỉ trỏ vào vật ở xa làm rõ nghĩa chỉ định."
+          },
+          "vocabRefs": [
+            "voc_te_bf4479eb"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt hai thông tin",
+          "learningOutcome": "Giải thích biến thể từ chỉ định cùng ngữ cảnh và tránh suy ra giọng từ chữ viết.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào giữ riêng biến thể địa phương và tên tài liệu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "“Tê” là tên gọi người ban sắc phong."
+              },
+              {
+                "id": "o2",
+                "textVi": "“Tê” chỉ vị trí, còn “chiếu chỉ” là tên loại tài liệu trên nhãn tập."
+              },
+              {
+                "id": "o3",
+                "textVi": "“Chiếu chỉ” xác định giọng nói của nhân vật."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "“Tê” chỉ vị trí, còn “chiếu chỉ” là tên loại tài liệu trên nhãn tập.",
+            "feedbackVi": "Hai từ làm hai nhiệm vụ khác nhau trong cảnh."
+          },
+          "vocabRefs": [
+            "voc_te_bf4479eb",
+            "voc_chieu_chi_6f345d93",
+            "voc_sac_phong_d3e21956"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn lời giới thiệu phần nghi thức",
+          "learningOutcome": "Giải thích biến thể từ chỉ định cùng ngữ cảnh và tránh suy ra giọng từ chữ viết.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu ghi một cảnh thiết triều minh họa, chưa gắn với sự kiện thật. Lời nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đây là tư liệu ghi đúng buổi thiết triều đầu tiên."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mọi hoạt động chầu diễn ra như đoạn dựng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đoạn dựng minh họa một cảnh thiết triều."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Đoạn dựng minh họa một cảnh thiết triều.",
+            "feedbackVi": "Từ “minh họa” giữ giới hạn hồ sơ."
+          },
+          "vocabRefs": [
+            "voc_thiet_trieu_4b67af34",
+            "voc_chau_5cc13e1a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giảm suy diễn từ bản chữ",
+          "learningOutcome": "Giải thích biến thể từ chỉ định cùng ngữ cảnh và tránh suy ra giọng từ chữ viết.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu A chép lời “mang tờ tê vô” trong đoạn diễn, kèm chú thích nhân vật trỏ về bản sao chiếu chỉ phía xa. Phiếu B gọi bản sao là “thánh chỉ”. Viết lời dẫn cho khách để vừa chỉ đúng vật vừa phân biệt câu thoại và nhãn tài liệu.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trong câu thoại mẫu, “tờ tê” nghĩa là “tờ kia”, tức bản sao mà nhân vật đang chỉ. Hai phiếu dùng nhãn “chiếu chỉ” và “thánh chỉ” cho vật mẫu, không xác nhận lai lịch một văn bản thật."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đổi câu thoại thành “mang thánh chỉ vào” và giải thích “tê” là tên riêng của văn bản trong cả hai phiếu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Giữ nguyên “tờ tê” nhưng nói mọi người ở Huế hiện nay gọi chiếu chỉ bằng cụm ấy."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Trong câu thoại mẫu, “tờ tê” nghĩa là “tờ kia”, tức bản sao mà nhân vật đang chỉ. Hai phiếu dùng nhãn “chiếu chỉ” và “thánh chỉ” cho vật mẫu, không xác nhận lai lịch một văn bản thật.",
+            "feedbackVi": "Cụm chỉ định xác định vật trong cảnh nhờ cử chỉ. Nhãn của phiếu gọi loại văn bản, không phải tư liệu về xuất xứ."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giải thích từ trong cảnh mới",
+          "learningOutcome": "Giải thích biến thể từ chỉ định cùng ngữ cảnh và tránh suy ra giọng từ chữ viết.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong cảnh khác, nhân vật nói “cửa tê” và chỉ cửa cuối sân. Viết chú giải một câu cho khách.",
+            "answerVi": "“Cửa tê” ở đây là cửa kia, tức cửa cuối sân mà nhân vật đang chỉ.",
+            "feedbackVi": "Dựa vào ngữ cảnh, tránh nói thay mọi người dùng từ."
+          },
+          "vocabRefs": [
+            "voc_te_bf4479eb"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_sp_l1_hue_royal/P008",
+      "theme": "Biến thể địa phương",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo lời dẫn trang trọng và chú giải biến thể theo đúng người nói.",
+      "newVocabIds": [
+        "voc_dai_le_f33df489",
+        "voc_te_le_e0cf704f",
+        "voc_te_tu_fc7b89ab",
+        "voc_nhac_le_8ca5fc5a",
+        "voc_nha_nhac_8ff37a8a",
+        "voc_da_thua_349e6dd1",
+        "voc_rua_73eb344f",
+        "voc_doi_nhac_8d88e1c0"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ghi lại lời đáp trong bối cảnh lễ",
+          "learningOutcome": "Tái tạo lời dẫn trang trọng và chú giải biến thể theo đúng người nói.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh góc trưng bày minh họa về Huế. Bảng từ của phiên: đại lễ, tế lễ, tế tự, nhạc lễ, nhã nhạc, dạ thưa, rứa, đội nhạc.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "thuyet_minh_vien",
+              "textVi": "Trong kịch bản, một người đáp “dạ thưa” khi được mời giải thích. Một người bạn hỏi riêng “rứa là đến lượt mình à?”. Tờ chương trình bài học có mục nhã nhạc và ghi bối cảnh một đại lễ minh họa."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ giữ hai bối cảnh khi giải thích."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dai_le_f33df489",
+            "voc_te_le_e0cf704f",
+            "voc_te_tu_fc7b89ab",
+            "voc_nhac_le_8ca5fc5a",
+            "voc_nha_nhac_8ff37a8a",
+            "voc_da_thua_349e6dd1",
+            "voc_rua_73eb344f",
+            "voc_doi_nhac_8d88e1c0"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục chức năng",
+          "learningOutcome": "Tái tạo lời dẫn trang trọng và chú giải biến thể theo đúng người nói.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "“Dạ thưa” ở đây mở đầu kiểu lượt lời nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lệnh đổi nhạc khí trong buổi lễ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Lời đáp nhã nhặn trước khi giải thích."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tên gọi một loại nhạc lễ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Lời đáp nhã nhặn trước khi giải thích.",
+            "feedbackVi": "Cụm này tổ chức lượt đáp và thể hiện thái độ."
+          },
+          "vocabRefs": [
+            "voc_nhac_le_8ca5fc5a",
+            "voc_da_thua_349e6dd1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giải nghĩa nhờ câu hỏi",
+          "learningOutcome": "Tái tạo lời dẫn trang trọng và chú giải biến thể theo đúng người nói.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong mẩu “rứa là đến lượt mình à?”, từ “rứa” được chú thích gần nghĩa gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Kia"
+              },
+              {
+                "id": "o2",
+                "textVi": "Ai"
+              },
+              {
+                "id": "o3",
+                "textVi": "Vậy"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Vậy",
+            "feedbackVi": "Câu hỏi phản ứng với thông tin vừa nhận, tương ứng “vậy”."
+          },
+          "vocabRefs": [
+            "voc_rua_73eb344f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục nhãn chương trình",
+          "learningOutcome": "Tái tạo lời dẫn trang trọng và chú giải biến thể theo đúng người nói.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản chương trình tập có một mục “đội nhạc”. Câu nào giới thiệu đúng người tham gia?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mục này giới thiệu nhóm người đảm nhiệm phần nhạc."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mục này xác định một triều đại."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mục này chỉ riêng từng nhạc cụ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mục này giới thiệu nhóm người đảm nhiệm phần nhạc.",
+            "feedbackVi": "Đội nhạc chỉ nhóm người."
+          },
+          "vocabRefs": [
+            "voc_doi_nhac_8d88e1c0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách nghi thức và phần nhạc",
+          "learningOutcome": "Tái tạo lời dẫn trang trọng và chú giải biến thể theo đúng người nói.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu ghi “nhạc lễ trong cảnh tế lễ”. Diễn giải nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tên nhạc trùng nghĩa hoàn toàn với toàn bộ nghi thức."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phần nhạc có mặt trong nghi thức được dựng ở cảnh này."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chỉ cần tên nhạc là biết mọi bước tế tự."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Phần nhạc có mặt trong nghi thức được dựng ở cảnh này.",
+            "feedbackVi": "Phần nhạc và toàn bộ nghi thức có phạm vi khác nhau."
+          },
+          "vocabRefs": [
+            "voc_te_le_e0cf704f",
+            "voc_te_tu_fc7b89ab",
+            "voc_nhac_le_8ca5fc5a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết lời đáp theo hai vai",
+          "learningOutcome": "Tái tạo lời dẫn trang trọng và chú giải biến thể theo đúng người nói.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết một lời đáp mở đầu bằng “dạ thưa”, rồi viết cách diễn đạt “rứa” bằng từ trung tính trong câu mẫu.",
+            "answerVi": "Dạ thưa, em xin giải thích theo tấm thẻ này. “Vậy là đến lượt mình à?” là cách diễn đạt gần nghĩa trong cuộc trò chuyện mẫu.",
+            "feedbackVi": "Giữ khác biệt người nghe và mục đích."
+          },
+          "vocabRefs": [
+            "voc_da_thua_349e6dd1",
+            "voc_rua_73eb344f"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_sp_l1_hue_royal/P009",
+      "theme": "Biến thể địa phương",
+      "mode": "Biến đổi",
+      "learningOutcome": "Sửa lời giới thiệu khi một nhạc khí đổi hoặc khi khách cần giải thích phổ thông.",
+      "newVocabIds": [
+        "voc_dan_nhac_63a67869",
+        "voc_nhac_cong_51f7c919",
+        "voc_nhac_khi_335f3281",
+        "voc_nhac_cu_3caceda5",
+        "voc_dan_b8941dce",
+        "voc_dan_tranh_57abf0a5",
+        "voc_dan_nguyet_5ccbe364",
+        "voc_dan_nhi_e97ef865"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Thay nhạc khí trong bản giới thiệu",
+          "learningOutcome": "Sửa lời giới thiệu khi một nhạc khí đổi hoặc khi khách cần giải thích phổ thông.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh góc trưng bày minh họa về Huế. Bảng từ của phiên: dàn nhạc, nhạc công, nhạc khí, nhạc cụ, đàn, đàn tranh, đàn nguyệt, đàn nhị.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "thuyet_minh_vien",
+              "textVi": "Danh sách của dàn nhạc trong kịch bản tập gồm đàn tranh và đàn nhị. Người dẫn sẽ đọc từ danh sách, không đoán từ hình minh họa."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em cần biết đổi tên nhạc khí nào trước khi sửa toàn câu."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dan_nhac_63a67869",
+            "voc_nhac_cong_51f7c919",
+            "voc_nhac_khi_335f3281",
+            "voc_nhac_cu_3caceda5",
+            "voc_dan_b8941dce",
+            "voc_dan_tranh_57abf0a5",
+            "voc_dan_nguyet_5ccbe364",
+            "voc_dan_nhi_e97ef865"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chỉnh một dữ kiện",
+          "learningOutcome": "Sửa lời giới thiệu khi một nhạc khí đổi hoặc khi khách cần giải thích phổ thông.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Danh sách mới thay đàn nhị bằng đàn nguyệt. Dòng nào cập nhật đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Danh sách mới gồm đàn nhị và đàn nguyệt."
+              },
+              {
+                "id": "o2",
+                "textVi": "Danh sách mới chỉ gồm đàn tranh."
+              },
+              {
+                "id": "o3",
+                "textVi": "Danh sách mới gồm đàn tranh và đàn nguyệt."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Danh sách mới gồm đàn tranh và đàn nguyệt.",
+            "feedbackVi": "Chỉ nhạc khí thứ hai thay đổi."
+          },
+          "vocabRefs": [
+            "voc_nhac_khi_335f3281",
+            "voc_dan_b8941dce",
+            "voc_dan_tranh_57abf0a5",
+            "voc_dan_nguyet_5ccbe364",
+            "voc_dan_nhi_e97ef865"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép người với vật",
+          "learningOutcome": "Sửa lời giới thiệu khi một nhạc khí đổi hoặc khi khách cần giải thích phổ thông.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tấm thẻ cần giới thiệu người chơi đàn. Từ nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nhạc công"
+              },
+              {
+                "id": "o2",
+                "textVi": "Đàn nhị"
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhạc khí"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nhạc công",
+            "feedbackVi": "Nhạc công chỉ người thực hiện phần nhạc."
+          },
+          "vocabRefs": [
+            "voc_nhac_cong_51f7c919",
+            "voc_nhac_khi_335f3281",
+            "voc_dan_b8941dce",
+            "voc_dan_nhi_e97ef865"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giải nghĩa trong lời dẫn",
+          "learningOutcome": "Sửa lời giới thiệu khi một nhạc khí đổi hoặc khi khách cần giải thích phổ thông.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khách hỏi “nhạc khí” nghĩa là gì trong danh sách. Trả lời thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tên gọi hai nghệ sĩ trên sân khấu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ở đây là những nhạc cụ được liệt kê."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tên của một nghi lễ."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Ở đây là những nhạc cụ được liệt kê.",
+            "feedbackVi": "Danh sách gồm các vật dùng để trình diễn."
+          },
+          "vocabRefs": [
+            "voc_nhac_khi_335f3281",
+            "voc_nhac_cu_3caceda5"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ phạm vi chương trình",
+          "learningOutcome": "Sửa lời giới thiệu khi một nhạc khí đổi hoặc khi khách cần giải thích phổ thông.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một hình đàn nguyệt đứng cạnh chương trình nhưng không có trong danh sách cũ. Câu nào đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hình minh họa chứng minh có đàn nguyệt trong chương trình cũ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Có hình đàn nguyệt nên chắc chắn dàn nhạc chỉ chơi cây này."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hình minh họa có đàn nguyệt. Danh sách cũ chỉ ghi đàn tranh và đàn nhị."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Hình minh họa có đàn nguyệt. Danh sách cũ chỉ ghi đàn tranh và đàn nhị.",
+            "feedbackVi": "Hình và danh sách là hai căn cứ khác nhau."
+          },
+          "vocabRefs": [
+            "voc_dan_nhac_63a67869",
+            "voc_dan_b8941dce",
+            "voc_dan_tranh_57abf0a5",
+            "voc_dan_nguyet_5ccbe364",
+            "voc_dan_nhi_e97ef865"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chuyển lời cho khách mới",
+          "learningOutcome": "Sửa lời giới thiệu khi một nhạc khí đổi hoặc khi khách cần giải thích phổ thông.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Giới thiệu thay đổi cho khách không biết từ “nhạc khí” trong hai câu ngắn.",
+            "answerVi": "Dàn nhạc trong kịch bản sẽ dùng đàn tranh và đàn nguyệt. Đây là hai nhạc cụ được liệt kê trong phiên bản mới.",
+            "feedbackVi": "Giữ tên sau khi đổi và dùng từ dễ hiểu."
+          },
+          "vocabRefs": [
+            "voc_dan_nhac_63a67869",
+            "voc_nhac_khi_335f3281",
+            "voc_nhac_cu_3caceda5",
+            "voc_dan_b8941dce",
+            "voc_dan_tranh_57abf0a5",
+            "voc_dan_nguyet_5ccbe364"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "planId": "node_sp_l1_hue_royal/P010",
+      "theme": "Diễn giải theo người nghe",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Điều chỉnh lượng thuật ngữ theo câu hỏi và giải thích một biến thể trong lời thoại.",
+      "newVocabIds": [
+        "voc_chi_f5858a65",
+        "voc_sao_dddf6c82",
+        "voc_sao_truc_0df4b633",
+        "voc_trong_le_3ad41edc",
+        "voc_chuong_8c0ba1bc",
+        "voc_mo_d82edaf7",
+        "voc_phach_tre_c1d85a7a",
+        "voc_phuc_suc_82a183a0"
+      ],
+      "slides": [
+        {
+          "id": "P010-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Giải thích tờ chương trình cho khách",
+          "learningOutcome": "Điều chỉnh lượng thuật ngữ theo câu hỏi và giải thích một biến thể trong lời thoại.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh góc trưng bày minh họa về Huế. Bảng từ của phiên: chi, sáo, sáo trúc, trống lễ, chuông, mõ, phách tre, phục sức.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "thuyet_minh_vien",
+              "textVi": "Trên tờ chương trình tập có các nhãn “sáo trúc”, “trống lễ” và “phách tre”. Một khách trong kịch bản hỏi bạn “đó là cái chi?”."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ trả lời câu họ hỏi và chỉ chỗ để đọc thêm."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_chi_f5858a65",
+            "voc_sao_dddf6c82",
+            "voc_sao_truc_0df4b633",
+            "voc_trong_le_3ad41edc",
+            "voc_chuong_8c0ba1bc",
+            "voc_mo_d82edaf7",
+            "voc_phach_tre_c1d85a7a",
+            "voc_phuc_suc_82a183a0"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện câu hỏi",
+          "learningOutcome": "Điều chỉnh lượng thuật ngữ theo câu hỏi và giải thích một biến thể trong lời thoại.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nhân vật hỏi “đó là cái chi?” để biết điều gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đồ vật được chỉ là gì."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ai lập chương trình."
+              },
+              {
+                "id": "o3",
+                "textVi": "Sự kiện diễn ra năm nào."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đồ vật được chỉ là gì.",
+            "feedbackVi": "“Chi” ở đây mang nghĩa “gì”."
+          },
+          "vocabRefs": [
+            "voc_chi_f5858a65"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khoanh trọng tâm trả lời",
+          "learningOutcome": "Điều chỉnh lượng thuật ngữ theo câu hỏi và giải thích một biến thể trong lời thoại.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khách chỉ vào nhãn sáo trúc. Lời nào đi thẳng vào câu hỏi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chương trình có nhiều nghi thức cung đình rất dài."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đây là sáo trúc, một loại sáo được ghi trong chương trình."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đây là trang phục của nhạc công."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Đây là sáo trúc, một loại sáo được ghi trong chương trình.",
+            "feedbackVi": "Câu đầu gọi tên vật và cho loại chung."
+          },
+          "vocabRefs": [
+            "voc_sao_dddf6c82",
+            "voc_sao_truc_0df4b633"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn nhóm chú thích",
+          "learningOutcome": "Điều chỉnh lượng thuật ngữ theo câu hỏi và giải thích một biến thể trong lời thoại.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bảng A ghi sáo, chuông và mõ. Bảng B ghi phục sức. Nếu muốn tra vật tạo âm thanh, tìm ở đâu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bảng B"
+              },
+              {
+                "id": "o2",
+                "textVi": "Phần tên người xem"
+              },
+              {
+                "id": "o3",
+                "textVi": "Bảng A"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Bảng A",
+            "feedbackVi": "Bảng A liệt kê các nhạc khí hoặc vật phát âm trong mẫu."
+          },
+          "vocabRefs": [
+            "voc_sao_dddf6c82",
+            "voc_chuong_8c0ba1bc",
+            "voc_mo_d82edaf7",
+            "voc_phuc_suc_82a183a0"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi theo câu hỏi mới",
+          "learningOutcome": "Điều chỉnh lượng thuật ngữ theo câu hỏi và giải thích một biến thể trong lời thoại.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khách mới hỏi vật nào được ghi là dùng trong phần lễ. Phiếu chỉ gắn ghi chú ấy với trống lễ. Trả lời thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chú thích về phần lễ gắn với trống lễ trên phiếu này."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phách tre luôn thay được trống lễ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mọi nhạc khí trên bảng chỉ dùng trong nghi lễ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chú thích về phần lễ gắn với trống lễ trên phiếu này.",
+            "feedbackVi": "Không mở rộng ngoài nội dung phiếu."
+          },
+          "vocabRefs": [
+            "voc_trong_le_3ad41edc",
+            "voc_phach_tre_c1d85a7a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giải thích cho hai người",
+          "learningOutcome": "Điều chỉnh lượng thuật ngữ theo câu hỏi và giải thích một biến thể trong lời thoại.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trả lời cho người chỉ vào phách tre và cho bạn hỏi từ “chi” có nghĩa gì.",
+            "answerVi": "Đó là phách tre, tên ghi trên bảng chương trình. Trong câu bạn vừa hỏi, “chi” có nghĩa gần với “gì”.",
+            "feedbackVi": "Giữ vật được chỉ và nghĩa từ trong đúng tình huống."
+          },
+          "vocabRefs": [
+            "voc_chi_f5858a65",
+            "voc_phach_tre_c1d85a7a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "planId": "node_sp_l1_hue_royal/P011",
+      "theme": "Diễn giải theo người nghe",
+      "mode": "Tái tạo",
+      "learningOutcome": "Khôi phục tên gọi và chọn diễn giải phổ thông khi hình không đủ xác định chức danh.",
+      "newVocabIds": [
+        "voc_trang_phuc_2ddbc92f",
+        "voc_trieu_phuc_4669b084",
+        "voc_le_phuc_3e59d1ee",
+        "voc_ao_bao_647189aa",
+        "voc_long_bao_521bef44",
+        "voc_mao_c9e6102a",
+        "voc_tieng_dia_phuong_bc25191d",
+        "voc_phuong_ngu_0ed9fe4d"
+      ],
+      "slides": [
+        {
+          "id": "P011-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Dựng lại chú thích trang phục",
+          "learningOutcome": "Khôi phục tên gọi và chọn diễn giải phổ thông khi hình không đủ xác định chức danh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh góc trưng bày minh họa về Huế. Bảng từ của phiên: trang phục, triều phục, lễ phục, áo bào, long bào, mão, tiếng địa phương, phương ngữ.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "thuyet_minh_vien",
+              "textVi": "Thẻ trưng bày giả lập ghi một bộ lễ phục và một chiếc mão. Phiếu mới không ghi người mặc là ai."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ phân biệt tên đồ vật với người từng mặc. Chú thích thảo luận thêm từ “triều phục” để gọi y phục mặc khi vào chầu trong kịch bản; thẻ mẫu chưa xác nhận bộ lễ phục này từng dùng trong dịp đó."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_trang_phuc_2ddbc92f",
+            "voc_trieu_phuc_4669b084",
+            "voc_le_phuc_3e59d1ee",
+            "voc_ao_bao_647189aa",
+            "voc_long_bao_521bef44",
+            "voc_mao_c9e6102a",
+            "voc_tieng_dia_phuong_bc25191d",
+            "voc_phuong_ngu_0ed9fe4d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn mục theo phạm vi",
+          "learningOutcome": "Khôi phục tên gọi và chọn diễn giải phổ thông khi hình không đủ xác định chức danh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tên nhóm nào bao quát áo và mão trong thẻ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phương ngữ"
+              },
+              {
+                "id": "o2",
+                "textVi": "Trang phục"
+              },
+              {
+                "id": "o3",
+                "textVi": "Tiếng địa phương"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Trang phục",
+            "feedbackVi": "Trang phục bao quát đồ mặc và phục sức đi kèm."
+          },
+          "vocabRefs": [
+            "voc_trang_phuc_2ddbc92f",
+            "voc_mao_c9e6102a",
+            "voc_tieng_dia_phuong_bc25191d",
+            "voc_phuong_ngu_0ed9fe4d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục từ ghi trên thẻ",
+          "learningOutcome": "Khôi phục tên gọi và chọn diễn giải phổ thông khi hình không đủ xác định chức danh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu mục vật đang chỉ chiếc mão, điền tên nào theo phiếu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Áo bào"
+              },
+              {
+                "id": "o2",
+                "textVi": "Long bào"
+              },
+              {
+                "id": "o3",
+                "textVi": "Mão"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Mão",
+            "feedbackVi": "Phiếu nêu đúng đồ đội đầu."
+          },
+          "vocabRefs": [
+            "voc_ao_bao_647189aa",
+            "voc_long_bao_521bef44",
+            "voc_mao_c9e6102a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn diễn giải theo người nghe",
+          "learningOutcome": "Khôi phục tên gọi và chọn diễn giải phổ thông khi hình không đủ xác định chức danh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khách chưa hiểu “lễ phục”. Câu nào giải thích dễ tiếp nhận?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đây là trang phục được giới thiệu cho dịp nghi lễ trong thẻ mẫu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Lễ phục là tên một phương ngữ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đây là mọi thứ được mặc hằng ngày."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đây là trang phục được giới thiệu cho dịp nghi lễ trong thẻ mẫu.",
+            "feedbackVi": "Mô tả chức năng trên nhãn mà không suy ra người mặc."
+          },
+          "vocabRefs": [
+            "voc_trang_phuc_2ddbc92f",
+            "voc_le_phuc_3e59d1ee",
+            "voc_phuong_ngu_0ed9fe4d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc nhãn và hình độc lập",
+          "learningOutcome": "Khôi phục tên gọi và chọn diễn giải phổ thông khi hình không đủ xác định chức danh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một hình áo có họa tiết, không có nhãn “long bào”. Chọn câu biên tập.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tất cả áo có họa tiết đều là long bào."
+              },
+              {
+                "id": "o2",
+                "textVi": "Có thể mô tả họa tiết nhìn thấy, rồi kiểm tra nhãn trước khi gọi là long bào."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mão đi kèm đủ để xác định người mặc là vua."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Có thể mô tả họa tiết nhìn thấy, rồi kiểm tra nhãn trước khi gọi là long bào.",
+            "feedbackVi": "Hình cho chi tiết thị giác, tên và người mặc cần nguồn."
+          },
+          "vocabRefs": [
+            "voc_long_bao_521bef44",
+            "voc_mao_c9e6102a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục chú thích kép",
+          "learningOutcome": "Khôi phục tên gọi và chọn diễn giải phổ thông khi hình không đủ xác định chức danh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết hai câu cho khách mới, một câu gọi tên áo trên phiếu, một câu nói về thông tin còn thiếu.",
+            "answerVi": "Phiếu gọi bộ đồ là lễ phục. Phiếu chưa nêu ai từng mặc bộ đồ ấy.",
+            "feedbackVi": "Tránh tự thêm chức danh từ hình ảnh."
+          },
+          "vocabRefs": [
+            "voc_le_phuc_3e59d1ee"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "planId": "node_sp_l1_hue_royal/P012",
+      "theme": "Diễn giải theo người nghe",
+      "mode": "Biến đổi",
+      "learningOutcome": "Chuyển lời giới thiệu giữa hai đối tượng và giải thích phạm vi biến thể Huế.",
+      "newVocabIds": [
+        "voc_bam_bao_d8b72af5",
+        "voc_bam_680b7c6b",
+        "voc_kinh_ngu_hue_6802fb97",
+        "voc_kinh_ngu_84b23ff3",
+        "voc_bien_the_6c15b570",
+        "voc_giong_hue_4f46451b",
+        "voc_phuong_0c85719b",
+        "voc_thua_dc914dd6"
+      ],
+      "slides": [
+        {
+          "id": "P012-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Điều chỉnh cách gọi và mức trang trọng",
+          "learningOutcome": "Chuyển lời giới thiệu giữa hai đối tượng và giải thích phạm vi biến thể Huế.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Cảnh góc trưng bày minh họa về Huế. Bảng từ của phiên: bẩm báo, bẩm, kính ngữ Huế, kính ngữ, biến thể, giọng Huế, phượng, thưa.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "thuyet_minh_vien",
+              "textVi": "Câu “bẩm” trong đoạn dựng mang nhãn vai bề tôi. Câu “dạ, thưa cô” nằm trong cuộc trò chuyện hiện đại giả lập."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ không đưa nguyên lời của nhân vật cung đình vào mọi tình huống bây giờ. Mục “kính ngữ Huế” đặt cạnh các ví dụ biến thể trong lời trò chuyện. Cần nhãn bối cảnh để biết khi nào và với ai người nói dùng cách xưng hô ấy."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_bam_bao_d8b72af5",
+            "voc_bam_680b7c6b",
+            "voc_kinh_ngu_hue_6802fb97",
+            "voc_kinh_ngu_84b23ff3",
+            "voc_bien_the_6c15b570",
+            "voc_giong_hue_4f46451b",
+            "voc_phuong_0c85719b",
+            "voc_thua_dc914dd6"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi tình huống",
+          "learningOutcome": "Chuyển lời giới thiệu giữa hai đối tượng và giải thích phạm vi biến thể Huế.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Lời nào hợp khi hỏi người hướng dẫn về họa tiết phượng ở buổi tham quan?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bẩm báo triều đình, hạ thần xin hỏi."
+              },
+              {
+                "id": "o2",
+                "textVi": "Này, cái đó là gì, trả lời ngay."
+              },
+              {
+                "id": "o3",
+                "textVi": "Thưa cô, cô có thể giải thích họa tiết này theo phiếu giúp cháu không?"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Thưa cô, cô có thể giải thích họa tiết này theo phiếu giúp cháu không?",
+            "feedbackVi": "Lời đầu lịch sự và phù hợp vai khách với người hướng dẫn."
+          },
+          "vocabRefs": [
+            "voc_bam_bao_d8b72af5",
+            "voc_bam_680b7c6b",
+            "voc_phuong_0c85719b",
+            "voc_thua_dc914dd6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kể lại cách dùng “bẩm”",
+          "learningOutcome": "Chuyển lời giới thiệu giữa hai đối tượng và giải thích phạm vi biến thể Huế.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào chú giải “bẩm” theo đúng mẩu dựng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trong đoạn dựng, nhân vật dùng “bẩm” để mở lời với người có vai vế cao hơn."
+              },
+              {
+                "id": "o2",
+                "textVi": "“Bẩm” là tên một họa tiết trang trí."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ai dùng “bẩm” cũng đang nói giọng Huế giống nhau."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Trong đoạn dựng, nhân vật dùng “bẩm” để mở lời với người có vai vế cao hơn.",
+            "feedbackVi": "Chú thích nêu vai và tình huống thực tế trên thẻ."
+          },
+          "vocabRefs": [
+            "voc_bam_680b7c6b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ giới hạn của giọng",
+          "learningOutcome": "Chuyển lời giới thiệu giữa hai đối tượng và giải thích phạm vi biến thể Huế.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hai nhân vật dùng cùng câu “dạ, thưa cô” trong hai văn bản; một nhân vật dùng thêm “cổng nớ”. Biên tập viên muốn xác định hai người có cùng thanh điệu và cùng mức trang trọng. Phản hồi nào phân biệt được hai việc?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cả hai viết “dạ, thưa cô” nên thanh điệu và mức trang trọng của họ chắc chắn giống nhau."
+              },
+              {
+                "id": "o2",
+                "textVi": "Có thể so sánh cách xưng hô và mục đích giao tiếp dựa trên bối cảnh. “Cổng nớ” cho thấy một cách dùng từ; muốn đối chiếu thanh điệu của hai người, cần mẫu đọc xác thực."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chỉ cần thấy từ “nớ” là biết hai người dùng khác thanh điệu ở mọi âm tiết."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Có thể so sánh cách xưng hô và mục đích giao tiếp dựa trên bối cảnh. “Cổng nớ” cho thấy một cách dùng từ; muốn đối chiếu thanh điệu của hai người, cần mẫu đọc xác thực.",
+            "feedbackVi": "Văn bản cho phép phân tích từ và vai giao tiếp; đối chiếu phát âm cần mẫu giọng cụ thể."
+          },
+          "vocabRefs": [
+            "voc_thua_dc914dd6"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giới thiệu cho nhóm mới",
+          "learningOutcome": "Chuyển lời giới thiệu giữa hai đối tượng và giải thích phạm vi biến thể Huế.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trẻ nhỏ hỏi có phải khách nào cũng cần dùng kính ngữ như trong đoạn dựng không. Trả lời thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tất cả khách phải nói đúng như nhân vật."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mọi lời trang trọng đều phải mở đầu bằng “bẩm báo”."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cách xưng hô đổi theo vai và nơi nói. Đoạn dựng cho thấy một tình huống cụ thể."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cách xưng hô đổi theo vai và nơi nói. Đoạn dựng cho thấy một tình huống cụ thể.",
+            "feedbackVi": "Lời giải thích phân biệt mẫu tình huống với quy tắc chung."
+          },
+          "vocabRefs": [
+            "voc_bam_bao_d8b72af5",
+            "voc_bam_680b7c6b",
+            "voc_kinh_ngu_84b23ff3"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết đối chiếu bối cảnh",
+          "learningOutcome": "Chuyển lời giới thiệu giữa hai đối tượng và giải thích phạm vi biến thể Huế.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu tự đối chiếu sau góc trưng bày minh họa về Huế.",
+            "characters": [
+              {
+                "id": "thuyet_minh_vien",
+                "role": "người phụ trách thẻ trưng bày"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "thuyet_minh_vien",
+              "textVi": "Đoàn khách đọc bản chép “cổng nớ” khi nhân vật nói với bạn và trỏ về cổng ở xa. Hai khách muốn dùng câu “bẩm” trong kịch bản cung đình để hỏi người hướng dẫn hiện nay. Hãy giải thích nghĩa của “nớ” trong bối cảnh và sửa lời hỏi cho phù hợp, rồi nêu phần nào phải có mẫu đọc mới đối chiếu được."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Gợi ý đối chiếu: Trong câu này, “cổng nớ” là cổng mà người nói đang chỉ ở xa. “Bẩm” thuộc lời của vai bề tôi trong đoạn dựng. Khi tham quan, có thể hỏi “Thưa cô, cô có thể chỉ giúp cháu cổng đó được không ạ?”. Bản chép cho thấy từ và vai giao tiếp; muốn so cách lên xuống giọng thì cần nghe mẫu đọc."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "selfAssessment": {
+            "promptVi": "Đoàn khách đọc bản chép “cổng nớ” khi nhân vật nói với bạn và trỏ về cổng ở xa. Hai khách muốn dùng câu “bẩm” trong kịch bản cung đình để hỏi người hướng dẫn hiện nay. Hãy giải thích nghĩa của “nớ” trong bối cảnh và sửa lời hỏi cho phù hợp, rồi nêu phần nào phải có mẫu đọc mới đối chiếu được.",
+            "sampleResponseVi": "Trong câu này, “cổng nớ” là cổng mà người nói đang chỉ ở xa. “Bẩm” thuộc lời của vai bề tôi trong đoạn dựng. Khi tham quan, có thể hỏi “Thưa cô, cô có thể chỉ giúp cháu cổng đó được không ạ?”. Bản chép cho thấy từ và vai giao tiếp; muốn so cách lên xuống giọng thì cần nghe mẫu đọc.",
+            "rubricVi": [
+              "Giải thích được cách dùng từ theo vật và quan hệ trong cảnh.",
+              "Đặt lại lời hỏi cho người hướng dẫn hiện nay và giải thích thay đổi.",
+              "Giữ ranh giới giữa phân tích từ trên văn bản và phân tích thanh điệu từ mẫu đọc."
+            ],
+            "scoring": "unscored"
+          },
+          "authoringActivityType": "summary_score_report_only"
+        }
+      ]
+    }
+  ]
+}
