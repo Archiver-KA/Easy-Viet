@@ -109,3 +109,8 @@ Persisted/shared SourceLang values are "JA" | "KO" | "EN" | "ZH", matching Prism
 The SceneManager owns transient scene navigation only. It does not own the unlock decision, UserNodeProgress, mastery, score, vocabulary introduction, or FSRS state. A backend authorization response is a gate result, not a learning-state mutation by the renderer.
 
 ZH/zh is the approved content contract; migration, UI locale registration, translation validation and runtime verification are required before release. Existing persisted language identities are unchanged.
+
+
+## Cross-platform synchronization draft — pending audit
+
+Shared presentation across web and mobile shells; SceneManager remains sole camera and scene lifecycle authority. Adaptive viewport policy: 29; projection: 17. Focus intent is separate from MapNode navigation; hotspot navigation wins overlap. Preserve backend gate, scene preparation before commit, and existing learning engine authority.

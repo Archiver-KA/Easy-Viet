@@ -122,3 +122,8 @@ The implementation may use more granular internal states, but externally observa
 During resolving and preparing, parent scene input is disabled as specified in step 4. Therefore the parent camera cannot be panned by ordinary user input during that interval. The stale-parent guard protects against external state replacement, viewport/camera updates from the application shell, another authorized SceneManager command, or a superseding request—not against a user pan that the disabled input contract forbids.
 
 A test for stale parent state must inject a versioned external SceneManager update or superseding request while preparation is pending. It must not ask a user to pan the parent while input is disabled. Parent snapshot creation remains after successful preparation and before the atomic child commit.
+
+
+## Cross-platform synchronization draft — pending audit
+
+Back restores scene-space camera snapshot, clamps if necessary for valid bounds, recomputes derived projection; this qualifies exact restoration when viewport changes. Resize retains transition owner and stale-state checks; no second transition or camera owner. Background/resume policy in 30. Invalid focus falls back to valid overview without learning mutation. Preserve existing stack, resource ownership, authorization and stale completion invariants.
