@@ -577,7 +577,7 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "Mật độ cao hơn chứng minh mọi tuyến A đều tắc."
+                "textVi": "A có mật độ cao hơn nên giờ đi làm ở A đông xe hơn B."
               },
               {
                 "id": "o2",
@@ -585,7 +585,7 @@
               },
               {
                 "id": "o3",
-                "textVi": "B ít đông hơn nên thời gian đi luôn ngắn."
+                "textVi": "B có mật độ thấp hơn nên thời gian đi làm ở B ngắn hơn A."
               }
             ],
             "correctOptionId": "o2",
@@ -1175,11 +1175,11 @@
               },
               {
                 "id": "o2",
-                "textVi": "Không có lối đi bộ nên không cần đánh giá bến."
+                "textVi": "Chưa biết lối đi bộ nên chỉ cần đếm điểm dừng, không cần xét cách đến bến."
               },
               {
                 "id": "o3",
-                "textVi": "Có nhiều bến hơn nên mọi hộ đi bộ thuận lợi."
+                "textVi": "Có thêm điểm dừng dự kiến nên hồ sơ đã chứng minh người dân đi bộ đến bến dễ hơn."
               }
             ],
             "correctOptionId": "o1",
@@ -1318,7 +1318,7 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "Khí thải giảm → đóng làn → mọi xe chạy nhanh."
+                "textVi": "Đóng làn → xe chờ lâu hơn → khí thải giảm vì xe chạy chậm."
               },
               {
                 "id": "o2",
@@ -1326,7 +1326,7 @@
               },
               {
                 "id": "o3",
-                "textVi": "Ùn tắc chứng minh mọi xe đều nổ máy."
+                "textVi": "Đóng làn → xe chờ lâu hơn → thời gian nổ máy tăng dù xe tắt máy lúc chờ."
               }
             ],
             "correctOptionId": "o2",
@@ -1976,7 +1976,7 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "Trùng giờ đủ xác định mọi bụi do thi công."
+                "textVi": "Bụi tăng đúng giờ thi công nên công trình là nguồn bụi chính tại điểm đo."
               },
               {
                 "id": "o2",
@@ -1984,7 +1984,7 @@
               },
               {
                 "id": "o3",
-                "textVi": "Thi công chắc chắn không liên quan đến bụi."
+                "textVi": "Bụi có thể đến từ nguồn khác, vậy công trình không góp phần vào số đo."
               }
             ],
             "correctOptionId": "o2",
@@ -2628,7 +2628,7 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "30 kg đã tái chế hoàn toàn."
+                "textVi": "30 kg đã được tái chế sau bước phân loại."
               },
               {
                 "id": "o2",
@@ -2636,7 +2636,7 @@
               },
               {
                 "id": "o3",
-                "textVi": "30 kg chắc chắn đã chôn lấp."
+                "textVi": "30 kg đã được đưa đến bãi chôn lấp sau bước phân loại."
               }
             ],
             "correctOptionId": "o2",
@@ -2873,11 +2873,11 @@
           },
           "dialogue": [],
           "interaction": {
-            "promptVi": "Chỉ 40% hộp của A quay lại. Cần sửa nhận định nào?",
+            "promptVi": "Chỉ 40% hộp của A quay lại. Nên sửa nhận định theo hướng nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Mọi hộp đã dùng lại nhiều lần như dự kiến."
+                "textVi": "Kế hoạch rửa đã áp dụng cho toàn bộ hộp của A sau một lượt."
               },
               {
                 "id": "o2",
@@ -2885,7 +2885,7 @@
               },
               {
                 "id": "o3",
-                "textVi": "Phương án không cần vận hành thu hồi."
+                "textVi": "Tỷ lệ 40% chỉ liên quan vận chuyển, không ảnh hưởng số lượt hộp được tái sử dụng."
               }
             ],
             "correctOptionId": "o2",
@@ -3227,11 +3227,11 @@
               },
               {
                 "id": "o2",
-                "textVi": "A tốt hơn mà không cần biết mục tiêu."
+                "textVi": "A nên được chọn vì dùng ít năng lượng; lượng nước dùng nhiều hơn không cần xét."
               },
               {
                 "id": "o3",
-                "textVi": "B dùng ít hơn ở mọi chỉ số."
+                "textVi": "B dùng ít nước và ít năng lượng hơn A."
               }
             ],
             "correctOptionId": "o1",
@@ -3523,7 +3523,7 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "Điện gió chắc chắn cho sản lượng lớn nhất."
+                "textVi": "Điện gió là phương án có sản lượng dự kiến cao nhất trong hồ sơ."
               },
               {
                 "id": "o2",
@@ -3531,7 +3531,7 @@
               },
               {
                 "id": "o3",
-                "textVi": "Điện gió và điện mặt trời ở mọi nơi cho cùng kết quả."
+                "textVi": "Điện gió và điện mặt trời có sản lượng dự kiến ngang nhau trong hồ sơ."
               }
             ],
             "correctOptionId": "o2",
@@ -3776,7 +3776,7 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "Mở đường giải thích mọi mất rừng trong vùng."
+                "textVi": "Mở đường là nguyên nhân chính của toàn bộ diện tích rừng giảm theo phiếu."
               },
               {
                 "id": "o2",
@@ -3784,7 +3784,7 @@
               },
               {
                 "id": "o3",
-                "textVi": "Mọi sinh vật đã biến mất khỏi cả khu."
+                "textVi": "Hành lang sinh vật đã bị cắt hoàn toàn nên không còn loài nào qua lại."
               }
             ],
             "correctOptionId": "o2",
@@ -3883,11 +3883,11 @@
               },
               {
                 "id": "o2",
-                "textVi": "A tránh hành lang nên không có bất kỳ tác động nào."
+                "textVi": "A tránh hành lang nên có thể chọn ngay mà không xét chi phí tuyến dài hơn."
               },
               {
                 "id": "o3",
-                "textVi": "B ngắn hơn nên tốt hơn theo mọi tiêu chí."
+                "textVi": "B ngắn hơn nên giảm chia cắt sinh cảnh so với A."
               }
             ],
             "correctOptionId": "o1",

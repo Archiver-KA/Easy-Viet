@@ -1,9 +1,9 @@
 # Review sư phạm — node_sg_l1_cafe_intro
 
-- Người duyệt: agent AI `/root/pedagogy_review`.
-- Thời điểm: 2026-12-26 22:21 UTC.
+- Người duyệt bản hiện tại: agent AI `/root/c2_debate` (review độc lập sau bổ sung lời thoại).
+- Thời điểm review bản hiện tại: 2026-12-27 17:30 UTC.
 - Quyết định: **Chấp thuận nội dung sư phạm tiếng Việt** của phiên bản dưới đây để tiếp tục quy trình xuất bản, không cần ký duyệt của người thật.
-- Phiên bản được duyệt: SHA-256 `3e43da27c65ceb744d3175bef084ad150d0e9ecb15be9cedca4bf00ba22f3a15` của `Vietslide/Content/node_sg_l1_cafe_intro.json`. Nếu văn bản hoặc đáp án thay đổi, chạy kiểm tra và review lại bản thay đổi.
+- Phiên bản được duyệt: SHA-256 `389e9401d29f8be90fb27535fad39e3d53c02bc83fe06f3a03fea8b699fa5d98` của `Vietslide/Content/node_sg_l1_cafe_intro.json`. Nếu văn bản hoặc đáp án thay đổi, chạy kiểm tra và review lại bản thay đổi.
 
 ## Phạm vi review
 
@@ -26,3 +26,7 @@ Trước khi phát hành toàn bộ sản phẩm, cần hoàn thành bản dịc
 ### Kiểm tra lại sau khi phân bố vị trí đáp án
 
 Agent AI `/root/b2_review_scoring` đã đối chiếu phiên bản trước và sau điều chỉnh thứ tự lựa chọn. Đề bài, đáp án, nội dung các phương án, phản hồi, điểm và lời thoại trùng khớp. Vị trí đáp án hiện phân bổ 13/13/12. Validator 28 báo 0 lỗi và 25 cảnh báo. SHA-256 ở đầu hồ sơ áp dụng cho bản đã kiểm tra lại.
+
+### Review bổ sung sau hoàn thiện lời thoại
+
+Bổ sung xưng hô và từ mới trong cảnh; sửa chuỗi hỏi thăm, chỉ chỗ ngồi và lời đáp sau khi được giúp cho tự nhiên ở mức A1. Đã đối chiếu lượt lời, câu hỏi và đáp án trong các phiên có thay đổi; không phát hiện mâu thuẫn còn lại ở phần bổ sung. Validator 28 đạt 0 lỗi, 10 cảnh báo về từ tiếp nhận trước phiên giới thiệu; audit 32 xác nhận 0 mục từ mới thiếu trong lời thoại/tương tác của node này. Các cảnh báo sequencing không phải lỗi chặn biên soạn. Chấp thuận bản JSON theo SHA-256 ở đầu hồ sơ; asset, bản dịch, audio và runtime vẫn thuộc các bước sản xuất tiếp theo.

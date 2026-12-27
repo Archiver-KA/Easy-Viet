@@ -1,13 +1,9 @@
 # Review sư phạm — node_mt_l2_tropical_fruits
 
-- Người duyệt: agent AI `/root/a2_review_city`.
-- Quyết định: **Chấp thuận nội dung sư phạm tiếng Việt** sau sửa và rà soát độc lập.
-- SHA-256 JSON đã duyệt: `19e47854f4768180be30e59f4d71ccc58cfde3f87cdf29ae4dfd3d7421b6d291`.
+- Người duyệt độc lập: agent AI `/root/review_five`.
+- Quyết định: **Chấp thuận nội dung sư phạm tiếng Việt** để tiếp tục quy trình sản xuất.
+- SHA-256 JSON đã duyệt: `2c7c54186dabc481b1e41b311b6f0d090735d6294a8f720d5afc740dad19c2b3`.
 
-Đã đối chiếu syllabus 13b, ma trận 04, curriculum 07 và catalog 27: 9 phiên, 54 slide, 74 mục từ mới. Đã thay template lặp bằng các cảnh hỏi tên trái cây, đơn vị cân, độ chín/chất lượng và xác nhận mua; xưng hô cô–con cùng các từ miền Tây được giữ tự nhiên, và mọi câu hỏi S03 có đáp án xuất hiện đúng trong câu trích. Transfer tasks có mục đích mua hàng rõ ràng.
+Đã đối chiếu syllabus 13b, chỉ tiêu node trong ma trận 04/curriculum 07 và phân bổ catalog 27: 9 phiên, 54 slide, 74 mục từ. Đối chiếu P001–P009 về tên quả, đơn vị bán, độ chín và thao tác mua hàng. Chia các danh sách trái cây dồn vào một câu thành những lượt hỏi–đáp có lựa chọn thực tế; giữ cô–con nhất quán. Viết lại câu hỏi S04/S06 và phương án nhiễu S02–S06 để kiểm tra đúng thông tin theo cảnh, tránh chép cùng một mẫu qua các phiên.
 
-Validator 28 đạt 0 lỗi; cảnh báo sequencing là incidental/receptive use được chấp nhận. Audio, ảnh và runtime mapping vẫn chưa được xác nhận.
-
-### Kiểm tra lại sau khi phân bố vị trí đáp án
-
-Agent AI `/root/b2_review_scoring` đã đối chiếu phiên bản trước và sau điều chỉnh thứ tự lựa chọn. Đề bài, đáp án, nội dung các phương án, phản hồi, điểm và lời thoại trùng khớp. Vị trí đáp án hiện phân bổ 15/15/14. Validator 28 báo 0 lỗi và 22 cảnh báo. SHA-256 ở đầu hồ sơ áp dụng cho bản đã kiểm tra lại.
+Validator 28 đạt 0 lỗi (23 cảnh báo tiếp xúc từ trước phiên giới thiệu); audit 32 xác nhận toàn bộ từ mới của node xuất hiện trong lời thoại hoặc bài tập cùng phiên. Cảnh báo được giữ cho lượt kiểm tra trình tự khi dựng slide; một số là từ đơn nằm trong cụm đã gặp. Phân bố vị trí đáp án được giữ sau biên tập. Chấp thuận này áp dụng cho nội dung tiếng Việt theo SHA trên; audio, ảnh, bản dịch và ánh xạ runtime cần kiểm tra ở các lượt riêng.

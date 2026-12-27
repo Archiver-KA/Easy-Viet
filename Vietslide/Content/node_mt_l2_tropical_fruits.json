@@ -82,6 +82,22 @@
             {
               "speakerId": "co_ba",
               "textVi": "Được con, cô cân rồi báo lại cho con."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cô có chuối cau hay chuối sứ không?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Có cả hai. Chuối tiêu ở rổ bên cạnh nữa."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Còn sầu riêng thì cô bán theo trái ạ?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Đúng rồi; cô cân từng trái rồi báo giá cho con."
             }
           ],
           "interaction": null,
@@ -132,7 +148,7 @@
             }
           ],
           "interaction": {
-            "promptVi": "Sau lời “Cô ơi, cho con hỏi loại xoài chín này.”, câu đáp nào tiếp nối tự nhiên?",
+            "promptVi": "Sau lời “Cô ơi, cho con hỏi loại xoài chín này.”, người bán đã đáp thế nào?",
             "options": [
               {
                 "id": "o1",
@@ -140,11 +156,11 @@
               },
               {
                 "id": "o2",
-                "textVi": "Tôi không mua món này."
+                "textVi": "Xoài này đã cân xong rồi, con đi ngay nhé."
               },
               {
                 "id": "o3",
-                "textVi": "Ghe đã rời bến rồi."
+                "textVi": "Cô không cho con nhìn xoài trước khi mua."
               }
             ],
             "correctOptionId": "o1",
@@ -202,7 +218,7 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "măng cụt"
+                "textVi": "xoài xanh"
               },
               {
                 "id": "o2",
@@ -210,7 +226,7 @@
               },
               {
                 "id": "o3",
-                "textVi": "dưa hấu"
+                "textVi": "chuối"
               }
             ],
             "correctOptionId": "o2",
@@ -264,15 +280,15 @@
             }
           ],
           "interaction": {
-            "promptVi": "Theo đoạn hội thoại, người bán đã làm gì hoặc sẽ làm gì?",
+            "promptVi": "Khi Alex muốn mua xoài chín, cô Ba định làm gì trước khi báo giá?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Người bán rời khỏi ghe ngay."
+                "textVi": "Cô định bán xoài theo chục, không cân."
               },
               {
                 "id": "o2",
-                "textVi": "Người mua đổi sang hỏi đường."
+                "textVi": "Cô bảo Alex tự đoán giá của xoài."
               },
               {
                 "id": "o3",
@@ -281,7 +297,7 @@
             ],
             "correctOptionId": "o3",
             "answerVi": "Được con, cô cân rồi báo lại cho con.",
-            "feedbackVi": "Lượt lời cuối cho biết đúng hành động của người bán."
+            "feedbackVi": "Câu đúng khớp lời cô Ba trong đoạn thoại của phiên."
           },
           "vocabRefs": [
             "voc_xoai_ba2af9b3",
@@ -338,16 +354,16 @@
               },
               {
                 "id": "o2",
-                "textVi": "Tôi không hỏi gì cả."
+                "textVi": "Con muốn mua xoài xanh."
               },
               {
                 "id": "o3",
-                "textVi": "Ghe đã rời bến rồi."
+                "textVi": "Con không muốn mua xoài chín."
               }
             ],
             "correctOptionId": "o1",
             "answerVi": "Con muốn mua xoài chín.",
-            "feedbackVi": "Câu đúng giữ nguyên ý và cách xưng hô trong cảnh."
+            "feedbackVi": "Câu đúng giữ nguyên ý định, số lượng và cách xưng hô của Alex."
           },
           "vocabRefs": [
             "voc_xoai_ba2af9b3",
@@ -396,24 +412,24 @@
             }
           ],
           "interaction": {
-            "promptVi": "Nếu đổi tình huống, câu nào vẫn lịch sự và rõ ý?",
+            "promptVi": "Alex muốn hỏi giá xoài xanh theo ký. Câu nào lịch sự và rõ ý?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Đưa đây, tôi lấy ngay."
+                "textVi": "Xoài xanh giá bao nhiêu, nói nhanh!"
               },
               {
                 "id": "o2",
-                "textVi": "Cô ơi, cho con hỏi xoài xanh này."
+                "textVi": "Cô ơi, xoài xanh này bao nhiêu tiền một ký ạ?"
               },
               {
                 "id": "o3",
-                "textVi": "Không cần nói gì với người bán."
+                "textVi": "Cô ơi, sầu riêng này đã bổ chưa ạ?"
               }
             ],
             "correctOptionId": "o2",
-            "answerVi": "Cô ơi, cho con hỏi xoài xanh này.",
-            "feedbackVi": "Câu đúng giữ cách hỏi lịch sự trong tình huống mới."
+            "answerVi": "Cô ơi, xoài xanh này bao nhiêu tiền một ký ạ?",
+            "feedbackVi": "Câu đúng hỏi đúng thông tin cần biết và giữ cách xưng hô lịch sự."
           },
           "vocabRefs": [
             "voc_xoai_ba2af9b3",
@@ -486,6 +502,22 @@
             {
               "speakerId": "co_ba",
               "textVi": "Được con, cô cân rồi báo lại cho con."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Con mua trăm gam vải thiều để thử được không? Còn ổi ở rổ kia giá thế nào ạ?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Được con. Ổi bán theo ký."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Mít mật có mềm hơn mít dai không cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Có, mít mật mềm và ngọt hơn loại mít dai con vừa hỏi."
             }
           ],
           "interaction": null,
@@ -536,15 +568,15 @@
             }
           ],
           "interaction": {
-            "promptVi": "Sau lời “Cô ơi, cho con hỏi loại mít dai này.”, câu đáp nào tiếp nối tự nhiên?",
+            "promptVi": "Sau lời “Cô ơi, cho con hỏi loại mít dai này.”, người bán đã đáp thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Tôi không mua món này."
+                "textVi": "Mít này là mít mật, không phải mít dai."
               },
               {
                 "id": "o2",
-                "textVi": "Ghe đã rời bến rồi."
+                "textVi": "Con đừng nhìn mít, cô không bán hôm nay."
               },
               {
                 "id": "o3",
@@ -610,11 +642,11 @@
               },
               {
                 "id": "o2",
-                "textVi": "măng cụt"
+                "textVi": "trăm gam"
               },
               {
                 "id": "o3",
-                "textVi": "dưa hấu"
+                "textVi": "mít mật"
               }
             ],
             "correctOptionId": "o1",
@@ -668,11 +700,11 @@
             }
           ],
           "interaction": {
-            "promptVi": "Theo đoạn hội thoại, người bán đã làm gì hoặc sẽ làm gì?",
+            "promptVi": "Khi Alex mua thêm chôm chôm, cô Ba nói sẽ làm gì?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Người bán rời khỏi ghe ngay."
+                "textVi": "Cô đếm từng trái rồi bán theo chục."
               },
               {
                 "id": "o2",
@@ -680,12 +712,12 @@
               },
               {
                 "id": "o3",
-                "textVi": "Người mua đổi sang hỏi đường."
+                "textVi": "Cô không bán chôm chôm vì chưa có giá."
               }
             ],
             "correctOptionId": "o2",
             "answerVi": "Được con, cô cân rồi báo lại cho con.",
-            "feedbackVi": "Lượt lời cuối cho biết đúng hành động của người bán."
+            "feedbackVi": "Câu đúng khớp lời cô Ba trong đoạn thoại của phiên."
           },
           "vocabRefs": [
             "voc_mit_e4d73021",
@@ -738,11 +770,11 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "Tôi không hỏi gì cả."
+                "textVi": "Con muốn mua một ít mít nữa."
               },
               {
                 "id": "o2",
-                "textVi": "Ghe đã rời bến rồi."
+                "textVi": "Con không muốn mua chôm chôm nữa."
               },
               {
                 "id": "o3",
@@ -751,7 +783,7 @@
             ],
             "correctOptionId": "o3",
             "answerVi": "Con muốn mua một ít chôm chôm nữa.",
-            "feedbackVi": "Câu đúng giữ nguyên ý và cách xưng hô trong cảnh."
+            "feedbackVi": "Câu đúng giữ nguyên ý định, số lượng và cách xưng hô của Alex."
           },
           "vocabRefs": [
             "voc_mit_e4d73021",
@@ -800,24 +832,24 @@
             }
           ],
           "interaction": {
-            "promptVi": "Nếu đổi tình huống, câu nào vẫn lịch sự và rõ ý?",
+            "promptVi": "Alex muốn biết măng cụt đã chín chưa. Câu nào phù hợp?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Cô ơi, cho con hỏi măng cụt này."
+                "textVi": "Cô ơi, măng cụt này chín chưa ạ?"
               },
               {
                 "id": "o2",
-                "textVi": "Đưa đây, tôi lấy ngay."
+                "textVi": "Măng cụt chín chưa? Trả lời mau!"
               },
               {
                 "id": "o3",
-                "textVi": "Không cần nói gì với người bán."
+                "textVi": "Cô ơi, mít dai này bán theo nải ạ?"
               }
             ],
             "correctOptionId": "o1",
-            "answerVi": "Cô ơi, cho con hỏi măng cụt này.",
-            "feedbackVi": "Câu đúng giữ cách hỏi lịch sự trong tình huống mới."
+            "answerVi": "Cô ơi, măng cụt này chín chưa ạ?",
+            "feedbackVi": "Câu đúng hỏi đúng thông tin cần biết và giữ cách xưng hô lịch sự."
           },
           "vocabRefs": [
             "voc_mit_e4d73021",
@@ -890,6 +922,22 @@
             {
               "speakerId": "co_ba",
               "textVi": "Được con, cô buộc lại cho con."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Ở đây người ta gọi na hay mãng cầu ạ?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Mãng cầu ta có nơi gọi là na. Quả xanh thì con để thêm vài ngày."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy con chọn thêm một trái thanh long và một trái dứa nhé."
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Được, thanh long này ăn được ngay."
             }
           ],
           "interaction": null,
@@ -940,11 +988,11 @@
             }
           ],
           "interaction": {
-            "promptVi": "Sau lời “Cô ơi, buồng chuối này bán theo nải hay theo chục vậy cô?”, câu đáp nào tiếp nối tự nhiên?",
+            "promptVi": "Sau lời “Cô ơi, buồng chuối này bán theo nải hay theo chục vậy cô?”, người bán đã đáp thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Tôi không mua món này."
+                "textVi": "Chuối chỉ bán theo ký, không theo nải."
               },
               {
                 "id": "o2",
@@ -952,7 +1000,7 @@
               },
               {
                 "id": "o3",
-                "textVi": "Ghe đã rời bến rồi."
+                "textVi": "Con phải mua cả buồng chuối mới được."
               }
             ],
             "correctOptionId": "o2",
@@ -1010,11 +1058,11 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "măng cụt"
+                "textVi": "na"
               },
               {
                 "id": "o2",
-                "textVi": "dưa hấu"
+                "textVi": "mãng cầu"
               },
               {
                 "id": "o3",
@@ -1072,7 +1120,7 @@
             }
           ],
           "interaction": {
-            "promptVi": "Theo đoạn hội thoại, người bán đã làm gì hoặc sẽ làm gì?",
+            "promptVi": "Sau khi Alex chọn một nải chuối, cô Ba nói sẽ làm gì?",
             "options": [
               {
                 "id": "o1",
@@ -1080,16 +1128,16 @@
               },
               {
                 "id": "o2",
-                "textVi": "Người bán rời khỏi ghe ngay."
+                "textVi": "Cô sẽ bỏ chuối lại trên ghe."
               },
               {
                 "id": "o3",
-                "textVi": "Người mua đổi sang hỏi đường."
+                "textVi": "Cô đổi nải chuối lấy một chục xoài."
               }
             ],
             "correctOptionId": "o1",
             "answerVi": "Được con, cô buộc lại cho con.",
-            "feedbackVi": "Lượt lời cuối cho biết đúng hành động của người bán."
+            "feedbackVi": "Câu đúng khớp lời cô Ba trong đoạn thoại của phiên."
           },
           "vocabRefs": [
             "voc_buong_58729376",
@@ -1142,7 +1190,7 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "Tôi không hỏi gì cả."
+                "textVi": "Dạ, con lấy cả buồng chuối."
               },
               {
                 "id": "o2",
@@ -1150,12 +1198,12 @@
               },
               {
                 "id": "o3",
-                "textVi": "Ghe đã rời bến rồi."
+                "textVi": "Dạ, con không lấy nải chuối nào."
               }
             ],
             "correctOptionId": "o2",
             "answerVi": "Dạ, con lấy một nải chuối.",
-            "feedbackVi": "Câu đúng giữ nguyên ý và cách xưng hô trong cảnh."
+            "feedbackVi": "Câu đúng giữ nguyên ý định, số lượng và cách xưng hô của Alex."
           },
           "vocabRefs": [
             "voc_buong_58729376",
@@ -1204,24 +1252,24 @@
             }
           ],
           "interaction": {
-            "promptVi": "Nếu đổi tình huống, câu nào vẫn lịch sự và rõ ý?",
+            "promptVi": "Alex muốn biết đơn vị bán chuối. Câu nào lịch sự và rõ ý?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Đưa đây, tôi lấy ngay."
+                "textVi": "Cô bán chuối kiểu gì? Nói nhanh!"
               },
               {
                 "id": "o2",
-                "textVi": "Không cần nói gì với người bán."
+                "textVi": "Cô ơi, thanh long này đã chín chưa ạ?"
               },
               {
                 "id": "o3",
-                "textVi": "Cô ơi, cho con hỏi một chục chuối."
+                "textVi": "Cô ơi, chuối này bán theo nải hay theo chục ạ?"
               }
             ],
             "correctOptionId": "o3",
-            "answerVi": "Cô ơi, cho con hỏi một chục chuối.",
-            "feedbackVi": "Câu đúng giữ cách hỏi lịch sự trong tình huống mới."
+            "answerVi": "Cô ơi, chuối này bán theo nải hay theo chục ạ?",
+            "feedbackVi": "Câu đúng hỏi đúng thông tin cần biết và giữ cách xưng hô lịch sự."
           },
           "vocabRefs": [
             "voc_buong_58729376",
@@ -1294,6 +1342,22 @@
             {
               "speakerId": "co_ba",
               "textVi": "Được con, cô cân rồi báo lại cho con."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Ngoài khóm, cô có dưa lưới hoặc dưa gang không?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Có hai loại dưa ở rổ phía sau."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Còn đu đủ với bưởi thì sao ạ?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cũng có. Cam và quýt ở gian bên cạnh nếu con muốn xem thêm."
             }
           ],
           "interaction": null,
@@ -1344,7 +1408,7 @@
             }
           ],
           "interaction": {
-            "promptVi": "Sau lời “Cô ơi, cho con hỏi loại khóm này.”, câu đáp nào tiếp nối tự nhiên?",
+            "promptVi": "Sau lời “Cô ơi, cho con hỏi loại khóm này.”, người bán đã đáp thế nào?",
             "options": [
               {
                 "id": "o1",
@@ -1352,11 +1416,11 @@
               },
               {
                 "id": "o2",
-                "textVi": "Tôi không mua món này."
+                "textVi": "Khóm này còn xanh, cô không bán đâu."
               },
               {
                 "id": "o3",
-                "textVi": "Ghe đã rời bến rồi."
+                "textVi": "Khóm đã gọt sẵn, con không được chọn nữa."
               }
             ],
             "correctOptionId": "o1",
@@ -1414,7 +1478,7 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "măng cụt"
+                "textVi": "dưa hấu"
               },
               {
                 "id": "o2",
@@ -1422,7 +1486,7 @@
               },
               {
                 "id": "o3",
-                "textVi": "dưa hấu"
+                "textVi": "dưa lưới"
               }
             ],
             "correctOptionId": "o2",
@@ -1476,15 +1540,15 @@
             }
           ],
           "interaction": {
-            "promptVi": "Theo đoạn hội thoại, người bán đã làm gì hoặc sẽ làm gì?",
+            "promptVi": "Khi Alex muốn mua hai ký khóm, cô Ba sẽ làm gì?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Người bán rời khỏi ghe ngay."
+                "textVi": "Cô chỉ đếm từng trái mà không cân."
               },
               {
                 "id": "o2",
-                "textVi": "Người mua đổi sang hỏi đường."
+                "textVi": "Cô bảo Alex tự ghi giá sau khi mua."
               },
               {
                 "id": "o3",
@@ -1493,7 +1557,7 @@
             ],
             "correctOptionId": "o3",
             "answerVi": "Được con, cô cân rồi báo lại cho con.",
-            "feedbackVi": "Lượt lời cuối cho biết đúng hành động của người bán."
+            "feedbackVi": "Câu đúng khớp lời cô Ba trong đoạn thoại của phiên."
           },
           "vocabRefs": [
             "voc_khom_561a7206",
@@ -1550,16 +1614,16 @@
               },
               {
                 "id": "o2",
-                "textVi": "Tôi không hỏi gì cả."
+                "textVi": "Con muốn mua hai trái khóm."
               },
               {
                 "id": "o3",
-                "textVi": "Ghe đã rời bến rồi."
+                "textVi": "Con không muốn mua khóm nữa."
               }
             ],
             "correctOptionId": "o1",
             "answerVi": "Con muốn mua hai ký khóm.",
-            "feedbackVi": "Câu đúng giữ nguyên ý và cách xưng hô trong cảnh."
+            "feedbackVi": "Câu đúng giữ nguyên ý định, số lượng và cách xưng hô của Alex."
           },
           "vocabRefs": [
             "voc_khom_561a7206",
@@ -1608,24 +1672,24 @@
             }
           ],
           "interaction": {
-            "promptVi": "Nếu đổi tình huống, câu nào vẫn lịch sự và rõ ý?",
+            "promptVi": "Alex muốn biết cách tính tiền dưa hấu. Câu nào phù hợp?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Đưa đây, tôi lấy ngay."
+                "textVi": "Dưa hấu này bán sao? Nói lẹ đi!"
               },
               {
                 "id": "o2",
-                "textVi": "Cô ơi, cho con hỏi dưa hấu này."
+                "textVi": "Cô ơi, dưa hấu này bán theo ký hay từng trái ạ?"
               },
               {
                 "id": "o3",
-                "textVi": "Không cần nói gì với người bán."
+                "textVi": "Cô ơi, cam này có ngọt không ạ?"
               }
             ],
             "correctOptionId": "o2",
-            "answerVi": "Cô ơi, cho con hỏi dưa hấu này.",
-            "feedbackVi": "Câu đúng giữ cách hỏi lịch sự trong tình huống mới."
+            "answerVi": "Cô ơi, dưa hấu này bán theo ký hay từng trái ạ?",
+            "feedbackVi": "Câu đúng hỏi đúng thông tin cần biết và giữ cách xưng hô lịch sự."
           },
           "vocabRefs": [
             "voc_khom_561a7206",
@@ -1699,6 +1763,22 @@
             {
               "speakerId": "co_ba",
               "textVi": "Cô báo giá sau khi cân nghen."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cô ơi, ở đây có tắc và mận không?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Có mận. Loại mận miền Nam này có nơi gọi là roi; còn tắc ở rổ nhỏ kia."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Con muốn chọn ít quả để mang theo. Cô còn hồng xiêm hay lê không ạ?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Có cả hai. Táo và nho ở bên cạnh, con xem bảng tên rồi chọn nhé."
             }
           ],
           "interaction": null,
@@ -1750,15 +1830,15 @@
             }
           ],
           "interaction": {
-            "promptVi": "Sau lời “Cô ơi, chanh dây này tính theo ký phải không cô?”, câu đáp nào tiếp nối tự nhiên?",
+            "promptVi": "Sau lời “Cô ơi, chanh dây này tính theo ký phải không cô?”, người bán đã đáp thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Tôi không mua món này."
+                "textVi": "Chanh dây này cô chỉ bán theo trái."
               },
               {
                 "id": "o2",
-                "textVi": "Ghe đã rời bến rồi."
+                "textVi": "Cô chưa cân nhưng con phải trả tiền ngay."
               },
               {
                 "id": "o3",
@@ -1825,11 +1905,11 @@
               },
               {
                 "id": "o2",
-                "textVi": "măng cụt"
+                "textVi": "tắc"
               },
               {
                 "id": "o3",
-                "textVi": "dưa hấu"
+                "textVi": "mận"
               }
             ],
             "correctOptionId": "o1",
@@ -1884,11 +1964,11 @@
             }
           ],
           "interaction": {
-            "promptVi": "Theo đoạn hội thoại, người bán đã làm gì hoặc sẽ làm gì?",
+            "promptVi": "Khi Alex mua hai ký chanh dây, cô Ba báo giá lúc nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Người bán rời khỏi ghe ngay."
+                "textVi": "Cô báo giá trước khi biết số lượng con mua."
               },
               {
                 "id": "o2",
@@ -1896,12 +1976,12 @@
               },
               {
                 "id": "o3",
-                "textVi": "Người mua đổi sang hỏi đường."
+                "textVi": "Cô không báo giá mà để Alex tự tính."
               }
             ],
             "correctOptionId": "o2",
             "answerVi": "Cô báo giá sau khi cân nghen.",
-            "feedbackVi": "Lượt lời cuối cho biết đúng hành động của người bán."
+            "feedbackVi": "Câu đúng khớp lời cô Ba trong đoạn thoại của phiên."
           },
           "vocabRefs": [
             "voc_tac_57c58585",
@@ -1955,11 +2035,11 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "Tôi không hỏi gì cả."
+                "textVi": "Dạ, con mua hai trái chanh dây."
               },
               {
                 "id": "o2",
-                "textVi": "Ghe đã rời bến rồi."
+                "textVi": "Dạ, con không mua chanh dây nữa."
               },
               {
                 "id": "o3",
@@ -1968,7 +2048,7 @@
             ],
             "correctOptionId": "o3",
             "answerVi": "Dạ, con mua hai ký chanh dây.",
-            "feedbackVi": "Câu đúng giữ nguyên ý và cách xưng hô trong cảnh."
+            "feedbackVi": "Câu đúng giữ nguyên ý định, số lượng và cách xưng hô của Alex."
           },
           "vocabRefs": [
             "voc_tac_57c58585",
@@ -2018,24 +2098,24 @@
             }
           ],
           "interaction": {
-            "promptVi": "Nếu đổi tình huống, câu nào vẫn lịch sự và rõ ý?",
+            "promptVi": "Alex muốn biết chanh dây tính theo đơn vị nào. Câu nào phù hợp?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Cô ơi, cho con hỏi một chục chanh dây."
+                "textVi": "Cô ơi, chanh dây này bán theo ký hay theo chục ạ?"
               },
               {
                 "id": "o2",
-                "textVi": "Đưa đây, tôi lấy ngay."
+                "textVi": "Chanh dây bán kiểu gì, nói nhanh!"
               },
               {
                 "id": "o3",
-                "textVi": "Không cần nói gì với người bán."
+                "textVi": "Cô ơi, tắc này có chua không ạ?"
               }
             ],
             "correctOptionId": "o1",
-            "answerVi": "Cô ơi, cho con hỏi một chục chanh dây.",
-            "feedbackVi": "Câu đúng giữ cách hỏi lịch sự trong tình huống mới."
+            "answerVi": "Cô ơi, chanh dây này bán theo ký hay theo chục ạ?",
+            "feedbackVi": "Câu đúng hỏi đúng thông tin cần biết và giữ cách xưng hô lịch sự."
           },
           "vocabRefs": [
             "voc_tac_57c58585",
@@ -2109,6 +2189,22 @@
             {
               "speakerId": "co_ba",
               "textVi": "Cô chọn trái tươi cho con nghen."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Con muốn mua dâu tây và vú sữa; dâu tây còn tươi không cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Còn, nhưng dâu tây cần giữ mát."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cô có sơ ri, me hoặc dừa khô không?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Có me và dừa khô ở rổ kia. Sơ ri thì vừa hết rồi con."
             }
           ],
           "interaction": null,
@@ -2159,11 +2255,11 @@
             }
           ],
           "interaction": {
-            "promptVi": "Sau lời “Cô ơi, dừa xiêm này đã chín chưa vậy cô?”, câu đáp nào tiếp nối tự nhiên?",
+            "promptVi": "Sau lời “Cô ơi, dừa xiêm này đã chín chưa vậy cô?”, người bán đã đáp thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Tôi không mua món này."
+                "textVi": "Dừa xiêm này đã hỏng, con đừng uống."
               },
               {
                 "id": "o2",
@@ -2171,7 +2267,7 @@
               },
               {
                 "id": "o3",
-                "textVi": "Ghe đã rời bến rồi."
+                "textVi": "Dừa xiêm này còn xanh nên không có nước."
               }
             ],
             "correctOptionId": "o2",
@@ -2229,11 +2325,11 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "măng cụt"
+                "textVi": "dâu tây"
               },
               {
                 "id": "o2",
-                "textVi": "dưa hấu"
+                "textVi": "dâu da"
               },
               {
                 "id": "o3",
@@ -2291,7 +2387,7 @@
             }
           ],
           "interaction": {
-            "promptVi": "Theo đoạn hội thoại, người bán đã làm gì hoặc sẽ làm gì?",
+            "promptVi": "Khi Alex lấy hai trái dừa xiêm, cô Ba nói sẽ chọn loại trái nào?",
             "options": [
               {
                 "id": "o1",
@@ -2299,16 +2395,16 @@
               },
               {
                 "id": "o2",
-                "textVi": "Người bán rời khỏi ghe ngay."
+                "textVi": "Cô chọn trái đã dập để bán trước."
               },
               {
                 "id": "o3",
-                "textVi": "Người mua đổi sang hỏi đường."
+                "textVi": "Cô lấy bất kỳ trái nào, không kiểm tra độ tươi."
               }
             ],
             "correctOptionId": "o1",
             "answerVi": "Cô chọn trái tươi cho con nghen.",
-            "feedbackVi": "Lượt lời cuối cho biết đúng hành động của người bán."
+            "feedbackVi": "Câu đúng khớp lời cô Ba trong đoạn thoại của phiên."
           },
           "vocabRefs": [
             "voc_dau_tay_6f688cdf",
@@ -2361,7 +2457,7 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "Tôi không hỏi gì cả."
+                "textVi": "Dạ, con lấy một trái dừa xiêm."
               },
               {
                 "id": "o2",
@@ -2369,12 +2465,12 @@
               },
               {
                 "id": "o3",
-                "textVi": "Ghe đã rời bến rồi."
+                "textVi": "Dạ, con không lấy dừa xiêm nữa."
               }
             ],
             "correctOptionId": "o2",
             "answerVi": "Dạ, con lấy hai trái dừa xiêm.",
-            "feedbackVi": "Câu đúng giữ nguyên ý và cách xưng hô trong cảnh."
+            "feedbackVi": "Câu đúng giữ nguyên ý định, số lượng và cách xưng hô của Alex."
           },
           "vocabRefs": [
             "voc_dau_tay_6f688cdf",
@@ -2423,24 +2519,24 @@
             }
           ],
           "interaction": {
-            "promptVi": "Nếu đổi tình huống, câu nào vẫn lịch sự và rõ ý?",
+            "promptVi": "Alex muốn biết dâu da đã chín chưa. Câu nào phù hợp?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Đưa đây, tôi lấy ngay."
+                "textVi": "Dâu da chín chưa? Nói mau!"
               },
               {
                 "id": "o2",
-                "textVi": "Không cần nói gì với người bán."
+                "textVi": "Cô ơi, dừa khô này bán theo ký ạ?"
               },
               {
                 "id": "o3",
-                "textVi": "Cô ơi, cho con hỏi dâu da này."
+                "textVi": "Cô ơi, dâu da này đã chín chưa ạ?"
               }
             ],
             "correctOptionId": "o3",
-            "answerVi": "Cô ơi, cho con hỏi dâu da này.",
-            "feedbackVi": "Câu đúng giữ cách hỏi lịch sự trong tình huống mới."
+            "answerVi": "Cô ơi, dâu da này đã chín chưa ạ?",
+            "feedbackVi": "Câu đúng hỏi đúng thông tin cần biết và giữ cách xưng hô lịch sự."
           },
           "vocabRefs": [
             "voc_dau_tay_6f688cdf",
@@ -2513,6 +2609,22 @@
             {
               "speakerId": "co_ba",
               "textVi": "Cô lựa trái lành cho con nghen."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Trong rổ này có sung và khế không cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Có khế. Sung hôm nay hết rồi."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vậy con xem cóc với sấu. Trái nào còn non ạ?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Cóc này còn non, sấu kia già hơn. Trái non thường cứng hơn trái chín; quả mọng thì con cầm nhẹ để khỏi dập."
             }
           ],
           "interaction": null,
@@ -2563,7 +2675,7 @@
             }
           ],
           "interaction": {
-            "promptVi": "Sau lời “Cô ơi, trái này chín tới hay còn non vậy cô?”, câu đáp nào tiếp nối tự nhiên?",
+            "promptVi": "Sau lời “Cô ơi, trái này chín tới hay còn non vậy cô?”, người bán đã đáp thế nào?",
             "options": [
               {
                 "id": "o1",
@@ -2571,11 +2683,11 @@
               },
               {
                 "id": "o2",
-                "textVi": "Tôi không mua món này."
+                "textVi": "Trái này còn xanh, phải để thêm vài tuần."
               },
               {
                 "id": "o3",
-                "textVi": "Ghe đã rời bến rồi."
+                "textVi": "Trái này đã úng, cô không thể bán."
               }
             ],
             "correctOptionId": "o1",
@@ -2633,7 +2745,7 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "măng cụt"
+                "textVi": "sung"
               },
               {
                 "id": "o2",
@@ -2641,7 +2753,7 @@
               },
               {
                 "id": "o3",
-                "textVi": "dưa hấu"
+                "textVi": "khế"
               }
             ],
             "correctOptionId": "o2",
@@ -2695,15 +2807,15 @@
             }
           ],
           "interaction": {
-            "promptVi": "Theo đoạn hội thoại, người bán đã làm gì hoặc sẽ làm gì?",
+            "promptVi": "Khi Alex từ chối trái bị thối, cô Ba đáp thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Người bán rời khỏi ghe ngay."
+                "textVi": "Cô vẫn muốn bán trái bị thối cho Alex."
               },
               {
                 "id": "o2",
-                "textVi": "Người mua đổi sang hỏi đường."
+                "textVi": "Cô bảo Alex tự tìm trái lành ở ghe khác."
               },
               {
                 "id": "o3",
@@ -2712,7 +2824,7 @@
             ],
             "correctOptionId": "o3",
             "answerVi": "Cô lựa trái lành cho con nghen.",
-            "feedbackVi": "Lượt lời cuối cho biết đúng hành động của người bán."
+            "feedbackVi": "Câu đúng khớp lời cô Ba trong đoạn thoại của phiên."
           },
           "vocabRefs": [
             "voc_sung_212d3672",
@@ -2769,16 +2881,16 @@
               },
               {
                 "id": "o2",
-                "textVi": "Tôi không hỏi gì cả."
+                "textVi": "Dạ, con vẫn lấy trái bị thối."
               },
               {
                 "id": "o3",
-                "textVi": "Ghe đã rời bến rồi."
+                "textVi": "Dạ, con không lấy trái chín ạ."
               }
             ],
             "correctOptionId": "o1",
             "answerVi": "Dạ, con không lấy trái bị thối ạ.",
-            "feedbackVi": "Câu đúng giữ nguyên ý và cách xưng hô trong cảnh."
+            "feedbackVi": "Câu đúng giữ nguyên ý định, số lượng và cách xưng hô của Alex."
           },
           "vocabRefs": [
             "voc_sung_212d3672",
@@ -2827,24 +2939,24 @@
             }
           ],
           "interaction": {
-            "promptVi": "Nếu đổi tình huống, câu nào vẫn lịch sự và rõ ý?",
+            "promptVi": "Alex muốn hỏi trái này đã già chưa. Câu nào lịch sự và rõ ý?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Đưa đây, tôi lấy ngay."
+                "textVi": "Trái già chưa? Nói ngay đi!"
               },
               {
                 "id": "o2",
-                "textVi": "Cô ơi, cho con hỏi trái già này."
+                "textVi": "Cô ơi, trái này đã già chưa ạ?"
               },
               {
                 "id": "o3",
-                "textVi": "Không cần nói gì với người bán."
+                "textVi": "Cô ơi, nải chuối kia giá bao nhiêu ạ?"
               }
             ],
             "correctOptionId": "o2",
-            "answerVi": "Cô ơi, cho con hỏi trái già này.",
-            "feedbackVi": "Câu đúng giữ cách hỏi lịch sự trong tình huống mới."
+            "answerVi": "Cô ơi, trái này đã già chưa ạ?",
+            "feedbackVi": "Câu đúng hỏi đúng thông tin cần biết và giữ cách xưng hô lịch sự."
           },
           "vocabRefs": [
             "voc_sung_212d3672",
@@ -2917,6 +3029,14 @@
             {
               "speakerId": "co_ba",
               "textVi": "Cô gọt thử một miếng cho con xem nghen."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Con muốn quả chín cây hoặc chín tới, chưa chín mềm. Quả này có bị úng không cô?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Quả có vỏ mỏng này vẫn lành; quả bị thối hay úng thì cô để riêng, không bán cho con."
             }
           ],
           "interaction": null,
@@ -2967,15 +3087,15 @@
             }
           ],
           "interaction": {
-            "promptVi": "Sau lời “Cô ơi, trái này có vỏ dày không cô?”, câu đáp nào tiếp nối tự nhiên?",
+            "promptVi": "Sau lời “Cô ơi, trái này có vỏ dày không cô?”, người bán đã đáp thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Tôi không mua món này."
+                "textVi": "Vỏ mỏng và ruột chua, con đừng mua."
               },
               {
                 "id": "o2",
-                "textVi": "Ghe đã rời bến rồi."
+                "textVi": "Quả này chưa cắt được vì chưa chín."
               },
               {
                 "id": "o3",
@@ -3041,11 +3161,11 @@
               },
               {
                 "id": "o2",
-                "textVi": "măng cụt"
+                "textVi": "chín cây"
               },
               {
                 "id": "o3",
-                "textVi": "dưa hấu"
+                "textVi": "chín tới"
               }
             ],
             "correctOptionId": "o1",
@@ -3099,11 +3219,11 @@
             }
           ],
           "interaction": {
-            "promptVi": "Theo đoạn hội thoại, người bán đã làm gì hoặc sẽ làm gì?",
+            "promptVi": "Khi Alex muốn xem chất lượng trái cây, cô Ba định làm gì?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Người bán rời khỏi ghe ngay."
+                "textVi": "Cô giấu trái cây đi, không cho Alex xem."
               },
               {
                 "id": "o2",
@@ -3111,12 +3231,12 @@
               },
               {
                 "id": "o3",
-                "textVi": "Người mua đổi sang hỏi đường."
+                "textVi": "Cô chỉ báo giá mà không xem trái."
               }
             ],
             "correctOptionId": "o2",
             "answerVi": "Cô gọt thử một miếng cho con xem nghen.",
-            "feedbackVi": "Lượt lời cuối cho biết đúng hành động của người bán."
+            "feedbackVi": "Câu đúng khớp lời cô Ba trong đoạn thoại của phiên."
           },
           "vocabRefs": [
             "voc_chin_cay_6b49b391",
@@ -3169,11 +3289,11 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "Tôi không hỏi gì cả."
+                "textVi": "Dạ, con gọt trái cây giúp cô nhé."
               },
               {
                 "id": "o2",
-                "textVi": "Ghe đã rời bến rồi."
+                "textVi": "Dạ, con không cần cân trái cây."
               },
               {
                 "id": "o3",
@@ -3182,7 +3302,7 @@
             ],
             "correctOptionId": "o3",
             "answerVi": "Dạ, cô cân trái cây giúp con nhé.",
-            "feedbackVi": "Câu đúng giữ nguyên ý và cách xưng hô trong cảnh."
+            "feedbackVi": "Câu đúng giữ nguyên ý định, số lượng và cách xưng hô của Alex."
           },
           "vocabRefs": [
             "voc_chin_cay_6b49b391",
@@ -3231,24 +3351,24 @@
             }
           ],
           "interaction": {
-            "promptVi": "Nếu đổi tình huống, câu nào vẫn lịch sự và rõ ý?",
+            "promptVi": "Alex muốn biết trái cây có hột lớn không. Câu nào phù hợp?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Cô ơi, cho con hỏi trái này có hột không."
+                "textVi": "Cô ơi, trái này có hột lớn không ạ?"
               },
               {
                 "id": "o2",
-                "textVi": "Đưa đây, tôi lấy ngay."
+                "textVi": "Trái này có hột không? Bổ ra ngay!"
               },
               {
                 "id": "o3",
-                "textVi": "Không cần nói gì với người bán."
+                "textVi": "Cô ơi, vỏ trái này có màu gì ạ?"
               }
             ],
             "correctOptionId": "o1",
-            "answerVi": "Cô ơi, cho con hỏi trái này có hột không.",
-            "feedbackVi": "Câu đúng giữ cách hỏi lịch sự trong tình huống mới."
+            "answerVi": "Cô ơi, trái này có hột lớn không ạ?",
+            "feedbackVi": "Câu đúng hỏi đúng thông tin cần biết và giữ cách xưng hô lịch sự."
           },
           "vocabRefs": [
             "voc_chin_cay_6b49b391",
@@ -3322,6 +3442,14 @@
             {
               "speakerId": "co_ba",
               "textVi": "Cô bóc thử một múi cho con xem nghen."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Trước khi gọt, cô chỉ giúp con phần cuống và hạt ở đâu được không?"
+            },
+            {
+              "speakerId": "co_ba",
+              "textVi": "Được. Cô cắt ngang để con nhìn ruột, rồi gọt vỏ sau."
             }
           ],
           "interaction": null,
@@ -3373,11 +3501,11 @@
             }
           ],
           "interaction": {
-            "promptVi": "Sau lời “Cô ơi, cô cân trái cây giúp con nhé.”, câu đáp nào tiếp nối tự nhiên?",
+            "promptVi": "Sau lời “Cô ơi, cô cân trái cây giúp con nhé.”, người bán đã đáp thế nào?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Tôi không mua món này."
+                "textVi": "Cô không cân vì trái này bán theo chục."
               },
               {
                 "id": "o2",
@@ -3385,7 +3513,7 @@
               },
               {
                 "id": "o3",
-                "textVi": "Ghe đã rời bến rồi."
+                "textVi": "Con phải tự đoán đơn vị đo trước khi mua."
               }
             ],
             "correctOptionId": "o2",
@@ -3444,11 +3572,11 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "măng cụt"
+                "textVi": "ruột"
               },
               {
                 "id": "o2",
-                "textVi": "dưa hấu"
+                "textVi": "hột"
               },
               {
                 "id": "o3",
@@ -3507,7 +3635,7 @@
             }
           ],
           "interaction": {
-            "promptVi": "Theo đoạn hội thoại, người bán đã làm gì hoặc sẽ làm gì?",
+            "promptVi": "Khi Alex hỏi về hột trong trái, cô Ba sẽ làm gì để cho xem?",
             "options": [
               {
                 "id": "o1",
@@ -3515,16 +3643,16 @@
               },
               {
                 "id": "o2",
-                "textVi": "Người bán rời khỏi ghe ngay."
+                "textVi": "Cô gọt hết vỏ rồi không cho Alex nhìn phần ruột."
               },
               {
                 "id": "o3",
-                "textVi": "Người mua đổi sang hỏi đường."
+                "textVi": "Cô chỉ nói giá, không mở trái cho xem."
               }
             ],
             "correctOptionId": "o1",
             "answerVi": "Cô bóc thử một múi cho con xem nghen.",
-            "feedbackVi": "Lượt lời cuối cho biết đúng hành động của người bán."
+            "feedbackVi": "Câu đúng khớp lời cô Ba trong đoạn thoại của phiên."
           },
           "vocabRefs": [
             "voc_ruot_e26b781d",
@@ -3578,7 +3706,7 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "Tôi không hỏi gì cả."
+                "textVi": "Dạ, con biết chắc trái này không có hột."
               },
               {
                 "id": "o2",
@@ -3586,12 +3714,12 @@
               },
               {
                 "id": "o3",
-                "textVi": "Ghe đã rời bến rồi."
+                "textVi": "Dạ, con không muốn hỏi về hột trong trái."
               }
             ],
             "correctOptionId": "o2",
             "answerVi": "Dạ, con muốn biết trong trái có hột không ạ.",
-            "feedbackVi": "Câu đúng giữ nguyên ý và cách xưng hô trong cảnh."
+            "feedbackVi": "Câu đúng giữ nguyên ý định, số lượng và cách xưng hô của Alex."
           },
           "vocabRefs": [
             "voc_ruot_e26b781d",

@@ -77,6 +77,14 @@
             {
               "speakerId": "ban",
               "textVi": "Có, cuộc hẹn bắt đầu lúc chín giờ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Mình còn bao nhiêu giây trước khi chuông báo giờ lên đường reo? Hôm qua mình đến quá sát giờ."
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Còn khoảng ba mươi giây; hôm nay mình đi sớm hơn hôm qua."
             }
           ],
           "interaction": null,
@@ -283,7 +291,7 @@
             }
           ],
           "interaction": {
-            "promptVi": "Trong tình huống đồng hồ hiển thị 8:10, chọn câu có trật tự tự nhiên.",
+            "promptVi": "Đồng hồ hiển thị 8:10. Câu nào đọc đúng giờ?",
             "options": [
               {
                 "id": "o1",
@@ -291,16 +299,16 @@
               },
               {
                 "id": "o2",
-                "textVi": "hồ chỉ tám giờ mười phút. Đồng"
+                "textVi": "Đồng hồ chỉ tám giờ năm phút."
               },
               {
                 "id": "o3",
-                "textVi": "phút. mười giờ tám chỉ hồ Đồng"
+                "textVi": "Đồng hồ chỉ chín giờ mười phút."
               }
             ],
             "correctOptionId": "o1",
             "answerVi": "Đồng hồ chỉ tám giờ mười phút.",
-            "feedbackVi": "Câu đúng là “Đồng hồ chỉ tám giờ mười phút.”; trật tự này nêu đúng ý của phiên."
+            "feedbackVi": "Phương án đúng giữ đúng người nói, thời điểm và ý định trong tình huống."
           },
           "vocabRefs": [
             "voc_dong_ho_930c2903"
@@ -419,6 +427,14 @@
             {
               "speakerId": "ban",
               "textVi": "Vậy hẹn gặp ngày kia."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tháng này mình bận nhiều. Năm nay mình muốn hẹn gặp đều hơn."
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Vậy từ tháng sau, mình chọn một ngày cố định mỗi tháng nhé."
             }
           ],
           "interaction": null,
@@ -625,24 +641,24 @@
             }
           ],
           "interaction": {
-            "promptVi": "Trong tình huống dời cuộc gặp từ ngày mai sang ngày kia, chọn câu có trật tự tự nhiên.",
+            "promptVi": "Hai người dời cuộc gặp từ ngày mai sang ngày kia. Câu nào xác nhận lịch mới?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "mai mình gặp nhé. Ngày"
+                "textVi": "Mình vẫn gặp ngày mai nhé."
               },
               {
                 "id": "o2",
-                "textVi": "nhé. gặp mình mai Ngày"
+                "textVi": "Mình đã gặp nhau hôm kia rồi."
               },
               {
                 "id": "o3",
-                "textVi": "Ngày mai mình gặp nhé."
+                "textVi": "Mình dời cuộc gặp sang ngày kia nhé."
               }
             ],
             "correctOptionId": "o3",
-            "answerVi": "Ngày mai mình gặp nhé.",
-            "feedbackVi": "Câu đúng là “Ngày mai mình gặp nhé.”; trật tự này nêu đúng ý của phiên."
+            "answerVi": "Mình dời cuộc gặp sang ngày kia nhé.",
+            "feedbackVi": "Phương án đúng giữ đúng người nói, thời điểm và ý định trong tình huống."
           },
           "vocabRefs": [
             "voc_tuan_6fe07063"
@@ -762,6 +778,14 @@
             {
               "speakerId": "ban",
               "textVi": "Thứ tư mình cũng rảnh."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nếu thứ năm bận, mình thử thứ sáu hoặc thứ bảy được không?"
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Thứ sáu mình học; thứ bảy thì mình rảnh."
             }
           ],
           "interaction": null,
@@ -969,11 +993,11 @@
             }
           ],
           "interaction": {
-            "promptVi": "Trong tình huống chọn thứ trong tuần, chọn câu có trật tự tự nhiên.",
+            "promptVi": "Hai người chọn thứ hai làm ngày hẹn. Câu nào xác nhận đúng?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "hẹn vào thứ hai. Mình"
+                "textVi": "Mình hẹn vào thứ ba."
               },
               {
                 "id": "o2",
@@ -981,12 +1005,12 @@
               },
               {
                 "id": "o3",
-                "textVi": "hai. thứ vào hẹn Mình"
+                "textVi": "Mình hẹn vào chủ nhật."
               }
             ],
             "correctOptionId": "o2",
             "answerVi": "Mình hẹn vào thứ hai.",
-            "feedbackVi": "Câu đúng là “Mình hẹn vào thứ hai.”; trật tự này nêu đúng ý của phiên."
+            "feedbackVi": "Phương án đúng giữ đúng người nói, thời điểm và ý định trong tình huống."
           },
           "vocabRefs": [
             "voc_thu_tu_65be099c"
@@ -1311,7 +1335,7 @@
             }
           ],
           "interaction": {
-            "promptVi": "Trong tình huống hẹn vào buổi chiều, chọn câu có trật tự tự nhiên.",
+            "promptVi": "Alex rảnh vào buổi chiều. Câu nào diễn đạt đúng?",
             "options": [
               {
                 "id": "o1",
@@ -1319,16 +1343,16 @@
               },
               {
                 "id": "o2",
-                "textVi": "chiều mình có thời gian. Buổi"
+                "textVi": "Buổi sáng mình có thời gian."
               },
               {
                 "id": "o3",
-                "textVi": "gian. thời có mình chiều Buổi"
+                "textVi": "Buổi chiều mình rất bận."
               }
             ],
             "correctOptionId": "o1",
             "answerVi": "Buổi chiều mình có thời gian.",
-            "feedbackVi": "Câu đúng là “Buổi chiều mình có thời gian.”; trật tự này nêu đúng ý của phiên."
+            "feedbackVi": "Phương án đúng giữ đúng người nói, thời điểm và ý định trong tình huống."
           },
           "vocabRefs": [
             "voc_ban_dem_a1a0edcc"
@@ -1448,6 +1472,14 @@
             {
               "speakerId": "ban",
               "textVi": "Lần sau mình nên đến sớm hơn một chút."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nếu xe đến muộn, mình nhắn báo trước nhé?"
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Ừ, báo trước sẽ giúp người kia điều chỉnh giờ hẹn."
             }
           ],
           "interaction": null,
@@ -1655,15 +1687,15 @@
             }
           ],
           "interaction": {
-            "promptVi": "Trong tình huống đến đúng giờ, chọn câu có trật tự tự nhiên.",
+            "promptVi": "Alex đến đúng giờ, không đến trễ. Câu nào diễn đạt đúng?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "giờ là tám giờ, mình không đến trễ. Bây"
+                "textVi": "Bây giờ là chín giờ, mình đã đến trễ."
               },
               {
                 "id": "o2",
-                "textVi": "trễ. đến không mình giờ, tám là giờ Bây"
+                "textVi": "Mình sẽ đến muộn một giờ."
               },
               {
                 "id": "o3",
@@ -1672,7 +1704,7 @@
             ],
             "correctOptionId": "o3",
             "answerVi": "Bây giờ là tám giờ, mình không đến trễ.",
-            "feedbackVi": "Câu đúng là “Bây giờ là tám giờ, mình không đến trễ.”; trật tự này nêu đúng ý của phiên."
+            "feedbackVi": "Phương án đúng giữ đúng người nói, thời điểm và ý định trong tình huống."
           },
           "vocabRefs": [
             "voc_tre_f81b01b2"
@@ -1791,6 +1823,14 @@
             {
               "speakerId": "ban",
               "textVi": "Ở cổng trường, lúc tám giờ mười lăm."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Bạn thường rảnh lúc nào? Bạn học hàng ngày hay mỗi ngày chỉ học một lúc?"
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Mình học mỗi ngày một ít và hàng tuần dành một buổi để ôn; cuối tuần mình rảnh hơn."
             }
           ],
           "interaction": null,
@@ -1997,11 +2037,11 @@
             }
           ],
           "interaction": {
-            "promptVi": "Trong tình huống hỏi giờ hẹn 8:15, chọn câu có trật tự tự nhiên.",
+            "promptVi": "Alex muốn hỏi giờ hẹn. Câu nào hỏi đúng thông tin?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "giờ mình gặp nhau? Mấy"
+                "textVi": "Mình gặp nhau ở đâu?"
               },
               {
                 "id": "o2",
@@ -2009,12 +2049,12 @@
               },
               {
                 "id": "o3",
-                "textVi": "nhau? gặp mình giờ Mấy"
+                "textVi": "Ngày nào mình gặp nhau?"
               }
             ],
             "correctOptionId": "o2",
             "answerVi": "Mấy giờ mình gặp nhau?",
-            "feedbackVi": "Câu đúng là “Mấy giờ mình gặp nhau?”; trật tự này nêu đúng ý của phiên."
+            "feedbackVi": "Phương án đúng giữ đúng người nói, thời điểm và ý định trong tình huống."
           },
           "vocabRefs": [
             "voc_hang_ngay_1188285a"
@@ -2134,6 +2174,14 @@
             {
               "speakerId": "ban",
               "textVi": "Ngày lễ cửa hàng đóng cửa."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Ngày thường cửa hàng có giờ nghỉ trưa không? Ngày nghỉ thì mở cửa thế nào?"
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Ngày thường có giờ nghỉ ngắn; ngày nghỉ bạn nên xem lịch mở cửa trước."
             }
           ],
           "interaction": null,
@@ -2341,7 +2389,7 @@
             }
           ],
           "interaction": {
-            "promptVi": "Trong tình huống hỏi lịch cuối tuần, chọn câu có trật tự tự nhiên.",
+            "promptVi": "Alex muốn nói cuối tuần mình được nghỉ. Câu nào đúng ý?",
             "options": [
               {
                 "id": "o1",
@@ -2349,16 +2397,16 @@
               },
               {
                 "id": "o2",
-                "textVi": "tuần mình được nghỉ. Cuối"
+                "textVi": "Cuối tuần mình phải đi làm."
               },
               {
                 "id": "o3",
-                "textVi": "nghỉ. được mình tuần Cuối"
+                "textVi": "Mình chỉ được nghỉ vào thứ hai."
               }
             ],
             "correctOptionId": "o1",
             "answerVi": "Cuối tuần mình được nghỉ.",
-            "feedbackVi": "Câu đúng là “Cuối tuần mình được nghỉ.”; trật tự này nêu đúng ý của phiên."
+            "feedbackVi": "Phương án đúng giữ đúng người nói, thời điểm và ý định trong tình huống."
           },
           "vocabRefs": [
             "voc_ngay_le_145caa2c"
@@ -2683,24 +2731,24 @@
             }
           ],
           "interaction": {
-            "promptVi": "Trong tình huống đổi hẹn sang thứ tư, chọn câu có trật tự tự nhiên.",
+            "promptVi": "Hai người đổi hẹn từ thứ ba sang thứ tư. Câu nào xác nhận lịch mới?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "đặt lịch hẹn vào thứ ba. Mình"
+                "textVi": "Mình vẫn hẹn vào thứ ba."
               },
               {
                 "id": "o2",
-                "textVi": "ba. thứ vào hẹn lịch đặt Mình"
+                "textVi": "Mình hủy cuộc hẹn này."
               },
               {
                 "id": "o3",
-                "textVi": "Mình đặt lịch hẹn vào thứ ba."
+                "textVi": "Mình đặt lịch hẹn vào thứ tư."
               }
             ],
             "correctOptionId": "o3",
-            "answerVi": "Mình đặt lịch hẹn vào thứ ba.",
-            "feedbackVi": "Câu đúng là “Mình đặt lịch hẹn vào thứ ba.”; trật tự này nêu đúng ý của phiên."
+            "answerVi": "Mình đặt lịch hẹn vào thứ tư.",
+            "feedbackVi": "Phương án đúng giữ đúng người nói, thời điểm và ý định trong tình huống."
           },
           "vocabRefs": [
             "voc_hen_c7d4c78c"
@@ -2820,6 +2868,14 @@
             {
               "speakerId": "ban",
               "textVi": "Vậy hẹn ngày mai nhé, mình xác nhận lại."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nếu ngày mai bạn bận thì khi nào bạn rảnh rỗi? Mình có hẹn khác nên không thể chờ lâu."
+            },
+            {
+              "speakerId": "ban",
+              "textVi": "Mình rảnh ngày mai. Xin lỗi đã để bạn đợi trả lời; mình xác nhận giờ hẹn ngay nhé."
             }
           ],
           "interaction": null,
@@ -3027,11 +3083,11 @@
             }
           ],
           "interaction": {
-            "promptVi": "Trong tình huống xin dời lịch vì bận, chọn câu có trật tự tự nhiên.",
+            "promptVi": "Alex bận nên muốn dời lịch. Câu nào phù hợp?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "bận, xin dời lịch. Mình"
+                "textVi": "Mình rảnh, cứ giữ lịch cũ nhé."
               },
               {
                 "id": "o2",
@@ -3039,12 +3095,12 @@
               },
               {
                 "id": "o3",
-                "textVi": "lịch. dời xin bận, Mình"
+                "textVi": "Mình sẽ đến đúng giờ hẹn cũ."
               }
             ],
             "correctOptionId": "o2",
             "answerVi": "Mình bận, xin dời lịch.",
-            "feedbackVi": "Câu đúng là “Mình bận, xin dời lịch.”; trật tự này nêu đúng ý của phiên."
+            "feedbackVi": "Phương án đúng giữ đúng người nói, thời điểm và ý định trong tình huống."
           },
           "vocabRefs": [
             "voc_ranh_d5e3dd84",

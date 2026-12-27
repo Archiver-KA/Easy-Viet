@@ -1,13 +1,9 @@
 # Review sư phạm — node_life_time_schedule
 
-- Người duyệt: agent AI `/root/a1_review_remaining`.
-- Quyết định: **Chấp thuận nội dung sư phạm tiếng Việt**; không cần chữ ký người thật.
-- SHA-256 JSON đã duyệt: `c31e1d133724838f40700f162fcfa8cb7b96a10c62fa99b0578d85d652b9beb9`.
+- Người duyệt độc lập: agent AI `/root/review_five`.
+- Quyết định: **Chấp thuận nội dung sư phạm tiếng Việt** để tiếp tục quy trình sản xuất.
+- SHA-256 JSON đã duyệt: `ba4b8feddf28cbc4c6ea7f78362f73db68691706ccf0a6b05d6fab12eba8c7ef`.
 
-Đã đối chiếu syllabus 13b, ma trận 04 và catalog 27: 9 phiên, 54 slide, 76 mục từ mới. Các câu hỏi giờ/ngày/hẹn có lượt thoại và đáp án tương ứng, diễn đạt phù hợp A1; không thêm từ mới. SummaryScoreSlide cuối node là báo cáo, không tự chấm.
+Đã đối chiếu syllabus 13b, chỉ tiêu node trong ma trận 04/curriculum 07 và phân bổ catalog 27: 9 phiên, 54 slide, 76 mục từ. Đối chiếu các mẫu đọc giờ, thứ/ngày và đổi lịch. Sửa bài P002-S05 và P008-S05 từng nêu lịch mới trong đề nhưng đáp án lại giữ lịch cũ; thay bài đảo chữ vô nghĩa bằng phương án sai thời điểm hoặc sai ý định. Bổ sung lượt thoại về giây, tháng/năm, ngày thường và ngày nghỉ trong đúng phiên.
 
-Validator 28 đạt 0 lỗi; còn 39 cảnh báo sequencing về từ xuất hiện trước phiên giới thiệu, được chấp nhận như incidental/receptive use. Audio, ảnh và runtime mapping vẫn chưa được xác nhận.
-
-### Kiểm tra lại sau khi phân bố vị trí đáp án
-
-Agent AI `/root/b2_review_scoring` đã đối chiếu phiên bản trước và sau điều chỉnh thứ tự lựa chọn. Đề bài, đáp án, nội dung các phương án, phản hồi, điểm và lời thoại trùng khớp. Vị trí đáp án hiện phân bổ 15/15/14. Validator 28 báo 0 lỗi và 39 cảnh báo. SHA-256 ở đầu hồ sơ áp dụng cho bản đã kiểm tra lại.
+Validator 28 đạt 0 lỗi (49 cảnh báo tiếp xúc từ trước phiên giới thiệu); audit 32 xác nhận toàn bộ từ mới của node xuất hiện trong lời thoại hoặc bài tập cùng phiên. Cảnh báo được giữ cho lượt kiểm tra trình tự khi dựng slide; một số là từ đơn nằm trong cụm đã gặp. Phân bố vị trí đáp án được giữ sau biên tập. Chấp thuận này áp dụng cho nội dung tiếng Việt theo SHA trên; audio, ảnh, bản dịch và ánh xạ runtime cần kiểm tra ở các lượt riêng.

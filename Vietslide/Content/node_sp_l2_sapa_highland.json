@@ -218,11 +218,11 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "Mọi nơi ở Tây Bắc đều có cùng địa hình."
+                "textVi": "Ảnh cho thấy địa hình của cả khu vực Sa Pa trong bài."
               },
               {
                 "id": "o2",
-                "textVi": "Tất cả bản làng đều ở đỉnh núi."
+                "textVi": "Ảnh cho thấy một bản làng trên đỉnh núi."
               },
               {
                 "id": "o3",
@@ -377,6 +377,10 @@
             {
               "speakerId": "alex",
               "textVi": "Em sẽ ghi điều kiện thay vì đoán đường nào nhanh hơn."
+            },
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Cả hai là đường núi trong sơ đồ, nhưng kiểu đường không cho biết thời gian đi."
             }
           ],
           "interaction": null,
@@ -532,11 +536,11 @@
               },
               {
                 "id": "o2",
-                "textVi": "Đường mòn chắc chắn xa gấp đôi."
+                "textVi": "B có đoạn dốc nên thời gian đi dài hơn A."
               },
               {
                 "id": "o3",
-                "textVi": "Tuyến đèo luôn nhanh hơn."
+                "textVi": "A là đường đèo nên thời gian đi ngắn hơn B."
               }
             ],
             "correctOptionId": "o1",
@@ -579,7 +583,7 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "Đường núi ở mọi nơi luôn không đi được."
+                "textVi": "Người đi B nói đoạn dốc khó đi cả khi trời khô."
               },
               {
                 "id": "o2",
@@ -587,7 +591,7 @@
               },
               {
                 "id": "o3",
-                "textVi": "Người đi A báo tất cả tuyến bị đóng."
+                "textVi": "Người đi A nói đoạn dốc B khó đi lúc mưa."
               }
             ],
             "correctOptionId": "o2",
@@ -1311,6 +1315,10 @@
             {
               "speakerId": "alex",
               "textVi": "Em sẽ ghi riêng lịch và lựa chọn giao tiếp."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em cũng chưa biết tiếng mẹ đẻ của người bán nên không tự ghi vào phiếu."
             }
           ],
           "interaction": null,
@@ -1461,11 +1469,11 @@
               },
               {
                 "id": "o2",
-                "textVi": "Hai ngôn ngữ trên phiếu là bắt buộc với mọi quầy."
+                "textVi": "Người bán chọn một ngôn ngữ theo loại mặt hàng đang bán."
               },
               {
                 "id": "o3",
-                "textVi": "Tiếng mẹ đẻ của họ chắc chắn là tiếng được dùng đầu tiên."
+                "textVi": "Người bán dùng hai ngôn ngữ trong cùng một câu với mỗi khách."
               }
             ],
             "correctOptionId": "o1",
@@ -1508,7 +1516,7 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "Lịch xác nhận ngôn ngữ của mọi người bán."
+                "textVi": "Lịch ghi thứ bảy và cách người bán chọn ngôn ngữ với khách."
               },
               {
                 "id": "o2",
@@ -1516,7 +1524,7 @@
               },
               {
                 "id": "o3",
-                "textVi": "Phiếu cá nhân xác nhận mọi chợ họp cùng ngày."
+                "textVi": "Phiếu người bán cho biết ngày họp chợ và cách chọn ngôn ngữ."
               }
             ],
             "correctOptionId": "o2",
@@ -1658,11 +1666,11 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "Vải chắc chắn được dệt ngay tại chợ."
+                "textVi": "Vải A được dệt tại điểm chợ rồi mới bày bán."
               },
               {
                 "id": "o2",
-                "textVi": "Mọi vải thổ cẩm có cùng nơi sản xuất."
+                "textVi": "Vải A được đem từ nơi khác đến nên thuộc thẻ nông sản B."
               },
               {
                 "id": "o3",
@@ -3446,6 +3454,10 @@
             {
               "speakerId": "alex",
               "textVi": "Em sẽ giữ cả hai lời kể và dùng lời mời mới cho đoàn hôm nay. Tôn trọng cộng đồng và tôn trọng văn hóa nghĩa là hỏi phạm vi chủ nhà muốn chia sẻ, kể cả khi nghe một tri thức dân gian về làm nhà."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em chưa biết tuổi nhà, nên không tự gọi đó là ngôi nhà cổ; em cũng chỉ ghi tri thức bản địa mà chủ nhà muốn chia sẻ."
             }
           ],
           "interaction": null,
@@ -3591,7 +3603,7 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "Mọi cộng đồng có cùng tri thức bản địa về nhà."
+                "textVi": "Chủ nhà kể cộng đồng khác cũng giữ nguyên cách làm nhà của gia đình họ."
               },
               {
                 "id": "o2",
@@ -3599,7 +3611,7 @@
               },
               {
                 "id": "o3",
-                "textVi": "Ngôi nhà cổ chứng minh mọi người đều sử dụng cùng vật liệu."
+                "textVi": "Chủ nhà kể gia đình mua toàn bộ vật liệu làm nhà tại chợ địa phương."
               }
             ],
             "correctOptionId": "o2",

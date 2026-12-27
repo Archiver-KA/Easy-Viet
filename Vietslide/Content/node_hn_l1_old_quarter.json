@@ -88,6 +88,14 @@
             {
               "speakerId": "anh_hung",
               "textVi": "Quê bạn ở đâu?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi lớn lên ở Nhật Bản. Mẫu này hỏi quê hương, quốc tịch và tên đất nước; tôi nên ghi thế nào?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Bạn ghi quê hương là nơi mình lớn lên; quốc tịch thì ghi theo giấy tờ của bạn."
             }
           ],
           "interaction": null,
@@ -309,7 +317,7 @@
             }
           ],
           "interaction": {
-            "promptVi": "Alex chào một người lớn tuổi hơn khi đi dạo. Chọn câu đúng trật tự.",
+            "promptVi": "Alex muốn chào người lớn tuổi hơn và nói mình đang đi dạo. Câu nào đúng ý?",
             "options": [
               {
                 "id": "o1",
@@ -317,16 +325,16 @@
               },
               {
                 "id": "o2",
-                "textVi": "đây. quanh dạo đi đang em anh, Chào"
+                "textVi": "Chào anh, anh đang đi dạo quanh đây à?"
               },
               {
                 "id": "o3",
-                "textVi": "anh, em đang đi dạo quanh đây. Chào"
+                "textVi": "Chào em, anh đang đi dạo quanh đây."
               }
             ],
             "correctOptionId": "o1",
             "answerVi": "Chào anh, em đang đi dạo quanh đây.",
-            "feedbackVi": "Câu “Chào anh, em đang đi dạo quanh đây.” giữ trật tự tự nhiên và thực hiện đúng mục đích giao tiếp của phiên."
+            "feedbackVi": "Phương án đúng giữ đúng thông tin và ý định Alex muốn diễn đạt."
           },
           "vocabRefs": [
             "voc_quoc_tich_4ea13b1b"
@@ -451,6 +459,14 @@
             {
               "speakerId": "anh_hung",
               "textVi": "Tôi là người Việt Nam. Bạn có học tiếng Việt không?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Ngoài Nhật Bản, bạn đã đến Trung Quốc hoặc Mỹ chưa? Bạn có học tiếng Trung không?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi chưa đến hai nước đó và mới học tiếng Việt thôi."
             }
           ],
           "interaction": null,
@@ -673,15 +689,15 @@
             }
           ],
           "interaction": {
-            "promptVi": "Alex tự giới thiệu quốc tịch Nhật Bản. Chọn câu đúng.",
+            "promptVi": "Alex muốn giới thiệu quốc tịch Nhật Bản. Câu nào đúng ý?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Bản. Nhật người là Tôi"
+                "textVi": "Tôi là người Hàn Quốc."
               },
               {
                 "id": "o2",
-                "textVi": "là người Nhật Bản. Tôi"
+                "textVi": "Tôi đang học tiếng Nhật."
               },
               {
                 "id": "o3",
@@ -690,7 +706,7 @@
             ],
             "correctOptionId": "o3",
             "answerVi": "Tôi là người Nhật Bản.",
-            "feedbackVi": "Câu “Tôi là người Nhật Bản.” giữ trật tự tự nhiên và thực hiện đúng mục đích giao tiếp của phiên."
+            "feedbackVi": "Phương án đúng giữ đúng thông tin và ý định Alex muốn diễn đạt."
           },
           "vocabRefs": [
             "voc_tieng_viet_069f6502"
@@ -818,6 +834,14 @@
             {
               "speakerId": "anh_hung",
               "textVi": "Bạn có biết tiếng Hàn hoặc tiếng Trung không?"
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi chỉ biết một ít tiếng Trung. Nhà tôi ở một thành phố nhỏ; Hà Nội là thủ đô của Việt Nam phải không?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Đúng rồi, Hà Nội là thủ đô. Thành phố nơi bạn sống có đông không?"
             }
           ],
           "interaction": null,
@@ -1039,11 +1063,11 @@
             }
           ],
           "interaction": {
-            "promptVi": "Alex nói mình đến từ Nhật Bản. Chọn câu đúng.",
+            "promptVi": "Alex muốn nói mình đến từ Nhật Bản. Câu nào đúng ý?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "Bản. Nhật từ đến Tôi"
+                "textVi": "Tôi đang học tiếng Nhật."
               },
               {
                 "id": "o2",
@@ -1051,12 +1075,12 @@
               },
               {
                 "id": "o3",
-                "textVi": "đến từ Nhật Bản. Tôi"
+                "textVi": "Tôi sẽ đến Nhật Bản."
               }
             ],
             "correctOptionId": "o2",
             "answerVi": "Tôi đến từ Nhật Bản.",
-            "feedbackVi": "Câu “Tôi đến từ Nhật Bản.” giữ trật tự tự nhiên và thực hiện đúng mục đích giao tiếp của phiên."
+            "feedbackVi": "Phương án đúng giữ đúng thông tin và ý định Alex muốn diễn đạt."
           },
           "vocabRefs": [
             "voc_nha_b7a74321"
@@ -1185,6 +1209,14 @@
             {
               "speakerId": "anh_hung",
               "textVi": "Bạn đưa bản đồ đây, tôi chỉ cho."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Đường phố ở đây đông quá; hẻm nhỏ này có dẫn tới phố cổ không?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Có, nhưng bạn cứ xem bản đồ trước khi rẽ vào hẻm."
             }
           ],
           "interaction": null,
@@ -1413,7 +1445,7 @@
             }
           ],
           "interaction": {
-            "promptVi": "Alex cho biết hiện mình ở Hà Nội. Chọn câu đúng.",
+            "promptVi": "Alex muốn nói hiện mình ở Hà Nội. Câu nào đúng ý?",
             "options": [
               {
                 "id": "o1",
@@ -1421,16 +1453,16 @@
               },
               {
                 "id": "o2",
-                "textVi": "Nội. Hà ở đang Tôi"
+                "textVi": "Tôi đã rời Hà Nội."
               },
               {
                 "id": "o3",
-                "textVi": "đang ở Hà Nội. Tôi"
+                "textVi": "Tôi muốn đến Hà Nội."
               }
             ],
             "correctOptionId": "o1",
             "answerVi": "Tôi đang ở Hà Nội.",
-            "feedbackVi": "Câu “Tôi đang ở Hà Nội.” giữ trật tự tự nhiên và thực hiện đúng mục đích giao tiếp của phiên."
+            "feedbackVi": "Phương án đúng giữ đúng thông tin và ý định Alex muốn diễn đạt."
           },
           "vocabRefs": [
             "voc_dia_chi_4b4f912a"
@@ -1558,6 +1590,14 @@
             {
               "speakerId": "anh_hung",
               "textVi": "À, tôi biết địa điểm ấy."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tôi muốn về khách sạn trước, rồi làm quen với người ở quầy lễ tân."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Bạn cứ về cất đồ rồi quay lại phố nhé."
             }
           ],
           "interaction": null,
@@ -1779,15 +1819,15 @@
             }
           ],
           "interaction": {
-            "promptVi": "Alex nói cách mình đến cửa hàng. Chọn câu đúng.",
+            "promptVi": "Alex muốn nói mình đi bộ tới cửa hàng. Câu nào đúng ý?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "hàng. cửa đến bộ đi Tôi"
+                "textVi": "Tôi đi xe máy đến cửa hàng."
               },
               {
                 "id": "o2",
-                "textVi": "đi bộ đến cửa hàng. Tôi"
+                "textVi": "Tôi đi bộ về khách sạn."
               },
               {
                 "id": "o3",
@@ -1796,7 +1836,7 @@
             ],
             "correctOptionId": "o3",
             "answerVi": "Tôi đi bộ đến cửa hàng.",
-            "feedbackVi": "Câu “Tôi đi bộ đến cửa hàng.” giữ trật tự tự nhiên và thực hiện đúng mục đích giao tiếp của phiên."
+            "feedbackVi": "Phương án đúng giữ đúng thông tin và ý định Alex muốn diễn đạt."
           },
           "vocabRefs": [
             "voc_den_04103575"
@@ -1925,6 +1965,14 @@
             {
               "speakerId": "anh_hung",
               "textVi": "Nếu cần, tôi có bản đồ khu phố."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cảm ơn bạn. Có người quen nào của bạn là học sinh ở gần đây không? Tôi muốn làm quen với bạn bè của bạn."
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Có một người quen đang học ở trường gần phố cổ; tôi sẽ giới thiệu khi bạn ấy rảnh."
             }
           ],
           "interaction": null,
@@ -2147,11 +2195,11 @@
             }
           ],
           "interaction": {
-            "promptVi": "Alex bắt chuyện với một du khách. Chọn câu đúng.",
+            "promptVi": "Alex muốn nói mình muốn làm quen với bạn. Câu nào đúng ý?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "bạn. với quen làm muốn Tôi"
+                "textVi": "Tôi đã quen bạn từ lâu."
               },
               {
                 "id": "o2",
@@ -2159,12 +2207,12 @@
               },
               {
                 "id": "o3",
-                "textVi": "muốn làm quen với bạn. Tôi"
+                "textVi": "Tôi không muốn nói chuyện với bạn."
               }
             ],
             "correctOptionId": "o2",
             "answerVi": "Tôi muốn làm quen với bạn.",
-            "feedbackVi": "Câu “Tôi muốn làm quen với bạn.” giữ trật tự tự nhiên và thực hiện đúng mục đích giao tiếp của phiên."
+            "feedbackVi": "Phương án đúng giữ đúng thông tin và ý định Alex muốn diễn đạt."
           },
           "vocabRefs": [
             "voc_ban_do_ebaa122c"
@@ -2513,7 +2561,7 @@
             }
           ],
           "interaction": {
-            "promptVi": "Alex giới thiệu mình là sinh viên. Chọn câu đúng.",
+            "promptVi": "Alex muốn giới thiệu mình là sinh viên. Câu nào đúng ý?",
             "options": [
               {
                 "id": "o1",
@@ -2521,16 +2569,16 @@
               },
               {
                 "id": "o2",
-                "textVi": "viên. sinh là Tôi"
+                "textVi": "Tôi là giáo viên."
               },
               {
                 "id": "o3",
-                "textVi": "là sinh viên. Tôi"
+                "textVi": "Tôi làm việc ở trường đại học."
               }
             ],
             "correctOptionId": "o1",
             "answerVi": "Tôi là sinh viên.",
-            "feedbackVi": "Câu “Tôi là sinh viên.” giữ trật tự tự nhiên và thực hiện đúng mục đích giao tiếp của phiên."
+            "feedbackVi": "Phương án đúng giữ đúng thông tin và ý định Alex muốn diễn đạt."
           },
           "vocabRefs": [
             "voc_lam_viec_6465d4ef"
@@ -2659,6 +2707,14 @@
             {
               "speakerId": "anh_hung",
               "textVi": "Công ty tôi ở gần đây. Bạn vui lòng chụp ảnh tấm bản đồ này nhé."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Cảm ơn bạn. Tôi chụp ảnh bản đồ rồi. Trong mẫu này còn có ô giới tính nam hoặc nữ; tôi điền theo giấy tờ của mình phải không?"
+            },
+            {
+              "speakerId": "anh_hung",
+              "textVi": "Bạn đọc hướng dẫn của mẫu và ghi theo thông tin của mình nhé."
             }
           ],
           "interaction": null,
@@ -2881,15 +2937,15 @@
             }
           ],
           "interaction": {
-            "promptVi": "Alex hỏi vị trí trường của người đối thoại. Chọn câu đúng.",
+            "promptVi": "Alex muốn hỏi trường của người đối thoại ở đâu. Câu nào đúng ý?",
             "options": [
               {
                 "id": "o1",
-                "textVi": "đâu? ở bạn của Trường"
+                "textVi": "Trường của tôi ở đâu?"
               },
               {
                 "id": "o2",
-                "textVi": "của bạn ở đâu? Trường"
+                "textVi": "Bạn học trường nào?"
               },
               {
                 "id": "o3",
@@ -2898,7 +2954,7 @@
             ],
             "correctOptionId": "o3",
             "answerVi": "Trường của bạn ở đâu?",
-            "feedbackVi": "Câu “Trường của bạn ở đâu?” giữ trật tự tự nhiên và thực hiện đúng mục đích giao tiếp của phiên."
+            "feedbackVi": "Phương án đúng giữ đúng thông tin và ý định Alex muốn diễn đạt."
           },
           "vocabRefs": [
             "voc_chup_anh_49bb92a8",

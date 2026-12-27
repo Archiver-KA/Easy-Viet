@@ -1,13 +1,9 @@
 # Review sư phạm — node_hn_l2_order_pho
 
-- Người duyệt: agent AI `/root/foundation_review`.
-- Quyết định: **Chấp thuận nội dung sư phạm tiếng Việt** để tiếp tục quy trình xuất bản; không cần chữ ký người thật.
-- Phiên bản duyệt: SHA-256 `25a8a12d9c0f89335e5424c0f0cc8aa9e610060bead0e187c1198230e5a8629f` của `Vietslide/Content/node_hn_l2_order_pho.json`.
+- Người duyệt độc lập: agent AI `/root/review_five`.
+- Quyết định: **Chấp thuận nội dung sư phạm tiếng Việt** để tiếp tục quy trình sản xuất.
+- SHA-256 JSON đã duyệt: `ddca6e92dcb398222cbfbc742ba5219f1fca9fb000aa9906f504c49764d59e03`.
 
-Đã đối chiếu mục tiêu gọi phở, chọn bát/tô, thịt và gia vị với syllabus; 9 phiên, 54 slide, 76 ID mục từ. Sửa câu gọi thịt chín kỹ để nêu rõ món, đổi lời chúc “ăn ngon miệng” sang vai người bán, sửa lượt hỏi về gia vị và lời xác nhận rau/tăm. Bổ sung hoạt động nhìn dấu hỏi/ngã ở phở, mỡ, kỹ, quẩy/đỗ và đĩa. Slide cuối là SummaryScore không chấm điểm; bài chuyển giao cũ được giữ ở slide trước như phần mở rộng.
+Đã đối chiếu syllabus 13b, chỉ tiêu node trong ma trận 04/curriculum 07 và phân bổ catalog 27: 9 phiên, 54 slide, 76 mục từ. Đối chiếu gọi món, bát/tô, loại thịt và gia vị. Chỉnh P002 để khách chọn tô phở bò rồi mới so nước dùng phở gà; P003 để trả lời lựa chọn nạm/gầu và yêu cầu rau riêng; P007 để yêu cầu chan thêm nước dùng có đáp lời hợp cảnh. Giữ các bài nhận diện dấu hỏi/ngã và đáp án gọi món đã có.
 
-Validator đạt 0 lỗi, 0 cảnh báo. Chấp thuận này chỉ áp dụng cho nội dung tiếng Việt và thiết kế hoạt động theo SHA trên; audio, ảnh, dịch và ánh xạ runtime chưa được xác nhận. Nhận diện âm thanh hỏi/ngã chỉ triển khai sau khi có mẫu âm thanh đã xác minh.
-
-### Kiểm tra lại sau khi phân bố vị trí đáp án
-
-Agent AI `/root/b2_review_scoring` đã đối chiếu phiên bản trước và sau điều chỉnh thứ tự lựa chọn. Đề bài, đáp án, nội dung các phương án, phản hồi, điểm và lời thoại trùng khớp. Số đáp án đúng ở các vị trí 1 đến 6 lần lượt là 15, 15, 13, 0, 0 và 1. Validator 28 báo 0 lỗi và 0 cảnh báo. SHA-256 ở đầu hồ sơ áp dụng cho bản đã kiểm tra lại.
+Validator 28 đạt 0 lỗi (10 cảnh báo tiếp xúc từ trước phiên giới thiệu); audit 32 xác nhận toàn bộ từ mới của node xuất hiện trong lời thoại hoặc bài tập cùng phiên. Cảnh báo được giữ cho lượt kiểm tra trình tự khi dựng slide; một số là từ đơn nằm trong cụm đã gặp. Phân bố vị trí đáp án được giữ sau biên tập. Chấp thuận này áp dụng cho nội dung tiếng Việt theo SHA trên; audio, ảnh, bản dịch và ánh xạ runtime cần kiểm tra ở các lượt riêng.

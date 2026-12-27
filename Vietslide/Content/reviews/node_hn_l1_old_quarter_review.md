@@ -1,13 +1,9 @@
 # Review sư phạm — node_hn_l1_old_quarter
 
-- Người duyệt: agent AI `/root/foundation_review`.
-- Quyết định: **Chấp thuận nội dung sư phạm tiếng Việt** để tiếp tục quy trình xuất bản; không cần chữ ký người thật.
-- Phiên bản duyệt: SHA-256 `b77741ec910e63d4439f327072a2774135b899328e0269b8c41f6b18a14ea624` của `Vietslide/Content/node_hn_l1_old_quarter.json`.
+- Người duyệt độc lập: agent AI `/root/review_five`.
+- Quyết định: **Chấp thuận nội dung sư phạm tiếng Việt** để tiếp tục quy trình sản xuất.
+- SHA-256 JSON đã duyệt: `eab166f4cd5dd941c8a09618c0302477899cf755737906f911707107932f1a65`.
 
-Đã đối chiếu mục tiêu giới thiệu tên, nơi ở, quốc tịch với syllabus; 8 phiên, 48 slide, 68 ID mục từ. Viết lại tám cảnh làm quen để lời thoại tự nhiên và vai tôi/bạn nhất quán, bỏ câu hỏi thông tin cá nhân đột ngột và những câu sai nghĩa như “nghề nghiệp của tôi là học”. Thay bài hiểu cảnh bằng đáp án bám lượt lời, sửa người nói ở ví dụ “Tôi là người Việt”, và giữ bài đổi vai anh/em trong ngữ cảnh riêng. Slide cuối là SummaryScore không chấm điểm. Bổ sung đặc tả kh/nh qua “khách sạn/nhà”.
+Đã đối chiếu syllabus 13b, chỉ tiêu node trong ma trận 04/curriculum 07 và phân bổ catalog 27: 8 phiên, 48 slide, 68 mục từ. Đối chiếu lời chào, nơi ở, quốc tịch và thông tin cá nhân theo mục tiêu A1. Sửa tiếp nối P001 để Alex trả lời câu hỏi quê trước khi hỏi cách điền mẫu; giữ cách xưng tôi/bạn nhất quán. Thay nhiễu đảo chữ ở S05 bằng câu đúng ngữ pháp nhưng khác người, nơi hoặc mục đích, để người học phải hiểu nghĩa.
 
-Validator đạt 0 lỗi, còn 33 cảnh báo từ xuất hiện trong lời thoại trước phiên giới thiệu. Cảnh báo được giữ để đối chiếu khi dựng slide và thu âm; không chặn biên soạn. Chấp thuận này chỉ áp dụng cho nội dung tiếng Việt và thiết kế hoạt động theo SHA trên; audio, ảnh, dịch và ánh xạ runtime chưa được xác nhận. Bài nghe kh/nh đòi mẫu âm thanh đã xác minh.
-
-### Kiểm tra lại sau khi phân bố vị trí đáp án
-
-Agent AI `/root/b2_review_scoring` đã đối chiếu phiên bản trước và sau điều chỉnh thứ tự lựa chọn. Đề bài, đáp án, nội dung các phương án, phản hồi, điểm và lời thoại trùng khớp. Vị trí đáp án hiện phân bổ 13/13/13. Validator 28 báo 0 lỗi và 33 cảnh báo. SHA-256 ở đầu hồ sơ áp dụng cho bản đã kiểm tra lại.
+Validator 28 đạt 0 lỗi (47 cảnh báo tiếp xúc từ trước phiên giới thiệu); audit 32 xác nhận toàn bộ từ mới của node xuất hiện trong lời thoại hoặc bài tập cùng phiên. Cảnh báo được giữ cho lượt kiểm tra trình tự khi dựng slide; một số là từ đơn nằm trong cụm đã gặp. Phân bố vị trí đáp án được giữ sau biên tập. Chấp thuận này áp dụng cho nội dung tiếng Việt theo SHA trên; audio, ảnh, bản dịch và ánh xạ runtime cần kiểm tra ở các lượt riêng.

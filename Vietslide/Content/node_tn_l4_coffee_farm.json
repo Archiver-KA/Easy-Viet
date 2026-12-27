@@ -29,7 +29,7 @@
     "visuals": "Asset references are unverified briefs. Non-asset characters are dialogue roles.",
     "translation": "Vietnamese only. No translations are included.",
     "assessment": "Selected responses may be scored. Open responses use a rubric for self-check or review. The last slide is a report with zero available points.",
-    "runtimeAlignment": "Đã duyệt bản biên soạn tiếng Việt ở cấp node. Còn chờ ánh xạ runtime và kiểm thử tích hợp.",
+    "runtimeAlignment": "Bản biên soạn vừa được chỉnh câu hỏi; chờ review sư phạm độc lập và đối chiếu với runtime.",
     "scope": "Số liệu và lời kể đều hư cấu. Đọc về cách dùng ngôn ngữ tại một cơ sở cụ thể, không quy chung phát âm hay tập quán cho toàn Tây Nguyên.",
     "vocabulary": "Mục từ theo phân bổ từng phiên trong catalog 27. Bài đọc dùng tên gọi thông dụng trong ngữ cảnh và phân biệt với thuật ngữ chế biến."
   },
@@ -253,11 +253,11 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "Bác khẳng định mọi gia đình đều gọi chỗ này là rẫy."
+                "textVi": "Bác nói cả xóm thường gọi vườn cà phê là rẫy."
               },
               {
                 "id": "o2",
-                "textVi": "Sơ đồ quy định phải gọi mọi vườn là rẫy."
+                "textVi": "Theo sơ đồ, gia đình bác gọi chỗ này là vườn cà phê."
               },
               {
                 "id": "o3",
@@ -266,7 +266,7 @@
             ],
             "correctOptionId": "o3",
             "answerVi": "Bác nói gia đình bác gọi chỗ này là rẫy.",
-            "feedbackVi": "Bác giới hạn lời kể vào cách dùng từ của gia đình mình."
+            "feedbackVi": "Bác chỉ nêu cách gọi của gia đình mình; sơ đồ dùng tên vườn cà phê, không thay lời bác."
           },
           "vocabRefs": [
             "voc_ray_6751cdd9"
@@ -725,16 +725,16 @@
               },
               {
                 "id": "o2",
-                "textVi": "Cây giao muộn một tuần chắc chắn vì trời nóng lên."
+                "textVi": "Phiếu ghi cây non giao muộn một tuần do lịch xem cây nhà bác đổi."
               },
               {
                 "id": "o3",
-                "textVi": "Nguồn xác nhận mọi cây trong vùng giao muộn."
+                "textVi": "Phiếu ghi cả lô cây giống trong vùng giao muộn một tuần."
               }
             ],
             "correctOptionId": "o1",
             "answerVi": "Phiếu ghi cây non giao muộn một tuần và chưa nêu lý do.",
-            "feedbackVi": "Câu giữ thời lượng và không thêm lời giải thích."
+            "feedbackVi": "Phiếu chỉ nêu cây non giao muộn một tuần, chưa cho biết nguyên nhân hay phạm vi cả vùng."
           },
           "vocabRefs": [
             "voc_cay_trong_0efd2db3"
@@ -1684,7 +1684,7 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "Bác nói tất cả cây đã được bón cùng lúc."
+                "textVi": "Bác nói hôm nay nhà bác bón phân hữu cơ cho cả hàng mới lẫn hàng lớn."
               },
               {
                 "id": "o2",
@@ -2400,11 +2400,11 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "Chỉ dựa màu đỏ là đủ khẳng định mọi mẫu đều màu mỡ."
+                "textVi": "Màu đỏ trên ảnh xác nhận mẫu A là đất ba-dan đủ màu mỡ để trồng cây."
               },
               {
                 "id": "o2",
-                "textVi": "Cứ ở đồi cao thì đất luôn màu mỡ."
+                "textVi": "Độ cao lớn của đồi A giải thích màu đỏ và xác nhận đất có độ phì cao."
               },
               {
                 "id": "o3",
@@ -2413,7 +2413,7 @@
             ],
             "correctOptionId": "o3",
             "answerVi": "Màu đỏ là quan sát; khả năng đất nuôi cây cần căn cứ khác.",
-            "feedbackVi": "Bác nói màu đất chưa đủ để xác nhận độ phì."
+            "feedbackVi": "Bản đồ ghi loại đất, còn màu ảnh và độ cao chưa đủ dữ kiện về độ phì."
           },
           "vocabRefs": [
             "voc_dat_fe4645fd",
@@ -2816,7 +2816,7 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "Dùng “tụi bác” để kết luận mọi người Tây Nguyên có cùng một cách xưng hô."
+                "textVi": "Dùng “tụi bác” như lời người viết trong bản tóm tắt, không dẫn nguồn bác."
               },
               {
                 "id": "o2",
@@ -3942,7 +3942,7 @@
               },
               {
                 "id": "o2",
-                "textVi": "Ảnh giống màu chứng minh hai mẫu rang giống nhau hoàn toàn."
+                "textVi": "Ảnh trông giống màu, vì thế hai mẫu có thể cùng mức rang."
               },
               {
                 "id": "o3",
@@ -4296,7 +4296,7 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "B không cần độ ẩm nữa vì có cột nhiệt độ."
+                "textVi": "B ghi nhiệt độ dạng số, còn độ ẩm chỉ mô tả bằng lời."
               },
               {
                 "id": "o2",
@@ -4898,7 +4898,7 @@
             "options": [
               {
                 "id": "o1",
-                "textVi": "Bác khẳng định thay cho mọi thương lái rằng đường không khó."
+                "textVi": "Theo lời bác, nhiều thương lái nói đường không khó."
               },
               {
                 "id": "o2",
