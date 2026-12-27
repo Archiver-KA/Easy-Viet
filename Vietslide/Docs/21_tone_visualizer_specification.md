@@ -120,4 +120,4 @@ The current slide schema's legacy tone record contains svgPath, color, audioUrl,
 
 ## Cross-platform synchronization draft — pending audit
 
-Instructional manipulation slides remain 2D (B7). Preserve existing tone semantics, learning state and accessible alternatives across both orientations; viewport policy in 29. No renderer-owned learning mutation.
+Instructional manipulation slides remain 2D (B7). Preserve existing tone semantics, learning state and accessible alternatives across both orientations; viewport policy in 37. No renderer-owned learning mutation.

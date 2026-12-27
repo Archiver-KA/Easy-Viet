@@ -231,5 +231,5 @@ export interface MapNodeDbFields {
 }
 
 /* Cross-platform synchronization draft — pending audit
-Canonical types must be generated from or checked against one runtime schema; no duplicate platform contracts. Existing types are not expanded until audited schema changes are approved. See 17 and 28.
+Canonical types must be generated from or checked against one runtime schema; no duplicate platform contracts. Existing types are not expanded until audited schema changes are approved. See 17 and 36.
 */

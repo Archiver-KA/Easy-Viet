@@ -127,4 +127,4 @@ Scene Runtime owns graph, rendering, input, and disposal tests. Asset Pipeline o
 
 ## Cross-platform synchronization draft — pending audit
 
-Cross-platform extension cases in 32 remain mandatory alongside existing renderer tests. Verify per-layer inverse projection (17), authored focus fallback, navigation priority, pinch/drag/cancel arbitration, orientation and Back restoration, reduced motion and accessible alternatives (29/20). Verify legacy scenes with missing depth preserve 2D. No test execution or acceptance claim.
+Cross-platform extension cases in 40 remain mandatory alongside existing renderer tests. Verify per-layer inverse projection (17), authored focus fallback, navigation priority, pinch/drag/cancel arbitration, orientation and Back restoration, reduced motion and accessible alternatives (37/20). Verify legacy scenes with missing depth preserve 2D. No test execution or acceptance claim.

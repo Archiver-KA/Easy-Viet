@@ -79,4 +79,4 @@ Ngôn ngữ hỗ trợ ZH/zh cần migration, bản địa hóa, validation và 
 
 ## Cross-platform synchronization draft — pending audit
 
-Cross-platform target: document 28. Next.js web and single API backend; React/Vite/Capacitor mobile shells, pnpm shared packages. Existing Creem-only descriptions are legacy web integration; target multi-provider entitlement rules are owned by 10. Native authentication and billing boundaries: 30. Backend authorization and learning invariants remain unchanged.
+Cross-platform target: document 36. Next.js web and single API backend; React/Vite/Capacitor mobile shells, pnpm shared packages. Existing Creem-only descriptions are legacy web integration; target multi-provider entitlement rules are owned by 10. Native authentication and billing boundaries: 38. Backend authorization and learning invariants remain unchanged.

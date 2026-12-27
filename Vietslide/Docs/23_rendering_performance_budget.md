@@ -102,4 +102,4 @@ Every benchmark report must include exact device model, OS/build, browser/versio
 
 ## Cross-platform synchronization draft — pending audit
 
-Existing provisional budgets remain unchanged (E4). Compare SVG/DOM and PixiJS using identical fixtures on web/iOS/Android (K3); record actual device, OS, browser/WebView, renderer version, viewport, DPR, scene complexity, cache condition and measurement method. PixiJS adoption remains blocked until benchmark review. Numeric camera/cache/runtime limits require measured fixtures; no benchmark result claimed. Cross-platform acceptance in 32.
+Existing provisional budgets remain unchanged (E4). Compare SVG/DOM and PixiJS using identical fixtures on web/iOS/Android (K3); record actual device, OS, browser/WebView, renderer version, viewport, DPR, scene complexity, cache condition and measurement method. PixiJS adoption remains blocked until benchmark review. Numeric camera/cache/runtime limits require measured fixtures; no benchmark result claimed. Cross-platform acceptance in 40.

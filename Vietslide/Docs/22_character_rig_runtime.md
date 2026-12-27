@@ -137,4 +137,4 @@ anchorSetId refers to a versioned RigAnchorSet record in the compiled character-
 
 ## Cross-platform synchronization draft — pending audit
 
-Rig children inherit group depth without accumulation; projection authority in 17. No rig-owned camera. Preserve existing rig lifecycle and resource ownership. Reduced motion policy in 29 applies to camera animation and dynamic parallax.
+Rig children inherit group depth without accumulation; projection authority in 17. No rig-owned camera. Preserve existing rig lifecycle and resource ownership. Reduced motion policy in 37 applies to camera animation and dynamic parallax.

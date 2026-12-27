@@ -51,4 +51,4 @@ Tài liệu này quy định chuẩn mực đồ họa Vector cho toàn bộ 15+
 
 ## Cross-platform synchronization draft — pending audit
 
-Logical scene 800 × 450; adaptive viewport and accessibility policy owned by 29. No forced rotation or reflow of authored scene components.
+Logical scene 800 × 450; adaptive viewport and accessibility policy owned by 37. No forced rotation or reflow of authored scene components.

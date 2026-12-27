@@ -1,4 +1,4 @@
-# 30. Platform adapter contract
+# 38. Platform adapter contract
 Status: approved decisions; draft pending audit.
 D1–D5: Creem web; Apple/Google billing subject to applicable policy; RevenueCat candidate only; Better Auth backend with platform OAuth adapter; native bridge only where required; parallel iOS/Android roadmap with separate release gates.
 J2/J3: system browser OAuth with PKCE and validated callback; backend verifies session. Web secure HttpOnly cookie; mobile native secure storage per auth contract. Never trust callback or client purchase status. Exact token exchange, refresh, revocation, redirect allowlist and SDK compatibility remain implementation gates.

@@ -64,4 +64,4 @@ Dùng cho công cụ tạo ảnh (Flux / Midjourney / Imagen) trước khi đưa
 
 ## Cross-platform synchronization draft — pending audit
 
-SVG remains canonical; generated textures and authored overscan/depth/focus metadata must conform to 17/19/29. Overscan does not extend hotspot bounds.
+SVG remains canonical; generated textures and authored overscan/depth/focus metadata must conform to 17/19/37. Overscan does not extend hotspot bounds.

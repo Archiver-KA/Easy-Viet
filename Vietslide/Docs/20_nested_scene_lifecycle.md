@@ -126,4 +126,4 @@ A test for stale parent state must inject a versioned external SceneManager upda
 
 ## Cross-platform synchronization draft — pending audit
 
-Back restores scene-space camera snapshot, clamps if necessary for valid bounds, recomputes derived projection; this qualifies exact restoration when viewport changes. Resize retains transition owner and stale-state checks; no second transition or camera owner. Background/resume policy in 30. Invalid focus falls back to valid overview without learning mutation. Preserve existing stack, resource ownership, authorization and stale completion invariants.
+Back restores scene-space camera snapshot, clamps if necessary for valid bounds, recomputes derived projection; this qualifies exact restoration when viewport changes. Resize retains transition owner and stale-state checks; no second transition or camera owner. Background/resume policy in 38. Invalid focus falls back to valid overview without learning mutation. Preserve existing stack, resource ownership, authorization and stale completion invariants.

@@ -1,4 +1,4 @@
-# 29. Adaptive viewport policy
+# 37. Adaptive viewport policy
 Status: approved decisions; draft pending audit. Document 17 is authority for projection schema and math; physical schema audit pending.
 
 B2–B7: logical viewport 800 × 450; layered 2.5D, parallax and affine transforms for visual scenes; instructional manipulation slides remain 2D. SceneManager alone owns camera. Depth independent of zIndex. SVG canonical with generated textures.

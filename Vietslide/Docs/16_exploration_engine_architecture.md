@@ -113,4 +113,4 @@ ZH/zh is the approved content contract; migration, UI locale registration, trans
 
 ## Cross-platform synchronization draft — pending audit
 
-Shared presentation across web and mobile shells; SceneManager remains sole camera and scene lifecycle authority. Adaptive viewport policy: 29; projection: 17. Focus intent is separate from MapNode navigation; hotspot navigation wins overlap. Preserve backend gate, scene preparation before commit, and existing learning engine authority.
+Shared presentation across web and mobile shells; SceneManager remains sole camera and scene lifecycle authority. Adaptive viewport policy: 37; projection: 17. Focus intent is separate from MapNode navigation; hotspot navigation wins overlap. Preserve backend gate, scene preparation before commit, and existing learning engine authority.
