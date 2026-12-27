@@ -265,3 +265,7 @@ Nếu bất kỳ bước nào trong transaction thất bại → rollback toàn 
 ---
 
 *Tài liệu này được sinh từ báo cáo audit GitHub (F-01 → F-10) và đồng bộ với các tệp đặc tả tại `C:\Vietslide\Docs\`. Nếu bản mã nguồn triển khai thay đổi, cần cập nhật lại bảng invariant này để giữ tính nhất quán.*
+
+## Cross-platform synchronization draft — pending audit
+
+Target multi-provider invariants (I1–I6, L1–L3): legacy Creem-only PW/MQ event-source rules apply to Creem adapter, not exclusively to all providers. Verify provider events before business effects; unique (provider,eventId), atomic event + entitlement update, reject stale events. Backend selects one effective subscription: retain current while valid, otherwise highest-benefit active plan with stable ID tie-break; no quota stacking. Provider switch alone never resets consumption; reset only on backend-confirmed valid new effective cycle. Restore requires verified purchase and account binding; reject automatic grant if bound elsewhere, require reconciliation. Refund/revoke reconciles entitlement without deleting progress. Plan benefit ordering, ID ordering and exact cycle boundaries remain blocking specifications; do not implement multi-provider billing until resolved. Existing mastery and unlock invariants unchanged.

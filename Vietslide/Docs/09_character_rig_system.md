@@ -83,3 +83,8 @@ Tất cả trang phục đều tuân thủ bảng màu Brand Tokens trong `05_De
 > `2. Camera Crop: Switch viewBox dynamically between "0 0 120 220" (full) and "15 5 90 90" (portrait).`
 > `3. Style Lock: Strictly lineless flat vector, no #000000 strokes, use #1E1B4B for deepest shadows/eyes/hair, and smooth linearGradients from our 5 brand color families.`
 > `4. Export clean modular sub-components so we can add new outfits without redrawing faces or heads.`
+
+
+## Cross-platform synchronization draft — pending audit
+
+Group depth inherited by child rig components without accumulation; see 17. Preserve existing rig semantics.

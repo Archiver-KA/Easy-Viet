@@ -261,3 +261,8 @@ model PaymentEvent {
   payloadJson Json
   processedAt DateTime @default(now())
 }
+
+
+Cross-platform synchronization draft — pending audit
+
+Target schema requirements (I1/I3/L3): retain legacy Creem identifiers and links; provider-neutral purchase identity unique within provider; one purchase binds to one account; event uniqueness (provider,eventId); verified provider subscription records distinct from the single effective entitlement. No parallel entitlement authority. Existing physical schema is legacy; migration, plan ordering and cycle semantics must be audited before multi-provider implementation. Document 10 owns transitions.

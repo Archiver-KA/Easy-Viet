@@ -75,3 +75,8 @@ Các số dưới đây là mục tiêu curriculum theo CSV 07/matrix 04, không
 | v2.0 | 15 / 250 / 1.934 / 1.500 | Công sở, văn hóa, xã hội và mở rộng vùng; roadmap AI Roleplay và Slide Studio. |
 
 Ngôn ngữ hỗ trợ ZH/zh cần migration, bản địa hóa, validation và kiểm thử runtime trước phát hành. Không đổi contract quyền/FSRS/graph khi biên soạn. Tham chiếu 06, 07, 13b và 26.
+
+
+## Cross-platform synchronization draft — pending audit
+
+Cross-platform target: document 28. Next.js web and single API backend; React/Vite/Capacitor mobile shells, pnpm shared packages. Existing Creem-only descriptions are legacy web integration; target multi-provider entitlement rules are owned by 10. Native authentication and billing boundaries: 30. Backend authorization and learning invariants remain unchanged.
