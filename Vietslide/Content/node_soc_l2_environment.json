@@ -1,0 +1,3957 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_soc_l2_environment",
+    "arcId": "arc_society_debate",
+    "parentId": "node_soc_l1_news_reading",
+    "layer": 2,
+    "cefrLevel": "C1",
+    "accessTier": "PRO",
+    "passThresholdPct": 80,
+    "titleVi": "Đô thị hóa & Môi trường xanh",
+    "plannedSessions": 13,
+    "plannedSlides": 78,
+    "plannedNewVocabulary": 103,
+    "sceneAssetId": null,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Bản thảo đọc, chưa có bản thu.",
+    "visuals": "Mô tả minh họa và vai trong cảnh, chưa gắn tài nguyên.",
+    "vocabulary": "Mã từ và phiên giới thiệu theo danh mục 27.",
+    "assessment": "Câu có đáp án có điểm dự kiến. Tự luyện có mẫu và tiêu chí đối chiếu.",
+    "runtimeAlignment": "Đã duyệt bản biên soạn tiếng Việt ở cấp node. Còn chờ ánh xạ runtime và kiểm thử tích hợp.",
+    "sourceContext": "Các hội thoại, phiếu tình huống và chi tiết trong buổi đọc hồ sơ đô thị giả định được dựng cho bài tập."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_soc_l2_environment/P001",
+      "theme": "Vấn đề và khái niệm",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt quy hoạch và quá trình đô thị hóa rồi xác định điều một sơ đồ có thể chứng minh.",
+      "newVocabIds": [
+        "voc_moi_truong_0c731153",
+        "voc_do_thi_83f18eed",
+        "voc_do_thi_hoa_4dcbfe61",
+        "voc_phat_trien_do_thi_9e11d0f8",
+        "voc_quy_hoach_d6f57735",
+        "voc_quy_hoach_do_thi_558aa3ab",
+        "voc_khu_do_thi_35e44827"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc sơ đồ một khu phát triển mới",
+          "learningOutcome": "Phân biệt quy hoạch và quá trình đô thị hóa rồi xác định điều một sơ đồ có thể chứng minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai người phân tích cùng một hồ sơ trong buổi đọc dữ liệu đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Hồ sơ quy hoạch đô thị vẽ ranh giới một khu đô thị dự kiến, đường và một ô cây xanh. Đây là đề xuất phát triển đô thị, chưa phải báo cáo công trình đã làm."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Muốn giải thích tác động của đô thị hóa đến môi trường ở đây, em cần theo dõi thay đổi qua thời gian và tách nó khỏi những hạng mục mới chỉ nằm trong quy hoạch."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_moi_truong_0c731153",
+            "voc_do_thi_83f18eed",
+            "voc_do_thi_hoa_4dcbfe61",
+            "voc_phat_trien_do_thi_9e11d0f8",
+            "voc_quy_hoach_d6f57735",
+            "voc_quy_hoach_do_thi_558aa3ab",
+            "voc_khu_do_thi_35e44827"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn cấp khái niệm",
+          "learningOutcome": "Phân biệt quy hoạch và quá trình đô thị hóa rồi xác định điều một sơ đồ có thể chứng minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hồ sơ vẽ cách sắp xếp đất và chức năng tương lai. Thuật ngữ nào sát nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Quy hoạch đô thị"
+              },
+              {
+                "id": "o2",
+                "textVi": "Báo cáo dân số hiện tại"
+              },
+              {
+                "id": "o3",
+                "textVi": "Kết quả thi công đã nghiệm thu"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Quy hoạch đô thị",
+            "feedbackVi": "Sơ đồ quy hoạch mô tả cách tổ chức dự kiến."
+          },
+          "vocabRefs": [
+            "voc_do_thi_83f18eed",
+            "voc_quy_hoach_d6f57735",
+            "voc_quy_hoach_do_thi_558aa3ab"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách kế hoạch và quá trình",
+          "learningOutcome": "Phân biệt quy hoạch và quá trình đô thị hóa rồi xác định điều một sơ đồ có thể chứng minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dòng nào dùng “đô thị hóa” đúng phạm vi hơn trong bài?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đô thị hóa là tên duy nhất của một ô cây xanh."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đô thị hóa là quá trình biến đổi được khảo sát qua thời gian."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đô thị hóa là giấy xác nhận đã trồng cây."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Đô thị hóa là quá trình biến đổi được khảo sát qua thời gian.",
+            "feedbackVi": "Một quá trình khác với một hạng mục hoặc chứng từ."
+          },
+          "vocabRefs": [
+            "voc_do_thi_83f18eed",
+            "voc_do_thi_hoa_4dcbfe61"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc trạng thái trên nguồn",
+          "learningOutcome": "Phân biệt quy hoạch và quá trình đô thị hóa rồi xác định điều một sơ đồ có thể chứng minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Sơ đồ ghi “đề xuất”. Câu nào giữ đúng mức thực hiện?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khu đô thị đã có đầy đủ cây xanh theo sơ đồ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Sơ đồ xác nhận mọi hộ đã chuyển vào ở."
+              },
+              {
+                "id": "o3",
+                "textVi": "Quy hoạch đề xuất bố trí một ô cây xanh."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Quy hoạch đề xuất bố trí một ô cây xanh.",
+            "feedbackVi": "Đề xuất mô tả dự tính, chưa xác nhận thi công."
+          },
+          "vocabRefs": [
+            "voc_do_thi_83f18eed",
+            "voc_quy_hoach_d6f57735",
+            "voc_khu_do_thi_35e44827"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xác định dữ liệu bổ sung",
+          "learningOutcome": "Phân biệt quy hoạch và quá trình đô thị hóa rồi xác định điều một sơ đồ có thể chứng minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Muốn kết luận ô xanh giúp người ở tiếp cận tốt hơn, cần gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dữ liệu lối vào và khoảng cách đi bộ của cư dân."
+              },
+              {
+                "id": "o2",
+                "textVi": "Câu khen đô thị đẹp trong quảng cáo."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chỉ diện tích tô màu trên trang bìa."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dữ liệu lối vào và khoảng cách đi bộ của cư dân.",
+            "feedbackVi": "Cần xem khả năng tiếp cận thực tế, không chỉ thấy màu trên sơ đồ."
+          },
+          "vocabRefs": [
+            "voc_do_thi_83f18eed"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tóm tắt cho buổi góp ý",
+          "learningOutcome": "Phân biệt quy hoạch và quá trình đô thị hóa rồi xác định điều một sơ đồ có thể chứng minh.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nêu một nội dung quy hoạch và một câu hỏi trước khi đánh giá tác động.",
+            "answerVi": "Hồ sơ đề xuất một ô cây xanh trong khu đô thị. Cần biết lối vào và khoảng cách đi bộ để đánh giá khả năng tiếp cận.",
+            "feedbackVi": "Dùng động từ phù hợp với trạng thái đề xuất."
+          },
+          "vocabRefs": [
+            "voc_do_thi_83f18eed",
+            "voc_quy_hoach_d6f57735",
+            "voc_khu_do_thi_35e44827"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_soc_l2_environment/P002",
+      "theme": "Vấn đề và khái niệm",
+      "mode": "Tái tạo",
+      "learningOutcome": "Dựng lại cách tính và chọn đơn vị so sánh giữa hai khu giả định.",
+      "newVocabIds": [
+        "voc_khu_cong_nghiep_16b03466",
+        "voc_khu_che_xuat_9aee9d39",
+        "voc_vung_ngoai_o_aa0b5cd5",
+        "voc_ngoai_o_562f8bb5",
+        "voc_noi_do_d8fd2e84",
+        "voc_trung_tam_do_thi_e2b706a0",
+        "voc_dan_so_7a79d939",
+        "voc_mat_do_dan_so_9164dca7"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nội đô, ngoại ô và cách đo mật độ",
+          "learningOutcome": "Dựng lại cách tính và chọn đơn vị so sánh giữa hai khu giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai người phân tích cùng một hồ sơ trong buổi đọc dữ liệu đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Khu A thuộc nội đô, rộng 2 km² và có 4.000 người. Khu B thuộc vùng ngoại ô, rộng 5 km² và có 5.000 người."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Vị trí so với trung tâm đô thị và mật độ dân số là hai thông tin khác nhau. Chưa thể gọi nơi nào là khu công nghiệp hay khu chế xuất nếu bản đồ không nêu chức năng ấy."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_khu_cong_nghiep_16b03466",
+            "voc_khu_che_xuat_9aee9d39",
+            "voc_vung_ngoai_o_aa0b5cd5",
+            "voc_ngoai_o_562f8bb5",
+            "voc_noi_do_d8fd2e84",
+            "voc_trung_tam_do_thi_e2b706a0",
+            "voc_dan_so_7a79d939",
+            "voc_mat_do_dan_so_9164dca7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục mật độ A",
+          "learningOutcome": "Dựng lại cách tính và chọn đơn vị so sánh giữa hai khu giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mật độ dân số của A là bao nhiêu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "4.000 người/km²"
+              },
+              {
+                "id": "o2",
+                "textVi": "2.000 người/km²"
+              },
+              {
+                "id": "o3",
+                "textVi": "8.000 người/km²"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "2.000 người/km²",
+            "feedbackVi": "Chia 4.000 người cho 2 km²."
+          },
+          "vocabRefs": [
+            "voc_dan_so_7a79d939",
+            "voc_mat_do_dan_so_9164dca7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "So hai chỉ số",
+          "learningOutcome": "Dựng lại cách tính và chọn đơn vị so sánh giữa hai khu giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào đúng khi đối chiếu A với B?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "B lớn hơn cả dân số lẫn mật độ."
+              },
+              {
+                "id": "o2",
+                "textVi": "A ít người hơn nên luôn có mật độ thấp hơn."
+              },
+              {
+                "id": "o3",
+                "textVi": "B có dân số lớn hơn, A có mật độ cao hơn."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "B có dân số lớn hơn, A có mật độ cao hơn.",
+            "feedbackVi": "B có 1.000 người/km², thấp hơn A."
+          },
+          "vocabRefs": [
+            "voc_dan_so_7a79d939"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn từ định vị",
+          "learningOutcome": "Dựng lại cách tính và chọn đơn vị so sánh giữa hai khu giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản đồ xác nhận B ở ngoài trung tâm trong mô hình, không ghi có khu công nghiệp. Phát biểu nào đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "B nằm ở vùng ngoại ô theo bản đồ mẫu."
+              },
+              {
+                "id": "o2",
+                "textVi": "B là nơi tập trung toàn bộ khu công nghiệp."
+              },
+              {
+                "id": "o3",
+                "textVi": "B chắc chắn là khu chế xuất."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "B nằm ở vùng ngoại ô theo bản đồ mẫu.",
+            "feedbackVi": "Vị trí ngoài trung tâm không xác định chức năng sử dụng đất."
+          },
+          "vocabRefs": [
+            "voc_khu_cong_nghiep_16b03466",
+            "voc_khu_che_xuat_9aee9d39",
+            "voc_vung_ngoai_o_aa0b5cd5",
+            "voc_ngoai_o_562f8bb5"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục câu có giới hạn",
+          "learningOutcome": "Dựng lại cách tính và chọn đơn vị so sánh giữa hai khu giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hồ sơ không ghi giờ đi làm. Câu nào tránh suy mật độ thành ùn tắc?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mật độ cao hơn chứng minh mọi tuyến A đều tắc."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mật độ A cao hơn. Điều kiện đi lại cần dữ liệu lưu lượng và mạng đường."
+              },
+              {
+                "id": "o3",
+                "textVi": "B ít đông hơn nên thời gian đi luôn ngắn."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mật độ A cao hơn. Điều kiện đi lại cần dữ liệu lưu lượng và mạng đường.",
+            "feedbackVi": "Mật độ dân cư không thay thế phép đo giao thông."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Bàn giao tỷ lệ",
+          "learningOutcome": "Dựng lại cách tính và chọn đơn vị so sánh giữa hai khu giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nêu hai mật độ và dùng một câu nói rõ chưa biết gì về việc đi lại.",
+            "answerVi": "A có 2.000 người/km² và B có 1.000 người/km². Chưa có số liệu lưu lượng để kết luận về thời gian đi lại.",
+            "feedbackVi": "Giữ đúng số và đúng mẫu số."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_soc_l2_environment/P003",
+      "theme": "Vấn đề và khái niệm",
+      "mode": "Biến đổi",
+      "learningOutcome": "Điều chỉnh kết luận theo chỉ số tổng và chỉ số tính trên đầu người.",
+      "newVocabIds": [
+        "voc_gia_tang_dan_so_451f2ffa",
+        "voc_di_cu_3001afe1",
+        "voc_nhap_cu_afb70299",
+        "voc_di_dan_5ec023c2",
+        "voc_tang_truong_do_thi_e83e3207",
+        "voc_khong_gian_cong_cong_84d477d3",
+        "voc_khong_gian_xanh_a6ec12a5",
+        "voc_cong_vien_do_thi_c5553dfa"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Khi dân số và diện tích xanh cùng đổi",
+          "learningOutcome": "Điều chỉnh kết luận theo chỉ số tổng và chỉ số tính trên đầu người.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai người phân tích cùng một hồ sơ trong buổi đọc dữ liệu đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Trong hồ sơ mẫu, dân số tăng từ 10.000 lên 12.000 người. Diện tích công viên đô thị tăng từ 5 lên 5,4 ha. Công viên là không gian xanh và là một phần không gian công cộng trong đồ án này."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ kiểm tra diện tích trên đầu người và lối đi. Muốn nói gia tăng dân số do di cư hay mô tả tăng trưởng đô thị, cần thêm dữ liệu về nguồn thay đổi và khu vực khảo sát. Số dân tổng chưa phân biệt nhập cư, các luồng di dân hay thay đổi do sinh và tử."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_gia_tang_dan_so_451f2ffa",
+            "voc_di_cu_3001afe1",
+            "voc_nhap_cu_afb70299",
+            "voc_di_dan_5ec023c2",
+            "voc_tang_truong_do_thi_e83e3207",
+            "voc_khong_gian_cong_cong_84d477d3",
+            "voc_khong_gian_xanh_a6ec12a5",
+            "voc_cong_vien_do_thi_c5553dfa"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tính chỉ số cũ",
+          "learningOutcome": "Điều chỉnh kết luận theo chỉ số tổng và chỉ số tính trên đầu người.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "5 ha cho 10.000 người là bao nhiêu m² mỗi người?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "0,5 m²/người"
+              },
+              {
+                "id": "o2",
+                "textVi": "50 m²/người"
+              },
+              {
+                "id": "o3",
+                "textVi": "5 m²/người"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "5 m²/người",
+            "feedbackVi": "5 ha là 50.000 m²."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cập nhật sau thay đổi",
+          "learningOutcome": "Điều chỉnh kết luận theo chỉ số tổng và chỉ số tính trên đầu người.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chỉ số mới là bao nhiêu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "4,5 m²/người"
+              },
+              {
+                "id": "o2",
+                "textVi": "6 m²/người"
+              },
+              {
+                "id": "o3",
+                "textVi": "5,4 m²/người"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "4,5 m²/người",
+            "feedbackVi": "54.000 m² chia 12.000 người."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sửa kết luận",
+          "learningOutcome": "Điều chỉnh kết luận theo chỉ số tổng và chỉ số tính trên đầu người.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dòng nào diễn đạt đúng cả hai xu hướng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Diện tích tăng nên mọi người đều có nhiều diện tích hơn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mặc dù diện tích công viên tăng, diện tích trên đầu người giảm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cả hai chỉ số đều giảm."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mặc dù diện tích công viên tăng, diện tích trên đầu người giảm.",
+            "feedbackVi": "Dân số tăng nhanh hơn diện tích trong bảng mẫu."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ điều kiện dân số",
+          "learningOutcome": "Điều chỉnh kết luận theo chỉ số tổng và chỉ số tính trên đầu người.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dân số tăng từ 10.000 lên 12.000, công viên tăng từ 5 lên 5,4 ha và bản đồ cho thấy thêm cổng ở phía tây. Một bản nháp gọi đây là cải thiện cho tất cả cư dân. Nên viết thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Diện tích tổng và số cổng tăng, nên mọi cư dân đều được tiếp cận tốt hơn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Diện tích trên đầu người giảm, nên cổng mới không thể cải thiện tiếp cận cho bất cứ khu nào."
+              },
+              {
+                "id": "o3",
+                "textVi": "Diện tích trên đầu người giảm từ 5 xuống 4,5 m². Cổng mới có thể cải thiện lối vào từ phía tây, nhưng cần đối chiếu thời gian đi bộ từ các khu dân cư."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Diện tích trên đầu người giảm từ 5 xuống 4,5 m². Cổng mới có thể cải thiện lối vào từ phía tây, nhưng cần đối chiếu thời gian đi bộ từ các khu dân cư.",
+            "feedbackVi": "Diện tích bình quân và tiếp cận đo hai khía cạnh. Một cổng mới có thể thay đổi lợi ích theo địa điểm."
+          },
+          "vocabRefs": [
+            "voc_nhap_cu_afb70299",
+            "voc_di_dan_5ec023c2"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tóm tắt cho hội đồng",
+          "learningOutcome": "Điều chỉnh kết luận theo chỉ số tổng và chỉ số tính trên đầu người.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết một câu có “mặc dù” và một câu nêu dữ liệu cần thêm về khả năng tiếp cận.",
+            "answerVi": "Mặc dù diện tích công viên tăng, diện tích trên đầu người giảm từ 5 xuống 4,5 m². Cần bản đồ lối đi để biết cư dân tiếp cận ra sao.",
+            "feedbackVi": "Giữ chỉ số đúng và không đồng nhất diện tích với tiếp cận."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_soc_l2_environment/P004",
+      "theme": "Vấn đề và khái niệm",
+      "mode": "Chuyển giao",
+      "learningOutcome": "Dùng khái niệm hạ tầng và mảng xanh để đánh giá một hồ sơ chưa gặp.",
+      "newVocabIds": [
+        "voc_cay_xanh_f220fb88",
+        "voc_dien_tich_xanh_becdeb16",
+        "voc_mang_xanh_6d9e18cb",
+        "voc_ha_tang_2c227190",
+        "voc_co_so_ha_tang_29215e52",
+        "voc_ha_tang_giao_thong_b6cf68df",
+        "voc_giao_thong_cong_cong_cfeac7c9",
+        "voc_phuong_tien_ca_nhan_ccc50d17"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Chuyển cách đọc hạ tầng sang khu khác",
+          "learningOutcome": "Dùng khái niệm hạ tầng và mảng xanh để đánh giá một hồ sơ chưa gặp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai người phân tích cùng một hồ sơ trong buổi đọc dữ liệu đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Hồ sơ A bổ sung cây xanh và một bến xe buýt. Hồ sơ B bổ sung chỗ đỗ cho phương tiện cá nhân. Bến xe buýt thuộc hạ tầng giao thông công cộng; hàng cây bổ sung mảng xanh."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Khi so hai đề xuất về cơ sở hạ tầng, em sẽ ghi riêng diện tích xanh, bóng che và khả năng tiếp cận bến. Chưa thể cộng các chỉ số khác đơn vị rồi gọi đó là tổng lợi ích."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_cay_xanh_f220fb88",
+            "voc_dien_tich_xanh_becdeb16",
+            "voc_mang_xanh_6d9e18cb",
+            "voc_ha_tang_2c227190",
+            "voc_co_so_ha_tang_29215e52",
+            "voc_ha_tang_giao_thong_b6cf68df",
+            "voc_giao_thong_cong_cong_cfeac7c9",
+            "voc_phuong_tien_ca_nhan_ccc50d17"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân loại phương án",
+          "learningOutcome": "Dùng khái niệm hạ tầng và mảng xanh để đánh giá một hồ sơ chưa gặp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hạng mục nào thuộc giao thông công cộng trong hồ sơ A?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bến xe buýt"
+              },
+              {
+                "id": "o2",
+                "textVi": "Chỗ đỗ phương tiện cá nhân"
+              },
+              {
+                "id": "o3",
+                "textVi": "Hàng cây"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bến xe buýt",
+            "feedbackVi": "Bến xe buýt phục vụ dịch vụ vận tải công cộng."
+          },
+          "vocabRefs": [
+            "voc_giao_thong_cong_cong_cfeac7c9",
+            "voc_phuong_tien_ca_nhan_ccc50d17"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn thước đo phù hợp",
+          "learningOutcome": "Dùng khái niệm hạ tầng và mảng xanh để đánh giá một hồ sơ chưa gặp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Muốn đánh giá lợi ích của hàng cây trên một lối đi, chỉ số nào liên quan trực tiếp trong bài?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Số chỗ đỗ xe ở hồ sơ khác."
+              },
+              {
+                "id": "o2",
+                "textVi": "Độ dài đoạn đường có bóng che theo khung giờ giả định."
+              },
+              {
+                "id": "o3",
+                "textVi": "Số trang mô tả hạ tầng."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Độ dài đoạn đường có bóng che theo khung giờ giả định.",
+            "feedbackVi": "Chỉ số gắn đúng nơi và chức năng."
+          },
+          "vocabRefs": [
+            "voc_ha_tang_2c227190"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi sang khu C",
+          "learningOutcome": "Dùng khái niệm hạ tầng và mảng xanh để đánh giá một hồ sơ chưa gặp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Khu C chỉ giãn chuyến xe buýt, không thay diện tích xanh. Cần đánh giá hạng mục nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Diện tích xanh đã tăng nhờ xe buýt."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mật độ cây xanh tại mọi khu đô thị."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tác động của tần suất phục vụ đến tiếp cận giao thông công cộng."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Tác động của tần suất phục vụ đến tiếp cận giao thông công cộng.",
+            "feedbackVi": "Điều thay đổi là tần suất dịch vụ."
+          },
+          "vocabRefs": [
+            "voc_cay_xanh_f220fb88",
+            "voc_dien_tich_xanh_becdeb16",
+            "voc_giao_thong_cong_cong_cfeac7c9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thêm đối tượng hưởng lợi",
+          "learningOutcome": "Dùng khái niệm hạ tầng và mảng xanh để đánh giá một hồ sơ chưa gặp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tăng bến nhưng không biết lối đi bộ. Nhận xét nào chặt chẽ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Có thêm điểm dừng dự kiến, nhưng lợi ích tiếp cận phụ thuộc cả lối đến bến."
+              },
+              {
+                "id": "o2",
+                "textVi": "Không có lối đi bộ nên không cần đánh giá bến."
+              },
+              {
+                "id": "o3",
+                "textVi": "Có nhiều bến hơn nên mọi hộ đi bộ thuận lợi."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Có thêm điểm dừng dự kiến, nhưng lợi ích tiếp cận phụ thuộc cả lối đến bến.",
+            "feedbackVi": "Nêu chuỗi điều kiện thay vì kết luận trực tiếp."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chuyển một tiêu chí",
+          "learningOutcome": "Dùng khái niệm hạ tầng và mảng xanh để đánh giá một hồ sơ chưa gặp.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hãy chuyển tiêu chí tiếp cận từ hồ sơ bến xe sang công viên mới và nêu dữ liệu cần thu.",
+            "answerVi": "Có thể so sánh thời gian đi bộ tới công viên từ các cụm nhà. Cần sơ đồ lối đi, vị trí cổng và các điểm qua đường.",
+            "feedbackVi": "Tiêu chí giữ mục tiêu tiếp cận, dữ liệu đổi theo địa điểm."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_soc_l2_environment/P005",
+      "theme": "Nguyên nhân nhiều tầng",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện các khâu trung gian giữa tác động giao thông và lượng khí thải trong mô hình.",
+      "newVocabIds": [
+        "voc_tac_nghen_9a788f77",
+        "voc_un_tac_5331dde4",
+        "voc_un_tac_giao_thong_0741532b",
+        "voc_mat_do_giao_thong_f3759148",
+        "voc_phat_thai_1d429784",
+        "voc_khi_thai_822b74bf",
+        "voc_khi_nha_kinh_abffa56b",
+        "voc_hieu_ung_nha_kinh_3532e14e"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Dựng chuỗi nguyên nhân có điều kiện",
+          "learningOutcome": "Nhận diện các khâu trung gian giữa tác động giao thông và lượng khí thải trong mô hình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai người phân tích cùng một hồ sơ trong buổi đọc dữ liệu đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Trong mô hình, đóng làn gây tắc nghẽn và xe chờ lâu hơn. Nhóm dùng thời gian xe nổ máy để ước tính khí thải, với giả định xe chờ không tắt máy."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Mật độ giao thông và thời gian chờ là dữ kiện để kiểm tra ùn tắc giao thông. Để bàn về phát thải khí nhà kính và hiệu ứng nhà kính, cần nêu loại phát thải và phạm vi tính."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tac_nghen_9a788f77",
+            "voc_un_tac_5331dde4",
+            "voc_un_tac_giao_thong_0741532b",
+            "voc_mat_do_giao_thong_f3759148",
+            "voc_phat_thai_1d429784",
+            "voc_khi_thai_822b74bf",
+            "voc_khi_nha_kinh_abffa56b",
+            "voc_hieu_ung_nha_kinh_3532e14e"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đặt khâu trung gian",
+          "learningOutcome": "Nhận diện các khâu trung gian giữa tác động giao thông và lượng khí thải trong mô hình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chuỗi nào đúng với mô hình?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khí thải giảm → đóng làn → mọi xe chạy nhanh."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đóng làn → xe chờ lâu hơn → thời gian nổ máy tăng nếu xe không tắt máy."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ùn tắc chứng minh mọi xe đều nổ máy."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Đóng làn → xe chờ lâu hơn → thời gian nổ máy tăng nếu xe không tắt máy.",
+            "feedbackVi": "Mệnh đề “nếu” nêu giả định khi đi từ thời gian chờ đến thời gian nổ máy."
+          },
+          "vocabRefs": [
+            "voc_un_tac_5331dde4",
+            "voc_khi_thai_822b74bf"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt hai chỉ số",
+          "learningOutcome": "Nhận diện các khâu trung gian giữa tác động giao thông và lượng khí thải trong mô hình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Mật độ giao thông tăng nhưng tốc độ chưa được đo. Dòng nào chặt chẽ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mọi xe đứng yên vì mật độ tăng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tốc độ giảm một nửa vì mật độ tăng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Có nhiều xe hơn theo chỉ số mật độ, chưa đủ để xác nhận mức ùn tắc."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Có nhiều xe hơn theo chỉ số mật độ, chưa đủ để xác nhận mức ùn tắc.",
+            "feedbackVi": "Thông tin về mật độ không cho số cụ thể về tốc độ."
+          },
+          "vocabRefs": [
+            "voc_un_tac_5331dde4",
+            "voc_mat_do_giao_thong_f3759148"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ phạm vi phát thải",
+          "learningOutcome": "Nhận diện các khâu trung gian giữa tác động giao thông và lượng khí thải trong mô hình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ước tính chỉ cho khí thải từ xe ở nút trong một giờ. Câu nào đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mô hình ước tính khí thải của xe tại nút và khung giờ nêu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mô hình xác nhận mức hiệu ứng nhà kính của trái đất thay đổi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mô hình đo khí nhà kính toàn đô thị cả năm."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Mô hình ước tính khí thải của xe tại nút và khung giờ nêu.",
+            "feedbackVi": "Giới hạn địa điểm, thời gian và nguồn phát thải."
+          },
+          "vocabRefs": [
+            "voc_phat_thai_1d429784",
+            "voc_khi_thai_822b74bf",
+            "voc_khi_nha_kinh_abffa56b",
+            "voc_hieu_ung_nha_kinh_3532e14e"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc giả thuyết thay thế",
+          "learningOutcome": "Nhận diện các khâu trung gian giữa tác động giao thông và lượng khí thải trong mô hình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cùng giờ đóng làn có một sự kiện đông người. Cần tách tác động của hai yếu tố đối với thời gian xe chờ. Phép đối chiếu nào thích hợp nhất trong hồ sơ mô phỏng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "So giờ có sự kiện và đóng làn với một giờ bất kỳ ít xe, rồi quy toàn bộ chênh lệch cho việc đóng làn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đối chiếu các giờ có lưu lượng tương tự, với và không đóng làn. Xác nhận mức lưu lượng phát sinh khi có sự kiện trước khi đưa kết luận."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chỉ dùng số xe trong một khung giờ để kết luận lượng khí nhà kính của cả khu đô thị."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Đối chiếu các giờ có lưu lượng tương tự, với và không đóng làn. Xác nhận mức lưu lượng phát sinh khi có sự kiện trước khi đưa kết luận.",
+            "feedbackVi": "So điều kiện gần tương đương giúp tránh quy mọi thay đổi cho một nguyên nhân diễn ra đồng thời."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Vẽ chuỗi bằng câu",
+          "learningOutcome": "Nhận diện các khâu trung gian giữa tác động giao thông và lượng khí thải trong mô hình.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết câu hai vế có điều kiện nối việc đóng làn với ước tính khí thải.",
+            "answerVi": "Nếu đóng làn làm xe chờ lâu hơn và xe vẫn nổ máy, thời gian nổ máy tăng. Theo mô hình, mức tăng đó có thể làm tăng khí thải ước tính.",
+            "feedbackVi": "Phải giữ khâu trung gian và nói rõ đây là ước tính."
+          },
+          "vocabRefs": [
+            "voc_khi_thai_822b74bf"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_soc_l2_environment/P006",
+      "theme": "Nguyên nhân nhiều tầng",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo một lập luận về dấu chân các-bon mà không nhầm phạm vi tính.",
+      "newVocabIds": [
+        "voc_nong_len_toan_cau_13a7b4f5",
+        "voc_nhiet_do_trung_binh_b8a9742d",
+        "voc_han_che_phat_thai_dda02e7b",
+        "voc_giam_phat_thai_7f1e954e",
+        "voc_phat_thai_rong_903b973f",
+        "voc_dau_chan_cac_bon_b533cfa7",
+        "voc_cac_bon_7b2c8bfc",
+        "voc_chat_luong_khong_khi_41ba7e19"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Khôi phục điều kiện của mục tiêu phát thải",
+          "learningOutcome": "Tái tạo một lập luận về dấu chân các-bon mà không nhầm phạm vi tính.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai người phân tích cùng một hồ sơ trong buổi đọc dữ liệu đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Phiếu A tính phát thải khi vận hành, phiếu B tính thêm sản xuất thiết bị. Cả hai được dùng để học cách xác định dấu chân các-bon và xem đề xuất hạn chế phát thải."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Chất lượng không khí ở nút giao là một loại dữ liệu; nhiệt độ trung bình theo chuỗi dài dùng cho câu hỏi khác về nóng lên toàn cầu. Khi tính phát thải ròng, phải giữ đúng phạm vi và đơn vị chung cho lượng phát ra và lượng loại bỏ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nong_len_toan_cau_13a7b4f5",
+            "voc_nhiet_do_trung_binh_b8a9742d",
+            "voc_han_che_phat_thai_dda02e7b",
+            "voc_giam_phat_thai_7f1e954e",
+            "voc_phat_thai_rong_903b973f",
+            "voc_dau_chan_cac_bon_b533cfa7",
+            "voc_cac_bon_7b2c8bfc",
+            "voc_chat_luong_khong_khi_41ba7e19"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục phạm vi",
+          "learningOutcome": "Tái tạo một lập luận về dấu chân các-bon mà không nhầm phạm vi tính.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu nào có ranh giới tính rộng hơn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phiếu A vì chỉ có vận hành."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai phiếu luôn có ranh giới giống nhau."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phiếu B vì gồm cả sản xuất thiết bị."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Phiếu B vì gồm cả sản xuất thiết bị.",
+            "feedbackVi": "B có các giai đoạn nhiều hơn theo mô tả."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn điều kiện so sánh",
+          "learningOutcome": "Tái tạo một lập luận về dấu chân các-bon mà không nhầm phạm vi tính.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Muốn so dấu chân các-bon của hai phương án, trước tiên cần gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thống nhất ranh giới tính và đơn vị phục vụ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Lấy tên công nghệ thay số liệu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chọn phương án có số in nhỏ hơn."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thống nhất ranh giới tính và đơn vị phục vụ.",
+            "feedbackVi": "Khác ranh giới hoặc đơn vị làm tổng không tương đương."
+          },
+          "vocabRefs": [
+            "voc_dau_chan_cac_bon_b533cfa7",
+            "voc_cac_bon_7b2c8bfc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách mục tiêu và phép đo",
+          "learningOutcome": "Tái tạo một lập luận về dấu chân các-bon mà không nhầm phạm vi tính.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hồ sơ đặt mục tiêu giảm phát thải nhưng chỉ đo chất lượng không khí tại một điểm. Nhận xét nào đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một phép đo điểm xác nhận phát thải ròng toàn khu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phép đo điểm là một dữ kiện, cần chỉ số thích hợp để kiểm tra phát thải trong phạm vi mục tiêu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chất lượng không khí thay thế được mọi chỉ số các-bon."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Phép đo điểm là một dữ kiện, cần chỉ số thích hợp để kiểm tra phát thải trong phạm vi mục tiêu.",
+            "feedbackVi": "Phải nối đúng chỉ số với mục tiêu đang đánh giá."
+          },
+          "vocabRefs": [
+            "voc_giam_phat_thai_7f1e954e",
+            "voc_phat_thai_rong_903b973f",
+            "voc_cac_bon_7b2c8bfc",
+            "voc_chat_luong_khong_khi_41ba7e19"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc tổng theo ngữ cảnh",
+          "learningOutcome": "Tái tạo một lập luận về dấu chân các-bon mà không nhầm phạm vi tính.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu giả lập có 80 đơn vị phát thải và 20 đơn vị loại bỏ cùng phạm vi. Phát thải ròng là bao nhiêu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "100 đơn vị"
+              },
+              {
+                "id": "o2",
+                "textVi": "20 đơn vị"
+              },
+              {
+                "id": "o3",
+                "textVi": "60 đơn vị"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "60 đơn vị",
+            "feedbackVi": "Theo cách tính nêu, lấy 80 trừ 20."
+          },
+          "vocabRefs": [
+            "voc_phat_thai_rong_903b973f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Dựng lại câu kết luận",
+          "learningOutcome": "Tái tạo một lập luận về dấu chân các-bon mà không nhầm phạm vi tính.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết câu đối chiếu hai phiếu và một câu nêu cách so công bằng.",
+            "answerVi": "A chỉ tính vận hành, B tính thêm sản xuất thiết bị. Muốn so hai phương án, cần tính lại trên cùng ranh giới và cùng đơn vị.",
+            "feedbackVi": "Không tự xếp phương án trước khi chuẩn hóa."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_soc_l2_environment/P007",
+      "theme": "Nguyên nhân nhiều tầng",
+      "mode": "Biến đổi",
+      "learningOutcome": "Điều chỉnh đánh giá ô nhiễm khi có chỉ số, nguồn tác động và dữ liệu nền khác nhau.",
+      "newVocabIds": [
+        "voc_o_nhiem_18d89e50",
+        "voc_o_nhiem_khong_khi_b7d96048",
+        "voc_o_nhiem_nuoc_d5735734",
+        "voc_o_nhiem_dat_6cb0ff02",
+        "voc_o_nhiem_tieng_on_fbd0f7d4",
+        "voc_bui_634f904b",
+        "voc_bui_min_edcce2d9",
+        "voc_khoi_5a1a7852"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Kiểm tra giả thuyết khi chỉ số đổi",
+          "learningOutcome": "Điều chỉnh đánh giá ô nhiễm khi có chỉ số, nguồn tác động và dữ liệu nền khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai người phân tích cùng một hồ sơ trong buổi đọc dữ liệu đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Phiếu ghi bụi và khói gần công trình. Chỉ số bụi tăng tại một điểm trong giờ xây dựng, nhưng hồ sơ chưa đo bụi mịn hay ô nhiễm tiếng ồn."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Khi tóm tắt ô nhiễm không khí, em sẽ gọi đúng chỉ số đã đo. Nếu muốn bàn thêm ô nhiễm nước hay ô nhiễm đất thì cần số liệu riêng."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_o_nhiem_18d89e50",
+            "voc_o_nhiem_khong_khi_b7d96048",
+            "voc_o_nhiem_nuoc_d5735734",
+            "voc_o_nhiem_dat_6cb0ff02",
+            "voc_o_nhiem_tieng_on_fbd0f7d4",
+            "voc_bui_634f904b",
+            "voc_bui_min_edcce2d9",
+            "voc_khoi_5a1a7852"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi kết luận theo phép đo",
+          "learningOutcome": "Điều chỉnh đánh giá ô nhiễm khi có chỉ số, nguồn tác động và dữ liệu nền khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dòng nào bám nguồn trực tiếp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chỉ số bụi được theo dõi tăng ở điểm đo trong giờ xây dựng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ô nhiễm nước giảm cùng thời điểm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bụi mịn tăng đúng bằng chỉ số bụi trên phiếu."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chỉ số bụi được theo dõi tăng ở điểm đo trong giờ xây dựng.",
+            "feedbackVi": "Phiếu chỉ có dữ liệu bụi tại điểm và giờ nêu."
+          },
+          "vocabRefs": [
+            "voc_o_nhiem_18d89e50",
+            "voc_o_nhiem_nuoc_d5735734",
+            "voc_bui_634f904b",
+            "voc_bui_min_edcce2d9"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách đồng thời và nguyên nhân",
+          "learningOutcome": "Điều chỉnh đánh giá ô nhiễm khi có chỉ số, nguồn tác động và dữ liệu nền khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thi công và bụi tăng cùng giờ. Có thể viết gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trùng giờ đủ xác định mọi bụi do thi công."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai việc trùng thời điểm, cần thêm đối chiếu để đánh giá nguyên nhân."
+              },
+              {
+                "id": "o3",
+                "textVi": "Thi công chắc chắn không liên quan đến bụi."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Hai việc trùng thời điểm, cần thêm đối chiếu để đánh giá nguyên nhân.",
+            "feedbackVi": "Trùng thời điểm không tách được nguồn tác động."
+          },
+          "vocabRefs": [
+            "voc_bui_634f904b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi vị trí tham chiếu",
+          "learningOutcome": "Điều chỉnh đánh giá ô nhiễm khi có chỉ số, nguồn tác động và dữ liệu nền khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Một điểm đối chiếu xa công trình cũng có bụi tăng. Nhận xét nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Điểm đối chiếu chứng minh công trình là nguồn duy nhất."
+              },
+              {
+                "id": "o2",
+                "textVi": "Điểm xa không cung cấp bất kỳ thông tin nào."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nhóm cần xem thêm yếu tố chung ngoài công trình."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nhóm cần xem thêm yếu tố chung ngoài công trình.",
+            "feedbackVi": "Biến đổi ở cả hai điểm gợi ý cần xét yếu tố ảnh hưởng chung."
+          },
+          "vocabRefs": [
+            "voc_bui_634f904b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra vấn đề khác",
+          "learningOutcome": "Điều chỉnh đánh giá ô nhiễm khi có chỉ số, nguồn tác động và dữ liệu nền khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cư dân còn phản ánh tiếng ồn. Hạng mục nào xử lý đúng sự khác biệt?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ghi phản ánh riêng và đo tiếng ồn bằng chỉ số phù hợp."
+              },
+              {
+                "id": "o2",
+                "textVi": "Kết luận không có tiếng ồn vì phiếu không có mục đo."
+              },
+              {
+                "id": "o3",
+                "textVi": "Dùng dữ liệu bụi để tính trực tiếp tiếng ồn."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Ghi phản ánh riêng và đo tiếng ồn bằng chỉ số phù hợp.",
+            "feedbackVi": "Phản ánh và chỉ số ô nhiễm cần được theo dõi riêng."
+          },
+          "vocabRefs": [
+            "voc_o_nhiem_18d89e50",
+            "voc_bui_634f904b"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chỉnh kết luận nguyên nhân",
+          "learningOutcome": "Điều chỉnh đánh giá ô nhiễm khi có chỉ số, nguồn tác động và dữ liệu nền khác nhau.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết hai câu có “trong khi” hoặc “mặc dù” để mô tả điểm xây dựng và điểm đối chiếu.",
+            "answerVi": "Bụi tăng ở điểm cạnh công trình trong giờ xây dựng, trong khi điểm đối chiếu cũng ghi nhận mức tăng. Vì thế cần xem thêm nguồn tác động chung trước khi quy nguyên nhân.",
+            "feedbackVi": "Giữ cả kết quả và hệ quả đối với cách suy luận."
+          },
+          "vocabRefs": [
+            "voc_bui_634f904b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_soc_l2_environment/P008",
+      "theme": "Hệ quả và giải pháp",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Đọc chuỗi vấn đề, đối tượng xử lý và dữ kiện cần có để kiểm tra kết quả.",
+      "newVocabIds": [
+        "voc_khoi_bui_2e4d5636",
+        "voc_khoi_thai_d4998c86",
+        "voc_nuoc_thai_8b68a54f",
+        "voc_nuoc_thai_sinh_hoat_d12a012d",
+        "voc_nuoc_thai_cong_nghiep_52337d04",
+        "voc_xu_ly_nuoc_thai_95733c2d",
+        "voc_rac_593c66ed",
+        "voc_rac_thai_89146c6b"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Từ nguồn nước thải đến giải pháp",
+          "learningOutcome": "Đọc chuỗi vấn đề, đối tượng xử lý và dữ kiện cần có để kiểm tra kết quả.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai người phân tích cùng một hồ sơ trong buổi đọc dữ liệu đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Hồ sơ tách nước thải sinh hoạt ở A và nước thải công nghiệp ở B. Cả hai có phiếu xử lý nước thải riêng. Cạnh bờ kênh có ảnh rác thải, còn hồ sơ khói thải từ xe nằm ở mục khác."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ so chỉ số trước và sau trên từng luồng. Không lấy ảnh khói bụi hay ảnh rác để thay phép đo tải lượng qua đường ống."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_khoi_bui_2e4d5636",
+            "voc_khoi_thai_d4998c86",
+            "voc_nuoc_thai_8b68a54f",
+            "voc_nuoc_thai_sinh_hoat_d12a012d",
+            "voc_nuoc_thai_cong_nghiep_52337d04",
+            "voc_xu_ly_nuoc_thai_95733c2d",
+            "voc_rac_593c66ed",
+            "voc_rac_thai_89146c6b"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghép luồng với đối tượng",
+          "learningOutcome": "Đọc chuỗi vấn đề, đối tượng xử lý và dữ kiện cần có để kiểm tra kết quả.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu hỏi về nước từ khu dân cư. Chỉ số nên xem ở phần nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nước thải công nghiệp tại B."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nước thải sinh hoạt tại A."
+              },
+              {
+                "id": "o3",
+                "textVi": "Khói bụi ở khu khác."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nước thải sinh hoạt tại A.",
+            "feedbackVi": "A được xác định là luồng của khu dân cư."
+          },
+          "vocabRefs": [
+            "voc_khoi_bui_2e4d5636",
+            "voc_nuoc_thai_8b68a54f",
+            "voc_nuoc_thai_sinh_hoat_d12a012d",
+            "voc_nuoc_thai_cong_nghiep_52337d04"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn cặp đối chiếu",
+          "learningOutcome": "Đọc chuỗi vấn đề, đối tượng xử lý và dữ kiện cần có để kiểm tra kết quả.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Muốn đánh giá công đoạn xử lý nước thải A, so gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Trước xử lý ở A với khói thải ở B."
+              },
+              {
+                "id": "o2",
+                "textVi": "Một bức ảnh trước và một lời quảng cáo sau."
+              },
+              {
+                "id": "o3",
+                "textVi": "Kết quả trước và sau xử lý của luồng A theo cùng cách đo."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Kết quả trước và sau xử lý của luồng A theo cùng cách đo.",
+            "feedbackVi": "Hai kết quả phải cùng đối tượng và phương pháp."
+          },
+          "vocabRefs": [
+            "voc_khoi_thai_d4998c86",
+            "voc_nuoc_thai_8b68a54f",
+            "voc_xu_ly_nuoc_thai_95733c2d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc thay đổi do lưu lượng",
+          "learningOutcome": "Đọc chuỗi vấn đề, đối tượng xử lý và dữ kiện cần có để kiểm tra kết quả.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ở luồng A, nồng độ X sau xử lý bằng 80% trước xử lý, nhưng lưu lượng bằng 150%, so trên các khoảng đo tương ứng. Chọn kết luận về lượng X mỗi khoảng đo.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nồng độ giảm 20%, nhưng tải lượng ước tính tăng 20% vì 0,8 × 1,5 = 1,2."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tải lượng giảm 20% vì nồng độ giảm 20%, không phụ thuộc lưu lượng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tải lượng tăng 50% vì lưu lượng tăng 50%, không phụ thuộc nồng độ."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nồng độ giảm 20%, nhưng tải lượng ước tính tăng 20% vì 0,8 × 1,5 = 1,2.",
+            "feedbackVi": "Tải lượng ước tính từ nồng độ nhân lưu lượng trong cùng khoảng thời gian."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi giải pháp theo nguồn",
+          "learningOutcome": "Đọc chuỗi vấn đề, đối tượng xử lý và dữ kiện cần có để kiểm tra kết quả.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hồ sơ ghi rác bị bỏ tại bờ kênh và nước thải qua đường ống. Mục nào không lẫn hai nguồn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Coi thu gom rác xử lý mọi chất trong nước thải."
+              },
+              {
+                "id": "o2",
+                "textVi": "Kiểm tra thu gom rác ở bờ đồng thời theo dõi luồng nước thải trong ống."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chỉ đo khói thải để xác nhận chất lượng kênh."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Kiểm tra thu gom rác ở bờ đồng thời theo dõi luồng nước thải trong ống.",
+            "feedbackVi": "Hai nguồn cần chỉ số và biện pháp riêng."
+          },
+          "vocabRefs": [
+            "voc_khoi_thai_d4998c86",
+            "voc_nuoc_thai_8b68a54f",
+            "voc_rac_593c66ed"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tóm tắt đánh giá",
+          "learningOutcome": "Đọc chuỗi vấn đề, đối tượng xử lý và dữ kiện cần có để kiểm tra kết quả.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết một câu về kết quả nồng độ và một câu về điều cần thêm trước khi đánh giá tổng tải.",
+            "answerVi": "Nồng độ X giảm theo phiếu. Cần số liệu lưu lượng cùng kỳ để đánh giá tổng tải chất X.",
+            "feedbackVi": "Giữ khác biệt giữa nồng độ và tổng lượng."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_soc_l2_environment/P009",
+      "theme": "Hệ quả và giải pháp",
+      "mode": "Tái tạo",
+      "learningOutcome": "Sắp lại các bước và tính số liệu còn lại theo đúng điểm đo trong hồ sơ.",
+      "newVocabIds": [
+        "voc_rac_sinh_hoat_8b02636f",
+        "voc_rac_thai_nhua_c6ea0bd1",
+        "voc_chat_thai_402d3315",
+        "voc_chat_thai_ran_a69fde42",
+        "voc_phan_loai_rac_78e3c6f6",
+        "voc_thu_gom_rac_50fd0fcb",
+        "voc_van_chuyen_rac_2d5ae128",
+        "voc_bai_chon_lap_8b95d1ff"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Khôi phục chuỗi quản lý rác",
+          "learningOutcome": "Sắp lại các bước và tính số liệu còn lại theo đúng điểm đo trong hồ sơ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai người phân tích cùng một hồ sơ trong buổi đọc dữ liệu đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Nhật ký thu gom rác ghi 100 kg chất thải rắn, gồm rác sinh hoạt và rác thải nhựa có thể phân loại. Sau bước phân loại rác, 30 kg được chuyển theo luồng riêng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ dùng phiếu vận chuyển rác để đối chiếu với cân tại bãi chôn lấp hoặc cơ sở tiếp nhận. Biết khối lượng chuyển đi vẫn khác với biết kết quả xử lý."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_rac_sinh_hoat_8b02636f",
+            "voc_rac_thai_nhua_c6ea0bd1",
+            "voc_chat_thai_402d3315",
+            "voc_chat_thai_ran_a69fde42",
+            "voc_phan_loai_rac_78e3c6f6",
+            "voc_thu_gom_rac_50fd0fcb",
+            "voc_van_chuyen_rac_2d5ae128",
+            "voc_bai_chon_lap_8b95d1ff"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Dựng trình tự",
+          "learningOutcome": "Sắp lại các bước và tính số liệu còn lại theo đúng điểm đo trong hồ sơ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu tuyến ghi nhóm phân loại tại nguồn rồi xe thu gom đến. Chuỗi nào đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Vận chuyển → phân loại tại nguồn → phát sinh rác."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chôn lấp → phân loại tại nguồn → thu gom."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phân loại tại nguồn → thu gom → vận chuyển."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Phân loại tại nguồn → thu gom → vận chuyển.",
+            "feedbackVi": "Thứ tự theo dòng bàn giao trong hồ sơ."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tính phần còn đi chung",
+          "learningOutcome": "Sắp lại các bước và tính số liệu còn lại theo đúng điểm đo trong hồ sơ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu 30 kg của cùng lô được chuyển riêng, còn bao nhiêu kg trong phần đi chung?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "70 kg"
+              },
+              {
+                "id": "o2",
+                "textVi": "30 kg"
+              },
+              {
+                "id": "o3",
+                "textVi": "130 kg"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "70 kg",
+            "feedbackVi": "100 trừ 30 bằng 70."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách chuyển riêng và kết quả",
+          "learningOutcome": "Sắp lại các bước và tính số liệu còn lại theo đúng điểm đo trong hồ sơ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dòng nào phản ánh đúng 30 kg?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "30 kg đã tái chế hoàn toàn."
+              },
+              {
+                "id": "o2",
+                "textVi": "30 kg được chuyển vào luồng riêng, chưa có số liệu xử lý cuối."
+              },
+              {
+                "id": "o3",
+                "textVi": "30 kg chắc chắn đã chôn lấp."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "30 kg được chuyển vào luồng riêng, chưa có số liệu xử lý cuối.",
+            "feedbackVi": "Mốc cân hiện tại chỉ ghi bàn giao."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn số liệu bổ sung",
+          "learningOutcome": "Sắp lại các bước và tính số liệu còn lại theo đúng điểm đo trong hồ sơ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Để biết bao nhiêu đến bãi chôn lấp, dùng nguồn nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Số thùng phân loại đã mua."
+              },
+              {
+                "id": "o2",
+                "textVi": "Số người thích màu thùng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phiếu cân ở đầu ra vận chuyển hoặc điểm tiếp nhận cuối."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Phiếu cân ở đầu ra vận chuyển hoặc điểm tiếp nhận cuối.",
+            "feedbackVi": "Dữ liệu phải ở đúng khâu cuối cần đánh giá."
+          },
+          "vocabRefs": [
+            "voc_bai_chon_lap_8b95d1ff"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Bàn giao con số",
+          "learningOutcome": "Sắp lại các bước và tính số liệu còn lại theo đúng điểm đo trong hồ sơ.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết hai câu tóm tắt lượng thu gom, tách riêng và dữ liệu còn thiếu.",
+            "answerVi": "Lô mẫu thu gom 100 kg, trong đó 30 kg đi theo luồng riêng. Chưa có phiếu đầu ra để biết phần được tái chế hoặc chôn lấp.",
+            "feedbackVi": "Giữ đúng tổng, phần tách và trạng thái cuối."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "planId": "node_soc_l2_environment/P010",
+      "theme": "Hệ quả và giải pháp",
+      "mode": "Biến đổi",
+      "learningOutcome": "So sánh giải pháp theo mục tiêu và điều kiện thực hiện trong hai hồ sơ giả định.",
+      "newVocabIds": [
+        "voc_chon_lap_56d48a79",
+        "voc_tai_che_a5858689",
+        "voc_tai_su_dung_c47f5d6d",
+        "voc_giam_thieu_aa032afe",
+        "voc_giam_thieu_chat_thai_54cb9c7c",
+        "voc_vat_lieu_tai_che_c195a539",
+        "voc_tai_nguyen_861fd901",
+        "voc_tai_nguyen_thien_nhien_cdff42df"
+      ],
+      "slides": [
+        {
+          "id": "P010-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi ưu tiên giữa tái sử dụng và tái chế",
+          "learningOutcome": "So sánh giải pháp theo mục tiêu và điều kiện thực hiện trong hai hồ sơ giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai người phân tích cùng một hồ sơ trong buổi đọc dữ liệu đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "A đề xuất rửa hộp để tái sử dụng, B thu gom hộp sau một lượt để tái chế. Cả hai đề xuất giảm thiểu chất thải cần số liệu về vật liệu tái chế thực tế và phần phải chôn lấp."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nếu mục tiêu gồm tiết kiệm tài nguyên thiên nhiên, em còn cần so tài nguyên dùng để sản xuất, thu hồi, rửa và xử lý hộp trên cùng số lượt phục vụ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_chon_lap_56d48a79",
+            "voc_tai_che_a5858689",
+            "voc_tai_su_dung_c47f5d6d",
+            "voc_giam_thieu_aa032afe",
+            "voc_giam_thieu_chat_thai_54cb9c7c",
+            "voc_vat_lieu_tai_che_c195a539",
+            "voc_tai_nguyen_861fd901",
+            "voc_tai_nguyen_thien_nhien_cdff42df"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt hai giải pháp",
+          "learningOutcome": "So sánh giải pháp theo mục tiêu và điều kiện thực hiện trong hai hồ sơ giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hộp được rửa và dùng tiếp với cùng chức năng. Cụm nào đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tái sử dụng"
+              },
+              {
+                "id": "o2",
+                "textVi": "Tái chế vật liệu ngay sau lượt đầu"
+              },
+              {
+                "id": "o3",
+                "textVi": "Chôn lấp"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Tái sử dụng",
+            "feedbackVi": "Hộp tiếp tục phục vụ trực tiếp mà chưa chuyển thành vật liệu."
+          },
+          "vocabRefs": [
+            "voc_chon_lap_56d48a79",
+            "voc_tai_che_a5858689",
+            "voc_tai_su_dung_c47f5d6d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi điều kiện thu hồi",
+          "learningOutcome": "So sánh giải pháp theo mục tiêu và điều kiện thực hiện trong hai hồ sơ giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chỉ 40% hộp của A quay lại. Cần sửa nhận định nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mọi hộp đã dùng lại nhiều lần như dự kiến."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hiệu quả tái sử dụng phụ thuộc tỷ lệ thu hồi thực tế."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phương án không cần vận hành thu hồi."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Hiệu quả tái sử dụng phụ thuộc tỷ lệ thu hồi thực tế.",
+            "feedbackVi": "Điều kiện mới làm thay đổi số lượt dùng lại đạt được."
+          },
+          "vocabRefs": [
+            "voc_tai_su_dung_c47f5d6d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Dùng đúng khâu trong B",
+          "learningOutcome": "So sánh giải pháp theo mục tiêu và điều kiện thực hiện trong hai hồ sơ giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "B thu gom được nhiều nhưng chưa có kết quả xử lý. Câu nào đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Toàn bộ lượng thu gom đã thành vật liệu tái chế."
+              },
+              {
+                "id": "o2",
+                "textVi": "Không cần xem bên xử lý vì đã thu gom."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lượng thu gom cao chưa xác nhận lượng vật liệu tái chế thực tế."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Lượng thu gom cao chưa xác nhận lượng vật liệu tái chế thực tế.",
+            "feedbackVi": "Kết quả tái chế cần dữ liệu đầu ra."
+          },
+          "vocabRefs": [
+            "voc_tai_che_a5858689",
+            "voc_vat_lieu_tai_che_c195a539"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn so sánh công bằng",
+          "learningOutcome": "So sánh giải pháp theo mục tiêu và điều kiện thực hiện trong hai hồ sơ giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hai phương án phục vụ số lượt khác nhau. Để so chất thải, nên dùng gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Khối lượng chất thải trên cùng số lượt phục vụ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Số màu hộp trong cả hai phương án."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tổng khối lượng mà bỏ số lượt."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Khối lượng chất thải trên cùng số lượt phục vụ.",
+            "feedbackVi": "Chuẩn hóa theo cùng đơn vị chức năng."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết nhận định đánh đổi",
+          "learningOutcome": "So sánh giải pháp theo mục tiêu và điều kiện thực hiện trong hai hồ sơ giả định.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết hai câu có “tuy… nhưng…” về một lợi ích và một điều kiện của A.",
+            "answerVi": "Tuy A có thể giảm số hộp mới cần dùng, hiệu quả vẫn phụ thuộc việc thu hồi và rửa hộp giữa các lượt. Cần số liệu thực tế để so với B trên cùng số lượt phục vụ.",
+            "feedbackVi": "Nêu lợi ích là khả năng và cho biết điều kiện."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "planId": "node_soc_l2_environment/P011",
+      "theme": "Phản biện có chứng cứ",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Nhận diện kết luận định lượng có giới hạn và lựa chọn dữ liệu bổ sung để phản biện.",
+      "newVocabIds": [
+        "voc_tai_nguyen_nuoc_fc8e34eb",
+        "voc_tai_nguyen_dat_84fc9f57",
+        "voc_tai_nguyen_rung_4db77b0f",
+        "voc_phan_tich_dinh_luong_6ec06515",
+        "voc_nang_luong_9bebaea7",
+        "voc_giai_phap_lau_dai_96e460fc",
+        "voc_nang_luong_mat_troi_7006a1f5",
+        "voc_danh_doi_loi_ich_a86c1150"
+      ],
+      "slides": [
+        {
+          "id": "P011-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đọc đánh đổi tài nguyên qua bảng",
+          "learningOutcome": "Nhận diện kết luận định lượng có giới hạn và lựa chọn dữ liệu bổ sung để phản biện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai người phân tích cùng một hồ sơ trong buổi đọc dữ liệu đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Bảng phân tích định lượng tính cho một lượt: A dùng 10 đơn vị nước và 4 đơn vị năng lượng, B dùng 6 đơn vị nước và 7 đơn vị năng lượng. Tài nguyên nước và năng lượng cần được cân nhắc theo tiêu chí riêng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Để chọn giải pháp lâu dài và nêu đánh đổi lợi ích, phải xem nguồn cung, chẳng hạn khả năng dùng năng lượng mặt trời. Bảng chưa có dữ liệu về tài nguyên đất hay tài nguyên rừng."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tai_nguyen_nuoc_fc8e34eb",
+            "voc_tai_nguyen_dat_84fc9f57",
+            "voc_tai_nguyen_rung_4db77b0f",
+            "voc_phan_tich_dinh_luong_6ec06515",
+            "voc_nang_luong_9bebaea7",
+            "voc_giai_phap_lau_dai_96e460fc",
+            "voc_nang_luong_mat_troi_7006a1f5",
+            "voc_danh_doi_loi_ich_a86c1150"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc ưu thế theo mục tiêu",
+          "learningOutcome": "Nhận diện kết luận định lượng có giới hạn và lựa chọn dữ liệu bổ sung để phản biện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu chỉ ưu tiên tiết kiệm nước, phương án nào thuận lợi hơn theo bảng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "A"
+              },
+              {
+                "id": "o2",
+                "textVi": "B"
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai phương án dùng bằng nhau"
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "B",
+            "feedbackVi": "B dùng 6, A dùng 10 đơn vị nước."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi trọng số",
+          "learningOutcome": "Nhận diện kết luận định lượng có giới hạn và lựa chọn dữ liệu bổ sung để phản biện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu ưu tiên giảm tiêu thụ năng lượng, kết luận đổi thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "B vẫn luôn tốt hơn ở mọi tiêu chí."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả hai vẫn bằng nhau theo bảng."
+              },
+              {
+                "id": "o3",
+                "textVi": "A có lợi hơn theo chỉ số năng lượng."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "A có lợi hơn theo chỉ số năng lượng.",
+            "feedbackVi": "A dùng 4 thay vì 7 đơn vị năng lượng."
+          },
+          "vocabRefs": [
+            "voc_nang_luong_9bebaea7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ đánh đổi",
+          "learningOutcome": "Nhận diện kết luận định lượng có giới hạn và lựa chọn dữ liệu bổ sung để phản biện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dòng nào tóm tắt đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "B dùng ít nước hơn nhưng dùng nhiều năng lượng hơn A."
+              },
+              {
+                "id": "o2",
+                "textVi": "A tốt hơn mà không cần biết mục tiêu."
+              },
+              {
+                "id": "o3",
+                "textVi": "B dùng ít hơn ở mọi chỉ số."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "B dùng ít nước hơn nhưng dùng nhiều năng lượng hơn A.",
+            "feedbackVi": "Hai chỉ số chỉ hai chiều khác nhau."
+          },
+          "vocabRefs": [
+            "voc_nang_luong_9bebaea7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn dữ liệu bổ sung",
+          "learningOutcome": "Nhận diện kết luận định lượng có giới hạn và lựa chọn dữ liệu bổ sung để phản biện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đơn vị đặt giới hạn dùng tối đa 8 đơn vị nước và tối đa 6 đơn vị năng lượng mỗi lượt. A dùng 10 nước và 4 năng lượng; B dùng 6 nước và 7 năng lượng. Đề xuất nào bám đủ hai điều kiện?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chọn A ngay vì số năng lượng thấp hơn, dù lượng nước vượt giới hạn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chưa phương án nào đáp ứng cả hai. Có thể thử giảm nước ở A hoặc giảm năng lượng ở B rồi đánh giá lại với cùng đơn vị phục vụ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chọn B ngay vì tiết kiệm nước, dù mức năng lượng vượt giới hạn."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chưa phương án nào đáp ứng cả hai. Có thể thử giảm nước ở A hoặc giảm năng lượng ở B rồi đánh giá lại với cùng đơn vị phục vụ.",
+            "feedbackVi": "Phải áp dụng đồng thời từng giới hạn, không gộp các đại lượng thành một điểm tổng."
+          },
+          "vocabRefs": [
+            "voc_nang_luong_9bebaea7",
+            "voc_giai_phap_lau_dai_96e460fc"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Trình bày phản biện",
+          "learningOutcome": "Nhận diện kết luận định lượng có giới hạn và lựa chọn dữ liệu bổ sung để phản biện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nêu một luận điểm ủng hộ B và một điều kiện phải xem khi chọn B.",
+            "answerVi": "B tiết kiệm 4 đơn vị nước cho mỗi lượt mẫu. Tuy nhiên, cần đánh giá có chấp nhận tăng 3 đơn vị năng lượng hay không.",
+            "feedbackVi": "Dùng đúng độ chênh cho hai đại lượng."
+          },
+          "vocabRefs": [
+            "voc_nang_luong_9bebaea7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "planId": "node_soc_l2_environment/P012",
+      "theme": "Phản biện có chứng cứ",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tái tạo một lập luận phân biệt giai đoạn vận hành, chi phí và điều kiện nguồn điện.",
+      "newVocabIds": [
+        "voc_nang_luong_gio_0a640d8a",
+        "voc_dien_mat_troi_0464f20e",
+        "voc_dien_gio_919ef2a7",
+        "voc_nhien_lieu_07e49045",
+        "voc_phan_tich_he_qua_ecac7d2f",
+        "voc_than_da_716b1704",
+        "voc_dau_mo_08708721",
+        "voc_khi_tu_nhien_2ced583d"
+      ],
+      "slides": [
+        {
+          "id": "P012-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Dựng lại phản biện về phương án điện",
+          "learningOutcome": "Tái tạo một lập luận phân biệt giai đoạn vận hành, chi phí và điều kiện nguồn điện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai người phân tích cùng một hồ sơ trong buổi đọc dữ liệu đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Ở hồ sơ mẫu, điện mặt trời có chi phí đầu tư cao hơn phương án đốt nhiên liệu. Một thẻ khác đề nghị điện gió, nhưng chưa ghi sản lượng dự kiến của nguồn năng lượng gió."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Phân tích hệ quả cần chi phí trọn kỳ và nguồn điện. Dùng dầu mỏ, than đá hay khí tự nhiên ở phương án nào phải ghi rõ trước khi đối chiếu phát thải."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nang_luong_gio_0a640d8a",
+            "voc_dien_mat_troi_0464f20e",
+            "voc_dien_gio_919ef2a7",
+            "voc_nhien_lieu_07e49045",
+            "voc_phan_tich_he_qua_ecac7d2f",
+            "voc_than_da_716b1704",
+            "voc_dau_mo_08708721",
+            "voc_khi_tu_nhien_2ced583d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục căn cứ ủng hộ",
+          "learningOutcome": "Tái tạo một lập luận phân biệt giai đoạn vận hành, chi phí và điều kiện nguồn điện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo phiếu, câu nào đúng về đầu tư?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "B có chi phí đầu tư cao hơn."
+              },
+              {
+                "id": "o2",
+                "textVi": "A và B có cùng chi phí trọn kỳ."
+              },
+              {
+                "id": "o3",
+                "textVi": "A có chi phí đầu tư cao hơn."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "A có chi phí đầu tư cao hơn.",
+            "feedbackVi": "Dữ kiện đã cho chỉ xác nhận chênh đầu tư."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ điều kiện tính",
+          "learningOutcome": "Tái tạo một lập luận phân biệt giai đoạn vận hành, chi phí và điều kiện nguồn điện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Muốn so sánh chi phí trọn kỳ, cần bổ sung gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chi phí vận hành, thời hạn dùng và mức phục vụ theo cùng cách tính."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ảnh minh họa gió và nắng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tên nhiên liệu duy nhất."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chi phí vận hành, thời hạn dùng và mức phục vụ theo cùng cách tính.",
+            "feedbackVi": "So dài hạn cần đủ các giai đoạn và đơn vị."
+          },
+          "vocabRefs": [
+            "voc_nhien_lieu_07e49045"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách công nghệ và sản lượng",
+          "learningOutcome": "Tái tạo một lập luận phân biệt giai đoạn vận hành, chi phí và điều kiện nguồn điện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hồ sơ khác thêm điện gió nhưng chưa cho sản lượng dự kiến. Dòng nào hợp lý?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Điện gió chắc chắn cho sản lượng lớn nhất."
+              },
+              {
+                "id": "o2",
+                "textVi": "Có thêm phương án điện gió, chưa đủ dữ liệu để so sản lượng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Điện gió và điện mặt trời ở mọi nơi cho cùng kết quả."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Có thêm phương án điện gió, chưa đủ dữ liệu để so sản lượng.",
+            "feedbackVi": "Có tên công nghệ chưa có kết quả tại địa điểm cụ thể."
+          },
+          "vocabRefs": [
+            "voc_dien_mat_troi_0464f20e",
+            "voc_dien_gio_919ef2a7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân tích hệ quả chuyển đổi",
+          "learningOutcome": "Tái tạo một lập luận phân biệt giai đoạn vận hành, chi phí và điều kiện nguồn điện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu phương án giảm dùng dầu mỏ tại chỗ nhưng cần điện từ ngoài, cần hỏi thêm điều gì khi so phát thải?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Màu của thiết bị điện."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tên gọi của tất cả nhiên liệu hóa thạch."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nguồn điện ngoài và phạm vi tính phát thải của hai phương án."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nguồn điện ngoài và phạm vi tính phát thải của hai phương án.",
+            "feedbackVi": "Chuyển nguồn năng lượng có thể đổi vị trí phát thải trong phép tính."
+          },
+          "vocabRefs": [
+            "voc_nhien_lieu_07e49045",
+            "voc_dau_mo_08708721"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết phản biện có nhượng bộ",
+          "learningOutcome": "Tái tạo một lập luận phân biệt giai đoạn vận hành, chi phí và điều kiện nguồn điện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Đồng ý rằng A đầu tư cao hơn, rồi nêu vì sao chưa thể kết luận tổng chi phí cao hơn.",
+            "answerVi": "Mặc dù A có chi phí đầu tư cao hơn, hồ sơ chưa cho chi phí vận hành và thời hạn sử dụng. Vì vậy chưa đủ căn cứ để xếp tổng chi phí.",
+            "feedbackVi": "Nêu đủ nhượng bộ, dữ kiện thiếu và giới hạn kết luận."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P013",
+      "planId": "node_soc_l2_environment/P013",
+      "theme": "Phản biện có chứng cứ",
+      "mode": "Biến đổi",
+      "learningOutcome": "Điều chỉnh chuỗi nguyên nhân và cách phản biện khi mô hình bổ sung bằng chứng mới.",
+      "newVocabIds": [
+        "voc_suy_thoai_52182067",
+        "voc_phan_tich_nguyen_nhan_f2a0c65e",
+        "voc_tac_dong_b1430094",
+        "voc_he_qua_853f0263",
+        "voc_moi_truong_song_3f05751a",
+        "voc_mat_rung_0a540487",
+        "voc_pha_rung_7adbd568",
+        "voc_rung_9c6097e1"
+      ],
+      "slides": [
+        {
+          "id": "P013-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Thử đổi nguyên nhân trong hồ sơ mất rừng giả định",
+          "learningOutcome": "Điều chỉnh chuỗi nguyên nhân và cách phản biện khi mô hình bổ sung bằng chứng mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai người phân tích cùng một hồ sơ trong buổi đọc dữ liệu đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Trong ô theo dõi, diện tích rừng giảm. Hồ sơ đang phân tích nguyên nhân và hệ quả, chưa nêu phá rừng là nguyên nhân duy nhất của mất rừng."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Muốn đánh giá suy thoái môi trường sống, em cần ghi rõ phần tác động đã quan sát, phần suy ra và dữ liệu phải thu trước khi lựa chọn tuyến."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_suy_thoai_52182067",
+            "voc_phan_tich_nguyen_nhan_f2a0c65e",
+            "voc_tac_dong_b1430094",
+            "voc_he_qua_853f0263",
+            "voc_moi_truong_song_3f05751a",
+            "voc_mat_rung_0a540487",
+            "voc_pha_rung_7adbd568",
+            "voc_rung_9c6097e1"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt trạng thái và hành vi",
+          "learningOutcome": "Điều chỉnh chuỗi nguyên nhân và cách phản biện khi mô hình bổ sung bằng chứng mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào giữ bằng chứng của bản đầu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Diện tích rừng giảm trong ô theo dõi, nguyên nhân chưa xác định."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả vùng không còn môi trường sống."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đã chứng minh có phá rừng do một nhóm nhất định."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Diện tích rừng giảm trong ô theo dõi, nguyên nhân chưa xác định.",
+            "feedbackVi": "Số liệu diện tích cho trạng thái, chưa cho hành vi hay chủ thể."
+          },
+          "vocabRefs": [
+            "voc_moi_truong_song_3f05751a",
+            "voc_pha_rung_7adbd568",
+            "voc_rung_9c6097e1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cập nhật chuỗi tác động",
+          "learningOutcome": "Điều chỉnh chuỗi nguyên nhân và cách phản biện khi mô hình bổ sung bằng chứng mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiếu mới ghi một phần do mở đường và vùng giảm phủ cắt qua hành lang sinh vật. Câu nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Mở đường giải thích mọi mất rừng trong vùng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Theo phiếu mới, mở đường góp phần giảm phủ và có thể làm gián đoạn hành lang được nêu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Mọi sinh vật đã biến mất khỏi cả khu."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Theo phiếu mới, mở đường góp phần giảm phủ và có thể làm gián đoạn hành lang được nêu.",
+            "feedbackVi": "Thông tin bổ sung chỉ xác định một phần và một khả năng hệ quả."
+          },
+          "vocabRefs": [
+            "voc_he_qua_853f0263",
+            "voc_mat_rung_0a540487",
+            "voc_rung_9c6097e1"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cân nhắc cách thử",
+          "learningOutcome": "Điều chỉnh chuỗi nguyên nhân và cách phản biện khi mô hình bổ sung bằng chứng mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Muốn xác định tác động đến môi trường sống, cần dữ liệu nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chỉ tít của một bài bình luận về đường mới."
+              },
+              {
+                "id": "o2",
+                "textVi": "Một ảnh đẹp ở một thời điểm khác."
+              },
+              {
+                "id": "o3",
+                "textVi": "Quan sát chỉ số sinh cảnh và sinh vật trước và sau ở các điểm liên quan."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Quan sát chỉ số sinh cảnh và sinh vật trước và sau ở các điểm liên quan.",
+            "feedbackVi": "Dữ liệu xác định điểm, thời gian và đối tượng cần so."
+          },
+          "vocabRefs": [
+            "voc_tac_dong_b1430094",
+            "voc_moi_truong_song_3f05751a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phản biện với phương án khác",
+          "learningOutcome": "Điều chỉnh chuỗi nguyên nhân và cách phản biện khi mô hình bổ sung bằng chứng mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "A tránh hành lang nhưng dài hơn, B ngắn hơn nhưng đi qua hành lang. Nhận định nào có điều kiện rõ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Nếu ưu tiên giảm chia cắt sinh cảnh, A có lợi theo sơ đồ, còn chi phí tuyến dài hơn cần đánh giá."
+              },
+              {
+                "id": "o2",
+                "textVi": "A tránh hành lang nên không có bất kỳ tác động nào."
+              },
+              {
+                "id": "o3",
+                "textVi": "B ngắn hơn nên tốt hơn theo mọi tiêu chí."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Nếu ưu tiên giảm chia cắt sinh cảnh, A có lợi theo sơ đồ, còn chi phí tuyến dài hơn cần đánh giá.",
+            "feedbackVi": "Lợi thế chỉ theo tiêu chí nêu và còn chi phí cần xem."
+          },
+          "vocabRefs": [
+            "voc_tac_dong_b1430094"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P013-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết chuỗi và giới hạn",
+          "learningOutcome": "Điều chỉnh chuỗi nguyên nhân và cách phản biện khi mô hình bổ sung bằng chứng mới.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu tự đối chiếu sau buổi đọc hồ sơ đô thị giả định.",
+            "characters": [
+              {
+                "id": "dieu_phoi_vien",
+                "role": "người điều phối đọc hồ sơ"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "dieu_phoi_vien",
+              "textVi": "Trong hồ sơ giả định, tuyến A tránh hành lang sinh vật nhưng dài hơn; tuyến B ngắn hơn và cắt qua hành lang ở một đoạn. Chưa có chi phí duy trì hoặc dữ liệu về mức độ chia cắt. Viết kết luận có điều kiện cho hội đồng, chỉ ra chuỗi tác động cần kiểm tra và dữ liệu có thể làm thay đổi đề xuất."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Gợi ý đối chiếu: Nếu ưu tiên tránh chia cắt sinh cảnh, tuyến A có lợi thế theo sơ đồ. Tuyến B ngắn hơn nhưng việc mở đường qua hành lang có thể làm giảm khả năng di chuyển của sinh vật; cần đo trước và sau tại các điểm phù hợp để đánh giá. Chi phí duy trì và dữ liệu về khả năng đi qua hành lang có thể làm thay đổi cách xếp hai tuyến."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "selfAssessment": {
+            "promptVi": "Trong hồ sơ giả định, tuyến A tránh hành lang sinh vật nhưng dài hơn; tuyến B ngắn hơn và cắt qua hành lang ở một đoạn. Chưa có chi phí duy trì hoặc dữ liệu về mức độ chia cắt. Viết kết luận có điều kiện cho hội đồng, chỉ ra chuỗi tác động cần kiểm tra và dữ liệu có thể làm thay đổi đề xuất.",
+            "sampleResponseVi": "Nếu ưu tiên tránh chia cắt sinh cảnh, tuyến A có lợi thế theo sơ đồ. Tuyến B ngắn hơn nhưng việc mở đường qua hành lang có thể làm giảm khả năng di chuyển của sinh vật; cần đo trước và sau tại các điểm phù hợp để đánh giá. Chi phí duy trì và dữ liệu về khả năng đi qua hành lang có thể làm thay đổi cách xếp hai tuyến.",
+            "rubricVi": [
+              "Nêu được đánh đổi và tiêu chí ưu tiên.",
+              "Mô tả chuỗi từ tuyến tới hệ quả ở mức giả thuyết có thể kiểm tra.",
+              "Nêu dữ liệu còn thiếu và vai trò của dữ liệu đối với kết luận."
+            ],
+            "scoring": "unscored"
+          },
+          "authoringActivityType": "summary_score_report_only"
+        }
+      ]
+    }
+  ]
+}

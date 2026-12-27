@@ -2,7 +2,7 @@
 
 - Người duyệt: agent AI `/root/b2_review_scoring`.
 - Quyết định: **Chấp thuận bản biên soạn tiếng Việt ở cấp node**.
-- SHA-256 JSON đã duyệt: `c80753d5f34d529a9d8e3f6edfe8ce914b20bfef164bea74803fcc26c2c5dc9c`.
+- SHA-256 JSON đã duyệt: `2645d5e0823a861b9394b697f6838920e19a1cde22674f126b62a52747cf586d`.
 
 Đối chiếu 13b, 04, 07 và 27: 12 phiên, 72 slide, 95 mục từ mới. Kiểm tra cách tổng hợp lời kể có mốc, vị trí và người nói; phân biệt điều quan sát với khái quát về cộng đồng. Bổ sung nhiệm vụ biên tập ghi chép theo phạm vi đồng ý, tách màu nhìn thấy với chất nhuộm và đối chiếu hai lời kể về sương.
 

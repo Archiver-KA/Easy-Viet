@@ -1,0 +1,3618 @@
+{
+  "schemaVersion": "easy-viet-authoring-content/1.0",
+  "status": "pedagogy_approved",
+  "node": {
+    "id": "node_soc_l1_news_reading",
+    "arcId": "arc_society_debate",
+    "parentId": null,
+    "layer": 1,
+    "cefrLevel": "C1",
+    "accessTier": "FREE",
+    "passThresholdPct": 75,
+    "titleVi": "Đọc hiểu báo chí & Thời sự Việt Nam",
+    "plannedSessions": 12,
+    "plannedSlides": 72,
+    "plannedNewVocabulary": 96,
+    "sceneAssetId": null,
+    "characterAssetIds": [],
+    "propAssetIds": []
+  },
+  "authoringNotes": {
+    "audio": "Bản thảo đọc, chưa có bản thu.",
+    "visuals": "Mô tả minh họa và vai trong cảnh, chưa gắn tài nguyên.",
+    "vocabulary": "Mã từ và phiên giới thiệu theo danh mục 27.",
+    "assessment": "Câu có đáp án có điểm dự kiến. Tự luyện có mẫu và tiêu chí đối chiếu.",
+    "runtimeAlignment": "Đã duyệt bản biên soạn tiếng Việt ở cấp node. Còn chờ ánh xạ runtime và kiểm thử tích hợp.",
+    "sourceContext": "Các hội thoại, phiếu tình huống và chi tiết trong phòng biên tập mô phỏng được dựng cho bài tập."
+  },
+  "sessions": [
+    {
+      "id": "P001",
+      "planId": "node_soc_l1_news_reading/P001",
+      "theme": "Tiêu đề và nguồn",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt nội dung bản tin, nhận định và nguồn cung cấp số liệu.",
+      "newVocabIds": [
+        "voc_tin_tuc_cf38a594",
+        "voc_ban_tin_d849e697",
+        "voc_ban_tin_thoi_su_d5519ee9",
+        "voc_thoi_su_663cba79",
+        "voc_bao_chi_ef557cb7",
+        "voc_bao_5a7a1e19",
+        "voc_to_bao_acb39a30",
+        "voc_trang_bao_d27521bf"
+      ],
+      "slides": [
+        {
+          "id": "P001-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tít báo và phần có căn cứ",
+          "learningOutcome": "Phân biệt nội dung bản tin, nhận định và nguồn cung cấp số liệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai biên tập viên đối chiếu văn bản trong phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Trên trang báo của tờ báo mô phỏng, bản tin thời sự đưa tin thư viện thử mở thêm một giờ vào thứ Sáu trong bốn tuần. Phiếu của thư viện chỉ ghi lịch thử."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ so tin tức trên báo với thông tin gốc. Trong mục thời sự, báo chí có thể đưa bản tin này với mốc thử rõ ràng."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tin_tuc_cf38a594",
+            "voc_ban_tin_d849e697",
+            "voc_ban_tin_thoi_su_d5519ee9",
+            "voc_thoi_su_663cba79",
+            "voc_bao_chi_ef557cb7",
+            "voc_bao_5a7a1e19",
+            "voc_to_bao_acb39a30",
+            "voc_trang_bao_d27521bf"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ đúng phạm vi tít",
+          "learningOutcome": "Phân biệt nội dung bản tin, nhận định và nguồn cung cấp số liệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dòng nào phù hợp với cả thời gian và trạng thái?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thư viện thử mở thêm một giờ vào thứ sáu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Thư viện giữ giờ mới vĩnh viễn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Thư viện kéo dài giờ mở cửa mọi ngày."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thư viện thử mở thêm một giờ vào thứ sáu.",
+            "feedbackVi": "“Thử” và “thứ sáu” giới hạn hai loại phạm vi."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tìm nguồn phù hợp",
+          "learningOutcome": "Phân biệt nội dung bản tin, nhận định và nguồn cung cấp số liệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tòa soạn muốn đối chiếu thời gian áp dụng. Nên dùng dữ kiện nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bình luận của khách về đường đến thư viện."
+              },
+              {
+                "id": "o2",
+                "textVi": "Lịch thử do thư viện cung cấp."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lời đoán trong nhan đề."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Lịch thử do thư viện cung cấp.",
+            "feedbackVi": "Lịch của đơn vị vận hành trực tiếp nêu thời gian."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đọc khác nghĩa qua ngữ cảnh",
+          "learningOutcome": "Phân biệt nội dung bản tin, nhận định và nguồn cung cấp số liệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bài tập đặt “đọc báo” cạnh “báo giờ đóng cửa”. Phân biệt thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cả hai đều gọi cùng một tờ báo."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả hai đều có nghĩa đóng cửa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Một “báo” là ấn phẩm, một “báo” là hành động thông tin."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Một “báo” là ấn phẩm, một “báo” là hành động thông tin.",
+            "feedbackVi": "Xem từ loại và cụm từ đi kèm."
+          },
+          "vocabRefs": [
+            "voc_bao_5a7a1e19",
+            "voc_to_bao_acb39a30"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách nhận định",
+          "learningOutcome": "Phân biệt nội dung bản tin, nhận định và nguồn cung cấp số liệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dòng nào thể hiện đánh giá của người viết thay vì dữ kiện lịch?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thay đổi này là bước tiến đáng kể."
+              },
+              {
+                "id": "o2",
+                "textVi": "Giờ kéo dài thêm vào thứ sáu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lịch thử gồm bốn tuần."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thay đổi này là bước tiến đáng kể.",
+            "feedbackVi": "“Đáng kể” đánh giá mức độ ý nghĩa."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P001-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết tóm tắt hai câu",
+          "learningOutcome": "Phân biệt nội dung bản tin, nhận định và nguồn cung cấp số liệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tóm tắt thay đổi rồi nói điều phiếu chưa cho biết.",
+            "answerVi": "Phiếu thư viện ghi sẽ thử mở thêm một giờ vào thứ sáu trong bốn tuần. Chưa có quyết định về lịch sau đợt thử.",
+            "feedbackVi": "Giữ mốc và không biến thử nghiệm thành lịch chính thức."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P002",
+      "planId": "node_soc_l1_news_reading/P002",
+      "theme": "Tiêu đề và nguồn",
+      "mode": "Tái tạo",
+      "learningOutcome": "Dựng lại tít và nguồn trong bản tin ngắn từ nội dung đã ghi.",
+      "newVocabIds": [
+        "voc_bao_dien_tu_32b20b4b",
+        "voc_bai_bao_adb50848",
+        "voc_bai_viet_b96f5028",
+        "voc_ban_tin_nhanh_98918cc8",
+        "voc_tin_ngan_a260b542",
+        "voc_tin_dai_bfb27287",
+        "voc_tin_chinh_8df0371c",
+        "voc_tin_nong_542678e8"
+      ],
+      "slides": [
+        {
+          "id": "P002-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Khôi phục dòng xuất xứ của bản tin nhanh",
+          "learningOutcome": "Dựng lại tít và nguồn trong bản tin ngắn từ nội dung đã ghi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai biên tập viên đối chiếu văn bản trong phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Bản tin nhanh trên báo điện tử có thể đăng dưới dạng tin ngắn: hội thảo đổi phòng, giờ giữ nguyên. Bài viết dài hơn có thể hướng dẫn đường vào phòng mới."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nếu đó là tin chính của hội thảo trong sáng nay, em sẽ giữ thay đổi về phòng trong tít. Chưa có lý do để gắn nhãn tin nóng hay gọi bài báo này là tin dài."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_bao_dien_tu_32b20b4b",
+            "voc_bai_bao_adb50848",
+            "voc_bai_viet_b96f5028",
+            "voc_ban_tin_nhanh_98918cc8",
+            "voc_tin_ngan_a260b542",
+            "voc_tin_dai_bfb27287",
+            "voc_tin_chinh_8df0371c",
+            "voc_tin_nong_542678e8"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn thông tin chính",
+          "learningOutcome": "Dựng lại tít và nguồn trong bản tin ngắn từ nội dung đã ghi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Theo bản tin, điều gì đổi?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Giờ bắt đầu."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phòng hội thảo."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hình thức tổ chức."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Phòng hội thảo.",
+            "feedbackVi": "Nguồn chỉ nói thay địa điểm trong tòa nhà."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục tít",
+          "learningOutcome": "Dựng lại tít và nguồn trong bản tin ngắn từ nội dung đã ghi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tít nào rõ hơn “Hội thảo thay đổi”?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hội thảo đổi phòng và giờ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hội thảo bị hủy trước giờ bắt đầu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hội thảo đổi phòng, giữ nguyên giờ."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Hội thảo đổi phòng, giữ nguyên giờ.",
+            "feedbackVi": "Tít rõ đối tượng thay đổi và phần giữ nguyên."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Trả nguồn cho dữ kiện",
+          "learningOutcome": "Dựng lại tít và nguồn trong bản tin ngắn từ nội dung đã ghi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu sửa lại dòng “được biết phòng đổi”, nên viết thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Theo ban tổ chức, hội thảo chuyển sang phòng khác."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tòa soạn nghĩ phòng có thể đổi."
+              },
+              {
+                "id": "o3",
+                "textVi": "Độc giả cho biết mọi sự kiện đã chuyển."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Theo ban tổ chức, hội thảo chuyển sang phòng khác.",
+            "feedbackVi": "Bản tin nêu ban tổ chức là nguồn."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ mức độ khẩn",
+          "learningOutcome": "Dựng lại tít và nguồn trong bản tin ngắn từ nội dung đã ghi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chi tiết thay phòng được gửi một tuần trước. Tiêu đề nào tránh tăng độ khẩn thiếu căn cứ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tin nóng: sự cố buộc dời toàn bộ hội thảo."
+              },
+              {
+                "id": "o2",
+                "textVi": "Thông báo đổi phòng hội thảo."
+              },
+              {
+                "id": "o3",
+                "textVi": "Khẩn cấp: ngừng mọi hoạt động."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Thông báo đổi phòng hội thảo.",
+            "feedbackVi": "Không có dữ kiện về tình trạng khẩn cấp."
+          },
+          "vocabRefs": [
+            "voc_tin_nong_542678e8"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P002-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết bản tin ngắn",
+          "learningOutcome": "Dựng lại tít và nguồn trong bản tin ngắn từ nội dung đã ghi.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dùng tối đa hai câu để ghi nguồn và điều thay đổi.",
+            "answerVi": "Ban tổ chức thông báo đổi phòng hội thảo. Giờ bắt đầu vẫn theo lịch đã công bố trong bài mẫu.",
+            "feedbackVi": "Cả nơi thay và giờ không đổi cần được ghi."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P003",
+      "planId": "node_soc_l1_news_reading/P003",
+      "theme": "Tiêu đề và nguồn",
+      "mode": "Biến đổi",
+      "learningOutcome": "Sửa tít, phạm vi và nguồn sau một đính chính với số liệu có mẫu số.",
+      "newVocabIds": [
+        "voc_tin_moi_48bc30a7",
+        "voc_tin_dia_phuong_92dd00ed",
+        "voc_tin_trong_nuoc_b253a930",
+        "voc_tin_quoc_te_517cddff",
+        "voc_tin_kinh_te_87613aef",
+        "voc_tin_xa_hoi_4c1cb1d3",
+        "voc_thong_tan_bea77733",
+        "voc_hang_tin_b986eb5c"
+      ],
+      "slides": [
+        {
+          "id": "P003-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi phạm vi khi nguồn đính chính",
+          "learningOutcome": "Sửa tít, phạm vi và nguồn sau một đính chính với số liệu có mẫu số.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai biên tập viên đối chiếu văn bản trong phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Bản tin địa phương trong mục tin kinh tế ghi 12 trong 40 quầy mở muộn tại một chợ. Bản tin mới dùng 12 trong 60 quầy sau khi nguồn sửa mẫu số."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ kiểm tra bản phát của hãng tin trước. Nếu tin trong nước, tin quốc tế hoặc tin xã hội dẫn lại bản thông tấn, những bản đó vẫn có thể dùng cùng một nguồn số."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tin_moi_48bc30a7",
+            "voc_tin_dia_phuong_92dd00ed",
+            "voc_tin_trong_nuoc_b253a930",
+            "voc_tin_quoc_te_517cddff",
+            "voc_tin_kinh_te_87613aef",
+            "voc_tin_xa_hoi_4c1cb1d3",
+            "voc_thong_tan_bea77733",
+            "voc_hang_tin_b986eb5c"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn tỷ lệ mới",
+          "learningOutcome": "Sửa tít, phạm vi và nguồn sau một đính chính với số liệu có mẫu số.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tỷ lệ nào đúng theo số liệu đã sửa?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "30%"
+              },
+              {
+                "id": "o2",
+                "textVi": "50%"
+              },
+              {
+                "id": "o3",
+                "textVi": "20%"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "20%",
+            "feedbackVi": "12 chia 60 là 0,20."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đính chính tít",
+          "learningOutcome": "Sửa tít, phạm vi và nguồn sau một đính chính với số liệu có mẫu số.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tít cũ là “Gần một phần ba quầy đăng ký”. Chọn tít sau khi sửa.",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một phần năm số quầy đăng ký mở muộn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Toàn bộ quầy đăng ký mở muộn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Số quầy đăng ký giảm từ 40 xuống 12."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Một phần năm số quầy đăng ký mở muộn.",
+            "feedbackVi": "Số đăng ký vẫn là 12. Tỷ lệ đổi vì mẫu số đổi."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ phạm vi khu vực",
+          "learningOutcome": "Sửa tít, phạm vi và nguồn sau một đính chính với số liệu có mẫu số.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hai bản tin dẫn cùng một số liệu từ hãng tin. Bản A viết “12/40”, bản B cập nhật “12/60” sau khi nguồn gốc đính chính. Có nên tính trung bình hai tỷ lệ để đưa tin không?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Có. Hai tỷ lệ xuất hiện trên hai bản tin nên trung bình của chúng phản ánh hai quan sát độc lập."
+              },
+              {
+                "id": "o2",
+                "textVi": "Không. Cần dùng mẫu số đã đính chính là 60, ghi rõ phạm vi khảo sát và giải thích vì sao thay con số cũ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Giữ mẫu số 40 vì bản A đăng trước, còn đính chính chỉ đổi nơi công bố."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Không. Cần dùng mẫu số đã đính chính là 60, ghi rõ phạm vi khảo sát và giải thích vì sao thay con số cũ.",
+            "feedbackVi": "Hai bài dùng cùng nguồn; mẫu số 60 thay thế bản cũ, không bổ sung một quan sát độc lập."
+          },
+          "vocabRefs": [
+            "voc_tin_dia_phuong_92dd00ed",
+            "voc_tin_quoc_te_517cddff",
+            "voc_hang_tin_b986eb5c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách đính chính và diễn giải",
+          "learningOutcome": "Sửa tít, phạm vi và nguồn sau một đính chính với số liệu có mẫu số.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nguồn sửa số quầy từ 40 thành 60 nhưng không giải thích việc mở muộn. Bản nháp ghi “Một phần năm quầy mở muộn vì giá thuê tăng”. Biên tập thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Giữ nguyên cả mệnh đề về giá thuê vì đã tính đúng tỷ lệ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bỏ tỷ lệ nhưng giữ giá thuê là nguyên nhân đã được chứng minh."
+              },
+              {
+                "id": "o3",
+                "textVi": "Giữ 12 trong 60 quầy mở muộn, tức 20 phần trăm. Bỏ nguyên nhân giá thuê vì nguồn không khảo sát điều đó."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Giữ 12 trong 60 quầy mở muộn, tức 20 phần trăm. Bỏ nguyên nhân giá thuê vì nguồn không khảo sát điều đó.",
+            "feedbackVi": "Số liệu đã sửa mô tả quy mô nhóm mở muộn; nguyên nhân cần bằng chứng khác."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P003-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Soạn ghi chú sửa bài",
+          "learningOutcome": "Sửa tít, phạm vi và nguồn sau một đính chính với số liệu có mẫu số.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết một chú thích nêu số cũ và số mới cùng ảnh hưởng tới tỷ lệ.",
+            "answerVi": "Bản trước dùng mẫu số 40, tương ứng 30%. Nguồn cập nhật mẫu số thành 60, nên tỷ lệ được sửa thành 20%.",
+            "feedbackVi": "Nêu đúng cả hai tỷ lệ và lý do thay đổi."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P004",
+      "planId": "node_soc_l1_news_reading/P004",
+      "theme": "Từ ngữ báo chí",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Gắn lời tuyên bố với đúng vai và phân biệt xác nhận từ cơ quan với nhận định của người viết.",
+      "newVocabIds": [
+        "voc_phong_vien_3008edfa",
+        "voc_nha_bao_05c7916b",
+        "voc_bien_tap_vien_29355c6e",
+        "voc_toa_soan_105627d3",
+        "voc_nguoi_dua_tin_d24abd13",
+        "voc_nguoi_phat_ngon_056e8022",
+        "voc_phat_ngon_0e1fe40d",
+        "voc_phat_ngon_chinh_thuc_73fc8fe7"
+      ],
+      "slides": [
+        {
+          "id": "P004-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Ai viết, ai phát ngôn",
+          "learningOutcome": "Gắn lời tuyên bố với đúng vai và phân biệt xác nhận từ cơ quan với nhận định của người viết.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai biên tập viên đối chiếu văn bản trong phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Bài do phóng viên Lan viết. Người phát ngôn của ban dự án cho biết kế hoạch còn lấy ý kiến. Chữ “đột phá” không nằm trong phát ngôn đó."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nhà báo cần phân biệt lời của người đưa tin và phát ngôn chính thức. Em sẽ hỏi tòa soạn xem chữ ấy là lời trích từ ai hay nhận định của biên tập viên."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_phong_vien_3008edfa",
+            "voc_nha_bao_05c7916b",
+            "voc_bien_tap_vien_29355c6e",
+            "voc_toa_soan_105627d3",
+            "voc_nguoi_dua_tin_d24abd13",
+            "voc_nguoi_phat_ngon_056e8022",
+            "voc_phat_ngon_0e1fe40d",
+            "voc_phat_ngon_chinh_thuc_73fc8fe7"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gắn đúng người phát biểu",
+          "learningOutcome": "Gắn lời tuyên bố với đúng vai và phân biệt xác nhận từ cơ quan với nhận định của người viết.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào thuật lại trạng thái theo nguồn trong bài?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Người phát ngôn của ban dự án cho biết kế hoạch còn đang lấy ý kiến."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tòa soạn xác nhận dự án đã hoàn tất."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phóng viên Lan ban hành quyết định triển khai."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Người phát ngôn của ban dự án cho biết kế hoạch còn đang lấy ý kiến.",
+            "feedbackVi": "Thông tin trạng thái đến từ người phát ngôn."
+          },
+          "vocabRefs": [
+            "voc_phong_vien_3008edfa",
+            "voc_toa_soan_105627d3",
+            "voc_nguoi_phat_ngon_056e8022",
+            "voc_phat_ngon_0e1fe40d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện lối dẫn",
+          "learningOutcome": "Gắn lời tuyên bố với đúng vai và phân biệt xác nhận từ cơ quan với nhận định của người viết.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dòng “Kế hoạch là bước đột phá” không có dẫn nguồn. Cách biên tập phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Ghi là phát ngôn chính thức dù không có dẫn nguồn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Gắn nguồn nếu là lời trích, hoặc chuyển thành nhận định có ghi chủ thể."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đổi thành số liệu để tăng độ tin cậy."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Gắn nguồn nếu là lời trích, hoặc chuyển thành nhận định có ghi chủ thể.",
+            "feedbackVi": "Từ đánh giá cần được gắn với người đánh giá."
+          },
+          "vocabRefs": [
+            "voc_phat_ngon_0e1fe40d",
+            "voc_phat_ngon_chinh_thuc_73fc8fe7"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách vai tác nghiệp",
+          "learningOutcome": "Gắn lời tuyên bố với đúng vai và phân biệt xác nhận từ cơ quan với nhận định của người viết.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người soát tít và sửa cấu trúc trước khi đăng là ai trong ngữ cảnh tòa soạn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Người phát ngôn của dự án"
+              },
+              {
+                "id": "o2",
+                "textVi": "Người được bài dẫn ý kiến"
+              },
+              {
+                "id": "o3",
+                "textVi": "Biên tập viên"
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Biên tập viên",
+            "feedbackVi": "Biên tập viên xử lý bản thảo trong quy trình mô phỏng."
+          },
+          "vocabRefs": [
+            "voc_bien_tap_vien_29355c6e",
+            "voc_toa_soan_105627d3",
+            "voc_nguoi_phat_ngon_056e8022",
+            "voc_phat_ngon_0e1fe40d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ lời nhắc tranh luận",
+          "learningOutcome": "Gắn lời tuyên bố với đúng vai và phân biệt xác nhận từ cơ quan với nhận định của người viết.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người phát ngôn nói “sẽ xem xét”, bài ghi “đã chấp thuận”. Sửa thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đổi thành “sẽ xem xét” và ghi rõ nguồn nói."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đổi thành “bác bỏ hoàn toàn” để tránh nhầm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Giữ “đã chấp thuận” vì làm tít ngắn hơn."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đổi thành “sẽ xem xét” và ghi rõ nguồn nói.",
+            "feedbackVi": "Hai cách nói thể hiện trạng thái quyết định khác nhau."
+          },
+          "vocabRefs": [
+            "voc_nguoi_phat_ngon_056e8022",
+            "voc_phat_ngon_0e1fe40d"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P004-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tách hai giọng trong bản tin",
+          "learningOutcome": "Gắn lời tuyên bố với đúng vai và phân biệt xác nhận từ cơ quan với nhận định của người viết.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết một câu dẫn lời người phát ngôn và một câu nêu cách xử lý chữ “đột phá”.",
+            "answerVi": "Người phát ngôn cho biết kế hoạch còn lấy ý kiến. Từ “đột phá” cần gắn với người đánh giá hoặc được lược bỏ khỏi dòng dữ kiện.",
+            "feedbackVi": "Giữ trạng thái và chủ thể của lời đánh giá."
+          },
+          "vocabRefs": [
+            "voc_nguoi_phat_ngon_056e8022",
+            "voc_phat_ngon_0e1fe40d"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P005",
+      "planId": "node_soc_l1_news_reading/P005",
+      "theme": "Từ ngữ báo chí",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tóm tắt thông cáo vào phần mở bài mà vẫn giữ đối tượng, phạm vi và điều kiện.",
+      "newVocabIds": [
+        "voc_thong_cao_a0600b39",
+        "voc_thong_cao_bao_chi_2009e03d",
+        "voc_thong_cao_chinh_thuc_fab694d3",
+        "voc_tieu_de_e8459e93",
+        "voc_tit_b5d83e1a",
+        "voc_tua_de_a6e9aa41",
+        "voc_phu_de_640e8c26",
+        "voc_sa_po_be228b50"
+      ],
+      "slides": [
+        {
+          "id": "P005-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Lắp lại tít, sa-pô và thông cáo",
+          "learningOutcome": "Tóm tắt thông cáo vào phần mở bài mà vẫn giữ đối tượng, phạm vi và điều kiện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai biên tập viên đối chiếu văn bản trong phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Thông cáo báo chí của đơn vị tổ chức cho biết hai trường bắt đầu thí điểm trong một tháng. Thông cáo chính thức chưa nêu kết quả."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ kiểm tra tiêu đề, còn gọi là tít hoặc tựa đề, rồi dùng phụ đề hay sa-pô để bổ sung mốc đánh giá nếu cần."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_thong_cao_a0600b39",
+            "voc_thong_cao_bao_chi_2009e03d",
+            "voc_thong_cao_chinh_thuc_fab694d3",
+            "voc_tieu_de_e8459e93",
+            "voc_tit_b5d83e1a",
+            "voc_tua_de_a6e9aa41",
+            "voc_phu_de_640e8c26",
+            "voc_sa_po_be228b50"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục tít",
+          "learningOutcome": "Tóm tắt thông cáo vào phần mở bài mà vẫn giữ đối tượng, phạm vi và điều kiện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tít nào phản ánh thông cáo?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chương trình được triển khai rộng khắp sau thành công."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai trường bắt đầu thí điểm chương trình trong một tháng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai trường hoàn tất chương trình với kết quả tốt."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Hai trường bắt đầu thí điểm chương trình trong một tháng.",
+            "feedbackVi": "Nguồn chỉ xác nhận phạm vi và thời điểm bắt đầu."
+          },
+          "vocabRefs": [
+            "voc_thong_cao_a0600b39",
+            "voc_tit_b5d83e1a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn sa-pô",
+          "learningOutcome": "Tóm tắt thông cáo vào phần mở bài mà vẫn giữ đối tượng, phạm vi và điều kiện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dòng nào phù hợp làm sa-pô cho tít ở trên?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chương trình này có thể nổi tiếng vì tít khá ngắn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai trường có kết quả xuất sắc dù chưa đánh giá."
+              },
+              {
+                "id": "o3",
+                "textVi": "Theo thông cáo mẫu, hai trường tham gia một tháng và kết quả sẽ được đánh giá sau."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Theo thông cáo mẫu, hai trường tham gia một tháng và kết quả sẽ được đánh giá sau.",
+            "feedbackVi": "Sa-pô tóm tắt dữ kiện chính và trạng thái còn chờ."
+          },
+          "vocabRefs": [
+            "voc_thong_cao_a0600b39",
+            "voc_tit_b5d83e1a",
+            "voc_sa_po_be228b50"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt loại văn bản",
+          "learningOutcome": "Tóm tắt thông cáo vào phần mở bài mà vẫn giữ đối tượng, phạm vi và điều kiện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Thông cáo được đơn vị tổ chức phát, còn bài báo dùng nó làm nguồn. Dòng nào diễn đạt đúng?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thông cáo nêu thông tin của bên tổ chức, bài báo trích và có thể đối chiếu thêm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bài báo và thông cáo luôn giống hệt nhau."
+              },
+              {
+                "id": "o3",
+                "textVi": "Thông cáo bảo đảm mọi đánh giá đã được kiểm chứng độc lập."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Thông cáo nêu thông tin của bên tổ chức, bài báo trích và có thể đối chiếu thêm.",
+            "feedbackVi": "Chúng có chủ thể và chức năng khác nhau."
+          },
+          "vocabRefs": [
+            "voc_thong_cao_a0600b39"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn phụ đề có ích",
+          "learningOutcome": "Tóm tắt thông cáo vào phần mở bài mà vẫn giữ đối tượng, phạm vi và điều kiện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tít đã ghi hai trường thí điểm. Phụ đề nào bổ sung mà không lặp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hai trường thí điểm chương trình."
+              },
+              {
+                "id": "o2",
+                "textVi": "Chương trình kéo dài một tháng trước khi đánh giá."
+              },
+              {
+                "id": "o3",
+                "textVi": "Chương trình chắc chắn sẽ mở rộng toàn quốc."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Chương trình kéo dài một tháng trước khi đánh giá.",
+            "feedbackVi": "Phụ đề thêm mốc đánh giá có căn cứ."
+          },
+          "vocabRefs": [
+            "voc_tit_b5d83e1a",
+            "voc_phu_de_640e8c26"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P005-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tạo tít và câu mở",
+          "learningOutcome": "Tóm tắt thông cáo vào phần mở bài mà vẫn giữ đối tượng, phạm vi và điều kiện.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết tít và một câu mở, không nêu kết quả đã đạt.",
+            "answerVi": "Hai trường bắt đầu thí điểm chương trình. Theo thông cáo mẫu, đợt thử kéo dài một tháng rồi mới đánh giá.",
+            "feedbackVi": "Kiểm tra có đủ đối tượng, thời lượng và trạng thái."
+          },
+          "vocabRefs": [
+            "voc_thong_cao_a0600b39",
+            "voc_tit_b5d83e1a"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P006",
+      "planId": "node_soc_l1_news_reading/P006",
+      "theme": "Từ ngữ báo chí",
+      "mode": "Biến đổi",
+      "learningOutcome": "Phân biệt ý chính và chi tiết khi bản tin đổi người đọc và thời điểm.",
+      "newVocabIds": [
+        "voc_doan_mo_dau_778cc4c1",
+        "voc_doan_ket_746cb9a4",
+        "voc_noi_dung_chinh_6ca2037d",
+        "voc_y_chinh_20cf0434",
+        "voc_y_phu_7fa8d20f",
+        "voc_chi_tiet_e492ab73",
+        "voc_chi_tiet_quan_trong_cff48506",
+        "voc_diem_nhan_66763960"
+      ],
+      "slides": [
+        {
+          "id": "P006-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Đổi thứ tự theo trọng tâm mới",
+          "learningOutcome": "Phân biệt ý chính và chi tiết khi bản tin đổi người đọc và thời điểm.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai biên tập viên đối chiếu văn bản trong phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Đoạn mở đầu thông báo phòng đọc đóng hai ngày để thay đèn. Ở đoạn kết có chi tiết dịch vụ đặt sách vẫn chạy."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Nội dung chính có hai nhóm độc giả. Với người đi đọc, lịch đóng cửa là ý chính; với người đặt sách, dịch vụ duy trì là điểm nhấn. Cần chọn chi tiết quan trọng theo người đọc trước khi xếp ý phụ."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_doan_mo_dau_778cc4c1",
+            "voc_doan_ket_746cb9a4",
+            "voc_noi_dung_chinh_6ca2037d",
+            "voc_y_chinh_20cf0434",
+            "voc_y_phu_7fa8d20f",
+            "voc_chi_tiet_e492ab73",
+            "voc_chi_tiet_quan_trong_cff48506",
+            "voc_diem_nhan_66763960"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi đoạn mở đầu",
+          "learningOutcome": "Phân biệt ý chính và chi tiết khi bản tin đổi người đọc và thời điểm.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiên bản dành cho người đang chuẩn bị đến thư viện. Câu nào nên lên đầu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đèn mới là chi tiết có nhiều màu để chọn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đoạn cuối của bài có ba câu."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phòng đọc sẽ đóng hai ngày để thay đèn."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Phòng đọc sẽ đóng hai ngày để thay đèn.",
+            "feedbackVi": "Lịch đóng trực tiếp ảnh hưởng đến kế hoạch người đọc."
+          },
+          "vocabRefs": [
+            "voc_chi_tiet_e492ab73"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi người đọc",
+          "learningOutcome": "Phân biệt ý chính và chi tiết khi bản tin đổi người đọc và thời điểm.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Phiên bản dành cho người đã đặt sách trực tuyến. Mở đầu thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dịch vụ đặt sách vẫn hoạt động trong thời gian phòng đọc đóng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Thư viện ngừng mọi dịch vụ trong hai ngày."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cần tả kỹ cấu tạo đèn ở phần đầu."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Dịch vụ đặt sách vẫn hoạt động trong thời gian phòng đọc đóng.",
+            "feedbackVi": "Trọng tâm đổi theo nhu cầu mà dữ kiện vẫn giữ."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Thay thời điểm xuất bản",
+          "learningOutcome": "Phân biệt ý chính và chi tiết khi bản tin đổi người đọc và thời điểm.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản sau đăng khi phòng đã mở lại. Lời mở nào phù hợp nếu nguồn mới xác nhận việc này?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Phòng đọc sẽ đóng lần nữa vào ngày mai."
+              },
+              {
+                "id": "o2",
+                "textVi": "Phòng đọc đã mở lại sau hai ngày thay đèn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phòng đọc chưa bao giờ đóng cửa."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Phòng đọc đã mở lại sau hai ngày thay đèn.",
+            "feedbackVi": "Thời điểm phát hành thay đổi thì trạng thái sự kiện cần cập nhật."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn chi tiết không nên suy diễn",
+          "learningOutcome": "Phân biệt ý chính và chi tiết khi bản tin đổi người đọc và thời điểm.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bài ghi thay đèn, không có thông tin về điện năng. Dòng nào có thể giữ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Việc thay đèn sẽ giảm một nửa tiền điện."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đây là chương trình tiết kiệm điện lớn nhất khu vực."
+              },
+              {
+                "id": "o3",
+                "textVi": "Phòng đọc đóng để thay đèn."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Phòng đọc đóng để thay đèn.",
+            "feedbackVi": "Nguồn chỉ nêu mục đích đóng cửa trực tiếp."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P006-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết hai đoạn mở",
+          "learningOutcome": "Phân biệt ý chính và chi tiết khi bản tin đổi người đọc và thời điểm.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tạo hai câu mở cho người đi đọc và người đã đặt sách.",
+            "answerVi": "Phòng đọc đóng hai ngày để thay đèn. Dịch vụ đặt sách vẫn hoạt động trong hai ngày phòng đọc đóng.",
+            "feedbackVi": "Mỗi câu đặt nhu cầu chính lên đầu."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "planId": "node_soc_l1_news_reading/P007",
+      "theme": "Số liệu và trích dẫn",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt nguồn sơ cấp và nguồn dẫn lại, rồi giữ đúng trích dẫn số liệu.",
+      "newVocabIds": [
+        "voc_tin_dan_b9130241",
+        "voc_dan_nguon_351e11ad",
+        "voc_nguon_7f2abc34",
+        "voc_nguon_tin_e9e23277",
+        "voc_nguon_dang_tin_875f4e36",
+        "voc_nguon_so_cap_ecef3418",
+        "voc_nguon_thu_cap_5a1aae8b",
+        "voc_nguon_an_danh_94587f64"
+      ],
+      "slides": [
+        {
+          "id": "P007-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Theo chân một con số về nguồn",
+          "learningOutcome": "Phân biệt nguồn sơ cấp và nguồn dẫn lại, rồi giữ đúng trích dẫn số liệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai biên tập viên đối chiếu văn bản trong phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Bảng khảo sát gốc ghi 18 trong 30 người trả lời chọn lịch A. Một bản tin dẫn lại số 18 mà không ghi mẫu số."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Bảng là nguồn sơ cấp cho số được báo; bài đọc lại là nguồn thứ cấp. Khi dẫn nguồn, em kiểm tra nguồn tin có cho thấy cách hỏi và đối tượng khảo sát hay không trước khi gọi là nguồn đáng tin cho kết luận rộng hơn."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_tin_dan_b9130241",
+            "voc_dan_nguon_351e11ad",
+            "voc_nguon_7f2abc34",
+            "voc_nguon_tin_e9e23277",
+            "voc_nguon_dang_tin_875f4e36",
+            "voc_nguon_so_cap_ecef3418",
+            "voc_nguon_thu_cap_5a1aae8b",
+            "voc_nguon_an_danh_94587f64"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xác định nguồn gần nhất",
+          "learningOutcome": "Phân biệt nguồn sơ cấp và nguồn dẫn lại, rồi giữ đúng trích dẫn số liệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Muốn kiểm tra câu hỏi và mẫu số, xem nguồn nào trước?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bảng khảo sát gốc."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bình luận về phong cách bài viết."
+              },
+              {
+                "id": "o3",
+                "textVi": "Bản tin chỉ dẫn lại số 18."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bảng khảo sát gốc.",
+            "feedbackVi": "Bảng gốc gần dữ liệu trực tiếp hơn."
+          },
+          "vocabRefs": [
+            "voc_nguon_7f2abc34"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Sửa mẫu số bị bỏ",
+          "learningOutcome": "Phân biệt nguồn sơ cấp và nguồn dẫn lại, rồi giữ đúng trích dẫn số liệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dòng nào tóm tắt con số đầy đủ nhất?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "18% cư dân chọn lịch A."
+              },
+              {
+                "id": "o2",
+                "textVi": "18 trong 30 người trả lời chọn lịch A."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hầu hết mọi người trong thành phố chọn lịch A."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "18 trong 30 người trả lời chọn lịch A.",
+            "feedbackVi": "Mẫu số và đối tượng trả lời phải được giữ."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gắn nguồn ẩn danh",
+          "learningOutcome": "Phân biệt nguồn sơ cấp và nguồn dẫn lại, rồi giữ đúng trích dẫn số liệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nguồn ẩn danh cho rằng lịch A áp dụng ngay. Bảng khảo sát chỉ nêu tỷ lệ chọn lịch, còn ban quản lý chưa phản hồi. Đang biên tập tin ngắn thông báo lịch cho công chúng. Nên xử lý thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Dùng “áp dụng ngay” làm tít, rồi giải thích cuối bài rằng nguồn đề nghị giấu tên."
+              },
+              {
+                "id": "o2",
+                "textVi": "Coi 60 phần trăm chọn lịch A là bằng chứng ngày áp dụng đã được duyệt."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nêu kết quả khảo sát có nguồn; ghi chưa xác nhận ngày áp dụng và tiếp tục hỏi ban quản lý trước khi đưa mốc cụ thể."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nêu kết quả khảo sát có nguồn; ghi chưa xác nhận ngày áp dụng và tiếp tục hỏi ban quản lý trước khi đưa mốc cụ thể.",
+            "feedbackVi": "Kết quả khảo sát và quyết định áp dụng là hai việc khác nhau; thiếu xác minh thì chưa đưa một mốc như chỉ dẫn."
+          },
+          "vocabRefs": [
+            "voc_nguon_7f2abc34",
+            "voc_nguon_an_danh_94587f64"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Kiểm tra hai nguồn",
+          "learningOutcome": "Phân biệt nguồn sơ cấp và nguồn dẫn lại, rồi giữ đúng trích dẫn số liệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hai bản tin dẫn cùng một bảng gốc. Có bao nhiêu lần xác nhận độc lập về số gốc trong hai bản?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chưa có xác nhận độc lập từ nguồn khác."
+              },
+              {
+                "id": "o2",
+                "textVi": "Ba xác nhận độc lập tính cả tiêu đề."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai xác nhận độc lập vì có hai bài."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chưa có xác nhận độc lập từ nguồn khác.",
+            "feedbackVi": "Việc lặp một nguồn không tăng tính độc lập."
+          },
+          "vocabRefs": [
+            "voc_tin_dan_b9130241",
+            "voc_nguon_7f2abc34"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P007-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Ghi dòng dẫn nguồn",
+          "learningOutcome": "Phân biệt nguồn sơ cấp và nguồn dẫn lại, rồi giữ đúng trích dẫn số liệu.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết một dòng trích số liệu có tên loại nguồn, tỷ lệ và phạm vi.",
+            "answerVi": "Theo bảng khảo sát gốc của bài tập, 18 trong 30 người trả lời, tức 60%, chọn lịch A.",
+            "feedbackVi": "Tỷ lệ 60% chỉ áp dụng người trả lời trong dữ liệu mẫu."
+          },
+          "vocabRefs": [
+            "voc_nguon_7f2abc34"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P008",
+      "planId": "node_soc_l1_news_reading/P008",
+      "theme": "Số liệu và trích dẫn",
+      "mode": "Tái tạo",
+      "learningOutcome": "Khôi phục phần có bằng chứng và lựa chọn cách nêu thông tin chưa kiểm chứng.",
+      "newVocabIds": [
+        "voc_nguon_doc_lap_43a35f0a",
+        "voc_thong_tin_93ba852f",
+        "voc_thong_tin_cong_khai_c48e79de",
+        "voc_thong_tin_chinh_thuc_7c5744a9",
+        "voc_dan_chung_7d41141b",
+        "voc_tin_don_ba04fa8a",
+        "voc_tin_gia_407c3015",
+        "voc_sai_lech_6b66a802"
+      ],
+      "slides": [
+        {
+          "id": "P008-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Thông tin công khai và lời đồn",
+          "learningOutcome": "Khôi phục phần có bằng chứng và lựa chọn cách nêu thông tin chưa kiểm chứng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai biên tập viên đối chiếu văn bản trong phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Thông tin công khai của bến xe ghi một tuyến đổi điểm dừng. Có tin đồn tuyến bị hủy, nhưng bài chưa có dẫn chứng hay thông tin chính thức xác nhận việc hủy."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ kiểm tra tin đồn bằng nguồn độc lập. Chưa xác minh được không có nghĩa đã chứng minh đó là tin giả; điều cần tránh là đăng một thông tin sai lệch vì đọc quá phạm vi của thông báo."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_nguon_doc_lap_43a35f0a",
+            "voc_thong_tin_93ba852f",
+            "voc_thong_tin_cong_khai_c48e79de",
+            "voc_thong_tin_chinh_thuc_7c5744a9",
+            "voc_dan_chung_7d41141b",
+            "voc_tin_don_ba04fa8a",
+            "voc_tin_gia_407c3015",
+            "voc_sai_lech_6b66a802"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục dữ kiện",
+          "learningOutcome": "Khôi phục phần có bằng chứng và lựa chọn cách nêu thông tin chưa kiểm chứng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào có căn cứ từ thông báo?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tuyến xe chắc chắn bị hủy."
+              },
+              {
+                "id": "o2",
+                "textVi": "Tuyến xe đổi điểm dừng."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tuyến xe tăng gấp đôi số chuyến."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Tuyến xe đổi điểm dừng.",
+            "feedbackVi": "Thông báo chỉ nói đổi điểm."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn cách xử lý tin đồn",
+          "learningOutcome": "Khôi phục phần có bằng chứng và lựa chọn cách nêu thông tin chưa kiểm chứng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Nếu đề cập tin đồn để giải thích nhầm lẫn, nên ghi thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đưa tin đồn vào tít như sự việc đã xảy ra."
+              },
+              {
+                "id": "o2",
+                "textVi": "Gọi tin đồn là kết luận từ khảo sát."
+              },
+              {
+                "id": "o3",
+                "textVi": "Nêu đó là tin đồn chưa có nguồn xác nhận và dẫn thông báo đổi điểm."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Nêu đó là tin đồn chưa có nguồn xác nhận và dẫn thông báo đổi điểm.",
+            "feedbackVi": "Lời chưa chứng thực phải được gắn nhãn rõ."
+          },
+          "vocabRefs": [
+            "voc_tin_don_ba04fa8a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Xác định nguồn độc lập",
+          "learningOutcome": "Khôi phục phần có bằng chứng và lựa chọn cách nêu thông tin chưa kiểm chứng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hai người chép cùng thông báo. Muốn có kiểm tra độc lập, cần gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Qua một căn cứ độc lập với thông báo, chẳng hạn ghi nhận thực tế có ngày và địa điểm."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đổi một câu trong thông báo rồi coi là nguồn mới."
+              },
+              {
+                "id": "o3",
+                "textVi": "Thêm người thứ ba chép lại thông báo."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Qua một căn cứ độc lập với thông báo, chẳng hạn ghi nhận thực tế có ngày và địa điểm.",
+            "feedbackVi": "Nguồn độc lập không chỉ lặp lại cùng tài liệu."
+          },
+          "vocabRefs": [
+            "voc_nguon_doc_lap_43a35f0a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giải thích sai lệch",
+          "learningOutcome": "Khôi phục phần có bằng chứng và lựa chọn cách nêu thông tin chưa kiểm chứng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản dẫn viết “cả ba tuyến đổi điểm”, thông báo chỉ nói một tuyến. Loại lỗi là gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Rút ngắn tít mà giữ nguyên ý."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mở rộng sai phạm vi thông tin."
+              },
+              {
+                "id": "o3",
+                "textVi": "Thay một từ đồng nghĩa không đổi dữ kiện."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Mở rộng sai phạm vi thông tin.",
+            "feedbackVi": "Số đối tượng bị thay đổi từ một thành ba."
+          },
+          "vocabRefs": [
+            "voc_thong_tin_93ba852f"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P008-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục câu có nguồn",
+          "learningOutcome": "Khôi phục phần có bằng chứng và lựa chọn cách nêu thông tin chưa kiểm chứng.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết hai câu phản hồi người hỏi liệu tuyến có bị hủy không.",
+            "answerVi": "Thông báo công khai chỉ ghi đổi điểm dừng. Bài chưa có nguồn xác nhận việc hủy tuyến.",
+            "feedbackVi": "Không dùng khoảng trống để khẳng định hủy hoặc bác bỏ tuyệt đối."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P009",
+      "planId": "node_soc_l1_news_reading/P009",
+      "theme": "Số liệu và trích dẫn",
+      "mode": "Biến đổi",
+      "learningOutcome": "Kiểm tra tính minh bạch và độ chính xác khi dữ liệu mới khác phạm vi hoặc cách đo.",
+      "newVocabIds": [
+        "voc_thong_tin_sai_lech_748987ea",
+        "voc_dan_chieu_fc54f25c",
+        "voc_doi_chieu_nguon_a8f0a4b7",
+        "voc_danh_gia_nguon_da4f984d",
+        "voc_do_tin_cay_ccc850a7",
+        "voc_tinh_xac_thuc_2df79ba0",
+        "voc_tinh_minh_bach_fec4659e",
+        "voc_do_chinh_xac_0e0c5dab"
+      ],
+      "slides": [
+        {
+          "id": "P009-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Khi đơn vị và nguồn đổi",
+          "learningOutcome": "Kiểm tra tính minh bạch và độ chính xác khi dữ liệu mới khác phạm vi hoặc cách đo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai biên tập viên đối chiếu văn bản trong phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Bản cũ ghi 200 lượt qua cổng trong ngày khảo sát. Nguồn mới ghi 140 người khác nhau trong cùng ngày. Đừng biến khác biệt về cách đếm thành thông tin sai lệch về lượng khách giảm."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ đối chiếu nguồn và thêm dẫn chiếu cho từng số. Khi đánh giá nguồn, em xem tính minh bạch về cách đếm, tính xác thực của hồ sơ và độ chính xác của phép tính trước khi nhận xét độ tin cậy."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_thong_tin_sai_lech_748987ea",
+            "voc_dan_chieu_fc54f25c",
+            "voc_doi_chieu_nguon_a8f0a4b7",
+            "voc_danh_gia_nguon_da4f984d",
+            "voc_do_tin_cay_ccc850a7",
+            "voc_tinh_xac_thuc_2df79ba0",
+            "voc_tinh_minh_bach_fec4659e",
+            "voc_do_chinh_xac_0e0c5dab"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Nhận diện mẫu đo",
+          "learningOutcome": "Kiểm tra tính minh bạch và độ chính xác khi dữ liệu mới khác phạm vi hoặc cách đo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hai đơn vị khác nhau ở đâu?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Một đơn vị là phần trăm, một đơn vị là tiền."
+              },
+              {
+                "id": "o2",
+                "textVi": "Hai cách đếm hiển nhiên cho cùng một chỉ số."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lượt có thể lặp theo một người, còn số người khác nhau đếm mỗi người một lần."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Lượt có thể lặp theo một người, còn số người khác nhau đếm mỗi người một lần.",
+            "feedbackVi": "Đơn vị khác nhau làm trực tiếp so sánh không phù hợp."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đối chiếu nguồn",
+          "learningOutcome": "Kiểm tra tính minh bạch và độ chính xác khi dữ liệu mới khác phạm vi hoặc cách đo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản tóm tắt viết “lượng khách giảm 30%”. Điều gì cần sửa?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Rút kết luận giảm vì hai số dùng đơn vị khác nhau."
+              },
+              {
+                "id": "o2",
+                "textVi": "Đổi thành giảm 60% để khớp chênh lệch."
+              },
+              {
+                "id": "o3",
+                "textVi": "Giữ kết luận vì 140 nhỏ hơn 200."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Rút kết luận giảm vì hai số dùng đơn vị khác nhau.",
+            "feedbackVi": "Chênh lệch số học không biến hai phép đo thành một thước đo."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Cập nhật tính minh bạch",
+          "learningOutcome": "Kiểm tra tính minh bạch và độ chính xác khi dữ liệu mới khác phạm vi hoặc cách đo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Muốn bài dễ kiểm tra, thêm gì cạnh mỗi con số?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Tính từ khen phương pháp hay."
+              },
+              {
+                "id": "o2",
+                "textVi": "Nguồn, thời điểm và cách đếm."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tên bài khác không có số liệu."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Nguồn, thời điểm và cách đếm.",
+            "feedbackVi": "Ba mục nêu xuất xứ và đơn vị."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đánh giá độ tin cậy",
+          "learningOutcome": "Kiểm tra tính minh bạch và độ chính xác khi dữ liệu mới khác phạm vi hoặc cách đo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Ban tổ chức muốn so một ngày có 200 lượt vào với một ngày có 140 khách khác nhau để báo lưu lượng “giảm 30%”. Nên yêu cầu tối thiểu nguồn cung cấp gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cần xin ngày đăng của biểu đồ để xác nhận mức giảm, không cần thay đại lượng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Có thể giữ tỷ lệ đã tính nếu giải thích 140 đã loại các lượt lặp còn 200 thì chưa."
+              },
+              {
+                "id": "o3",
+                "textVi": "Cần đếm cùng một đại lượng theo cùng cách ở cả hai ngày, rồi mới tính mức thay đổi."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Cần đếm cùng một đại lượng theo cùng cách ở cả hai ngày, rồi mới tính mức thay đổi.",
+            "feedbackVi": "Dẫn nguồn minh bạch giúp kiểm tra, nhưng không chữa được lỗi so sánh khác đơn vị hoặc quy tắc đếm."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P009-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết chú thích sửa bài",
+          "learningOutcome": "Kiểm tra tính minh bạch và độ chính xác khi dữ liệu mới khác phạm vi hoặc cách đo.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Viết một câu cho mỗi con số và nói vì sao không nêu tỷ lệ giảm.",
+            "answerVi": "Bản cũ ghi 200 lượt, bản mới ghi 140 người khác nhau. Hai cách đếm chưa đủ để tính tỷ lệ giảm về một chỉ số chung.",
+            "feedbackVi": "Giữ chính xác cả đơn vị và giới hạn."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P010",
+      "planId": "node_soc_l1_news_reading/P010",
+      "theme": "Tóm tắt trung lập",
+      "mode": "Tiếp nhận",
+      "learningOutcome": "Phân biệt lập trường, quan sát và cách diễn đạt thiên lệch trước khi tóm tắt.",
+      "newVocabIds": [
+        "voc_trung_lap_9c91be68",
+        "voc_khach_quan_e4610bcb",
+        "voc_chu_quan_cb3d4e6c",
+        "voc_thien_lech_7269a5fa",
+        "voc_dinh_kien_82949040",
+        "voc_dinh_huong_83c4a535",
+        "voc_lap_truong_12e707d4",
+        "voc_quan_sat_a40613d4"
+      ],
+      "slides": [
+        {
+          "id": "P010-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Nhận diện giọng đánh giá",
+          "learningOutcome": "Phân biệt lập trường, quan sát và cách diễn đạt thiên lệch trước khi tóm tắt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai biên tập viên đối chiếu văn bản trong phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Chợ mở một lối vào mới. Một người mua nói lối này “thuận tiện hơn hẳn”; người khác nói lối xa nơi họ gửi xe."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Tóm tắt trung lập phải tách quan sát có thể kiểm tra khỏi nhận xét chủ quan. Mô tả khách quan không dùng lập trường của một người để định hướng người đọc; làm vậy có thể gây thiên lệch và củng cố định kiến."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_trung_lap_9c91be68",
+            "voc_khach_quan_e4610bcb",
+            "voc_chu_quan_cb3d4e6c",
+            "voc_thien_lech_7269a5fa",
+            "voc_dinh_kien_82949040",
+            "voc_dinh_huong_83c4a535",
+            "voc_lap_truong_12e707d4",
+            "voc_quan_sat_a40613d4"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tìm quan sát",
+          "learningOutcome": "Phân biệt lập trường, quan sát và cách diễn đạt thiên lệch trước khi tóm tắt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Dòng nào nêu sự thay đổi có thể kiểm tra trực tiếp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Chợ mở thêm một lối vào."
+              },
+              {
+                "id": "o2",
+                "textVi": "Mọi khách hài lòng hơn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Lối mới là cải tiến tuyệt vời."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Chợ mở thêm một lối vào.",
+            "feedbackVi": "Có thể kiểm tra sự tồn tại của lối vào."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Gắn người nhận định",
+          "learningOutcome": "Phân biệt lập trường, quan sát và cách diễn đạt thiên lệch trước khi tóm tắt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nào giữ góc nhìn của người mua?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Lối mới chắc chắn thuận tiện với tất cả khách."
+              },
+              {
+                "id": "o2",
+                "textVi": "Một người mua đánh giá lối mới thuận tiện hơn hẳn."
+              },
+              {
+                "id": "o3",
+                "textVi": "Tòa soạn kết luận mọi ý kiến đều tích cực."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Một người mua đánh giá lối mới thuận tiện hơn hẳn.",
+            "feedbackVi": "Nhận định thuộc một người mua."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tìm thiên lệch",
+          "learningOutcome": "Phân biệt lập trường, quan sát và cách diễn đạt thiên lệch trước khi tóm tắt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bài bỏ các ý kiến trái chiều mà dùng một lời khen làm “ý kiến chung”. Điểm cần sửa là gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Thêm tính từ mạnh hơn để người đọc tin."
+              },
+              {
+                "id": "o2",
+                "textVi": "Gọi lời khen là số liệu thống kê."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghi phạm vi lời khen và kiểm tra độ bao quát của phản hồi."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ghi phạm vi lời khen và kiểm tra độ bao quát của phản hồi.",
+            "feedbackVi": "Mẩu lời riêng không đại diện nếu chưa có phương pháp lấy ý kiến."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ phản hồi khác",
+          "learningOutcome": "Phân biệt lập trường, quan sát và cách diễn đạt thiên lệch trước khi tóm tắt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Người thứ hai nói lối mới xa chỗ gửi xe của họ. Tóm tắt nào trung lập?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Hai người mua đánh giá khác nhau, một người nhấn mạnh thuận tiện, người kia nói lối xa chỗ gửi xe của mình."
+              },
+              {
+                "id": "o2",
+                "textVi": "Các lối mới đều có hại."
+              },
+              {
+                "id": "o3",
+                "textVi": "Một người nói sai vì mọi lối phải thuận tiện như nhau."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Hai người mua đánh giá khác nhau, một người nhấn mạnh thuận tiện, người kia nói lối xa chỗ gửi xe của mình.",
+            "feedbackVi": "Câu giữ phạm vi và lý do riêng."
+          },
+          "vocabRefs": [
+            "voc_trung_lap_9c91be68"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P010-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tạo hai câu trung lập",
+          "learningOutcome": "Phân biệt lập trường, quan sát và cách diễn đạt thiên lệch trước khi tóm tắt.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tóm tắt việc mở lối và hai nhận định mà không phán quyết ai đúng.",
+            "answerVi": "Chợ mở thêm một lối vào. Một người mua thấy thuận tiện hơn, còn người khác nói lối xa chỗ họ gửi xe.",
+            "feedbackVi": "Một câu cho sự kiện, một câu cho đánh giá có chủ thể."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P011",
+      "planId": "node_soc_l1_news_reading/P011",
+      "theme": "Tóm tắt trung lập",
+      "mode": "Tái tạo",
+      "learningOutcome": "Tổng hợp mốc, số liệu và hoạt động công bố thành bản tóm tắt trung lập.",
+      "newVocabIds": [
+        "voc_du_kien_3c61ad25",
+        "voc_su_kien_e792459e",
+        "voc_tom_tat_trung_lap_2fe3af63",
+        "voc_moc_su_kien_db327479",
+        "voc_cong_bo_ae2d458e",
+        "voc_thong_ke_68558a70",
+        "voc_dang_tai_45af14fa",
+        "voc_phat_hanh_bao_6b99e534"
+      ],
+      "slides": [
+        {
+          "id": "P011-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Dựng lại thứ tự mốc sự kiện",
+          "learningOutcome": "Tổng hợp mốc, số liệu và hoạt động công bố thành bản tóm tắt trung lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai biên tập viên đối chiếu văn bản trong phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Hồ sơ mô phỏng có ba mốc sự kiện: khảo sát ngày 2, công bố thống kê ngày 9 và đăng tải lại ngày 10. Lịch phát hành báo có thể khác cả ngày khảo sát lẫn ngày công bố dữ liệu."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Em sẽ dùng các mốc để viết tóm tắt trung lập, ghi dữ kiện theo việc đã xảy ra và tránh dùng ngày đăng thay cho ngày khảo sát."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_du_kien_3c61ad25",
+            "voc_su_kien_e792459e",
+            "voc_tom_tat_trung_lap_2fe3af63",
+            "voc_moc_su_kien_db327479",
+            "voc_cong_bo_ae2d458e",
+            "voc_thong_ke_68558a70",
+            "voc_dang_tai_45af14fa",
+            "voc_phat_hanh_bao_6b99e534"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Khôi phục trình tự",
+          "learningOutcome": "Tổng hợp mốc, số liệu và hoạt động công bố thành bản tóm tắt trung lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Chuỗi nào đúng theo hồ sơ?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Báo đăng lại → khảo sát → công bố."
+              },
+              {
+                "id": "o2",
+                "textVi": "Khảo sát → công bố thống kê → báo đăng lại."
+              },
+              {
+                "id": "o3",
+                "textVi": "Công bố → khảo sát → báo đăng lại."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Khảo sát → công bố thống kê → báo đăng lại.",
+            "feedbackVi": "Ngày 2, 9, 10 xếp theo thứ tự."
+          },
+          "vocabRefs": [
+            "voc_cong_bo_ae2d458e",
+            "voc_thong_ke_68558a70"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ đồng âm khác nghĩa",
+          "learningOutcome": "Tổng hợp mốc, số liệu và hoạt động công bố thành bản tóm tắt trung lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Trong “báo đăng lại” và “báo cáo kết quả”, hiểu “báo” thế nào trong từng cụm?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cả hai đều chỉ một vật được bán ở quầy báo."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả hai đều cho biết ngày khảo sát."
+              },
+              {
+                "id": "o3",
+                "textVi": "Một cụm chỉ tờ báo, cụm kia chỉ việc hoặc văn bản trình bày kết quả."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Một cụm chỉ tờ báo, cụm kia chỉ việc hoặc văn bản trình bày kết quả.",
+            "feedbackVi": "Nghĩa phụ thuộc cụm và chức năng."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Phân biệt mốc",
+          "learningOutcome": "Tổng hợp mốc, số liệu và hoạt động công bố thành bản tóm tắt trung lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tít nháp ghi “khảo sát ngày 10” vì đọc ngày đăng tải. Sửa gì?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đổi mốc khảo sát thành ngày 2 và giữ ngày đăng là ngày 10."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bỏ các ngày dù đã có hồ sơ."
+              },
+              {
+                "id": "o3",
+                "textVi": "Đổi toàn bộ mốc thành ngày 10."
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Đổi mốc khảo sát thành ngày 2 và giữ ngày đăng là ngày 10.",
+            "feedbackVi": "Mỗi ngày gắn với một loại sự kiện."
+          },
+          "vocabRefs": [
+            "voc_su_kien_e792459e",
+            "voc_dang_tai_45af14fa"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Giữ giới hạn thống kê",
+          "learningOutcome": "Tổng hợp mốc, số liệu và hoạt động công bố thành bản tóm tắt trung lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Hồ sơ chỉ nói số người trả lời, không nói đại diện toàn vùng. Tóm tắt nào phù hợp?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Số liệu phản ánh chắc chắn mọi cư dân trong vùng."
+              },
+              {
+                "id": "o2",
+                "textVi": "Số liệu nói về nhóm trả lời trong khảo sát."
+              },
+              {
+                "id": "o3",
+                "textVi": "Số liệu chỉ nói về người đọc bài ngày 10."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Số liệu nói về nhóm trả lời trong khảo sát.",
+            "feedbackVi": "Cần giữ phạm vi nhóm được nêu."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P011-S06",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Viết dòng thời gian",
+          "learningOutcome": "Tổng hợp mốc, số liệu và hoạt động công bố thành bản tóm tắt trung lập.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tạo một câu tóm tắt với ba sự kiện và ba ngày.",
+            "answerVi": "Nhóm khảo sát ngày 2, công bố thống kê ngày 9, rồi báo đăng lại ngày 10.",
+            "feedbackVi": "Mỗi động từ gắn với đúng ngày."
+          },
+          "vocabRefs": [
+            "voc_su_kien_e792459e",
+            "voc_cong_bo_ae2d458e",
+            "voc_thong_ke_68558a70"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        }
+      ]
+    },
+    {
+      "id": "P012",
+      "planId": "node_soc_l1_news_reading/P012",
+      "theme": "Tóm tắt trung lập",
+      "mode": "Biến đổi",
+      "learningOutcome": "Phân biệt sự kiện với lời bình khi cùng một sự kiện được đưa vào hai chuyên mục.",
+      "newVocabIds": [
+        "voc_dang_bai_09c2ee3f",
+        "voc_chuyen_muc_1e80c537",
+        "voc_chuyen_trang_9b92bcc6",
+        "voc_phong_van_1e9f213c",
+        "voc_bai_phong_van_336419e1",
+        "voc_bai_phan_tich_7ab38e1e",
+        "voc_bai_binh_luan_28c0ad5a",
+        "voc_bien_tap_120eba35"
+      ],
+      "slides": [
+        {
+          "id": "P012-S01",
+          "type": "IntroSceneSlide",
+          "titleVi": "Tóm tắt lại khi thể loại thay đổi",
+          "learningOutcome": "Phân biệt sự kiện với lời bình khi cùng một sự kiện được đưa vào hai chuyên mục.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Hai biên tập viên đối chiếu văn bản trong phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Chuyên trang địa phương có ba chuyên mục: bài phỏng vấn ghi lời hai người về giờ mở cửa, bài phân tích bàn có cần dữ liệu thêm không, và bài bình luận ủng hộ đổi giờ."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Trước khi đăng bài, em sẽ biên tập tóm tắt theo loại bài. Ý kiến trong phỏng vấn cần gắn người nói; lập trường trong bài bình luận cần gắn tác giả."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [
+            "voc_dang_bai_09c2ee3f",
+            "voc_chuyen_muc_1e80c537",
+            "voc_chuyen_trang_9b92bcc6",
+            "voc_phong_van_1e9f213c",
+            "voc_bai_phong_van_336419e1",
+            "voc_bai_phan_tich_7ab38e1e",
+            "voc_bai_binh_luan_28c0ad5a",
+            "voc_bien_tap_120eba35"
+          ],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S02",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Chọn lời dẫn cho phỏng vấn",
+          "learningOutcome": "Phân biệt sự kiện với lời bình khi cùng một sự kiện được đưa vào hai chuyên mục.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Tóm tắt nào giữ được phạm vi hai trả lời?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Kết quả phỏng vấn chứng minh toàn cộng đồng ủng hộ."
+              },
+              {
+                "id": "o2",
+                "textVi": "Giờ mới chắc chắn bị hủy do một ý kiến trái chiều."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai người được phỏng vấn đưa ra hai ý kiến khác nhau về giờ mới."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Hai người được phỏng vấn đưa ra hai ý kiến khác nhau về giờ mới.",
+            "feedbackVi": "Mẫu phỏng vấn chỉ có hai người."
+          },
+          "vocabRefs": [
+            "voc_phong_van_1e9f213c"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S03",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi nhãn khi đổi thể loại",
+          "learningOutcome": "Phân biệt sự kiện với lời bình khi cùng một sự kiện được đưa vào hai chuyên mục.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Câu nêu quan điểm của tác giả về chính sách phù hợp với mục nào hơn?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Bài bình luận"
+              },
+              {
+                "id": "o2",
+                "textVi": "Bản chép lịch giờ mở cửa"
+              },
+              {
+                "id": "o3",
+                "textVi": "Dòng thống kê trực tiếp"
+              }
+            ],
+            "correctOptionId": "o1",
+            "answerVi": "Bài bình luận",
+            "feedbackVi": "Bài bình luận thể hiện lập trường tác giả."
+          },
+          "vocabRefs": [
+            "voc_bai_binh_luan_28c0ad5a"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S04",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Tóm tắt phần giao nhau",
+          "learningOutcome": "Phân biệt sự kiện với lời bình khi cùng một sự kiện được đưa vào hai chuyên mục.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Cả hai bài cùng ghi “thử giờ mở cửa mới trong bốn tuần”. Câu nào nêu đúng điểm chung?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Cả hai bài xác nhận lịch mới áp dụng vĩnh viễn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Cả hai bài dẫn thời gian thử là bốn tuần."
+              },
+              {
+                "id": "o3",
+                "textVi": "Hai bài có cùng quan điểm vì có cùng một dữ kiện."
+              }
+            ],
+            "correctOptionId": "o2",
+            "answerVi": "Cả hai bài dẫn thời gian thử là bốn tuần.",
+            "feedbackVi": "Một dữ kiện chung không làm lập trường giống nhau."
+          },
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S05",
+          "type": "SentenceBuilderSlide",
+          "titleVi": "Đổi khi nguồn mới bổ sung",
+          "learningOutcome": "Phân biệt sự kiện với lời bình khi cùng một sự kiện được đưa vào hai chuyên mục.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Thẻ học tập tại phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [],
+          "interaction": {
+            "promptVi": "Bản tin cập nhật cho biết chương trình kéo dài thêm hai tuần. Biên tập thế nào?",
+            "options": [
+              {
+                "id": "o1",
+                "textVi": "Đổi mọi trích dẫn cũ để người được phỏng vấn có vẻ đã biết gia hạn."
+              },
+              {
+                "id": "o2",
+                "textVi": "Bỏ trạng thái thử nghiệm và gọi lịch mới là chính thức."
+              },
+              {
+                "id": "o3",
+                "textVi": "Ghi mốc cập nhật và giải thích đợt thử được gia hạn thêm hai tuần."
+              }
+            ],
+            "correctOptionId": "o3",
+            "answerVi": "Ghi mốc cập nhật và giải thích đợt thử được gia hạn thêm hai tuần.",
+            "feedbackVi": "Cập nhật dữ kiện mới, giữ đúng bối cảnh của lời cũ."
+          },
+          "vocabRefs": [
+            "voc_phong_van_1e9f213c",
+            "voc_bien_tap_120eba35"
+          ],
+          "audio": null,
+          "maxPoints": 1,
+          "penaltyOnRetry": 0.1,
+          "status": "draft_unreviewed"
+        },
+        {
+          "id": "P012-S06",
+          "type": "SummaryScoreSlide",
+          "titleVi": "Tổng kết đọc hai thể loại",
+          "learningOutcome": "Phân biệt sự kiện với lời bình khi cùng một sự kiện được đưa vào hai chuyên mục.",
+          "visual": {
+            "sceneAssetId": null,
+            "description": "Phiếu tự đối chiếu sau phòng biên tập mô phỏng.",
+            "characters": [
+              {
+                "id": "bien_tap_vien",
+                "role": "người hướng dẫn biên tập"
+              },
+              {
+                "id": "alex",
+                "role": "người học"
+              }
+            ],
+            "props": [],
+            "assetStatus": "specification_only"
+          },
+          "dialogue": [
+            {
+              "speakerId": "bien_tap_vien",
+              "textVi": "Hai bài về giờ mở thư viện cùng dẫn thông báo thử bốn tuần. Một bài phỏng vấn nêu hai ý kiến trái chiều; bài bình luận ủng hộ kế hoạch. Thông báo mới của thư viện ghi gia hạn thêm hai tuần, chưa chốt giờ cố định. Viết tít và sa-pô trung lập, rồi nêu lý do không gọi hai bài là hai xác nhận độc lập."
+            },
+            {
+              "speakerId": "alex",
+              "textVi": "Gợi ý đối chiếu: Tít: Thư viện gia hạn thử giờ mở cửa thêm hai tuần. Sa-pô: Theo thông báo mới, đợt thử kéo dài thêm hai tuần; thư viện chưa chốt lịch cố định. Hai bài cũ cùng dẫn thông báo ban đầu, nên chúng không tạo thành hai xác nhận độc lập về thời gian thử."
+            }
+          ],
+          "interaction": null,
+          "vocabRefs": [],
+          "audio": null,
+          "maxPoints": 0,
+          "penaltyOnRetry": 0,
+          "status": "draft_unreviewed",
+          "selfAssessment": {
+            "promptVi": "Hai bài về giờ mở thư viện cùng dẫn thông báo thử bốn tuần. Một bài phỏng vấn nêu hai ý kiến trái chiều; bài bình luận ủng hộ kế hoạch. Thông báo mới của thư viện ghi gia hạn thêm hai tuần, chưa chốt giờ cố định. Viết tít và sa-pô trung lập, rồi nêu lý do không gọi hai bài là hai xác nhận độc lập.",
+            "sampleResponseVi": "Tít: Thư viện gia hạn thử giờ mở cửa thêm hai tuần. Sa-pô: Theo thông báo mới, đợt thử kéo dài thêm hai tuần; thư viện chưa chốt lịch cố định. Hai bài cũ cùng dẫn thông báo ban đầu, nên chúng không tạo thành hai xác nhận độc lập về thời gian thử.",
+            "rubricVi": [
+              "Giữ lần gia hạn và trạng thái thử, không biến thành lịch cố định.",
+              "Dẫn đúng nguồn cập nhật và không lấy ý kiến thay dữ kiện.",
+              "Giải thích quan hệ giữa hai bài và nguồn chung."
+            ],
+            "scoring": "unscored"
+          },
+          "authoringActivityType": "summary_score_report_only"
+        }
+      ]
+    }
+  ]
+}

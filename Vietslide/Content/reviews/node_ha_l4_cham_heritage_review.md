@@ -2,7 +2,7 @@
 
 - Người duyệt: agent AI `/root/b2_review_scoring`.
 - Quyết định: **Chấp thuận bản biên soạn tiếng Việt ở cấp node**.
-- SHA-256 JSON đã duyệt: `6fdb0eeda444afd45c6308032a313cf690747eb25dc59edda0acb839f05536ff`.
+- SHA-256 JSON đã duyệt: `5a0fd90d3389e76109c0c892703780b308dba633a89e98af45c3d615f3cbaceb`.
 
 Đối chiếu 13b, 04, 07 và 27: 15 phiên, 90 slide, 117 mục từ mới. Bổ sung tư liệu thực chứng về văn hóa Chăm, gạch nung và mốc UNESCO ghi danh năm 1999. Bài tập tách dữ kiện UNESCO, mô hình, giả định, quan sát và nhận định. Tự tổng kết thực hành thuyết minh ở một điểm giả định khác, dùng nguồn và mốc thời gian chính xác.
 
