@@ -62,6 +62,6 @@ Dùng cho công cụ tạo ảnh (Flux / Midjourney / Imagen) trước khi đưa
 - [ ] Đã kiểm tra zoom `3x` trên trình duyệt không bị rách mảng màu hoặc lộ khoảng hở giữa các lớp.
 
 
-## Cross-platform synchronization draft — pending audit
+## Cross-platform documentation draft — audited for merge; implementation gates open
 
 SVG remains canonical; generated textures and authored overscan/depth/focus metadata must conform to 17/19/37. Overscan does not extend hotspot bounds.

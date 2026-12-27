@@ -106,7 +106,7 @@ The snippet is illustrative and does not supersede the repository's existing sha
 
 Scene geometry is authored in a fixed logical viewport. Renderer resolution and device pixel ratio affect rasterization, not authored coordinates. The runtime transforms pointer coordinates from screen space into scene space before hit testing.
 
-Hit testing must use the hotspot geometry, not the visible illustration bounds unless those bounds are explicitly designated as the hit area. Decorative nodes are non-interactive by default. Overlapping hotspots are resolved by stable lexical hotspotId order. Do not rely on incidental display-list insertion order or introduce an unpersisted priority field.
+Hit testing must use the hotspot geometry, not the visible illustration bounds unless those bounds are explicitly designated as the hit area. Decorative nodes are non-interactive by default. For overlapping navigation hotspots, use stable lexical hotspotId order. A focus control is a separate runtime control, not a persisted VectorHotspot; navigation takes precedence where its region overlaps a focus control. Do not rely on incidental display-list insertion order or introduce an unpersisted priority field.
 
 ## 6. Event contract
 
@@ -115,13 +115,14 @@ Runtime emits typed intents; it does not execute curriculum mutations. OPEN_MAP_
 ```ts
 type SceneIntent =
   | { type: "OPEN_MAP_NODE"; mapNodeId: Id; sourceHotspotId: Id }
-  | { type: "OPEN_SLIDE"; slideId: Id; sourceHotspotId: Id }
-  | { type: "SHOW_INFO"; contentKey: string; sourceHotspotId: Id }
+  | { type: "OPEN_SLIDE"; slideId: Id; sourceControlId: Id }
+  | { type: "SHOW_INFO"; contentKey: string; sourceControlId: Id }
+  | { type: "REQUEST_FOCUS"; focusId: Id; sourceControlId: Id }
   | { type: "SELECT_HOTSPOT"; hotspotId: Id }
   | { type: "REQUEST_BACK" };
 ```
 
-The application validates the referenced target and current permission/state before dispatch. Unknown event types, missing IDs, stale scene versions, and invalid targets are rejected without changing state.
+The application validates the referenced target and current permission/state before dispatch. REQUEST_FOCUS resolves authored focus metadata but cannot navigate or mutate learning state. Unknown event types, missing IDs, stale scene versions, and invalid targets are rejected without changing state.
 
 ## 7. Versioning
 
@@ -165,7 +166,7 @@ type RuntimeHotspotBinding = {
 };
 ~~~
 
-A hotspot is actionable only when the persisted hotspot, SVG/manifest geometry, and target MapNode all resolve. Missing or mismatched records fail closed. Overlapping hit regions are resolved by stable lexical hotspotId order. Never infer the target from the SVG element's visual position.
+A hotspot is actionable only when the persisted hotspot, SVG/manifest geometry, and target MapNode all resolve. Missing or mismatched records fail closed. Overlapping navigation hit regions are resolved by stable lexical hotspotId order; a navigation region takes precedence over a separate focus control. Never infer the target from the SVG element's visual position.
 
 ### 10.2 Scene graph discriminated union
 
@@ -201,12 +202,12 @@ type RendererOptions = {
 };
 ~~~
 
-The authored logical viewport is SceneDefinition.viewport (normally 800×450 for scene artwork per document 05). Scene origin is top-left; +X points right and +Y points down; units are logical scene units. Viewport dimensions are CSS pixels; DPR affects backing-store resolution only. Apply transforms in this order: local pivot/scale/rotation/translation, parent transforms from child to root, camera transform, then viewport-to-CSS-pixel mapping. Hit testing applies the exact inverse transform chain from CSS pointer coordinates to scene coordinates. Camera rotation defaults to zero. Non-finite values, zero/negative zoom, and invalid viewport dimensions are rejected.
+The authored logical viewport is SceneDefinition.viewport (normally 800×450 for scene artwork per document 05). Scene origin is top-left; +X points right and +Y points down; units are logical scene units. Viewport dimensions are CSS pixels; DPR affects backing-store resolution only. Apply transforms in this order: local pivot/scale/rotation/translation, parent transforms from child to root, inherited group parallax, camera transform, then viewport-to-CSS-pixel mapping. Hit testing applies the exact inverse of that same full matrix from CSS pointer coordinates to local hotspot geometry. Camera rotation defaults to zero. Non-finite values, zero/negative zoom, and invalid viewport dimensions are rejected.
 
 The geographic Layer 0 map continues to use d3-geo/TopoJSON and its geographic coordinate convention; these scene-space rules do not redefine map coordinates.
 
 
-## Cross-platform synchronization draft — pending audit
+## Cross-platform documentation draft — audited for merge; implementation gates open
 
 ### Approved projection extension (G1–G8, L4)
 Column-vector convention: M_i = V C_m P_g W_i; P_g = T((1-d_g) k (C-C0)). C is camera position, C0 reference position, d_g group depth in [0,1] (0 far, 1 near), k strength in [0,1], default zero if metadata absent. Group depth inherited by children, not accumulated; independent of zIndex. Render and hit test share exact matrix; inverse maps CSS point to local geometry; DPR raster only. This extends the legacy world-to-camera chain with P_g; identity P_g preserves legacy geometry. SceneManager remains sole camera authority. Authored focus IDs/bounds and camera bounds belong in scene manifest; overscan artwork may exceed logical viewport but hotspot bounds do not expand. Exact metadata schema, reference position and clamp fixtures require audit before implementation. Non-invertible matrices must not produce hit intents. Viewport and interaction policy: 37.

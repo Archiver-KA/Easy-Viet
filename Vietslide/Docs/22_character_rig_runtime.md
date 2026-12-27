@@ -135,6 +135,6 @@ type RigAnchorSet = {
 anchorSetId refers to a versioned RigAnchorSet record in the compiled character-rig manifest, not an implicit constant from document 09. The record contains named finite coordinates in the 120×220 logical character coordinate system (or the documented portrait crop mapping). Every interchangeable part declares the anchor-set ID it was authored against. The compiler rejects missing IDs, missing required anchors, and incompatible anchor-set versions; runtime does not synthesize offsets. Exact anchor coordinates must be authored with the character asset and are not guessed by this specification.
 
 
-## Cross-platform synchronization draft — pending audit
+## Cross-platform documentation draft — audited for merge; implementation gates open
 
 Rig children inherit group depth without accumulation; projection authority in 17. No rig-owned camera. Preserve existing rig lifecycle and resource ownership. Reduced motion policy in 37 applies to camera animation and dynamic parallax.

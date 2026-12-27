@@ -118,6 +118,6 @@ All ToneDefinition.id and ToneExample.toneId values use this type. The order abo
 The current slide schema's legacy tone record contains svgPath, color, audioUrl, and explanatory fields. This specification does not silently reinterpret or delete those fields. Until a content migration is explicitly approved, the legacy record remains the persisted source; the visualizer may consume a ToneContour only when explicit contour samples and their provenance are present in the compiled content manifest. There is no automatic conversion from svgPath to pitch samples. Missing samples produce the unavailable state defined in section 4.
 
 
-## Cross-platform synchronization draft — pending audit
+## Cross-platform documentation draft — audited for merge; implementation gates open
 
 Instructional manipulation slides remain 2D (B7). Preserve existing tone semantics, learning state and accessible alternatives across both orientations; viewport policy in 37. No renderer-owned learning mutation.

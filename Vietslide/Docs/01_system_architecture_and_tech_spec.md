@@ -15,12 +15,12 @@ Easy Việt biến việc học tiếng Việt thành một hành trình khám p
 
 | Tầng hệ thống | Công nghệ lựa chọn | Vai trò cụ thể |
 | :--- | :--- | :--- |
-| **Frontend Framework** | Next.js (App Router), React, TypeScript, Tailwind CSS | SSR/SPA kết hợp, tối ưu SEO trang chủ và tốc độ chuyển slide. |
+| **Frontend Framework** | Next.js (App Router) cho web; React/Vite/Capacitor cho mobile; TypeScript, Tailwind CSS | Web SSR/SPA và hai shell iOS/Android dùng chung core qua adapter theo tài liệu 36; chưa chốt phiên bản dependency. |
 | **Animation & Map** | Framer Motion, `d3-geo` + TopoJSON, Inline SVG / Rive | Layer 0 dùng `d3-geo` vẽ bản đồ VN chuẩn tọa độ; Layer 1–4 dùng SVG/Rive zoom mượt không vỡ nét. |
-| **Đa ngôn ngữ gốc (i18n)** | `next-intl` + Localized Slide JSON | Tách biệt UI Locale (`ja`/`ko`/`en`/`zh`) khỏi nội dung tiếng Việt bất biến. |
+| **Đa ngôn ngữ gốc (i18n)** | `next-intl` trên web + Localized Slide JSON dùng chung | Tách biệt UI Locale (`ja`/`ko`/`en`/`zh`) khỏi nội dung tiếng Việt bất biến; mobile dùng adapter i18n, không import Next.js vào gói chung. |
 | **Backend & Database** | Next.js Route Handlers, PostgreSQL, Prisma ORM | API chấm điểm, kiểm tra quyền mở khóa Node, lưu tiến độ & FSRS. |
-| **Authentication** | Better Auth (Google OAuth 2.0) | Đăng nhập một chạm bằng Google, đồng bộ `userId` với Creem qua `@creem_io/better-auth`. |
-| **Payment (MoR)** | Creem (`@creem_io/nextjs`, Webhook HMAC-SHA256) | Thu phí gói tháng (Subscription) và mở khóa lẻ từng tuyến (One-time), tự động xử lý thuế quốc tế. |
+| **Authentication** | Better Auth backend; Google OAuth qua adapter nền tảng | Web dùng phiên HttpOnly; native dùng system browser và PKCE theo tài liệu 38. Chi tiết trao đổi phiên native còn là cổng triển khai. |
+| **Payment (web)** | Creem (`@creem_io/nextjs`, Webhook HMAC-SHA256) | Tích hợp web v1.0; target iOS/Android dùng luồng mua phù hợp chính sách store và entitlement backend chung theo tài liệu 10/38. |
 | **Spaced Repetition** | `ts-fsrs` | Lập lịch ôn tập từ vựng/thanh điệu cá nhân hóa theo kết quả làm bài. |
 | **Audio & CDN** | API TTS NVIDIA (tạo trước, chuẩn hóa tệp âm thanh) + Cloudflare R2 | Tạo giọng đọc cho cụm hội thoại và từng câu theo manifest; chọn và kiểm tra giọng Bắc trước khi sản xuất, phát lại từ CDN. |
 
@@ -42,7 +42,7 @@ Người dùng **không thể nhảy cóc** mở khóa Node con nếu chưa đ�
 - Điểm Node tính bằng tổng điểm thực đạt trên các slide có chấm điểm chia cho tổng điểm tối đa của Node đó.
 - Backend kiểm tra điều kiện `UserNodeProgress.bestScorePct >= MapNode.passThresholdPct` trước khi cho phép mở khóa `childNodes`.
 
-### 3.3. Mô hình Thu phí & Giới hạn Quota Hàng tháng (Creem Payment)
+### 3.3. Mô hình Thu phí & Giới hạn Quota Hàng tháng (Creem web v1.0)
 Kết hợp **Freemium + Subscription + One-time Arc Purchase**:
 1. **Free Tier:** Mở khóa toàn bộ **Layer 1** của các tuyến (để người học trải nghiệm bản đồ, nhân vật vector, biểu đồ thanh điệu).
 2. **Pro Subscription (Hàng tháng qua Creem):**
@@ -77,6 +77,6 @@ Các số dưới đây là mục tiêu curriculum theo CSV 07/matrix 04, không
 Ngôn ngữ hỗ trợ ZH/zh cần migration, bản địa hóa, validation và kiểm thử runtime trước phát hành. Không đổi contract quyền/FSRS/graph khi biên soạn. Tham chiếu 06, 07, 13b và 26.
 
 
-## Cross-platform synchronization draft — pending audit
+## Cross-platform documentation draft — audited for merge; implementation gates open
 
 Cross-platform target: document 36. Next.js web and single API backend; React/Vite/Capacitor mobile shells, pnpm shared packages. Existing Creem-only descriptions are legacy web integration; target multi-provider entitlement rules are owned by 10. Native authentication and billing boundaries: 38. Backend authorization and learning invariants remain unchanged.

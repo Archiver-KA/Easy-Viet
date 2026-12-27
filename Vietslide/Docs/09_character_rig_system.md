@@ -85,6 +85,6 @@ Tất cả trang phục đều tuân thủ bảng màu Brand Tokens trong `05_De
 > `4. Export clean modular sub-components so we can add new outfits without redrawing faces or heads.`
 
 
-## Cross-platform synchronization draft — pending audit
+## Cross-platform documentation draft — audited for merge; implementation gates open
 
 Group depth inherited by child rig components without accumulation; see 17. Preserve existing rig semantics.

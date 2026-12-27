@@ -263,6 +263,10 @@ model PaymentEvent {
 }
 
 
-Cross-platform synchronization draft — pending audit
-
-Target schema requirements (I1/I3/L3): retain legacy Creem identifiers and links; provider-neutral purchase identity unique within provider; one purchase binds to one account; event uniqueness (provider,eventId); verified provider subscription records distinct from the single effective entitlement. No parallel entitlement authority. Existing physical schema is legacy; migration, plan ordering and cycle semantics must be audited before multi-provider implementation. Document 10 owns transitions.
+// Cross-platform target requirements (I1/I3/L3), not part of this legacy Prisma schema:
+// Retain legacy Creem identifiers and links; identify purchases uniquely within a
+// provider; bind each purchase to one account; deduplicate events by provider and
+// eventId; separate verified provider subscriptions from one effective entitlement.
+// No parallel entitlement authority. A reviewed migration and matching runtime
+// types are required before enabling multi-provider billing. Document 10 owns
+// transitions; plan ordering and cycle semantics remain implementation gates.

@@ -49,6 +49,6 @@ Tài liệu này quy định chuẩn mực đồ họa Vector cho toàn bộ 15+
 > *4. Set responsive `viewBox="0 0 800 450"` and output clean, valid SVG/TSX."*
 
 
-## Cross-platform synchronization draft — pending audit
+## Cross-platform documentation draft — audited for merge; implementation gates open
 
 Logical scene 800 × 450; adaptive viewport and accessibility policy owned by 37. No forced rotation or reflow of authored scene components.

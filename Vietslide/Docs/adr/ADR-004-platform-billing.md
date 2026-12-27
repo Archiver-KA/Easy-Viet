@@ -1,5 +1,5 @@
 # ADR-004 — Platform billing and effective entitlement
-Status: accepted decisions; synchronization pending audit.
+Status: accepted decisions; documentation consistency reviewed; implementation gates open.
 Decision IDs: D1–D5, I1–I6, L1–L3, K4.
 Context: native and web purchases must converge on one backend entitlement without quota duplication.
 Decision: Creem web; Apple/Google billing subject to applicable policy; RevenueCat candidate only. Provider-neutral purchase identity retaining Creem links; verified provider events unique by (provider,eventId), atomic and stale-safe. Retain valid effective subscription; otherwise highest-benefit active plan with stable ID tie-break. No stacked quota or provider-switch reset. Reject automatic grant on conflicting account binding; reconcile without deleting learning progress.

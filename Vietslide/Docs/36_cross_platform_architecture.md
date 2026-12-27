@@ -1,5 +1,5 @@
 # 36. Cross-platform architecture
-Status: approved decisions; draft pending audit and synchronization with existing specifications.
+Status: approved decisions; documentation consistency reviewed; implementation gates open.
 
 A1–A5: Next.js App Router web and one Next.js API backend; React/Vite/Capacitor mobile shells for iOS and Android; pnpm workspace; shared core, renderer and UI; online-first asset cache. Platform shells remain separate.
 J1/J6: shared packages must not import Next.js, Vite or Capacitor runtime. One versioned API contract and runtime validator. Shells inject platform adapters. Backend alone authorizes progress, mastery, entitlement and quota. No duplicated business logic or platform-specific curriculum. Server-only code and secrets must not enter mobile bundles.

@@ -230,6 +230,6 @@ export interface MapNodeDbFields {
   releasePhase?: "v1.0" | "v1.1" | "v2.0" | null; // đồng bộ với 07_Master_Curriculum_Nodes_A1_to_C2.csv
 }
 
-/* Cross-platform synchronization draft — pending audit
+/* Cross-platform documentation draft — audited for merge; implementation gates open
 Canonical types must be generated from or checked against one runtime schema; no duplicate platform contracts. Existing types are not expanded until audited schema changes are approved. See 17 and 36.
 */

@@ -1,5 +1,5 @@
 # 37. Adaptive viewport policy
-Status: approved decisions; draft pending audit. Document 17 is authority for projection schema and math; physical schema audit pending.
+Status: approved decisions; documentation consistency reviewed; implementation gates open. Document 17 is authority for projection schema and math; physical schema audit pending.
 
 B2–B7: logical viewport 800 × 450; layered 2.5D, parallax and affine transforms for visual scenes; instructional manipulation slides remain 2D. SceneManager alone owns camera. Depth independent of zIndex. SVG canonical with generated textures.
 C1–C9: landscape/desktop full-scene contain without cropping required content; portrait focus camera, pan/zoom and overview fallback. Portrait means available render width < height (G6). Both orientations supported without forced rotation. Author supplies focus ID and bounds; background overscan permitted without extending hotspot bounds. Tap focus, drag pan, pinch zoom; screen-space overlays may anchor to projected world objects. Resize preserves learning state and valid focus. Accessible alternative controls mandatory.

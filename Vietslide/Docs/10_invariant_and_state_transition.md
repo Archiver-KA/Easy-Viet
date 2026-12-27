@@ -97,7 +97,7 @@ UnlockNode(user, node N):
 
 ---
 
-## 2. Monthly Node Quota
+## 2. Monthly Node Quota (legacy Creem contract)
 
 ### 2.1. Bất biến (Invariant)
 
@@ -156,14 +156,16 @@ UnlockNode(user, node N):
 
 | Mã | Invariant | Mô tả |
 |----|-----------|-------|
-| PW-01 | Xác thực `creem-signature` (HMAC-SHA256 trên raw body) **trước** xử lý nghiệp vụ | Chấp nhận request chưa verify signature. |
+| PW-01 | Xác thực `creem-signature` (HMAC-SHA256 trên raw body) **trước** xử lý nghiệp vụ | Từ chối request chưa verify signature. |
 | PW-02 | `evt_id` chống xử lý trùng đồng thời | Mỗi sự kiện chỉ xử lý một lần; `PaymentEvent.id = evt_id` là unique. |
-| PW-03 | Ghi `PaymentEvent` và cập nhật entitlement trong **cùng transaction atomic** | Không xảy ra tình trạng ghi event nhưng không cập nhật entitlement (hoặc ngược lại). |
-| PW-04 | Sự kiện cũ không được ghi đè trạng thái mới hơn | Nếu `processedAt` của event mới >= event cũ đã xử lý, bỏ qua event cũ đi kèm retry. |
+| PW-03 | Ghi `PaymentEvent` và mọi cập nhật entitlement/quota hợp lệ trong **cùng transaction atomic** | Không cập nhật một phần khi transaction lỗi; sự kiện trùng hoặc cũ không được cấp lại quyền. |
+| PW-04 | Sự kiện cũ không được ghi đè trạng thái mới hơn | So sánh kỳ hiệu lực/phiên bản đã xác minh từ nhà cung cấp với trạng thái hiện hành; `processedAt` chỉ là thời điểm hệ thống xử lý, không dùng làm thứ tự sự kiện. |
 | PW-05 | Webhook retry không được reset quota nhiều lần | Dùng idempotency theo `evt_id`; chỉ reset `nodesUnlockedThisCycle` khi xác nhận cycle mới thực sự thay đổi. |
 | PW-06 | Không bao giờ tin trạng thái subscription từ client | Chỉ tin webhook từ Creem đã verify signature. |
 
 ### 3.2. State Transition — PaymentEvent Processing
+
+`PROCESS`, cycle check and conditional quota reset below all occur before the same transaction commits.
 
 ```
                           +---------------------+
@@ -188,25 +190,12 @@ UnlockNode(user, node N):
                         v                    v
                   +-------------+      +---------------------+
                   |   SKIP      |      |   PROCESS (atomic)  |
-                  |   (không    |      | Ghi PaymentEvent +  |
-                  |    làm gì)  |      | cập nhật entitlement|
-                  +-------------+      | trong 1 transaction |
+                  |   (không    |      | Kiểm kỳ hiệu lực;   |
+                  |    làm gì)  |      | ghi PaymentEvent +  |
+                  +-------------+      | cập nhật entitlement|
+                                       | và reset quota nếu  |
+                                       | có kỳ mới; commit   |
                                        +---------------------+
-                                                 |
-                                                 v (check subscription period)
-                                       +---------------------+
-                                       |   NEW CYCLE?        |
-                                       | currentPeriod thay  |
-                                       | đổi?                |
-                                       +---------------------+
-                                              /       \
-                                            Yes       No
-                                            |         |
-                                            v         v
-                                  +----------------+  +----------------+
-                                  | Reset quota = 0|  | Giữ nguyên     |
-                                  | nodesUnlocked  |  | nodesUnlocked  |
-                                  +----------------+  +----------------+
 ```
 
 | Bước | Đầu vào | Điều kiện | Hành động | Đầu ra |
@@ -215,8 +204,8 @@ UnlockNode(user, node N):
 | | | Sai signature | Từ chối (401) | Lỗi |
 | **2. Idempotency** | `evt_id` | Đã tồn tại trong `PaymentEvent` | Bỏ qua | `DUPLICATE` → SKIP |
 | | | Chưa tồn tại | Tiếp tục | `PROCESS` |
-| **3. Atomic TX** | Payload sự kiện | Transaction mở | Ghi `PaymentEvent(id=evt_id, …)` + cập nhật `SubscriptionEntitlement` trong cùng TX | Thành công hoặc rollback |
-| **4. Cycle check** | `subscription.paid` | `currentPeriodStart/End` thay đổi | `nodesUnlockedThisCycle = 0` | Cycle mới |
+| **3. Atomic TX** | Payload sự kiện | Transaction mở | Kiểm tra kỳ hiệu lực, ghi `PaymentEvent(id=evt_id, …)`, cập nhật entitlement và reset quota nếu có kỳ mới trong cùng TX | Thành công hoặc rollback |
+| **4. Cycle check** | `subscription.paid` | Kỳ mới được xác minh và `currentPeriodStart/End` thay đổi trong TX | `nodesUnlockedThisCycle = 0` trong cùng TX | Cycle mới |
 | | | Cycle không đổi | Không reset | Không đổi |
 
 ---
@@ -266,6 +255,6 @@ Nếu bất kỳ bước nào trong transaction thất bại → rollback toàn 
 
 *Tài liệu này được sinh từ báo cáo audit GitHub (F-01 → F-10) và đồng bộ với các tệp đặc tả tại `C:\Vietslide\Docs\`. Nếu bản mã nguồn triển khai thay đổi, cần cập nhật lại bảng invariant này để giữ tính nhất quán.*
 
-## Cross-platform synchronization draft — pending audit
+## Cross-platform documentation draft — audited for merge; implementation gates open
 
-Target multi-provider invariants (I1–I6, L1–L3): legacy Creem-only PW/MQ event-source rules apply to Creem adapter, not exclusively to all providers. Verify provider events before business effects; unique (provider,eventId), atomic event + entitlement update, reject stale events. Backend selects one effective subscription: retain current while valid, otherwise highest-benefit active plan with stable ID tie-break; no quota stacking. Provider switch alone never resets consumption; reset only on backend-confirmed valid new effective cycle. Restore requires verified purchase and account binding; reject automatic grant if bound elsewhere, require reconciliation. Refund/revoke reconciles entitlement without deleting progress. Plan benefit ordering, ID ordering and exact cycle boundaries remain blocking specifications; do not implement multi-provider billing until resolved. Existing mastery and unlock invariants unchanged.
+Target multi-provider invariants (I1–I6, L1–L3): sections 2–3 and the existing Creem diagrams describe the legacy web adapter, not all providers. Verify provider events before business effects; unique (provider,eventId), atomic event + entitlement + conditional quota update, reject stale events by verified provider period/version rather than local processing time. Backend selects one effective subscription: retain current while valid, otherwise highest-benefit active plan with stable ID tie-break; no quota stacking. Provider switch alone never resets consumption; reset only on backend-confirmed valid new effective cycle. Restore requires verified purchase and account binding; reject automatic grant if bound elsewhere, require reconciliation. Refund/revoke reconciles entitlement without deleting progress. Plan benefit ordering, ID ordering and exact cycle boundaries remain blocking specifications; do not implement multi-provider billing until resolved. Existing mastery and unlock invariants unchanged.

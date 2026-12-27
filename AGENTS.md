@@ -1,5 +1,5 @@
 # VietSlide repository governance
-Status: documentation synchronization pending audit; no application implementation authorized by this batch.
+Status: documentation consistency reviewed in document 42; implementation gates remain open.
 
 Read Vietslide/Docs/41_implementation_dependency_plan.md and the owning contract before editing. Follow approved decisions A–L and ADRs under Vietslide/Docs/adr/. Existing conflicting legacy specifications must be reconciled before implementation; stop on ambiguity or open gate.
 
