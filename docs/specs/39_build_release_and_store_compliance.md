@@ -20,3 +20,7 @@ the Vite, Capacitor, Android and Apple compatibility checks before mobile pins.
 
 Check the resolved peers, build and database integration before accepting this
 combination. This decision covers neither app store release nor cloud deployment.
+
+B3 local web approval · 2026-12-29. Pin ts-fsrs 6.0.1 in learning-core.
+Its Node >=24 requirement matches the pinned 24.22.3 runtime. B4 only
+exercises a local Creem event simulator, with no live API client.
