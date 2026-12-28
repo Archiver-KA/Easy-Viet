@@ -7,3 +7,7 @@ Designated authority: 01 system; 02 persistence; 03/03b curriculum/types; 10 dom
 Batches 01–05 added documents 36–41, ADRs and AGENTS.md, and appended synchronization amendments to legacy specifications. Projection/payment requirements were transferred to designated owners. Documentation boundary audit is recorded in 42. Physical schemas, provider-neutral state diagrams and implementation gates remain unresolved; no claim of implementation acceptance.
 
 ADR-006 and `docs/workspace-layout.md` select the repository directory boundaries and move existing authoring data without changing JSON bytes. This layout does not close the dependency, schema, billing, renderer or release gates above.
+
+2026-12-29 · B0–B2 web/API only. Follow the split GATE-01 in 39. Web OAuth,
+profile, catalogue and FREE learning use local PostgreSQL above the PR 9 baseline.
+Native exchange, release assets, billing and public deployment remain gated.
