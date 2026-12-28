@@ -2,5 +2,15 @@
   "name": "@easy-viet/ui",
   "version": "0.0.0",
   "private": true,
-  "type": "module"
+  "type": "module",
+  "peerDependencies": {
+    "react": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "react": "19.3.1"
+  },
+  "exports": {
+    "./*": "./src/*"
+  }
 }
