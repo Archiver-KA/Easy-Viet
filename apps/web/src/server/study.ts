@@ -1,5 +1,5 @@
 import { bookmarkInput, calendarInput, reviewInput, check } from '@easy-viet/contracts'
-import { schedule } from '@easy-viet/learning-core'
+import { schedule, studyMetrics } from '@easy-viet/learning-core'
 import { ApiError, type Tx } from './http'
 import { published } from './learning'
 
@@ -58,30 +58,29 @@ export async function review(tx: Tx, userId: string, raw: unknown) {
 
 export async function dashboard(tx: Tx, userId: string, params: URLSearchParams) {
   const { tz, month } = calendarInput(params)
-  const zones = await tx.$queryRaw<
-    { name: string }[]
-  >`SELECT name FROM pg_timezone_names WHERE name=${tz}`
+  const zones = await tx.$queryRaw<{ today: string }[]>`
+    SELECT to_char(statement_timestamp() AT TIME ZONE name,'YYYY-MM-DD') AS today
+    FROM pg_timezone_names WHERE name=${tz}`
   check(zones.length === 1)
-  // Read successful session boundaries, not HTTP calls, as completed sessions.
-  // Timestamp(3) values in this schema are stored in UTC.
-  const days = await tx.$queryRaw`
- WITH activity AS (
-  SELECT s."submittedAt" AS stamp, 'study' AS kind,
-    (s."slideId" LIKE '%-S06' AND s.correct IS NOT FALSE)::int AS completed
-  FROM easy_viet."LearningSubmission" s
-  JOIN easy_viet."LearningAttempt" a ON a.id=s."attemptId"
-  JOIN easy_viet."UserNodeProgress" p ON p.id=a."progressId"
-  WHERE p."userId"=${userId}
-  UNION ALL SELECT r."reviewedAt",'review',0 FROM easy_viet."CardReview" r
-  JOIN easy_viet."UserVocabCard" c ON c.id=r."cardId" WHERE c."userId"=${userId}
-  UNION ALL SELECT "dueDate",'due',0 FROM easy_viet."UserVocabCard" WHERE "userId"=${userId}
- ), local_days AS (
-  SELECT to_char(stamp AT TIME ZONE 'UTC' AT TIME ZONE ${tz},'YYYY-MM-DD') AS day,kind,completed FROM activity
- )
- SELECT day, sum(completed)::int AS sessions, bool_or(kind='study') AS studied,
-   (count(*) FILTER (WHERE kind='review'))::int AS reviewed,
-   (count(*) FILTER (WHERE kind='due'))::int AS scheduled
- FROM local_days WHERE left(day,7)=${month} GROUP BY day ORDER BY day`
+  const activity = await tx.$queryRaw<Parameters<typeof studyMetrics>[0]>`
+   WITH activity AS (
+    SELECT s."submittedAt" AS stamp,'study' AS kind,
+     (s."slideId" LIKE '%-S06' AND s.correct IS NOT FALSE) AS completed,
+     a.number=1 AS first
+    FROM easy_viet."LearningSubmission" s
+    JOIN easy_viet."LearningAttempt" a ON a.id=s."attemptId"
+    JOIN easy_viet."UserNodeProgress" p ON p.id=a."progressId"
+    WHERE p."userId"=${userId} AND s."submittedAt" IS NOT NULL
+    UNION ALL SELECT r."reviewedAt",'review',false,r.revision=0 FROM easy_viet."CardReview" r
+    JOIN easy_viet."UserVocabCard" c ON c.id=r."cardId" WHERE c."userId"=${userId}
+    UNION ALL SELECT "dueDate",'due',false,false FROM easy_viet."UserVocabCard" WHERE "userId"=${userId}
+   ), localized AS (
+    SELECT *, (stamp AT TIME ZONE 'UTC' AT TIME ZONE ${tz})::date AS local_date FROM activity
+   )
+   SELECT stamp,kind,completed,first,to_char(local_date,'YYYY-MM-DD') AS day,
+     local_date::timestamp AT TIME ZONE ${tz} AS midnight
+   FROM localized ORDER BY stamp`
+  const metrics = studyMetrics(activity, zones[0].today, month)
   const saved = await tx.savedNode.findMany({
     where: { userId, node: published },
     orderBy: { nodeId: 'asc' },
@@ -103,5 +102,5 @@ export async function dashboard(tx: Tx, userId: string, params: URLSearchParams)
     ...(dueCount ? [{ kind: 'review', count: dueCount }] : []),
     ...progress.filter((p) => p.runs.length).map((p) => ({ kind: 'resume', nodeId: p.nodeId })),
   ]
-  return { month, timeZone: tz, days, saved, progress, dueCount, notifications }
+  return { month, timeZone: tz, ...metrics, saved, progress, dueCount, notifications }
 }

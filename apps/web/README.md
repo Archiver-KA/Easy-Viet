@@ -110,7 +110,10 @@ the original fixture when reconciling. No automatic reassignment or replay.
 - [x] B3 card creation on completed nodes, due queue and serialized FSRS reviews.
 - [x] B4 simulated checkout, signature verification, receipt deduplication, ownership, entitlement, quota and arc bypass.
 - [x] B4 verification of mastery and current access on both open and submission.
-- [ ] XP, minutes and streak calculations await approved rules.
+- [x] The dashboard derives xpTotal, streakDays, studyMinutes, monthXp,
+  monthStudyMinutes and daily xp/studyMinutes per spec 10. Minutes are
+  estimated from accepted events up to 120 seconds apart. Time in the
+  background cannot be distinguished within a short interval.
 - [ ] Production vocabulary, IPA and audio publication. The publish-ready check rejects all 4,535 entries. Tests use isolated data.
 - [ ] Live checkout, provider validation, operational reconciliation and native billing. No real payments or provider requests.
 - [ ] Hosted migrations, production OAuth callback, UI integration and native device tests. Only the local web API is covered here.
