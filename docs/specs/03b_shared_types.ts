@@ -84,6 +84,10 @@ export interface User {
 }
 
 export interface Account {
+  idToken?: string | null;
+  password?: null; // Adapter-only column constrained to NULL
+  scope?: string | null;
+  refreshTokenExpiresAt?: Date | null;
   id: string;                 // cuid()
   userId: string;
   accountId: string;
@@ -129,6 +133,7 @@ export interface StoryArc {
 }
 
 export interface UserNodeProgress {
+  runs: string[]; // LearningAttempt IDs
   id: string;                 // cuid()
   userId: string;
   nodeId: string;
@@ -233,3 +238,6 @@ export interface MapNodeDbFields {
 /* Cross-platform documentation draft — audited for merge; implementation gates open
 Canonical types must be generated from or checked against one runtime schema; no duplicate platform contracts. Existing types are not expanded until audited schema changes are approved. See 17 and 36.
 */
+
+// B1/B2 local DB-only records use the generated Prisma types. OAuth state,
+// receipts and correct answers must never become fields on a public API DTO.

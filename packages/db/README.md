@@ -1,11 +1,11 @@
 # Easy Viet • private PostgreSQL
 
 [Spec 02](../../docs/specs/02_database_schema.txt) owns the models. The checked-in
-Prisma schema is generated from its first three sections. The SQL migration adds
-constraints, invoker triggers and private access controls. The approved scope
-covers nine models. Billing, OAuth/session exchange, HTTP endpoints, content
-imports and production credentials remain outside this change. No workspace
-runtime package is installed.
+Prisma schema projects the approved models, excluding billing. The original
+nine models are deployed. The local B1/B2 migration adds three private models
+for OAuth verification, attempts and submissions. The adapter expects an
+Account.password field. A database check enforces NULL for Google-only login.
+Follow apps/web/README.md to reproduce the server integration.
 
 ## Easy-Viet on Supabase
 
@@ -27,8 +27,8 @@ covering indexes at INFO level. No indexes were added outside this migration.
 
 ## Reproduce on a disposable local database
 
-Tested with Node 24.22.3, pnpm 11.25.0, PostgreSQL 17.12 and an isolated Prisma
-CLI 6.19.3. The CLI version records the test tool, not a runtime selection.
+Tested with Node 24.22.3, pnpm 11.25.0, PostgreSQL 17.12 and Prisma CLI
+6.19.3 pinned in this package.
 Use an empty local database owned by the migration user. Set PGHOST, PGPORT,
 PGUSER and PGDATABASE to that database for psql. Set DATABASE_URL for Prisma to
 the same local database with schema=easy_viet. Keep credentials out of Git.

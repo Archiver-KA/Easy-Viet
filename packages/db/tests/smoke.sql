@@ -12,8 +12,8 @@ BEGIN
   SELECT array_agg(relname::text ORDER BY relname::text COLLATE "C") INTO tables
   FROM pg_class WHERE relnamespace = 'easy_viet'::regnamespace AND relkind IN ('r','p')
     AND relname <> '_prisma_migrations';
-  ASSERT tables IS NOT DISTINCT FROM ARRAY['Account','LessonSlide','MapNode','Session',
-    'StoryArc','User','UserNodeProgress','UserVocabCard','VocabItem'], 'Unexpected table set';
+  ASSERT tables IS NOT DISTINCT FROM ARRAY['Account','LearningAttempt','LearningSubmission','LessonSlide','MapNode','Session',
+    'StoryArc','User','UserNodeProgress','UserVocabCard','Verification','VocabItem'], 'Unexpected table set';
   ASSERT NOT EXISTS (SELECT FROM pg_policies WHERE schemaname = 'easy_viet');
   ASSERT NOT EXISTS (SELECT FROM pg_proc WHERE pronamespace = 'easy_viet'::regnamespace
                      AND (prosecdef OR EXISTS (SELECT FROM aclexplode(coalesce(proacl, acldefault('f', proowner)))
