@@ -258,3 +258,12 @@ Nếu bất kỳ bước nào trong transaction thất bại → rollback toàn 
 ## Cross-platform documentation draft — audited for merge; implementation gates open
 
 Target multi-provider invariants (I1–I6, L1–L3): sections 2–3 and the existing Creem diagrams describe the legacy web adapter, not all providers. Verify provider events before business effects; unique (provider,eventId), atomic event + entitlement + conditional quota update, reject stale events by verified provider period/version rather than local processing time. Backend selects one effective subscription: retain current while valid, otherwise highest-benefit active plan with stable ID tie-break; no quota stacking. Provider switch alone never resets consumption; reset only on backend-confirmed valid new effective cycle. Restore requires verified purchase and account binding; reject automatic grant if bound elsewhere, require reconciliation. Refund/revoke reconciles entitlement without deleting progress. Plan benefit ordering, ID ordering and exact cycle boundaries remain blocking specifications; do not implement multi-provider billing until resolved. Existing mastery and unlock invariants unchanged.
+
+### MG-03 — lưu phần trăm trong PostgreSQL cục bộ (2026-12-28)
+
+Giữ kiểu Int theo 02. Với điểm hợp lệ từ 0 đến maxScore và maxScore dương,
+lưu floor(bestScore × 100 / maxScore). Nhân ở độ rộng bigint trước khi chia.
+59/80 lưu 73, không đạt ngưỡng 74. So sánh số nguyên này với passThresholdPct
+không làm thay đổi kết quả đạt so với tỷ lệ thực vì ngưỡng là số nguyên.
+Cơ sở dữ liệu tính lại snapshot khi đổi điểm, ngưỡng hoặc điểm tối đa.
+Đây không phải là quyền cho client nộp điểm hay tự mở khóa node.

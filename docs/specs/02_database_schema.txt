@@ -146,6 +146,7 @@ model MapNode {
   children     MapNode[]          @relation("NodeHierarchy")
   slides       LessonSlide[]
   userProgress UserNodeProgress[]
+  introducedVocab VocabItem[] @relation("VocabIntroduction")
 }
 
 model LessonSlide {
@@ -270,3 +271,11 @@ model PaymentEvent {
 // No parallel entitlement authority. A reviewed migration and matching runtime
 // types are required before enabling multi-provider billing. Document 10 owns
 // transitions; plan ordering and cycle semantics remain implementation gates.
+
+// Local PostgreSQL scope approved 2026-12-28 (documents 41–42).
+// packages/db/project-schema.mjs projects sections 1–3 into schema easy_viet.
+// Exclude SubscriptionStatus, sections 4+ and relations to their models. Keep
+// StoryArc.creemProductId as the existing nullable field. introducedVocab is
+// the Prisma inverse of VocabItem.introducedInNode and adds no physical column.
+// The local migration owns SQL-only constraints and private access controls.
+// No seed, service API, cloud deployment or payment authority is approved here.
