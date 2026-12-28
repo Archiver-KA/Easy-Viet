@@ -1,4 +1,4 @@
-# Easy Việt — Kho từ vựng — giai đoạn từ và IPA
+# Easy Viet — Kho từ vựng — giai đoạn từ và IPA
 
 **Ngày:** 2026-12-26. **Trạng thái:** đủ chỉ tiêu hình thức từ/cụm từ và IPA nháp Bắc và Nam; chưa nghiệm thu ngôn ngữ, chưa seed, chưa publish. Dừng toàn bộ tạo audio; không mở lại trong giai đoạn này. Chương trình 50 node, 4.535 mục từ mới theo CSV 07 đã duyệt. Kho thực tế tại [27_vocabulary_catalog.csv](../../content/sources/27_vocabulary_catalog.csv). Không tạo hàng giữ chỗ để đạt số lượng.
 

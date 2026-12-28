@@ -1,4 +1,4 @@
-# Danh sách tuyến (Arc) chính thức — Easy Việt
+# Danh sách tuyến (Arc) chính thức — Easy Viet
 
 CSV 07 là nguồn có thẩm quyền về danh tính node, quan hệ và arc. Danh sách 11 arc dưới đây là bản đối chiếu dẫn xuất (9 tuyến chủ đề + nhập môn + tổng kiểm tra). Không thêm arc/node để khớp mô tả cũ.
 

@@ -1,7 +1,7 @@
 # 16. Exploration Engine Architecture
 
 **Status:** Proposed technical contract  
-**Scope:** Interactive geographic and nested-scene exploration for VietSlide  
+**Scope:** Interactive geographic and nested-scene exploration for Easy Viet
 **Related documents:** 01 System Architecture, 03 Node Graph and Slide Schema, 03b Shared Types, 05 Design Style Guide, 10 Invariants and State Transitions, 12 Curriculum Mapping
 
 ## 1. Purpose

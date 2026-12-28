@@ -1,4 +1,4 @@
-# Master CEFR Curriculum Blueprint (Pre-A1 $\rightarrow$ C2) — Easy Việt
+# Master CEFR Curriculum Blueprint (Pre-A1 $\rightarrow$ C2) — Easy Viet
 
 Tài liệu quy hoạch tổng thể toàn bộ giáo trình Tiếng Việt cho người nước ngoài theo chuẩn **Khung năng lực tiếng Việt 6 bậc (Thông tư 17/2015/TT-BGDĐT)** tương thích **CEFR (A1–C2)**, bổ sung Module Nhập môn Ngữ âm (Pre-A1), Đời sống hiện đại và các bài kiểm tra chuyển bậc (Milestone Boss Nodes).
 

@@ -1,4 +1,4 @@
-# Easy Việt — Giáo án chi tiết 50 MapNode (bản biên soạn 1.0)
+# Easy Viet — Giáo án chi tiết 50 MapNode (bản biên soạn 1.0)
 
 **Trạng thái:** Phương án sư phạm được chủ dự án duyệt; syllabus chi tiết cấp node và kế hoạch phiên học. Chưa phải slide JSON, audio, asset hoặc danh mục từ vựng đã nghiệm thu; không seed/publish từ tài liệu này. Ngày 2026-12-26.
 

@@ -71,7 +71,7 @@ On pause, the curve freezes at the current playback position. On seek, the curve
 
 ## 6. Visual presentation
 
-Render the curve in a consistent coordinate system with labeled time and pitch axes where appropriate. The six tones must be distinguishable through more than color alone: use contour shape, labels, and accessible text. Keep the curve visually consistent with the VietSlide design system. Do not use color as the only carrier of meaning.
+Render the curve in a consistent coordinate system with labeled time and pitch axes where appropriate. The six tones must be distinguishable through more than color alone: use contour shape, labels, and accessible text. Keep the curve visually consistent with the Easy Viet design system. Do not use color as the only carrier of meaning.
 
 A simplified contour is an explanatory abstraction. Vietnamese tone realization varies with speaker, dialect, syllable context, phonation, and speaking style. The content must not claim that a single idealized curve fully describes all valid productions.
 

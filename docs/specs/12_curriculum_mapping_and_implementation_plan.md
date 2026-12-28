@@ -1,4 +1,4 @@
-# Easy Việt — Kế hoạch mapping curriculum, đồng bộ 2026-12-26
+# Easy Viet — Kế hoạch mapping curriculum, đồng bộ 2026-12-26
 
 ## Phạm vi đã phê duyệt
 - Giữ nguyên 50 node và 11 arc. CSV 07 là nguồn graph và chỉ tiêu từ; matrix 04 là kế hoạch phiên/slide/asset; 13b là syllabus chi tiết cấp node, 13 là chỉ mục MVP; 26 là chuẩn năng lực.

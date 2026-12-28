@@ -1,4 +1,4 @@
-# Easy Việt workspace
+# Easy Viet
 
 This repository uses one pnpm workspace for the web backend, mobile shell, shared packages, authored lessons, and production tools. The platform directories are scaffolds; framework dependencies and runtime contracts remain gated by the architecture specifications.
 

@@ -1,4 +1,4 @@
-# Easy Việt — kế hoạch sản xuất giáo trình chi tiết
+# Easy Viet — kế hoạch sản xuất giáo trình chi tiết
 
 ## Phạm vi và nguồn dữ liệu
 

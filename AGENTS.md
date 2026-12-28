@@ -1,4 +1,4 @@
-# VietSlide repository governance
+# Easy Viet repository governance
 Status: documentation consistency reviewed in document 42; implementation gates remain open.
 
 Read docs/specs/41_implementation_dependency_plan.md and the owning contract before editing. Follow approved decisions A–L and ADRs under docs/adr/. Existing conflicting legacy specifications must be reconciled before implementation; stop on ambiguity or open gate.

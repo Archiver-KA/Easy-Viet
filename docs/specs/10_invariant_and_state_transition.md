@@ -1,6 +1,6 @@
 # Bảng Invariant & State Transition — Mastery Gate, Monthly Quota, Payment Webhook
 
-Tài liệu này định nghĩa các **invariant** (bất biến luôn đúng) và **state transition** (chuyển trạng thái) cho ba vùng kiểm soát cốt lõi của VietSlide:
+Tài liệu này định nghĩa các **invariant** (bất biến luôn đúng) và **state transition** (chuyển trạng thái) cho ba vùng kiểm soát cốt lõi của Easy Viet:
 
 1. **Mastery Gate** — mở khóa node con.
 2. **Monthly Node Quota** — giới hạn số node mới mỗi tháng (gói hạn mức).
@@ -253,7 +253,7 @@ Nếu bất kỳ bước nào trong transaction thất bại → rollback toàn 
 
 ---
 
-*Tài liệu này được sinh từ báo cáo audit GitHub (F-01 → F-10) và đồng bộ với các tệp đặc tả tại `C:\Vietslide\Docs\`. Nếu bản mã nguồn triển khai thay đổi, cần cập nhật lại bảng invariant này để giữ tính nhất quán.*
+*Tài liệu này được sinh từ báo cáo audit GitHub (F-01 → F-10) và đồng bộ với các tệp đặc tả tại `docs/specs/`. Nếu bản mã nguồn triển khai thay đổi, cần cập nhật lại bảng invariant này để giữ tính nhất quán.*
 
 ## Cross-platform documentation draft — audited for merge; implementation gates open
 

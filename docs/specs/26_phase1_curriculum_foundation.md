@@ -1,4 +1,4 @@
-# Easy Việt — Phase 1: Curriculum Foundation
+# Easy Viet — Phase 1: Curriculum Foundation
 
 - **Tài liệu:** `26_phase1_curriculum_foundation.md`
 - **Phiên bản:** 1.0-draft

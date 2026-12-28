@@ -1,4 +1,4 @@
-# Easy Việt — Syllabus v1.0 (19 node)
+# Easy Viet — Syllabus v1.0 (19 node)
 
 Bản chỉ mục dẫn xuất từ CSV 07 và syllabus đầy đủ 13b, không sao chép nội dung để tránh lệch. Tổng 19 node, 170 phiên, 1.360 mục từ mới theo mục tiêu, 1.020 slide kế hoạch. Chưa có asset/slide/locale hoàn chỉnh.
 

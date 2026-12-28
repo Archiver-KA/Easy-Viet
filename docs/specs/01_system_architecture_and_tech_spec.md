@@ -1,10 +1,10 @@
 # System Architecture & Technical Specification (v1.0 MVP + Roadmap)
-**Dự án:** Easy Việt — Nền tảng học Tiếng Việt cho người nước ngoài theo hành trình bản đồ nhiều tầng (Travel Multi-Layer Slide-as-Code)
+**Dự án:** Easy Viet — Nền tảng học Tiếng Việt cho người nước ngoài theo hành trình bản đồ nhiều tầng (Travel Multi-Layer Slide-as-Code)
 
 ---
 
 ## 1. Tổng quan & Mục tiêu Sản phẩm
-Easy Việt biến việc học tiếng Việt thành một hành trình khám phá địa lý và văn hóa Việt Nam nhiều tầng (từ bản đồ tổng thể $\rightarrow$ thành phố $\rightarrow$ vật thể tương tác $\rightarrow$ quy trình & vùng nguyên liệu).
+Easy Viet biến việc học tiếng Việt thành một hành trình khám phá địa lý và văn hóa Việt Nam nhiều tầng (từ bản đồ tổng thể $\rightarrow$ thành phố $\rightarrow$ vật thể tương tác $\rightarrow$ quy trình & vùng nguyên liệu).
 
 - **Đối tượng người học (Source Languages):** Người Nhật (`ja`), người Hàn (`ko`), người nói tiếng Anh (`en`) và tiếng Trung (`zh`, hợp đồng nội dung được duyệt; chưa xác nhận tích hợp runtime). Giao diện và giải thích ngữ pháp hiển thị bằng ngôn ngữ gốc của người học; nội dung mục tiêu luôn là tiếng Việt chuẩn.
 - **Chuẩn năng lực:** Bám sát Khung năng lực tiếng Việt 6 bậc (Thông tư 17/2015/TT-BGDĐT), tương thích CEFR (`A1` $\rightarrow$ `C2`).
