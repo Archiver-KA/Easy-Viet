@@ -1,7 +1,8 @@
-# VietSlide repository governance
+# Easy Viet repository governance
 Status: documentation consistency reviewed in document 42; implementation gates remain open.
 
-Read Vietslide/Docs/41_implementation_dependency_plan.md and the owning contract before editing. Follow approved decisions A–L and ADRs under Vietslide/Docs/adr/. Existing conflicting legacy specifications must be reconciled before implementation; stop on ambiguity or open gate.
+Read docs/specs/41_implementation_dependency_plan.md and the owning contract before editing. Follow approved decisions A–L and ADRs under docs/adr/. Existing conflicting legacy specifications must be reconciled before implementation; stop on ambiguity or open gate.
+Read docs/workspace-layout.md for source ownership and package boundaries. Keep authored lesson JSON and its review hash together in the content pipeline.
 
 - One authority per state, lifecycle and schema. No duplicate domain logic across platforms.
 - Treat callers, provider events, renderer intents and external interactions as untrusted. Validate before effects; commit effects before external interactions where applicable. Preserve atomic backend authorization, entitlement and quota; reject stale completions.
