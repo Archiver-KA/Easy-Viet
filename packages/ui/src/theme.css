@@ -1,0 +1,72 @@
+/* Family accents in light mode are exclusively step 100 of the supplied palette.
+   Neutral ink, focus and structural surfaces stay separate from accents. */
+.ev {
+  color-scheme: light;
+  --ev-paper: #fff;
+  --ev-bg: #f3f5f7;
+  --ev-raised: #fff;
+  --ev-cell: #ebebef;
+  --ev-on-soft: #121217;
+  --ev-hint: #333;
+  --ev-preview-light: #fff;
+  --ev-preview-dark: #161618;
+  --ev-ink: #121217;
+  --ev-muted: #44444f;
+  --ev-inverse: #fff;
+  --ev-purple: #e2dafb;
+  --ev-green: #dff6ea;
+  --ev-blue: #dcf3ff;
+  --ev-red: #fdd8e1;
+  --ev-yellow: #fff3d6;
+  --ev-pink: #fdddf8;
+  --ev-orange: #ffe8e1;
+  --ev-selection: var(--ev-purple);
+  --ev-note: var(--ev-yellow);
+  --ev-active: var(--ev-purple);
+  --ev-active-ink: var(--ev-ink);
+  --ev-accent-ink: var(--ev-ink);
+  --ev-glass: rgb(255 255 255 / 82%);
+  --ev-shadow: 0 8px 24px #1d242f1a;
+  --ev-blur: 26px;
+  --ev-font: -apple-system, BlinkMacSystemFont, Inter, Roboto, 'Noto Sans', sans-serif;
+  --ev-title: clamp(1.65rem, 3vw, 2.25rem);
+  --ev-body: 1rem;
+  --ev-small: 0.86rem;
+  --ev-gap: clamp(12px, 1.5vw, 22px);
+  --ev-pad: clamp(16px, 4vw, 26px);
+  --ev-card: 36px;
+  --ev-inset: 24px;
+  --ev-pill: 999px;
+  --ev-target: 48px;
+  --ev-rail: 74px;
+  --ev-safe: env(safe-area-inset-bottom, 0px);
+  --ev-max: 1500px;
+  --ev-column: 32rem;
+}
+.ev[data-theme='dark'] {
+  color-scheme: dark;
+  --ev-bg: #000;
+  --ev-paper: #161618;
+  --ev-raised: #212123;
+  --ev-cell: #2c2b30;
+  --ev-ink: #fff;
+  --ev-muted: #d1d1db;
+  --ev-inverse: #000;
+  --ev-selection: #c6b8f7;
+  --ev-note: #ffda85;
+  --ev-active: #fff;
+  --ev-active-ink: #000;
+  --ev-glass: rgb(33 33 35 / 78%);
+  --ev-shadow: 0 8px 24px #0004;
+  --ev-purple: var(--ev-raised);
+  --ev-green: var(--ev-raised);
+  --ev-red: var(--ev-raised);
+  --ev-yellow: var(--ev-raised);
+  --ev-blue: var(--ev-raised);
+  --ev-orange: var(--ev-raised);
+  --ev-pink: var(--ev-raised);
+  --ev-accent-ink: var(--ev-selection);
+  --ev-success: #84deae;
+  --ev-retry: #f98ba6;
+  --ev-info: #70d1ff;
+}
