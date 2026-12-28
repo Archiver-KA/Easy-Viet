@@ -1,4 +1,4 @@
-// Spec 02 is authoritative. Only project the approved local subset, never billing.
+// Spec 02 is authoritative. Project approved local models. Exclude legacy payment declarations.
 import { readFileSync, writeFileSync } from "node:fs";
 import { strict as assert } from "node:assert";
 
@@ -6,6 +6,7 @@ const source = new URL("../../docs/specs/02_database_schema.txt", import.meta.ur
 const target = new URL("prisma/schema.prisma", import.meta.url);
 const models = [
   "User", "Account", "Session", "StoryArc", "MapNode", "LessonSlide",
+  "SavedNode", "CardReview", "BillingOwner", "BillingContract", "EffectiveAccess", "BillingEvent",
   "Verification", "LearningAttempt", "LearningSubmission",
   "UserNodeProgress", "VocabItem", "UserVocabCard",
 ];

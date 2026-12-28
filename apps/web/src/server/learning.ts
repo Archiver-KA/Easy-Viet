@@ -1,9 +1,10 @@
+import { authorizePro } from './membership'
 import { version, decode } from './content'
 import { answerInput, openInput, InvalidInput, type OpenInput } from '@easy-viet/contracts'
 import { advance } from '@easy-viet/learning-core'
 import { ApiError, type Tx } from './http'
 
-const published = { isPublished: true, releasePhase: 'v1.0', arc: { isPublished: true } } as const
+export const published = { isPublished: true, releasePhase: 'v1.0', arc: { isPublished: true } } as const
 const ordered = {
   orderBy: { orderIndex: 'asc' },
   select: {
@@ -68,7 +69,8 @@ async function eligible(tx: Tx, userId: string, input: OpenInput) {
       FOR SHARE OF parent,p`
     if (!passed.length) throw new ApiError(403, 'PARENT_REQUIRED')
   }
-  if (node.accessTier !== 'FREE') throw new ApiError(403, 'PRO_REQUIRED')
+  const progress = await tx.userNodeProgress.findUnique({ where: { userId_nodeId: { userId, nodeId } } })
+  if (node.accessTier === 'PRO') await authorizePro(tx, userId, node.arcId, !progress)
   if (input.version !== version(node)) throw new ApiError(409, 'CONTENT_CHANGED')
   let steps
   try {
@@ -77,7 +79,7 @@ async function eligible(tx: Tx, userId: string, input: OpenInput) {
     if (e instanceof InvalidInput) throw new ApiError(409, 'CONTENT_UNAVAILABLE')
     throw e
   }
-  const progress = await tx.userNodeProgress.findUnique({ where: { userId_nodeId: { userId, nodeId } } })
+
   return { progress, steps, node }
 }
 
@@ -158,6 +160,16 @@ export async function submit(tx: Tx, userId: string, raw: unknown) {
     data: { ...next, finishedAt: done ? new Date() : null },
   })
   if (done) {
+    // Only approved runtime entries from this introduction node can create cards.
+    const words = await tx.vocabItem.findMany({
+      where: { introducedInNodeId: input.nodeId },
+      select: { id: true },
+    })
+    if (words.length)
+      await tx.userVocabCard.createMany({
+        data: words.map(({ id }) => ({ userId, vocabId: id })),
+        skipDuplicates: true,
+      })
     // The DB trigger owns integer percent, mastery and completion timestamp.
     await tx.userNodeProgress.update({
       where: { id: progress.id, attempts: number - 1 },

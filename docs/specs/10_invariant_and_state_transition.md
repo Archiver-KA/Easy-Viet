@@ -278,3 +278,30 @@ Unscored content stays at zero. Only the final slide of the final session
 closes an attempt. Keep the best raw result across whole-node attempts. Apply
 MG-03 integer division only to the final aggregate. Never infer access to a
 paid node from mastery alone.
+
+## B3/B4 · approved local web decisions · 2026-12-29
+
+Review runtime vocabulary only. Again maps to Again and Got it maps to Good.
+Each (card, prior reps) has one verdict. Duplicate delivery returns the prior
+due date. A conflicting choice or a not-yet-due review has no effects.
+One bookmark per learner/node. Calendar and reminders derive from recorded
+activity and due dates in an IANA zone. No estimated minutes, XP or streak.
+
+For the signed local Creem simulation, keep the current verified active
+subscription while valid. Otherwise rank unlimited above six, then compare
+provider and external subscription IDs ascending in binary ASCII order.
+The effective cycle is half-open. Start the first paid cycle on verification.
+Only a verified paid period beginning at or beyond the recorded end resets
+consumption. Switching providers, cancellation and refunds never clear usage.
+A purchased arc bypasses subscription consumption but still requires parent
+mastery. Unlimited does not deny at six. Previously opened nodes never debit
+twice. Revalidate access on every protected open and submission.
+
+A server-issued reference binds a product and account. Bind provider customer
+and purchase IDs uniquely. Use verified provider update time and period,
+never local arrival time. Deduplicate by provider and event ID. Hold conflicts
+for reconciliation. Payment, effective selection, usage and receipt commit
+atomically. No grants from redirects. Full verified refunds revoke the matched
+transaction, preserving learning history. Unknown or ambiguous reversals are
+held for reconciliation. No live charges, native provider or automatic
+account reassignment in this scope.

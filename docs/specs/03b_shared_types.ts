@@ -170,6 +170,8 @@ export interface VocabItem {
 }
 
 export interface UserVocabCard {
+  lastReviewAt?: Date | null;
+  learningSteps: number;
   id: string;                 // cuid()
   userId: string;
   vocabId: string;
@@ -188,7 +190,8 @@ export interface UserVocabCard {
 }
 
 // ---------------------------------------------------------------------------
-// 4. CREEM PAYMENT, ENTITLEMENTS & MONTHLY NODE QUOTA
+// 4. LEGACY ONLY. The local simulator uses generated private Prisma types.
+// CREEM PAYMENT, ENTITLEMENTS & MONTHLY NODE QUOTA
 // ---------------------------------------------------------------------------
 
 export interface SubscriptionEntitlement {

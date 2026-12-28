@@ -1,5 +1,7 @@
-// Run only against a fresh loopback database with the two migrations applied.
+// Run only against a fresh loopback database with all migrations applied.
 // No test identity, answer key or test auth plugin is imported by a route.
+import { billingChecks, selectionChecks } from './billing.mjs'
+import { studyChecks } from './study.mjs'
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
@@ -176,6 +178,18 @@ test('penalty floor, neutral step and progression', () => {
 test('web authentication, isolation, curriculum and mastery', async (t) => {
   t.after(() => db.$disconnect())
   await fixtures()
+  await db.vocabItem.create({
+    data: {
+      id: 'test-word',
+      wordVi: 'xin chào',
+      ipa: 'fixture',
+      tonePattern: 'fixture',
+      cefrLevel: 'A1',
+      meaningJson: { en: 'hello' },
+      audioUrl: 'https://example.invalid/',
+      introducedInNodeId: hanoi,
+    },
+  })
   await request('v1/profile', undefined, 401)
   await request('auth/sign-in/social', { provider: 'other' }, 400)
   const redirect = await request('auth/sign-in/social', { provider: 'google' })
@@ -271,6 +285,13 @@ test('web authentication, isolation, curriculum and mastery', async (t) => {
   assert.notEqual(foreign.attemptId, run.attemptId)
   await request('v1/answers', first, 409, other)
   assert.equal((await request('v1/attempts', identity(hanoi), 200, other)).revision, 0)
+  await t.test('B3 bookmarks, calendar, owner checks and duplicate FSRS reviews', () =>
+    studyChecks(request, other, hanoi),
+  )
+  await t.test('B4 selection, half-open periods and reset boundaries', selectionChecks)
+  await t.test('B4 signed local events, last slot race, arc and refund', () =>
+    billingChecks(request, other, cookie, pho),
+  )
   await db.storyArc.updateMany({ data: { isPublished: false } })
   assert.equal((await catalog()).length, 0)
   await request('v1/attempts', identity(hanoi), 404)
