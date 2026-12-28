@@ -1,10 +1,13 @@
 # Easy Viet • private PostgreSQL
 
 [Spec 02](../../docs/specs/02_database_schema.txt) owns the models. The checked-in
-Prisma schema projects the approved models, excluding billing. The original
+Prisma schema projects 18 local models and excludes legacy billing. The original
 nine models are deployed. The local B1/B2 migration adds three private models
 for OAuth verification, attempts and submissions. The adapter expects an
 Account.password field. A database check enforces NULL for Google-only login.
+The local B3/B4 migration adds SavedNode, CardReview, BillingOwner,
+BillingContract, EffectiveAccess and BillingEvent. Old submissions remain
+undated. No synthetic history or vocabulary is imported.
 Follow apps/web/README.md to reproduce the server integration.
 
 ## Easy-Viet on Supabase

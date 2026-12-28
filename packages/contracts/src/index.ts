@@ -42,3 +42,23 @@ export function profileInput(raw: unknown) {
 }
 export type OpenInput = ReturnType<typeof openInput>
 export type AnswerInput = ReturnType<typeof answerInput>
+
+export function reviewInput(raw: unknown) {
+  const { cardId, revision, rating } = fields(raw, ['cardId', 'revision', 'rating'])
+  check(typeof cardId === 'string' && /^c[a-z0-9]{24}$/.test(cardId))
+  check(rating === 'again' || rating === 'good')
+  return { cardId, revision: integer(revision, 0), rating } as const
+}
+export function bookmarkInput(raw: unknown) {
+  const { nodeId, saved } = fields(raw, ['nodeId', 'saved'])
+  check(typeof nodeId === 'string' && /^node_[a-z0-9_]+$/.test(nodeId) && nodeId.length <= 28)
+  check(typeof saved === 'boolean')
+  return { nodeId, saved }
+}
+export function calendarInput(params: URLSearchParams) {
+  const month = params.get('month'),
+    tz = params.get('timeZone')
+  check(params.size === 2 && month && /^\d{4}-(0[1-9]|1[0-2])$/.test(month))
+  check(tz && (tz === 'UTC' || /^[A-Za-z_]+\/[A-Za-z0-9_+\/-]+$/.test(tz)))
+  return { month, tz }
+}

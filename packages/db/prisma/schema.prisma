@@ -69,6 +69,10 @@ model User {
   createdAt     DateTime   @default(now())
   updatedAt     DateTime   @updatedAt
 
+  bookmarks     SavedNode[]
+  purchases     BillingContract[]
+  billingOwners BillingOwner[]
+  access        EffectiveAccess?
   accounts      Account[]
   sessions      Session[]
   nodeProgress  UserNodeProgress[]
@@ -118,6 +122,7 @@ model StoryArc {
   slug           String   @unique
   titleJson      Json
   descriptionJson Json
+  purchases BillingContract[]
   creemProductId String?
   isPublished    Boolean  @default(false)
   sortOrder      Int      @default(0)
@@ -150,6 +155,7 @@ model MapNode {
   children     MapNode[]          @relation("NodeHierarchy")
   slides       LessonSlide[]
   userProgress UserNodeProgress[]
+  bookmarks SavedNode[]
   introducedVocab VocabItem[] @relation("VocabIntroduction")
 
   @@schema("easy_viet")
@@ -165,6 +171,93 @@ model LessonSlide {
 
   node MapNode @relation(fields: [nodeId], references: [id], onDelete: Cascade)
   @@unique([nodeId, orderIndex])
+
+  @@schema("easy_viet")
+}
+
+model SavedNode {
+  userId String
+  nodeId String
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  node MapNode @relation(fields: [nodeId], references: [id], onDelete: Cascade)
+  @@id([userId,nodeId])
+  @@index([nodeId])
+
+  @@schema("easy_viet")
+}
+
+model CardReview {
+  cardId String
+  revision Int
+  rating String
+  reviewedAt DateTime
+  dueAt DateTime
+  card UserVocabCard @relation(fields: [cardId], references: [id], onDelete: Cascade)
+  @@id([cardId, revision])
+
+  @@schema("easy_viet")
+}
+
+model BillingOwner {
+  provider String
+  customerId String
+  userId String
+  user User @relation(fields:[userId], references:[id])
+  @@id([provider, customerId])
+  @@index([userId])
+
+  @@schema("easy_viet")
+}
+
+model BillingContract {
+  id String @id @default(uuid())
+  userId String
+  provider String
+  productId String
+  plan String
+  arcId String?
+  externalId String?
+  customerId String?
+  transactionId String?
+  state String @default("PENDING")
+  startsAt DateTime?
+  endsAt DateTime?
+  providerTime DateTime?
+  user User @relation(fields:[userId], references:[id])
+  arc StoryArc? @relation(fields:[arcId], references:[id])
+  chosenBy EffectiveAccess[]
+  @@unique([provider, externalId])
+  @@unique([provider, transactionId])
+  @@unique([userId, id])
+  @@index([arcId])
+
+  @@schema("easy_viet")
+}
+
+model EffectiveAccess {
+  userId String @id
+  selectedId String?
+  cycleStart DateTime
+  cycleEnd DateTime
+  used Int @default(0)
+  user User @relation(fields:[userId], references:[id])
+  selected BillingContract? @relation(fields:[userId,selectedId], references:[userId,id], onDelete:Restrict,onUpdate:Restrict)
+
+  @@schema("easy_viet")
+}
+
+model BillingEvent {
+  provider String
+  eventId String
+  eventType String
+  digest String
+  conflictingDigests String[] @default([])
+  outcome String
+  transactionId String?
+  providerTime DateTime
+  receivedAt DateTime @default(now())
+  @@id([provider,eventId])
+  @@index([provider,transactionId])
 
   @@schema("easy_viet")
 }
@@ -204,6 +297,7 @@ model LearningSubmission {
   revision  Int
   slideId   String
   optionId  String?
+  submittedAt DateTime? @default(now())
   correct   Boolean?
   attempt LearningAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
   @@id([attemptId, revision])
@@ -253,6 +347,9 @@ model UserVocabCard {
   id            String   @id @default(cuid())
   userId        String
   vocabId       String
+  reviews       CardReview[]
+  lastReviewAt  DateTime?
+  learningSteps Int @default(0)
   stability     Float    @default(0)
   difficulty    Float    @default(0)
   elapsedDays   Int      @default(0)
@@ -264,6 +361,7 @@ model UserVocabCard {
 
   user  User      @relation(fields: [userId], references: [id], onDelete: Cascade)
   vocab VocabItem @relation(fields: [vocabId], references: [id], onDelete: Cascade)
+  @@index([userId, dueDate])
   @@unique([userId, vocabId])
 
   @@schema("easy_viet")

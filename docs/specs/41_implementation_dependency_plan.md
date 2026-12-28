@@ -11,3 +11,9 @@ ADR-006 and `docs/workspace-layout.md` select the repository directory boundarie
 2026-12-29 · B0–B2 web/API only. Follow the split GATE-01 in 39. Web OAuth,
 profile, catalogue and FREE learning use local PostgreSQL above the PR 9 baseline.
 Native exchange, release assets, billing and public deployment remain gated.
+
+2026-12-29 · B3 and B4 local web/server approval. The reviewed decisions in
+02 and 10 close the ranking, ID order, period, ownership and schema questions
+for the local simulator only. Acceptance cases cover isolation, replay,
+stale events, quota contention, arc bypass, refund, provider switch and expiry.
+Real provider integration and publishing remain blocked.
