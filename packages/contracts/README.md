@@ -1,5 +1,5 @@
 # Contracts
 
-Versioned API and content runtime validation. Do not copy the legacy documentation examples into a second schema; canonical schema generation is an implementation gate.
-
-This is a workspace boundary only. No runtime dependency or implementation is introduced by the layout migration.
+The v1 request parsers and inferred input types live in src/index.ts.
+See apps/web/README.md for the HTTP boundary. The public view is constructed
+field-by-field. Never expose private grading input or raw session records.

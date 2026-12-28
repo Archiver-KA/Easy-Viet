@@ -1,0 +1,284 @@
+// Run only against a fresh loopback database with the two migrations applied.
+// No test identity, answer key or test auth plugin is imported by a route.
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { betterAuth } from 'better-auth'
+import { testUtils } from 'better-auth/plugins'
+import { prismaAdapter } from 'better-auth/adapters/prisma'
+import { db } from '@easy-viet/db'
+import { decode } from '../src/server/content.ts'
+import { advance } from '@easy-viet/learning-core'
+
+const base = process.env.BETTER_AUTH_URL
+const url = new URL(process.env.DATABASE_URL)
+assert.equal(url.hostname, '127.0.0.1')
+assert.equal(url.pathname, '/ev_b02_test')
+assert.equal(url.search, '?schema=easy_viet')
+assert.equal(new URL(base).hostname, '127.0.0.1')
+assert.equal(process.env.GOOGLE_CLIENT_ID, 'smoke')
+const options = {
+  baseURL: base,
+  secret: process.env.BETTER_AUTH_SECRET,
+  database: prismaAdapter(db, { provider: 'postgresql' }),
+  account: { fields: { accessTokenExpiresAt: 'expiresAt' } },
+  advanced: { useSecureCookies: false },
+  plugins: [testUtils()],
+  telemetry: { enabled: false },
+}
+const { test: helpers } = await betterAuth(options).$context
+
+const hanoi = 'node_hn_l1_old_quarter',
+  pho = 'node_hn_l2_order_pho'
+const load = (id) =>
+  JSON.parse(readFileSync(new URL('../../../content/lessons/nodes/' + id + '.json', import.meta.url)))
+const lessons = [load(hanoi), load(pho)]
+const slides = lessons[0].sessions.flatMap((s) => s.slides)
+function toTestRows({ node, sessions }) {
+  return sessions
+    .flatMap((s) =>
+      s.slides.map((t) => ({
+        id: node.id + '/' + t.id,
+        slideType: t.type,
+        maxPoints: 10 * t.maxPoints,
+        contentJson: {
+          format: 'ev.web.v1',
+          planId: s.planId,
+          slideId: t.id,
+          titleVi: t.titleVi,
+          dialogue: t.dialogue,
+          interaction: t.interaction ?? null,
+        },
+      })),
+    )
+    .map((t, orderIndex) => ({ ...t, orderIndex }))
+}
+async function fixtures() {
+  assert.deepEqual(await db.$queryRaw`SELECT current_database() as name`, [{ name: 'ev_b02_test' }])
+  assert.equal(await db.user.count(), 0)
+  assert.equal(await db.storyArc.count(), 0)
+  await db.$transaction(async (tx) => {
+    await tx.storyArc.create({
+      data: {
+        id: lessons[0].node.arcId,
+        slug: 'hanoi',
+        titleJson: {},
+        descriptionJson: {},
+        isPublished: true,
+      },
+    })
+    for (const { node, sessions } of lessons) {
+      const rows = toTestRows({ node, sessions })
+      const {
+        id,
+        arcId,
+        parentId,
+        titleVi,
+        layer,
+        accessTier,
+        cefrLevel,
+        sceneAssetId,
+        passThresholdPct,
+      } = node
+      await tx.mapNode.create({
+        data: {
+          id,
+          arcId,
+          parentId,
+          titleVi,
+          layer,
+          accessTier,
+          cefrLevel,
+          sceneAssetId,
+          passThresholdPct,
+          titleLocalized: {},
+          hotspotsJson: [],
+          releasePhase: 'v1.0',
+          isPublished: true,
+          maxScore: rows.reduce((sum, t) => sum + t.maxPoints, 0),
+          slides: { create: rows },
+        },
+      })
+    }
+  })
+}
+async function login(email) {
+  const user = await helpers.saveUser(helpers.createUser({ email, emailVerified: true }))
+  const { headers } = await helpers.login({ userId: user.id })
+  return headers.get('cookie')
+}
+let cookie
+async function request(path, body, status = 200, as = cookie, origin = base) {
+  const response = await fetch(base + '/api/' + path, {
+    method: body === undefined ? 'GET' : path === 'v1/profile' ? 'PATCH' : 'POST',
+    redirect: 'manual',
+    headers: { origin, 'content-type': 'application/json', ...(as ? { cookie: as } : {}) },
+    body: body === undefined ? undefined : JSON.stringify(body),
+  })
+  const data = await response.text()
+  assert.equal(response.status, status, path + ' returned ' + response.status + ' ' + data.slice(0, 120))
+  if (path.startsWith('v1/')) {
+    assert.match(response.headers.get('cache-control'), /no-store/)
+    assert.doesNotMatch(
+      data,
+      /correctOptionId|answerVi|sampleResponseVi|rubricVi|accessToken|refreshToken|"token"/,
+    )
+  }
+  return data ? JSON.parse(data) : null
+}
+
+test('B0: unique source keys, seven FREE v1.0 projections and no answer fields', () => {
+  const csv = readFileSync(
+    new URL('../../../content/sources/07_Master_Curriculum_Nodes_A1_to_C2.csv', import.meta.url),
+    'utf8',
+  )
+  const plans = new Set(),
+    ids = new Set()
+  let free = 0,
+    count = 0
+  for (const row of csv.trim().split(/\r?\n/).slice(1)) {
+    // The seven leading identifier columns have no quoted delimiters.
+    const [id, , , , , phase, tier] = row.split(',', 7)
+    const source = load(id)
+    assert.equal(source.node.id, id)
+    for (const s of source.sessions) {
+      plans.add(s.planId)
+      for (const slide of s.slides) ids.add(id + '/' + slide.id)
+    }
+    if (phase !== 'v1.0' || tier !== 'FREE') continue
+    const rows = toTestRows(source)
+    const steps = decode({
+      id,
+      slides: rows,
+      maxScore: rows.reduce((total, s) => total + s.maxPoints, 0),
+    })
+    assert.doesNotMatch(
+      JSON.stringify(steps.map((s) => s.view)),
+      /answerVi|correctOptionId|rubricVi|feedbackVi/,
+    )
+    free++
+    count += steps.length
+  }
+  assert.deepEqual([plans.size, ids.size, free, count], [576, 3456, 7, 240])
+  const rows = toTestRows(lessons[0])
+  rows[0].contentJson.slideId = 'P002-S01'
+  assert.throws(() => decode({ id: hanoi, slides: rows, maxScore: 230 }))
+})
+
+test('penalty floor, neutral step and progression', () => {
+  let state = { units: 0, cursor: 0, revision: 0, mistakes: 0 }
+  for (let i = 0; i < 12; i++) state = advance(state, 10, false)
+  assert.deepEqual(advance(state, 10, true), { units: 0, cursor: 1, revision: 13, mistakes: 0 })
+  assert.throws(() => advance(state, 10, null))
+  assert.equal(advance(state, 0, null).units, 0)
+})
+
+test('web authentication, isolation, curriculum and mastery', async (t) => {
+  t.after(() => db.$disconnect())
+  await fixtures()
+  await request('v1/profile', undefined, 401)
+  await request('auth/sign-in/social', { provider: 'other' }, 400)
+  const redirect = await request('auth/sign-in/social', { provider: 'google' })
+  assert.equal(new URL(redirect.url).hostname, 'accounts.google.com')
+  assert.ok(new URL(redirect.url).searchParams.get('state'))
+  assert.equal(
+    new URL(redirect.url).searchParams.get('redirect_uri'),
+    base + '/api/auth/callback/google',
+  )
+  assert.equal(await db.verification.count(), 1)
+  cookie = await login('student@example.invalid')
+  const other = await login('second@example.invalid')
+  const profile = { nativeLang: 'JA', targetDialect: 'NORTHERN' }
+  assert.equal((await request('v1/profile', profile)).nativeLang, 'JA')
+  await request('v1/profile', { ...profile, xpTotal: 500 }, 400)
+  await request('v1/profile', profile, 403, cookie, 'https://example.invalid')
+  await request('v1/profile', { ...profile, targetDialect: 'SOUTHERN' }, 400)
+  assert.equal((await request('v1/profile', undefined, 200, other)).nativeLang, 'EN')
+  const catalog = async () => (await request('v1/catalog')).nodes
+  const nodes = await catalog()
+  assert.equal(nodes.length, 2)
+  const identity = (nodeId, number = 1) => ({
+    nodeId,
+    number,
+    version: nodes.find((n) => n.id === nodeId).version,
+  })
+  assert.equal((await request('v1/attempts', identity(pho), 403)).error, 'PARENT_REQUIRED')
+  await request('v1/attempts', identity(hanoi, 2), 409)
+  await request('v1/attempts', { ...identity(hanoi), version: '0'.repeat(64) }, 409)
+  assert.equal(await db.userNodeProgress.count(), 0)
+  const open = (number) => request('v1/attempts', identity(hanoi, number))
+  const [run, duplicate] = await Promise.all([open(1), open(1)])
+  assert.deepEqual(run, duplicate)
+  assert.equal(await db.learningAttempt.count(), 1)
+  assert.equal(run.step.planId, hanoi + '/P001')
+  const first = {
+    ...identity(hanoi),
+    attemptId: run.attemptId,
+    revision: 0,
+    slideId: run.step.slideId,
+    optionId: null,
+  }
+  await request('v1/answers', first, 409, other)
+  await request('v1/answers', { ...first, slideId: 'P008-S06' }, 409)
+  await request('v1/answers', { ...first, units: 230 }, 400)
+  await request('v1/answers', { ...first, optionId: 'o1' }, 400)
+  await request('v1/answers', { ...first, slideId: 'x'.repeat(400) }, 413)
+  await request('v1/answers', { ...first, attemptId: 'c' + '0'.repeat(24) }, 409)
+  assert.equal(await db.learningSubmission.count(), 0)
+  for (const number of [1, 2]) {
+    let revision = 0
+    for (const [i, slide] of slides.entries()) {
+      const current = await open(number)
+      assert.equal(current.revision, revision)
+      assert.equal(current.step.slideId, slide.id)
+      assert.equal(current.result, null)
+      const task = slide.interaction
+      const input = { ...identity(hanoi, number), attemptId: current.attemptId, slideId: slide.id }
+      const correct = task?.correctOptionId ?? null
+      if (slide.maxPoints && (number === 2 || i === 3)) {
+        const wrong = { ...input, revision, optionId: task.options.find((o) => o.id !== correct).id }
+        const [a, b] = await Promise.all([request('v1/answers', wrong), request('v1/answers', wrong)])
+        assert.equal(a.correct, false)
+        assert.deepEqual(a, b)
+        assert.equal(a.revision, revision + 1)
+        await request('v1/answers', { ...wrong, optionId: correct }, 409)
+        revision++
+      }
+      const body = { ...input, revision, optionId: correct }
+      const submit = () => request('v1/answers', body)
+      const result = await submit()
+      assert.equal(result.correct, task ? true : null)
+      assert.equal(result.revision, ++revision)
+      if (i === slides.length - 1) assert.deepEqual(await submit(), result)
+    }
+    const final = await open(number)
+    assert.equal(final.step, null)
+    assert.deepEqual(final.result, {
+      units: number === 1 ? 229 : 207,
+      maxUnits: 230,
+      lastScorePct: number === 1 ? 99 : 90,
+      lastPassed: true,
+      bestScorePct: 99,
+      threshold: 75,
+      isPassed: true,
+    })
+    assert.equal((await db.userNodeProgress.findFirst()).attempts, number)
+  }
+  assert.equal(await db.learningSubmission.count(), 120)
+  assert.equal((await request('v1/attempts', identity(pho), 403)).error, 'PRO_REQUIRED')
+  assert.equal(await db.userNodeProgress.count(), 1)
+  const foreign = await request('v1/attempts', identity(hanoi), 200, other)
+  assert.notEqual(foreign.attemptId, run.attemptId)
+  await request('v1/answers', first, 409, other)
+  assert.equal((await request('v1/attempts', identity(hanoi), 200, other)).revision, 0)
+  await db.storyArc.updateMany({ data: { isPublished: false } })
+  assert.equal((await catalog()).length, 0)
+  await request('v1/attempts', identity(hanoi), 404)
+  await db.session.updateMany({
+    where: { userId: (await request('v1/profile', undefined, 200, other)).id },
+    data: { expiresAt: new Date(0) },
+  })
+  await request('v1/profile', undefined, 401, other)
+  await request('auth/sign-out', {})
+  await request('v1/profile', undefined, 401)
+})

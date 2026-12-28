@@ -1,5 +1,6 @@
 # Learning core
 
-Pure scoring, mastery and spaced-repetition logic. Backend remains authoritative for persisted progress, entitlement and quota.
-
-This is a workspace boundary only. No runtime dependency or implementation is introduced by the layout migration.
+The pure advance function consumes one validated, non-replayed step in
+tenths of a point. The web backend owns authorization, answer verification,
+deduplication and persistence. The database owns the best-score percentage
+and mastery snapshot. FSRS is outside this batch.

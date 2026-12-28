@@ -370,3 +370,16 @@ A proposed policy with TBD limits is not a passing implementation. Numeric value
 ## Cross-platform documentation draft — audited for merge; implementation gates open
 
 Online-first asset-only cache (J4); no offline learning mutation or unlock. Cache identity asset ID + version + hash + variant, private assets user scoped (J5); existing integrity, disposal, bounded retry and authorization rules remain authoritative. Native session and platform boundaries in 38; multi-provider event verification and entitlement invariants in 10. Platform callbacks, cached content and renderer intents never confer authorization. Numeric cache/runtime limits remain benchmark gates.
+
+## B0–B2 local web evidence · 2026-12-29
+
+This batch runs on loopback. The v1 body bound is 237 bytes for a compact
+answer based on measured maximum source IDs (node 28, slide 8, option 2),
+the attempt CUID, version digest and two positive Int32-width counters.
+The server checks the length while reading and validates a closed set of
+fields. There are no automatic write retries. The attempt/revision pair
+identifies delivery. Equal replay returns the recorded verdict, conflicting
+replay is rejected, and the latest cursor is read separately. The node lock
+serializes writes to the same node even for different users. This is local
+correctness evidence only. Public deployment remains gated on measured
+service limits, throughput, timeouts and retry policy.

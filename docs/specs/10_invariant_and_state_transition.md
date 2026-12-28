@@ -267,3 +267,14 @@ lưu floor(bestScore × 100 / maxScore). Nhân ở độ rộng bigint trước 
 không làm thay đổi kết quả đạt so với tỷ lệ thực vì ngưỡng là số nguyên.
 Cơ sở dữ liệu tính lại snapshot khi đổi điểm, ngưỡng hoặc điểm tối đa.
 Đây không phải là quyền cho client nộp điểm hay tự mở khóa node.
+
+### B2 · 2026-12-29 · web FREE
+
+Approved scoring unit is one tenth of a source point. Project maxPoints and
+maxScore to this same integer scale at publication. For a scored item, every
+distinct wrong submission subtracts one unit down to zero. A correct choice
+advances the cursor and credits the remainder. A transport replay does neither.
+Unscored content stays at zero. Only the final slide of the final session
+closes an attempt. Keep the best raw result across whole-node attempts. Apply
+MG-03 integer division only to the final aggregate. Never infer access to a
+paid node from mastery alone.

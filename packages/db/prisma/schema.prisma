@@ -84,6 +84,10 @@ model Account {
   providerId        String
   accessToken       String?
   refreshToken      String?
+  idToken           String?
+  password          String?
+  scope             String?
+  refreshTokenExpiresAt DateTime?
   expiresAt         DateTime?
   createdAt         DateTime @default(now())
   updatedAt         DateTime @updatedAt
@@ -165,6 +169,48 @@ model LessonSlide {
   @@schema("easy_viet")
 }
 
+model Verification {
+  id         String   @id
+  identifier String
+  value      String
+  expiresAt  DateTime
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+  @@index([identifier])
+
+  @@schema("easy_viet")
+}
+
+model LearningAttempt {
+  id         String   @id @default(cuid())
+  progressId String
+  number     Int
+  version    String
+  cursor     Int      @default(0)
+  revision   Int      @default(0)
+  mistakes   Int      @default(0)
+  units      Int      @default(0)
+  finishedAt DateTime?
+
+  progress UserNodeProgress @relation(fields: [progressId], references: [id], onDelete: Cascade)
+  submissions LearningSubmission[]
+  @@unique([progressId, number])
+
+  @@schema("easy_viet")
+}
+
+model LearningSubmission {
+  attemptId String
+  revision  Int
+  slideId   String
+  optionId  String?
+  correct   Boolean?
+  attempt LearningAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  @@id([attemptId, revision])
+
+  @@schema("easy_viet")
+}
+
 model UserNodeProgress {
   id           String    @id @default(cuid())
   userId       String
@@ -179,6 +225,7 @@ model UserNodeProgress {
 
   user User    @relation(fields: [userId], references: [id], onDelete: Cascade)
   node MapNode @relation(fields: [nodeId], references: [id], onDelete: Cascade)
+  runs LearningAttempt[]
   @@unique([userId, nodeId])
 
   @@schema("easy_viet")

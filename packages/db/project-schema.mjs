@@ -6,6 +6,7 @@ const source = new URL("../../docs/specs/02_database_schema.txt", import.meta.ur
 const target = new URL("prisma/schema.prisma", import.meta.url);
 const models = [
   "User", "Account", "Session", "StoryArc", "MapNode", "LessonSlide",
+  "Verification", "LearningAttempt", "LearningSubmission",
   "UserNodeProgress", "VocabItem", "UserVocabCard",
 ];
 const enums = ["SourceLang", "Dialect", "CefrLevel", "AccessTier", "SlideType"];

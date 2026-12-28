@@ -218,3 +218,10 @@ export const SAMPLE_SAIGON_NODE: MapNodeSchema = {
 // Cross-platform target: preserve curriculum and SlideType semantics.
 // VectorHotspot targets MapNode only; focus is a separate runtime intent, not a
 // persisted hotspot target. Scene projection is owned by document 17.
+
+// B0–B2 local web projection ev.web.v1, 2026-12-29.
+// The server validator is apps/web/src/server/content.ts. Each of the seven
+// FREE v1.0 source nodes uses six ordered steps per plan. planId includes
+// the node ID and source slide IDs repeat across nodes. Score units follow
+// spec 10. The Vietnamese text and choice view is for local acceptance only.
+// It does not change the published multimedia definitions or approve assets.
