@@ -305,3 +305,24 @@ atomically. No grants from redirects. Full verified refunds revoke the matched
 transaction, preserving learning history. Unknown or ambiguous reversals are
 held for reconciliation. No live charges, native provider or automatic
 account reassignment in this scope.
+
+## Study metrics · 2026-12-29
+
+Use dated committed LearningSubmission and CardReview records as the only
+activity ledger. The dashboard derives metrics at read time. User.xpTotal,
+streakDays and lastActiveAt are reserved legacy fields and are neither read
+nor maintained. No client awards, device clocks or backfill of undated events.
+
+- Award 10 XP once per learner/node/session on its first successful S06
+  (first attempt). Award 2 XP for the first due review of each card (revision
+  zero), regardless of rating. Repeated practice still counts as activity.
+- A local date qualifies for a streak with at least one completed session or
+  accepted review. Count consecutive dates ending today or yesterday. An
+  entire missed date breaks the streak. Use the dashboard IANA zone across
+  the full history. Changing the display zone never writes user state.
+- Estimated study time sums consecutive accepted submission/review gaps of
+  at most 120 seconds on one merged timeline per learner. Drop longer gaps
+  entirely. Exclude due dates, reads, retries, intervals before the first or
+  after the last action. Split elapsed time at local midnight. Floor minutes
+  only after summing milliseconds for the requested day, month or lifetime.
+  This measures interaction intervals. Background visibility is unavailable.

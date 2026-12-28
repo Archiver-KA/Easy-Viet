@@ -1,6 +1,7 @@
 // Offline authoring validation; no runtime DB or network writes.
 import { readFileSync } from "node:fs";
 import { resolve } from 'node:path';
+import { reviewQueue } from './27_review_queue.mjs';
 import { sourcesDir } from '../workspace/paths.mjs';
 function parseCSV(input) {
   const text=input.replace(/^\uFEFF/,"");let rows=[],row=[],field="",quoted=false,closed=false;
@@ -134,7 +135,12 @@ function validate(catalog,master,matrix,syllabus,opts={}) {
 }
 const read = (name) => readFileSync(resolve(sourcesDir, name), "utf8");
 const flags = process.argv.slice(2);
-if (flags.some(f => !["--complete","--publish-ready"].includes(f))) throw Error("Unknown option");
-const result = validate(parseCSV(read("27_vocabulary_catalog.csv")),parseCSV(read("07_Master_Curriculum_Nodes_A1_to_C2.csv")),parseCSV(read("04_MVP_Content_and_Asset_Matrix.csv")), read("13b_curriculum_syllabus_full.md"), {complete:flags.includes("--complete"),publishReady:flags.includes("--publish-ready")});
-console.log(JSON.stringify(result, null, 2));
+if (flags.some(f => !["--complete","--publish-ready","--review-queue"].includes(f))) throw Error("Unknown option");
+const queue = flags.includes("--review-queue");
+if (queue && flags.length !== 1) throw Error("Use --review-queue by itself");
+const catalog = parseCSV(read("27_vocabulary_catalog.csv"));
+const result = validate(catalog,parseCSV(read("07_Master_Curriculum_Nodes_A1_to_C2.csv")),parseCSV(read("04_MVP_Content_and_Asset_Matrix.csv")), read("13b_curriculum_syllabus_full.md"), {complete:queue||flags.includes("--complete"),publishReady:flags.includes("--publish-ready")});
+if (queue && result.ok) {
+  for (const item of reviewQueue(catalog)) console.log(JSON.stringify(item));
+} else console.log(JSON.stringify(result, null, 2));
 if (!result.ok) process.exitCode = 1;

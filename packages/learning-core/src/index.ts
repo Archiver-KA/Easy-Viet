@@ -68,3 +68,84 @@ export function schedule(
     fsrsState: next.state,
   }
 }
+
+type Activity = {
+  day: string
+  stamp: Date
+  midnight: Date
+  kind: 'study' | 'review' | 'due'
+  completed: boolean
+  first: boolean
+}
+function emptyDay(day: string) {
+  return { day, sessions: 0, studied: false, reviewed: 0, scheduled: 0, xp: 0, elapsed: 0 }
+}
+
+// Server timestamps sorted across devices. Calendar boundaries are resolved
+// by PostgreSQL in the same IANA zone as the rest of the dashboard.
+export function studyMetrics(events: Activity[], today: string, month: string) {
+  const calendar = new Map<string, ReturnType<typeof emptyDay>>()
+  let previous: Activity | undefined
+  for (const event of events) {
+    const current = calendar.get(event.day) ?? emptyDay(event.day)
+    calendar.set(event.day, current)
+    if (event.kind === 'due') {
+      current.scheduled++
+      continue
+    }
+    if (event.kind === 'review') {
+      current.reviewed++
+      if (event.first) current.xp += 2
+    } else {
+      current.studied = true
+      if (event.completed) {
+        current.sessions++
+        if (event.first) current.xp += 10
+      }
+    }
+    if (previous) {
+      const gap = +event.stamp - +previous.stamp
+      if (gap > 0 && gap <= 120000) {
+        const before =
+          previous.day === event.day ? 0 : Math.max(0, Math.min(gap, +event.midnight - +previous.stamp))
+        calendar.get(previous.day)!.elapsed += before
+        current.elapsed += gap - before
+      }
+    }
+    previous = event
+  }
+  let xpTotal = 0,
+    elapsed = 0,
+    monthXp = 0,
+    monthElapsed = 0
+  const days = []
+  for (const { elapsed: ms, ...day } of calendar.values()) {
+    xpTotal += day.xp
+    elapsed += ms
+    if (day.day.startsWith(month + '-')) {
+      monthXp += day.xp
+      monthElapsed += ms
+      days.push({ ...day, studyMinutes: Math.floor(ms / 60000) })
+    }
+  }
+  const qualifies = (date: string) => {
+    const day = calendar.get(date)
+    return day && day.sessions + day.reviewed > 0
+  }
+  // Walk civil date labels in UTC, independent of 23/25-hour local days.
+  let cursor = Date.parse(today + 'T00:00:00Z')
+  if (!qualifies(today)) cursor -= 86400000
+  let streakDays = 0
+  while (qualifies(new Date(cursor).toISOString().slice(0, 10))) {
+    streakDays++
+    cursor -= 86400000
+  }
+  return {
+    days: days.sort((a, b) => a.day.localeCompare(b.day)),
+    xpTotal,
+    streakDays,
+    studyMinutes: Math.floor(elapsed / 60000),
+    monthXp,
+    monthStudyMinutes: Math.floor(monthElapsed / 60000),
+  }
+}

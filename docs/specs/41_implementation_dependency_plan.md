@@ -17,3 +17,7 @@ Native exchange, release assets, billing and public deployment remain gated.
 for the local simulator only. Acceptance cases cover isolation, replay,
 stale events, quota contention, arc bypass, refund, provider switch and expiry.
 Real provider integration and publishing remain blocked.
+
+2026-12-29 · Delegated XP, study duration and streak rules are documented in
+10. Reuse B3 records and dashboard. No schema change. Vocabulary readiness
+is audited under 27. Preserve expert review, IPA and audio requirements.
