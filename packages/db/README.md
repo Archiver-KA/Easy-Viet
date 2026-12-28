@@ -1,5 +1,96 @@
-# Server-only database
+# Easy Viet • private PostgreSQL
 
-Future Prisma client and migrations. Import only from the web backend; do not bundle into mobile or shared UI.
+[Spec 02](../../docs/specs/02_database_schema.txt) owns the models. The checked-in
+Prisma schema is generated from its first three sections. The SQL migration adds
+constraints, invoker triggers and private access controls. The approved scope
+covers nine models. Billing, OAuth/session exchange, HTTP endpoints, content
+imports and production credentials remain outside this change. No workspace
+runtime package is installed.
 
-This is a workspace boundary only. No runtime dependency or implementation is introduced by the layout migration.
+## Easy-Viet on Supabase
+
+The Singapore project recorded `20261228143049_easy_viet_learning` on 2026-12-28.
+It used the SQL from `prisma/migrations/202612280001_learning/migration.sql`
+at commit `21a58973c163ddbebfb75ce1754618799202bd77`. This is one migration.
+Keep the SQL file immutable. The hosted database uses Supabase migration
+history. It has no Prisma migration history table. Before any future Prisma
+deployment there, verify the schema and baseline `202612280001_learning`
+as applied. Never replay the initial DDL against the hosted schema.
+
+The initial cloud smoke run locked all nine empty tables, ran the SQL test
+body in a rollback-only subtransaction, then verified zero rows in each table.
+All nine tables had RLS enabled with no client policies. The anon,
+authenticated and service_role roles had no schema usage, table privileges or
+function execution rights in easy_viet. Four application triggers and ten
+foreign keys were present. Supabase reported seven foreign keys without
+covering indexes at INFO level. No indexes were added outside this migration.
+
+## Reproduce on a disposable local database
+
+Tested with Node 24.22.3, pnpm 11.25.0, PostgreSQL 17.12 and an isolated Prisma
+CLI 6.19.3. The CLI version records the test tool, not a runtime selection.
+Use an empty local database owned by the migration user. Set PGHOST, PGPORT,
+PGUSER and PGDATABASE to that database for psql. Set DATABASE_URL for Prisma to
+the same local database with schema=easy_viet. Keep credentials out of Git.
+From the repository root, with that CLI on PATH, run
+
+```sh
+node packages/db/project-schema.mjs --check
+schema=packages/db/prisma/schema.prisma
+prisma validate --schema "$schema"
+prisma migrate deploy --schema "$schema"
+prisma migrate diff --from-schema-datasource "$schema" --to-schema-datamodel "$schema" --exit-code
+prisma migrate deploy --schema "$schema"
+psql -X -v ON_ERROR_STOP=1 -f packages/db/tests/smoke.sql
+```
+
+The second deployment must have nothing pending. The SQL test rolls back its
+fixtures. Prisma diff covers model structure. SQL assertions separately check
+the expected table set, grants, RLS, relationships and state transitions.
+After an approved spec change, regenerate with
+`node packages/db/project-schema.mjs` and review the SQL diff separately.
+
+## Write contract
+
+- Keep easy_viet outside exposed schemas. Only the local owner accesses data.
+  RLS has no client policies. No roles are created. Production access remains
+  a separate review. Never ship the owner connection in an app.
+- Insert a node and its slides in one transaction. At commit their point total
+  must equal the positive maximum. Moving a slide checks both affected nodes.
+- [Spec 10](../../docs/specs/10_invariant_and_state_transition.md) defines mastery.
+  Only a trusted backend may supply a graded raw score. The database derives
+  the integer percentage, pass flag and pass timestamp. These checks do not
+  authorize an unlock, validate lesson answers or consume quota.
+- Inserting progress versions its parent row, so concurrent first attempts on
+  one node can wait. A lock alone allows an older transaction snapshot to miss
+  the new row. On serialization failure or deadlock, roll back the whole unit.
+  An eventual API must revalidate before any retry or external interaction.
+
+## Two-session regression
+
+Use a separate disposable local database for each interleaving. Apply the
+migration. In one transaction run the fixture statements from the first
+User insert up to, excluding, the UserNodeProgress insert in tests/smoke.sql.
+Commit these temporary fixtures. Set both sessions' search paths to
+`pg_catalog, easy_viet, pg_temp`. Start both transactions at the same isolation
+level. Execute one statement per session in the order under test.
+
+```sql
+-- A
+INSERT INTO "UserNodeProgress" (id,"userId","nodeId","bestScore",attempts)
+VALUES ('x','u1','n',60,1);
+
+-- B
+UPDATE "MapNode" SET "passThresholdPct" = 80 WHERE id = 'n';
+```
+
+Wait until pg_blocking_pids identifies the first writer as the blocker of the
+second. Commit the first. Commit the second or, on SQLSTATE 40001, roll it back
+and replay its statement in a fresh transaction. Repeat in reverse order at
+READ COMMITTED, REPEATABLE READ and SERIALIZABLE. Each run must return exactly
+one row with (75, 80, false). Discard each local test database after use.
+
+```sql
+SELECT p."bestScorePct", n."passThresholdPct", p."isPassed"
+FROM easy_viet."UserNodeProgress" p JOIN easy_viet."MapNode" n ON n.id = p."nodeId";
+```
