@@ -126,7 +126,7 @@ export function Stats({ go, minutes, completed, best, screen }: View) {
     </div>
   )
 }
-export function Schedule({ calendar, day, go }: View) {
+export function Schedule({ calendar, day, go }: Pick<View, 'calendar' | 'day' | 'go'>) {
   const list = calendar.events.filter((e) => e.day === day)
   return (
     <div className="stack">
@@ -216,7 +216,7 @@ export function Today(view: View) {
     </>
   )
 }
-export function Calendar(view: View) {
+export function Calendar(view: Pick<View, 'calendar' | 'day' | 'go' | 'chooseDay'>) {
   const {
     calendar: { month, year, marked, events },
     day,

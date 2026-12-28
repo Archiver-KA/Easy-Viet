@@ -24,6 +24,7 @@ function configure() {
   return betterAuth({
     baseURL: baseURL(),
     secret,
+    onAPIError: { errorURL: baseURL() + '/?login=failed' },
     database: prismaAdapter(db, { provider: 'postgresql', transaction: true }),
     socialProviders: {
       google: { clientId: env('GOOGLE_CLIENT_ID'), clientSecret: env('GOOGLE_CLIENT_SECRET') },

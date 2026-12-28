@@ -1,4 +1,4 @@
-import { auth } from '@/server/auth'
+import { auth, baseURL } from '@/server/auth'
 import { failure, json, payload } from '@/server/http'
 import { fields, check } from '@easy-viet/contracts'
 
@@ -20,8 +20,15 @@ export async function POST(request: Request) {
       return json({ error: 'NOT_FOUND' }, 404)
     }
     const body = await payload(request)
-    if (pathname.endsWith('/social')) check(fields(body, ['provider']).provider === 'google')
-    else fields(body, [])
+    if (pathname.endsWith('/social')) {
+      check(fields(body, ['provider']).provider === 'google')
+      Object.assign(body as object, {
+        callbackURL: baseURL() + '/',
+        newUserCallbackURL: baseURL() + '/?onboard=1',
+        errorCallbackURL: baseURL() + '/?login=failed',
+        disableRedirect: true,
+      })
+    } else fields(body, [])
     const headers = new Headers(request.headers)
     headers.delete('content-length')
     return await auth().handler(

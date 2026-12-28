@@ -1,5 +1,6 @@
 # API client
 
-Versioned transport client for web and mobile. Backend validates all mutations and permissions.
-
-This is a workspace boundary only. No runtime dependency or implementation is introduced by the layout migration.
+The web client calls the existing same-origin auth and v1 routes with session
+cookies. Redirects and caching are disabled. It never retries a write.
+The server validates identity, input, access and state transitions.
+Mobile session transport remains outside this package's current implementation.

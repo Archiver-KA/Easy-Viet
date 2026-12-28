@@ -125,7 +125,7 @@ function currentTab(screen: Screen) {
       return tabs.find(([id]) => screen === id)?.[0] ?? 'today'
   }
 }
-export function Navigation({ screen, go }: View) {
+export function Navigation({ screen, go }: Pick<View, 'screen' | 'go'>) {
   return (
     <nav className="rail" aria-label="Main">
       {tabs.map(([id, icon, label]) => (

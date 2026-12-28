@@ -1,0 +1,123 @@
+body {
+  margin: 0;
+}
+.live .loading {
+  position: fixed;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+  background: var(--ev-paper);
+  padding: 8px 16px;
+  border-radius: var(--ev-pill);
+  box-shadow: var(--ev-shadow);
+}
+.live [role='alert'] {
+  position: sticky;
+  top: 0;
+  z-index: 12;
+  max-width: 600px;
+  margin: auto;
+}
+.live .launch {
+  min-height: 64dvh;
+}
+.live .art {
+  background-size: contain !important;
+  background-position: center !important;
+  background-image: url('/journey.svg');
+}
+.live .avatar {
+  flex-shrink: 0;
+}
+.live .access .onboard section:first-child {
+  background: var(--ev-purple);
+}
+.live .speech small {
+  text-transform: capitalize;
+  margin: 0 0 4px;
+}
+.live .panel progress {
+  width: 100%;
+}
+.live .tiles:has(> :only-child) {
+  grid-template-columns: 1fr;
+}
+.live .tiles:has(> :only-child) .art {
+  max-width: 160px;
+}
+.live .tile strong {
+  line-height: 1.2;
+}
+.live .feature .action {
+  justify-content: space-between;
+}
+.live .feature .pill {
+  white-space: normal;
+}
+.live .app-head {
+  gap: 8px;
+}
+.live .greeting {
+  overflow: hidden;
+}
+.live .greeting strong {
+  display: block;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.live .row span:nth-child(2) {
+  flex: 1;
+}
+.live .panel .action.secondary {
+  background-color: var(--ev-cell);
+}
+.live [role='alert'] button {
+  padding: 0 12px;
+}
+@container lesson (width < 400px) {
+  .live .greeting strong {
+    font-size: 1rem;
+  }
+  .live .greeting small {
+    font-size: 0.75rem;
+  }
+}
+.live [role='alert'] button {
+  flex-shrink: 0;
+}
+.live .page-title .pill {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.live .art.pho {
+  background-image: url('/pho.svg');
+}
+.live .art.bay {
+  background-image: url('/bay.svg');
+}
+.live .art.coffee {
+  background-image: url('/coffee.svg');
+}
+.live .panel .answers button {
+  min-height: 64px;
+}
+.live progress {
+  accent-color: var(--ev-selection);
+}
+.live .answers b {
+  flex-shrink: 0;
+}
+.live textarea {
+  box-sizing: border-box;
+  width: 100%;
+  resize: vertical;
+  padding: 12px;
+  font: inherit;
+  color: inherit;
+  background: var(--ev-paper);
+  border: 1px solid currentColor;
+  border-radius: 16px;
+}

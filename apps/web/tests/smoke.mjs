@@ -129,7 +129,7 @@ async function request(path, body, status = 200, as = cookie, origin = base) {
   return data ? JSON.parse(data) : null
 }
 
-test('B0: unique source keys, seven FREE v1.0 projections and no answer fields', () => {
+test('B0/B8: unique source keys, all v1.0 projections and no answer fields', () => {
   const csv = readFileSync(
     new URL('../../../content/sources/07_Master_Curriculum_Nodes_A1_to_C2.csv', import.meta.url),
     'utf8',
@@ -137,6 +137,8 @@ test('B0: unique source keys, seven FREE v1.0 projections and no answer fields',
   const plans = new Set(),
     ids = new Set()
   let free = 0,
+    pro = 0,
+    written = 0,
     count = 0
   for (const row of csv.trim().split(/\r?\n/).slice(1)) {
     // The seven leading identifier columns have no quoted delimiters.
@@ -147,7 +149,7 @@ test('B0: unique source keys, seven FREE v1.0 projections and no answer fields',
       plans.add(s.planId)
       for (const slide of s.slides) ids.add(id + '/' + slide.id)
     }
-    if (phase !== 'v1.0' || tier !== 'FREE') continue
+    if (phase !== 'v1.0') continue
     const rows = toTestRows(source)
     const steps = decode({
       id,
@@ -158,10 +160,25 @@ test('B0: unique source keys, seven FREE v1.0 projections and no answer fields',
       JSON.stringify(steps.map((s) => s.view)),
       /answerVi|correctOptionId|rubricVi|feedbackVi/,
     )
-    free++
+    if (tier === 'FREE') free++
+    else {
+      assert.equal(tier, 'PRO')
+      pro++
+    }
+    for (const [i, step] of steps.entries()) {
+      if (!step.view.promptVi || step.view.choices.length) continue
+      written++
+      assert.equal(step.answer, null)
+      assert.equal(step.maxPoints, 0)
+      const invalid = structuredClone(rows)
+      invalid[i].maxPoints = 10
+      assert.throws(() =>
+        decode({ id, slides: invalid, maxScore: invalid.reduce((n, s) => n + s.maxPoints, 0) }),
+      )
+    }
     count += steps.length
   }
-  assert.deepEqual([plans.size, ids.size, free, count], [576, 3456, 7, 240])
+  assert.deepEqual([plans.size, ids.size, free, pro, count, written], [576, 3456, 7, 12, 1020, 29])
   const rows = toTestRows(lessons[0])
   rows[0].contentJson.slideId = 'P002-S01'
   assert.throws(() => decode({ id: hanoi, slides: rows, maxScore: 230 }))
@@ -192,6 +209,11 @@ test('web authentication, isolation, curriculum and mastery', async (t) => {
   })
   await request('v1/profile', undefined, 401)
   await request('auth/sign-in/social', { provider: 'other' }, 400)
+  await request(
+    'auth/sign-in/social',
+    { provider: 'google', callbackURL: 'https://example.invalid' },
+    400,
+  )
   const redirect = await request('auth/sign-in/social', { provider: 'google' })
   assert.equal(new URL(redirect.url).hostname, 'accounts.google.com')
   assert.ok(new URL(redirect.url).searchParams.get('state'))
@@ -288,6 +310,12 @@ test('web authentication, isolation, curriculum and mastery', async (t) => {
   await t.test('B3 bookmarks, calendar, owner checks and duplicate FSRS reviews', () =>
     studyChecks(request, other, hanoi),
   )
+  if (process.env.EV_BROWSER_SMOKE === '1') {
+    const { browserJourney } = await import('./browser.mjs')
+    await t.test('B5–B8 browser, simulated Google callback, full lesson and review', () =>
+      browserJourney(...lessons),
+    )
+  }
   await t.test('B4 selection, half-open periods and reset boundaries', selectionChecks)
   await t.test('B4 signed local events, last slot race, arc and refund', () =>
     billingChecks(request, other, cookie, pho),

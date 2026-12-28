@@ -1,24 +1,36 @@
 # Easy Viet • private PostgreSQL
 
 [Spec 02](../../docs/specs/02_database_schema.txt) owns the models. The checked-in
-Prisma schema projects 18 local models and excludes legacy billing. The original
-nine models are deployed. The local B1/B2 migration adds three private models
+Prisma schema projects 18 private models and excludes legacy billing. The B1/B2 migration adds three private models
 for OAuth verification, attempts and submissions. The adapter expects an
 Account.password field. A database check enforces NULL for Google-only login.
-The local B3/B4 migration adds SavedNode, CardReview, BillingOwner,
+The B3/B4 migration adds SavedNode, CardReview, BillingOwner,
 BillingContract, EffectiveAccess and BillingEvent. Old submissions remain
 undated. No synthetic history or vocabulary is imported.
 Follow apps/web/README.md to reproduce the server integration.
 
 ## Easy-Viet on Supabase
 
-The Singapore project recorded `20261228143049_easy_viet_learning` on 2026-12-28.
-It used the SQL from `prisma/migrations/202612280001_learning/migration.sql`
-at commit `21a58973c163ddbebfb75ce1754618799202bd77`. This is one migration.
-Keep the SQL file immutable. The hosted database uses Supabase migration
-history. It has no Prisma migration history table. Before any future Prisma
-deployment there, verify the schema and baseline `202612280001_learning`
-as applied. Never replay the initial DDL against the hosted schema.
+The Singapore project has three entries in Supabase migration history.
+
+| Prisma source directory | Hosted migration |
+| --- | --- |
+| 202612280001_learning | 20261228143049_easy_viet_learning |
+| 202612290001_web_learning | 20261228234132_easy_viet_web_learning |
+| 202612290002_review_billing | 20261228234141_easy_viet_review_billing |
+
+Keep these SQL files immutable. The initial SQL came from
+`21a58973c163ddbebfb75ce1754618799202bd77`. B6 applied the two deltas
+from `e5d3ec6e405a9184edad4ee80165bd09d911c1ca` within hosted transactions.
+There is no hosted Prisma migration history table. Do not run migrate deploy
+there. Before changing migration tools, verify the schema and baseline all
+three as applied without replaying their DDL.
+
+The B6 access checks found 18 empty tables with RLS enabled, zero client
+policies, no grants to client roles and 20 foreign keys. No fixtures or
+credentials were written. Advisor findings about RLS without policies and
+index coverage were informational. The web process still needs a suitable
+private connection. End-to-end writes were tested on loopback only.
 
 The initial cloud smoke run locked all nine empty tables, ran the SQL test
 body in a rollback-only subtransaction, then verified zero rows in each table.

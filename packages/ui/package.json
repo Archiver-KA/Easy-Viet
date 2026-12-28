@@ -11,6 +11,11 @@
     "react": "19.3.1"
   },
   "exports": {
-    "./*": "./src/*"
+    "./controls": "./src/controls.tsx",
+    "./view": "./src/view.tsx",
+    "./model": "./src/model.ts",
+    "./dashboard": "./src/dashboard.tsx",
+    "./theme.css": "./src/theme.css",
+    "./layout.css": "./src/layout.css"
   }
 }

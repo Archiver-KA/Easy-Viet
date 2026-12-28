@@ -225,3 +225,10 @@ export const SAMPLE_SAIGON_NODE: MapNodeSchema = {
 // the node ID and source slide IDs repeat across nodes. Score units follow
 // spec 10. The Vietnamese text and choice view is for local acceptance only.
 // It does not change the published multimedia definitions or approve assets.
+
+// B8 web acceptance projects all 19 v1.0 nodes in memory. The 29 S06
+// SentenceBuilderSlide prompts with zero points, an answerVi reference
+// and no options or correctOptionId use the existing neutral transition.
+// Only the prompt is shown before advancement. Draft text stays local.
+// optionId is null and feedback follows acceptance. A scored interaction
+// still requires choices and a valid key. No publishing or grading change.
