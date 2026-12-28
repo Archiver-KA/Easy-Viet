@@ -1,6 +1,6 @@
 # Easy Viet — Kho từ vựng — giai đoạn từ và IPA
 
-**Ngày:** 2026-12-26. **Trạng thái:** đủ chỉ tiêu hình thức từ/cụm từ và IPA nháp Bắc và Nam; chưa nghiệm thu ngôn ngữ, chưa seed, chưa publish. Dừng toàn bộ tạo audio; không mở lại trong giai đoạn này. Chương trình 50 node, 4.535 mục từ mới theo CSV 07 đã duyệt. Kho thực tế tại [27_vocabulary_catalog.csv](../../content/sources/27_vocabulary_catalog.csv). Không tạo hàng giữ chỗ để đạt số lượng.
+**Cập nhật ngày 29/12/2026.** **Trạng thái:** đủ chỉ tiêu hình thức từ/cụm từ và IPA nháp Bắc và Nam; chưa nghiệm thu ngôn ngữ, chưa seed, chưa publish. Dừng toàn bộ tạo audio; không mở lại trong giai đoạn này. Chương trình 50 node, 4.535 mục từ mới theo CSV 07 đã duyệt. Kho thực tế tại [27_vocabulary_catalog.csv](../../content/sources/27_vocabulary_catalog.csv). Không tạo hàng giữ chỗ để đạt số lượng.
 
 ## 1. Nguồn sự thật và ranh giới
 
@@ -166,7 +166,7 @@ ALTER TABLE authoring.vocabulary_catalog_stage ENABLE ROW LEVEL SECURITY;
 | **Tổng** | **4.535** | **4.535** | **0** |
 
 - 47 node dạy từ đạt chỉ tiêu; 3 checkpoint có 0 mục mới. 573 phiên có từ mới, 3 phiên không có từ mới; toàn bộ 576 phiên theo 13b đạt hạn mức từ.
-- 179 mục cũ giữ ID và nội dung nghĩa/bản dịch/ví dụ; IPA nháp Bắc/Nam được giữ song song và có thể hiệu chỉnh theo hồ sơ rà soát. 4.356 mục mới chỉ có hình thức từ/cụm, IPA âm đoạn và IPA có thanh Bắc và Nam, nhãn thanh, node, cấp và phiên; không điền bản dịch, nghĩa, câu ví dụ hoặc loại từ giả.
+- 179 mục cũ giữ ID và nội dung nghĩa/bản dịch/ví dụ; IPA nháp Bắc/Nam được giữ song song và có thể hiệu chỉnh theo hồ sơ rà soát. Đã soạn thêm 58 mục của node_sg_l2_pay_bill. Tổng cộng 237 mục có nghĩa, loại từ, bốn bản dịch và ví dụ. Còn 4.298 mục có sense_key=pending.
 - Toàn bộ 4.535 mục: IPA Bắc/Nam `DRAFT_UNVERIFIED`, audio `DEFERRED`, review `DRAFT_UNREVIEWED`; 0 IPA Bắc/Nam đã kiểm định, 0 audio được tạo, 0 mục nghiệm thu. Đủ quota không đồng nghĩa đủ chất lượng ngôn ngữ hoặc sẵn sàng học/publish.
 
 ## 4. Quy trình và kiểm định
@@ -174,7 +174,7 @@ ALTER TABLE authoring.vocabulary_catalog_stage ENABLE ROW LEVEL SECURITY;
 1. Thêm hoặc sửa hình thức từ/cụm theo outcome, quota của node/phiên; đối chiếu catalog trước khi sinh ID. Từ cũ tái sử dụng, không khai sinh lần nữa. Giữ ID đã phát hành; không thay graph hoặc quota tự động.
 2. Kiểm tra chọn từ theo chủ đề, nghĩa tiềm năng, độ khó, tần suất và tính tự nhiên; phân biệt dạng vùng, văn phong, từ đơn/ghép/cụm cố định. Danh sách hiện là bản biên soạn cần chuyên gia rà soát; phân bổ phiên theo quota không chứng minh đã phù hợp tuyệt đối với nội dung từng phiên.
 3. Kiểm định IPA từng mục, giọng tham chiếu và ngoại lệ; đối chiếu với chuyên gia. Không tự gán `VERIFIED` và không điền `ipa_full` cho bản nháp. Không làm audio trong giai đoạn này.
-4. Nghĩa, loại từ, bốn bản dịch và ví dụ chỉ làm ở giai đoạn được phê duyệt tiếp theo; tách sense theo nghĩa và giữ liên kết variant hợp lệ. Không biến `pending` thành nghĩa giả. Audio tiếp tục hoãn cho tới khi người quản lý dự án chỉ đạo mở lại.
+4. Đã mở giai đoạn soạn bản nháp nghĩa, loại từ, bốn bản dịch và ví dụ theo chỉ đạo ngày 29/12/2026. Cần tách sense theo nghĩa và giữ liên kết variant hợp lệ. Không biến `pending` thành nghĩa giả. Audio tiếp tục hoãn cho tới khi người quản lý dự án chỉ đạo mở lại.
 5. Chạy validator offline; kiểm tra trùng ID, trùng hình thức/ý nghĩa, node/cấp/phiên, checkpoint, quota, danh tính thanh, số âm tiết IPA, ký hiệu thanh, trạng thái và URL audio. `--complete` chỉ kiểm tra đầy đủ định lượng; `--publish-ready` vẫn đòi tất cả nghĩa, IPA, audio và review đã nghiệm thu. Không seed bản nháp.
 6. Mở rộng bằng phiên bản curriculum được phê duyệt; cập nhật các nguồn định lượng và validator có kiểm soát trước khi thêm node, không tạo lại mục cũ.
 
@@ -184,4 +184,42 @@ node tools/curriculum/27_validate_vocabulary.mjs --complete
 node tools/curriculum/27_validate_vocabulary.mjs --publish-ready
 ```
 
-Kết quả kiểm tra logic JS trên nội dung CSV với cả hai giọng: `--complete` đạt (4.535 mục, 0 lỗi); `--publish-ready` không đạt đúng dự kiến. Chưa chạy wrapper Node local do workspace không khả dụng; không xác nhận runtime/DB.
+Kết quả kiểm tra logic JS trên nội dung CSV với cả hai giọng: `--complete` đạt (4.535 mục, 0 lỗi); `--publish-ready` không đạt đúng dự kiến. Đã chạy bằng Node cục bộ. Không nhập hoặc công bố dữ liệu.
+
+## Danh sách chờ duyệt ngày 29/12/2026
+
+Xuất danh sách biên tập ngay tại phiên bản đang kiểm tra bằng lệnh sau.
+
+```sh
+node tools/curriculum/27_validate_vocabulary.mjs --review-queue > /tmp/easy-viet-review.jsonl
+```
+
+Chạy riêng từng chế độ. Danh sách chỉ được xuất sau khi qua kiểm tra
+định lượng. Lệnh không thay đổi CSV hay trạng thái duyệt. Mỗi dòng có mã
+từ, mã buổi, slide, chủ đề, các nhóm việc còn thiếu và hai mã SHA-256.
+Đối chiếu rowSha256 với bản JSON của dòng CSV theo thứ tự cột gốc và
+lessonSha256 với byte gốc của bài. Cần đối chiếu lại nếu một mã thay đổi.
+
+| Cấp | Tổng | Có bản thảo nghĩa | Cần biên soạn | Có lời thoại |
+|---|---:|---:|---:|---:|
+| PRE_A1 | 35 | 35 | 0 | 32 |
+| A1 | 500 | 144 | 356 | 433 |
+| A2 | 650 | 58 | 592 | 586 |
+| B1 | 800 | 0 | 800 | 605 |
+| B2 | 850 | 0 | 850 | 587 |
+| C1 | 875 | 0 | 875 | 739 |
+| C2 | 825 | 0 | 825 | 760 |
+| Tổng | 4.535 | 237 | 4.298 | 3.742 |
+
+Ưu tiên lời thoại chứa nguyên từ hoặc cụm từ trong buổi giới thiệu.
+Nếu không có lời thoại, ghi vị trí tương tác đầu tiên có từ đích. Có 407
+mục trỏ tới lựa chọn, 367 tới đề bài và 19 tới phần tương tác khác. Không
+sử dụng câu nhiễu làm ví dụ. Người biên tập cần kiểm tra nghĩa theo ngữ cảnh
+kể cả khi có lời thoại.
+
+- [ ] Soạn nghĩa và ví dụ cho 4.298 mục còn lại.
+- [ ] Chuyên gia rà soát cả 4.535 mục. Chú ý cách gọi tiền ở hai miền,
+  sự khác nhau giữa hóa đơn và biên lai, nghĩa của gửi tiền và tiền chẵn.
+- [ ] Kiểm định độc lập từng bản IPA Bắc và Nam, lưu hồ sơ duyệt.
+- [ ] Audio tiếp tục hoãn. Chỉ xử lý khi có quyết định mở lại.
+- [ ] Kiểm tra lại --publish-ready trước khi xem xét chuyển sang runtime.
