@@ -1,0 +1,16 @@
+{
+  "name": "easy-viet-workspace",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": "24.22.3"
+  },
+  "scripts": {
+    "check:content": "node tools/workspace/check-content.mjs",
+    "report:coverage": "node tools/curriculum/30_curriculum_coverage.mjs --markdown",
+    "report:tts": "node tools/tts/33_tts_inventory.mjs",
+    "report:mcq": "node tools/curriculum/34_audit_mcq_distractors.mjs --markdown"
+  }
+}
