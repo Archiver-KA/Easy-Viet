@@ -1,11 +1,29 @@
-# Easy Viet • local PostgreSQL
+# Easy Viet • private PostgreSQL
 
 [Spec 02](../../docs/specs/02_database_schema.txt) owns the models. The checked-in
 Prisma schema is generated from its first three sections. The SQL migration adds
-constraints, invoker triggers and private access controls. The approved local
-scope covers nine models. Billing, OAuth/session exchange, HTTP endpoints,
-content imports, Supabase deployment and production credentials remain outside
-this change. No workspace runtime package is installed.
+constraints, invoker triggers and private access controls. The approved scope
+covers nine models. Billing, OAuth/session exchange, HTTP endpoints, content
+imports and production credentials remain outside this change. No workspace
+runtime package is installed.
+
+## Easy-Viet on Supabase
+
+The Singapore project recorded `20261228143049_easy_viet_learning` on 2026-12-28.
+It used the SQL from `prisma/migrations/202612280001_learning/migration.sql`
+at commit `21a58973c163ddbebfb75ce1754618799202bd77`. This is one migration.
+Keep the SQL file immutable. The hosted database uses Supabase migration
+history. It has no Prisma migration history table. Before any future Prisma
+deployment there, verify the schema and baseline `202612280001_learning`
+as applied. Never replay the initial DDL against the hosted schema.
+
+The initial cloud smoke run locked all nine empty tables, ran the SQL test
+body in a rollback-only subtransaction, then verified zero rows in each table.
+All nine tables had RLS enabled with no client policies. The anon,
+authenticated and service_role roles had no schema usage, table privileges or
+function execution rights in easy_viet. Four application triggers and ten
+foreign keys were present. Supabase reported seven foreign keys without
+covering indexes at INFO level. No indexes were added outside this migration.
 
 ## Reproduce on a disposable local database
 
