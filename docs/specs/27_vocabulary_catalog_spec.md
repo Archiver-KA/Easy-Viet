@@ -166,7 +166,7 @@ ALTER TABLE authoring.vocabulary_catalog_stage ENABLE ROW LEVEL SECURITY;
 | **Tổng** | **4.535** | **4.535** | **0** |
 
 - 47 node dạy từ đạt chỉ tiêu; 3 checkpoint có 0 mục mới. 573 phiên có từ mới, 3 phiên không có từ mới; toàn bộ 576 phiên theo 13b đạt hạn mức từ.
-- B12 giữ nguyên 237 bản thảo cũ. Bổ sung 356 bản thảo A1 cho năm node về phố cổ Hà Nội, gọi phở, Hội An, lịch sinh hoạt và đặt xe. Cả 315 mục thuộc các node FREE v1.0 đều có bản thảo. Tổng cộng 593 mục có loại từ, nghĩa tiếng Việt, bốn bản dịch và ví dụ. Còn 3.942 mục có `sense_key=pending`.
+- B12 giữ nguyên 593 bản thảo trước đó và bổ sung 3.942 bản thảo từ A2 đến C2. Cả 4.535 mục đã có mã nghĩa, loại từ, nghĩa tiếng Việt, bản dịch EN/JA/KO/ZH và ví dụ tiếng Việt. Không còn mục có `sense_key=pending`.
 - Giữ nguyên các trường IPA, ID và quan hệ giới thiệu. Đối chiếu âm tiết lặp trong từng giọng chỉ phát hiện sai lệch nội bộ. Chưa xác nhận tính chính xác ngữ âm. Đề nghị người duyệt kiểm tra nghĩa của “họ” trong bài làm quen, cách phân chia phần thịt trong món phở, phạm vi nghĩa của “màu xanh” và ranh giới từ trong “sai số nhà”.
 - Toàn bộ 4.535 mục: IPA Bắc/Nam `DRAFT_UNVERIFIED`, audio `DEFERRED`, review `DRAFT_UNREVIEWED`; 0 IPA Bắc/Nam đã kiểm định, 0 audio được tạo, 0 mục nghiệm thu. Đủ quota không đồng nghĩa đủ chất lượng ngôn ngữ hoặc sẵn sàng học/publish.
 
@@ -204,19 +204,19 @@ lessonSha256 với byte gốc của bài. Cần đối chiếu lại nếu một
 Từ B12, mỗi dòng kèm cấp độ, IPA nháp hai miền và dấu thanh trong
 `ipaDraft`. Trường `draft` chứa nghĩa, bản dịch, ví dụ và loại từ đã soạn.
 Giá trị `null` cho biết chưa có bản thảo nghĩa. Không sao chép lời thoại hay
-phương án nhiễu làm bản dịch. Trong 3.942 mục còn thiếu, 3.222 có dẫn chứng
-lời thoại và 720 cần đối chiếu tình huống ngoài lời thoại.
+phương án nhiễu làm bản dịch. Trong 3.942 bản thảo bổ sung, 3.222 mục có dẫn chứng
+lời thoại và 720 mục cần đối chiếu tình huống ngoài lời thoại.
 
 | Cấp | Tổng | Có bản thảo nghĩa | Cần biên soạn | Có lời thoại |
 |---|---:|---:|---:|---:|
 | PRE_A1 | 35 | 35 | 0 | 32 |
 | A1 | 500 | 500 | 0 | 433 |
-| A2 | 650 | 58 | 592 | 586 |
-| B1 | 800 | 0 | 800 | 605 |
-| B2 | 850 | 0 | 850 | 587 |
-| C1 | 875 | 0 | 875 | 739 |
-| C2 | 825 | 0 | 825 | 760 |
-| Tổng | 4.535 | 593 | 3.942 | 3.742 |
+| A2 | 650 | 650 | 0 | 586 |
+| B1 | 800 | 800 | 0 | 605 |
+| B2 | 850 | 850 | 0 | 587 |
+| C1 | 875 | 875 | 0 | 739 |
+| C2 | 825 | 825 | 0 | 760 |
+| Tổng | 4.535 | 4.535 | 0 | 3.742 |
 
 Ưu tiên lời thoại chứa nguyên từ hoặc cụm từ trong buổi giới thiệu.
 Nếu không có lời thoại, ghi vị trí tương tác đầu tiên có từ đích. Có 407
@@ -224,7 +224,10 @@ mục trỏ tới lựa chọn, 367 tới đề bài và 19 tới phần tương
 sử dụng câu nhiễu làm ví dụ. Người biên tập cần kiểm tra nghĩa theo ngữ cảnh
 kể cả khi có lời thoại.
 
-- [ ] Soạn nghĩa và ví dụ cho 3.942 mục còn lại.
+- [x] Soạn nghĩa, bốn bản dịch và ví dụ cho 3.942 mục còn lại.
+- [ ] Đối chiếu “cất bến” với cách dùng tại bến tàu, “hạt nhân” với thuật ngữ
+  cà phê và “ví dặm” với tên gọi dân ca ví, giặm. Kiểm tra vai giao tiếp
+  của “mệ” và “o” trong bài Huế. Giữ nguyên dạng từ nguồn trong khi chờ duyệt.
 - [ ] Chuyên gia rà soát cả 4.535 mục. Chú ý cách gọi tiền ở hai miền,
   sự khác nhau giữa hóa đơn và biên lai, nghĩa của gửi tiền và tiền chẵn.
 - [ ] Kiểm định độc lập từng bản IPA Bắc và Nam, lưu hồ sơ duyệt.
