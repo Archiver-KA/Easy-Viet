@@ -1,6 +1,8 @@
 # Easy Viet
 
-This repository uses one pnpm workspace for the web backend, mobile shell, shared packages, authored lessons, and production tools. The platform directories are scaffolds; framework dependencies and runtime contracts remain gated by the architecture specifications.
+This repository uses one pnpm workspace for the web backend, mobile shell, shared packages, authored lessons, and production tools. The Next.js web application and API have local integration coverage. The mobile shell and scene packages remain scaffolds.
+
+**Release status — blocked.** See [Product readiness and remaining work](docs/product-readiness.md) for the v1.0 scope, outstanding decisions, checks and evidence. [Document 41](docs/specs/41_implementation_dependency_plan.md) owns dependency order.
 
 | Area | Source of truth |
 |---|---|
@@ -15,4 +17,4 @@ This repository uses one pnpm workspace for the web backend, mobile shell, share
 
 Run `pnpm check:content` after changing lesson data or its source catalogs. `pnpm report:coverage` and `pnpm report:tts` provide human-readable coverage and the planned speech inventory. See [workspace layout](docs/workspace-layout.md) for ownership and migration details.
 
-The 50 lessons have valid pedagogy review hashes. Audio, images, translations, runtime schemas, and platform builds have not been approved for production by this layout change.
+The 50 authored nodes have current pedagogy review hashes. All vocabulary entries have drafts. Specialist review, both IPA reviews and audio remain open under [spec 27](docs/specs/27_vocabulary_catalog_spec.md). Keep drafts out of the runtime database.

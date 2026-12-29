@@ -2,6 +2,8 @@
 
 Status: documentation consistency reviewed for PR #5; implementation gates remain open. This record does not approve an application build, database migration, billing integration, renderer adoption or store release.
 
+This is the historical PR #5 audit. Consult [41](41_implementation_dependency_plan.md) for later scoped approvals and [product readiness](../product-readiness.md) for outstanding work.
+
 ## Review scope and result
 
 The audit compared PR #5 with the curriculum already merged in PR #6 and with the existing contracts in 01–25. The architecture documents were renumbered to 36–41, so the curriculum's 28–35 files retain their names. The merged branch keeps NVIDIA TTS and all 50 authored nodes untouched. The new material assigns one authority per domain and labels the existing Creem schema and diagrams as the web legacy contract.

@@ -1,8 +1,8 @@
 # 41. Implementation dependency plan
-Status: approved architecture, documentation consistency reviewed in 42; no application implementation authorized by this batch.
+Status — this document owns sequencing. The original documentation batches and their gates are recorded below. Later dated approvals apply only to the stated scope. See [product readiness](../product-readiness.md) for the current backlog and release evidence.
 F1–F5/K6/K7: synchronize existing documents, ADR required, root AGENTS.md and module rules as needed, stop on conflicts, one documentation-only branch/PR, one authority per contract. No application code.
 Order: audit and resolve document conflicts → canonical schemas and dependency compatibility → shared core/API and scene projection → platform adapters → acceptance and benchmarks → independent release gates.
-Open gates: exact dependency versions; PixiJS benchmark (23/40); RevenueCat evaluation (39); store policy (39); camera/cache/runtime numeric limits (17/25); payment plan ranking, stable ID ordering and provider-switch cycle boundary details; native session exchange details. Do not implement affected modules until their gate is resolved. Do not invent values.
+The initial gates covered dependency versions, PixiJS measurements (23/40), RevenueCat and store review (39), camera and runtime limits (17/25), billing selection and cycle rules, and native session exchange. Apply the scoped approvals below. Keep unresolved work blocked and do not invent limits.
 Designated authority: 01 system; 02 persistence; 03/03b curriculum/types; 10 domain invariants; 17 scene/projection; 18 renderer; 19 compiler; 20 lifecycle; 23 budgets; 24 renderer tests; 25 security/cache; 36 platform architecture; 37 viewport policy; 38 adapters; 39 release; 40 cross-platform tests; 41 sequencing. Existing curriculum and vocabulary unchanged.
 Batches 01–05 added documents 36–41, ADRs and AGENTS.md, and appended synchronization amendments to legacy specifications. Projection/payment requirements were transferred to designated owners. Documentation boundary audit is recorded in 42. Physical schemas, provider-neutral state diagrams and implementation gates remain unresolved; no claim of implementation acceptance.
 
@@ -30,7 +30,9 @@ OAuth activation, real purchases, content publication, credentials and
 native delivery outside this batch. No new roles or grants.
 
 2026-12-29 · P0 B9–B13. Local web invariants, recovery, exercise components,
-offline vocabulary drafts and cross-release consistency checks. No cloud
+offline vocabulary drafts and cross-release consistency checks.
+B12 now covers every level through C2. [Spec 27](27_vocabulary_catalog_spec.md)
+tracks draft counts and outstanding specialist, IPA and audio review. No cloud
 writes, build automation, native dependencies, new permissions or publication.
 Retain the existing score units, session ownership and review gates.
 
