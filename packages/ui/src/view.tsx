@@ -11,7 +11,7 @@ const intro = {
   start: ['Ready to learn?', 'Choose your account to get started.', 'pho', 'login'],
 } as const
 const launch = { launch: 'opening', opening: 'ready', ready: 'welcome' } as const
-function Welcome({ screen, go }: View) {
+export function Welcome({ screen, go }: Pick<View, 'screen' | 'go'>) {
   if (screen === 'launch' || screen === 'opening' || screen === 'ready') {
     return (
       <button className="launch purple" onClick={() => go(launch[screen])}>
@@ -263,7 +263,7 @@ function Discovery(v: View) {
     </>
   )
 }
-const titles: Partial<Record<Screen, string>> = {
+export const titles: Partial<Record<Screen, string>> = {
   search: 'Search',
   filter: 'Search filters',
   saved: 'Saved',
@@ -296,7 +296,7 @@ const titles: Partial<Record<Screen, string>> = {
   locked: 'Lesson locked',
   limit: 'Monthly limit',
 }
-const back: Partial<Record<Screen, Screen>> = {
+export const back: Partial<Record<Screen, Screen>> = {
   search: 'today',
   filter: 'search',
   explore: 'journeys',

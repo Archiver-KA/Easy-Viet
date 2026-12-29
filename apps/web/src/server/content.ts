@@ -50,9 +50,20 @@ export function decode(node: Lesson) {
       requireContent(/^o[1-6]$/.test(id))
       return { id, textVi: text(choice.textVi) }
     })
-    const answer = question ? text(question.correctOptionId) : null
+    // The authored S06 writing prompt is a neutral step. No text is submitted.
+    const writing =
+      question &&
+      row.maxPoints === 0 &&
+      slideId.endsWith('-S06') &&
+      row.slideType === 'SentenceBuilderSlide' &&
+      !Object.hasOwn(question, 'options') &&
+      !Object.hasOwn(question, 'correctOptionId') &&
+      typeof question.answerVi === 'string' &&
+      question.answerVi.trim().length > 0
+    const answer = question && !writing ? text(question.correctOptionId) : null
     requireContent(
       !question ||
+        writing ||
         (choices.length >= 2 &&
           choices.some((o) => o.id === answer) &&
           new Set(choices.map((o) => o.id)).size === choices.length),

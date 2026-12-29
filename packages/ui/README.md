@@ -1,6 +1,6 @@
 # Shared presentation
 
-Private React views for the two shells. No package exports, dependency changes, platform imports or backend actions. The host supplies the view model and handles intents. Never use the test host for authorization, course access, account state, charging or persistence.
+Private React views and styles exported to the Next web shell. No platform imports or backend actions. The host supplies the view model and handles intents. Never use the test host for authorization, course access, account state, charging or persistence.
 
 ## Compatibility evidence for the UI fixture
 
@@ -9,7 +9,7 @@ Private React views for the two shells. No package exports, dependency changes, 
 | Repository | Node 24.22.3 and pnpm 11.25.0, existing frozen lockfile |
 | External browser fixture | React and React DOM 19.1.0, esbuild 0.25.12, Playwright Core 1.57.0 |
 | Type checks | TypeScript 5.9.2 and @types/react 19.1.10 |
-| Next, Vite, Capacitor, native SDKs and release builds | Unverified. Gates 01, 03, 04 and contracts in 39–42 remain open. |
+| Vite, Capacitor, native SDKs and release builds | Unverified. Gates 01, 03, 04 and contracts in 39–42 remain open. |
 
 The isolated fixture tool versions are not proposed application dependencies. No production schema, auth, scene camera, entitlement or assessment policy is established here.
 

@@ -21,3 +21,10 @@ Real provider integration and publishing remain blocked.
 2026-12-29 · Delegated XP, study duration and streak rules are documented in
 10. Reuse B3 records and dashboard. No schema change. Vocabulary readiness
 is audited under 27. Preserve expert review, IPA and audio requirements.
+
+2026-12-29 · B5–B8 web integration. Use the existing web pins and internal
+UI/API client workspaces. Authorize applying the two checked-in deltas to
+Easy-Viet's private hosted schema (18 models). Prepare staging configuration
+only. Verify the Google callback with a local simulated provider. Keep real
+OAuth activation, real purchases, content publication, credentials and
+native delivery outside this batch. No new roles or grants.
