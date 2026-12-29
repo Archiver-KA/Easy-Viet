@@ -6,8 +6,12 @@ import { published } from './learning'
 export async function save(tx: Tx, userId: string, raw: unknown) {
   const { nodeId, saved } = bookmarkInput(raw)
   if (saved) {
-    if (!(await tx.mapNode.findFirst({ where: { id: nodeId, ...published }, select: { id: true } })))
-      throw new ApiError(404, 'NOT_FOUND')
+    // Keep publication stable until the bookmark commits.
+    const visible = await tx.$queryRaw<{ id: string }[]>`
+      SELECT n.id FROM easy_viet."MapNode" n JOIN easy_viet."StoryArc" a ON a.id=n."arcId"
+      WHERE n.id=${nodeId} AND n."isPublished" AND a."isPublished" AND n."releasePhase"='v1.0'
+      FOR SHARE OF n,a`
+    if (!visible.length) throw new ApiError(404, 'NOT_FOUND')
     await tx.savedNode.createMany({ data: [{ nodeId, userId }], skipDuplicates: true })
   } else await tx.savedNode.deleteMany({ where: { userId, nodeId } })
   return { nodeId, saved }

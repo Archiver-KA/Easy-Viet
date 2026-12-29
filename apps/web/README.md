@@ -153,3 +153,31 @@ the original fixture when reconciling. No automatic reassignment or replay.
 - [x] B7 staging configuration check and isolated Google sign-in, cancel, logout and returning user.
 - [x] B8 lesson, reload, retry, latest versus best result and vocabulary review.
 - [ ] Staging deployment, real Google consent and callback, hosted application writes and native device tests.
+
+## P0 · B9–B11 local checks
+
+Each authenticated v1 GET uses a repeatable-read snapshot for that response.
+Concurrent requests may still observe different commits. Bookmark creation
+holds shared locks on the published node and arc through commit. Deletion
+remains available to the owner if the content is withdrawn.
+
+The isolated smoke run above now races conflicting submissions, finalization
+and the first PRO open. It checks expired access and replay after withdrawal.
+The browser goes offline before a write, then drops a response after a scored
+mistake commits. After reconnecting, a fresh read must restore the same step
+and preserve exactly one penalty. No writes are queued or retried automatically.
+
+Run the additional offline checks from the repository root with the same
+external browser tool directory and Chromium as above.
+
+```sh
+node tests/ui/exercise.mjs
+node tests/ui/smoke.mjs
+node --test tools/curriculum/27_review_queue.test.mjs tools/curriculum/30_consistency.test.mjs apps/web/tests/staging.mjs
+node tools/workspace/check-content.mjs
+node tools/curriculum/34_audit_mcq_distractors.mjs --markdown
+```
+
+The complete authoring checks cover all releases. Only v1.0 exercises are
+projected by the existing web tests. Full media, audio, native device tests
+and linguistic approval remain outside this verification.

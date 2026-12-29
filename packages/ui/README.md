@@ -37,3 +37,16 @@ node tests/ui/smoke.mjs
 ```
 
 The preview opens on Today. Append `?screen=launch` for onboarding or `?screen=calendar&theme=dark` for the dark calendar. The smoke test checks the six proposed viewport sizes in spec 40 plus 320×568 and 568×320. It verifies layout and icon state, then navigates all states on phone portrait, phone landscape and desktop in both themes. It checks rotation with a partially built sentence and a selected date. These are UI checks, not cross-platform acceptance, pixel baselines or native-device tests.
+
+## Web exercise components
+
+`@easy-viet/ui/exercise` exports ExerciseHeader, Dialogue, Options,
+SentenceCheck, Draft and VerdictCard. The host supplies a public step and
+handles intents. Choices use their original IDs. Repeated identical display
+labels render once. The server rejects a label shared with the keyed answer.
+Sentence confirmation sends the selected option ID. Draft text is local to
+one ungraded prompt and is discarded on unmount. A new prompt must have a
+distinct React key. The result and penalty are server decisions.
+
+Run `node tests/ui/exercise.mjs` with the external tools above for both themes,
+keyboard input, duplicate labels, six choices, rotation and draft reset.

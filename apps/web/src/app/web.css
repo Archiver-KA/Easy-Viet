@@ -33,10 +33,6 @@ body {
 .live .access .onboard section:first-child {
   background: var(--ev-purple);
 }
-.live .speech small {
-  text-transform: capitalize;
-  margin: 0 0 4px;
-}
 .live .panel progress {
   width: 100%;
 }
@@ -109,15 +105,4 @@ body {
 }
 .live .answers b {
   flex-shrink: 0;
-}
-.live textarea {
-  box-sizing: border-box;
-  width: 100%;
-  resize: vertical;
-  padding: 12px;
-  font: inherit;
-  color: inherit;
-  background: var(--ev-paper);
-  border: 1px solid currentColor;
-  border-radius: 16px;
 }

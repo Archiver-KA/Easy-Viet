@@ -78,13 +78,18 @@ export async function api(
     if (!session) throw new ApiError(401, 'UNAUTHENTICATED')
     const userId = session.user.id
     const raw = req.method === 'GET' ? undefined : await payload(req)
-    const result = await db.$transaction(async (tx) => {
-      const live = await tx.$queryRaw`SELECT 1 FROM easy_viet."Session"
+    // A single GET can read cards, counts and activity in separate statements.
+    // Pin one snapshot for the response. Writers retain their explicit row locks.
+    const result = await db.$transaction(
+      async (tx) => {
+        const live = await tx.$queryRaw`SELECT 1 FROM easy_viet."Session"
         WHERE id=${session.session.id} AND "userId"=${userId}
         AND "expiresAt" > clock_timestamp() AT TIME ZONE 'UTC' FOR SHARE`
-      if (!Array.isArray(live) || !live.length) throw new ApiError(401, 'UNAUTHENTICATED')
-      return work(tx, userId, raw)
-    })
+        if (!Array.isArray(live) || !live.length) throw new ApiError(401, 'UNAUTHENTICATED')
+        return work(tx, userId, raw)
+      },
+      req.method === 'GET' ? { isolationLevel: 'RepeatableRead' } : undefined,
+    )
     return json(result)
   } catch (e) {
     return failure(e)

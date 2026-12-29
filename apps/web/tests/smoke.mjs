@@ -184,6 +184,21 @@ test('B0/B8: unique source keys, all v1.0 projections and no answer fields', () 
   assert.throws(() => decode({ id: hanoi, slides: rows, maxScore: 230 }))
 })
 
+test('B9: inconsistent keys, ambiguous answers and blank prompts fail closed', () => {
+  const rows = structuredClone(toTestRows(lessons[0]))
+  const lesson = { id: hanoi, slides: rows, maxScore: rows.reduce((sum, r) => sum + r.maxPoints, 0) }
+  const q = rows.find((r) => r.maxPoints).contentJson.interaction
+  const before = structuredClone(q)
+  q.answerVi = 'Different reference'
+  assert.throws(() => decode(lesson))
+  Object.assign(q, structuredClone(before))
+  q.options.find((o) => o.id !== q.correctOptionId).textVi = ' ' + q.answerVi.normalize('NFD')
+  assert.throws(() => decode(lesson))
+  Object.assign(q, structuredClone(before))
+  q.promptVi = '  '
+  assert.throws(() => decode(lesson))
+})
+
 test('penalty floor, neutral step and progression', () => {
   let state = { units: 0, cursor: 0, revision: 0, mistakes: 0 }
   for (let i = 0; i < 12; i++) state = advance(state, 10, false)
@@ -282,7 +297,9 @@ test('web authentication, isolation, curriculum and mastery', async (t) => {
       }
       const body = { ...input, revision, optionId: correct }
       const submit = () => request('v1/answers', body)
-      const result = await submit()
+      const closing = i === slides.length - 1
+      const [result, replay] = await Promise.all(closing ? [submit(), submit()] : [submit()])
+      if (closing) assert.deepEqual(result, replay)
       assert.equal(result.correct, task ? true : null)
       assert.equal(result.revision, ++revision)
       if (i === slides.length - 1) assert.deepEqual(await submit(), result)
@@ -307,6 +324,34 @@ test('web authentication, isolation, curriculum and mastery', async (t) => {
   assert.notEqual(foreign.attemptId, run.attemptId)
   await request('v1/answers', first, 409, other)
   assert.equal((await request('v1/attempts', identity(hanoi), 200, other)).revision, 0)
+  await t.test('B9: conflicting answers at the same revision commit exactly one receipt', async () => {
+    const send = (body) => request('v1/answers', body, 200, other)
+    const identity2 = { ...first, attemptId: foreign.attemptId }
+    await send(identity2)
+    const step = (await request('v1/attempts', identity(hanoi), 200, other)).step
+    const choices = step.choices.slice(0, 2)
+    assert.equal(choices.length, 2)
+    const replies = await Promise.all(
+      choices.map(async (c) => {
+        const body = { ...identity2, slideId: step.slideId, revision: 1, optionId: c.id }
+        const result = await fetch(base + '/api/v1/answers', {
+          method: 'POST',
+          headers: { origin: base, cookie: other, 'content-type': 'application/json' },
+          body: JSON.stringify(body),
+        })
+        return { body, status: result.status, data: await result.json() }
+      }),
+    )
+    assert.deepEqual(replies.map((r) => r.status).sort(), [200, 409])
+    assert.equal(replies.find((r) => r.status === 409).data.error, 'REVISION_CONFLICT')
+    const accepted = replies.find((r) => r.status === 200)
+    assert.deepEqual(await send(accepted.body), accepted.data)
+    const after = await db.learningAttempt.findUniqueOrThrow({ where: { id: foreign.attemptId } })
+    assert.equal(after.revision, 2)
+    assert.equal(after.cursor, accepted.data.correct ? 2 : 1)
+    assert.equal(after.mistakes, accepted.data.correct ? 0 : 1)
+    assert.equal(await db.learningSubmission.count({ where: { attemptId: foreign.attemptId } }), 2)
+  })
   await t.test('B3 bookmarks, calendar, owner checks and duplicate FSRS reviews', () =>
     studyChecks(request, other, hanoi),
   )
@@ -323,11 +368,16 @@ test('web authentication, isolation, curriculum and mastery', async (t) => {
   await db.storyArc.updateMany({ data: { isPublished: false } })
   assert.equal((await catalog()).length, 0)
   await request('v1/attempts', identity(hanoi), 404)
+  await request('v1/answers', first, 404)
+  await request('v1/saved', { nodeId: hanoi, saved: true }, 404)
+  assert.deepEqual((await request('v1/catalog', undefined, 200, other)).nodes, [])
   await db.session.updateMany({
     where: { userId: (await request('v1/profile', undefined, 200, other)).id },
     data: { expiresAt: new Date(0) },
   })
   await request('v1/profile', undefined, 401, other)
+  await request('v1/answers', { ...first, attemptId: foreign.attemptId }, 401, other)
+  assert.equal(await db.learningSubmission.count({ where: { attemptId: foreign.attemptId } }), 2)
   await request('auth/sign-out', {})
   await request('v1/profile', undefined, 401)
 })

@@ -20,12 +20,41 @@ test('One traceable editorial item per authored ID without publishing or exposin
   assert.equal(items.length, summary.target)
   assert.equal(new Set(items.map((item) => item.vocab_id)).size, summary.target)
   assert.equal(items.filter((item) => item.blockers.includes('lexical')).length, summary.pendingSenses)
+  const syllables = new Map()
+  const counts = new Map()
   for (const item of items) {
+    counts.set(item.level, (counts.get(item.level) ?? 0) + 1)
+    const parts = item.word_vi.toLocaleLowerCase('vi').split(/[\s-]+/u)
+    const north = item.ipaDraft.north.slice(1, -1).split(' ')
+    const south = item.ipaDraft.south.slice(1, -1).split(' ')
+    const tones = item.ipaDraft.tones.split('-')
+    for (const xs of [north, south, tones]) assert.equal(xs.length, parts.length, item.vocab_id)
+    parts.forEach((syllable, i) => {
+      const pair = [north[i], south[i], tones[i]]
+      if (syllables.has(syllable)) assert.deepEqual(pair, syllables.get(syllable), item.vocab_id)
+      else syllables.set(syllable, pair)
+    })
+    if (['PRE_A1', 'A1'].includes(item.level)) assert.ok(item.draft, item.vocab_id)
+    assert.equal(item.draft === null, item.blockers.includes('lexical'))
+    if (item.draft) {
+      for (const key of ['vi', 'en', 'ja', 'ko', 'zh', 'example'])
+        assert.ok(item.draft[key].trim(), item.vocab_id)
+      const words = item.draft.example.normalize('NFC').toLocaleLowerCase('vi')
+      const target = RegExp.escape(item.word_vi.toLocaleLowerCase('vi'))
+      assert.match(
+        words,
+        new RegExp('(?<![\\p{L}\\p{N}])' + target + '(?![\\p{L}\\p{N}])', 'u'),
+        item.vocab_id,
+      )
+    }
+
     assert.match(item.rowSha256, /^[0-9a-f]{64}$/)
     assert.match(item.lessonSha256, /^[0-9a-f]{64}$/)
     assert.equal(item.session.split('/')[1], item.context.slide.split('-')[0])
     if (item.context.source !== 'dialogue')
       assert.deepEqual(Object.keys(item.context), ['slide', 'source'])
   }
+  assert.equal(counts.get('PRE_A1'), 35)
+  assert.equal(counts.get('A1'), 500)
   assert.throws(() => run('--review-queue', '--publish-ready'), /by itself/)
 })

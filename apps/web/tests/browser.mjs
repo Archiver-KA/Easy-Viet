@@ -196,20 +196,29 @@ export async function browserJourney(lesson, pro) {
     await screen('sessions')
     await click('Start lesson', main)
     const slides = lesson.sessions.flatMap((s) => s.slides)
+    const resumeAt = async (expected) => {
+      await click('Reload')
+      await screen('today')
+      await click('Notifications', page.locator('header'))
+      await screen('notifications')
+      await main.locator('.row').filter({ hasText: lesson.node.titleVi }).click()
+      await click('Resume lesson', main)
+      await screen(expected)
+    }
+    const persisted = async () => {
+      const { id } = await db.userNodeProgress.findFirstOrThrow({
+        where: { userId: user.id, nodeId: lesson.node.id },
+      })
+      return db.learningAttempt.findFirstOrThrow({ where: { progressId: id, number: 1 } })
+    }
     for (const [i, s] of slides.entries()) {
       const number = i % 6
       const expected = ['dialogue', 'tone', 'menu', 'request', 'order', 'transfer'][number]
       await screen(expected)
-      if (i === 1) {
-        await page.reload()
-        await screen('today')
-        await click('Notifications', page.locator('header'))
-        await screen('notifications')
-        await main.locator('.row').filter({ hasText: lesson.node.titleVi }).click()
-        await click('Resume lesson', main)
-        await screen(expected)
-        await capture('practice')
-      }
+      const meter = main.getByRole('progressbar')
+      assert.equal(await meter.getAttribute('aria-valuenow'), String(i + 1))
+      assert.equal(await meter.getAttribute('aria-valuemax'), String(slides.length))
+      if (i === 1) await capture('practice')
       const task = s.interaction
       if (!task) {
         await click(i === slides.length - 1 ? 'Finish lesson' : 'Continue', main)
@@ -220,10 +229,51 @@ export async function browserJourney(lesson, pro) {
         await main.locator('.answers button').nth(idx).click()
         if (number === 4) {
           await screen('sentence')
+          if (i === 4 && !correct) {
+            await page.setViewportSize({ width: 844, height: 390 })
+            await main.getByText(task.options[idx].textVi, { exact: true }).first().waitFor()
+            await click('Choose again', main)
+            await screen('order')
+            await page.setViewportSize({ width: 390, height: 844 })
+            await main.locator('.answers button').nth(idx).click()
+            await screen('sentence')
+          }
           await click('Check sentence', main)
         }
       }
-      if (i < 6) {
+      if (i === 1) {
+        const before = await persisted()
+        await page.context().setOffline(true)
+        await page.waitForFunction(() => !navigator.onLine)
+        await choose(false)
+        await page.locator('.ev [role=alert]').filter({ hasText: 'offline' }).waitFor()
+        assert.deepEqual(await persisted(), before)
+        await page.context().setOffline(false)
+        await resumeAt(expected)
+        assert.deepEqual(await persisted(), before)
+      }
+      if (i === 3) {
+        // A scored error commits, but the browser never receives the receipt.
+        const before = await persisted()
+        let submitted = 0
+        await page.route(base + '/api/v1/answers', async (route) => {
+          submitted++
+          const response = await route.fetch()
+          assert.equal(response.status(), 200)
+          assert.equal((await response.json()).correct, false)
+          await route.abort('connectionreset')
+        })
+        await choose(false)
+        await page.locator('.ev [role=alert]').waitFor()
+        await page.unroute(base + '/api/v1/answers')
+        await resumeAt(expected)
+        const after = await persisted()
+        assert.equal(submitted, 1)
+        assert.equal(after.revision, before.revision + 1)
+        assert.equal(after.cursor, before.cursor)
+        assert.equal(after.mistakes, 1)
+        assert.equal(after.units, before.units)
+      } else if (i < 6 || i === 9) {
         await choose(false)
         await screen(
           ['retry', 'retry', 'menuRetry', 'requestRetry', 'orderRetry', 'transferRetry'][number],
@@ -232,6 +282,8 @@ export async function browserJourney(lesson, pro) {
       }
       await choose(true)
       await screen('correct')
+      await main.locator('[role=status]').getByText(task.answerVi, { exact: true }).first().waitFor()
+      if (i === 3) assert.equal((await persisted()).units, 9)
       await click('Continue', main)
     }
     await screen('passed')

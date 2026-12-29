@@ -138,7 +138,12 @@ export async function billingChecks(request, other, cookie, pho) {
   const open = (input) => request('v1/attempts', input)
   await request('v1/attempts', { ...inputs[0], version: '0'.repeat(64) }, 409)
   assert.equal((await get()).used, 0)
-  for (const input of inputs.slice(0, 5)) await open(input)
+  await request('v1/attempts', { ...inputs[0], number: 2 }, 409)
+  assert.equal((await get()).used, 0)
+  const concurrent = await Promise.all([open(inputs[0]), open(inputs[0])])
+  assert.deepEqual(concurrent[0], concurrent[1])
+  assert.equal((await get()).used, 1)
+  for (const input of inputs.slice(1, 5)) await open(input)
   assert.equal((await get()).remaining, 1)
   const race = await Promise.all(
     inputs.slice(5).map(async (input) => {
