@@ -17,6 +17,7 @@ test('One traceable editorial item per authored ID without publishing or exposin
     .trim()
     .split('\n')
     .map((line) => JSON.parse(line))
+  assert.equal(summary.pendingSenses, 0)
   assert.equal(items.length, summary.target)
   assert.equal(new Set(items.map((item) => item.vocab_id)).size, summary.target)
   assert.equal(items.filter((item) => item.blockers.includes('lexical')).length, summary.pendingSenses)
@@ -34,19 +35,17 @@ test('One traceable editorial item per authored ID without publishing or exposin
       if (syllables.has(syllable)) assert.deepEqual(pair, syllables.get(syllable), item.vocab_id)
       else syllables.set(syllable, pair)
     })
-    if (['PRE_A1', 'A1'].includes(item.level)) assert.ok(item.draft, item.vocab_id)
-    assert.equal(item.draft === null, item.blockers.includes('lexical'))
-    if (item.draft) {
-      for (const key of ['vi', 'en', 'ja', 'ko', 'zh', 'example'])
-        assert.ok(item.draft[key].trim(), item.vocab_id)
-      const words = item.draft.example.normalize('NFC').toLocaleLowerCase('vi')
-      const target = RegExp.escape(item.word_vi.toLocaleLowerCase('vi'))
-      assert.match(
-        words,
-        new RegExp('(?<![\\p{L}\\p{N}])' + target + '(?![\\p{L}\\p{N}])', 'u'),
-        item.vocab_id,
-      )
-    }
+    assert.ok(item.draft, item.vocab_id)
+    assert.notEqual(item.draft.sense, 'pending', item.vocab_id)
+    for (const key of ['sense', 'type', 'vi', 'en', 'ja', 'ko', 'zh', 'example'])
+      assert.ok(item.draft[key].trim(), item.vocab_id)
+    const words = item.draft.example.normalize('NFC').toLocaleLowerCase('vi')
+    const target = RegExp.escape(item.word_vi.toLocaleLowerCase('vi'))
+    assert.match(
+      words,
+      new RegExp('(?<![\\p{L}\\p{N}])' + target + '(?![\\p{L}\\p{N}])', 'u'),
+      item.vocab_id,
+    )
 
     assert.match(item.rowSha256, /^[0-9a-f]{64}$/)
     assert.match(item.lessonSha256, /^[0-9a-f]{64}$/)
@@ -56,5 +55,10 @@ test('One traceable editorial item per authored ID without publishing or exposin
   }
   assert.equal(counts.get('PRE_A1'), 35)
   assert.equal(counts.get('A1'), 500)
+  assert.equal(counts.get('A2'), 650)
+  assert.equal(counts.get('B1'), 800)
+  assert.equal(counts.get('B2'), 850)
+  assert.equal(counts.get('C1'), 875)
+  assert.equal(counts.get('C2'), 825)
   assert.throws(() => run('--review-queue', '--publish-ready'), /by itself/)
 })
