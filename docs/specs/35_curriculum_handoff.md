@@ -1,5 +1,7 @@
 # Bàn giao bản thảo giáo trình và dự toán TTS
 
+Theo dõi [điều kiện phát hành](../product-readiness.md) và [danh sách duyệt từ vựng](27_vocabulary_catalog_spec.md). Audio đang hoãn. Dự toán bên dưới chỉ kiểm kê văn bản, chưa cho phép gọi dịch vụ TTS.
+
 ## Phạm vi đã chốt
 
 Theo `30_curriculum_coverage.mjs`, cả 50/50 node đã có nội dung: 576/576 phiên, 3.456/3.456 slide và 4.535/4.535 mục từ mới. Cả 50 node có review sư phạm AI độc lập với SHA-256 khớp JSON hiện hành; không có review cũ, node lệch nguồn hoặc node cần cân bằng vị trí đáp án. Validator nội dung và kho từ đạt 0 lỗi. `32_audit_vocab_exposure.mjs` báo 0 mục từ mới vắng trong thoại hoặc tương tác của phiên dự kiến. `34_audit_mcq_distractors.mjs` là kiểm tra tín hiệu độ khó và lặp phương án; các trường hợp nổi bật đã được đọc và sửa theo ngữ cảnh.

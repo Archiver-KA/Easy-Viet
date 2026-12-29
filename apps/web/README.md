@@ -1,4 +1,6 @@
-# Easy Viet web · B0–B8
+# Easy Viet web · B0–B11
+
+See [product readiness](../../docs/product-readiness.md) for cross-platform release blockers and B12–B13 evidence. The checks below cover the local web scope.
 
 The Next shell mounts the shared UI at `/`. Session, access, lesson state,
 reviews, saved items and statistics come from the server. Only the appearance
