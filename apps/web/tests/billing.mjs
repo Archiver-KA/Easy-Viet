@@ -143,6 +143,52 @@ export async function billingChecks(request, other, cookie, pho) {
   const concurrent = await Promise.all([open(inputs[0]), open(inputs[0])])
   assert.deepEqual(concurrent[0], concurrent[1])
   assert.equal((await get()).used, 1)
+  // Exercise a genuine content change with an open PRO attempt, mastery
+  // and an existing FSRS schedule. The original bytes must resume exactly.
+  const original = concurrent[0]
+  const probe = {
+    ...inputs[0],
+    attemptId: original.attemptId,
+    revision: original.revision,
+    slideId: original.step.slideId,
+    optionId: null,
+  }
+  const snapshot = async () => ({
+    access: await db.effectiveAccess.findMany({ orderBy: { userId: 'asc' } }),
+    progress: await db.userNodeProgress.findMany({ orderBy: { id: 'asc' } }),
+    attempts: await db.learningAttempt.findMany({ orderBy: { id: 'asc' } }),
+    receipts: await db.learningSubmission.findMany({
+      orderBy: [{ attemptId: 'asc' }, { revision: 'asc' }],
+    }),
+    cards: await db.userVocabCard.findMany({
+      orderBy: { id: 'asc' },
+      include: { reviews: { orderBy: { revision: 'asc' } } },
+    }),
+  })
+  const before = await snapshot()
+  assert.ok(before.progress.some((p) => p.isPassed && p.bestScorePct === 99))
+  assert.ok(before.cards.some((c) => c.reviews.length))
+  const first = slides.find((s) => s.orderIndex === 0)
+  const replace = (contentJson) =>
+    db.lessonSlide.update({ where: { id: first.id }, data: { contentJson } })
+  try {
+    await replace({ ...first.contentJson, titleVi: first.contentJson.titleVi + ' changed' })
+    const changed = (await request('v1/catalog')).nodes.find((n) => n.id === pho).version
+    assert.notEqual(changed, inputs[0].version)
+    for (const version of [inputs[0].version, changed]) {
+      const rejected = await request('v1/attempts', { ...inputs[0], version }, 409)
+      assert.equal(rejected.error, 'CONTENT_CHANGED')
+    }
+    assert.equal((await request('v1/answers', probe, 409)).error, 'CONTENT_CHANGED')
+    const stale = await request('v1/answers', { ...probe, version: changed }, 409)
+    assert.equal(stale.error, 'STALE_ATTEMPT')
+    assert.deepEqual(await snapshot(), before)
+  } finally {
+    await replace(first.contentJson)
+  }
+  assert.deepEqual(await open(inputs[0]), original)
+  assert.deepEqual(await snapshot(), before)
+  assert.equal((await get()).used, 1)
   for (const input of inputs.slice(1, 5)) await open(input)
   assert.equal((await get()).remaining, 1)
   const race = await Promise.all(

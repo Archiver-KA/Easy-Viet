@@ -291,7 +291,12 @@ export function Student(props: Controller) {
                       {d.studyMinutes} min · {d.sessions} sessions · {d.xp} XP
                     </small>
                   </div>
-                  <progress aria-label={d.day} value={d.studyMinutes} max={max} />
+                  <progress
+                    aria-label={d.day}
+                    aria-valuetext={d.studyMinutes + ' min · ' + d.sessions + ' sessions · ' + d.xp + ' XP'}
+                    value={d.studyMinutes}
+                    max={max}
+                  />
                 </div>
               ))}
               <small>Time is estimated from activity up to two minutes apart.</small>

@@ -24,7 +24,16 @@ export async function browserJourney(lesson, pro) {
   page.on('pageerror', (err) => failures.push(err.message))
   const screen = async (id) => {
     await page.locator('.ev[data-screen="' + id + '"][aria-busy=false]').waitFor()
-    if (!seen.has(id) && process.env.EV_LAYOUT_MATRIX === '1') {
+    if (!seen.has(id)) {
+      for (const role of ['button', 'searchbox', 'textbox', 'progressbar']) {
+        assert.equal(
+          await page.getByRole(role, { name: '', exact: true }).count(),
+          0,
+          id + ' unnamed ' + role,
+        )
+      }
+    }
+    if ((!seen.has(id) || id === 'recall') && process.env.EV_LAYOUT_MATRIX === '1') {
       const original = page.viewportSize()
       for (const [width, height] of [
         [1920, 1080],
@@ -130,7 +139,11 @@ export async function browserJourney(lesson, pro) {
     await click('Next month', main)
     await screen('calendar')
     await page.setViewportSize({ width: 390, height: 844 })
-    await click('14', main)
+    await button('13', main).focus()
+    await page.keyboard.press('Tab')
+    assert.equal(await main.locator('.calendar :focus').getAttribute('aria-label'), '14')
+    assert.match(await button('14', main).getAttribute('aria-description'), /, 14 [A-Za-z]+ [0-9]{4}$/)
+    await page.keyboard.press('Space')
     await main.locator('.calendar [aria-label="14"][aria-pressed=true]').waitFor()
     await page.setViewportSize({ width: 844, height: 390 })
     await screen('calendar')
@@ -288,9 +301,53 @@ export async function browserJourney(lesson, pro) {
     }
     await screen('passed')
     await click('Review vocabulary', main)
-    await screen('review')
-    await click('Show meaning', main)
-    await screen('recall')
+    const devtools = await page.context().newCDPSession(page)
+    await devtools.send('DOM.enable')
+    await devtools.send('CSS.enable')
+    async function rendered(selector, expected) {
+      const target = main.locator(selector)
+      assert.equal(await target.innerText(), expected)
+      await page.evaluate(() => document.fonts.ready.then(() => true))
+      const { root } = await devtools.send('DOM.getDocument')
+      const { nodeId } = await devtools.send('DOM.querySelector', {
+        nodeId: root.nodeId,
+        selector: 'main ' + selector,
+      })
+      const { fonts } = await devtools.send('CSS.getPlatformFontsForNode', { nodeId })
+      assert.ok(fonts.some((f) => f.glyphCount > 0))
+      if ((await target.getAttribute('lang')) === 'zh') {
+        assert.ok(!fonts.some((f) => f.familyName === 'Noto Sans CJK JP'))
+      }
+      console.log('Font', await target.getAttribute('lang'), fonts.map((f) => f.familyName).join(', '))
+    }
+    for (const [lang, label, text] of [
+      ['ja', '日本語', 'こんにちは'],
+      ['ko', '한국어', '안녕하세요'],
+      ['zh', '中文', '你好'],
+      ['en', 'English', 'hello'],
+    ]) {
+      if (lang !== 'ja') {
+        await tab('Profile')
+        await click('Edit profile', main)
+        await click(/^Language/, main)
+        await screen('language')
+        await button(label, main).press('Enter')
+        await main.locator('button[aria-pressed=true]').filter({ hasText: label }).waitFor()
+        await screen('language')
+        await tab('Profile')
+        await click(/^Vocabulary review/, main)
+      }
+      await screen('review')
+      assert.equal(await main.locator('.card h1[lang=vi]').innerText(), 'xin chào')
+      assert.equal(await main.locator('.card p[lang]').count(), 0)
+      await button('Show meaning', main).press('Enter')
+      await screen('recall')
+      assert.equal(await page.locator('html').getAttribute('lang'), 'en')
+      await rendered('.card p[lang=' + lang + ']', text)
+      if (lang === 'ja') await rendered('.card h1[lang=vi]', 'xin chào')
+    }
+    await devtools.detach()
+    assert.equal(await db.cardReview.count({ where: { card: { userId: user.id } } }), 0)
     await click('Word detail', main)
     await screen('word')
     await click('Got it', main)
@@ -302,6 +359,14 @@ export async function browserJourney(lesson, pro) {
     await screen('pathway')
     await click('Study time', main)
     await screen('time')
+    const bars = main.getByRole('progressbar')
+    assert.ok((await bars.count()) > 0)
+    for (const bar of await bars.all()) {
+      assert.match(await bar.getAttribute('aria-label'), /^\d{4}-\d{2}-\d{2}$/)
+      const detail = await bar.locator('..').locator('small').innerText()
+      assert.equal(await bar.getAttribute('aria-valuetext'), detail)
+      assert.equal(parseInt(detail, 10), Number(await bar.getAttribute('value')))
+    }
     await tab('Profile')
     await click('Sign out', main)
     await screen('signout')
@@ -406,8 +471,8 @@ export async function browserJourney(lesson, pro) {
       Array.from(seen).at(-1),
       'on',
       await page.locator('.ev').getAttribute('data-screen'),
-      (await page.locator('body').innerText()).slice(0, 240),
-      failures,
+      'page errors',
+      failures.length,
     )
     await capture('failure')
     throw e

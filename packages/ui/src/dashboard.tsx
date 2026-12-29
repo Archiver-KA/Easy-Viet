@@ -248,6 +248,9 @@ export function Calendar(view: Pick<View, 'calendar' | 'day' | 'go' | 'chooseDay
               <button
                 key={i}
                 aria-label={String(d)}
+                aria-description={new Date(year, month - 1, d).toLocaleDateString('en-GB', {
+                  dateStyle: 'full',
+                })}
                 aria-pressed={day === d}
                 data-mark={marked.includes(d) || events.some((e) => e.day === d)}
                 onClick={() => chooseDay(d)}

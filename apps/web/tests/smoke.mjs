@@ -9,7 +9,9 @@ import { betterAuth } from 'better-auth'
 import { testUtils } from 'better-auth/plugins'
 import { prismaAdapter } from 'better-auth/adapters/prisma'
 import { db } from '@easy-viet/db'
-import { decode } from '../src/server/content.ts'
+import { isDeepStrictEqual } from 'node:util'
+import { InvalidInput } from '@easy-viet/contracts'
+import { decode, version } from '../src/server/content.ts'
 import { advance } from '@easy-viet/learning-core'
 
 const base = process.env.BETTER_AUTH_URL
@@ -55,10 +57,162 @@ function toTestRows({ node, sessions }) {
     )
     .map((t, orderIndex) => ({ ...t, orderIndex }))
 }
-async function fixtures() {
+// Disposable rehearsal only. No provider, production importer or publication path.
+async function rehearsal() {
+  const rows = readFileSync(
+    new URL('../../../content/sources/07_Master_Curriculum_Nodes_A1_to_C2.csv', import.meta.url),
+    'utf8',
+  )
+    .trim()
+    .split(/\r?\n/)
+    .slice(1)
+  const batch = []
+  const missing = []
+  for (const row of rows) {
+    const [id, arcId, parent, layer, cefrLevel, releasePhase, accessTier, threshold] = row.split(',', 8)
+    if (releasePhase !== 'v1.0') continue
+    const source = load(id)
+    const { node } = source
+    const meta = {
+      id,
+      arcId,
+      parentId: parent || null,
+      layer: Number(layer),
+      cefrLevel,
+      accessTier,
+      passThresholdPct: Number(threshold),
+    }
+    for (const [key, value] of Object.entries(meta)) assert.equal(node[key], value, id + ' ' + key)
+    if (node.sceneAssetId == null) missing.push(id)
+    else assert.ok(typeof node.sceneAssetId === 'string' && node.sceneAssetId.trim())
+    const slides = toTestRows(source)
+    batch.push({
+      ...meta,
+      releasePhase,
+      titleVi: node.titleVi,
+      titleLocalized: {},
+      hotspotsJson: [],
+      sceneAssetId: node.sceneAssetId ?? 'test-only-missing-scene',
+      isPublished: false,
+      maxScore: slides.reduce((n, s) => n + s.maxPoints, 0),
+      slides,
+    })
+  }
+  assert.deepEqual(missing.sort(), [
+    'node_boss_a1_checkpoint',
+    'node_ha_l4_cham_heritage',
+    'node_hn_l4_craft_village',
+    'node_life_time_schedule',
+    'node_pre_alphabet_tones',
+    'node_pre_spelling_telex',
+  ])
+  assert.equal(batch.length, 19)
+  const empty = async () => {
+    assert.equal(await db.storyArc.count(), 0)
+    assert.equal(await db.mapNode.count(), 0)
+    assert.equal(await db.lessonSlide.count(), 0)
+  }
+  async function stage(tx, entries) {
+    const versions = []
+    for (const { slides, ...meta } of entries) {
+      const { id, arcId } = meta
+      const steps = decode({ ...meta, slides })
+      if (!(await tx.storyArc.findUnique({ where: { id: arcId } }))) {
+        await tx.storyArc.create({
+          data: { id: arcId, slug: arcId, titleJson: {}, descriptionJson: {}, isPublished: false },
+        })
+      }
+      if (!(await tx.mapNode.findUnique({ where: { id } }))) {
+        await tx.mapNode.create({ data: { ...meta, slides: { create: slides } } })
+      }
+      const stored = await tx.mapNode.findUniqueOrThrow({
+        where: { id },
+        include: { slides: { orderBy: { orderIndex: 'asc' } } },
+      })
+      for (const [key, value] of Object.entries(meta))
+        assert.deepEqual(stored[key], value, id + ' ' + key)
+      const ordered = stored.slides.map(({ nodeId, id: slide, ...fields }, i) => {
+        assert.equal(nodeId, id)
+        assert.equal(slide, slides[i].id)
+        return fields
+      })
+      if (
+        !isDeepStrictEqual(
+          ordered,
+          slides.map(({ id, ...fields }) => fields),
+        )
+      ) {
+        throw Error('Different projection under existing identity')
+      }
+      const lesson = {
+        id,
+        maxScore: stored.maxScore,
+        slides: ordered.map(({ orderIndex, slideType, contentJson, maxPoints }) => ({
+          orderIndex,
+          slideType,
+          contentJson,
+          maxPoints,
+        })),
+      }
+      const actual = decode(lesson)
+      assert.deepEqual(actual, steps)
+      for (const { view } of actual) {
+        assert.deepEqual(Object.keys(view).sort(), [
+          'choices',
+          'dialogue',
+          'planId',
+          'promptVi',
+          'slideId',
+          'titleVi',
+          'type',
+        ])
+        for (const choice of view.choices) assert.deepEqual(Object.keys(choice).sort(), ['id', 'textVi'])
+        for (const line of view.dialogue)
+          assert.deepEqual(Object.keys(line).sort(), ['speakerId', 'textVi'])
+      }
+      versions.push(version(lesson))
+    }
+    return versions
+  }
+  const rollback = Error('End of rehearsal')
+  await empty()
+  await assert.rejects(
+    db.$transaction(
+      async (tx) => {
+        const first = await stage(tx, batch)
+        assert.deepEqual(await stage(tx, batch), first)
+        assert.equal(await tx.lessonSlide.count(), 1020)
+        assert.equal(await tx.mapNode.count({ where: { isPublished: false } }), 19)
+        assert.equal(await tx.storyArc.count({ where: { isPublished: true } }), 0)
+        await tx.$executeRaw`SET CONSTRAINTS ALL IMMEDIATE`
+        throw rollback
+      },
+      { timeout: 30000 },
+    ),
+    (err) => err === rollback,
+  )
+  await empty()
+  const corrupt = structuredClone(batch[1])
+  corrupt.slides.find((s) => s.maxPoints).contentJson.interaction.correctOptionId = 'bad'
+  await assert.rejects(
+    db.$transaction((tx) => stage(tx, [batch[0], corrupt])),
+    InvalidInput,
+  )
+  await empty()
+  const drift = structuredClone(batch[0])
+  drift.slides[0].contentJson.titleVi += ' changed'
+  await assert.rejects(
+    db.$transaction((tx) => stage(tx, [batch[0], drift])),
+    /Different projection/,
+  )
+  await empty()
+}
+
+async function fixtures(t) {
   assert.deepEqual(await db.$queryRaw`SELECT current_database() as name`, [{ name: 'ev_b02_test' }])
   assert.equal(await db.user.count(), 0)
   assert.equal(await db.storyArc.count(), 0)
+  await t.test('P0: v1.0 private projection, repeat import, conflict and rollback', rehearsal)
   await db.$transaction(async (tx) => {
     await tx.storyArc.create({
       data: {
@@ -118,7 +272,10 @@ async function request(path, body, status = 200, as = cookie, origin = base) {
     body: body === undefined ? undefined : JSON.stringify(body),
   })
   const data = await response.text()
-  assert.equal(response.status, status, path + ' returned ' + response.status + ' ' + data.slice(0, 120))
+  assert.equal(response.status, status, path + ' returned ' + response.status)
+  if (path === 'v1/attempts' || path === 'v1/catalog') {
+    assert.doesNotMatch(data, /"feedback"|"answer"|feedbackVi|correctOrder|correctId|sampleResponseVi/)
+  }
   if (path.startsWith('v1/')) {
     assert.match(response.headers.get('cache-control'), /no-store/)
     assert.doesNotMatch(
@@ -209,7 +366,7 @@ test('penalty floor, neutral step and progression', () => {
 
 test('web authentication, isolation, curriculum and mastery', async (t) => {
   t.after(() => db.$disconnect())
-  await fixtures()
+  await fixtures(t)
   await db.vocabItem.create({
     data: {
       id: 'test-word',
@@ -217,7 +374,7 @@ test('web authentication, isolation, curriculum and mastery', async (t) => {
       ipa: 'fixture',
       tonePattern: 'fixture',
       cefrLevel: 'A1',
-      meaningJson: { en: 'hello' },
+      meaningJson: { en: 'hello', ja: 'こんにちは', ko: '안녕하세요', zh: '你好' },
       audioUrl: 'https://example.invalid/',
       introducedInNodeId: hanoi,
     },
@@ -298,7 +455,28 @@ test('web authentication, isolation, curriculum and mastery', async (t) => {
       const body = { ...input, revision, optionId: correct }
       const submit = () => request('v1/answers', body)
       const closing = i === slides.length - 1
-      const [result, replay] = await Promise.all(closing ? [submit(), submit()] : [submit()])
+      const burst = number === 1 && i === 0
+      const timings = []
+      const responses = await Promise.all(
+        Array.from({ length: burst ? 12 : closing ? 2 : 1 }, async () => {
+          const start = performance.now()
+          const reply = await submit()
+          timings.push(Math.round(performance.now() - start))
+          return reply
+        }),
+      )
+      const [result, replay] = responses
+      if (burst) {
+        for (const reply of responses) assert.deepEqual(reply, result)
+        assert.equal(await db.learningSubmission.count(), 1)
+        timings.sort((a, b) => a - b)
+        t.diagnostic(
+          'Loopback POST answers, 12 concurrent identical requests, 1 receipt, ms p50=' +
+            timings[5] +
+            ' p95=' +
+            timings[11],
+        )
+      }
       if (closing) assert.deepEqual(result, replay)
       assert.equal(result.correct, task ? true : null)
       assert.equal(result.revision, ++revision)
