@@ -15,7 +15,7 @@ function requireContent(condition: unknown): asserts condition {
   if (!condition) throw new InvalidInput()
 }
 function text(value: unknown) {
-  requireContent(typeof value === 'string' && value.length > 0)
+  requireContent(typeof value === 'string' && value.trim().length > 0)
   return value
 }
 export function decode(node: Lesson) {
@@ -68,6 +68,15 @@ export function decode(node: Lesson) {
           choices.some((o) => o.id === answer) &&
           new Set(choices.map((o) => o.id)).size === choices.length),
     )
+    if (answer !== null) {
+      // A duplicate distractor may be displayed once. An ambiguous key cannot be graded.
+      const label = choices.find((o) => o.id === answer)!.textVi
+      const canonical = (v: string) => v.normalize('NFC').trim().replace(/\s+/gu, ' ')
+      requireContent(choices.filter((o) => canonical(o.textVi) === canonical(label)).length === 1)
+      if (question && Object.hasOwn(question, 'answerVi')) {
+        requireContent(canonical(text(question.answerVi)) === canonical(label))
+      }
+    }
     // Construct the wire shape field by field. Never spread the source JSON.
     const view = {
       slideId,

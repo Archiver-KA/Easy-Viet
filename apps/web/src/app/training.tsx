@@ -1,3 +1,11 @@
+import {
+  ExerciseHeader,
+  Dialogue,
+  Draft,
+  Options,
+  SentenceCheck,
+  VerdictCard,
+} from '@easy-viet/ui/exercise'
 import { useState } from 'react'
 import { request } from '@easy-viet/api-client'
 import { Action, Art, Icon, Row } from '@easy-viet/ui/controls'
@@ -8,6 +16,7 @@ export function usePractice({ data, execute, go, screen, refresh }: Controller, 
   const [run, setRun] = useState<Run>()
   const [feedback, setFeedback] = useState('')
   const [note, setNote] = useState('')
+  const [submitted, remember] = useState('')
   const [chosen, pick] = useState('')
   const [due, setDue] = useState('')
   const { card } = data.reviews
@@ -205,6 +214,7 @@ export function usePractice({ data, execute, go, screen, refresh }: Controller, 
         slideId: step.slideId,
         optionId,
       })
+      remember(step.choices.find((c) => c.id === optionId)?.textVi ?? '')
       setNote(verdict.correct === null ? (verdict.feedback ?? '') : '')
       if (verdict.correct === false) {
         setRun({ ...run, revision: verdict.revision })
@@ -222,78 +232,54 @@ export function usePractice({ data, execute, go, screen, refresh }: Controller, 
   if (screen === 'correct' || wrong.some((s) => s === screen)) {
     const ok = screen === 'correct'
     return (
-      <>
-        <div role="status" className={'card stack ' + (ok ? 'mint' : 'error')}>
-          <h2>{ok ? 'Correct' : 'Try again'}</h2>
-          <p lang="vi">{feedback}</p>
-        </div>
-        <Action
-          action={() => {
-            pick('')
-            go(stage(run))
-          }}
-        >
-          {ok ? 'Continue' : 'Retry'}
-        </Action>
-      </>
+      <VerdictCard
+        ok={ok}
+        choice={submitted}
+        message={feedback}
+        proceed={() => {
+          pick('')
+          go(stage(run))
+        }}
+      />
     )
   }
   return (
     <>
-      <small>
-        {node.titleVi} · {offset + 1} / {node.slideCount}
-      </small>
-      <progress max={node.slideCount} value={offset + 1} aria-label="Lesson step" />
+      <small lang="vi">{node.titleVi}</small>
       {hint}
-      <h2 lang="vi">{step.titleVi}</h2>
-      {step.dialogue.map((line, i) => (
-        <div key={i} className="speech" lang="vi">
-          <small>{line.speakerId.replaceAll('_', ' ')}</small>
-          {line.textVi}
-        </div>
-      ))}
+      <ExerciseHeader
+        title={step.titleVi}
+        type={step.type}
+        position={offset + 1}
+        total={node.slideCount}
+      />
+      <Dialogue lines={step.dialogue} />
       {step.choices.length ? (
-        <>
-          <strong lang="vi">{step.promptVi}</strong>
-          {screen === 'sentence' && choice ? (
-            <>
-              <p className="card purple" lang="vi">
-                {choice.textVi}
-              </p>
-              <Action action={() => answer(choice.id)}>Check sentence</Action>
-              <Action secondary action={() => go('order')}>
-                Choose again
-              </Action>
-            </>
-          ) : (
-            <div className="answers stack">
-              {step.choices.map((c, i) => (
-                <button
-                  lang="vi"
-                  key={c.id}
-                  onClick={() => {
-                    if (position === 4) {
-                      pick(c.id)
-                      go('sentence')
-                    } else answer(c.id)
-                  }}
-                >
-                  <b>{String.fromCharCode(65 + i)}</b>
-                  {c.textVi}
-                </button>
-              ))}
-            </div>
-          )}
-        </>
+        screen === 'sentence' && choice ? (
+          <SentenceCheck
+            prompt={step.promptVi!}
+            sentence={choice.textVi}
+            submit={() => answer(choice.id)}
+            reset={() => {
+              pick('')
+              go('order')
+            }}
+          />
+        ) : (
+          <Options
+            prompt={step.promptVi!}
+            choices={step.choices}
+            choose={(id) => {
+              if (position === 4) {
+                pick(id)
+                go('sentence')
+              } else answer(id)
+            }}
+          />
+        )
       ) : (
         <>
-          {step.promptVi && (
-            <label className="stack">
-              <strong lang="vi">{step.promptVi}</strong>
-              <small>Optional practice · Your draft stays on this screen and is not graded.</small>
-              <textarea key={step.slideId} lang="vi" rows={4} autoComplete="off" spellCheck={false} />
-            </label>
-          )}
+          {step.promptVi && <Draft key={step.slideId} prompt={step.promptVi} />}
           <Action action={() => answer(null)}>
             {offset + 1 === node.slideCount ? 'Finish lesson' : 'Continue'}
           </Action>

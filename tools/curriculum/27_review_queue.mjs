@@ -66,6 +66,27 @@ export function reviewQueue(catalog) {
       word_vi: row.word_vi,
       session: session.planId,
       theme: session.theme,
+      level: row.cefr_level,
+      // Review-only evidence. A pending sense never borrows an example from an option.
+      draft:
+        row.sense_key === 'pending'
+          ? null
+          : {
+              sense: row.sense_key,
+              type: row.entry_type,
+              vi: row.meaning_vi,
+              en: row.meaning_en,
+              ja: row.meaning_ja,
+              ko: row.meaning_ko,
+              zh: row.meaning_zh,
+              example: row.example_vi,
+            },
+      note: row.usage_note,
+      ipaDraft: {
+        tones: row.tone_pattern,
+        north: row.ipa_tonal_draft,
+        south: row.ipa_southern_tonal_draft,
+      },
       context: findContext(session, row.word_vi),
       blockers,
       rowSha256: digest(JSON.stringify(row)),

@@ -28,3 +28,20 @@ Easy-Viet's private hosted schema (18 models). Prepare staging configuration
 only. Verify the Google callback with a local simulated provider. Keep real
 OAuth activation, real purchases, content publication, credentials and
 native delivery outside this batch. No new roles or grants.
+
+2026-12-29 · P0 B9–B13. Local web invariants, recovery, exercise components,
+offline vocabulary drafts and cross-release consistency checks. No cloud
+writes, build automation, native dependencies, new permissions or publication.
+Retain the existing score units, session ownership and review gates.
+
+B13 checked all 50 parent chains, 576 sessions, 3,456 scoped slide IDs and
+4,535 unique vocabulary introductions. There are 2,299 keyed interactions
+(2,195 scored), 343 ungraded writing prompts and 814 other steps. All 50
+review hashes were current. The source for node_hn_l3_local_market P002-S04
+contains two identical distractors. Keep the authored JSON and review hash
+intact until editorial review. Proposed replacement for the repeated second
+distractor to review in context is “Vậy cô cho cháu thêm hai quả trứng nhé.”
+The web kit shows a repeated option only once. Any additional affected slide
+fails the consistency test. The separate heuristic audit in tool 34 flagged
+14 repeated prompt occurrences, 54 repeated distractor occurrences and 43
+absolute-word pairs for editorial review. These counts can overlap.
