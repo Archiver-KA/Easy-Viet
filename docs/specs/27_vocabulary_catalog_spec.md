@@ -196,7 +196,9 @@ node tools/curriculum/27_validate_vocabulary.mjs --review-queue > /tmp/easy-viet
 ```
 
 Chạy riêng từng chế độ. Danh sách chỉ được xuất sau khi qua kiểm tra
-định lượng. Lệnh không thay đổi CSV hay trạng thái duyệt. Mỗi dòng có mã
+định lượng. Thứ tự lấy từ release_phase và access_tier của master 07.
+Ưu tiên v1.0 FREE, v1.0 PRO rồi các đợt sau. Giữ thứ tự CSV trong từng nhóm.
+Lệnh không thay đổi CSV hay trạng thái duyệt. Mỗi dòng có mã
 từ, mã buổi, slide, chủ đề, các nhóm việc còn thiếu và hai mã SHA-256.
 Đối chiếu rowSha256 với bản JSON của dòng CSV theo thứ tự cột gốc và
 lessonSha256 với byte gốc của bài. Cần đối chiếu lại nếu một mã thay đổi.
