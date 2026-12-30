@@ -106,3 +106,7 @@ body {
 .live .answers b {
   flex-shrink: 0;
 }
+/* The ZH glossary uses simplified forms. Keep native Apple text first. */
+.live .card p[lang='zh'] {
+  font-family: -apple-system, BlinkMacSystemFont, 'Noto Sans CJK SC', var(--ev-font);
+}

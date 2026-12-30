@@ -139,8 +139,16 @@ if (flags.some(f => !["--complete","--publish-ready","--review-queue"].includes(
 const queue = flags.includes("--review-queue");
 if (queue && flags.length !== 1) throw Error("Use --review-queue by itself");
 const catalog = parseCSV(read("27_vocabulary_catalog.csv"));
-const result = validate(catalog,parseCSV(read("07_Master_Curriculum_Nodes_A1_to_C2.csv")),parseCSV(read("04_MVP_Content_and_Asset_Matrix.csv")), read("13b_curriculum_syllabus_full.md"), {complete:queue||flags.includes("--complete"),publishReady:flags.includes("--publish-ready")});
+const master = parseCSV(read("07_Master_Curriculum_Nodes_A1_to_C2.csv"));
+const result = validate(catalog,master,parseCSV(read("04_MVP_Content_and_Asset_Matrix.csv")), read("13b_curriculum_syllabus_full.md"), {complete:queue||flags.includes("--complete"),publishReady:flags.includes("--publish-ready")});
 if (queue && result.ok) {
-  for (const item of reviewQueue(catalog)) console.log(JSON.stringify(item));
+  // Stable within each group. The master owns phase and access, never the CEFR level.
+  const rank = new Map(master.map(n => {
+    if (n.release_phase !== "v1.0") return [n.node_id, 2];
+    if (!["FREE", "PRO"].includes(n.access_tier)) throw Error("Unknown access tier");
+    return [n.node_id, n.access_tier === "FREE" ? 0 : 1];
+  }));
+  const ordered = catalog.toSorted((a,b) => rank.get(a.introduced_in_node_id) - rank.get(b.introduced_in_node_id));
+  for (const item of reviewQueue(ordered)) console.log(JSON.stringify(item));
 } else console.log(JSON.stringify(result, null, 2));
 if (!result.ok) process.exitCode = 1;

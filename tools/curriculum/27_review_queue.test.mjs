@@ -2,7 +2,8 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
 import { resolve } from 'node:path'
-import { curriculumToolsDir } from '../workspace/paths.mjs'
+import { readFileSync } from 'node:fs'
+import { curriculumToolsDir, sourcesDir } from '../workspace/paths.mjs'
 
 const run = (...args) =>
   execFileSync(process.execPath, [resolve(curriculumToolsDir, '27_validate_vocabulary.mjs'), ...args], {
@@ -21,6 +22,16 @@ test('One traceable editorial item per authored ID without publishing or exposin
   assert.equal(items.length, summary.target)
   assert.equal(new Set(items.map((item) => item.vocab_id)).size, summary.target)
   assert.equal(items.filter((item) => item.blockers.includes('lexical')).length, summary.pendingSenses)
+  const source = readFileSync(resolve(sourcesDir, '07_Master_Curriculum_Nodes_A1_to_C2.csv'), 'utf8')
+  const release = new Map()
+  for (const line of source.trim().split(/\r?\n/).slice(1)) {
+    const [id, , , , , phase, tier] = line.split(',', 7)
+    release.set(id, phase === 'v1.0' ? tier : 'later')
+  }
+  for (const [i, item] of items.entries()) {
+    const group = release.get(item.session.split('/')[0])
+    assert.equal(group, i < 315 ? 'FREE' : i < 1360 ? 'PRO' : 'later', item.vocab_id)
+  }
   const syllables = new Map()
   const counts = new Map()
   for (const item of items) {

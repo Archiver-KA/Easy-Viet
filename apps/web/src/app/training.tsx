@@ -41,10 +41,12 @@ export function usePractice({ data, execute, go, screen, refresh }: Controller, 
       )
     const dict: unknown = card.word.meaningJson
     const key = data.profile.nativeLang.toLowerCase()
-    const meaning =
+    const meanings =
       dict && typeof dict === 'object' && !Array.isArray(dict)
-        ? ((dict as Record<string, unknown>)[key] ?? (dict as Record<string, unknown>).en)
+        ? (dict as Record<string, unknown>)
         : null
+    const language = meanings?.[key] == null ? 'en' : key
+    const meaning = meanings?.[language]
     function rate(rating: 'again' | 'good') {
       if (!card) return
       void execute(async () => {
@@ -64,7 +66,9 @@ export function usePractice({ data, execute, go, screen, refresh }: Controller, 
         <div className="card yellow center">
           <h1 lang="vi">{card.word.wordVi}</h1>
           {screen !== 'review' && (
-            <p>{typeof meaning === 'string' ? meaning : 'Translation unavailable'}</p>
+            <p lang={typeof meaning === 'string' ? language : 'en'}>
+              {typeof meaning === 'string' ? meaning : 'Translation unavailable'}
+            </p>
           )}
           {screen === 'word' && (
             <>
