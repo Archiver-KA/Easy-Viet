@@ -50,3 +50,7 @@ absolute-word pairs for editorial review. These counts can overlap.
 
 ADR-008 authorizes phase 1 offline 3D standards, calibration and export only.
 Runtime schema, camera limits, renderer selection and release gates remain open.
+
+Phase 2 extends ADR-008 to the offline Sài Gòn sidewalk café, its characters,
+reusable objects and a local visual review of the first FREE greeting. The
+review tool has no app state or navigation authority. Publication remains gated.

@@ -36,20 +36,22 @@ def check(layer, img):
     )
 
 
-def render_layers(scene, layers, records, out, scale):
+def render_layers(scene, layers, records, out, scale, *, name="study", contacts=None):
     w, h = (d * scale for d in BAND)
     atlas = Image.new("RGBA", (w, h * 3))
     preview = Image.new("RGBA", (w, h))
+    if contacts is None:
+        contacts = {"buddy": 0.38, "coffee": 0.49}
     for item in records:
-        if item["layer"] != "static" and item["asset"] in ("buddy", "coffee"):
+        if item["layer"] != "static" and item["asset"] in contacts:
             contact(
                 layers[item["layer"]],
                 item["at"],
-                0.38 if item["asset"] == "buddy" else 0.49,
+                contacts[item["asset"]],
             )
     for i, key in enumerate(LAYERS):
-        for name, group in layers.items():
-            group.hide_render = name != key
+        for layer_id, group in layers.items():
+            group.hide_render = layer_id != key
         scene.render.film_transparent = key != "static"
         path = out / (key + ".png")
         scene.render.filepath = str(path)
@@ -69,7 +71,7 @@ def render_layers(scene, layers, records, out, scale):
     atlas.save(out / "atlas.png")
     preview.crop(
         (scale * PAD_X, scale * PAD_Y, w - scale * PAD_X, h - scale * PAD_Y)
-    ).save(out / "study.png")
+    ).save(out / f"{name}.png")
 
 
 def run(shot, output, scale, samples):
