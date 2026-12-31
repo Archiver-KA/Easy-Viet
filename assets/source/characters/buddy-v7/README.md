@@ -1,6 +1,6 @@
 # Buddy V7
 
-Bộ nhân vật 3D và phòng mẫu dùng để dựng hoạt hình, thử trang phục và tham khảo chuyển động. Bản HTML chạy độc lập. Ứng dụng Easy Viet vẫn dùng quy chuẩn SVG hiện có.
+Bộ nhân vật 3D và phòng mẫu dùng để dựng hoạt hình, thử trang phục và tham khảo chuyển động. Bản HTML chạy độc lập. Easy Viet dùng lại các collection theo [quy trình 3D](../../../../tools/scene3d/README.md).
 
 ![Ba bộ trang phục của Buddy](out/Trang_phuc.jpg)
 

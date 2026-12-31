@@ -1,0 +1,25 @@
+{
+  "version": "studio-v1",
+  "source": {
+    "Buddy7.blend": "77b56a1a046304252cb607cbaa858db6a265c0ee4437b89cf13045c6a9d5c79b",
+    "V6.json": "294b8b30a148010484c64c441c801a1e8acccea746194c02efb72fc8f677a823"
+  },
+  "camera": {"widthM": 9.2, "targetM": [0, 0, 1.1]},
+  "materials": {
+    "porcelain": "#FFF1DC", "sage": "#9AB8A3", "clay": "#B4583E",
+    "trim": "#F3C18C", "maple": "#E7AC77", "oak": "#D99A65",
+    "backdrop": "#C9DCD4", "edge": "#397B73"
+  },
+  "lights": [
+    {"id":"key", "xyz":[-1,-3.4,5], "color":"#FFE1BC", "watts":420, "size":3.1},
+    {"id":"fill", "xyz":[4,-0.7,3.3], "color":"#E2F3FF", "watts":160, "size":3.7},
+    {"id":"rim", "xyz":[0.1,1,4.4], "color":"#FFF2D7", "watts":140, "size":2.3}
+  ],
+  "buddy": {
+    "groups":["01  •  BUDDY", "02  •  Expression", "15   |   Studio • Closet"],
+    "rig":"BUDDY  |  Controls", "action":"95 • Chờ", "frame":28,
+    "anchors":["Root","Head","Pelvis","Hand.L","Hand.R","Foot.L","Foot.R"],
+    "wardrobe":{"Hair":1,"Hat":1,"Glasses":1,"Top":1,"Pants":1,"Shoes":1},
+    "lookUpDeg":20, "scale":0.68
+  }
+}

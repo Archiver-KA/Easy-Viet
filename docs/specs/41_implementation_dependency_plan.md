@@ -47,3 +47,6 @@ The web kit shows a repeated option only once. Any additional affected slide
 fails the consistency test. The separate heuristic audit in tool 34 flagged
 14 repeated prompt occurrences, 54 repeated distractor occurrences and 43
 absolute-word pairs for editorial review. These counts can overlap.
+
+ADR-008 authorizes phase 1 offline 3D standards, calibration and export only.
+Runtime schema, camera limits, renderer selection and release gates remain open.

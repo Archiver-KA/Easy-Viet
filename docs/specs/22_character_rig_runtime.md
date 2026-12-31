@@ -1,5 +1,7 @@
 # 22. Character Rig Runtime
 
+> [ADR-008](../adr/ADR-008-shared-3d-authoring.md) governs new scenes, props and characters. The vector rules below apply only to retained vector assets.
+
 **Status:** Proposed runtime contract  
 **Related:** 05 Design Style Guide, 09 Character Rig System, 16 Exploration Engine Architecture, 19 SVG Asset Compiler and Pipeline
 

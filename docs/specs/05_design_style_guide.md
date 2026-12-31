@@ -1,5 +1,7 @@
 # Visual Design Style Guide — Easy Viet (Khóa theo mẫu `assets/reference/sampleimage.png`)
 
+> [ADR-008](../adr/ADR-008-shared-3d-authoring.md) governs new scenes, props and characters. The vector rules below apply only to retained vector assets.
+
 Tài liệu này quy định chuẩn mực đồ họa Vector cho toàn bộ 15+ Nodes trên bản đồ Việt Nam, đảm bảo mọi nhân vật, cảnh nền và vật thể (`prop`) đồng nhất như được vẽ bởi cùng một họa sĩ. Tham chiếu phong cách: `assets/reference/sampleimage.png`.
 
 ---

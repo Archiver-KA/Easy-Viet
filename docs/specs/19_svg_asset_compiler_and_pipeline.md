@@ -1,5 +1,7 @@
 # 19. SVG Asset Compiler and Pipeline
 
+> [ADR-008](../adr/ADR-008-shared-3d-authoring.md) governs new scenes, props and characters. The vector rules below apply only to retained vector assets.
+
 **Status:** Proposed production contract  
 **Related:** 05 Design Style Guide, 08 SVG Production SOP and Prompts, 09 Character Rig System, 16 Exploration Engine Architecture, 17 Scene Graph and Runtime Contract
 
@@ -88,4 +90,4 @@ The SVG compiler owns SVG security validation, deterministic SVG output, and SVG
 
 ## Cross-platform documentation draft — audited for merge; implementation gates open
 
-Canonical SVG and generated textures; validate authored depth/focus/bounds and overscan according to 17. Preserve geometry identity and existing sanitization. Overscan cannot enlarge hotspot bounds. Cache identity per 25. Exact metadata schema and compiler validation fixtures remain implementation gates.
+Canonical vector sources and generated textures for SVG assets; validate authored depth/focus/bounds and overscan according to 17. Preserve geometry identity and existing sanitization. Overscan cannot enlarge hotspot bounds. Cache identity per 25. Exact metadata schema and compiler validation fixtures remain implementation gates.

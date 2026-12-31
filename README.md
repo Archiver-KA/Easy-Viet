@@ -11,7 +11,7 @@ This repository uses one pnpm workspace for the web backend, mobile shell, share
 | Web API and UI | `apps/web/` (Next.js Route Handlers own the backend) |
 | iOS and Android shell | `apps/mobile/` (Vite/Capacitor) |
 | Platform-independent code | `packages/` |
-| Visual source and asset manifests | `assets/` |
+| Visual source and asset manifests | `assets/` and [shared 3D authoring](tools/scene3d/README.md) |
 | Validators and TTS planning | `tools/` |
 | Architecture and ADRs | `docs/` |
 
