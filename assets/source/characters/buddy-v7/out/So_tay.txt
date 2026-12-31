@@ -1,0 +1,265 @@
+BUDDY 07    /    Tra cứu chuyển động và điều khiển
+
+ĐIỀU KHIỂN TRỰC TIẾP   /   Buddy7.html
+Giải nén ZIP. Mở Buddy7.html bằng Chrome, Edge, Firefox hoặc Safari phiên bản mới. Tệp chứa sẵn chuyển động, hình ảnh và nhạc. Nếu trình xem tệp trên điện thoại chặn JavaScript, mở bằng trình duyệt trên máy tính.
+
+• Chạm vào phần sàn trống. Buddy quay người, đi vòng qua đồ đạc và dừng tại đích. Chạm lần nữa khi đang đi để đổi hướng. Các điểm nằm trong vùng tránh va chạm được dời tới khoảng sàn trống gần nhất. Khi bấm lên hình đồ vật, lệnh tương tác được ưu tiên. Có thể tắt biểu tượng ghim để chọn sàn chính xác hơn.
+• Trên máy tính, giữ các phím mũi tên hoặc W A S D để đi tự do theo hướng màn hình. Thả phím để dừng. Nếu đang làm việc, Buddy sẽ hoàn tất trước khi đi.
+• Chọn một chấm sáng hoặc một trong 31 hoạt động. Buddy đi tới đúng nơi rồi mới hành động. Nếu đang bận, Buddy hoàn tất động tác và cất đạo cụ trước khi thực hiện lệnh đang chờ. Lệnh mới thay thế lệnh chờ. Dấu × hủy lệnh chờ.
+• Tự sinh hoạt cho Buddy lần lượt thực hiện lịch sinh hoạt, lặp lại khi kết thúc. Lệnh thủ công chuyển sang chế độ tự điều khiển. Tắt tự sinh hoạt để Buddy ngừng nhận việc mới. Nút tạm dừng dừng ngay.
+• Góc trên bên phải đổi ánh sáng ban ngày, buổi tối hoặc đèn ngủ. Nút kính lúp phóng gần và đi theo Buddy. Nút tốc độ chuyển giữa 1×, 1,5× và 2×.
+• Loa mặc định tắt. Bật loa để nghe nhạc không lời trong hai hoạt động Nghe nhạc và Nhảy theo nhạc. Các khẩu hình luyện âm chỉ có chuyển động miệng.
+• Bản tương tác dùng lưới hoạt hình lấy từ Blender, góc máy cố định, bản đồ độ sâu và ba nền Cycles. Bóng tiếp xúc và ánh sáng trên Buddy được tính gần đúng. Máy yếu có thể chạy chậm. Đạo cụ cầm tay được hiện và thu gọn theo động tác. Các ngón tay và điểm tiếp xúc được tạo dáng thủ công.
+
+DỰNG PHIM   /   Buddy7.blend   /   Blender 4.4
+Bấm Một ngày • 63 trong bảng Buddy để chạy hành trình dựng sẵn ở phòng gốc. Đặt Start 1, End 5951 khi tự chọn Action này. Dùng bảng bên dưới để tra khung hình.
+
+• Chọn BUDDY  |  Controls trong Outliner. Dùng Dope Sheet > Action Editor để chọn Action riêng, đặt Start = 1 và End theo bảng. Action riêng có vị trí sẵn, không chứa bước đi từ hoạt động trước. Để giữ liên tục khi tự dựng, sửa bản sao Action 63 và giữ các đoạn Travel. Các kênh điều khiển đạo cụ ở nhóm Props. Camera Living • Library và Living • Fridge cho góc cận cảnh.
+
+• Các Action 00–62 giữ từ bản trước. Action 55 là bản dựng cũ có cắt cảnh, dùng 63 để xem hành trình mới. Khi đổi sang Action cũ, đưa các giá trị đạo cụ và Fridge về 0 nếu vừa dừng giữa lúc sử dụng đạo cụ.
+
+MỐC TRONG ACTION 63     /     ACTION RIÊNG     /     SỐ KHUNG HÌNH
+    1      80   Vẫy chào                  61
+  126      82   Vươn vai                  76
+  260      69   Tưới cây                  109
+  518      65   Mở tủ lạnh                142
+  802      68   Uống trà                  105
+ 1036      64   Đọc sách                  156
+ 1275      66   Ngồi thiền                218
+ 1574      67   Nghe nhạc                 201
+ 1864      74   Gõ bàn phím               148
+ 2118      91   Luyện nguyên âm           133
+ 2319      92   Nói xin chào              47
+ 2437      70   Chụp ảnh                  93
+ 2605      71   Chơi game                 118
+ 2772      76   Xem phim                  227
+ 3100      73   Quét nhà                  126
+ 3321      72   Nâng tạ                   121
+ 3505      81   Bật nhảy                  46
+ 3590      78   Nhảy theo nhạc            149
+ 3795      88   Ăn mừng                   70
+ 3931      94   Ngắm phố                  86
+ 4066      85   Suy ngẫm                  66
+ 4231      89   Giơ ngón cái              59
+ 4348      90   Cúi chào                  53
+ 4423      87   Thả tim                   69
+ 4532      86   Cười khúc khích           62
+ 4694      93   Nhún vai                  59
+ 4787      84   Giật mình                 46
+ 4870      79   Ngất và tỉnh lại          272
+ 5175      77   Ngả lưng                  227
+ 5502      83   Ngáp ngủ                  67
+ 5606      75   Lên giường ngủ            255
+    —      95   Chờ                       121
+    —      96   Bước                      25
+
+THIẾT LẬP TỪ BẢN V5
+
+ĐỔI GIỜ VÀ BẬT ĐÈN
+1. Trong Outliner mở bộ sưu tập 05 | Home • Time & lighting. Chọn HOME | Time & lights. Trong Object Properties (ô vuông cam), mở Custom Properties.
+2. Chuyển sang Rendered bằng Z > Rendered hoặc nhấn F12. Chế độ Solid mặc định giúp xem động tác nhanh, không thể hiện ánh sáng thật.
+3. Auto bật sẽ lấy giờ từ Action của Buddy. Tắt Auto và chỉnh Hour từ 0 đến 24 để giữ một giờ tùy ý. Ví dụ 7.5 là 7 giờ 30. Sunlight chỉnh cường độ ánh sáng ngoài trời. Giờ trong cảnh là giờ nghệ thuật, không đồng bộ với đồng hồ máy.
+4. Manual lamps tắt sẽ giảm đèn trong phòng khi ban ngày và tự hạ đèn lúc đi ngủ. Bật Manual lamps để điều khiển từng đèn bất cứ lúc nào, kể cả giữa trưa. Mức 0 là tắt, 1 là bình thường, 2 là gấp đôi công suất, tối đa 4. Ceiling điều khiển đèn treo, Reading điều khiển đèn bàn trà, Desk là đèn bàn học và Bedside là đèn đầu giường. TV và Monitor bật/tắt ánh sáng màn hình. Hai màn hình ngừng phát sáng sau 22 giờ 06 trong chế độ tự động.
+5. Ví dụ cho phòng sáng lúc 20 giờ, tắt Auto, chọn Hour = 20, bật Manual lamps, đặt Ceiling = 2.25, Reading = 2, Desk = 1.75, Bedside = 2. Nhấn I trên giá trị nếu muốn ghi key cho hoạt cảnh của bạn.
+6. Để trở lại thiết lập mẫu, bật Auto, tắt Manual lamps và đặt các mức sáng về 1. Nếu ghép cảnh riêng, điều khiển Hour trên rig được ghi trong các Action. Khi tắt Auto, giá trị Hour trên HOME có ưu tiên.
+
+CÁC CẢNH SINH HOẠT
+Mở Dope Sheet > Action Editor, chọn rig BUDDY | Controls và chọn Action. Khung hình bên dưới là các đoạn trong bản tổng hợp 55. Với Action riêng, phát từ 1 đến độ dài tương ứng.
+56   Thức giấc trên giường    /    1–61    /    61 khung hình
+57   Vươn vai trên thảm    /    62–125    /    64 khung hình
+58   Đi về phía bàn học    /    126–175    /    50 khung hình
+59   Ngồi gõ phím    /    176–272    /    97 khung hình
+60   Ngồi xem TV, trời chuyển tối    /    273–453    /    181 khung hình
+62   Vẫy tay chào buổi tối    /    454–502    /    49 khung hình
+61   Gật gù, nằm xuống rồi ngủ    /    503–775    /    273 khung hình
+
+Các Action 00–54 được giữ lại và bố trí trong vùng thảm. Chúng được thiết kế cho sàn trống, có thể cần căn lại vị trí khi dùng sát đồ nội thất. Dùng bản sao Action nếu cần sửa. Để dùng lại chuyển động gốc ở vị trí khác, chỉnh các kênh Location và Rotation Z của đối tượng rig trong nhóm Home, không dịch riêng lưới hoặc các bộ phận gương mặt.
+
+MÁY QUAY VÀ RENDER
+Trong Scene Properties > Camera, chọn Home • Isometric để nhìn toàn phòng, Home • Desk cho bàn học, Home • Bed cho giường hoặc Home • Rug cho vùng thảm. Các máy quay Portrait và Close-up từ V4 giữ nguyên góc cũ, có thể bị đồ đạc che. Trở lại Home • Isometric sau khi quay cận cảnh. Mặc định góc nhìn 3D ẩn lớp phủ xương và đường dẫn. Bật Show Overlays trên thanh Viewport để xem lại.
+Căn phòng kiểu mô hình mở hai mặt, có tấm trần chỉ đổ bóng khi render và cảnh thành phố cách điệu phía ngoài cửa sổ. Dùng Cycles để có bóng đổ, ánh sáng hắt và phản xạ. Không cần texture ngoài hay bật Auto Run Python. Vật liệu, camera, ánh sáng và chuyển động nằm trong tệp.
+
+THƯ VIỆN TỪ V4   /   00–54
+CHỌN CLIP
+Chọn BUDDY  |  Controls, chuyển cửa sổ dưới sang Dope Sheet > Action Editor và chọn Action theo số. Đặt Start = 1 và End = số cuối ghi bên dưới. Action 00–25 giữ nội dung V3.
+Để ghép phim, dùng Push Down trên từng Action rồi sắp xếp các đoạn trong NLA Editor cùng một track. Dùng Repeat cho các đoạn lặp. Mọi đoạn đánh dấu lặp có tư thế đầu và cuối trùng nhau. Ngắt liên kết Action đang chạy trước khi thử điều khiển mặt thủ công. Tắt Effects trong Object Properties > Custom Properties của rig để ẩn các biểu tượng ở tất cả các clip. Icon, Opacity và Phase được Animate theo Action.
+
+CÁC CHUỖI CÓ SẴN
+50  Choáng và hồi tỉnh   /   1–260   /   26 → 27 → 28 → 29
+51  Một giấc ngủ   /   1–440   /   30 → 31 → 32 → 33 → 34 → 35 → 36 → 42
+52  Ngày nghỉ   /   1–347   /   31 → 37 → 38 → 39 → 41 → 36 → 40
+53  Phản ứng   /   1–355   /   48 → 49 → 43 → 44 → 45 → 46 → 47
+54  Tất cả động tác mới   /   1–1402   /   26 → 27 → 28 → 29 → 30 → 31 → 32 → 33 → 34 → 35 → 36 → 42 → 31 → 37 → 38 → 39 → 41 → 36 → 40 → 48 → 49 → 43 → 44 → 45 → 46 → 47
+
+CLIP RIÊNG   /   Số cuối là frame kết thúc, tính từ 1
+26   Dizzy   •   Choáng váng   /   67    (lặp)
+27   Faint   •   Ngất xỉu   /   56
+28   Knocked out   •   Nằm bất tỉnh   /   61    (lặp)
+29   Recover   •   Hồi tỉnh   /   76
+30   Yawn   •   Ngáp   /   55
+31   Sit down   •   Ngồi xuống   /   34
+32   Doze   •   Gật gù   /   63    (lặp)
+33   Lie down   •   Nằm xuống   /   48
+34   Sleep   •   Ngủ say   /   81    (lặp)
+35   Wake up   •   Thức giấc   /   61
+36   Stand up   •   Đứng dậy   /   34
+37   Lean back   •   Ngả lưng   /   33
+38   Chill   •   Thư giãn   /   81    (lặp)
+39   Sit upright   •   Ngồi thẳng   /   33
+40   Groove   •   Đung đưa   /   63    (lặp)
+41   Breathe   •   Ngồi thiền   /   69    (lặp)
+42   Stretch   •   Vươn vai   /   64
+43   Startled   •   Giật mình   /   34
+44   Sigh   •   Thở dài   /   55
+45   Giggle   •   Cười khúc khích   /   50
+46   Celebrate   •   Ăn mừng   /   58
+47   Adore   •   Thích mê   /   57
+48   Ponder   •   Suy nghĩ   /   54
+49   Shrug   •   Nhún vai   /   47
+
+GHÉP THEO TƯ THẾ
+• 27 kết thúc khi đã ngất. Lặp 28 rồi nối 29 để tỉnh và đứng dậy.
+• Từ đứng, dùng 31 để ngồi, 33 để nằm. Lặp 34 tùy độ dài giấc ngủ. 35 trở lại ngồi, 36 đứng lên.
+• Từ ngồi, dùng 37 để ngả lưng. Lặp 38 rồi nối 39 để ngồi thẳng. Có thể thêm 41 trước 36.
+• Sau khi sửa dáng mạnh, kiểm tra kênh Location Y cục bộ của Root (độ cao theo trục Z thế giới) đã được ghi theo từng khung hình để bám sàn. Các clip chạy tại chỗ và dùng hoạt hình keyframe. Hiệu ứng trang trí được dàn cho góc máy chính diện, đi cùng đối tượng rig.
+• Sao chép Action trước khi sửa nếu muốn giữ clip gốc. Các chuỗi 50–54 là những bản ghép độc lập, không tự đổi khi sửa clip riêng.
+
+ĐIỀU KHIỂN MẶT VÀ TAY   /   Kế thừa V3
+02   Chỉnh mặt
+Bấm X cạnh tên Action để bỏ liên kết trước khi thử các bộ điều khiển thủ công. Khi đó giá trị cuối có thể còn lưu, hãy đặt Eyes về -1 và các trường khác về 0. Các Action mẫu có Fake User để giữ lại trong tệp.
+Trong Object Properties (ô vuông cam) > Custom Properties của BUDDY | Controls, chỉnh Mood và Mouth theo ảnh tra cứu. Blink chạy từ 0 (mở) tới 1 (nhắm). Mouth = 0 dùng miệng của Mood. Mouth khác 0 thay phần miệng và giữ nét mắt. Đặt Blend = 0 để dùng Mouth, Blend = 1 để dùng Next.
+
+03   Làm khẩu hình
+Ví dụ chuyển từ môi khép sang A. Tại frame 1 đặt Mouth = 1, Next = 2, Blend = 0. Đưa chuột trên từng giá trị và nhấn I để ghi key. Ở frame 6 đổi Blend = 1 rồi nhấn I. Sang frame 7, đặt Mouth = 2, Next = 5, Blend = 0 và ghi lại cả ba. Tăng Blend dần đến 1 để chuyển sang O. Chọn Constant cho các kênh mã số và Bézier hoặc Linear cho Blend. Xem Action 13 và 14. Khi lồng tiếng, thêm âm thanh ở Video Sequencer rồi căn theo bản thu.
+Miệng đồ họa chiếu lên mặt, có răng và lưỡi cách điệu. Nên nhìn chính diện hoặc nghiêng nhẹ. Đây là minh họa thị giác, không mô phỏng bên trong khoang miệng hay tự nhận giọng nói. Các nhóm âm có thể dùng chung hình môi. Tên chữ Latin mô tả dáng miệng, không phải bảng IPA. Clip Xin chào chỉ minh họa nhịp môi, không kèm lời thu.
+
+04   Mở rộng
+Bỏ liên kết Action hiện tại, chọn New trong Action Editor, đặt tên và bật Fake User. Chọn rig > Pose Mode. Bật Armature Data > Viewport Display > In Front để nhìn xương xuyên thân. Dùng R xoay xương, G di chuyển Root. Chọn các xương cần ghi và nhấn I. Rig FK có Root, Pelvis, Spine, Head, hai chuỗi UpperArm / Forearm / Hand và Thigh / Shin / Foot. Alt R và Alt G trả về dáng nghỉ dang tay. Clip 01 khôi phục dáng ảnh mẫu. Với dáng mới, kiểm tra bàn chân, nách và bàn tay gần đầu ở cả góc bên. Đi bộ và chạy là chu kỳ tại chỗ. Dùng Root để thêm quãng đường di chuyển.
+Đầu và thân nối liền qua cổ trên cùng một lưới kín. Modifier Round • joints làm dịu vùng gập chân và cổ sau khi xương biến dạng lưới. Subdivision ở mức 1 khi chỉnh và 2 khi render. Mặt gồm các dải lưới có Shape Keys, driver và Shrinkwrap. Các dải chưa dùng thu về độ rộng bằng 0. Tránh Merge by Distance trên mặt hoặc Apply các modifier khi còn cần diễn hoạt. Không cần cài plug-in hay chạy mã ngoài.
+
+05   Mood
+00    Neutral
+01    Smile
+02    Laugh
+03    Love
+04    Excited
+05    Surprise
+06    Curious
+07    Shy
+08    Proud
+09    Wink
+10    Sad
+11    Cry
+12    Angry
+13    Pout
+14    Worried
+15    Sleep
+16    Confused
+17    Tired
+18    Mischief
+19    Kisses
+
+20    Cười rạng rỡ
+21    Đắc ý
+22    Há hốc
+23    Trêu đùa
+24    Căng thẳng
+25    Mê mẩn
+26    Cau có
+27    Cười hết cỡ
+28    Mơ màng
+29    E thẹn
+30    Mừng rơi lệ
+31    Trầm trồ
+32    Nài nỉ
+33    Hoảng hốt
+34    Đứng hình
+35    Liếc ngang
+36    Hoài nghi
+37    Nổi giận
+38    Cười tinh quái
+39    Khóc òa
+40    Giật mình
+41    Quyết tâm
+42    Ngáp ngủ
+43    Hớn hở
+
+06   Mouth / Next
+00    Auto
+01    MBP
+02    A
+03    E
+04    I
+05    O
+06    U
+07    AW
+08    OH
+09    R
+10    FV
+11    L
+12    TH
+13    SZ
+14    SHJ
+15    TDN
+16    KG
+17    W
+18    UH
+19    EE
+20    CH
+
+21    Cười mở rộng
+22    Cười khoe răng
+23    Chữ O lớn
+24    Lè lưỡi
+25    Nghiến răng
+26    Chúm chím
+27    Trễ môi
+28    Khóc lớn
+29    Ngáp
+30    Cười lệch
+31    Hét
+32    Cười vui
+
+07   Action và frame cuối
+00 • Showcase     337
+01 • Original     48
+02 • Idle     49
+03 • Wave     49
+04 • Yes     41
+05 • No     45
+06 • Present     43
+07 • Listen     44
+08 • Bow     41
+09 • Jump     34
+10 • Dance     37
+11 • Walk     25
+12 • Run     17
+13 • A E I O U     121
+14 • Xin chao     35
+15 • Visemes     210
+16 • Emotions     240
+17 • Like L     47
+18 • Like R     47
+19 • Like Both     47
+20 • Grip     55
+21 • Soft joints and thumbs     337
+
+22 • Reactions     336
+23 • Big mouths     288
+24 • Gaze     150
+25 • Speak with feeling     121
+
+08   Ngón cái
+Trong Object Properties > Custom Properties của BUDDY | Controls, L là trái của nhân vật, R là phải của nhân vật. Chọn 21 để xem thử tay, chân và cổ.
+• Thumb.L và Thumb.R ở 0 cho bàn tay tròn. Tăng tới 1 để giơ ngón cái.
+• Giữ Thumb ở 1 và tăng Grip cùng bên từ 0 lên 1 để cong ngón vào lòng bàn tay. Khi Thumb ở 0, Grip không làm lộ ngón.
+• Ghi key bằng I khi con trỏ nằm trên giá trị. Dùng 5–8 khung hình để ngón cái hiện dần hoặc thu về.
+• Action 17–19 minh họa giơ ngón, 20 minh họa cầm bằng hai tay. Để gắn đạo cụ riêng, dùng Child Of với Target là rig, Bone là Hand.L hoặc Hand.R và Set Inverse. Căn vị trí theo kích thước đạo cụ.
+
+09   Ghép ánh mắt với miệng
+• Mood 0–43 chọn cả khuôn mặt, 20–43 là các mẫu mới.
+• Eyes = -1 tự chọn mắt theo Mood. Eyes = 0–43 thay riêng mắt, lông mày, má và hiệu ứng nước mắt. Ví dụ chọn Mood = 23, Eyes = 20 và Mouth = 0 để ghép nụ cười lè lưỡi với mắt long lanh.
+• LookX và LookZ thay đổi nhẹ hướng nhìn ngang, dọc từ -1 đến 1 ở các mẫu mắt mở có khoảng trống cho con ngươi (20, 22, 24, 28, 29, 30, 32, 33, 40). Đặt về 0 để giữ hướng gốc. Với các mẫu khác, hướng nhìn được thiết kế cố định theo mí mắt.
+• Mouth 0 dùng miệng theo Mood. 1–20 là các khẩu hình dạy phát âm. 21–32 là các mẫu biểu cảm bổ sung, dùng được với Next và Blend. Đặt Blend về 0 trước khi thử lần lượt các mẫu. Mã số Mood, Eyes, Mouth, Next là lựa chọn rời rạc.
+• Thử Eyes = 32, Mouth = 2, Next = 5 rồi tăng Blend để chuyển từ A sang O. Xem Action 25 để đối chiếu chuyển động. Action 22, 23, 24 lần lượt minh họa các nét mặt, miệng và hướng nhìn.
+• Để render cận mặt, đặt Scene Properties > Camera thành Close-up • Face. Chọn lại Portrait để quay toàn thân. Chọn Action 01 để trở về dáng gốc.

@@ -1,0 +1,13 @@
+YÊU CẦU CÓ THỂ DÙNG LẠI
+Thay nội dung trong ngoặc vuông. Gửi cùng V6.json, ảnh Home_24x24.png và bản sao .blend cần sửa.
+
+Hãy mở bản sao Buddy7 theo tiêu chuẩn Room V6 trong Blender 4.4, tạo [ghế bành đọc sách xanh ngọc] để [Buddy ngồi đọc ở góc phòng]. Món mới đặt [trên sàn], giới hạn [4 × 4 ô, cao 1,08 m, mặt ghế cao 0,55 m]. Bố cục mới [giữ phòng 24 × 24 hoặc mở thêm 4 cột]. Tham khảo ảnh đính kèm về công năng. Dùng phong cách, tỷ lệ và camera từ tệp V6. Giữ nguyên Buddy, rig, ánh sáng chính, màu nền, cửa sổ và các đồ khác nếu không có yêu cầu di chuyển.
+
+1. Đọc V6.json. Dùng 1 BU = 1 m và lưới 0,30 m. Giữ camera Home • Isometric dạng ORTHO, xoay XYZ xấp xỉ (58,166355°, 0°, 45°), tỷ lệ ảnh 1:1. Phòng cơ sở dùng Ortho Scale 11,95. Khi thay kích thước chỉ chỉnh tâm và Ortho Scale theo công thức trong V6.json hoặc dùng Buddy Room. Không kéo dãn vật dụng và Buddy.
+2. Tạo khối đơn giản, rõ hình khi thu nhỏ, bo tròn cạnh tiếp xúc. Ưu tiên vật liệu hiện có tên Home • mã màu. Ví dụ xanh ngọc #58B9AC, gỗ #D28B56, kem #FFF0D5, bóng đậm #302943, điểm nhấn #FFC272. Bắt đầu với Principled Roughness 0,58 và Specular IOR Level 0,32. Bo cạnh thường 0,01–0,06 m, tùy kích thước, 2–3 đoạn. Không in logo, chữ hoặc bóng giả lên vật liệu.
+3. Lưu một Collection Asset riêng cho mỗi món, tên V6.user_<id>. Giữ đối tượng con, tỷ lệ 1, gốc ở tâm đáy cho đồ sàn hoặc điểm gắn cho đồ treo. Thêm thuộc tính Collection code, title, placement, cells, bounds_min, bounds_max như mẫu. Gắn instance vào ROOM | Furniture với thuộc tính item trùng code. Nếu tạo bằng mesh rời có thể dùng nút Lưu mẫu từ mesh đã chọn rồi đặt bản sao từ bảng Buddy.
+4. Nếu có ngăn kéo, cửa hoặc nút bấm, tách phần chuyển động, đặt đúng tâm xoay. Cung cấp vùng cản, khoảng trống mở cửa, hướng đứng, tọa độ tiếp cận cục bộ và điểm tiếp xúc tay hoặc ghế. Không sửa chuyển động gốc nếu chưa được yêu cầu.
+5. Kiểm tra kích thước so với Buddy, chân có chạm sàn, vật dụng có xuyên nhau hay che lối đi không. Render đối chiếu lúc 9 giờ và 20 giờ bằng Cycles, AgX, Medium High Contrast, Exposure +0,38. Bàn giao .blend đã chỉnh, 2 ảnh PNG và thông tin kích thước, vị trí trong JSON. Nêu rõ mọi phần chưa được thử.
+
+PHỤ KIỆN V7
+Khi tạo mẫu mới cho Buddy, đối chiếu scene 02 • Thử đồ, Action 95, frame 28. Giữ nguyên hình dáng, mắt và đường miệng. Dùng thiết lập của mẫu cùng loại trong 15 | Studio • Closet. Kiểm tra cả khi đổi dáng. Dùng chế độ 0 để tháo, 1 và 2 cho hai mẫu đã có. Nếu thêm mã mới, mở rộng cả thuộc tính, driver, bảng Buddy và bộ xuất lưới sang bản chơi. Tệp JSON bố cục chỉ lưu mã trang phục, không gửi hình học phụ kiện mới.

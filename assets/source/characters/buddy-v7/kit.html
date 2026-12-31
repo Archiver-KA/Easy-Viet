@@ -1,0 +1,24 @@
+<nav><button id="live" class="on">Sinh hoạt</button><button id="closet">Tủ đồ</button><button id="edit">Căn phòng</button></nav>
+<section hidden id="fashion" class="panel">
+<div class="dim">Phối sẵn</div>
+<div class="row" id="sets"></div>
+<div id="picks"></div>
+<div class="row"><button id="random">Phối ngẫu nhiên</button><button class="primary go">Mặc và về phòng</button></div>
+<p>Kéo Buddy sang hai bên để xoay. Khi đội nón, phần tóc trên đỉnh đầu tự ẩn.</p>
+</section>
+<section hidden id="layout" class="panel">
+<div class="dim" id="dims"></div>
+<div class="row"><button id="home">Nhà gốc</button><button id="gym">Nhà + phòng tập</button></div>
+<div class="row"><button id="wide">+4 ô ngang</button><button id="deep">+4 ô dọc</button><button id="undo">Hoàn tác</button></div>
+<label for="which">Đồ trong phòng</label><select id="which"></select>
+<div id="coord"></div>
+<div class="row"><button id="left">−X</button><button id="right">+X</button><button id="down">−Y</button><button id="up">+Y</button></div>
+<div class="row"><button id="turn">Xoay 90°</button><button id="remove">Xóa nhóm</button></div>
+<label for="asset">Thêm nội thất</label><select id="asset"></select>
+<div class="row"><button id="insert">Thêm vào phòng</button><button class="primary go">Chơi ngay</button></div>
+<div class="dim">Phòng và trang phục</div>
+<div class="row"><button id="read">Nhập JSON</button><button id="save">Xuất JSON</button></div>
+<input hidden type="file" id="file" accept=".json,application/json">
+<p>Chọn món rồi di chuyển từng ô. Các món đặt trên bàn và kệ sẽ đi cùng vật đỡ. Hãy chừa lối cho Buddy.</p>
+</section>
+<div id="daily">

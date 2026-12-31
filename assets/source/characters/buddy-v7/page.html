@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="data:,"><title>Buddy ở nhà</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#f6f4ff;--muted:#a7b3d4;--mint:#86ebcc;--line:#ffffff19;--panel:#17213e;--peach:#ffba8f}
+body{margin:0;background:#0c1329;color:var(--ink);font:15px system-ui,Arial,sans-serif;user-select:none}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;transition:background .16s,color .16s,transform .16s;touch-action:manipulation;display:inline-flex;align-items:center;justify-content:center;gap:9px}
+button:hover{background:#ffffff12}
+button:active{transform:scale(.96)}
+button:focus-visible{outline:2px solid var(--peach)}
+svg{width:21px;height:21px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(330px,29vw,414px);height:100dvh;max-width:1920px;margin:auto;min-height:620px}
+#world{position:relative;overflow:hidden;background:radial-gradient(ellipse at 48% 46%,#1f3f8d,#0e2454 70%,#0c1a3a);display:grid;place-items:center;isolation:isolate}
+#stage{width:min(100%,100dvh);aspect-ratio:1;position:relative;transition:transform .45s ease}
+#stage>*{position:absolute;inset:0;width:100%;height:100%}
+#stage img{pointer-events:none;mask-image:radial-gradient(ellipse closest-side,black 84%,transparent 100%);transition:opacity .8s}
+#play{cursor:crosshair;touch-action:none}
+#pins{pointer-events:none}
+.pin{position:absolute;border-radius:50%;width:27px;height:27px;pointer-events:auto;transform:translate(-50%,-50%);padding:0;z-index:2}
+.pin:before{content:'';width:9px;height:9px;border-radius:50%;background:#ffedb2;box-shadow:0 0 0 4px #57372d69,0 0 0 5px #ffedb28a,0 0 14px #ffcc76}
+.pin:after{content:attr(aria-label);position:absolute;bottom:30px;white-space:nowrap;padding:5px 12px;border-radius:12px;background:#131c36;color:white;font-size:13px;font-weight:600;opacity:0;transition:opacity .15s}
+.pin:hover,.pin:active{background:none;transform:translate(-50%,-50%) scale(1.1);z-index:5}
+.pin:hover:after,.pin:focus-visible:after{opacity:1}
+header,footer{position:absolute;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:22px 26px;pointer-events:none;gap:10px}
+header{top:0}footer{bottom:0}
+header>*,footer>*{pointer-events:auto}
+h1{display:flex;align-items:center;gap:12px;font-size:23px;letter-spacing:-.7px;margin:0;text-shadow:0 1px 8px #0b153f50}
+h1 span{display:block;background:#fff8e5;width:42px;height:37px;border-radius:53% 53% 47% 47%;position:relative;transform:rotate(-9deg);box-shadow:inset 1px -4px 6px #ffc6ae80}
+h1 span:before{content:'';position:absolute;top:15px;left:10px;width:5px;height:6px;border-radius:100%;background:#202244;box-shadow:17px 0 #202244}
+h1 span:after{content:'';position:absolute;left:18px;top:20px;width:6px;height:3px;border-bottom:2px solid #202244;border-radius:50%}
+.ctrl{display:flex;gap:3px;background:#0a1534cd;backdrop-filter:blur(14px);border:1px solid #ffffff20;border-radius:24px;padding:4px;align-items:center}
+.ctrl button{min-width:37px;height:37px;border-radius:21px;color:#d4dafa;font-size:14px;font-weight:600}
+.ctrl button.on{background:#fff1d3;color:#2c2942}
+.ctrl button svg{width:19px;height:19px}
+#follow{padding:0 14px}
+#pause,#audio,#speed{width:42px}
+aside{display:flex;flex-direction:column;background:#111932;padding:28px 24px 12px;min-height:0;border-left:1px solid var(--line)}
+.dim{font-size:12px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:var(--muted)}
+.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+#auto{border-radius:18px;background:#243051;color:#becbef;font-size:13px;font-weight:600;padding:7px 12px}
+#auto i{width:27px;border-radius:10px;height:16px;background:#617093;position:relative}
+#auto i:before{content:'';border-radius:50%;position:absolute;left:3px;top:3px;height:10px;width:10px;background:white;transition:transform .25s}
+#auto.on i{background:var(--mint)}#auto.on i:before{transform:translateX(11px);background:#15483e}
+#auto.on{background:#19383e;color:var(--mint)}
+h2{margin:2px 0 12px;font-size:clamp(20px,1.9vw,28px);letter-spacing:-.7px;font-weight:680;line-height:1.25}
+#state{display:flex;align-items:center;gap:8px;color:var(--mint);font-size:13px;font-weight:600}
+#state:before{content:'';width:7px;height:7px;border-radius:50%;background:currentColor;box-shadow:0 0 10px currentColor}
+#track{background:#293656;border-radius:8px;height:4px;overflow:hidden}
+#progress{height:100%;background:var(--mint);width:0;border-radius:8px}
+#note{font-size:13px;line-height:1.6;color:#b9c5e3;margin:13px 0 20px;min-height:42px}
+#title{font-size:18px;font-weight:670;display:flex;gap:9px;align-items:center}
+#title span{font-size:13px;color:#98abc9;font-weight:500}
+#tabs{display:flex;gap:5px;flex-wrap:wrap;margin:14px 0 16px}
+#tabs button{font-size:12px;font-weight:600;padding:6px 7px;border:1px solid var(--line);color:#bcc7e4;border-radius:17px}
+#tabs button.on{color:#142039;background:var(--mint);border-color:var(--mint)}
+#list{overflow:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;gap:9px;scrollbar-width:thin;scrollbar-color:#455278 transparent;padding-right:5px;padding-bottom:8px}
+.action{font-size:14px;font-weight:560;flex-direction:column;position:relative;gap:9px;height:84px;background:#1d2948;border:1px solid #ffffff0a;border-radius:16px;line-height:1.2;padding:6px}
+.action svg{color:var(--col);width:25px;height:25px;stroke-width:1.65}
+.action:hover{background:#293b61;border-color:#ffffff26}
+.action.on{border-color:var(--mint);background:#1c394b}
+.action.on:after{content:'';background:var(--mint);width:6px;height:6px;border-radius:50%;position:absolute;right:11px;top:11px}
+#queue{display:none;font-size:13px;font-weight:600;color:var(--mint);padding:10px 0}
+#queue button{margin-left:auto;color:var(--ink);padding:2px}
+#loading{position:absolute;inset:0;display:grid;place-items:center;background:#0e1c3e;font-weight:600;z-index:9}
+#stage.close{transform:scale(1.6)}
+@media(max-width:820px),(orientation:portrait){
+main{display:flex;flex-direction:column;height:auto;min-height:100dvh}
+#world{height:min(106vw,65dvh);min-height:335px;flex:none}
+#stage{width:min(100%,65dvh)}
+header,footer{padding:10px 12px}
+h1{font-size:18px;gap:8px}h1 span{zoom:.8}
+.ctrl{padding:2px}.ctrl button,#audio,#speed,#pause{height:32px;min-width:32px;width:auto;font-size:13px}.ctrl button svg{width:17px}
+#follow{padding:0 10px}
+aside{padding:16px 17px 20px;border:0}
+#note{min-height:0;margin:8px 0 13px}
+#list{grid-template-columns:repeat(3,minmax(0,1fr));padding-right:0}
+#tabs{margin:9px 0 13px}#tabs button{padding:6px 8px}
+.action{font-size:13px;height:82px}
+h2{margin:0 0 9px}#title{font-size:16px}
+}
+</style>
+<main>
+<section id="world">
+<div id="stage">
+<img id="night" src="data:image/jpeg;base64,@@night.jpg@@" alt="">
+<img id="day" style="opacity:0" src="data:image/jpeg;base64,@@day.jpg@@" alt="">
+<img id="sleep" style="opacity:0" src="data:image/jpeg;base64,@@sleep.jpg@@" alt="">
+<canvas id="play" width="1100" height="1100" aria-label="Phòng của Buddy. Chạm sàn để di chuyển."></canvas><div id="pins"></div>
+</div>
+<header><h1><span></span>Buddy ở nhà</h1><div id="lights" class="ctrl"></div></header>
+<footer><div class="ctrl"><button id="pause"></button><button id="speed">1×</button><button id="audio"></button></div><div class="ctrl"><button id="points"></button><button id="follow"></button></div></footer>
+<div id="loading">Đang chuẩn bị căn phòng…</div>
+</section>
+<aside>
+<div class="top"><div id="state">Sẵn sàng</div><button class="on" id="auto" aria-pressed="true">Tự sinh hoạt<i></i></button></div>
+<h2 id="activity">Chào bạn!</h2>
+<div id="track"><div id="progress"></div></div>
+<div id="queue"></div>
+<div id="note">Chạm sàn hoặc dùng phím mũi tên để di chuyển. Chọn chấm sáng để tương tác với đồ vật.</div>
+<div id="title">Hoạt động <span>31</span></div>
+<div id="tabs"></div>
+<div id="list"></div>
+</aside>
+</main>
+<script>
+const $=id=>document.getElementById(id),M=/*DATA*/,items=M.items,clamp=n=>Math.min(1,Math.max(0,n))
+/*DRAW*/
+/*ENGINE*/
+</script>
+</html>

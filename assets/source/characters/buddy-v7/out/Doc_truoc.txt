@@ -1,0 +1,33 @@
+BUDDY 07     /     Tủ đồ và căn phòng
+
+BẮT ĐẦU
+• Mở Buddy7.html trong Chrome, Edge, Firefox hoặc Safari mới. Chơi ngoại tuyến sau khi tải. Nếu trình xem tệp của điện thoại chặn JavaScript, dùng bản chơi trực tuyến hoặc trình duyệt trên máy tính.
+• Chọn Tủ đồ, chọn một bộ sẵn hoặc thay từng phần. Kéo ngang nhân vật để xoay. Bấm Mặc và về phòng để tiếp tục đúng động tác đang dở.
+• Chọn Căn phòng để dời nội thất hoặc mở rộng. Nếu Buddy đang bận, bảng sẽ mở sau khi nhân vật cất đạo cụ. Nhấn Chơi ngay khi xong. Tắt Tự sinh hoạt để chủ động điều khiển.
+• Căn phòng > Xuất JSON lưu cả bố trí và trang phục. Nhập JSON để mở lại trên máy khác. Trình duyệt tự lưu cục bộ khi được phép, hãy xuất tệp riêng nếu cần lưu lâu dài. Tệp không lưu thời điểm đang xem hoặc lệnh đang chờ.
+• Buddy7.mp4 là đoạn minh họa 32 giây không âm thanh. Trang_phuc.jpg là ảnh ghép ba bản render Cycles. Xem So_tay.txt để tra 31 hoạt động, Action, cảm xúc và khẩu hình.
+
+TỦ ĐỒ
+Giá trị 0 luôn tháo món đang mặc. Từ trái sang phải là hai mẫu 1 và 2.
+Hair       Tóc          Hạt dẻ              Búi đôi
+Hat        Nón          Lưỡi trai           Len bông
+Glasses    Kính         Tròn nâu            Vuông xanh
+Top        Áo           Thể thao            Thủy thủ
+Pants      Quần         Shorts chàm         Dài caramel
+Shoes      Giày         Sneaker đỏ          Bốt xanh
+Nón tự ẩn phần đỉnh tóc và búi. Tháo nón để khôi phục. Tùy chọn Gốc đưa cả sáu về 0. Nếu cần đọc rõ khẩu hình và mắt, chọn Tháo ở kính và nón.
+Trong Blender, mỗi món nằm trong 15 | Studio • Closet. Kính, tóc, nón và giày gắn vào Head hoặc Foot.L và Foot.R. Áo và quần dùng bản sao lưới, trọng số của rig, Geometry Nodes và Solidify. Giữ nguyên thứ tự modifier. Bản chơi tô áo quần trực tiếp trên các tam giác cơ thể để tiết kiệm dung lượng. Chỗ tiếp xúc như nón với tai nghe, tóc với gối, giày với chăn có thể giao nhẹ khi tạo dáng cực hạn.
+
+BLENDER 4.4
+1. Giải nén, mở Buddy7.blend và Save As thành bản làm việc. Phòng mặc định là Scene, Action 95 đứng chờ. Chọn scene 02 • Thử đồ trên thanh trên cùng để chụp chân dung bằng F12 ở khung 28. Hai scene dùng chung Buddy, hành động và tủ đồ. Trở về Scene khi chỉnh phòng.
+2. Để dùng bảng điều khiển, tắt bản Buddy Room V6 nếu đã cài. Chọn Edit > Preferences > Add-ons > menu góc phải > Install from Disk, chọn buddy_room.py và bật Buddy Room • V7. Trong 3D View nhấn N > Buddy > Tủ đồ. Không cài add-on vẫn thay được từng món bằng cách chọn BUDDY  |  Closet trong Outliner rồi mở Object Properties > Custom Properties. Có thể keyframe từng giá trị nguyên.
+3. Trong Object Mode, bảng Room V7 có nút Một ngày • 63. Nhấn Space để chạy từ khung 1 tới 5951 trên bố cục gốc. Nút Đứng chờ • 95 đưa Buddy về giữa thảm. Khi đổi action giữa chừng hãy kiểm tra lại các thuộc tính đạo cụ. Dùng Z > Rendered hoặc F12 để xem đèn thật. Bản Blender không kèm nhạc trong sequencer.
+4. Trong bảng Room V7, Xuất bố trí JSON ghi cả sáu lựa chọn. Thay bố trí từ JSON thay thế các instance trong ROOM | Furniture và dựng lại phần mở rộng. Giữ bản sao trước khi nhập. Dùng Home_24x24.json hoặc Gym_36x24.json để nạp mẫu phòng. Mẫu V6 không có wardrobe giữ nguyên bộ đang mặc.
+5. Thử món mới bằng cách chọn mesh tĩnh, bấm Lưu mẫu từ mesh đã chọn. Chọn mẫu, đặt 3D Cursor, bấm Thêm tại con trỏ 3D. Tránh để mesh gốc trùng vị trí. Chỉ instance được xuất. Add-on V7 ghi kèm hình học mẫu user_ đã đặt và màu cơ bản, không chuyển texture, shader, xương hay chuyển động riêng. Nhập ngược vào đúng dự án Blender đã có Collection Asset nguồn. Giới hạn bản chơi là 120 món, 30.000 tam giác cho các mẫu tự tạo, tệp JSON tối đa 8 MB.
+6. Để yêu cầu AI thiết kế tiếp, gửi bản .blend đang làm, V6.json, ảnh Home_24x24.png, JSON bố cục mới nhất và Mau_lenh_AI.txt. V6.json là tiêu chuẩn kích thước và góc máy, không phải tệp bố trí.
+
+BỐ CỤC
+• 1 ô = 30 cm. Gốc ở góc sau trái. +X mở sang phải, −Y mở về phía trước. Mở mỗi lần 4 ô, tối đa 64 ô mỗi chiều. Khung hình tự thu theo kích thước và giữ góc camera V6. Dùng nút Góc V6 trong add-on để khôi phục camera.
+• Chọn một món trong danh sách. Viền xanh cho biết vị trí trên lưới. Chỉnh từng ô hoặc xoay 90°. Dời kệ kéo theo các món con, xóa nhóm cũng xóa các món con. Bàn làm việc kéo theo ghế nếu chúng đang ghép đúng. Thêm mới từ bản chơi đặt đồ trên sàn. Để đặt cao trên tường hoặc gắn lên mặt bàn, dùng Blender.
+• Bản chơi cập nhật lối đi theo vùng cản và gắn hoạt động vào bản đầu tiên của mỗi loại nội thất tương ứng. Bản sao bổ sung là vật trang trí. Nếu thiếu món hoặc bị chặn lối, nút sẽ mờ. Để trống khoảng 5 ô cho Buddy, kiểm tra khoảng mở cửa tủ, ghế và chỗ lên giường. Bố trí tùy ý có thể chồng đồ hoặc chặn đường. Dùng Hoàn tác trong phiên sửa để quay lại.
+• Bản chơi dựng lại nền 3D với ánh sáng gần đúng khi đổi phòng. Bố cục gốc dùng ba nền Cycles. Blender dùng đèn và vật liệu gốc. Keyframe trong Blender vẫn theo tọa độ bố cục ban đầu, cần căn lại đường đi và tiếp xúc nếu dựng phim ở bố cục mới. Chức năng tìm đường tự động nằm trong bản chơi.

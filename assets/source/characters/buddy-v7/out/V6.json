@@ -1,0 +1,1390 @@
+{
+  "name": "V6",
+  "cell": 0.3,
+  "room": [
+    24,
+    24
+  ],
+  "camera": {
+    "projection": "ORTHO",
+    "xyz": [
+      10,
+      -10,
+      10.5
+    ],
+    "rotation_xyz_deg": [
+      58.16635542469215,
+      -5.070415235862686e-06,
+      45.00000808242825
+    ],
+    "scale": 11.95,
+    "target": [
+      0,
+      0,
+      1.72
+    ]
+  },
+  "view": {
+    "transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": 0.3799999952316284
+  },
+  "palette_sRGB": [
+    "ae6045",
+    "d28b56",
+    "ecae75",
+    "613946",
+    "ffc272",
+    "302943",
+    "fff0d5",
+    "437789",
+    "58b9ac",
+    "755887",
+    "dc5c52",
+    "a599c3",
+    "9297bf"
+  ],
+  "assets": {
+    "rug": {
+      "name": "Thảm dệt",
+      "placement": "rug",
+      "parent": null,
+      "bounds": [
+        [
+          -1.86,
+          -2.1925,
+          0.0
+        ],
+        [
+          1.86,
+          2.1925,
+          0.053
+        ]
+      ],
+      "size": [
+        3.72,
+        4.385,
+        0.053
+      ],
+      "footprint": [
+        13,
+        15
+      ],
+      "approach_local_xy_yaw": [
+        -0.0,
+        -0.0,
+        45
+      ]
+    },
+    "case": {
+      "name": "Tủ sách",
+      "placement": "floor",
+      "parent": null,
+      "bounds": [
+        [
+          -0.405,
+          -0.84,
+          0.0
+        ],
+        [
+          0.405,
+          0.84,
+          2.765
+        ]
+      ],
+      "size": [
+        0.81,
+        1.68,
+        2.765
+      ],
+      "footprint": [
+        3,
+        6
+      ],
+      "approach_local_xy_yaw": [
+        1.26,
+        -0.526,
+        61
+      ]
+    },
+    "radio": {
+      "name": "Radio",
+      "placement": "surface",
+      "parent": "case",
+      "bounds": [
+        [
+          -0.25,
+          -0.445,
+          -0.005
+        ],
+        [
+          0.2975,
+          0.5706,
+          1.0206
+        ]
+      ],
+      "size": [
+        0.5475,
+        1.0156,
+        1.0256
+      ],
+      "footprint": [
+        2,
+        4
+      ],
+      "approach_local_xy_yaw": [
+        1.49,
+        -1.85,
+        49
+      ]
+    },
+    "print": {
+      "name": "Tranh hoa",
+      "placement": "wall",
+      "parent": null,
+      "bounds": [
+        [
+          -0.01,
+          -0.305,
+          -0.34
+        ],
+        [
+          0.078,
+          0.305,
+          0.34
+        ]
+      ],
+      "size": [
+        0.088,
+        0.61,
+        0.68
+      ],
+      "footprint": [
+        1,
+        3
+      ]
+    },
+    "fern": {
+      "name": "Dương xỉ",
+      "placement": "floor",
+      "parent": null,
+      "bounds": [
+        [
+          -0.7493,
+          -0.6456,
+          0.0
+        ],
+        [
+          0.4839,
+          0.6302,
+          1.0459
+        ]
+      ],
+      "size": [
+        1.2332,
+        1.2758,
+        1.0459
+      ],
+      "footprint": [
+        5,
+        5
+      ]
+    },
+    "palm": {
+      "name": "Cây lá dài",
+      "placement": "floor",
+      "parent": null,
+      "bounds": [
+        [
+          -0.663,
+          -0.9107,
+          0.0
+        ],
+        [
+          0.7489,
+          0.6112,
+          1.9658
+        ]
+      ],
+      "size": [
+        1.4119,
+        1.5219,
+        1.9658
+      ],
+      "footprint": [
+        5,
+        7
+      ]
+    },
+    "sill_A": {
+      "name": "Cây cửa sổ đỏ",
+      "placement": "surface",
+      "parent": null,
+      "bounds": [
+        [
+          -0.2768,
+          -0.1968,
+          -0.0
+        ],
+        [
+          0.3088,
+          0.1936,
+          0.4522
+        ]
+      ],
+      "size": [
+        0.5856,
+        0.3904,
+        0.4522
+      ],
+      "footprint": [
+        3,
+        2
+      ]
+    },
+    "sill_B": {
+      "name": "Cây cửa sổ kem",
+      "placement": "surface",
+      "parent": null,
+      "bounds": [
+        [
+          -0.1797,
+          -0.2084,
+          -0.0
+        ],
+        [
+          0.2218,
+          0.1543,
+          0.3801
+        ]
+      ],
+      "size": [
+        0.4015,
+        0.3627,
+        0.3801
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    "console": {
+      "name": "Kệ TV",
+      "placement": "floor",
+      "parent": null,
+      "bounds": [
+        [
+          -0.413,
+          -1.305,
+          0.0
+        ],
+        [
+          0.495,
+          1.305,
+          0.822
+        ]
+      ],
+      "size": [
+        0.908,
+        2.61,
+        0.822
+      ],
+      "footprint": [
+        4,
+        9
+      ]
+    },
+    "tv": {
+      "name": "TV",
+      "placement": "surface",
+      "parent": "console",
+      "bounds": [
+        [
+          -0.1325,
+          -1.17,
+          -0.0232
+        ],
+        [
+          0.2097,
+          1.17,
+          1.334
+        ]
+      ],
+      "size": [
+        0.3422,
+        2.34,
+        1.3572
+      ],
+      "footprint": [
+        2,
+        8
+      ],
+      "approach_local_xy_yaw": [
+        1.964,
+        0.139,
+        -112
+      ]
+    },
+    "books_A": {
+      "name": "Sách trên kệ TV",
+      "placement": "surface",
+      "parent": "console",
+      "bounds": [
+        [
+          -0.1552,
+          -0.1816,
+          -0.0
+        ],
+        [
+          0.1552,
+          0.179,
+          0.0954
+        ]
+      ],
+      "size": [
+        0.3104,
+        0.3606,
+        0.0954
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    "desk": {
+      "name": "Bàn làm việc",
+      "placement": "floor",
+      "parent": null,
+      "bounds": [
+        [
+          -1.255,
+          -0.523,
+          -0.001
+        ],
+        [
+          1.255,
+          0.523,
+          0.989
+        ]
+      ],
+      "size": [
+        2.51,
+        1.046,
+        0.99
+      ],
+      "footprint": [
+        9,
+        4
+      ],
+      "approach_local_xy_yaw": [
+        0.952,
+        -1.145,
+        180
+      ]
+    },
+    "pad": {
+      "name": "Tấm lót bàn",
+      "placement": "surface",
+      "parent": "desk",
+      "bounds": [
+        [
+          -0.706,
+          -0.2955,
+          0.0
+        ],
+        [
+          0.706,
+          0.2955,
+          0.026
+        ]
+      ],
+      "size": [
+        1.412,
+        0.591,
+        0.026
+      ],
+      "footprint": [
+        5,
+        2
+      ]
+    },
+    "monitor": {
+      "name": "Màn hình",
+      "placement": "surface",
+      "parent": "desk",
+      "bounds": [
+        [
+          -0.6455,
+          -0.13,
+          -0.0
+        ],
+        [
+          0.6455,
+          0.13,
+          0.93
+        ]
+      ],
+      "size": [
+        1.291,
+        0.26,
+        0.93
+      ],
+      "footprint": [
+        5,
+        1
+      ]
+    },
+    "keyboard": {
+      "name": "Bàn phím",
+      "placement": "surface",
+      "parent": "pad",
+      "bounds": [
+        [
+          -0.37,
+          -0.1235,
+          -0.0
+        ],
+        [
+          0.37,
+          0.1235,
+          0.0595
+        ]
+      ],
+      "size": [
+        0.74,
+        0.247,
+        0.0595
+      ],
+      "footprint": [
+        3,
+        1
+      ]
+    },
+    "mouse": {
+      "name": "Chuột",
+      "placement": "surface",
+      "parent": "pad",
+      "bounds": [
+        [
+          -0.068,
+          -0.108,
+          0.0
+        ],
+        [
+          0.068,
+          0.108,
+          0.092
+        ]
+      ],
+      "size": [
+        0.136,
+        0.216,
+        0.092
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    "succulent": {
+      "name": "Chậu bàn học",
+      "placement": "surface",
+      "parent": "desk",
+      "bounds": [
+        [
+          -0.3338,
+          -0.2335,
+          0.0
+        ],
+        [
+          0.3302,
+          0.3829,
+          0.5238
+        ]
+      ],
+      "size": [
+        0.664,
+        0.6164,
+        0.5238
+      ],
+      "footprint": [
+        3,
+        3
+      ]
+    },
+    "task": {
+      "name": "Đèn học",
+      "placement": "surface",
+      "parent": "desk",
+      "bounds": [
+        [
+          -0.172,
+          -0.58,
+          -0.0078
+        ],
+        [
+          0.312,
+          0.172,
+          1.088
+        ]
+      ],
+      "size": [
+        0.484,
+        0.752,
+        1.0958
+      ],
+      "footprint": [
+        3,
+        4
+      ]
+    },
+    "chair": {
+      "name": "Ghế xanh",
+      "placement": "floor",
+      "parent": null,
+      "bounds": [
+        [
+          -0.398,
+          -0.455,
+          0.0163
+        ],
+        [
+          0.398,
+          0.3735,
+          1.0699
+        ]
+      ],
+      "size": [
+        0.796,
+        0.8285,
+        1.0536
+      ],
+      "footprint": [
+        3,
+        4
+      ]
+    },
+    "shelf0": {
+      "name": "Kệ treo 1",
+      "placement": "wall",
+      "parent": null,
+      "bounds": [
+        [
+          -1.255,
+          -0.4945,
+          -0.2925
+        ],
+        [
+          1.255,
+          0.0375,
+          0.046
+        ]
+      ],
+      "size": [
+        2.51,
+        0.532,
+        0.3385
+      ],
+      "footprint": [
+        9,
+        4
+      ]
+    },
+    "shelf1": {
+      "name": "Kệ treo 2",
+      "placement": "wall",
+      "parent": null,
+      "bounds": [
+        [
+          -1.255,
+          -0.4945,
+          -0.2925
+        ],
+        [
+          1.255,
+          0.0375,
+          0.046
+        ]
+      ],
+      "size": [
+        2.51,
+        0.532,
+        0.3385
+      ],
+      "footprint": [
+        9,
+        4
+      ]
+    },
+    "books_B": {
+      "name": "Sách đứng",
+      "placement": "surface",
+      "parent": "shelf0",
+      "bounds": [
+        [
+          -0.657,
+          -0.2005,
+          -0.0
+        ],
+        [
+          0.5921,
+          0.1968,
+          0.4842
+        ]
+      ],
+      "size": [
+        1.2491,
+        0.3973,
+        0.4842
+      ],
+      "footprint": [
+        5,
+        2
+      ]
+    },
+    "books_C": {
+      "name": "Sách xếp",
+      "placement": "surface",
+      "parent": "shelf0",
+      "bounds": [
+        [
+          -0.2834,
+          -0.2318,
+          0.0
+        ],
+        [
+          0.2834,
+          0.2258,
+          0.3826
+        ]
+      ],
+      "size": [
+        0.5668,
+        0.4576,
+        0.3826
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    "pot_A": {
+      "name": "Chậu kệ xanh",
+      "placement": "surface",
+      "parent": "shelf1",
+      "bounds": [
+        [
+          -0.3575,
+          -0.3225,
+          -0.0
+        ],
+        [
+          0.2397,
+          0.2349,
+          0.4742
+        ]
+      ],
+      "size": [
+        0.5972,
+        0.5574,
+        0.4742
+      ],
+      "footprint": [
+        3,
+        3
+      ]
+    },
+    "pot_B": {
+      "name": "Chậu kệ hồng",
+      "placement": "surface",
+      "parent": "shelf1",
+      "bounds": [
+        [
+          -0.3871,
+          -0.4482,
+          -0.0
+        ],
+        [
+          0.397,
+          0.1899,
+          1.013
+        ]
+      ],
+      "size": [
+        0.7841,
+        0.6381,
+        1.013
+      ],
+      "footprint": [
+        3,
+        3
+      ]
+    },
+    "books_D": {
+      "name": "Sách mini",
+      "placement": "surface",
+      "parent": "shelf1",
+      "bounds": [
+        [
+          -0.283,
+          -0.1538,
+          0.0
+        ],
+        [
+          0.2403,
+          0.1504,
+          0.3949
+        ]
+      ],
+      "size": [
+        0.5233,
+        0.3042,
+        0.3949
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    "ornament": {
+      "name": "Gốm trang trí",
+      "placement": "surface",
+      "parent": "shelf1",
+      "bounds": [
+        [
+          -0.138,
+          -0.138,
+          0.0
+        ],
+        [
+          0.138,
+          0.138,
+          0.322
+        ]
+      ],
+      "size": [
+        0.276,
+        0.276,
+        0.322
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    "sun": {
+      "name": "Tranh mặt trời",
+      "placement": "wall",
+      "parent": null,
+      "bounds": [
+        [
+          -0.459,
+          -0.072,
+          -0.58
+        ],
+        [
+          0.459,
+          0.01,
+          0.58
+        ]
+      ],
+      "size": [
+        0.918,
+        0.082,
+        1.16
+      ],
+      "footprint": [
+        4,
+        1
+      ]
+    },
+    "moon": {
+      "name": "Tranh mặt trăng",
+      "placement": "wall",
+      "parent": null,
+      "bounds": [
+        [
+          -0.591,
+          -0.069,
+          -0.58
+        ],
+        [
+          0.591,
+          0.01,
+          0.58
+        ]
+      ],
+      "size": [
+        1.182,
+        0.079,
+        1.16
+      ],
+      "footprint": [
+        4,
+        1
+      ]
+    },
+    "hill": {
+      "name": "Tranh núi",
+      "placement": "wall",
+      "parent": null,
+      "bounds": [
+        [
+          -0.335,
+          -0.064,
+          -0.385
+        ],
+        [
+          0.335,
+          0.01,
+          0.385
+        ]
+      ],
+      "size": [
+        0.67,
+        0.074,
+        0.77
+      ],
+      "footprint": [
+        3,
+        1
+      ]
+    },
+    "fridge": {
+      "name": "Tủ lạnh",
+      "placement": "floor",
+      "parent": null,
+      "bounds": [
+        [
+          -0.645,
+          -0.772,
+          0.0
+        ],
+        [
+          0.645,
+          0.583,
+          2.18
+        ]
+      ],
+      "size": [
+        1.29,
+        1.355,
+        2.18
+      ],
+      "footprint": [
+        5,
+        6
+      ],
+      "approach_local_xy_yaw": [
+        -0.822,
+        -1.316,
+        166
+      ]
+    },
+    "books_E": {
+      "name": "Sách trên tủ",
+      "placement": "surface",
+      "parent": "fridge",
+      "bounds": [
+        [
+          -0.3416,
+          -0.2775,
+          0.0
+        ],
+        [
+          0.3416,
+          0.2727,
+          0.3216
+        ]
+      ],
+      "size": [
+        0.6832,
+        0.5502,
+        0.3216
+      ],
+      "footprint": [
+        3,
+        2
+      ]
+    },
+    "pot_C": {
+      "name": "Cây trên tủ",
+      "placement": "surface",
+      "parent": "fridge",
+      "bounds": [
+        [
+          -0.2122,
+          -0.2854,
+          0.0
+        ],
+        [
+          0.2974,
+          0.3059,
+          0.4339
+        ]
+      ],
+      "size": [
+        0.5096,
+        0.5913,
+        0.4339
+      ],
+      "footprint": [
+        2,
+        3
+      ]
+    },
+    "pendant": {
+      "name": "Đèn thả",
+      "placement": "wall",
+      "parent": null,
+      "bounds": [
+        [
+          -0.479,
+          -2.179,
+          -0.603
+        ],
+        [
+          0.479,
+          0.0,
+          0.03
+        ]
+      ],
+      "size": [
+        0.958,
+        2.179,
+        0.633
+      ],
+      "footprint": [
+        4,
+        15
+      ]
+    },
+    "bed": {
+      "name": "Giường",
+      "placement": "floor",
+      "parent": null,
+      "bounds": [
+        [
+          -1.449,
+          -1.009,
+          0.0
+        ],
+        [
+          1.467,
+          1.009,
+          1.353
+        ]
+      ],
+      "size": [
+        2.916,
+        2.018,
+        1.353
+      ],
+      "footprint": [
+        10,
+        7
+      ],
+      "approach_local_xy_yaw": [
+        -0.686,
+        1.601,
+        8
+      ]
+    },
+    "pillow0": {
+      "name": "Gối 1",
+      "placement": "surface",
+      "parent": "bed",
+      "bounds": [
+        [
+          -0.4052,
+          -0.4295,
+          -0.0005
+        ],
+        [
+          0.4052,
+          0.4295,
+          0.1225
+        ]
+      ],
+      "size": [
+        0.8104,
+        0.859,
+        0.123
+      ],
+      "footprint": [
+        3,
+        3
+      ]
+    },
+    "pillow1": {
+      "name": "Gối 2",
+      "placement": "surface",
+      "parent": "bed",
+      "bounds": [
+        [
+          -0.4138,
+          -0.4374,
+          -0.0005
+        ],
+        [
+          0.4138,
+          0.4374,
+          0.1225
+        ]
+      ],
+      "size": [
+        0.8276,
+        0.8748,
+        0.123
+      ],
+      "footprint": [
+        3,
+        3
+      ]
+    },
+    "quilt": {
+      "name": "Chăn gấp",
+      "placement": "surface",
+      "parent": "bed",
+      "bounds": [
+        [
+          -0.308,
+          -0.971,
+          -0.0005
+        ],
+        [
+          0.308,
+          0.971,
+          0.11
+        ]
+      ],
+      "size": [
+        0.616,
+        1.942,
+        0.1105
+      ],
+      "footprint": [
+        3,
+        7
+      ]
+    },
+    "cabinet": {
+      "name": "Tủ đầu giường",
+      "placement": "floor",
+      "parent": null,
+      "bounds": [
+        [
+          -0.533,
+          -0.394,
+          0.0195
+        ],
+        [
+          0.446,
+          0.394,
+          0.854
+        ]
+      ],
+      "size": [
+        0.979,
+        0.788,
+        0.8345
+      ],
+      "footprint": [
+        4,
+        3
+      ]
+    },
+    "bedlamp": {
+      "name": "Đèn ngủ",
+      "placement": "surface",
+      "parent": "cabinet",
+      "bounds": [
+        [
+          -0.226,
+          -0.226,
+          0.0
+        ],
+        [
+          0.226,
+          0.226,
+          0.604
+        ]
+      ],
+      "size": [
+        0.452,
+        0.452,
+        0.604
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    "snake": {
+      "name": "Cây lưỡi hổ",
+      "placement": "floor",
+      "parent": null,
+      "bounds": [
+        [
+          -0.5244,
+          -0.6556,
+          0.0
+        ],
+        [
+          0.4595,
+          0.6966,
+          1.7409
+        ]
+      ],
+      "size": [
+        0.9839,
+        1.3522,
+        1.7409
+      ],
+      "footprint": [
+        4,
+        5
+      ],
+      "approach_local_xy_yaw": [
+        0.32,
+        1.033,
+        -26
+      ]
+    },
+    "coffee": {
+      "name": "Bàn trà",
+      "placement": "floor",
+      "parent": null,
+      "bounds": [
+        [
+          -0.465,
+          -0.465,
+          0.0133
+        ],
+        [
+          0.465,
+          0.465,
+          0.583
+        ]
+      ],
+      "size": [
+        0.93,
+        0.93,
+        0.5697
+      ],
+      "footprint": [
+        4,
+        4
+      ],
+      "approach_local_xy_yaw": [
+        -0.394,
+        0.961,
+        27
+      ]
+    },
+    "books_F": {
+      "name": "Sách trên bàn trà",
+      "placement": "surface",
+      "parent": "coffee",
+      "bounds": [
+        [
+          -0.2422,
+          -0.213,
+          0.0
+        ],
+        [
+          0.2422,
+          0.2075,
+          0.1017
+        ]
+      ],
+      "size": [
+        0.4844,
+        0.4205,
+        0.1017
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    "mug": {
+      "name": "Cốc cà phê",
+      "placement": "surface",
+      "parent": "coffee",
+      "bounds": [
+        [
+          -0.078,
+          -0.078,
+          0.0
+        ],
+        [
+          0.078,
+          0.078,
+          0.188
+        ]
+      ],
+      "size": [
+        0.156,
+        0.156,
+        0.188
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    "roundlamp": {
+      "name": "Đèn nấm",
+      "placement": "surface",
+      "parent": "coffee",
+      "bounds": [
+        [
+          -0.21,
+          -0.21,
+          0.0
+        ],
+        [
+          0.21,
+          0.21,
+          0.55
+        ]
+      ],
+      "size": [
+        0.42,
+        0.42,
+        0.55
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    "gym_bench": {
+      "name": "Ghế tập",
+      "placement": "floor",
+      "parent": null,
+      "bounds": [
+        [
+          -1.0,
+          -0.37,
+          0.0
+        ],
+        [
+          0.9995,
+          0.37,
+          0.715
+        ]
+      ],
+      "size": [
+        1.9995,
+        0.74,
+        0.715
+      ],
+      "footprint": [
+        7,
+        3
+      ]
+    },
+    "gym_mat": {
+      "name": "Thảm tập",
+      "placement": "floor",
+      "parent": null,
+      "bounds": [
+        [
+          -0.72,
+          -1.325,
+          0.0
+        ],
+        [
+          0.72,
+          1.325,
+          0.0495
+        ]
+      ],
+      "size": [
+        1.44,
+        2.65,
+        0.0495
+      ],
+      "footprint": [
+        5,
+        9
+      ]
+    },
+    "gym_ball": {
+      "name": "Bóng tập",
+      "placement": "floor",
+      "parent": null,
+      "bounds": [
+        [
+          -0.5769,
+          -0.5769,
+          -0.002
+        ],
+        [
+          0.5769,
+          0.5769,
+          1.136
+        ]
+      ],
+      "size": [
+        1.1538,
+        1.1538,
+        1.138
+      ],
+      "footprint": [
+        4,
+        4
+      ]
+    },
+    "gym_pair": {
+      "name": "Đôi tạ",
+      "placement": "floor",
+      "parent": null,
+      "bounds": [
+        [
+          -0.4515,
+          -0.407,
+          -0.0
+        ],
+        [
+          0.4515,
+          0.407,
+          0.36
+        ]
+      ],
+      "size": [
+        0.903,
+        0.814,
+        0.36
+      ],
+      "footprint": [
+        4,
+        3
+      ]
+    }
+  },
+  "axes": {
+    "width": "+X",
+    "depth": "-Y",
+    "up": "+Z",
+    "origin": [
+      -3.6,
+      3.6,
+      0
+    ]
+  },
+  "profile": {
+    "grid": "0.30 m",
+    "step": 4,
+    "wall_height_m": 4.56,
+    "bevel_m": [
+      0.01,
+      0.06
+    ],
+    "roughness": 0.58,
+    "specular_ior": 0.32,
+    "camera_formula": "DX=(columns-24)*0.3, DY=(rows-24)*0.3, location=(10+DX/2,-10-DY/2,10.5), scale=11.95+0.81*(DX+DY)"
+  }
+}
