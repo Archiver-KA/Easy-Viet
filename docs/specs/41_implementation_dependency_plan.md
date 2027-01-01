@@ -72,3 +72,6 @@ ADR-012. The original café hierarchy and application gates stay in place.
 
 Phase 8 adds an offline two-person bakery exchange and close-up expression
 study under ADR-013. The release, platform and voice gates remain unchanged.
+
+Phase 9 extends offline visual review to 11 human models and a separate
+Buddy V7 copy under ADR-014. No changes to runtime or publication gates.

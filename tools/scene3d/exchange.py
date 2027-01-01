@@ -5,7 +5,7 @@ from math import pi, radians
 import bpy
 from articulation import fabric_and_hair
 from bakery import GREEN, IVORY, OAK, bun, plant, rounded_loaf
-from closeup import role
+from closeup import expression, face_keys, role
 from ensemble import camera, setup
 from gestures import ease, pulse, rotate, solve_limb
 from mathutils import Matrix, Quaternion, Vector
@@ -54,54 +54,6 @@ def wrist(f, b, d, s):
     slide = ease(f, 45, 52) if d == 1 else 1 - ease(f, 21, 28)
     contact += Vector((-d * 0.081, 0, -0.003)) * slide
     return waiting.lerp(contact, reach)
-
-
-def face_keys(group, b):
-    controls = []
-    for obj in group.objects:
-        part = role(obj)
-        if part not in ("Eyes", "Light", "Spark", "Lid", "Brow", "Smile"):
-            continue
-        if part in ("Lid", "Smile", "Brow"):
-            z = (
-                1
-                - b.r
-                + b.r
-                * (b.eye_z if part == "Lid" else -0.613 if part == "Smile" else 0.07)
-            )
-            offset = Vector((0, 0, z - obj.location.z))
-            obj.data.transform(Matrix.Translation(-offset))
-            obj.location += offset
-        controls.append((obj, part, obj.location.copy(), obj.scale.copy()))
-    return controls
-
-
-def expression(controls, b, d, f, look, smile, blink):
-    for obj, part, center, size in controls:
-        obj.location = center
-        obj.scale = size
-        if part in ("Light", "Spark", "Eyes", "Lid"):
-            obj.location.z -= b.r * (0.042 * look - 0.012 * smile)
-            obj.location.x += b.rx * 0.042 * d * (1 - look)
-            opening = (1 - 0.12 * smile) * (1 - 0.96 * blink)
-            obj.scale.z *= opening
-            if part in ("Light", "Spark"):
-                obj.scale.x *= 1 - blink
-                obj.scale.y *= 1 - blink
-                obj.location.z -= (center.z - (1 - b.r + b.r * b.eye_z)) * (1 - opening)
-        elif part == "Smile":
-            obj.scale.x = 0.83 + 0.36 * smile
-            obj.scale.z = 0.54 + 0.67 * smile
-            obj.location.z += b.r * 0.022 * smile
-        else:
-            side = obj.data.splines[0].bezier_points[1].co.x > 0
-            obj.location.z += (
-                b.r
-                * (0.061 * smile - 0.024 * look - 0.024 * blink)
-                * (0.77 if side else 1)
-            )
-        for p in ("location", "scale"):
-            obj.keyframe_insert(p, frame=f)
 
 
 def perform(group, rig, b):

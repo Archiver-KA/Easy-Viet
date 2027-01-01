@@ -1,5 +1,7 @@
 # Studio 3D dùng chung cho Easy Viet và Buddy
 
+[Giai đoạn 9 · Thư viện 11 nhân vật và Buddy](PORTRAITS.md) gồm sáu biểu cảm và ba chủ đề trang phục.
+
 [Giai đoạn 8 · Vy trao khay bánh cho Minh](EXCHANGE.md) gồm cận cảnh khuôn mặt, hai tay đỡ khay và bản dựng Blender.
 
 [Giai đoạn 7 · Chuyển động toàn thân](FULL_BODY.md) gồm bước đi, tư thế ngồi nâng cốc và kiểm tra tiếp xúc.
