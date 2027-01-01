@@ -1,5 +1,7 @@
 # Studio 3D dùng chung cho Easy Viet và Buddy
 
+[Giai đoạn 12 · Lớp học mùa nắng](CLASSROOM.md) gồm cảnh 3D, atlas ba lớp, trình xem 2,5D và số đo trên Chromium.
+
 [Giai đoạn 11 · Cử chỉ đời thường](INTERACTIONS.md) gồm năm cảnh tương tác và thư viện đạo cụ có điểm đặt cổ tay.
 
 [Giai đoạn 10 · Hội thoại trong tiệm bánh](CONVERSATION.md) gồm cảnh trao khay và bản đối chiếu chuyển động khuôn mặt của 11 nhân vật.

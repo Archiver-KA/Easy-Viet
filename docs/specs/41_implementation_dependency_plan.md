@@ -83,3 +83,7 @@ publication gates remain unchanged.
 Phase 11 adds five offline prop interactions and a portable Blender prop
 library under ADR-016. The application, Buddy V7 rig, authored lessons
 and release gates remain unchanged.
+
+Phase 12 compares an offline classroom render with three registered
+layers, WebP sizes and optional motion under ADR-017. Application camera,
+scene lifecycle, lessons, voice and publication gates remain unchanged.
