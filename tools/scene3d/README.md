@@ -1,5 +1,7 @@
 # Studio 3D dùng chung cho Easy Viet và Buddy
 
+[Giai đoạn 8 · Vy trao khay bánh cho Minh](EXCHANGE.md) gồm cận cảnh khuôn mặt, hai tay đỡ khay và bản dựng Blender.
+
 [Giai đoạn 7 · Chuyển động toàn thân](FULL_BODY.md) gồm bước đi, tư thế ngồi nâng cốc và kiểm tra tiếp xúc.
 
 [Giai đoạn 5–6 · Thư viện 11 nhân vật, trang phục và cảnh tiệm bánh](CAST.md) dùng chung cấu trúc xương của cảnh quán.

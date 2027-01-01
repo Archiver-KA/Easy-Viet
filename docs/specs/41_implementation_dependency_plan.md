@@ -69,3 +69,6 @@ bakery study under ADR-011. No changes to lessons, runtime or release gates.
 
 Phase 7 adds separate offline full-body takes and contact checks under
 ADR-012. The original café hierarchy and application gates stay in place.
+
+Phase 8 adds an offline two-person bakery exchange and close-up expression
+study under ADR-013. The release, platform and voice gates remain unchanged.

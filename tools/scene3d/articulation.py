@@ -229,7 +229,7 @@ def choreograph(group, rig, b):
                 )
 
 
-def fabric_and_hair(group, b):
+def fabric_and_hair(group, b, *, walking=True):
     # Local variants preserve the original materials in the static library.
     variants = {}
     for obj in group.objects:
@@ -237,7 +237,7 @@ def fabric_and_hair(group, b):
         if mat is None:
             continue
         role = obj.name.split(".")[0]
-        if role == "Apron":
+        if walking and role == "Apron":
             apron_fold(obj, b)
         if role == "Eyes":
             key = "Iris"
