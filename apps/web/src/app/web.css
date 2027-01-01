@@ -110,3 +110,41 @@ body {
 .live .card p[lang='zh'] {
   font-family: -apple-system, BlinkMacSystemFont, 'Noto Sans CJK SC', var(--ev-font);
 }
+.live .cafe-motion {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+.live .cafe-motion :is(video, small) {
+  grid-column: 1 / -1;
+}
+.live .cafe-motion video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 5 / 3;
+  border-radius: var(--ev-inset);
+  background: var(--ev-cell);
+}
+.live .cafe-motion button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--ev-small);
+  background: var(--ev-cell);
+}
+.live .cafe-motion button[data-playing='true'] {
+  background: var(--ev-selection);
+  color: var(--ev-on-soft);
+}
+.live .cafe-motion svg {
+  width: 20px;
+  height: 20px;
+}
+.live .cafe-motion button span {
+  width: 11px;
+  height: 13px;
+  margin-inline: 4.5px;
+  border-inline: 4px solid;
+}

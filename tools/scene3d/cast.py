@@ -252,20 +252,8 @@ def build_person(group, lan, height):
         for z in (0.754, 0.835, 0.916, 1.0):
             m.ball("Buttons", (0, -0.148, z), (0.01, 0.012, 0.01), CREAM)
     for side in (-1, 1):
-        waving = side == 1 if lan else side == -1
-        shoulder = (side * 0.188, 0, 1.0)
-        if waving:
-            elbow = (side * 0.323, -0.043, 0.856)
-            wrist = (side * 0.435, -0.16, 1.034)
-            palm = (side * 0.445, -0.171, 1.078)
-        elif lan:
-            elbow = (-0.296, -0.023, 0.81)
-            wrist = (-0.211, -0.14, 0.723)
-            palm = (-0.173, -0.164, 0.716)
-        else:
-            elbow = (0.298, -0.045, 0.813)
-            wrist = (0.191, -0.167, 0.952)
-            palm = (0.164, -0.171, 0.989)
+        start = len(group.objects)
+        shoulder, elbow, wrist, palm, waving = arm_pose(lan, side)
         m.curve("Arm", [shoulder, elbow, wrist], 0.057, skin, [1.17, 1, 0.76])
         cuff = Vector(shoulder).lerp(Vector(elbow), 0.75)
         m.rod("Sleeve", shoulder, cuff, 0.087, blouse)
@@ -293,10 +281,13 @@ def build_person(group, lan, height):
                 (0.027, 0.024, 0.039),
                 skin,
             ).rotation_euler.y = -side * 0.72
+        for part in list(group.objects)[start:]:
+            part["arm_side"] = side
     start = len(group.objects)
     head(m, lan, skin, hair)
     rot = Euler((radians(-10), 0, radians(-7 if lan else 8)))
     for obj in list(group.objects)[start:]:
+        obj["head_part"] = True
         obj.location = rot.to_matrix() @ obj.location + Vector((0, 0, 1.353))
         obj.rotation_euler = (
             rot.to_matrix() @ obj.rotation_euler.to_matrix()
@@ -304,3 +295,21 @@ def build_person(group, lan, height):
     # Preserve the age reference height while using simplified diorama proportions.
     group["height_m"] = height
     group["scale_for_height"] = height / (1.58 if lan else 1.61)
+
+
+def arm_pose(lan, side):
+    waving = side == 1 if lan else side == -1
+    shoulder = (side * 0.188, 0, 1.0)
+    if waving:
+        elbow = (side * 0.323, -0.043, 0.856)
+        wrist = (side * 0.435, -0.16, 1.034)
+        palm = (side * 0.445, -0.171, 1.078)
+    elif lan:
+        elbow = (-0.296, -0.023, 0.81)
+        wrist = (-0.211, -0.14, 0.723)
+        palm = (-0.173, -0.164, 0.716)
+    else:
+        elbow = (0.298, -0.045, 0.813)
+        wrist = (0.191, -0.167, 0.952)
+        palm = (0.164, -0.171, 0.989)
+    return shoulder, elbow, wrist, palm, waving

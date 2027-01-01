@@ -1,5 +1,7 @@
 # Studio 3D dùng chung cho Easy Viet và Buddy
 
+[Giai đoạn 3 · Chuyển động và trình phát bài A1](MOTION.md) dùng lại nhân vật và ly cà phê của giai đoạn 2.
+
 [Giai đoạn 2 · Quán vỉa hè Sài Gòn](CAFE.md) dùng lại studio, ánh sáng và thư viện Buddy.
 
 Giai đoạn 1 theo [ADR-008](../../docs/adr/ADR-008-shared-3d-authoring.md). Cảnh góc học tập dùng để kiểm tra kích thước, ánh sáng và tách lớp. Chạy độc lập với ứng dụng và trình biên dịch SVG.
