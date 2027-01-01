@@ -1,5 +1,7 @@
 # Studio 3D dùng chung cho Easy Viet và Buddy
 
+[Giai đoạn 11 · Cử chỉ đời thường](INTERACTIONS.md) gồm năm cảnh tương tác và thư viện đạo cụ có điểm đặt cổ tay.
+
 [Giai đoạn 10 · Hội thoại trong tiệm bánh](CONVERSATION.md) gồm cảnh trao khay và bản đối chiếu chuyển động khuôn mặt của 11 nhân vật.
 
 [Giai đoạn 9 · Thư viện 11 nhân vật và Buddy](PORTRAITS.md) gồm sáu biểu cảm và ba chủ đề trang phục.

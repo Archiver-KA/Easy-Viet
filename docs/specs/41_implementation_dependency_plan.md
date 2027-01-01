@@ -79,3 +79,7 @@ Buddy V7 copy under ADR-014. No changes to runtime or publication gates.
 Phase 10 adds a silent, timed bakery dialogue and a shared facial performance
 study for the human cast under ADR-015. Existing runtime, voice, content and
 publication gates remain unchanged.
+
+Phase 11 adds five offline prop interactions and a portable Blender prop
+library under ADR-016. The application, Buddy V7 rig, authored lessons
+and release gates remain unchanged.
