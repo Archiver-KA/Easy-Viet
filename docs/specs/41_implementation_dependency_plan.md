@@ -75,3 +75,7 @@ study under ADR-013. The release, platform and voice gates remain unchanged.
 
 Phase 9 extends offline visual review to 11 human models and a separate
 Buddy V7 copy under ADR-014. No changes to runtime or publication gates.
+
+Phase 10 adds a silent, timed bakery dialogue and a shared facial performance
+study for the human cast under ADR-015. Existing runtime, voice, content and
+publication gates remain unchanged.
