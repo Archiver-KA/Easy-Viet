@@ -60,3 +60,6 @@ FREE café greeting under ADR-009. Existing release and platform gates remain.
 
 Phase 4 extends the local trial to reusable motion, a handoff and Vietnamese
 mouth cues under ADR-010. Production TTS and publication remain gated by 35.
+
+Phase 5 adds an offline character library and wardrobe to the authoring
+workflow in ADR-011. Runtime, publication and voice gates remain unchanged.

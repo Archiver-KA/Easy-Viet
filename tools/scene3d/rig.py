@@ -22,9 +22,9 @@ def joints(lan, side):
     return shoulder, elbow, wrist
 
 
-def armature(group, lan):
+def skeleton(group, name, layout):
     data = bpy.data.armatures.new("Café")
-    rig = link(group, "Lan" if lan else "Alex", data, (0, 0, 0))
+    rig = link(group, name, data, (0, 0, 0))
     rig.show_in_front = True
     bpy.context.view_layer.objects.active = rig
     rig.select_set(True)
@@ -36,20 +36,32 @@ def armature(group, lan):
         if parent:
             item.parent = data.edit_bones[parent]
 
-    bone("Root", (0, 0, 0), (0, 0, 0.19))
-    bone("Spine", (0, 0, 0.63), (0, 0, 1.12), "Root")
-    bone("Head", (0, 0, 1.151), (0, 0, 1.434), "Spine")
-    for side, suffix in SIDES.items():
-        a, b, c = joints(lan, side)
-        bone("Upper" + suffix, a, b, "Spine")
-        bone("Forearm" + suffix, b, c, "Upper" + suffix)
-        bone("Hand" + suffix, c, Vector(c) + Vector((0, -0.087, 0)), "Forearm" + suffix)
-        x = 0.109 * side
-        bone("Leg" + suffix, (x, 0, 0.65), (x, 0, 0.11), "Root")
-        bone("Foot" + suffix, (x, 0, 0.11), (x, -0.16, 0.052), "Leg" + suffix)
+    layout(bone)
     bpy.ops.object.mode_set(mode="OBJECT")
     rig.select_set(False)
     return rig
+
+
+def armature(group, lan):
+    def layout(bone):
+        bone("Root", (0, 0, 0), (0, 0, 0.19))
+        bone("Spine", (0, 0, 0.63), (0, 0, 1.12), "Root")
+        bone("Head", (0, 0, 1.151), (0, 0, 1.434), "Spine")
+        for side, suffix in SIDES.items():
+            a, b, c = joints(lan, side)
+            bone("Upper" + suffix, a, b, "Spine")
+            bone("Forearm" + suffix, b, c, "Upper" + suffix)
+            bone(
+                "Hand" + suffix,
+                c,
+                Vector(c) + Vector((0, -0.087, 0)),
+                "Forearm" + suffix,
+            )
+            x = 0.109 * side
+            bone("Leg" + suffix, (x, 0, 0.65), (x, 0, 0.11), "Root")
+            bone("Foot" + suffix, (x, 0, 0.11), (x, -0.16, 0.052), "Leg" + suffix)
+
+    return skeleton(group, "Lan" if lan else "Alex", layout)
 
 
 def attach(obj, rig, name):

@@ -21,10 +21,15 @@ def rotate(pose, frame, x=0, y=0, z=0):
     pose.keyframe_insert("rotation_quaternion", frame=frame, group=pose.name)
 
 
-def wave(bones, suffix, f, t):
-    sign = 1 if suffix == ".L" else -1
+def wave_cycle(t):
     lift = ease(t, 1, 10) - ease(t, 27, 39)
     sweep = lift * cos((t - 10) * pi / 6.5)
+    return lift, sweep
+
+
+def wave(bones, suffix, f, t):
+    sign = 1 if suffix == ".L" else -1
+    lift, sweep = wave_cycle(t)
     rotate(bones["Upper" + suffix], f, x=12 * (1 - lift), y=sign * -8 * (1 - lift))
     rotate(
         bones["Forearm" + suffix],

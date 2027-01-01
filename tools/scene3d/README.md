@@ -1,5 +1,7 @@
 # Studio 3D dùng chung cho Easy Viet và Buddy
 
+[Giai đoạn 5 · Thư viện 11 nhân vật và trang phục](CAST.md) dùng chung cấu trúc xương của cảnh quán.
+
 [Giai đoạn 4 · Thư viện động tác, trao ly và khẩu hình](PERFORMANCE.md) gồm tệp Blender và cách thử với bản thu cục bộ.
 
 [Giai đoạn 3 · Chuyển động và trình phát bài A1](MOTION.md) dùng lại nhân vật và ly cà phê của giai đoạn 2.
@@ -51,7 +53,7 @@ Giữ gốc XY của collection. Với đồ đặt sàn, thảm hoặc mặt b�
 
 [people.json](../../assets/source/studio-v1/people.json) lưu mốc ảnh chính diện và góc ba phần tư của 11 mẫu người ở 6 mốc tuổi. Tên, tuổi và chiều cao là giá trị đề xuất cho sản xuất. Các điểm ảnh được ước lượng từ 12 hình tham chiếu theo thứ tự gửi, chỉ dùng để đối chiếu tạo hình. Hai ảnh đầu là Vy, các ảnh còn lại mỗi ảnh chứa hai góc nhìn. Gốc ảnh trên trái, Y tăng xuống dưới. Trường hips đánh dấu mức đáy quần của dáng chữ T.
 
-Dùng `people.csv` đối chiếu số đầu trên chiều cao, khoảng cách hai mắt, bề ngang mặt, vai và độ cao đầu gối. Mỗi chiều dài chính diện được nhân với chiều cao mẫu chia cho khoảng cách từ đỉnh tóc tới đế chân. Góc ba phần tư so khoảng cách mắt với chiều cao đầu của chính góc đó. Đây là mốc tạo hình có tính cách điệu. Chưa có 11 rig người.
+Dùng `people.csv` đối chiếu số đầu trên chiều cao, khoảng cách hai mắt, bề ngang mặt, vai và độ cao đầu gối. Mỗi chiều dài chính diện được nhân với chiều cao mẫu chia cho khoảng cách từ đỉnh tóc tới đế chân. Góc ba phần tư so khoảng cách mắt với chiều cao đầu của chính góc đó. Đây là mốc tạo hình có tính cách điệu. Xem [bộ rig giai đoạn 5](CAST.md) để so với các tỉ lệ sau khi cách điệu.
 
 Giữ một rig riêng cho linh vật, không áp tỉ lệ đầu của Buddy cho người. Tư thế mẫu dùng action Chờ ở khung 28, một bộ trang phục, bảy điểm xương và một ràng buộc ngẩng đầu 20° trên bản nhập. Khi duyệt, kiểm tra mắt, môi, kính, mũ và đế giày ở cả cận cảnh và kích thước bài học.
 
