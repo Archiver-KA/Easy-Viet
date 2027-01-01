@@ -57,3 +57,6 @@ review tool has no app state or navigation authority. Publication remains gated.
 
 Phase 3 covers an offline Blender rig and a local web trial of the first
 FREE café greeting under ADR-009. Existing release and platform gates remain.
+
+Phase 4 extends the local trial to reusable motion, a handoff and Vietnamese
+mouth cues under ADR-010. Production TTS and publication remain gated by 35.

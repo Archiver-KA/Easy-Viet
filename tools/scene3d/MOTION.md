@@ -1,8 +1,10 @@
 # Giai đoạn 3 · Lần đầu gặp cô Lan
 
-![Alex chào cô Lan](../../apps/web/public/scenes/cafe-v1/poster.webp)
+> Tài liệu lưu cho giai đoạn 3. Trình phát hiện tại dùng [giai đoạn 4](PERFORMANCE.md).
 
-[Blender 4.4](../../assets/reference/cafe-v1/cafe-motion.blend) · [Chào hỏi](../../apps/web/public/scenes/cafe-v1/hello.mp4) · [Mời cà phê](../../apps/web/public/scenes/cafe-v1/offer.mp4) · [Quyết định kỹ thuật](../../docs/adr/ADR-009-cafe-motion-trial.md)
+![Alex chào cô Lan](../../assets/reference/cafe-v1/phase3/poster.webp)
+
+[Blender 4.4](../../assets/reference/cafe-v1/cafe-motion.blend) · [Chào hỏi](../../assets/reference/cafe-v1/phase3/hello.mp4) · [Mời cà phê](../../assets/reference/cafe-v1/phase3/offer.mp4) · [Quyết định kỹ thuật](../../docs/adr/ADR-009-cafe-motion-trial.md)
 
 ## Chỉnh chuyển động
 
@@ -26,7 +28,7 @@ Dùng [môi trường studio](README.md) và FFmpeg 7.1.5 có libx264 trên máy
 
 Công cụ kiểm tra bài FREE và thứ tự người nói. Cycles dựng quán một lần rồi dựng hai người trên nền trong suốt với cùng camera trực giao. Ảnh ghép được mã hóa H.264 YUV420p, 720 × 432, 24 hình/giây, không có âm thanh. Tệp cafe.mp4 chứa toàn bộ 132 khung. Các ảnh actors-12, actors-50 và actors-98 dùng để kiểm tra riêng nhân vật.
 
-Sau khi duyệt, cập nhật cafe-motion.blend trong assets/reference/cafe-v1 và ba tệp poster.webp, hello.mp4, offer.mp4 trong apps/web/public/scenes/cafe-v1. Trình phát chỉ xuất hiện khi máy chủ trả về node_sg_l1_cafe_intro, FREE, P001-S01, IntroSceneSlide. Hai nút điều khiển một video. Người học có thể bỏ qua cả hai. Chuyển thẻ trình duyệt sẽ tạm dừng. Khi lỗi phát, ảnh tĩnh, lời thoại và nút Continue vẫn dùng được.
+Sau khi duyệt, cập nhật cafe-motion.blend trong assets/reference/cafe-v1 và ba tệp poster.webp, hello.mp4, offer.mp4 trong assets/reference/cafe-v1/phase3. Trình phát chỉ xuất hiện khi máy chủ trả về node_sg_l1_cafe_intro, FREE, P001-S01, IntroSceneSlide. Hai nút điều khiển một video. Người học có thể bỏ qua cả hai. Chuyển thẻ trình duyệt sẽ tạm dừng. Khi lỗi phát, ảnh tĩnh, lời thoại và nút Continue vẫn dùng được.
 
 ## Thử trên web
 

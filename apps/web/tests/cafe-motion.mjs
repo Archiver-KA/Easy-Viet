@@ -108,6 +108,12 @@ async function trial(width, height, dark, mode) {
     return route.fulfill({ json: fixture[endpoint] })
   })
   if (mode === 'missing') await page.route('**/*.mp4', (route) => route.abort())
+  if (mode === 'voice') {
+    // Local audition only. Never copy test speech into public assets.
+    await page.route(base + '/scenes/cafe-v2/hello.mp4', (route) =>
+      route.fulfill({ path: resolve(process.env.EV_CAFE_PREVIEW), contentType: 'video/mp4' }),
+    )
+  }
   await page.goto(base)
   const button = (name) => page.getByRole('button', { name, exact: true })
   await page.locator('button.feature').click()
@@ -122,7 +128,7 @@ async function trial(width, height, dark, mode) {
   }
   await video.waitFor()
   await page.waitForLoadState('networkidle')
-  assert.deepEqual(media, [base + '/scenes/cafe-v1/poster.webp'])
+  assert.deepEqual(media, [base + '/scenes/cafe-v2/poster.webp'])
   assert.equal(await video.evaluate((v) => v.paused && !v.currentSrc), true)
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width)
   assert.deepEqual(await page.locator('.task-dialogue small').allTextContents(), ['Alex', 'Cô Lan'])
@@ -134,16 +140,20 @@ async function trial(width, height, dark, mode) {
       fullPage: true,
     })
   const hello = button('Wave hello'),
-    offer = button('Offer coffee')
+    handoff = button('Pass the cup')
   if (mode === 'missing') {
     await hello.click()
     await page.getByRole('status').filter({ hasText: 'Video unavailable' }).waitFor()
     assert.equal(await video.getAttribute('src'), null)
+  } else if (mode === 'voice') {
+    await hello.click()
+    await page.waitForFunction(() => document.querySelector('video').ended)
+    assert.ok(await video.evaluate((v) => !v.muted && v.webkitAudioDecodedByteCount > 0))
   } else if (mode === 'measure') {
     for (let i = 0; i < 3; i++) {
       for (const [btn, length] of [
         [hello, 3],
-        [offer, 2.5],
+        [handoff, 3.5],
       ]) {
         const stats = await measure(btn)
         assert.ok(stats.firstMs >= 0 && stats.totalVideoFrames > 0)
@@ -157,9 +167,9 @@ async function trial(width, height, dark, mode) {
     await button('Pause Wave hello').press('Space')
     assert.equal(await video.evaluate((v) => v.paused), true)
     await hello.click()
-    await offer.click()
-    await button('Pause Offer coffee').waitFor()
-    assert.equal(await video.getAttribute('src'), '/scenes/cafe-v1/offer.mp4')
+    await handoff.click()
+    await button('Pause Pass the cup').waitFor()
+    assert.equal(await video.getAttribute('src'), '/scenes/cafe-v2/handoff.mp4')
   }
   assert.deepEqual(answers, [])
   await button('Continue').click()
@@ -186,6 +196,7 @@ try {
   await trial(390, 844, false, 'unrelated')
   await trial(1280, 900, true, 'controls')
   await trial(390, 844, false, 'measure')
+  if (process.env.EV_CAFE_PREVIEW) await trial(390, 844, false, 'voice')
 } finally {
   await browser.close()
 }

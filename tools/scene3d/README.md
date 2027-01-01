@@ -1,5 +1,7 @@
 # Studio 3D dùng chung cho Easy Viet và Buddy
 
+[Giai đoạn 4 · Thư viện động tác, trao ly và khẩu hình](PERFORMANCE.md) gồm tệp Blender và cách thử với bản thu cục bộ.
+
 [Giai đoạn 3 · Chuyển động và trình phát bài A1](MOTION.md) dùng lại nhân vật và ly cà phê của giai đoạn 2.
 
 [Giai đoạn 2 · Quán vỉa hè Sài Gòn](CAFE.md) dùng lại studio, ánh sáng và thư viện Buddy.

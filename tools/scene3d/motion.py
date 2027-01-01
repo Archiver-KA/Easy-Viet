@@ -13,7 +13,7 @@ from PIL import Image
 from rig import END, FPS, GREETING, setup
 
 
-def prepare():
+def prepare(*, choreograph=True):
     config = read(CAFE / "scene.json")
     slide = brief(config)
     require(
@@ -22,7 +22,7 @@ def prepare():
         "unexpected greeting",
     )
     scene, layers, _ = build(config, 1, 16)
-    setup(scene, layers)
+    setup(scene, layers, choreograph=choreograph)
     scene.name = "Café"
     for actor in ("co_lan", "alex"):
         # Keep the collection instances for staging, plus direct access in Pose Mode.
@@ -53,7 +53,7 @@ def still(scene, path):
         return img.convert("RGBA")
 
 
-def frames(scene, layers, out, work):
+def frames(scene, layers, out, work, *, stills=(12, 50, 98)):
     layers["active"].hide_render = True
     backdrop = still(scene, out / "backdrop.png")
     layers["active"].hide_render = False
@@ -63,22 +63,22 @@ def frames(scene, layers, out, work):
     scene.cycles.max_bounces = 1
     scene.cycles.denoising_prefilter = "FAST"
     scene.cycles.denoising_quality = "FAST"
-    for frame in range(1, END + 1):
+    for frame in range(1, scene.frame_end + 1):
         scene.frame_set(frame)
         actors = still(scene, work / "actors.png")
         merged = Image.alpha_composite(backdrop, actors).convert("RGB")
         merged.save(work / f"{frame:03d}.png", compress_level=1)
         if frame == 12:
             merged.save(out / "poster.webp", quality=88, method=6)
-        if frame in (12, 50, 98):
+        if frame in stills:
             actors.save(out / f"actors-{frame}.png")
 
 
-def encode(work, out):
+def encode(work, out, *, end=END, second="offer", speech=None):
     for name, first, count in [
         ("hello", 1, GREETING),
-        ("offer", GREETING + 1, END - GREETING),
-        ("cafe", 1, END),
+        (second, GREETING + 1, end - GREETING),
+        ("cafe", 1, end),
     ]:
         subprocess.run(
             [
@@ -92,6 +92,7 @@ def encode(work, out):
                 str(first),
                 "-i",
                 str(work / "%03d.png"),
+                *(["-i", str(speech)] if speech and first == 1 else []),
                 "-frames:v",
                 str(count),
                 "-c:v",
@@ -102,7 +103,7 @@ def encode(work, out):
                 "17",
                 "-preset",
                 "medium",
-                "-an",
+                *(["-c:a", "aac", "-b:a", "96k"] if speech and first == 1 else ["-an"]),
                 "-movflags",
                 "+faststart",
                 str(out / (name + ".mp4")),
@@ -111,7 +112,7 @@ def encode(work, out):
         )
 
 
-def run(out):
+def check_tools(out):
     require(bpy.app.version == (4, 4, 0), "requires bpy 4.4.0")
     require(not out.exists(), "use a new directory")
     version = subprocess.check_output(["ffmpeg", "-version"], text=True)
@@ -119,6 +120,10 @@ def run(out):
         version.split()[2].split("-")[0] == "7.1.5" and "--enable-libx264" in version,
         "requires ffmpeg 7.1.5 with libx264",
     )
+
+
+def run(out):
+    check_tools(out)
     scene, layers = prepare()
     out.mkdir(parents=True)
     bpy.ops.wm.save_as_mainfile(filepath=str(out / "cafe-motion.blend"), compress=True)
