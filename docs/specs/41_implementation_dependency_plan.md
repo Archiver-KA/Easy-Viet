@@ -63,3 +63,6 @@ mouth cues under ADR-010. Production TTS and publication remain gated by 35.
 
 Phase 5 adds an offline character library and wardrobe to the authoring
 workflow in ADR-011. Runtime, publication and voice gates remain unchanged.
+
+Phase 6 refines the offline cast, clothing fit, footwear and a single-frame
+bakery study under ADR-011. No changes to lessons, runtime or release gates.

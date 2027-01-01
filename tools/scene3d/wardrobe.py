@@ -29,6 +29,20 @@ def shirt(m, b):
         (1.135, 0.574),
         (1.15, 0.325),
     ]
+    if style in ("knit", "hoodie"):
+        profile = [
+            (-0.015, 0.90),
+            (0.014, 1.02),
+            (0.074, 1.105),
+            (0.135, 1.12),
+            (0.23, 1.065),
+            (0.46, 1.049),
+            (0.80, 1.082),
+            (0.95, 1.037),
+            (1.059, 0.854),
+            (1.119, 0.618),
+            (1.153, 0.385),
+        ]
     torso = m.lathe(
         "Shirt", (0, 0, low), [(a * h, k * w, k * d) for a, k in profile], top
     )
@@ -42,11 +56,21 @@ def shirt(m, b):
             [
                 (-0.009, w * 0.974, d * 0.974),
                 (-0.005, w * 1.005, d * 1.005),
-                (0.011, w * 1.022, d * 1.022),
-                (0.013, w, d),
+                (0.011, w * 1.076, d * 1.076),
+                (0.019, w * 1.053, d * 1.053),
             ],
             trim,
         )
+        if style in ("knit", "hoodie"):
+            for i in range(72):
+                a = tau * i / 72
+                m.rod(
+                    "Ribbing",
+                    (cos(a) * w * 1.007, sin(a) * d * 1.007, low - 0.004),
+                    (cos(a) * w * 1.073, sin(a) * d * 1.073, low + 0.011),
+                    0.0013,
+                    trim,
+                )
         if style == "hoodie":
             m.ball("Hood", (0, 0.064, high + 0.006), (0.108, 0.071, 0.063), top)
             for s in (-1, 1):
@@ -58,33 +82,51 @@ def shirt(m, b):
                         (s * 0.078, 0.032, high + 0.027),
                         (0, 0.078, high + 0.026),
                     ],
-                    0.021,
+                    0.026,
                     top,
                 )
                 m.curve(
                     "Cord",
                     [
-                        (s * 0.018, -0.079, high - 0.009),
-                        (s * 0.016, -d * 1.075, high - 0.035),
-                        (s * 0.02, -d * 1.05, high - 0.083),
+                        (s * 0.021, -0.089, high - 0.009),
+                        (s * 0.022, -d * 1.127, high - 0.035),
+                        (s * 0.025, -d * 1.112, high - 0.083),
                     ],
                     0.0035,
                     CREAM,
                 )
-                m.cyl("Tip", (s * 0.02, -d * 1.05, high - 0.085), 0.004, 0.011, GOLD)
-            m.box(
-                "Front pocket",
-                (0, -d * 0.981, low + 0.052),
-                (0.135, 0.017, 0.071),
-                top,
-                0.012,
-            )
-            for s in (-1, 1):
-                m.rod(
+                m.cyl("Tip", (s * 0.025, -d * 1.112, high - 0.085), 0.004, 0.011, GOLD)
+            # Folded kangaroo pouch bent around the sweatshirt.
+            rows = [
+                (0.024, 0.067),
+                (0.027, 0.069),
+                (0.059, 0.070),
+                (0.071, 0.055),
+                (0.099, 0.047),
+                (0.102, 0.046),
+            ]
+            verts = []
+            faces = []
+            for i, (z, half) in enumerate(rows):
+                for j in range(15):
+                    x = half * (j - 7) / 7
+                    y = (
+                        -d
+                        * (1.13 - (z - 0.024) * 0.69)
+                        * (1 - (x / (w * 1.12)) ** 2) ** 0.5
+                    )
+                    verts.append((x, y - 0.002, z))
+                    if i and j:
+                        k = (i - 1) * 15 + j
+                        faces.append((k - 1, k, k + 15, k + 14))
+            patch = m.mesh("Front pocket", verts, faces, (0, 0, low), top)
+            patch.modifiers.new("Cotton", "SOLIDIFY").thickness = 0.004
+            patch.modifiers.new("Rounded ends", "SUBSURF").render_levels = 2
+            for edge in (0, 14):
+                m.curve(
                     "Pocket binding",
-                    (s * 0.049, -d * 1.055, low + 0.088),
-                    (s * 0.068, -d, low + 0.047),
-                    0.0038,
+                    [(x, y - 0.001, low + z) for x, y, z in verts[edge::15][2:]],
+                    0.0026,
                     trim,
                 )
         elif style == "stripe":
@@ -138,9 +180,21 @@ def shirt(m, b):
                 (0.005,) * 3,
                 GOLD if count == 5 else CREAM,
             )
-    if style in ("bakery", "overalls"):
-        apron = style == "bakery"
-        cloth = trim if apron else pants
+    if style == "bakery":
+        waist_apron(m, b)
+        m.curve(
+            "Piping",
+            [
+                (0, -d * 1.033, low + 0.008),
+                (0, -d * 1.009, low + 0.4 * h),
+                (0, -d * 1.054, low + 0.727 * h),
+                (0, -d * 1.03, high - 0.017),
+            ],
+            0.0022,
+            trim,
+        )
+    if style == "overalls":
+        cloth = pants
         for s in (-1, 1):
             m.curve(
                 "Bib strap",
@@ -172,103 +226,22 @@ def shirt(m, b):
             ],
             cloth,
         )
-        if apron:
-            m.box(
-                "Apron",
-                (0, -d * 0.967, low - 0.046),
-                (0.216, 0.032, 0.178),
-                cloth,
-                0.015,
-            )
         m.box(
             "Pouch",
-            (0, -d - 0.014, low + (-0.055 if apron else 0.083)),
+            (0, -d - 0.014, low + 0.083),
             (0.092, 0.013, 0.055),
             cloth,
             0.006,
         )
-    if style in ("jacket", "knit", "polo", "bakery"):
+    if style in ("jacket", "polo", "bakery"):
         x, y, z = 0.049, -d * 0.978, high - 0.064
-        if style == "bakery":
-            x, y, z = 0, -d - 0.015, low + h * 0.571
         for s in (-1, 1):
             m.ball(
                 "Sprout",
                 (x + s * 0.007, y, z + s * 0.002),
                 (0.006, 0.004, 0.012),
-                top if style == "bakery" else CREAM,
+                CREAM,
             ).rotation_euler.y = s * 0.71
-
-
-def leg(m, b, s):
-    x = s * b.hip
-    pants = b.colors[2]
-    shoe = b.cloth["shoe"]
-    w = b.hip * 0.958
-    rolled = b.style in ("hoodie", "jacket", "overalls")
-    ankle = 0.081
-    cuff = 0.119 if rolled else 0.089
-    # Meet on a broad flat inseam at the pelvis. Keep the shins separate.
-    rows = [
-        (cuff, w * 0.80, w * 0.94),
-        (cuff + 0.019, w * 0.852, w * 1.01),
-        (b.knee, w * 0.902, w * 1.034),
-        (b.waist - 0.105, w * 0.973, w * 1.19),
-        (b.waist - 0.074, w * 1.03, w * 1.24),
-        (b.waist - 0.057, w * 1.17, w * 1.37),
-        (b.waist - 0.018, w * 1.48, w * 1.43),
-        (b.waist + 0.007, w * 1.41, w * 1.36),
-    ]
-    vertices = []
-    faces = []
-    n = 40
-    for i, (z, rx, ry) in enumerate(rows):
-        for j in range(n):
-            theta = tau * j / n
-            dx = rx * cos(theta)
-            if i >= 4:
-                center = max(0.011, b.hip + 0.98 * w - rx)
-                dx = max(-0.001, center + dx * s) * s - x
-            vertices.append((dx, sin(theta) * ry, z))
-            if i:
-                a = (i - 1) * n + j
-                k = (i - 1) * n + (j + 1) % n
-                faces.append((a, k, k + n, a + n))
-    faces.extend(
-        [tuple(reversed(range(n))), tuple(range(len(vertices) - n, len(vertices)))]
-    )
-    m.mesh("Trousers", vertices, faces, (x, 0, 0), pants).modifiers.new(
-        "Soft fold", "SUBSURF"
-    ).render_levels = 2
-    if rolled:
-        m.cyl(
-            "Cuff",
-            (x, 0, cuff),
-            w * 0.984,
-            0.038,
-            "7692AE" if b.style in ("hoodie", "jacket") else pants,
-        )
-    m.cyl("Sock", (x, 0, ankle), w * 0.697, 0.084, CREAM)
-    m.box("Sole", (x, -0.027, 0.013), (w * 1.889, 0.167, 0.026), CREAM, 0.012)
-    m.box("Sneaker", (x, -0.026, 0.043), (w * 1.855, 0.161, 0.062), shoe, 0.031)
-    m.ball("Tongue", (x, -0.014, 0.062), (w * 0.829, 0.051, 0.037), shoe)
-    for i in range(2):
-        m.rod(
-            "Lace",
-            (x - 0.024, -0.066 + i * 0.014, 0.078 + i * 0.009),
-            (x + 0.024, -0.066 + i * 0.014, 0.078 + i * 0.009),
-            0.004,
-            CREAM,
-        )
-    m.box("Heel tab", (x, 0.046, 0.063), (0.032, 0.013, 0.051), b.colors[0], 0.006)
-    for sign in (-1, 1):
-        m.rod(
-            "Shoe welt",
-            (x + sign * w * 0.922, -0.004, 0.033),
-            (x + sign * w * 0.922, -0.034, 0.052),
-            0.004,
-            b.colors[0],
-        )
 
 
 def arm(m, b, s, section):
@@ -278,35 +251,159 @@ def arm(m, b, s, section):
     skin = b.look["skin"]
     long = b.style in ("hoodie", "jacket", "knit", "cardigan")
     if section == "Upper":
-        m.ball("Shoulder", a, (r,) * 3, top)
+        if not long:
+            m.ball("Shoulder", a, (r,) * 3, top)
         stop = e if long else a.lerp(e, 0.703)
-        m.rod("Sleeve", a, stop, r, top)
+        if long:
+            tube(
+                m,
+                "Sleeve",
+                a,
+                stop,
+                r,
+                top,
+                [
+                    (-0.321, 0.08),
+                    (-0.29, 0.43),
+                    (-0.21, 0.796),
+                    (-0.046, 1.008),
+                    (0.17, 1.035),
+                    (0.56, 1.01),
+                    (0.91, 0.962),
+                    (1.06, 0.968),
+                ],
+            )
+        else:
+            m.rod("Sleeve", a, stop, r, top)
         if not long:
             m.rod("Sleeve turn", stop, a.lerp(e, 0.841), r * 1.02, trim)
             m.rod("Upper arm", a.lerp(e, 0.725), e, r * 0.758, skin)
     elif section == "Forearm":
-        m.ball("Elbow", e, (r * (1 if long else 0.758),) * 3, top if long else skin)
-        m.curve(
-            "Forearm",
-            [e, e.lerp(w, 0.436), e.lerp(w, 0.855) if long else w],
-            r if long else r * 0.758,
-            top if long else skin,
-            [1, 1.05 if long else 0.98, 0.899 if long else 0.724],
-        )
         if long:
-            m.rod("Wrist rib", e.lerp(w, 0.81), w, r * 0.863, trim)
+            m.ball("Elbow", e, (r * 0.971,) * 3, top)
+            tube(
+                m,
+                "Forearm",
+                e,
+                w,
+                r,
+                top,
+                [
+                    (-0.09, 0.93),
+                    (0.05, 1.012),
+                    (0.31, 1.065),
+                    (0.58, 1.11),
+                    (0.66, 1.152),
+                    (0.77, 1.11),
+                    (0.828, 0.97),
+                    (0.856, 0.787),
+                ],
+            )
+            tube(
+                m,
+                "Wrist rib",
+                e,
+                w,
+                r,
+                trim,
+                [
+                    (0.796, 0.771),
+                    (0.808, 0.851),
+                    (0.836, 0.877),
+                    (0.97, 0.796),
+                    (1.01, 0.752),
+                    (1.022, 0.655),
+                ],
+            )
+        else:
+            m.ball("Elbow", e, (r * 0.758,) * 3, skin)
+            m.curve(
+                "Forearm", [e, e.lerp(w, 0.416), w], r * 0.758, skin, [1, 1.05, 0.751]
+            )
     else:
-        m.ball("Wrist", w, (r * 0.563,) * 3, skin)
-        center = w + Vector((0, -0.009, -0.023))
-        m.ball("Hand", center, (0.029, 0.021, 0.035), skin)
-        for i, length in enumerate((0.03, 0.039, 0.042, 0.035)):
-            x = (i - 1.5) * s * 0.012
-            p = center + Vector((x * 1.18, -0.006, -length - 0.006))
-            m.rod("Finger", center + Vector((x, 0, -0.012)), p, 0.0075, skin)
-            m.ball("Tip", p, (0.0075,) * 3, skin, 12)
+        m.ball("Wrist", w, (r * 0.586,) * 3, skin)
+        center = w + Vector((0, -0.009, -0.02))
+        m.ball("Hand", center, (0.030, 0.022, 0.031), skin)
+        for i, length in enumerate((0.033, 0.037, 0.034, 0.027)):
+            x = (i - 1.5) * s * 0.0122
+            m.curve(
+                "Finger",
+                [
+                    center + Vector((x, 0, -0.009)),
+                    center + Vector((x * 1.13, -0.004, -0.022)),
+                    center + Vector((x * 1.11, -0.003, -length - 0.005)),
+                    center + Vector((x, 0.002, -length - 0.013)),
+                ],
+                0.0094,
+                skin,
+                [0.97, 1, 0.916, 0.715],
+            )
+            m.ball(
+                "Fingertip",
+                center + Vector((x, 0.002, -length - 0.013)),
+                (0.00685,) * 3,
+                skin,
+                12,
+            )
         m.ball(
             "Thumb",
-            center + Vector((-s * 0.025, -0.012, -0.005)),
-            (0.012, 0.012, 0.021),
+            center + Vector((-s * 0.025, -0.009, -0.005)),
+            (0.011, 0.013, 0.021),
             skin,
-        ).rotation_euler.y = s * 0.524
+        ).rotation_euler.y = s * 0.58
+
+
+def tube(m, name, start, end, r, color, rings):
+    axis = end - start
+    sleeve = m.lathe(
+        name, start, [(t * axis.length, r * width) for t, width in rings], color
+    )
+    sleeve.rotation_euler = axis.to_track_quat("Z", "Y").to_euler()
+    sleeve.modifiers.new("Fold", "SUBSURF").render_levels = 2
+
+
+def waist_apron(m, b):
+    w = b.width
+    d = 0.79 * w
+    cloth = b.cloth["trim"]
+    m.lathe(
+        "Apron tie",
+        (0, 0, b.waist),
+        [
+            (-0.017, w * 1.06, d * 1.061),
+            (-0.014, w * 1.10, d * 1.093),
+            (0.011, w * 1.10, d * 1.097),
+            (0.016, w * 1.055, d * 1.068),
+        ],
+        cloth,
+    )
+    # Fan the hem slightly away from the thighs.
+    verts = []
+    faces = []
+    n = 24
+    for i, t in enumerate((0, 0.015, 0.16, 0.66, 0.989, 1)):
+        for j in range(n + 1):
+            a = (j / n - 0.5) * 2.78
+            x = w * sin(a) * (1.103 + 0.128 * t)
+            y = -d * cos(a) * (1.105 + 0.21 * t) - 0.003 * t * cos(a * 9)
+            z = b.waist - 0.003 - t * 0.165 + 0.007 * t * (a / 1.4) ** 4
+            verts.append((x, y, z))
+            if j and i:
+                k = i * (n + 1) + j
+                faces.append((k - 1, k, k - n - 1, k - n - 2))
+    apron = m.mesh("Apron", verts, faces, (0, 0, 0), cloth)
+    apron.modifiers.new("Folded cloth", "SOLIDIFY").thickness = 0.004
+    apron.modifiers.new("Folded edge", "SUBSURF").render_levels = 2
+    for side in (-1, 1):
+        m.curve(
+            "Knot",
+            [
+                (0, d * 1.086, b.waist),
+                (side * 0.045, d * 1.24, b.waist + 0.012),
+                (side * 0.046, d * 1.29, b.waist - 0.004),
+                (0, d * 1.111, b.waist),
+                (side * 0.031, d * 1.20, b.waist - 0.079),
+            ],
+            0.006,
+            cloth,
+        )

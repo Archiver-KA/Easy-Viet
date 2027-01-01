@@ -101,7 +101,21 @@ def render(out, cast, scene, actors):
             if min(x, y, w - r, h - d) < 2:
                 raise ValueError("cropped: " + key + " " + view)
         portrait(scene, ob, b, out / (key + "-face.png"))
+        shoes(scene, ob, b, out / (key + "-shoes.png"))
         ob.hide_render = True
+
+
+def shoes(scene, actor, b, path):
+    from motion import still
+
+    # Use the T pose so hands do not overlap the shoe detail on short figures.
+    scene.frame_set(72)
+    actor.rotation_euler.z = radians(31)
+    camera(scene, 480, 480, 0.408 * b.height, 0.119 * b.height, 18)
+    pic = still(scene, path)
+    left, _, right, base = pic.getchannel("A").getbbox()
+    if min(left, 480 - right, 480 - base) < 2:
+        raise ValueError(f"Cropped detail {path.name}")
 
 
 def portrait(scene, actor, b, path):

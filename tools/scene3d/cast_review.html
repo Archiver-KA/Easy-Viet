@@ -49,6 +49,7 @@ p{font-size:12px}
 <button data-view="angle">Góc ¾</button>
 <button data-view="pose">Dáng T</button>
 <button data-view="face">Khuôn mặt</button>
+<button data-view="shoes">Giày</button>
 </nav>
 </header>
 <section aria-label="Hai mẫu nhân vật"></section>
@@ -73,11 +74,11 @@ for(const [i,id] of ['vy','minh'].entries()){
   section.append(card);
 }
 function draw(){
-  section.className=view;
-  scale.disabled=view==='face';
+  section.className=view==='shoes'?'face':view;
+  scale.disabled=view==='face'||view==='shoes';
   document.querySelectorAll('button').forEach(btn=>btn.setAttribute('aria-pressed',btn.dataset.view===view));
   const same=scale.checked&&!scale.disabled;
-  document.getElementById('caption').textContent=scale.disabled?'Phóng to theo chiều cao đầu để so nét mặt.':same?'Cùng mốc sàn. Chiều cao quy ước chưa tính búi tóc.':'Mỗi mẫu được phóng theo khung riêng.';
+  document.getElementById('caption').textContent=view==='shoes'?'Cận cảnh giày ở góc nghiêng 31°.':scale.disabled?'Phóng to theo chiều cao đầu để so nét mặt.':same?'Cùng mốc sàn. Chiều cao quy ước chưa tính búi tóc.':'Mỗi mẫu được phóng theo khung riêng.';
   for(const card of section.children){
     const p=people.find(p=>p.id===card.querySelector('select').value);
     const img=card.querySelector('img');
@@ -89,7 +90,7 @@ function draw(){
     card.querySelector('b').textContent=p.age+' tuổi · '+p.height+' cm';
     const [top,bottom]=card.querySelectorAll('p');
     top.textContent=(p.gender==='female'?'Nữ':'Nam')+' · '+styles[p.style];
-    bottom.textContent='Mẫu '+p.refs.join(' & ')+(view==='angle'?' · Góc '+p.yaw+'°':'');
+    bottom.textContent=view==='front'?'Eo đến đáy quần · '+p.rise.toLocaleString('vi-VN')+' cm':'Mẫu '+p.refs.join(' & ')+(view==='angle'?' · Góc '+p.yaw+'°':'');
     card.querySelector('.dots').replaceChildren(...p.palette.map(c=>{const dot=document.createElement('i');dot.style.background='#'+c;dot.title='#'+c;return dot}));
   }
 }

@@ -6,11 +6,13 @@ from math import acos, degrees, radians
 import bpy
 from contract import SOURCE, STUDIO, number, read, require, validate_people
 from faces import sculpt
+from footwear import sneaker
 from gestures import blink_eyes, pulse, rotate, wave_cycle
 from mathutils import Euler, Vector
 from rig import SIDES, attach, skeleton
 from shapes import Model
-from wardrobe import arm, leg, shirt
+from tailoring import hem, trousers
+from wardrobe import arm, shirt
 
 LOOKS = SOURCE / "cast-v1" / "looks.json"
 PEOPLE = STUDIO / "people.json"
@@ -98,7 +100,7 @@ class Body:
         q = p["threeQuarter"]
         h = front["sole"] - front["top"]
         d = front["chin"] - front["top"]
-        self.r = (0.15 + 0.685 * d / h) / 2
+        self.r = ((0.15 if self.young else 0.138) + 0.685 * d / h) / 2
         self.rx = self.r * (0.968 + 0.603 * (front["cheekWidth"] / d - 0.594))
         self.eye_z = 1 - 2 * (front["eyes"] - front["top"]) / d
         self.eye_x = front["eyeSpacing"] / front["cheekWidth"] * 0.762
@@ -110,23 +112,31 @@ class Body:
         self.shoulder = (
             1 - 2 * self.r - 0.051 - 0.18 * (front["shoulders"] - front["chin"]) / h
         )
-        self.waist = (front["sole"] - front["hips"]) / h * 0.43 + 0.249
-        self.knee = (front["sole"] - front["knee"]) / h * 0.817
+        self.waist = (front["sole"] - front["hips"]) / h * 0.359 + 0.310
+        self.rise = 0.096 if self.young else 0.106
+        self.crotch = self.waist - self.rise
+        self.rolled = self.style in ("hoodie", "jacket", "overalls")
+        self.cuff = 0.128 if self.rolled else 0.107
+        self.knee = 0.55 * (front["sole"] - front["knee"]) / h + 0.25 * self.crotch
         self.width = (0.059 + 0.271 * front["shoulderWidth"] / h) * look["build"]
-        self.arm_r = self.width * (
-            0.432 if self.style in ("knit", "hoodie", "jacket") else 0.396
-        )
+        self.arm_r = self.width * (0.495 if self.style in ("knit", "hoodie") else 0.407)
         self.hip = self.width * 0.528
+        self.ankle = self.hip + 0.013
         require(
-            0.08 < self.knee < self.waist < self.shoulder < 1 - 2 * self.r,
+            self.cuff + 0.04
+            < self.knee
+            < self.crotch - 0.04
+            < self.waist
+            < self.shoulder
+            < 1 - 2 * self.r,
             "inverted landmarks",
         )
 
     def arm(self, side):
         length = (self.shoulder - self.waist) * 0.39 + 0.062
         a = Vector((side * self.width * 0.985, 0, self.shoulder - 0.018))
-        e = a + Vector((side * 0.047, -0.006, -length))
-        w = e + Vector((side * 0.005, -0.024, -length * 0.93))
+        e = a + Vector((side * 0.055, -0.022, -length))
+        w = e + Vector((-side * 0.011, -0.035, -length * 0.93))
         return a, e, w
 
     def layout(self, bone):
@@ -139,8 +149,18 @@ class Body:
             bone("Forearm" + suffix, e, w, "Upper" + suffix)
             bone("Hand" + suffix, w, w + Vector((0, 0, -0.06)), "Forearm" + suffix)
             x = self.hip * s
-            bone("Leg" + suffix, (x, 0, self.waist - 0.03), (x, 0, 0.068), "Root")
-            bone("Foot" + suffix, (x, 0, 0.068), (x, -0.089, 0.038), "Leg" + suffix)
+            bone(
+                "Leg" + suffix,
+                (x, 0, self.waist - 0.056),
+                (s * self.ankle, 0, 0.068),
+                "Root",
+            )
+            bone(
+                "Foot" + suffix,
+                (s * self.ankle, 0, 0.068),
+                (s * (self.ankle + 0.011), -0.089, 0.038),
+                "Leg" + suffix,
+            )
 
 
 def animate(group, rig):
@@ -205,24 +225,34 @@ def build_person(scene, b):
         start = len(group.objects)
         fn(m, b, *args)
         for obj in list(group.objects)[start:]:
-            name = bone
-            if obj.name.split(".")[0] in (
-                "Sole",
-                "Sneaker",
-                "Tongue",
-                "Lace",
-                "Heel tab",
-                "Shoe welt",
-            ):
-                name = "Foot" + bone[-2:]
-            attach(obj, rig, name)
+            attach(obj, rig, bone)
 
     part("Head", sculpt)
     part("Spine", shirt)
+    trousers(m, b, rig)
     for s, suffix in SIDES.items():
-        part("Leg" + suffix, leg, s)
+        part("Leg" + suffix, hem, s)
+        part("Foot" + suffix, sneaker, s)
         for section in ("Upper", "Forearm", "Hand"):
             part(section + suffix, arm, s, section)
+    for color in b.colors:
+        mat = bpy.data.materials.get("Clay " + color)
+        if mat and not mat.node_tree.nodes.get("Fine fibre"):
+            shader = mat.node_tree.nodes["Principled BSDF"]
+            shader.inputs["Roughness"].default_value = 0.78
+            shader.inputs["Sheen Weight"].default_value = 0.13
+            nodes = mat.node_tree.nodes
+            noise = nodes.new("ShaderNodeTexNoise")
+            noise.name = "Fine fibre"
+            noise.location = (-760, -310)
+            noise.inputs["Scale"].default_value = 104
+            noise.inputs["Detail"].default_value = 1
+            bump = nodes.new("ShaderNodeBump")
+            bump.location = (-470, -310)
+            bump.inputs["Strength"].default_value = 0.22
+            bump.inputs["Distance"].default_value = 0.00068
+            mat.node_tree.links.new(noise.outputs["Fac"], bump.inputs["Height"])
+            mat.node_tree.links.new(bump.outputs["Normal"], shader.inputs["Normal"])
     animate(group, rig)
     rig.scale = (b.height,) * 3
     for prop, value in {

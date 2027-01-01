@@ -2,6 +2,7 @@
 
 import tempfile
 import unittest
+from collections import Counter
 from math import cos, radians
 from pathlib import Path
 
@@ -26,7 +27,7 @@ class CastTests(unittest.TestCase):
         for k, b in self.cast.items():
             group = self.scene.objects[k].instance_collection
             rig = group.objects["Rig." + k]
-            eyes = [o for o in group.objects if o.name.startswith("Eyes")]
+            eyes = [o for o in group.objects if o.name.split(".")[0] == "Eyes"]
             yield b, group, rig, eyes
 
     def test_hierarchy(self):
@@ -63,9 +64,56 @@ class CastTests(unittest.TestCase):
                 if obj == rig:
                     continue
                 self.assertEqual(obj.parent, rig)
+                if obj.name.startswith("Trousers"):
+                    self.assertEqual(obj.modifiers["Hip and legs"].object, rig)
+                    continue
                 self.assertIn(obj.parent_bone, expected)
                 if obj.name.startswith(("Heel tab", "Shoe welt", "Sole", "Sneaker")):
                     self.assertTrue(obj.parent_bone.startswith("Foot."))
+
+    def test_pelvis(self):
+        self.scene.frame_set(1)
+        for b, group, rig, _ in self.actors():
+            (cloth,) = [o for o in group.objects if o.name.startswith("Trousers")]
+            self.assertEqual(
+                {g.name for g in cloth.vertex_groups}, {"Root", "Leg.L", "Leg.R"}
+            )
+            mesh = cloth.data
+            # Every edge is shared twice, including the saddle and the centre seam.
+            edges = Counter(edge for f in mesh.polygons for edge in f.edge_keys)
+            self.assertEqual(set(edges.values()), {2})
+            self.assertEqual(len(mesh.vertices) - len(edges) + len(mesh.polygons), 2)
+            midline = []
+            for v in mesh.vertices:
+                self.assertAlmostEqual(sum(g.weight for g in v.groups), 1, places=6)
+                if abs(v.co.x) < 1e-6:
+                    midline.append(v.co.z)
+            self.assertAlmostEqual(min(midline), b.crotch, 6)
+            self.assertGreater(max(midline), b.waist)
+            self.assertAlmostEqual(
+                b.waist - min(midline), 0.096 if b.young else 0.106, 6
+            )
+            self.assertLess(b.crotch, rig.data.bones["Leg.L"].head_local.z)
+            self.assertLess(b.knee, b.crotch)
+
+    def test_sneakers(self):
+        self.scene.frame_set(1)
+        for b, group, rig, _ in self.actors():
+            for sign, side in [(-1, ".R"), (1, ".L")]:
+                parts = [o for o in group.objects if o.parent_bone == "Foot" + side]
+                self.assertEqual(sum(o.name.split(".")[0] == "Lace" for o in parts), 4)
+                self.assertEqual(sum(o.name.startswith("Eyelet") for o in parts), 8)
+                for name in ("Sneaker", "Sole", "Midsole", "Tongue", "Padded collar"):
+                    (piece,) = [obj for obj in parts if obj.name.split(".")[0] == name]
+                    self.assertTrue(
+                        all(
+                            sign * (piece.matrix_world @ v.co).x > 0
+                            for v in piece.data.vertices
+                        )
+                    )
+                self.assertAlmostEqual(
+                    rig.data.bones["Foot" + side].head_local.x, sign * b.ankle, 6
+                )
 
     def test_landmarks(self):
         self.scene.frame_set(1)

@@ -1,6 +1,6 @@
 # Studio 3D dùng chung cho Easy Viet và Buddy
 
-[Giai đoạn 5 · Thư viện 11 nhân vật và trang phục](CAST.md) dùng chung cấu trúc xương của cảnh quán.
+[Giai đoạn 5–6 · Thư viện 11 nhân vật, trang phục và cảnh tiệm bánh](CAST.md) dùng chung cấu trúc xương của cảnh quán.
 
 [Giai đoạn 4 · Thư viện động tác, trao ly và khẩu hình](PERFORMANCE.md) gồm tệp Blender và cách thử với bản thu cục bộ.
 
