@@ -66,3 +66,6 @@ workflow in ADR-011. Runtime, publication and voice gates remain unchanged.
 
 Phase 6 refines the offline cast, clothing fit, footwear and a single-frame
 bakery study under ADR-011. No changes to lessons, runtime or release gates.
+
+Phase 7 adds separate offline full-body takes and contact checks under
+ADR-012. The original café hierarchy and application gates stay in place.

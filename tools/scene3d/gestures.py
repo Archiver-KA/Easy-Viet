@@ -2,6 +2,7 @@
 
 from math import cos, pi, radians
 
+from contract import require
 from mathutils import Euler
 
 
@@ -53,27 +54,34 @@ def blink_eyes(eyes, centers, blink, f):
 
 def reach(bones, suffix, target, pole, f):
     """Analytic two-link IK. Keep the hand parallel to its rest orientation."""
-    from contract import require
 
-    upper, lower, hand = [bones[n + suffix] for n in ("Upper", "Forearm", "Hand")]
+    solve_limb(bones, suffix, target, pole, f, ("Upper", "Forearm", "Hand"))
+
+
+def solve_limb(bones, suffix, target, pole, f, parts, end_rotation=None):
+    """Solve in the parent frame, including the end effector orientation."""
+    upper, lower, hand = [bones[n + suffix] for n in parts]
     a, b, c = (p.bone.head_local for p in (upper, lower, hand))
     axis = target - a
     u, v, d = (b - a).length, (c - b).length, axis.length
     require(
         abs(u - v) < d < u + v,
-        f"unreachable wrist at frame {f}: {d} outside {abs(u - v)}..{u + v}",
+        f"unreachable {parts[-1]} at frame {f}: {d} outside {abs(u - v)}..{u + v}",
     )
     axis.normalize()
     along = (u * u - v * v + d * d) / (2 * d)
     direction = pole - axis * pole.dot(axis)
-    require(direction.length > 1e-5, "ambiguous elbow")
+    require(direction.length > 1e-5, "ambiguous bend direction")
     elbow = a + axis * along + direction.normalized() * (u * u - along * along) ** 0.5
     q1 = (b - a).rotation_difference(elbow - a)
     q2 = (c - b).rotation_difference(target - elbow)
     for pose, change in [
         (upper, q1),
         (lower, q1.inverted() @ q2),
-        (hand, q2.inverted()),
+        (
+            hand,
+            q2.inverted() @ end_rotation if end_rotation is not None else q2.inverted(),
+        ),
     ]:
         basis = pose.bone.matrix_local.to_quaternion()
         q = basis.inverted() @ change @ basis

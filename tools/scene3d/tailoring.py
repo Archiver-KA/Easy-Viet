@@ -47,6 +47,9 @@ def trousers(m, b, rig):
             (c - 0.021, w + 0.002, w * 0.967, w * 1.114, 0.002, 0.97),
             (c - 0.006, w + 0.001, w * 0.986, w * 1.158, 0.003, 0.82),
         ]
+        if "Shin.L" in rig.pose.bones:
+            rows.insert(5, (b.knee - 0.022, w + 0.007, w * 0.882, w * 0.966, -0.002, 1))
+            rows.insert(7, (b.knee + 0.022, w + 0.005, w * 0.903, w * 1.018, -0.003, 1))
         prev = []
         for i, (z, x, rx, ry, dy, weight) in enumerate(rows):
             ring = []
@@ -108,9 +111,26 @@ def trousers(m, b, rig):
     legs = {
         s: cloth.vertex_groups.new(name="Leg" + suffix) for s, suffix in SIDES.items()
     }
+    articulated = "Shin.L" in rig.pose.bones
+    shins = (
+        {
+            s: cloth.vertex_groups.new(name="Shin" + suffix)
+            for s, suffix in SIDES.items()
+        }
+        if articulated
+        else {}
+    )
     for idx, (s, weight) in weights.items():
         if weight:
-            legs[s].add([idx], weight, "REPLACE")
+            flex = (
+                max(0, min(1, 0.5 + (b.knee - vertices[idx][2]) / 0.065))
+                if articulated
+                else 0
+            )
+            if flex:
+                shins[s].add([idx], weight * flex, "REPLACE")
+            if flex < 1:
+                legs[s].add([idx], weight * (1 - flex), "REPLACE")
         if weight < 1:
             root.add([idx], 1 - weight, "REPLACE")
     deform = cloth.modifiers.new("Hip and legs", "ARMATURE")
