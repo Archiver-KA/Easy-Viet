@@ -91,3 +91,7 @@ scene lifecycle, lessons, voice and publication gates remain unchanged.
 Phase 13 adds linked Blender assets, metric support surfaces and two
 offline room layouts under ADR-018. Runtime, Buddy source, curriculum,
 voice and release gates remain unchanged.
+
+Phase 14 adds configurable offline room batches and registered day/night
+comparisons under ADR-019. Existing runtime, Buddy source, lesson, voice
+and release gates remain unchanged.

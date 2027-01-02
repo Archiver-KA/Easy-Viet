@@ -135,7 +135,7 @@ def character(scene, group, spec):
         scene.frame_set(19)
 
 
-def build(folder, name, spec):
+def assemble(folder, spec):
     inventory = read(folder / "inventory.json")
     nodes = placements(spec, inventory)
     scene = setup()
@@ -179,15 +179,28 @@ def build(folder, name, spec):
             (Vector((0, 0, 0.85)) - lamp.location).to_track_quat("-Z", "Y").to_euler()
         )
         lamp.data.energy = w
+    return scene, groups
+
+
+def save(folder, name, scene):
     scene.render.filepath = "//" + name + ".png"
     bpy.ops.wm.save_as_mainfile(
         filepath=str(folder / (name + ".blend")), compress=True, relative_remap=True
     )
-    return scene, groups
+
+
+def build(folder, name, spec):
+    s, groups = assemble(folder, spec)
+    save(folder, name, s)
+    return s, groups
 
 
 def render(folder, name, spec, draft):
     s, groups = build(folder, name, spec)
+    export(folder, name, spec, draft, s, groups)
+
+
+def export(folder, name, spec, draft, s, groups):
     if draft:
         s.render.resolution_percentage = 40
         s.cycles.samples = 3
