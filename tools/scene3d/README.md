@@ -1,5 +1,17 @@
 # Studio 3D dùng chung cho Easy Viet và Buddy
 
+[Giai đoạn 16 · Tư thế ngồi](SEATED.md) dựng hàng loạt 11 nhân vật với bốn động tác theo kích thước bàn ghế và vị trí đạo cụ.
+
+[Giai đoạn 16 · Vy đặt tách trà](VISIT.md#vy-đặt-tách-trà) đối chiếu chuyển động hai khuỷu tay ở cùng góc máy.
+
+[Giai đoạn 15 · Hẹn bên hồ](VISIT.md) ghép hai nhân vật, cử chỉ và hội thoại trong quán trà ven hồ.
+
+[Giai đoạn 14 · Xưởng bối cảnh](BATCH.md) dựng ba cặp ngày và đêm từ cấu hình, có trình đối chiếu và xuất JSON.
+
+[Giai đoạn 13 · Thư viện nội thất](ROOMS.md) gồm 24 mẫu Blender liên kết với hiệu sách và góc học của Buddy.
+
+[Giai đoạn 12 · Lớp học mùa nắng](CLASSROOM.md) gồm cảnh 3D, atlas ba lớp, trình xem 2,5D và số đo trên Chromium.
+
 [Giai đoạn 11 · Cử chỉ đời thường](INTERACTIONS.md) gồm năm cảnh tương tác và thư viện đạo cụ có điểm đặt cổ tay.
 
 [Giai đoạn 10 · Hội thoại trong tiệm bánh](CONVERSATION.md) gồm cảnh trao khay và bản đối chiếu chuyển động khuôn mặt của 11 nhân vật.
