@@ -249,7 +249,7 @@ def hair(m, b):
             )
 
 
-def sculpt(m, b):
+def sculpt(m, b, closeup=False):
     start = len(m.group.objects)
     skin = b.look["skin"]
     ink = "321C25"
@@ -368,6 +368,10 @@ def sculpt(m, b):
             0.019,
             ink,
         )
+    if closeup:
+        from closeup import refine
+
+        refine(m, b, face, start)
     # The crown, not the bun, defines the reference stature.
     shape = Matrix.Diagonal((b.rx, b.r, b.r, 1))
     fit = Matrix.Translation(Vector((0, 0, 1 - b.r))) @ shape

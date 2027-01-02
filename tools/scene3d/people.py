@@ -139,7 +139,7 @@ class Body:
         w = e + Vector((-side * 0.011, -0.035, -length * 0.93))
         return a, e, w
 
-    def layout(self, bone):
+    def layout(self, bone, articulated=False):
         bone("Root", (0, 0, 0), (0, 0, 0.115))
         bone("Spine", (0, 0, self.waist - 0.04), (0, 0, self.shoulder + 0.022), "Root")
         bone("Head", (0, 0, 1 - 2 * self.r), (0, 0, 1 - self.r), "Spine")
@@ -149,17 +149,31 @@ class Body:
             bone("Forearm" + suffix, e, w, "Upper" + suffix)
             bone("Hand" + suffix, w, w + Vector((0, 0, -0.06)), "Forearm" + suffix)
             x = self.hip * s
-            bone(
-                "Leg" + suffix,
-                (x, 0, self.waist - 0.056),
-                (s * self.ankle, 0, 0.068),
-                "Root",
-            )
+            hip = (x, 0, self.waist - 0.056)
+            ankle = (s * self.ankle, 0, 0.068)
+            if articulated:
+                knee = (s * (self.hip + 0.006), -0.005, self.knee)
+                bone("Leg" + suffix, hip, knee, "Root")
+                bone("Shin" + suffix, knee, ankle, "Leg" + suffix)
+                bone(
+                    "Grip" + suffix,
+                    w + Vector((0, -0.009, -0.038)),
+                    w + Vector((0, -0.009, -0.071)),
+                    "Hand" + suffix,
+                )
+                bone(
+                    "Thumb" + suffix,
+                    w + Vector((-s * 0.017, -0.018, -0.012)),
+                    w + Vector((-s * 0.031, -0.018, -0.042)),
+                    "Hand" + suffix,
+                )
+            else:
+                bone("Leg" + suffix, hip, ankle, "Root")
             bone(
                 "Foot" + suffix,
-                (s * self.ankle, 0, 0.068),
+                ankle,
                 (s * (self.ankle + 0.011), -0.089, 0.038),
-                "Leg" + suffix,
+                ("Shin" if articulated else "Leg") + suffix,
             )
 
 
@@ -213,28 +227,43 @@ def animate(group, rig):
     rig.animation_data.action.name = rig.name + " • wave / nod / T"
 
 
-def build_person(scene, b):
+def build_person(scene, b, *, articulated=False, performance=None):
+    if performance:
+        from closeup import hand
+
+        articulated = True
     p = b.person
     group = bpy.data.collections.new("EV." + p["id"])
     scene.collection.children.link(group)
     bpy.context.view_layer.update()
-    rig = skeleton(group, "Rig." + p["id"], b.layout)
+    rig = skeleton(group, "Rig." + p["id"], lambda bone: b.layout(bone, articulated))
     m = Model(group)
 
     def part(bone, fn, *args):
         start = len(group.objects)
         fn(m, b, *args)
         for obj in list(group.objects)[start:]:
-            attach(obj, rig, bone)
+            parent = bone
+            if articulated and bone.startswith("Hand"):
+                part_name = obj.name.split(".")[0]
+                if part_name in ("Finger", "Fingertip"):
+                    parent = "Grip" + bone[-2:]
+                elif part_name == "Thumb":
+                    parent = "Thumb" + bone[-2:]
+            attach(obj, rig, parent)
 
-    part("Head", sculpt)
+    part("Head", sculpt, bool(performance))
     part("Spine", shirt)
     trousers(m, b, rig)
     for s, suffix in SIDES.items():
-        part("Leg" + suffix, hem, s)
+        part(("Shin" if articulated else "Leg") + suffix, hem, s)
         part("Foot" + suffix, sneaker, s)
-        for section in ("Upper", "Forearm", "Hand"):
-            part(section + suffix, arm, s, section)
+        if articulated:
+            from articulation import sleeve
+
+            sleeve(m, b, rig, s, suffix)
+        for section in ("Hand",) if articulated else ("Upper", "Forearm", "Hand"):
+            part(section + suffix, hand if performance else arm, s, section)
     for color in b.colors:
         mat = bpy.data.materials.get("Clay " + color)
         if mat and not mat.node_tree.nodes.get("Fine fibre"):
@@ -253,7 +282,14 @@ def build_person(scene, b):
             bump.inputs["Distance"].default_value = 0.00068
             mat.node_tree.links.new(noise.outputs["Fac"], bump.inputs["Height"])
             mat.node_tree.links.new(bump.outputs["Normal"], shader.inputs["Normal"])
-    animate(group, rig)
+    if performance:
+        performance(group, rig, b)
+    elif articulated:
+        from articulation import choreograph
+
+        choreograph(group, rig, b)
+    else:
+        animate(group, rig)
     rig.scale = (b.height,) * 3
     for prop, value in {
         "id": p["id"],
