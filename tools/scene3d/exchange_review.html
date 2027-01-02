@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trao khay bánh · Easy Viet</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f3e9;color:#253e30;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1120px;padding:clamp(14px,4vw,48px);margin:auto}
+header,nav,.controls,footer,.tabs,.thumbs{display:flex;align-items:center;gap:8px}
+header,footer{justify-content:space-between;flex-wrap:wrap}
+small,footer{font:bold 12px/1.5 system-ui;color:#836043;letter-spacing:.12em}
+h1{font:normal clamp(36px,5vw,58px)/1.12 Georgia,serif;letter-spacing:-.05em;margin:4px 0}
+h2{margin:0;font-size:20px;letter-spacing:-.025em}
+p{margin:7px 0 14px;color:#5c6459;font-size:14px}
+button,select{font:600 14px system-ui;cursor:pointer;color:inherit;border:0;padding:11px 15px;background:#f1ebde;border-radius:24px}
+button:hover,select:hover{background:#e4d9bf}
+button[aria-pressed=true],#play{background:#28543b;color:#fff}
+nav{background:#efe7d7;padding:4px;border-radius:26px;gap:2px}
+nav button{background:transparent}
+section{background:#fffcf6;padding:16px;border-radius:24px;margin:22px 0;box-shadow:0 6px 24px #57321b0d}
+#scene{display:grid;grid-template-columns:minmax(0,1.83fr) minmax(264px,1fr);gap:20px;align-items:center}
+video,img{display:block;width:100%;border-radius:14px;background:#f3e9d6}
+video{aspect-ratio:4/3}
+aside{padding:4px 9px 4px 0}
+.controls{margin-top:14px}
+#play{min-width:80px}
+input{accent-color:#28543b;flex:1;min-width:32px}
+output{font:600 14px system-ui;font-variant-numeric:tabular-nums}
+#marks{margin:6px 0 16px}
+#marks button{background:none;padding:10px 4px;border-radius:0;display:flex;align-items:center;text-align:left;border-bottom:1px solid #e9e1ce;width:100%;gap:12px}
+#marks button strong{color:#85572e;font-size:12px;letter-spacing:.06em;background:#f4eddd;border-radius:8px;padding:5px 8px;font-variant-numeric:tabular-nums}
+#marks button[aria-current=true]{color:#28543b}
+#marks button[aria-current=true] strong,#marks button:hover strong{background:#28543b;color:white}
+a{color:inherit;font-weight:650;text-underline-offset:4px}
+footer{font-size:11px;letter-spacing:.05em}
+.tabs{justify-content:center}
+.thumbs{gap:16px;margin-top:15px}
+figure{flex:1;margin:0;min-width:0}
+figure img{aspect-ratio:1}
+figcaption{text-align:center;font-size:18px;font-weight:600;margin-top:8px}
+#faces p{text-align:center;margin-bottom:3px}
+[hidden]{display:none!important}
+@media(max-width:760px){
+#scene{grid-template-columns:100%;gap:15px}
+section{padding:10px;margin:16px 0}
+aside{padding:4px}
+button,select{font-size:13px;padding:10px 12px}
+nav{width:100%}
+nav button{flex:1}
+.controls{gap:5px}
+.thumbs{gap:6px}
+footer{font-size:10px}
+#marks{display:grid;grid-template-columns:1fr 1fr;gap:0 5px}
+#marks button{gap:6px;font-size:12px;padding:8px 0}
+}
+</style>
+<main>
+<header>
+<div><small>EASY VIET　/　STUDIO 3D</small><h1>Trao khay bánh</h1></div>
+<nav aria-label="Góc xem"><button aria-pressed="true">Chuyển động</button><button aria-pressed="false">Khuôn mặt</button></nav>
+</header>
+<section id="scene">
+<div>
+<video playsinline muted preload="auto" aria-label="Vy trao khay bánh cho Minh" src="exchange.mp4"></video>
+<div class="controls"><button id="play">Phát</button><input type="range" min="1" max="72" value="1" aria-label="Khung hình">
+<output>01 / 72</output><select aria-label="Tốc độ"><option value=".25">0,25×</option><option value=".5">0,5×</option><option value="1" selected>1×</option></select></div>
+</div>
+<aside>
+<h2>Các mốc chuyển động</h2>
+<div id="marks">
+<button data-frame="1"><strong>01</strong>Vy mời bánh</button>
+<button data-frame="23"><strong>23</strong>Minh đưa tay</button>
+<button data-frame="37"><strong>37</strong>Cùng đỡ khay</button>
+<button data-frame="48"><strong>48</strong>Vy rút tay</button>
+<button data-frame="68"><strong>68</strong>Minh nhận bánh</button>
+</div>
+<a href="grip.png" download="grip.png"><img src="grip.png" alt="Tải ảnh cận cảnh bàn tay của Vy và Minh"></a>
+<p>Ở khung 37, ngón cái giữ phía trên, các ngón còn lại đỡ dưới đáy khay.</p>
+</aside>
+</section>
+<section id="faces" hidden>
+<div class="tabs"><button aria-pressed="true">Mỉm cười</button><button aria-pressed="false">Nhìn khay</button><button aria-pressed="false">Mẫu cũ</button></div>
+<div class="thumbs">
+<figure><img alt="Vy" src="vy-smile.png"><figcaption>Vy</figcaption></figure>
+<figure><img alt="Minh" src="minh-smile.png"><figcaption>Minh</figcaption></figure>
+</div>
+<p id="note"></p>
+</section>
+<footer><span>GIAI ĐOẠN 8　·　24 HÌNH/GIÂY</span><a href="exchange.png" download="exchange.png">Tải ảnh toàn cảnh</a></footer>
+</main>
+<script>
+const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s));
+const video=$('video'),slider=$('input'),play=$('#play'),marks=all('#marks button');
+function display(n){
+  slider.value=n;
+  $('output').textContent=String(n).padStart(2,'0')+' / 72';
+  const current=marks.filter(b=>n>=Number(b.dataset.frame)).pop();
+  marks.forEach(b=>b.setAttribute('aria-current',b===current));
+}
+function seek(n){
+  video.pause();play.textContent='Phát';
+  video.currentTime=(n-1+.1)/24;
+  display(n);
+}
+function tick(){
+  if(video.paused)return;
+  display(Math.min(72,1+Math.floor(video.currentTime*24)));
+  requestAnimationFrame(tick);
+}
+video.onplay=()=>{play.textContent='Dừng';tick()};
+video.onpause=()=>play.textContent='Phát';
+video.onended=()=>{display(72);play.textContent='Xem lại'};
+play.onclick=()=>video.paused?video.play():video.pause();
+video.onerror=()=>{$('output').textContent='Hãy giải nén tệp trước khi xem'};
+$('select').onchange=e=>video.playbackRate=Number(e.target.value);
+slider.oninput=()=>seek(Number(slider.value));
+marks.forEach(b=>b.onclick=()=>seek(Number(b.dataset.frame)));
+function tabs(selector,select){
+ const buttons=all(selector+' button');
+ buttons.forEach((button,i)=>button.onclick=()=>{
+   buttons.forEach(b=>b.setAttribute('aria-pressed',b===button));
+   select(i);
+ });
+ buttons[0].click();
+}
+tabs('nav',i=>{
+ video.pause();
+ $('#scene').hidden=!!i;
+ $('#faces').hidden=!i;
+});
+tabs('.tabs',i=>{
+ const photos=i===2?['vy-v6.png','minh-v6.png']:i?['vy-focus.png','minh-focus.png']:['vy-smile.png','minh-smile.png'];
+ all('figure img').forEach((img,j)=>img.src=photos[j]);
+ $('#note').textContent=i===2?'Giai đoạn 6 · Dáng nghỉ chính diện. Trang phục của Vy và ánh sáng khác cảnh mới.':i?'Khung 28 · Hai người cùng nhìn xuống khay bánh.':'Khung 68 · Vy và Minh mỉm cười sau khi trao khay.';
+});
+display(1);
+</script>
+</html>

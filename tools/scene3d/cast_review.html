@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Easy Viet · Đối chiếu nhân vật</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f7f3eb;color:#2f3431;font:16px/1.5 system-ui,sans-serif;margin:0}
+main{max-width:1000px;margin:auto;padding:clamp(14px,3vw,34px)}
+header,nav,section,.row,.dots{display:flex;align-items:center;gap:10px}
+header,.row{justify-content:space-between}
+header{margin:0 0 20px;flex-wrap:wrap}
+small{font-size:12px;letter-spacing:.16em;font-weight:750;color:#994838}
+h1{margin:3px 0 0;line-height:1.15;font-size:clamp(26px,4vw,38px);letter-spacing:-.04em}
+nav{flex-wrap:wrap;gap:4px}
+button,select{font:inherit;font-weight:600;color:inherit;border:0;border-radius:24px;background:#eae4da;cursor:pointer;padding:11px 14px;font-size:14px}
+button[aria-pressed=true]{background:#275849;color:white}
+section{gap:clamp(8px,2vw,20px)}
+article{flex:1;min-width:0;border-radius:22px;background:#fffdf9;padding:clamp(9px,2vw,20px);box-shadow:0 2px 6px #472c1609}
+select{font-size:clamp(15px,2vw,19px);padding:8px 10px;background:#eee7dc;max-width:100%}
+article+article select{background:#e9e6f3}
+.dots{gap:3px}
+i{border-radius:50%;width:16px;height:16px;box-shadow:inset 0 0 0 1px #0001}
+figure{margin:10px 0;position:relative;overflow:hidden;aspect-ratio:1/1.16;border-radius:12px;background:#fbf7f1}
+figure:before{content:'';position:absolute;height:3%;width:34%;background:#eae2d4;bottom:2%;border-radius:50%;left:33%}
+img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:100%}
+.pose figure{aspect-ratio:1}
+.face figure:before{display:none}
+.face figure{aspect-ratio:1}
+.face img{bottom:auto;top:0}
+p{margin:0;color:#655e56;font-size:14px}
+b{font-size:clamp(14px,2vw,20px)}
+footer{margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between}
+label{display:flex;gap:6px;align-items:center;font-weight:600;font-size:14px}
+input{width:18px;height:18px;accent-color:#275849}
+@media(max-width:600px){
+button{font-size:12px;padding:12px 9px}
+figure{aspect-ratio:1/1.6}
+.face figure{aspect-ratio:1}
+p{font-size:12px}
+.dots{display:none}
+}
+</style>
+<main>
+<header>
+<div><small>EASY VIET  /  STUDIO 3D</small><h1>Đối chiếu nhân vật</h1></div>
+<nav aria-label="Góc nhìn">
+<button data-view="front">Chính diện</button>
+<button data-view="angle">Góc ¾</button>
+<button data-view="pose">Dáng T</button>
+<button data-view="face">Khuôn mặt</button>
+<button data-view="shoes">Giày</button>
+</nav>
+</header>
+<section aria-label="Hai mẫu nhân vật"></section>
+<footer>
+<label><input type="checkbox" checked>Cùng tỉ lệ chiều cao</label>
+<p id="caption"></p>
+</footer>
+</main>
+<script>
+const people=__CAST__;
+const section=document.querySelector('section'), scale=document.querySelector('input');
+const styles={knit:'Áo len',hoodie:'Hoodie',polo:'Áo polo',bakery:'Đồng phục tiệm bánh',cardigan:'Áo khoác len',stripe:'Áo sọc',jacket:'Áo khoác',overalls:'Quần yếm'};
+let view='angle';
+for(const [i,id] of ['vy','minh'].entries()){
+  const card=document.createElement('article');
+  card.innerHTML='<div class="row"><select></select><div class="dots"></div></div><figure><img></figure><div aria-live="polite"><b></b><p></p><p></p></div>';
+  const menu=card.querySelector('select');
+  menu.setAttribute('aria-label','Nhân vật '+(i+1));
+  for(const p of people) menu.add(new Option(p.name,p.id));
+  menu.value=people.some(p=>p.id===id)?id:people[i%people.length].id;
+  menu.onchange=draw;
+  section.append(card);
+}
+function draw(){
+  section.className=view==='shoes'?'face':view;
+  scale.disabled=view==='face'||view==='shoes';
+  document.querySelectorAll('button').forEach(btn=>btn.setAttribute('aria-pressed',btn.dataset.view===view));
+  const same=scale.checked&&!scale.disabled;
+  document.getElementById('caption').textContent=view==='shoes'?'Cận cảnh giày ở góc nghiêng 31°.':scale.disabled?'Phóng to theo chiều cao đầu để so nét mặt.':same?'Cùng mốc sàn. Chiều cao quy ước chưa tính búi tóc.':'Mỗi mẫu được phóng theo khung riêng.';
+  for(const card of section.children){
+    const p=people.find(p=>p.id===card.querySelector('select').value);
+    const img=card.querySelector('img');
+    img.src=p.pictures[view];
+    img.alt=p.name+' · '+document.querySelector('[aria-pressed=true]').textContent;
+    const h=same?p.height/Math.max(...people.map(x=>x.height)):1;
+    img.style.height=100*h+'%';
+    img.style.bottom=scale.disabled?'auto':(view==='pose'?4.24:3.45)*(1-h)+'%';
+    card.querySelector('b').textContent=p.age+' tuổi · '+p.height+' cm';
+    const [top,bottom]=card.querySelectorAll('p');
+    top.textContent=(p.gender==='female'?'Nữ':'Nam')+' · '+styles[p.style];
+    bottom.textContent=view==='front'?'Eo đến đáy quần · '+p.rise.toLocaleString('vi-VN')+' cm':'Mẫu '+p.refs.join(' & ')+(view==='angle'?' · Góc '+p.yaw+'°':'');
+    card.querySelector('.dots').replaceChildren(...p.palette.map(c=>{const dot=document.createElement('i');dot.style.background='#'+c;dot.title='#'+c;return dot}));
+  }
+}
+scale.onchange=draw;
+document.querySelectorAll('button').forEach(btn=>btn.onclick=()=>{view=btn.dataset.view;draw()});
+draw();
+</script>
+</html>

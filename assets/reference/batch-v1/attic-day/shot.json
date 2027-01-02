@@ -1,0 +1,322 @@
+{
+  "id": "attic-day",
+  "spec": {
+    "title": "Gác nhỏ ngắm sao",
+    "layout": "buddy",
+    "architecture": "gable",
+    "palette": "iris",
+    "actor": {
+      "id": "buddy",
+      "at": [
+        -0.27,
+        -0.46,
+        0.013
+      ],
+      "yaw": 18
+    },
+    "remove": [
+      "lantern",
+      "flowers"
+    ],
+    "add": [
+      {
+        "id": "lamp",
+        "asset": "lantern",
+        "on": "north",
+        "at": [
+          -1.075,
+          0,
+          2.51
+        ]
+      },
+      {
+        "id": "pot",
+        "asset": "plant",
+        "on": "ledge",
+        "at": [
+          -0.516,
+          0.015,
+          0
+        ]
+      }
+    ],
+    "items": [
+      {
+        "id": "base",
+        "asset": "floor"
+      },
+      {
+        "id": "west",
+        "asset": "wall",
+        "at": [
+          -1.85,
+          0,
+          0
+        ],
+        "yaw": 90
+      },
+      {
+        "id": "north",
+        "asset": "wall",
+        "at": [
+          0,
+          1.85,
+          0
+        ]
+      },
+      {
+        "id": "view",
+        "asset": "window",
+        "on": "north",
+        "at": [
+          0.407,
+          0,
+          1.649
+        ]
+      },
+      {
+        "id": "arch",
+        "asset": "arch",
+        "at": [
+          -1.55,
+          1.128,
+          0
+        ],
+        "yaw": 90
+      },
+      {
+        "id": "art",
+        "asset": "art",
+        "on": "west",
+        "at": [
+          -1.185,
+          0,
+          1.512
+        ]
+      },
+      {
+        "id": "clock",
+        "asset": "clock",
+        "on": "west",
+        "at": [
+          -0.18,
+          0,
+          1.486
+        ]
+      },
+      {
+        "id": "seat",
+        "asset": "bench",
+        "at": [
+          -1.476,
+          -0.556,
+          0
+        ],
+        "yaw": 90
+      },
+      {
+        "id": "desk",
+        "asset": "desk",
+        "at": [
+          0.536,
+          1.273,
+          0
+        ]
+      },
+      {
+        "id": "screen",
+        "asset": "monitor",
+        "on": "desk",
+        "at": [
+          0,
+          0.119,
+          0
+        ]
+      },
+      {
+        "id": "keys",
+        "asset": "keyboard",
+        "on": "desk",
+        "at": [
+          0,
+          -0.183,
+          0
+        ]
+      },
+      {
+        "id": "desk_cup",
+        "asset": "mug",
+        "on": "desk",
+        "at": [
+          0.392,
+          -0.166,
+          0
+        ]
+      },
+      {
+        "id": "crayons",
+        "asset": "pencils",
+        "on": "desk",
+        "at": [
+          0.62,
+          0.14,
+          0
+        ]
+      },
+      {
+        "id": "world",
+        "asset": "globe",
+        "on": "desk",
+        "at": [
+          -0.656,
+          0.086,
+          0
+        ]
+      },
+      {
+        "id": "chair",
+        "asset": "chair",
+        "at": [
+          0.76,
+          0.479,
+          0
+        ],
+        "yaw": -21
+      },
+      {
+        "id": "rug",
+        "asset": "rug",
+        "at": [
+          -0.296,
+          -0.358,
+          0
+        ]
+      },
+      {
+        "id": "ledge",
+        "asset": "shelf",
+        "on": "west",
+        "at": [
+          -0.56,
+          0,
+          2.082
+        ]
+      },
+      {
+        "id": "row",
+        "asset": "books",
+        "on": "ledge",
+        "at": [
+          0.381,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "pile",
+        "asset": "stack",
+        "on": "ledge",
+        "at": [
+          -0.111,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "coffee",
+        "asset": "table",
+        "at": [
+          1.105,
+          -0.916,
+          0
+        ],
+        "layer": "front"
+      },
+      {
+        "id": "plant",
+        "asset": "plant",
+        "on": "coffee",
+        "at": [
+          0.127,
+          0.124,
+          0
+        ]
+      },
+      {
+        "id": "journal",
+        "asset": "stack",
+        "on": "coffee",
+        "at": [
+          -0.13,
+          -0.127,
+          0
+        ]
+      },
+      {
+        "id": "stool",
+        "asset": "stool",
+        "at": [
+          1.37,
+          -0.172,
+          0
+        ],
+        "layer": "front"
+      },
+      {
+        "id": "lamp",
+        "asset": "lantern",
+        "on": "north",
+        "at": [
+          -1.075,
+          0,
+          2.51
+        ]
+      },
+      {
+        "id": "pot",
+        "asset": "plant",
+        "on": "ledge",
+        "at": [
+          -0.516,
+          0.015,
+          0
+        ]
+      }
+    ],
+    "colors": {
+      "plaster": "DBD7FF",
+      "panel": "AC9BD5",
+      "trim": "574E83",
+      "cloth": "9E84C9",
+      "seat": "E791AC",
+      "wood": "9F6558",
+      "roof": "655886",
+      "base": "E2DBF8"
+    },
+    "set": "attic",
+    "time": "day",
+    "light": {
+      "sky": "9CDEF1",
+      "horizon": "63ABA5",
+      "world": "C7D7F1",
+      "power": [
+        650,
+        440,
+        300
+      ],
+      "tint": [
+        "FFE2B9",
+        "F3F3FF",
+        "FFDBB1"
+      ],
+      "lamp": 0,
+      "stars": false
+    },
+    "backdrop": "E2DBF8"
+  },
+  "webp": {
+    "static": 54056,
+    "active": 10482,
+    "front": 9860
+  }
+}

@@ -1,5 +1,33 @@
 # Studio 3D dùng chung cho Easy Viet và Buddy
 
+[Giai đoạn 16 · Tư thế ngồi](SEATED.md) dựng hàng loạt 11 nhân vật với bốn động tác theo kích thước bàn ghế và vị trí đạo cụ.
+
+[Giai đoạn 16 · Vy đặt tách trà](VISIT.md#vy-đặt-tách-trà) đối chiếu chuyển động hai khuỷu tay ở cùng góc máy.
+
+[Giai đoạn 15 · Hẹn bên hồ](VISIT.md) ghép hai nhân vật, cử chỉ và hội thoại trong quán trà ven hồ.
+
+[Giai đoạn 14 · Xưởng bối cảnh](BATCH.md) dựng ba cặp ngày và đêm từ cấu hình, có trình đối chiếu và xuất JSON.
+
+[Giai đoạn 13 · Thư viện nội thất](ROOMS.md) gồm 24 mẫu Blender liên kết với hiệu sách và góc học của Buddy.
+
+[Giai đoạn 12 · Lớp học mùa nắng](CLASSROOM.md) gồm cảnh 3D, atlas ba lớp, trình xem 2,5D và số đo trên Chromium.
+
+[Giai đoạn 11 · Cử chỉ đời thường](INTERACTIONS.md) gồm năm cảnh tương tác và thư viện đạo cụ có điểm đặt cổ tay.
+
+[Giai đoạn 10 · Hội thoại trong tiệm bánh](CONVERSATION.md) gồm cảnh trao khay và bản đối chiếu chuyển động khuôn mặt của 11 nhân vật.
+
+[Giai đoạn 9 · Thư viện 11 nhân vật và Buddy](PORTRAITS.md) gồm sáu biểu cảm và ba chủ đề trang phục.
+
+[Giai đoạn 8 · Vy trao khay bánh cho Minh](EXCHANGE.md) gồm cận cảnh khuôn mặt, hai tay đỡ khay và bản dựng Blender.
+
+[Giai đoạn 7 · Chuyển động toàn thân](FULL_BODY.md) gồm bước đi, tư thế ngồi nâng cốc và kiểm tra tiếp xúc.
+
+[Giai đoạn 5–6 · Thư viện 11 nhân vật, trang phục và cảnh tiệm bánh](CAST.md) dùng chung cấu trúc xương của cảnh quán.
+
+[Giai đoạn 4 · Thư viện động tác, trao ly và khẩu hình](PERFORMANCE.md) gồm tệp Blender và cách thử với bản thu cục bộ.
+
+[Giai đoạn 3 · Chuyển động và trình phát bài A1](MOTION.md) dùng lại nhân vật và ly cà phê của giai đoạn 2.
+
 [Giai đoạn 2 · Quán vỉa hè Sài Gòn](CAFE.md) dùng lại studio, ánh sáng và thư viện Buddy.
 
 Giai đoạn 1 theo [ADR-008](../../docs/adr/ADR-008-shared-3d-authoring.md). Cảnh góc học tập dùng để kiểm tra kích thước, ánh sáng và tách lớp. Chạy độc lập với ứng dụng và trình biên dịch SVG.
@@ -47,7 +75,7 @@ Giữ gốc XY của collection. Với đồ đặt sàn, thảm hoặc mặt b�
 
 [people.json](../../assets/source/studio-v1/people.json) lưu mốc ảnh chính diện và góc ba phần tư của 11 mẫu người ở 6 mốc tuổi. Tên, tuổi và chiều cao là giá trị đề xuất cho sản xuất. Các điểm ảnh được ước lượng từ 12 hình tham chiếu theo thứ tự gửi, chỉ dùng để đối chiếu tạo hình. Hai ảnh đầu là Vy, các ảnh còn lại mỗi ảnh chứa hai góc nhìn. Gốc ảnh trên trái, Y tăng xuống dưới. Trường hips đánh dấu mức đáy quần của dáng chữ T.
 
-Dùng `people.csv` đối chiếu số đầu trên chiều cao, khoảng cách hai mắt, bề ngang mặt, vai và độ cao đầu gối. Mỗi chiều dài chính diện được nhân với chiều cao mẫu chia cho khoảng cách từ đỉnh tóc tới đế chân. Góc ba phần tư so khoảng cách mắt với chiều cao đầu của chính góc đó. Đây là mốc tạo hình có tính cách điệu. Chưa có 11 rig người.
+Dùng `people.csv` đối chiếu số đầu trên chiều cao, khoảng cách hai mắt, bề ngang mặt, vai và độ cao đầu gối. Mỗi chiều dài chính diện được nhân với chiều cao mẫu chia cho khoảng cách từ đỉnh tóc tới đế chân. Góc ba phần tư so khoảng cách mắt với chiều cao đầu của chính góc đó. Đây là mốc tạo hình có tính cách điệu. Xem [bộ rig giai đoạn 5](CAST.md) để so với các tỉ lệ sau khi cách điệu.
 
 Giữ một rig riêng cho linh vật, không áp tỉ lệ đầu của Buddy cho người. Tư thế mẫu dùng action Chờ ở khung 28, một bộ trang phục, bảy điểm xương và một ràng buộc ngẩng đầu 20° trên bản nhập. Khi duyệt, kiểm tra mắt, môi, kính, mũ và đế giày ở cả cận cảnh và kích thước bài học.
 
