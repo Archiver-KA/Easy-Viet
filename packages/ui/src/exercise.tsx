@@ -54,13 +54,19 @@ export function ExerciseHeader({
   )
 }
 
-export function Dialogue({ lines }: { lines: readonly Line[] }) {
+export function Dialogue({
+  lines,
+  names,
+}: {
+  lines: readonly Line[]
+  names?: ReadonlyMap<string, string>
+}) {
   if (!lines.length) return null
   return (
     <section className="task-dialogue" aria-label="Dialogue" lang="vi">
       {lines.map((line, i) => (
         <div key={i} className={'speech' + (line.speakerId === lines[0].speakerId ? '' : ' mint')}>
-          <small>{line.speakerId.replaceAll('_', ' ')}</small>
+          <small>{names?.get(line.speakerId) ?? line.speakerId.replaceAll('_', ' ')}</small>
           {line.textVi}
         </div>
       ))}

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "expressions": [
+    {"id":"rest", "label":"Thư thái", "frame":1, "mood":0, "smile":0, "look":0, "blink":0, "tilt":0, "pitch":0},
+    {"id":"smile", "label":"Mỉm cười", "frame":13, "mood":1, "smile":1, "look":0, "blink":0, "tilt":-3, "pitch":-2},
+    {"id":"curious", "label":"Tò mò", "frame":25, "mood":6, "smile":0.23, "look":0, "blink":0, "tilt":11, "pitch":-4},
+    {"id":"surprise", "label":"Ngạc nhiên", "frame":37, "mood":5, "smile":0, "look":0, "blink":0, "tilt":0, "pitch":-5},
+    {"id":"focus", "label":"Tập trung", "frame":49, "mood":0, "smile":0.08, "look":1, "blink":0, "tilt":-2, "pitch":11},
+    {"id":"blink", "label":"Nhắm mắt", "frame":61, "mood":1, "smile":0.79, "look":0, "blink":1, "tilt":3, "pitch":3}
+  ],
+  "wardrobe": {
+    "signature":{"label":"Đặc trưng","preset":null,"buddy":{"Hair":1,"Hat":0,"Glasses":1,"Top":1,"Pants":2,"Shoes":1}},
+    "sport":{"label":"Thể thao","preset":"sport","buddy":{"Hair":1,"Hat":1,"Glasses":1,"Top":1,"Pants":1,"Shoes":1}},
+    "marine":{"label":"Thủy thủ","preset":"marine","buddy":{"Hair":2,"Hat":0,"Glasses":2,"Top":2,"Pants":2,"Shoes":2}}
+  }
+}

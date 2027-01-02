@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cử chỉ đời thường · Easy Viet</title>
+<style>
+:root{--ink:#183e36;--muted:#557166;--line:#d6dacc;--paper:#fffcf5;--mint:#dfecdc}
+*{box-sizing:border-box}
+body{margin:0;background:#f5f2e9;color:var(--ink);font:15px/1.45 system-ui,sans-serif}
+main{max-width:1050px;padding:26px 30px 44px;margin:auto}
+header,.brand,.row,.controls,.cue,.tools{display:flex;align-items:center;justify-content:space-between;gap:9px}
+header{border-bottom:1px solid var(--line);padding-bottom:16px}
+.brand{font-size:20px;font-weight:750;letter-spacing:-.5px}
+small{font-size:11px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase}
+h1{font:normal clamp(34px,4vw,46px)/1.08 Georgia,serif;letter-spacing:-1.1px;margin:24px 0}
+button,select{font:inherit;cursor:pointer;border:0;color:inherit;background:none}
+:focus-visible{outline:3px solid #cd7229;outline-offset:2px}
+nav{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:20px}
+nav button{display:flex;align-items:center;text-align:left;padding:6px;gap:10px;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
+nav img{width:51px;aspect-ratio:1;object-fit:cover;border-radius:9px}
+nav span{display:grid;font-size:14px;font-weight:650;line-height:1.3;gap:4px}
+nav em{font-size:12px;font-style:normal;font-weight:420}
+nav button[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+nav button:hover,.cue:hover{border-color:#568772}
+article{display:grid;grid-template-columns:minmax(0,1.68fr) minmax(260px,1fr);gap:26px}
+figure{background:var(--ink);border-radius:19px;overflow:hidden;margin:0;align-self:start}
+video,#detail{display:block;aspect-ratio:5/4;width:100%;object-fit:contain}
+video{cursor:pointer}
+[hidden]{display:none!important}
+footer{color:white;padding:9px 16px 15px;display:grid;gap:8px}
+input{width:100%;margin:0;accent-color:#ffcc82;cursor:pointer}
+output,.cue span{font-size:13px;font-variant-numeric:tabular-nums}
+.tools{gap:5px}
+.tools button,select{padding:0 11px;background:#35574c;height:38px;border-radius:9px;font-size:14px}
+.tools button{min-width:36px}
+#play{background:#fbd292;color:var(--ink);min-width:70px;font-weight:650}
+aside{display:grid;gap:15px;align-content:start}
+aside small{color:var(--muted)}
+h2{font-size:28px;line-height:1.15;letter-spacing:-.65px;margin:6px 0}
+p{margin:0;color:var(--muted);font-size:14px}
+#cues{display:grid;gap:7px}
+.cue{padding:12px;text-align:left;justify-content:start;gap:14px;border-radius:12px;border:1px solid var(--line);background:var(--paper);font-weight:600}
+.cue span{background:#f0ede2;padding:4px 8px;border-radius:6px;font-weight:500}
+.cue[aria-current=true]{background:var(--mint);border-color:#83a488}
+.cue[aria-current=true] span{color:white;background:var(--ink)}
+#photo{border-radius:11px;padding:11px;border:1px solid #6f8e7d;font-weight:600}
+#photo:hover{background:#e9ebdf}
+#note{line-height:1.55;min-height:66px}
+.caption{margin-top:15px;font-size:13px}
+@media(max-width:900px){nav button{flex-direction:column;align-items:stretch}nav img{width:100%;aspect-ratio:1.7}nav span{padding:2px}}
+@media(max-width:760px){
+ main{padding:18px 14px 36px;max-width:610px}
+ article{grid-template-columns:1fr;gap:17px}
+ nav{display:flex;overflow:auto;scrollbar-width:thin;gap:6px;margin-bottom:12px;padding:3px 0 7px}
+ nav button{min-width:106px;gap:4px}
+ nav span{font-size:13px}
+ h1{margin:16px 0}
+ h2{font-size:24px}
+ footer{padding:7px 9px 10px}
+ .controls{gap:4px}
+ .tools button,select{padding:0 7px;min-width:30px}
+ #play{min-width:58px}
+ #cues{grid-template-columns:1fr 1fr}
+ .cue{font-size:13px;gap:7px;padding:8px}
+ .cue span,output{font-size:11px}
+ aside{gap:11px}
+ #note{min-height:0}
+}
+</style>
+<main>
+<header><div class="brand"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#1b4839"/><path fill="#ffda94" d="M16 26C4 20 7 12 7 12q9 1 9 14M17 22q-1-11 9-13-1 10-9 13M15 14q-6-4-1-10 6 4 1 10"/></svg>Easy Viet</div><small>Studio 3D · 11</small></header>
+<h1>Cử chỉ đời thường</h1>
+<nav aria-label="Chọn cảnh"></nav>
+<article>
+<figure>
+<video muted playsinline preload="auto"></video>
+<img hidden id="detail" alt="">
+<footer>
+<input type="range" min="0" max="23" value="0" aria-label="Khung hình xem thử">
+<div class="controls">
+<div class="tools"><button id="play">Phát</button><button id="prev" aria-label="Lùi một khung hình">‹</button><button id="next" aria-label="Tiến một khung hình">›</button></div>
+<output></output>
+<select aria-label="Tốc độ phát"><option value=".25">0,25×</option><option value=".5">0,5×</option><option value="1" selected>1×</option></select>
+</div>
+</footer>
+</figure>
+<aside>
+<div><small id="credit"></small><h2></h2><p id="ages"></p></div>
+<p id="note"></p>
+<div class="row"><strong>Mốc động tác</strong><small>Khung gốc</small></div>
+<div id="cues"></div>
+<button id="photo">Xem ảnh chi tiết</button>
+</aside>
+</article>
+<p class="caption">Bản dựng Blender có 48 khung ở 24 fps. Video xem thử lấy một trong hai khung liên tiếp. Mốc chẵn hiển thị ở khung lẻ kế tiếp.</p>
+</main>
+<script type="application/json" id="data">[{"id": "tea", "label": "Nâng cốc", "actors": ["lien"], "still": 25, "cues": [[1, "Giữ cốc"], [9, "Nâng lên"], [25, "Dừng lại"], [33, "Hạ xuống"]], "names": "Liên", "ages": "Liên 70 tuổi", "video": "tea.mp4", "photo": "tea.png"}, {"id": "sticks", "label": "Gắp thức ăn", "actors": ["vy"], "still": 29, "cues": [[1, "Mở đũa"], [11, "Khép đũa"], [29, "Nhấc lên"], [41, "Đặt xuống"]], "names": "Vy", "ages": "Vy 26 tuổi", "video": "sticks.mp4", "photo": "sticks.png"}, {"id": "read", "label": "Mở sách", "actors": ["nhi"], "still": 23, "cues": [[1, "Giữ gáy"], [9, "Nhấc bìa"], [23, "Mở ra"], [39, "Đọc sách"]], "names": "Nhi", "ages": "Nhi 9 tuổi", "video": "read.mp4", "photo": "read.png"}, {"id": "type", "label": "Gõ phím", "actors": ["minh"], "still": 17, "cues": [[1, "Đặt tay"], [5, "Tay phải"], [11, "Tay trái"], [29, "Đổi phím"]], "names": "Minh", "ages": "Minh 26 tuổi", "video": "type.mp4", "photo": "type.png"}, {"id": "give", "label": "Trao sách", "actors": ["lien", "nhi"], "still": 25, "cues": [[1, "Đưa sách"], [22, "Cùng giữ"], [29, "Buông tay"], [45, "Nhận sách"]], "names": "Liên & Nhi", "ages": "Liên 70 tuổi · Nhi 9 tuổi", "video": "give.mp4", "photo": "give.png"}]</script>
+<script>
+const $=s=>document.querySelector(s)
+const takes=JSON.parse($('#data').textContent)
+const note={
+  tea:'Quan sát cách hai bàn tay ôm thân cốc. Khi cốc nâng lên, các đầu ngón tay giữ nguyên khoảng cách với thành cốc.',
+  sticks:'Đầu đũa khép vào hai bên viên thức ăn trước khi Vy nhấc lên, rồi tách ra sau khi đặt xuống.',
+  read:'Mắt Nhi nhìn theo bìa sách. Cổ tay đi theo mép bìa trong khi gáy sách giữ nguyên vị trí.',
+  type:'Hai ngón trỏ luân phiên nhấn bốn phím màu vàng. Hãy xem chậm để kiểm tra thời điểm phím lún và bật lên.',
+  give:'Bà Liên và Nhi cùng đỡ cuốn sách từ khung 22 đến 28. Quan sát lúc bà mở ngón cái và rút tay.'
+}
+const video=$('video'),play=$('#play'),photo=$('#photo'),detail=$('#detail'),range=$('input')
+const pad=n=>String(n).padStart(2,'0')
+let selected,frame=-1,raf,cues
+function paint(n){
+  if(n===frame)return
+  frame=n
+  range.value=n
+  $('output').textContent=pad(2*n+1)+' / 48'
+  cues.forEach((el,i)=>el.setAttribute('aria-current',selected.cues[i][0]<=n*2+1&&(!selected.cues[i+1]||selected.cues[i+1][0]>n*2+1)))
+}
+function zoom(on){
+  if(on)video.pause()
+  detail.hidden=!on
+  video.hidden=on
+  $('footer').hidden=on
+  photo.textContent=on?'Trở về video':'Xem ảnh chi tiết'
+}
+function seek(n){
+  zoom(false)
+  video.pause()
+  n=Math.max(0,Math.min(23,n))
+  video.currentTime=(n+.15)/12
+  paint(n)
+}
+function select(t,i){
+  zoom(false)
+  video.pause()
+  selected=t
+  frame=-1
+  options.forEach((button,k)=>button.setAttribute('aria-pressed',i===k))
+  $('#credit').textContent='Cảnh '+pad(i+1)+' / '+pad(takes.length)
+  $('h2').textContent=t.label
+  $('#ages').textContent=t.ages
+  $('#note').textContent=note[t.id]
+  $('#cues').replaceChildren()
+  cues=t.cues.map(([f,label])=>{
+    const button=document.createElement('button'),num=document.createElement('span')
+    button.className='cue'
+    num.textContent=pad(f)
+    button.append(num,label)
+    button.onclick=()=>seek(Math.floor(f/2))
+    $('#cues').append(button)
+    return button
+  })
+  video.src=t.video
+  video.setAttribute('aria-label',t.label)
+  video.playbackRate=+$('select').value
+  detail.src=t.photo
+  detail.alt=t.names+' · '+t.label
+  paint(0)
+}
+const options=takes.map((t,i)=>{
+  const button=document.createElement('button'),img=document.createElement('img'),title=document.createElement('span'),who=document.createElement('em')
+  img.src=t.photo
+  img.alt=''
+  who.textContent=t.names
+  title.append(t.label,who)
+  button.append(img,title)
+  button.onclick=()=>{select(t,i);button.scrollIntoView({block:'nearest',inline:'nearest'})}
+  $('nav').append(button)
+  return button
+})
+function tick(){
+  if(video.paused)return
+  paint(Math.min(23,Math.floor(video.currentTime*12)))
+  raf=requestAnimationFrame(tick)
+}
+video.onplay=()=>{play.textContent='Dừng';tick()}
+video.onpause=()=>{cancelAnimationFrame(raf);play.textContent='Phát'}
+video.onended=()=>paint(23)
+play.onclick=video.onclick=()=>{
+  if(!video.paused)return video.pause()
+  if(frame===23)seek(0)
+  video.play().catch(e=>{if(e.name!=='AbortError')play.textContent='Thử lại'})
+}
+photo.onclick=()=>zoom(detail.hidden)
+range.oninput=()=>seek(+range.value)
+$('select').onchange=e=>video.playbackRate=+e.target.value
+$('#prev').onclick=()=>seek(frame-1)
+$('#next').onclick=()=>seek(frame+1)
+select(takes[1],1)
+</script>
+</html>

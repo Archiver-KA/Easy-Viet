@@ -1,6 +1,6 @@
 # ADR-008 — Shared Blender source for Easy Viet and Buddy
 
-Accepted for offline authoring, phase 1. Supersedes the scene, prop and character
+Accepted for offline authoring, phases 1 and 2. Supersedes the scene, prop and character
 source choice in ADR-002, specs 05, 08, 09, 18, 19, 36, 37 and the historical
 audit in 42. Existing SVG content, maps, UI, vector sanitation and 2D exercise
 semantics remain valid. The SVG rig contract in 22 applies to legacy rigs.

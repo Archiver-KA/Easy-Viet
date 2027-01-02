@@ -10,7 +10,13 @@ import { useState } from 'react'
 import { request } from '@easy-viet/api-client'
 import { Action, Art, Icon, Row } from '@easy-viet/ui/controls'
 import type { Controller } from './student'
+import { CafeMotion } from './cafe-motion'
 import { index, scene, stage, wrong, type Lesson, type Run, type Verdict } from './data'
+
+const cafeSpeakers = new Map([
+  ['alex', 'Alex'],
+  ['co_lan', 'Cô Lan'],
+])
 
 export function usePractice({ data, execute, go, screen, refresh }: Controller, node?: Lesson) {
   const [run, setRun] = useState<Run>()
@@ -205,6 +211,11 @@ export function usePractice({ data, execute, go, screen, refresh }: Controller, 
       </>
     )
   if (!step) return null
+  const cafeIntro =
+    nodeId === 'node_sg_l1_cafe_intro' &&
+    node.accessTier === 'FREE' &&
+    step.slideId === 'P001-S01' &&
+    step.type === 'IntroSceneSlide'
   const position = index(run)
   const offset = (Number(step.slideId.slice(1, 4)) - 1) * 6 + position
   const choice = step.choices.find((c) => c.id === chosen)
@@ -257,7 +268,8 @@ export function usePractice({ data, execute, go, screen, refresh }: Controller, 
         position={offset + 1}
         total={node.slideCount}
       />
-      <Dialogue lines={step.dialogue} />
+      {cafeIntro && <CafeMotion />}
+      <Dialogue lines={step.dialogue} names={cafeIntro ? cafeSpeakers : undefined} />
       {step.choices.length ? (
         screen === 'sentence' && choice ? (
           <SentenceCheck
