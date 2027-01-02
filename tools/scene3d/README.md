@@ -1,5 +1,7 @@
 # Studio 3D dùng chung cho Easy Viet và Buddy
 
+[Giai đoạn 15 · Hẹn bên hồ](VISIT.md) ghép hai nhân vật, cử chỉ và hội thoại trong quán trà ven hồ.
+
 [Giai đoạn 14 · Xưởng bối cảnh](BATCH.md) dựng ba cặp ngày và đêm từ cấu hình, có trình đối chiếu và xuất JSON.
 
 [Giai đoạn 13 · Thư viện nội thất](ROOMS.md) gồm 24 mẫu Blender liên kết với hiệu sách và góc học của Buddy.

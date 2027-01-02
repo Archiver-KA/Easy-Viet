@@ -95,3 +95,7 @@ voice and release gates remain unchanged.
 Phase 14 adds configurable offline room batches and registered day/night
 comparisons under ADR-019. Existing runtime, Buddy source, lesson, voice
 and release gates remain unchanged.
+
+Phase 15 combines two full-body tracks, seated prop contact and timed
+dialogue in a linked offline room under ADR-020. Runtime, Buddy source,
+curriculum, speech and release gates remain unchanged.
