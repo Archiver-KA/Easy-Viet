@@ -3,16 +3,19 @@
 from dataclasses import dataclass
 from math import pi, sin
 
-from contract import SOURCE, read, require
-from gestures import ease, pulse
 from mathutils import Quaternion as Q
 from mathutils import Vector as V
+
+from contract import SOURCE, read, require
+from gestures import ease, pulse
 from people import catalog
 from rig import SIDES
 
 PLAN = SOURCE / "cast-v1/interactions.json"
 ACTIONS = ("tea", "sticks", "read", "type", "give")
 FRAMES = 48
+# Depth from the actor to the prop pivot in the original standing take.
+ANCHOR = {"tea": 0.207, "sticks": 0.215, "read": 0.22, "type": 0.212}
 RADIUS = 0.027
 WIDTH = 0.094
 KEYSTEP = 0.012
@@ -94,7 +97,7 @@ def rest(b, s):
 
 def tea(b, f):
     lift = ease(f, 8, 23) - ease(f, 32, 47)
-    center = V((0, -0.207 + 0.049 * lift, desk(b) + 0.035 + 0.123 * lift))
+    center = V((0, -ANCHOR["tea"] + 0.049 * lift, desk(b) + 0.035 + 0.123 * lift))
     hands = {}
     for s in SIDES:
         # Inside of the palm faces the cylinder, local -Z points forward.
@@ -111,7 +114,7 @@ def tea(b, f):
 def sticks(b, f):
     lift = ease(f, 12, 28) - ease(f, 31, 41)
     close = ease(f, 3, 11) - ease(f, 41, 48)
-    food = V((0, -0.215 + 0.017 * lift, desk(b) + 0.054 + 0.069 * lift))
+    food = V((0, -ANCHOR["sticks"] + 0.017 * lift, desk(b) + 0.054 + 0.069 * lift))
     props = {"Bite": (food, Q())}
     # The pinching tips meet opposite sides of the same morsel.
     grip = food + V((-0.082, -0.001, 0.076))
@@ -131,7 +134,7 @@ def sticks(b, f):
 
 def read_book(b, f):
     u = ease(f, 8, 39)
-    hinge = V((0, -0.22, desk(b) + 0.006))
+    hinge = V((0, -ANCHOR["read"], desk(b) + 0.006))
     q = Q((0, 1, 0), pi * u)
     edge = hinge + q @ V((-WIDTH + 0.008, 0.038, 0.002))
     # Follow the outer edge from the reader's side without turning the wrist upside down.
@@ -147,7 +150,7 @@ def keystrokes(s):
 
 
 def key_pos(b, s, i):
-    return V((s * (3.5 + int(i >= 2)) * KEYSTEP, -0.212, desk(b) + 0.011))
+    return V((s * (3.5 + int(i >= 2)) * KEYSTEP, -ANCHOR["type"], desk(b) + 0.011))
 
 
 def typing(b, f):

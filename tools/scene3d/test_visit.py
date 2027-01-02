@@ -11,7 +11,7 @@ from closeup import role
 from contract import read
 from interactions import RADIUS
 from test_interactions import vertices
-from visit import VISIT, build, validate
+from visit import STILL, VISIT, build, validate
 
 
 class PlanTests(unittest.TestCase):
@@ -153,6 +153,30 @@ class VisitTests(unittest.TestCase):
                 if key == "minh" and f >= 68:
                     self.assertEqual(set(contact), {"Grip.L", "Grip.R"})
 
+    def test_elbows_follow_cup_down(self):
+        """A lowering cup must not drive either elbow up or out to the side."""
+        sc = self.scene
+        actor = sc.objects["vy"]
+        rig = actor.instance_collection.objects["Rig.vy"]
+        bones = rig.pose.bones
+        first, previous = {}, {}
+        for f in range(STILL, sc.frame_end + 1):
+            sc.frame_set(f)
+            for suffix in (".L", ".R"):
+                # Actor-local metres, so X measures lateral flare at either elbow.
+                elbow = rig.matrix_world @ bones["Forearm" + suffix].head
+                wrist = rig.matrix_world @ bones["Hand" + suffix].head
+                start = first.setdefault(suffix, elbow)
+                step = elbow - previous.get(suffix, elbow)
+                self.assertGreater(wrist.z - elbow.z, 0.06, (suffix, f))
+                self.assertLess(abs(elbow.x - start.x), 0.01, (suffix, f))
+                self.assertLessEqual(step.z, 1e-5, (suffix, f))
+                self.assertLess(step.length * sc.render.fps, 0.36, (suffix, f))
+                if f == sc.frame_end:
+                    self.assertGreater(start.z - elbow.z, 0.07)
+                    self.assertLess(step.length, 0.0001)
+                previous[suffix] = elbow
+
     def test_drink(self):
         sc = self.scene
         actor = sc.objects["vy"]
@@ -168,6 +192,13 @@ class VisitTests(unittest.TestCase):
             self.assertGreaterEqual(lift, -1e-5)
             if f in (1, 144):
                 self.assertAlmostEqual(lift, 0, 5)
+                self.assertLess(
+                    (
+                        cup.matrix_world.translation.xy
+                        - rest.matrix_world.translation.xy
+                    ).length,
+                    1e-5,
+                )
             if f == 111:
                 self.assertGreater(lift, 0.16)
             for o in actor.instance_collection.objects:

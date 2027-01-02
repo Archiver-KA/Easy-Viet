@@ -99,3 +99,11 @@ and release gates remain unchanged.
 Phase 15 combines two full-body tracks, seated prop contact and timed
 dialogue in a linked offline room under ADR-020. Runtime, Buddy source,
 curriculum, speech and release gates remain unchanged.
+
+Phase 16 refines the seated host's elbow motion and sleeve clearance
+under ADR-020, with frame-matched offline comparison against phase 15.
+The rig, prop track, application and release gates remain unchanged.
+
+Phase 16 also adapts the four seated solo interactions to metric furniture
+and prop locations across the offline cast under ADR-021. Keep the authored
+two-person visit separate. Application and release gates remain unchanged.
