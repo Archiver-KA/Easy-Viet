@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hẹn bên hồ · Easy Viet</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#193f38;background:#f6f3ea;font:16px/1.45 system-ui,sans-serif}
+main{width:min(1050px,93%);margin:5vh auto}
+header,footer,.tools{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{border-bottom:1px solid #cdd5c8;padding:0 0 16px;margin-bottom:28px}
+header b{font:700 24px Georgia,serif;letter-spacing:-.8px}
+header span,.label{font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase}
+header span{color:#9e452a}
+article{display:grid;grid-template-columns:minmax(0,2fr) minmax(264px,1fr);gap:32px}
+video{width:100%;display:block;border-radius:20px 20px 0 0;aspect-ratio:10/7;background:#22473f}
+.player{background:#153c35;color:white;border-radius:20px;overflow:hidden;align-self:start}
+.controls{padding:15px 20px 18px}
+#caption{text-align:center;min-height:28px;font-size:18px;font-weight:550}
+input{width:100%;accent-color:#ffbe82;margin:12px 0;cursor:pointer}
+button,select{font:inherit;cursor:pointer;color:inherit;border:none;border-radius:10px;background:#31554d;padding:9px 13px}
+button:hover,select:hover{filter:brightness(1.12)}
+:focus-visible{outline:3px solid #da8035;outline-offset:3px}
+#play{background:#ffcc91;color:#253b32;min-width:92px;font-weight:650}
+.tools{justify-content:start;gap:7px;font-size:14px}
+output{font-variant-numeric:tabular-nums;margin-left:auto}
+h1{font:500 clamp(34px,4vw,50px)/1.13 Georgia,serif;letter-spacing:-1.3px;margin:5px 0 10px}
+p,footer{color:#50645b;font-size:14px}
+p{margin:0 0 26px}
+.label{margin-bottom:10px}
+nav{display:grid;gap:8px}
+nav button{padding:13px 15px;background:#fffef9;text-align:left;border:1px solid #dedfd2;display:grid;grid-template-columns:1fr auto;gap:3px}
+nav b{font-size:13px;color:#974125}
+nav small{font-size:12px;letter-spacing:.5px;color:#617165}
+nav span{grid-column:1/-1;font-weight:550}
+nav button[aria-current=true]{background:#dcebdc;border-color:#769f81}
+footer{border-top:1px solid #cdd5c8;margin-top:28px;padding:15px 0;font-size:13px}
+a{color:inherit}
+@media(max-width:775px){article{display:flex;flex-direction:column;gap:20px}.player{width:100%}header{margin-bottom:16px}main{margin:16px auto}p{margin-bottom:14px}footer{flex-wrap:wrap}.controls{padding:10px 12px 14px}}
+@media(max-width:425px){.tools{gap:5px;font-size:13px}.tools button,select{padding:10px 8px}#play{min-width:75px}header span{letter-spacing:1px;font-size:10px}#caption{font-size:16px}}
+#compare{width:100%;text-align:left;display:flex;align-items:center;justify-content:space-between;color:#fdf7ed;background:#215c4d;font-weight:600;font-size:15px;margin:0 0 24px;padding:14px}
+#compare[hidden],video[hidden]{display:none}
+#compare span:last-child{font-size:19px;line-height:1}
+#compare[aria-pressed=true]{background:#984524}
+#alternate{object-fit:contain;background:#153c35}
+@media(max-width:425px){#caption{font-size:14px}}
+</style>
+<main>
+<header><b>Easy Viet</b><span>Xưởng 3D &nbsp; / &nbsp; 16</span></header>
+<article>
+<section class="player" aria-label="Phim thử">
+<video playsinline muted preload="auto" aria-label="Minh đến ngồi cạnh bàn, Vy nâng tách trà" src="data:video/mp4;base64,__VIDEO__"></video>
+<video id="alternate" hidden playsinline muted preload="auto" aria-label="Vy đặt tách xuống ở giai đoạn 15 bên trái và 16 bên phải"></video>
+<div class="controls">
+<div id="caption"></div>
+<input type="range" min="0" value="0" id="scrub" aria-label="Khung hình video">
+<div class="tools">
+<button id="play">Phát</button>
+<button id="prev" aria-label="Lùi một hình"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M2 2h2v12H2zM14 2v12L5 8z"/></svg></button>
+<button id="next" aria-label="Tiến một hình"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M12 2h2v12h-2zM2 2v12l9-6z"/></svg></button>
+<select id="rate" aria-label="Tốc độ"><option value="1">1×</option><option value=".5">0,5×</option><option value=".25">0,25×</option></select>
+<output id="stamp"></output>
+</div>
+</div>
+</section>
+<aside>
+<h1>Hẹn bên hồ</h1>
+<p>Quán trà ven hồ · 6 giây · Phim không tiếng</p>
+<button hidden id="compare" aria-pressed="false"><span>So sánh khuỷu tay của Vy</span><span aria-hidden="true">⇄</span></button>
+<div class="label">Chọn cảnh để xem lại</div>
+<nav aria-label="Lời thoại và động tác"></nav>
+</aside>
+</article>
+<footer><span>Minh &amp; Vy &nbsp; / &nbsp; Bản dựng 24 fps · Video 12 fps</span><a download="hen-ben-ho.mp4">Tải MP4</a></footer>
+</main>
+<script>
+const plan=__PLAN__;
+const $=id=>document.getElementById(id), nav=document.querySelector('nav');
+const main=document.querySelector('video'), alternate=$('alternate');
+const comparison='__COMPARISON__';
+const fps=plan.fps/2;
+let v=main, count=plan.frames/2;
+const download=document.querySelector('a');
+if(comparison){
+ alternate.src='data:video/mp4;base64,'+comparison;
+ $('compare').hidden=false;
+}
+function selectMovie(movie){
+ v.pause();
+ v.hidden=true;
+ v=movie;
+ v.hidden=false;
+ const detail=v===alternate;
+ count=detail?plan.frames-plan.still+1:plan.frames/2;
+ $('scrub').max=count-1;
+ $('compare').setAttribute('aria-pressed',String(detail));
+ $('compare').firstElementChild.textContent=detail?'Trở về toàn cảnh':'So sánh khuỷu tay của Vy';
+ download.href=v.src;
+ download.download=detail?'khuyu-tay.mp4':'hen-ben-ho.mp4';
+ download.textContent=detail?'Tải đoạn so sánh':'Tải MP4';
+ v.playbackRate=+$('rate').value;
+}
+$('compare').onclick=()=>{
+ selectMovie(v===main?alternate:main);
+ seek(0);
+ start();
+};
+const cues=plan.turns.map(t=>({who:t.speaker==='vy'?'Vy':'Minh',text:t.text,start:t.beats[0][1],end:t.beats.at(-1)[2]}));
+cues.push({who:'Vy',text:'Đặt tách trà xuống',start:plan.still,end:plan.frames,action:true});
+for(const cue of cues){
+ const b=document.createElement('button');
+ const who=document.createElement('b'), time=document.createElement('small'), content=document.createElement('span');
+ who.textContent=cue.who;
+ time.textContent=((cue.start-1)/plan.fps).toFixed(2).replace('.',',')+' s';
+ content.textContent=cue.text;
+ b.append(who,time,content);
+ b.onclick=()=>{if(v!==main)selectMovie(main);v.currentTime=(cue.start-1)/plan.fps;start()};
+ nav.append(b);
+}
+function sync(){
+ const idx=Math.min(count-1,Math.floor(v.currentTime*fps+.0001));
+ const f=v===main?Math.min(plan.frames,1+Math.floor(v.currentTime*plan.fps+.0001)):plan.still+idx;
+ $('stamp').textContent=(idx+1)+' / '+count;
+ $('scrub').value=idx;
+ $('play').textContent=v.ended?'Xem lại':v.paused?'Phát':'Dừng';
+ let line=v===alternate?'Chiếu chậm · Khung '+f:'';
+ cues.forEach((cue,i)=>{
+  const live=f>=cue.start&&f<=cue.end;
+  nav.children[i].setAttribute('aria-current',String(live));
+  if(live&&!cue.action)line=cue.who+' · '+cue.text;
+ });
+ $('caption').textContent=line;
+}
+let request;
+function tick(){
+ cancelAnimationFrame(request);
+ sync();
+ if(!v.paused)request=requestAnimationFrame(tick);
+}
+function start(){v.play().catch(e=>{if(e.name==='AbortError')return;$('caption').textContent='Hãy mở tệp MP4 bằng trình phát video.'})}
+function seek(index){v.pause();v.currentTime=Math.min(count-1,Math.max(0,index))/fps;sync()}
+$('play').onclick=()=>{if(v.paused)start();else v.pause();sync()};
+$('prev').onclick=()=>seek(+$('scrub').value-1);
+$('next').onclick=()=>seek(+$('scrub').value+1);
+$('scrub').oninput=e=>seek(+e.target.value);
+$('rate').onchange=e=>{v.playbackRate=+e.target.value};
+for(const movie of [main,alternate]){
+ movie.onplay=tick;
+ movie.onpause=movie.onseeked=movie.onended=sync;
+}
+selectMovie(main);
+sync();
+</script>
+</html>

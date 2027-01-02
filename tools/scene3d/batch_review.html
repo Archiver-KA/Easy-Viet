@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xưởng bối cảnh · Easy Viet</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#173f36;--mute:#546d62;--edge:#d8ddd0;--ivory:#fffef8;--mint:#e2ecdb}
+body{margin:0;background:#f5f4eb;color:var(--ink);font:15px/1.45 system-ui,sans-serif}
+main{max-width:1170px;margin:auto;padding:24px 32px 36px}
+header,.brand,.row,nav,.modes,.foot,.swatches,label,.layers,.line{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{border-bottom:1px solid var(--edge);padding-bottom:16px}
+.brand{font-size:20px;font-weight:750;letter-spacing:-.55px}
+h1,h2,h3,p{margin:0}
+h1{font:normal clamp(32px,4.1vw,49px)/1.18 Georgia,serif;letter-spacing:-1.3px}
+h2{font-size:19px;letter-spacing:-.4px}
+h3{font-size:16px}
+small{font-size:11px;text-transform:uppercase;letter-spacing:1.7px;font-weight:700}
+button,input,select{font:inherit;color:inherit;cursor:pointer;accent-color:#1c5844}
+button{border:0;font-size:14px;font-weight:630;padding:10px 16px;background:transparent;border-radius:10px}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #dc8848;outline-offset:3px}
+button:hover{background:#dae3d4}
+.row{margin:24px 0}
+.modes{background:#e4e7db;padding:4px;border-radius:14px;gap:0}
+.modes button[aria-pressed=true]{color:white;background:var(--ink)}
+article{display:grid;grid-template-columns:1.52fr 1fr;gap:26px;align-items:start}
+#stage{position:relative;overflow:hidden;border-radius:20px;aspect-ratio:1104/1024;background:#dfdfd4;isolation:isolate}
+.scene,.scene img,#divider,#slide{position:absolute;inset:0;width:100%;height:100%}
+.scene img{left:50%;transform:translateX(-50%);width:auto;pointer-events:none;user-select:none}
+#before{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+#divider{left:var(--cut);width:2px;background:#fffef9cb;pointer-events:none;transform:translateX(-50%)}
+#divider span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-content:center;background:var(--ivory);width:39px;height:39px;border-radius:50%;box-shadow:0 3px 15px #18271744}
+#slide{opacity:0;cursor:ew-resize;margin:0}
+#stage:has(#slide:focus-visible){outline:3px solid #db8143}
+.foot{padding:10px 2px;color:var(--mute);font-size:13px}
+label{justify-content:start;font-size:14px;gap:6px}
+input[type=checkbox]{height:17px;width:17px;margin:0}
+aside{min-width:0;display:grid;gap:18px}
+nav{display:grid;grid-template-columns:minmax(0,1fr);gap:9px}
+nav button{display:flex;align-items:center;text-align:left;padding:7px 13px 7px 7px;border:1px solid var(--edge);background:var(--ivory);gap:16px;border-radius:15px;width:100%}
+nav button[aria-pressed=true]{background:var(--mint);border-color:#296b50;box-shadow:inset 0 0 0 1px #296b50}
+nav img{width:84px;height:72px;object-fit:cover;border-radius:10px}
+nav span{display:grid;gap:5px;font-size:16px}
+nav em,p,.line,output{font-size:13px;color:var(--mute);font-style:normal;font-weight:450}
+nav i{margin-left:auto;width:16px;height:16px;border:1px solid #9cac9b;border-radius:50%}
+nav [aria-pressed=true] i{background:#236048;border:4px solid var(--mint);outline:1px solid #236048}
+.panel{background:var(--ivory);padding:18px 20px;border:1px solid var(--edge);border-radius:16px;display:grid;gap:13px}
+.line{flex-wrap:wrap}
+.line strong{font-weight:650;color:var(--ink);font-variant-numeric:tabular-nums}
+.swatches{gap:4px;justify-content:start}
+.swatches i{height:25px;flex:1;border-radius:5px}
+.layers{flex-wrap:wrap}
+#reset{padding:0;font-weight:500;text-decoration:underline;text-underline-offset:4px}
+#launch,#download{background:var(--ink);color:white;padding:13px}
+#launch:hover,#download:hover{background:#296750}
+dialog{padding:23px 25px;border:1px solid var(--edge);border-radius:19px;width:min(96%,540px);background:var(--ivory);color:inherit}
+dialog::backdrop{background:#0e241e88}
+dialog .line{margin:0 0 12px}
+dialog fieldset{border:none;border-bottom:1px solid var(--edge);padding:14px 0;margin:0;display:grid;gap:11px}
+dialog label{font-weight:600}
+select{min-width:0;flex:1;padding:8px 5px;border:1px solid #c6d0be;background:white;border-radius:9px;font-size:14px;width:100%}
+.fields{display:flex;gap:7px}
+#download{width:100%}
+#download:disabled{opacity:.5;cursor:default}
+#close{font-size:21px;padding:4px 12px}
+#summary{margin:13px 0;display:block}
+[hidden]{display:none!important}
+@media(max-width:860px){
+main{padding:18px 14px;max-width:660px}article{grid-template-columns:1fr;gap:10px}.row{display:grid;gap:12px;margin:16px 0}
+.modes{justify-self:start}.modes button{padding:8px 13px}small{font-size:10px;letter-spacing:1px}
+aside{gap:13px}nav button{gap:10px}nav img{height:53px;width:65px}nav span{font-size:14px;gap:1px}
+nav em{font-size:12px}#stage{border-radius:15px}.panel{padding:14px}.foot{gap:5px;flex-wrap:wrap}
+dialog{padding:17px}.fields{display:grid;grid-template-columns:repeat(3,1fr)}select{font-size:13px}
+}
+</style>
+<main>
+<header><div class="brand"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#174537"/><path fill="#ffce8a" d="M16 26C4 20 7 12 7 12q9 1 9 14M17 22q-1-11 9-13-1 10-9 13M15 14q-6-4-1-10 6 4 1 10"/></svg>Easy Viet</div><small>Studio 3D · 14</small></header>
+<div class="row"><h1>Xưởng bối cảnh</h1>
+<div class="modes" role="group" aria-label="Ánh sáng"></div></div>
+<article>
+<div>
+<div id="stage" style="--cut:52%">
+<div class="scene" id="after"></div><div class="scene" id="before"></div>
+<div id="divider"><span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/></svg></span></div>
+<input type="range" id="slide" min="0" max="100" value="52" aria-label="Vị trí chia hai ảnh">
+</div>
+<div class="foot"><span id="caption"></span><span id="hint"></span></div>
+</div>
+<aside>
+<nav aria-label="Bối cảnh"></nav>
+<div class="panel">
+<div class="line"><h2>Ba lớp hình</h2><button id="reset">Đặt lại</button></div>
+<div class="layers"><label><input type="checkbox" checked value="static">Khung cảnh</label><label><input type="checkbox" checked value="active">Nhân vật</label><label><input type="checkbox" checked value="front">Tiền cảnh</label></div>
+<div class="line">Dung lượng WebP <strong id="sizes"></strong></div>
+<div class="line">Bảng màu <strong id="palette"></strong></div>
+<div class="swatches"></div>
+</div>
+<button id="launch">Tạo cấu hình xuất hàng loạt</button>
+</aside>
+</article>
+</main>
+<dialog aria-labelledby="heading">
+<div class="line"><h2 id="heading">Cấu hình xuất hàng loạt</h2><button id="close" aria-label="Đóng">×</button></div>
+<p>Chọn kiến trúc, nhân vật và màu cho từng cảnh. Tải tệp JSON để dựng lại bằng Blender. Ảnh đang xem là bản dựng sẵn.</p>
+<div id="options"></div>
+<output id="summary" aria-live="polite"></output>
+<button id="download">Tải cấu hình JSON</button>
+</dialog>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+const $=q=>document.querySelector(q)
+const {config,shots,people}=JSON.parse($('#data').textContent)
+const architecture={tiles:'Mái ngói',pavilion:'Thủy đình',gable:'Mái chữ A'}
+const names={day:'Ban ngày',night:'Ban đêm',split:'So sánh',iris:'Tím diên vĩ',jade:'Xanh ngọc',ochre:'Vàng đất'}
+const checks=[...document.querySelectorAll('.layers input')]
+const sets=[...new Set(shots.map(s=>s.set))]
+const variants=k=>shots.filter(s=>s.set===k)
+const currentMode=k=>variants(k).length>1?'split':variants(k)[0].time
+const title=k=>Object.hasOwn(names,k)?names[k]:k
+const tabs={},edits={}
+let selected=sets[0],mode=currentMode(selected)
+function button(parent,text,fn){
+ const el=document.createElement('button')
+ el.textContent=text
+ el.onclick=fn
+ parent.append(el)
+ return el
+}
+function show(){
+ const list=variants(selected),cfg=config.sets[selected]
+ const split=mode==='split'
+ $('#after').style.clipPath=split?'inset(0 0 0 var(--cut))':'none'
+ const a=split?list[0]:list.find(t=>t.time===mode),b=split?list[1]:a
+ for(const [id,shot] of [['#before',a],['#after',b]]){
+   const node=$(id)
+   node.replaceChildren()
+   for(const input of checks){
+     const img=new Image()
+     img.alt=''
+     img.src=shot.layers[input.value]
+     img.hidden=!input.checked
+     node.append(img)
+   }
+ }
+ for(const id of ['#before','#divider','#slide'])$(id).hidden=!split
+ $('#caption').textContent=cfg.title
+ $('#hint').textContent=split?'Kéo để so sánh hai ảnh':title(mode)
+ $('#palette').textContent=title(cfg.palette)
+ $('.swatches').replaceChildren()
+ for(const color of Object.values(config.palettes[cfg.palette])){
+  const swatch=document.createElement('i')
+  swatch.style.background='#'+color
+  swatch.title='#'+color
+  $('.swatches').append(swatch)
+ }
+ const kb=shot=>(checks.reduce((sum,c)=>sum+(c.checked?shot.bytes[c.value]:0),0)/1000).toLocaleString('vi-VN',{maximumFractionDigits:1})+' kB'
+ $('#sizes').textContent=(split?[a,b]:[a]).map(t=>title(t.time)+' '+kb(t)).join(' · ')
+ for(const btn of $('.modes').children)btn.setAttribute('aria-pressed',btn.value===mode)
+ for(const k of sets)tabs[k].setAttribute('aria-pressed',k===selected)
+}
+function choose(key){
+ selected=key
+ const times=variants(key).map(s=>s.time)
+ if(times.length>1)times.push('split')
+ if(!times.includes(mode))mode=currentMode(key)
+ $('.modes').replaceChildren()
+ for(const t of times)button($('.modes'),title(t),()=>{mode=t;show()}).value=t
+ show()
+}
+function update(){
+ const jobs=[]
+ for(const key of sets){
+  const lights=edits[key].lights.filter(c=>c.checked).map(c=>c.value)
+  if(lights.length)jobs.push({set:key,lights})
+ }
+ $('#summary').textContent=jobs.length+' bối cảnh · '+jobs.reduce((n,j)=>n+j.lights.length,0)+' bản dựng'
+ $('#download').disabled=!jobs.length
+ return jobs
+}
+for(const key of sets){
+ const cfg=config.sets[key],list=variants(key)
+ const btn=tabs[key]=button($('nav'),'',()=>choose(key))
+ const img=new Image(),info=document.createElement('span'),em=document.createElement('em')
+ img.src=list[0].thumb
+ img.alt=''
+ info.textContent=cfg.title
+ em.textContent=architecture[cfg.architecture]+' · '+people[cfg.actor.id]
+ info.append(em)
+ btn.append(img,info,document.createElement('i'))
+ const entry=edits[key]={lights:[]},field=document.createElement('fieldset'),row=document.createElement('div')
+ const h=document.createElement('h3')
+ h.textContent=cfg.title
+ row.className='fields'
+ field.append(h,row)
+ $('#options').append(field)
+ const choices=cfg.layout==='terrace'?architecture:{tiles:architecture.tiles,gable:architecture.gable}
+ for(const [id,label,values,initial] of [['architecture','Kiến trúc',choices,cfg.architecture],['person','Nhân vật',people,cfg.actor.id],['palette','Bảng màu',Object.fromEntries(Object.keys(config.palettes).map(k=>[k,title(k)])),cfg.palette]]){
+   const sel=entry[id]=document.createElement('select')
+   sel.setAttribute('aria-label',cfg.title+' · '+label)
+   for(const [k,v] of Object.entries(values))sel.add(new Option(v,k,false,k===initial))
+   row.append(sel)
+ }
+ const line=document.createElement('div')
+ line.className='fields'
+ for(const key of Object.keys(config.lights)){
+   const lbl=document.createElement('label'),c=document.createElement('input')
+   c.type='checkbox'
+   c.value=key
+   c.checked=list.some(t=>t.time===key)
+   c.onchange=update
+   lbl.append(c,title(key))
+   line.append(lbl)
+   entry.lights.push(c)
+ }
+ field.append(line)
+}
+$('#slide').oninput=e=>$('#stage').style.setProperty('--cut',e.target.value+'%')
+$('#reset').onclick=()=>{
+ for(const c of checks)c.checked=true
+ $('#slide').value=52
+ $('#stage').style.setProperty('--cut','52%')
+ mode=currentMode(selected)
+ show()
+}
+for(const c of checks)c.onchange=show
+$('#launch').onclick=()=>{update();$('dialog').showModal()}
+$('#close').onclick=()=>$('dialog').close()
+$('#download').onclick=()=>{
+ const cfg=JSON.parse(JSON.stringify(config))
+ cfg.render=update()
+ for(const key of sets){
+  const entry=edits[key]
+  const s=cfg.sets[key]
+  s.actor.id=entry.person.value
+  s.architecture=entry.architecture.value
+  s.palette=entry.palette.value
+ }
+ const link=document.createElement('a')
+ link.href=URL.createObjectURL(new Blob([JSON.stringify(cfg,null,2)],{type:'application/json'}))
+ link.download='easy-viet-batch.json'
+ link.click()
+ setTimeout(()=>URL.revokeObjectURL(link.href),1000)
+}
+choose(selected)
+</script>
+</html>
