@@ -2,11 +2,11 @@ import { useEffect, useRef, useState } from 'react'
 import { Icon } from '@easy-viet/ui/controls'
 
 const clips = [
-  { src: '/scenes/cafe-v1/hello.mp4', label: 'Wave hello' },
-  { src: '/scenes/cafe-v1/offer.mp4', label: 'Offer coffee' },
+  { src: '/scenes/cafe-v2/hello.mp4', label: 'Wave hello' },
+  { src: '/scenes/cafe-v2/handoff.mp4', label: 'Pass the cup' },
 ]
 
-// A silent illustration. No playback event can submit or advance the lesson.
+// Playback begins only when requested. No playback event can submit or advance the lesson.
 export function CafeMotion() {
   const player = useRef<HTMLVideoElement>(null)
   const [active, setActive] = useState('')
@@ -53,11 +53,10 @@ export function CafeMotion() {
         ref={player}
         width="720"
         height="432"
-        poster="/scenes/cafe-v1/poster.webp"
+        poster="/scenes/cafe-v2/poster.webp"
         preload="none"
         playsInline
-        muted
-        aria-label="Alex and Cô Lan wave to each other. Cô Lan offers Alex a coffee."
+        aria-label="Alex and Cô Lan wave to each other. Cô Lan hands Alex a glass of iced coffee."
         onPlay={(e) => setActive(e.currentTarget.getAttribute('src') ?? '')}
         onPause={(e) => {
           if (e.currentTarget.paused) setActive('')

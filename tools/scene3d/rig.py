@@ -1,11 +1,10 @@
 """Articulated Blender source for the first café greeting and glass offer."""
 
-from math import cos, pi, radians
-
 import bpy
 from cast import arm_pose
 from contract import require
-from mathutils import Euler, Matrix, Vector
+from gestures import blink_eyes, ease, pulse, rotate, wave
+from mathutils import Matrix, Vector
 from shapes import Model
 from studio import link
 
@@ -23,9 +22,9 @@ def joints(lan, side):
     return shoulder, elbow, wrist
 
 
-def armature(group, lan):
+def skeleton(group, name, layout):
     data = bpy.data.armatures.new("Café")
-    rig = link(group, "Lan" if lan else "Alex", data, (0, 0, 0))
+    rig = link(group, name, data, (0, 0, 0))
     rig.show_in_front = True
     bpy.context.view_layer.objects.active = rig
     rig.select_set(True)
@@ -37,20 +36,32 @@ def armature(group, lan):
         if parent:
             item.parent = data.edit_bones[parent]
 
-    bone("Root", (0, 0, 0), (0, 0, 0.19))
-    bone("Spine", (0, 0, 0.63), (0, 0, 1.12), "Root")
-    bone("Head", (0, 0, 1.151), (0, 0, 1.434), "Spine")
-    for side, suffix in SIDES.items():
-        a, b, c = joints(lan, side)
-        bone("Upper" + suffix, a, b, "Spine")
-        bone("Forearm" + suffix, b, c, "Upper" + suffix)
-        bone("Hand" + suffix, c, Vector(c) + Vector((0, -0.087, 0)), "Forearm" + suffix)
-        x = 0.109 * side
-        bone("Leg" + suffix, (x, 0, 0.65), (x, 0, 0.11), "Root")
-        bone("Foot" + suffix, (x, 0, 0.11), (x, -0.16, 0.052), "Leg" + suffix)
+    layout(bone)
     bpy.ops.object.mode_set(mode="OBJECT")
     rig.select_set(False)
     return rig
+
+
+def armature(group, lan):
+    def layout(bone):
+        bone("Root", (0, 0, 0), (0, 0, 0.19))
+        bone("Spine", (0, 0, 0.63), (0, 0, 1.12), "Root")
+        bone("Head", (0, 0, 1.151), (0, 0, 1.434), "Spine")
+        for side, suffix in SIDES.items():
+            a, b, c = joints(lan, side)
+            bone("Upper" + suffix, a, b, "Spine")
+            bone("Forearm" + suffix, b, c, "Upper" + suffix)
+            bone(
+                "Hand" + suffix,
+                c,
+                Vector(c) + Vector((0, -0.087, 0)),
+                "Forearm" + suffix,
+            )
+            x = 0.109 * side
+            bone("Leg" + suffix, (x, 0, 0.65), (x, 0, 0.11), "Root")
+            bone("Foot" + suffix, (x, 0, 0.11), (x, -0.16, 0.052), "Leg" + suffix)
+
+    return skeleton(group, "Lan" if lan else "Alex", layout)
 
 
 def attach(obj, rig, name):
@@ -111,7 +122,7 @@ def hand_with_cup(m, rig, source):
     return held
 
 
-def rig_character(group, lan, glass):
+def rig_character(group, lan, glass, choreograph):
     rig = armature(group, lan)
     m = Model(group)
     eyes = []
@@ -164,24 +175,9 @@ def rig_character(group, lan, glass):
     opening = m.ball("Voice", center, (0.036, 0.009, 0.024), "702A2A")
     opening.rotation_euler = mouth.rotation_euler
     attach(opening, rig, "Head")
-    animate(rig, lan, eyes, opening)
+    if choreograph:
+        animate(rig, lan, eyes, opening)
     return rig, held
-
-
-def ease(frame, start, stop):
-    t = max(0, min(1, (frame - start) / (stop - start)))
-    return (1 - cos(pi * t)) * 0.5
-
-
-def pulse(frame, start, peak, end):
-    return ease(frame, start, peak) - ease(frame, peak, end)
-
-
-def rotate(pose, frame, x=0, y=0, z=0):
-    basis = pose.bone.matrix_local.to_3x3()
-    rot = Euler(tuple(map(radians, (x, y, z)))).to_matrix()
-    pose.rotation_quaternion = (basis.transposed() @ rot @ basis).to_quaternion()
-    pose.keyframe_insert("rotation_quaternion", frame=frame, group=pose.name)
 
 
 def animate(rig, lan, eyes, opening):
@@ -192,8 +188,7 @@ def animate(rig, lan, eyes, opening):
     for f in range(1, END + 1):
         # Two independent turns with a small response nod, then a separate offer.
         t = f - (32 if lan else 0)
-        lift = ease(t, 1, 10) - ease(t, 27, 39)
-        sweep = lift * cos((t - 10) * pi / 6.5)
+        lift = wave(bones, suffix, f, t)
         nod = pulse(f, 7 if lan else 40, 15 if lan else 48, 24 if lan else 59)
         offer = ease(f, 76, 96) - ease(f, 109, 130)
         rotate(
@@ -203,14 +198,6 @@ def animate(rig, lan, eyes, opening):
             y=sign * (4 * lift + 3 * nod),
             z=sign * (3 * lift - 5 * offer),
         )
-        rotate(bones["Upper" + suffix], f, x=12 * (1 - lift), y=sign * -8 * (1 - lift))
-        rotate(
-            bones["Forearm" + suffix],
-            f,
-            x=145 * (1 - lift),
-            y=sign * (15 * sweep + 24 * (1 - lift)),
-        )
-        rotate(bones["Hand" + suffix], f, y=sign * 9 * sweep)
         if lan:
             # Wrist counter-rotation keeps the drink level in world space.
             raise_arm = -79 * offer
@@ -222,13 +209,7 @@ def animate(rig, lan, eyes, opening):
             pulse(f, b - 2, b, b + 3)
             for b in ([15, 64, 95, 127] if lan else [30, 51, 85, 114])
         )
-        for eye, center in zip(eyes, centers):
-            eye.scale.z = 1 - 0.93 * blink
-            if eye.name.startswith("Light"):
-                eye.scale.x = eye.scale.y = 1 - 0.96 * blink
-                eye.location.z = center.z - 0.008 * blink
-                eye.keyframe_insert("location", frame=f)
-            eye.keyframe_insert("scale", frame=f)
+        blink_eyes(eyes, centers, blink, f)
         talk = max(
             pulse(t, b - 3, b, b + 4) for b in ([12, 21] if lan else [10, 18, 26])
         )
@@ -237,13 +218,15 @@ def animate(rig, lan, eyes, opening):
     rig.animation_data.action.name = rig.name + " • Greeting and offer"
 
 
-def setup(scene, layers):
+def setup(scene, layers, *, choreograph=True):
     for actor, lan in [("co_lan", True), ("alex", False)]:
         instance = scene.objects[actor]
         group = instance.instance_collection
         layers["active"].children.link(group)
         bpy.context.view_layer.update()
-        rig, held = rig_character(group, lan, bpy.data.collections["prop_caphe_suada"])
+        rig, held = rig_character(
+            group, lan, bpy.data.collections["prop_caphe_suada"], choreograph
+        )
         layers["active"].children.unlink(group)
         rig["character_id"] = actor
         if held:
