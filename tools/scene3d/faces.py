@@ -56,18 +56,36 @@ def hair(m, b):
                     color,
                     [0.62, 1, 0.92, 0.59, 0.19],
                 )
+            if cut in ("high-bun", "low-bun", "bun"):
+                for j in range(3):
+                    a = j * 0.135
+                    m.curve(
+                        "Twist",
+                        [
+                            (0.11, -0.59 + a, 0.605 + a * 0.8),
+                            (s * 0.398, -0.593 + a, 0.575 + a * 0.742),
+                            (s * (0.7 - a * 0.183), -0.338 + a * 0.5, 0.378 + a * 0.91),
+                            (s * (0.77 - a * 0.259), 0.067 + a * 0.5, 0.302 + a * 0.84),
+                            (s * 0.61, 0.504, 0.355 + a * 0.44),
+                            (s * 0.141, 0.744, 0.606),
+                        ],
+                        0.105,
+                        color,
+                        [0.33, 0.9, 1, 0.94, 0.79, 0.15],
+                    )
             if cut in ("high-bun", "pony"):
                 m.curve(
                     "Tendril",
                     [
                         (s * 0.655, -0.46, 0.267),
-                        (s * 0.755, -0.4, -0.05),
-                        (s * 0.71, -0.467, -0.338),
-                        (s * 0.765, -0.423, -0.56),
+                        (s * 0.785, -0.46, -0.05),
+                        (s * 0.735, -0.544, -0.338),
+                        (s * 0.783, -0.573, -0.586),
+                        (s * 0.734, -0.562, -0.774),
                     ],
                     0.041,
                     color,
-                    [1, 0.9, 0.53, 0.05],
+                    [1, 0.9, 0.58, 0.33, 0.05],
                 )
         if cut == "twins":
             for s in (-1, 1):
@@ -107,7 +125,7 @@ def hair(m, b):
                     [0.61, 1, 0.89, 0.66, 0.09],
                 )
         else:
-            z = 0.91 if cut == "high-bun" else -0.264
+            z = 0.985 if cut == "high-bun" else -0.264
             y = 0.434 if cut == "high-bun" else 0.809
             m.ball("Bun", (-0.11, y, z), (0.485, 0.425, 0.392), color, 32)
             for j in range(-2, 3):
@@ -144,18 +162,34 @@ def hair(m, b):
                     [0.59, 1, 0.94, 0.6, 0.055],
                 )
         if cut == "parted":
-            for i in range(3):
-                a = 0.118 * i
+            for s in (-1, 1):
+                for j in range(3):
+                    a = 0.138 * j
+                    m.curve(
+                        "Side sweep",
+                        [
+                            (s * 0.235, -0.438, 0.65),
+                            (s * 0.612, -0.511 + a, 0.34 + a),
+                            (s * (0.815 - 0.21 * a), -0.217 + a * 0.52, 0.128 + a),
+                            (s * (0.824 - 0.26 * a), 0.121 + a * 0.33, 0.157 + a),
+                            (s * 0.61, 0.538, 0.28 + a * 0.67),
+                        ],
+                        0.105,
+                        color,
+                        [0.33, 0.89, 1, 0.79, 0.09],
+                    )
+            for i in range(4):
+                a = 0.122 * i
                 m.curve(
                     "Quiff",
                     [
                         (-0.25, -0.541, 0.551),
-                        (-0.064, -0.541 + a, 0.799 + a * 0.35),
-                        (0.36, -0.486 + a, 0.703 + a * 0.3),
+                        (-0.064, -0.541 + a, 0.854 + a * 0.35),
+                        (0.36, -0.486 + a, 0.795 + a * 0.3),
                         (0.702, -0.302 + a, 0.421),
                         (0.765, -0.127, 0.358),
                     ],
-                    0.122,
+                    0.137,
                     color,
                     [0.4, 1, 0.92, 0.58, 0.09],
                 )
@@ -215,7 +249,7 @@ def hair(m, b):
             )
 
 
-def sculpt(m, b):
+def sculpt(m, b, closeup=False):
     start = len(m.group.objects)
     skin = b.look["skin"]
     ink = "321C25"
@@ -252,7 +286,7 @@ def sculpt(m, b):
             m.ball("Stud", (s * 0.839, -0.157, -0.478), (0.046,) * 3, "FFD28D")
         x = s * gap
         y = -0.783 * sqrt(1 - (x / 0.808) ** 2)
-        m.ball("Eyes", (x, y, az), (0.082 * eye_size, 0.062, 0.117 * eye_size), ink, 28)
+        m.ball("Eyes", (x, y, az), (0.086 * eye_size, 0.064, 0.124 * eye_size), ink, 28)
         m.ball("Light", (x - 0.019, y - 0.056, az + 0.047), (0.021,) * 3, "FFFEF5", 16)
         if female:
             m.curve(
@@ -311,14 +345,14 @@ def sculpt(m, b):
     if b.look.get("glasses"):
         for s in (-1, 1):
             x = gap * s
-            o = m.ring("Rim", (0, 0, 0), 0.245, 0.024, ink)
-            o.location = (x, -0.865, az)
-            o.rotation_euler.x = pi / 2
+            o = m.ring("Rim", (0, 0, 0), 0.226, 0.023, ink)
+            o.location = (x, -0.813, az)
+            o.rotation_euler = (pi / 2, 0, s * 0.13)
             m.curve(
                 "Temple",
                 [
-                    (x + s * 0.234, -0.858, az + 0.049),
-                    (s * 0.714, -0.554, az + 0.044),
+                    (x + s * 0.222, -0.786, az + 0.049),
+                    (s * 0.759, -0.476, az + 0.044),
                     (s * 0.82, -0.083, -0.115),
                 ],
                 0.019,
@@ -327,13 +361,17 @@ def sculpt(m, b):
         m.curve(
             "Bridge",
             [
-                (-gap + 0.237, -0.865, az + 0.019),
-                (0, -0.901, az + 0.066),
-                (gap - 0.237, -0.865, az + 0.019),
+                (-gap + 0.223, -0.841, az + 0.019),
+                (0, -0.867, az + 0.066),
+                (gap - 0.223, -0.841, az + 0.019),
             ],
             0.019,
             ink,
         )
+    if closeup:
+        from closeup import refine
+
+        refine(m, b, face, start)
     # The crown, not the bun, defines the reference stature.
     shape = Matrix.Diagonal((b.rx, b.r, b.r, 1))
     fit = Matrix.Translation(Vector((0, 0, 1 - b.r))) @ shape

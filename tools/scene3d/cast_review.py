@@ -101,6 +101,9 @@ def publish(out, cast):
                 "yawDegrees",
                 "shoulderJointCm",
                 "kneeGuideCm",
+                "waistCm",
+                "crotchCm",
+                "riseCm",
             ]
         )
         for key, b in cast.items():
@@ -125,17 +128,21 @@ def publish(out, cast):
                     round(b.yaw, 1),
                     round((b.shoulder - 0.018) * cm, 1),
                     round(b.knee * cm, 1),
+                    round(b.waist * cm, 1),
+                    round(b.crotch * cm, 1),
+                    round(b.rise * cm, 1),
                 ]
             )
             pictures = {
                 v: data_uri(out / (key + "-" + v + ".png"))
-                for v in ("front", "angle", "pose", "face")
+                for v in ("front", "angle", "pose", "face", "shoes")
             }
             records.append(
                 {
                     "name": p["name"],
                     "age": p["age"],
                     "height": cm,
+                    "rise": round(b.rise * cm, 1),
                     "refs": p["refs"],
                     "id": key,
                     "style": b.style,

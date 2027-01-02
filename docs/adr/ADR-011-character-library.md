@@ -12,3 +12,8 @@ use metric units and a floor origin. Render front, three-quarter and motion
 checks from the same collection. The stylized conversion, outfit and hairstyle
 overrides are art direction. Ages and stature are design references.
 Keep Buddy V7, existing café shots, application state and lessons unchanged.
+
+Phase 6 keeps the same 13 bones. The waistband and crotch are separate
+authoring landmarks. A single trouser mesh uses normalized weights on Root
+and both legs. Each shoe follows its foot as a unit. Bakery staging solves
+arm targets on separate instances and saves a static scene for visual QA.
