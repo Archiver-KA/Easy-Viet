@@ -4,12 +4,13 @@ import itertools
 from functools import partial
 from math import cos, sin
 
+from mathutils import Matrix, Vector
+
 from articulation import fabric_and_hair
 from closeup import expression, face_keys, role
 from contract import SOURCE, number, read, require, vector
 from exchange import DIRECTIONS, END, GIVE, TAKE, YAW, arms, build, fit_collar
 from gestures import ease, pulse, rotate
-from mathutils import Matrix, Vector
 from rig import SIDES, attach
 from shapes import Model
 
@@ -39,20 +40,7 @@ def validate(plan):
             a < b for a, b in itertools.pairwise(values)
         )
 
-    require({t["speaker"] for t in plan["turns"]} == set(DIRECTIONS), "missing speaker")
-    times = []
-    for turn in plan["turns"]:
-        require(turn["beats"], "missing beats")
-        require(
-            " ".join(w for w, a, b in turn["beats"])
-            == turn["text"].rstrip(".?!").replace(",", ""),
-            "caption mismatch",
-        )
-        for word, a, b in turn["beats"]:
-            require(word.split() == [word], "one syllable per beat")
-            require(ordered((a, b)) and b - a >= 2, "short beat")
-            times.extend((a, b))
-    require(times and ordered(times), "overlapping turns")
+    validate_turns(plan["turns"], DIRECTIONS, ordered)
     for track in plan["actors"].values():
         for k, size in [("look", 4), ("nod", 3)]:
             require(all(len(v) == size and ordered(v) for v in track[k]), k)
@@ -265,3 +253,20 @@ def make(plan):
     scene.frame_set(22)
     scene.cycles.samples = 10
     return scene
+
+
+def validate_turns(turns, actors, ordered):
+    require({t["speaker"] for t in turns} == set(actors), "missing speaker")
+    times = []
+    for turn in turns:
+        require(turn["beats"], "missing beats")
+        require(
+            " ".join(w for w, a, b in turn["beats"])
+            == turn["text"].rstrip(".?!").replace(",", ""),
+            "caption mismatch",
+        )
+        for word, a, b in turn["beats"]:
+            require(word.split() == [word], "one syllable per beat")
+            require(ordered((a, b)) and b - a >= 2, "short beat")
+            times.extend((a, b))
+    require(times and ordered(times), "overlapping turns")

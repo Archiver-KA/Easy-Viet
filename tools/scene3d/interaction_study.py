@@ -6,6 +6,8 @@ from math import cos, radians, sin
 from pathlib import Path
 
 import bpy
+from mathutils import Vector
+
 from articulation import fabric_and_hair
 from closeup import expression, face_keys, role
 from ensemble import camera, setup
@@ -13,7 +15,6 @@ from exchange import fit_collar
 from gestures import pulse, rotate, solve_limb
 from interaction_props import props
 from interactions import FRAMES, RADIUS, SOLO, YAW, desk, give, plans, position
-from mathutils import Vector
 from people import build_person, catalog
 from rig import SIDES
 from shapes import Model
@@ -42,7 +43,7 @@ def wrap(obj, b, s):
     key.value = 1
 
 
-def perform(group, rig, b, kind, poses, d):
+def perform(group, rig, b, kind, poses, d, *, poles=None):
     fabric_and_hair(group, b, walking=False)
     fit_collar(group)
     controls = face_keys(group, b)
@@ -80,7 +81,7 @@ def perform(group, rig, b, kind, poses, d):
                 bones,
                 suffix,
                 g.wrist,
-                Vector((s * 0.55, 0.25, -1)),
+                poles[s] if poles else Vector((s * 0.55, 0.25, -1)),
                 f,
                 ("Upper", "Forearm", "Hand"),
                 g.rot,

@@ -6,11 +6,12 @@ from math import radians
 from pathlib import Path
 
 import bpy
+from mathutils import Matrix, Vector
+from PIL import Image
+
 from contract import BUDDY, LAYERS, STUDIO, load, number, read, require, vector
 from ensemble import setup
-from mathutils import Matrix, Vector
 from people import build_person, catalog
-from PIL import Image
 from render import render_layers
 from room_library import view
 from shapes import Model
@@ -135,7 +136,7 @@ def character(scene, group, spec):
         scene.frame_set(19)
 
 
-def build(folder, name, spec):
+def assemble(folder, spec, *, include_actor=True):
     inventory = read(folder / "inventory.json")
     nodes = placements(spec, inventory)
     scene = setup()
@@ -158,7 +159,8 @@ def build(folder, name, spec):
             inst.parent = instances[n["parent"]]
         inst.matrix_basis = n["local"]
         instances[uid] = inst
-    character(scene, groups["active"], spec["actor"])
+    if include_actor:
+        character(scene, groups["active"], spec["actor"])
     Model(groups["static"]).box(
         "Backdrop", (0, 0, -0.28), (150, 150, 0.10), spec["backdrop"], 0
     )
@@ -179,15 +181,28 @@ def build(folder, name, spec):
             (Vector((0, 0, 0.85)) - lamp.location).to_track_quat("-Z", "Y").to_euler()
         )
         lamp.data.energy = w
+    return scene, groups
+
+
+def save(folder, name, scene):
     scene.render.filepath = "//" + name + ".png"
     bpy.ops.wm.save_as_mainfile(
         filepath=str(folder / (name + ".blend")), compress=True, relative_remap=True
     )
-    return scene, groups
+
+
+def build(folder, name, spec):
+    s, groups = assemble(folder, spec)
+    save(folder, name, s)
+    return s, groups
 
 
 def render(folder, name, spec, draft):
     s, groups = build(folder, name, spec)
+    export(folder, name, spec, draft, s, groups)
+
+
+def export(folder, name, spec, draft, s, groups):
     if draft:
         s.render.resolution_percentage = 40
         s.cycles.samples = 3
