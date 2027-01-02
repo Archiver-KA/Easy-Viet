@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thư viện nhân vật · Easy Viet</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#203d34;--muted:#5b6b61;--paper:#fffdf7;--line:#dcded2}
+body{margin:0;color:var(--ink);background:#f7f5ee;font:15px/1.45 system-ui,sans-serif}
+main{max-width:1240px;padding:30px clamp(15px,4vw,52px);margin:auto}
+header,.line,.options,footer,nav,dialog header{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,footer{justify-content:space-between}
+.logo{display:flex;align-items:center;gap:9px;letter-spacing:.16em;color:#386451;font-weight:800;font-size:12px}
+.logo svg{width:29px;height:29px}
+.logo span{color:#907553;font-weight:600;border-left:1px solid #bebeb0;padding-left:13px;margin-left:4px}
+h1,h2{margin:10px 0 0;font:normal clamp(36px,4vw,52px)/1.14 Georgia,serif;letter-spacing:-.045em}
+h2{font-size:36px;margin:0}
+p{margin:6px 0;color:var(--muted)}
+button,select,a{font:600 14px/1.25 system-ui,sans-serif;cursor:pointer;color:inherit}
+button,select{padding:10px 14px;background:transparent;border:none;border-radius:30px}
+button:hover,select:hover{background:#e6e9dc}
+button[aria-pressed=true]{color:white;background:#285540}
+nav{padding:4px;background:#e9ebdf;border-radius:30px;gap:2px}
+.line{justify-content:space-between;margin:24px 0 18px;padding:12px 0;border-block:1px solid var(--line)}
+.options{gap:2px}
+.options button{font-size:13px;padding:9px 13px}
+.options button[aria-pressed=true]{background:#dce8d3;color:#194930}
+select{border:1px solid #c8cdbe;background:var(--paper);margin-left:6px;font-size:13px;padding:8px}
+label{font-weight:600;font-size:13px;color:var(--muted)}
+#grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px 16px}
+.person{padding:0;text-align:left;border-radius:16px;display:block;min-width:0}
+.person:hover{background:none}
+.person:hover .photo{box-shadow:0 0 0 2px #46755f}
+.photo{position:relative;display:block;overflow:hidden;border-radius:18px;background:var(--color)}
+img{width:100%;display:block;object-fit:contain}
+.photo img{aspect-ratio:1}
+.number{position:absolute;top:10px;left:12px;color:#364c41ad;letter-spacing:.04em;font:600 11px system-ui}
+#grid.full .photo img{aspect-ratio:188/400}
+.meta{display:flex;align-items:baseline;justify-content:space-between;gap:4px;flex-wrap:wrap;padding:9px 3px 0}
+.meta strong{font-size:17px;letter-spacing:-.02em}
+.meta span,.dim{font-size:13px;color:var(--muted);font-weight:450}
+footer{margin-top:24px;padding-top:12px;border-top:1px solid var(--line)}
+#download{color:#1d6549;text-decoration:underline;text-underline-offset:4px}
+dialog{color:var(--ink);border:none;border-radius:24px;background:var(--paper);padding:24px;width:min(820px,95vw);max-height:93dvh}
+dialog::backdrop{background:#162e28a6}
+dialog header{margin-bottom:12px}
+#close{font-size:24px;background:#f0efe7;width:42px;height:42px;padding:0}
+figure{margin:0;min-width:0;text-align:center}
+figcaption{font-size:13px;margin-top:6px;color:var(--muted)}
+#wardrobe,#poses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#poses{grid-template-columns:repeat(6,minmax(0,1fr))}
+#wardrobe img{height:clamp(162px,32vh,295px)}
+figure img{background:var(--color);border-radius:14px}
+h3{font-size:15px;margin:18px 0 10px}
+[hidden]{display:none!important}
+@media(max-width:1000px){#grid{grid-template-columns:repeat(4,minmax(0,1fr))}.line{margin:15px 0}.options{gap:0}}
+@media(max-width:700px){
+ main{padding-top:17px}#grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 10px}
+ .logo{font-size:10px}.logo svg{width:23px;height:23px}
+ .number{display:none}.meta{padding:7px 1px 0;display:grid}.meta strong{font-size:15px}
+ .meta span,.dim,figcaption{font-size:12px}
+ .options{width:100%;display:grid;grid-template-columns:repeat(3,1fr)}
+ .options button{font-size:12px;padding:9px 3px}
+ nav{width:100%}nav button{flex:1}
+ .line{margin:12px 0;gap:8px}
+ p{font-size:13px}.photo{border-radius:12px}
+ #poses{grid-template-columns:repeat(3,1fr)}
+ dialog{padding:14px}
+ #wardrobe img{height:180px}
+}
+</style>
+<main>
+<div class="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#24533d"/><path fill="#eff0cd" d="M15 25Q5 22 6 12Q15 13 15 25M17 25Q15 11 26 8Q27 20 17 25"/><circle fill="#ffc266" cx="13" cy="9" r="3.5"/></svg>EASY VIET <span>STUDIO 3D　/　09</span></div>
+<header>
+<div><h1>Thư viện nhân vật</h1><p>Chọn một nhân vật để xem cả sáu biểu cảm và ba bộ trang phục.</p></div>
+<nav aria-label="Góc xem"><button aria-pressed="true">Chân dung</button><button aria-pressed="false">Toàn thân</button></nav>
+</header>
+<div class="line">
+<div class="options" aria-label="Chọn biểu cảm"></div>
+<span id="scale" class="dim" hidden>11 nhân vật cùng tỉ lệ. Buddy dùng tỉ lệ riêng.</span>
+<label>Trang phục <select></select></label>
+</div>
+<div id="grid"></div>
+<footer><span class="dim" id="description"></span><button id="download">Tải ảnh cả nhóm</button></footer>
+</main>
+<dialog aria-labelledby="person-name">
+<header><div><h2 id="person-name"></h2><p id="detail"></p></div><button id="close" aria-label="Đóng">×</button></header>
+<h3 id="current"></h3><div id="poses"></div>
+<h3>Trang phục</h3><div id="wardrobe"></div>
+</dialog>
+<script type="application/json" id="data">__LIBRARY__</script>
+<script>
+const $=s=>document.querySelector(s);
+const {actors,expressions,wardrobe,images} = JSON.parse($('#data').textContent);
+const palette=['#f4dec9','#d6e7df','#f0e1e1','#f3e6c7','#d9e5e9','#e6e0ee','#f3ddc9','#dce7d0','#dbe9eb','#f2e3cd','#e7e1df','#d9e6d3'];
+const themes=Object.keys(wardrobe);
+let outfit='signature',pose='smile',full=false;
+function add(parent,tag,text,cls){
+ const el=document.createElement(tag);
+ if(text)el.textContent=text;
+ if(cls)el.className=cls;
+ parent.append(el);
+ return el;
+}
+function image(parent,person,theme,id){
+ const name=person.id+'-'+(id?(theme==='signature'?'':theme+'-')+id:theme);
+ const img=add(parent,'img');
+ img.alt='';img.src='data:image/webp;base64,'+images[name];
+}
+function detail(person,index){
+ const dialog=$('dialog');
+ dialog.style.setProperty('--color',palette[index]);
+ $('#person-name').textContent=person.name;
+ $('#detail').textContent=person.age?person.age+' tuổi · '+person.heightCm+' cm · 19 xương':'Trợ lý học tập · Bộ xương Buddy V7';
+ $('#current').textContent='Biểu cảm · '+wardrobe[outfit].label;
+ $('#poses').replaceChildren();
+ $('#wardrobe').replaceChildren();
+ for(const p of expressions){
+   const row=add($('#poses'),'figure');
+   image(row,person,outfit,p.id);
+   add(row,'figcaption',p.label);
+ }
+ for(const theme of themes){
+   const row=add($('#wardrobe'),'figure');
+   image(row,person,theme);
+   add(row,'figcaption',wardrobe[theme].label);
+ }
+ dialog.showModal();
+}
+function draw(){
+ const grid=$('#grid');
+ grid.replaceChildren();
+ grid.classList.toggle('full',full);
+ $('.options').hidden=full;
+ $('#scale').hidden=!full;
+ document.querySelectorAll('nav button').forEach((b,i)=>b.setAttribute('aria-pressed',Boolean(i)===full));
+ document.querySelectorAll('.options button').forEach(b=>b.setAttribute('aria-pressed',b.value===pose));
+ actors.forEach((person,i)=>{
+   const card=add(grid,'button',null,'person');
+   const pic=add(card,'span',null,'photo');
+   pic.style.setProperty('--color',palette[i]);
+   image(pic,person,outfit,full?null:pose);
+   add(pic,'span',String(i+1).padStart(2,'0'),'number');
+   const info=add(card,'span',null,'meta');
+   add(info,'strong',person.name);
+   add(info,'span',person.age?person.age+' tuổi':'Trợ lý');
+   card.onclick=()=>detail(person,i);
+ });
+ $('#description').textContent=full?'Chiều cao là số đo thiết kế. Các mẫu đang mỉm cười.':'Chân dung được căn theo kích thước đầu để đối chiếu nét mặt.';
+}
+for(const p of expressions){
+ const b=add($('.options'),'button',p.label);
+ b.value=p.id;b.onclick=()=>{pose=p.id;draw()};
+}
+themes.forEach(t=>add($('select'),'option',wardrobe[t].label).value=t);
+$('select').onchange=e=>{outfit=e.target.value;draw()};
+document.querySelectorAll('nav button').forEach((b,i)=>b.onclick=()=>{full=!!i;draw()});
+$('#close').onclick=()=>$('dialog').close();
+$('#download').onclick=()=>{
+ const canvas=document.createElement('canvas');
+ const columns=full?6:4;
+ const w=full?230:284,h=full?480:322;
+ canvas.width=columns*w;canvas.height=h*12/columns;
+ const ctx=canvas.getContext('2d');
+ ctx.fillStyle='#f7f5ee';ctx.fillRect(0,0,canvas.width,canvas.height);
+ const imgs=Array.from(document.querySelectorAll('#grid img'));
+ Promise.all(imgs.map(img=>img.decode())).then(()=>{
+  imgs.forEach((img,i)=>{
+    const x=(i%columns)*w,y=Math.floor(i/columns)*h;
+    ctx.fillStyle=palette[i];ctx.fillRect(x+8,y+8,w-16,h-16);
+    const factor=Math.min((w-20)/img.naturalWidth,(h-62)/img.naturalHeight);
+    const width=img.naturalWidth*factor,height=img.naturalHeight*factor;
+    ctx.drawImage(img,x+(w-width)/2,y+h-height-49,width,height);
+    ctx.fillStyle='#224837';ctx.font='600 19px system-ui';ctx.textAlign='center';
+    const a=actors[i];ctx.fillText(a.name+(a.age?' · '+a.age+' tuổi':' · Trợ lý'),x+w/2,y+h-23);
+  });
+  const link=document.createElement('a');
+  link.href=canvas.toDataURL();link.download=outfit+'-'+(full?'body':pose)+'.png';link.click();
+ });
+};
+draw();
+</script>
+</html>
