@@ -56,21 +56,77 @@ def wrist(f, b, d, s):
     return waiting.lerp(contact, reach)
 
 
-def perform(group, rig, b):
-    d = DIRECTIONS[b.person["id"]]
-    fabric_and_hair(group, b, walking=False)
+def fit_collar(group):
     for o in group.objects:
         if role(o) == "Collar":
             o.rotation_euler.x = -0.56
             o.scale = (0.97, 0.49, 0.97)
             o.location.y -= 0.003
             o.location.z -= 0.002
+
+
+def arms(
+    b,
+    bones,
+    fingers,
+    d,
+    local,
+    f,
+    t,
+    *,
+    pointing=0,
+    side=None,
+    point_at=None,
+    point_rotation=None,
+):
+    reach, hold = gesture(t, d)
+    for s, suffix in SIDES.items():
+        target = wrist(t, b, d, s)
+        q = Quaternion((0, 0, 1), d * (pi / 2 - YAW)) @ Quaternion(
+            (1, 0, 0), -pi / 2 + 1.17 * (1 - reach)
+        )
+        amount = pointing if s == side else 0
+        if amount:
+            target = target.lerp(point_at, amount)
+            q = q.slerp(point_rotation, amount)
+        target = (local @ (target - origin(d))) / b.height
+        solve_limb(
+            bones,
+            suffix,
+            target,
+            Vector((s * 0.51, 0.26, -1)),
+            f,
+            ("Upper", "Forearm", "Hand"),
+            q,
+        )
+        rotate(
+            bones["Thumb" + suffix],
+            f,
+            x=-10 * (reach - hold) + (41 + 23 * amount) * (1 - reach),
+        )
+        rotate(bones["Grip" + suffix], f, x=18 * (1 - reach) * (1 - amount))
+    for finger in fingers:
+        curl = finger.data.shape_keys.key_blocks["Curl"]
+        i = finger["digit"]
+        curl.value = (1 - reach) * (0.54 + 0.13 * i) + 0.05 * hold
+        if side is not None and finger.parent_bone == "Grip" + SIDES[side]:
+            curl.value *= 1 - pointing
+            fold = finger.data.shape_keys.key_blocks.get("Fold")
+            if fold:
+                fold.value = pointing
+                fold.keyframe_insert("value", frame=f)
+        curl.keyframe_insert("value", frame=f)
+
+
+def perform(group, rig, b):
+    d = DIRECTIONS[b.person["id"]]
+    fabric_and_hair(group, b, walking=False)
+    fit_collar(group)
     controls = face_keys(group, b)
     fingers = [o for o in group.objects if role(o) == "Finger"]
     bones = rig.pose.bones
     local = Matrix.Rotation(-d * YAW, 3, "Z")
     for f in range(1, END + 1):
-        reach, hold = gesture(f, d)
         delay = 0 if d == 1 else 4
         look = pulse(f, 5 + delay, 27 + delay, 54 + delay)
         smile = 0.2 + 0.36 * pulse(f, 1, 10, 25) + 0.8 * ease(f, 34 + delay, 55 + delay)
@@ -86,34 +142,12 @@ def perform(group, rig, b):
             z=d * (5 - 14 * look),
         )
         expression(controls, b, d, f, look, smile, blink)
-        for s, suffix in SIDES.items():
-            target = (local @ (wrist(f, b, d, s) - origin(d))) / b.height
-            q = Quaternion((0, 0, 1), d * (pi / 2 - YAW)) @ Quaternion(
-                (1, 0, 0), -pi / 2 + 1.17 * (1 - reach)
-            )
-            solve_limb(
-                bones,
-                suffix,
-                target,
-                Vector((s * 0.51, 0.26, -1)),
-                f,
-                ("Upper", "Forearm", "Hand"),
-                q,
-            )
-            rotate(
-                bones["Thumb" + suffix], f, x=-10 * (reach - hold) + 41 * (1 - reach)
-            )
-            rotate(bones["Grip" + suffix], f, x=18 * (1 - reach))
-        for finger in fingers:
-            curl = finger.data.shape_keys.key_blocks["Curl"]
-            i = finger["digit"]
-            curl.value = (1 - reach) * (0.54 + 0.13 * i) + 0.05 * hold
-            curl.keyframe_insert("value", frame=f)
+        arms(b, bones, fingers, d, local, f, f)
     rig.animation_data.action.name = rig.name + " • Bakery"
     group["rigVersion"] = "full-body-v1"
 
 
-def serving(m):
+def serving(m, offset=0):
     start = len(m.group.objects)
     board = m.box(
         "Bamboo", (0, 0, THICKNESS / 2), (2 * HALF, 0.337, THICKNESS), OAK, 0.007
@@ -138,7 +172,7 @@ def serving(m):
         obj.parent = parent
     for f in range(1, END + 1):
         parent.location = tray(f)
-        parent.keyframe_insert("location", frame=f)
+        parent.keyframe_insert("location", frame=f + offset)
     return board
 
 
@@ -204,10 +238,10 @@ def room(m):
     m.rod("Stalk", (0, 1.16, 1.259), (0, 1.16, 1.522), 0.008, IVORY)
 
 
-def build():
+def build(performance=perform, offset=0, end=END):
     scene = setup()
     scene.name = "Bánh mì • Vy & Minh"
-    scene.frame_end = END
+    scene.frame_end = end
     scene.timeline_markers.clear()
     for f, name in [
         (1, "Mời bánh"),
@@ -219,13 +253,13 @@ def build():
     m = Model(scene.collection)
     for key, d in DIRECTIONS.items():
         b = catalog("baker" if key == "vy" else None)[key]
-        group = build_person(scene, b, performance=perform)
+        group = build_person(scene, b, performance=performance)
         m.instance(group, key, origin(d), yaw=d * YAW)
         edit = bpy.data.scenes.new("Edit • " + b.person["name"])
         edit.collection.children.link(group)
-        edit.frame_end = END
+        edit.frame_end = end
         edit.render.fps = 24
-    serving(m)
+    serving(m, offset)
     room(m)
     scene.render.film_transparent = False
     scene.view_settings.exposure = -0.61

@@ -102,7 +102,7 @@ def tailor(group, rig, b):
             obj.location.z -= 0.002
 
 
-def pose_library(group, rig, b, poses):
+def prepare_portrait(group, rig, b):
     fabric_and_hair(group, b, walking=False)
     tailor(group, rig, b)
     age = b.person["age"]
@@ -129,6 +129,10 @@ def pose_library(group, rig, b, poses):
         rotate(rig.pose.bones["Hand" + suffix], 1, z=side * 58)
         rotate(rig.pose.bones["Grip" + suffix], 1, x=14)
         rotate(rig.pose.bones["Thumb" + suffix], 1, x=44)
+
+
+def pose_library(group, rig, b, poses):
+    prepare_portrait(group, rig, b)
     controls = face_keys(group, b)
     mouth = Model(group).ball(
         "Round mouth",
@@ -180,7 +184,7 @@ def markers(scene, poses):
         scene.timeline_markers.new(p["label"], frame=p["frame"])
 
 
-def build(theme, config):
+def build(theme, config, performance=None):
     scene = setup()
     scene.name = "Easy Viet • " + config["wardrobe"][theme]["label"]
     poses = config["expressions"]
@@ -188,7 +192,9 @@ def build(theme, config):
     bodies = catalog(config["wardrobe"][theme]["preset"])
     for i, (key, b) in enumerate(bodies.items()):
         group = build_person(
-            scene, b, performance=lambda g, r, b: pose_library(g, r, b, poses)
+            scene,
+            b,
+            performance=performance or (lambda g, r, b: pose_library(g, r, b, poses)),
         )
         group["theme"] = theme
         item = Model(scene.collection).instance(
