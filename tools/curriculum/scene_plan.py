@@ -5,11 +5,14 @@ import csv
 import io
 import json
 import re
-from base64 import b64encode
 from collections import defaultdict
 from copy import deepcopy
 from pathlib import Path
 from tempfile import TemporaryDirectory
+
+from studio_plan.backlot import brief, changes, production
+from studio_plan.review import review_page
+from studio_plan.starter import starter
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / "content/sources"
@@ -415,58 +418,26 @@ def build():
     )
 
 
-def review_page(docs, reports):
-    plans = load(SOURCE / "13c_scene_cast.json")
-    shots = {(s["node"], s["session"]): s for s in reports["sessions.csv"]}
-    photos = {
-        a["id"]: b64encode(
-            (ASSETS / "reference/seated-v1" / (a["id"] + ".png")).read_bytes()
-        ).decode()
-        for a in reports["cast.csv"]
-    }
-    lessons = []
-    for k, d in docs.items():
-        sessions = []
-        for session in d["sessions"]:
-            sid = session["id"]
-            shot = shots[k, sid]
-            sessions.append(
-                dict(
-                    **shot,
-                    goal=session["learningOutcome"],
-                    aside=plans[k].get("sessions", {}).get(sid, {}).get("aside", []),
-                    slides=[
-                        {"id": s["id"], "title": s["titleVi"], "lines": s["dialogue"]}
-                        for s in session["slides"]
-                    ],
-                )
-            )
-        lessons.append(dict(**d["node"], sessions=sessions, prompt=plans[k]["prompt"]))
-    payload = json.dumps(
-        {
-            "lessons": lessons,
-            "cast": reports["cast.csv"],
-            "props": reports["props.csv"],
-            "photos": photos,
-        },
-        ensure_ascii=False,
-        separators=(",", ":"),
-    ).replace("<", r"\u003c")
-    return (
-        Path(__file__)
-        .with_name("scene_review.html")
-        .read_text()
-        .replace("/*DATA*/", payload)
-    )
-
-
-def export(folder, docs, files, reports):
+def export(folder, docs, files, reports, plan=None):
     check(not folder.exists(), "choose a new export folder")
     folder.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=folder.parent) as tmp:
         path = Path(tmp)
+        plan = plan or production(docs, reports)
+        (path / "studio.json").write_text(
+            json.dumps(plan, ensure_ascii=False, indent=2) + "\n", encoding="utf8"
+        )
+        (path / "changes.csv").write_text(
+            csv_text(list(changes(plan))), encoding="utf-8-sig"
+        )
+        (path / "STUDIO.md").write_bytes(
+            Path(__file__).with_name("STUDIO.md").read_bytes()
+        )
         (path / "nodes").mkdir()
-        (path / "index.html").write_text(review_page(docs, reports), encoding="utf8")
+        (path / "index.html").write_text(
+            review_page(docs, reports, plan, load(SOURCE / "13c_scene_cast.json")),
+            encoding="utf8",
+        )
         (path / "SCENES.md").write_bytes(
             Path(__file__).with_name("SCENES.md").read_bytes()
         )
@@ -503,12 +474,37 @@ if __name__ == "__main__":
         type=Path,
         help="New folder for standalone drafts and production tables",
     )
+    parser.add_argument(
+        "--brief", help="Actor, stage, scene, room part, prop, or node[/P001]"
+    )
+    parser.add_argument(
+        "--starter",
+        type=Path,
+        help="With --brief node[/P001], write a new Blender room batch for individual scale checks",
+    )
     args = parser.parse_args()
+    if args.starter and not args.brief:
+        parser.error("--starter needs --brief node[/P001]")
     docs, files, reports = build()
+    plan = production(docs, reports)
+    if args.brief and (args.sync or args.out):
+        parser.error("--brief cannot be combined with --sync or --out")
+    if args.brief:
+        try:
+            task = brief(plan, reports, args.brief)
+            if args.starter:
+                config = starter(task)
+                with args.starter.open("x", encoding="utf8") as out:
+                    json.dump(config, out, ensure_ascii=False, indent=2)
+                    out.write("\n")
+            print(json.dumps(task, ensure_ascii=False, indent=2))
+        except (ValueError, OSError) as exc:
+            parser.error(str(exc))
+        raise SystemExit
     for path, text in files.items():
         if args.sync:
             path.write_text(text, encoding="utf8")
         check(path.read_text(encoding="utf8") == text, f"stale {path.name}, run --sync")
     if args.out:
-        export(args.out, docs, files, reports)
+        export(args.out, docs, files, reports, plan)
     print(len(docs), "nodes", {f: len(r) for f, r in reports.items()})

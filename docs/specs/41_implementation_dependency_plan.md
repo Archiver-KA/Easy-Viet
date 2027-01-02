@@ -110,3 +110,7 @@ two-person visit separate. Application and release gates remain unchanged.
 
 The 3D syllabus adaptation uses ADR-022 for offline casting and prop planning.
 Reviewed lesson files, vocabulary, TTS, runtime and publication gates stay separate.
+
+ADR-023 joins the offline cast and syllabus to proposed reusable film sets.
+Studio derives task briefs, prop changes and solo scale checks from existing
+sources. Production dressing and review remain open. App gates are unchanged.

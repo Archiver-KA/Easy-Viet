@@ -1,5 +1,7 @@
 # Studio 3D dùng chung cho Easy Viet và Buddy
 
+[Easy Viet Studio · Bàn giao phim trường](../curriculum/STUDIO.md) chỉ cách tra một phiên, tái sử dụng vật phẩm và xuất lô thử Blender.
+
 [Giai đoạn 16 · Tư thế ngồi](SEATED.md) dựng hàng loạt 11 nhân vật với bốn động tác theo kích thước bàn ghế và vị trí đạo cụ.
 
 [Giai đoạn 16 · Vy đặt tách trà](VISIT.md#vy-đặt-tách-trà) đối chiếu chuyển động hai khuỷu tay ở cùng góc máy.

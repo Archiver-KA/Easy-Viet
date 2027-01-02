@@ -11,3 +11,7 @@ Read docs/workspace-layout.md for source ownership and package boundaries. Keep 
 - No unapproved roles, features, permissions, dependencies or schema changes. Exact versions and committed lockfile required before implementation.
 - Require invariant tests and ADR for architecture changes. Preserve curriculum and vocabulary unless explicitly authorized.
 - Use a separate branch and PR; do not merge automatically. During documentation synchronization, mark incomplete contracts and unexecuted tests accurately.
+
+For offline Studio tasks, start with `tools/curriculum/STUDIO.md` and
+`python -B tools/curriculum/scene_plan.py --brief <id>` for a single task.
+Read the relevant source module instead of generated HTML with embedded images.

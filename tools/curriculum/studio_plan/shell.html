@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="vi">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Easy Viet Studio · Bản thảo 3D</title>
+  <style>
+    /*STYLE*/
+  </style>
+  <body class="ev">
+    <header>
+      <div class="brand">Easy Viet <span>Studio</span></div>
+      <nav aria-label="Studio">
+        <button id="people">Nhân vật</button>
+        <button id="sets">Phim trường</button>
+        <button id="lessons">Bài học</button>
+        <button id="assets">Đạo cụ</button>
+      </nav>
+      <button id="theme" class="icon"></button>
+    </header>
+    <main>
+      <section id="peopleView">
+        <div class="bar">
+          <h1>Nhân vật</h1>
+          <span id="total" role="status"></span>
+          <label class="find"
+            ><input type="search" id="person" aria-label="Tìm nhân vật" placeholder="Tìm nhân vật"
+          /></label>
+          <select id="age" aria-label="Lọc tuổi">
+            <option value="">Mọi độ tuổi</option>
+          </select>
+        </div>
+        <div class="gallery">
+          <div id="grid"></div>
+          <article id="profile">
+            <div id="stage">
+              <button class="icon" id="zoom" aria-label="Phóng lớn ảnh"></button>
+              <img id="figure" alt="" />
+              <div class="switch">
+                <button id="standing">Đứng</button><button id="seated">Ngồi</button>
+              </div>
+            </div>
+            <div aria-live="polite">
+              <h2 id="name"></h2>
+              <div id="metrics"></div>
+            </div>
+            <div id="stats"></div>
+            <button class="primary" id="showLessons">Xem bài học</button>
+          </article>
+        </div>
+      </section>
+      <section id="setsView" hidden>
+        <div class="bar">
+          <h1>Phim trường</h1>
+          <select id="lot" aria-label="Chọn phim trường"></select>
+        </div>
+        <div class="columns">
+          <article>
+            <h2 id="roomName"></h2>
+            <div id="room"></div>
+            <div class="switch">
+              <button id="day">Ban ngày</button><button id="night">Ban đêm</button>
+            </div>
+            <p id="reference"></p>
+            <h3>Bộ khung đề xuất</h3>
+            <div id="kitParts"></div>
+          </article>
+          <article>
+            <h2 id="schedule"></h2>
+            <p>
+              Lịch dựng đề xuất. So sánh đạo cụ của mỗi bài với bài ngay trước trên cùng phim
+              trường.
+            </p>
+            <div id="takes"></div>
+          </article>
+        </div>
+      </section>
+      <section id="lessonsView" hidden>
+        <div class="bar">
+          <h1>Bài học</h1>
+          <button id="clear" hidden></button>
+          <select id="topic" aria-label="Bài học"></select
+          ><select id="session" aria-label="Phiên"></select>
+        </div>
+        <div class="columns">
+          <article id="scene"></article>
+          <aside>
+            <article id="script"></article>
+            <article id="kit"></article>
+          </aside>
+        </div>
+      </section>
+      <section id="assetsView" hidden>
+        <div class="bar">
+          <h1>Đạo cụ</h1>
+          <span id="count" role="status"></span>
+          <label class="find"
+            ><input
+              type="search"
+              id="search"
+              aria-label="Tìm đạo cụ"
+              placeholder="Tên hoặc mã đạo cụ"
+          /></label>
+          <select id="status" aria-label="Nguồn mẫu">
+            <option value="">Mọi nguồn</option>
+            <option value="sample">Có mẫu đối chiếu</option>
+            <option value="todo">Cần tra kho</option>
+          </select>
+        </div>
+        <div id="results"></div>
+      </section>
+      <footer>
+        Bản thảo 3D · Ảnh dùng để đối chiếu tỉ lệ. Trang phục, đạo cụ và dàn cảnh cần được duyệt
+        theo từng bài.
+      </footer>
+    </main>
+    <dialog aria-label="Xem ảnh nhân vật">
+      <button class="icon" id="close" aria-label="Đóng"></button><img alt="" />
+      <div id="fit"></div>
+    </dialog>
+    <script>
+      "use strict";
+      const data=/*DATA*/;
+      /*SCRIPT*/
+    </script>
+  </body>
+</html>
