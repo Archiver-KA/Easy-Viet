@@ -1,5 +1,7 @@
 # Studio 3D dùng chung cho Easy Viet và Buddy
 
+[Giai đoạn 16 · Tư thế ngồi](SEATED.md) dựng hàng loạt 11 nhân vật với bốn động tác theo kích thước bàn ghế và vị trí đạo cụ.
+
 [Giai đoạn 16 · Vy đặt tách trà](VISIT.md#vy-đặt-tách-trà) đối chiếu chuyển động hai khuỷu tay ở cùng góc máy.
 
 [Giai đoạn 15 · Hẹn bên hồ](VISIT.md) ghép hai nhân vật, cử chỉ và hội thoại trong quán trà ven hồ.

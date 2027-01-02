@@ -3,7 +3,7 @@
 from math import cos, sin, tau
 
 from bakery import plant
-from interactions import BOOK, KEYSTEP, RADIUS, WIDTH, desk
+from interactions import ANCHOR, BOOK, KEYSTEP, RADIUS, WIDTH, desk
 from shapes import Model
 from studio import link
 
@@ -32,8 +32,8 @@ def group(m, start, name):
 
 
 def tea(m, z):
-    m.cyl("Coaster", (0, -0.207, z + 0.002), 0.046, 0.004, OAK)
-    m.ring("Edge", (0, -0.207, z + 0.004), 0.041, 0.0009, CREAM)
+    m.cyl("Coaster", (0, -ANCHOR["tea"], z + 0.002), 0.046, 0.004, OAK)
+    m.ring("Edge", (0, -ANCHOR["tea"], z + 0.004), 0.041, 0.0009, CREAM)
     start = len(m.group.objects)
     r = RADIUS
     m.lathe(
@@ -68,7 +68,7 @@ def tea(m, z):
 
 
 def sticks(m, z):
-    y = -0.215
+    y = -ANCHOR["sticks"]
     m.lathe(
         "Porcelain",
         (0, y, z),
@@ -155,7 +155,7 @@ def jacket(m, x, y, z, w, h):
 
 def read_book(m, z):
     x = -WIDTH / 2
-    y = -0.22
+    y = -ANCHOR["read"]
     m.box("Back cover", (x, y, z + 0.001), (WIDTH, 0.13, 0.002), TEAL)
     m.box("Paper", (x, y, z + 0.004), (WIDTH - 0.003, 0.124, 0.004), CREAM, 0.002)
     for i in range(5):
@@ -176,7 +176,7 @@ def read_book(m, z):
 
 
 def keyboard(m, z):
-    y = -0.212
+    y = -ANCHOR["type"]
     m.box("Keyboard", (0, y, z + 0.004), (0.21, 0.074, 0.008), INK, 0.004)
     for row in range(-2, 3):
         for col in range(-8, 8):
