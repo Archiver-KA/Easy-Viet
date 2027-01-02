@@ -136,14 +136,17 @@ def drink(b, f, height):
     return pose
 
 
-def fit_tea_sleeves(group, b):
-    """Taper the host's knit sleeves toward the cuffs, leaving the elbow full."""
+def fit_tea_sleeves(group, b, *, seated=False, cuff_limit=None):
+    """Taper towards the wrist in rest space, leaving the elbow full."""
+    taper = 0.45 if seated else 0.435
+    if cuff_limit:
+        taper = max(taper, 1 - cuff_limit / b.arm_r)
     for obj in group.objects:
         if role(obj) == "Wrist rib":
             # The rib is a tube along its own Z axis. Keep its length.
             obj.scale.x *= 0.63
             obj.scale.y *= 0.63
-        elif role(obj) == "Flexible sleeve":
+        elif role(obj) == "Flexible sleeve" or (seated and role(obj) == "Flexible arm"):
             # Work in rest space before the armature bends the fabric.
             side = next(
                 s
@@ -155,7 +158,7 @@ def fit_tea_sleeves(group, b):
             for v in obj.data.vertices:
                 t = (v.co - elbow).dot(axis) / axis.length_squared
                 center = elbow + t * axis
-                v.co = v.co.lerp(center, 0.435 * ease(t, 0.05, 0.62))
+                v.co = v.co.lerp(center, taper * ease(t, 0.05, 0.62))
 
 
 def perform(group, rig, b, plan):
