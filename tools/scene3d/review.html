@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>Easy Viet · Gặp nhau ở Sài Gòn</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#163d34;background:#f7f4ea;font-family:system-ui,sans-serif}
+main{width:min(1060px, 94vw, 125vh);margin:0 auto;padding:24px 0}
+header,nav,footer,.brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{justify-content:space-between;margin-bottom:18px}
+.brand{font-weight:800;letter-spacing:-.7px;font-size:21px}
+.brand svg{width:38px}
+small{font-weight:700;letter-spacing:1.4px;color:#a0472b;font-size:12px}
+h1{font-size:clamp(24px,3.2vw,39px);letter-spacing:-1.1px;line-height:1.2;margin:7px 0 18px}
+nav{gap:3px;background:#ece9dd;border-radius:24px;padding:4px}
+button{cursor:pointer;border:0;font:inherit;font-weight:650;font-size:14px;color:inherit;background:transparent;border-radius:22px;padding:10px 18px;min-height:42px}
+button:hover{background:#fff8e5}
+button:focus-visible{outline:3px solid #cc4a21;outline-offset:2px}
+button[aria-pressed=true]{background:#165448;color:white}
+figure{margin:0;border-radius:23px;position:relative;overflow:hidden;isolation:isolate;background:#dae2d4;aspect-ratio:16/9}
+figure img{position:absolute;display:block;pointer-events:none;width:108%;left:-4%;top:-6.888889%;height:113.777778%}
+#closeup{inset:0;width:100%;height:100%;object-fit:cover}
+[hidden]{display:none!important}
+.pin{position:absolute;transform:translate(-50%,-50%);padding:0;display:grid;place-items:center;width:44px;height:44px}
+.pin span{display:grid;place-items:center;background:#fff9e9;color:#144239;border:2px solid white;font-size:13px;border-radius:50%;width:26px;height:26px;box-shadow:0 2px 12px #301e164d}
+.pin:hover,.pin[aria-pressed=true]{background:#ffffff55}
+.pin:hover span,.pin[aria-pressed=true] span{color:white;background:#bd4326}
+#toggle{position:absolute;top:12px;right:12px;background:#fffff2e8;color:#164d43;min-height:36px;font-size:12px;padding:8px 14px}
+footer{margin:16px 0;justify-content:center;gap:7px}
+footer button{border:1px solid #d7d6c8;background:#fffdf4}
+#note{margin:12px 0 0;min-height:60px;text-align:center;line-height:1.6;font-size:17px}
+@media(max-width:650px){main{padding:16px 0;width:94vw}header{gap:20px}nav{width:100%;justify-content:space-between}nav button{padding:6px 9px;font-size:13px;flex:1;white-space:nowrap}footer button{padding:8px 12px;font-size:13px}figure{border-radius:14px}#toggle{right:6px;top:6px;padding:5px 9px;min-height:30px}.pin{width:29px;min-height:29px;height:29px}.pin span{width:17px;height:17px;font-size:10px;border-width:1px}}
+</style>
+<main>
+<header>
+<div class="brand"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect width="40" height="40" rx="13" fill="#155448"/><path d="M8 16h20v5a9 9 0 0 1-9 9h-2a9 9 0 0 1-9-9Z" fill="#ffefc7"/><path d="M28 18q10 0 2 7h-4M16 12q-3-3 0-5m6 5q-3-3 0-5" stroke="#ffbd52" stroke-width="2.3" stroke-linecap="round"/></svg>Easy Viet</div>
+<nav aria-label="Góc nhìn"><button>Toàn cảnh</button><button>Lời chào</button><button>Bàn cà phê</button></nav>
+</header>
+<small>SÀI GÒN &nbsp; / &nbsp; A1</small>
+<h1>Lần đầu gặp cô Lan</h1>
+<figure aria-label="Cô Lan và Alex chào nhau trước quán cà phê vỉa hè">
+<img alt="" src="@static@"><img alt="" src="@active@"><img alt="" src="@front@">
+<img id="closeup" alt="" hidden>
+<div id="pins"></div><button id="toggle">Ẩn điểm</button>
+</figure>
+<footer aria-label="Chọn nhân vật hoặc đồ vật"></footer>
+<p id="note" aria-live="polite"></p>
+</main>
+<script>
+const {objects, dialogue, photos}=@data@;
+const nav=[...document.querySelectorAll('nav button')], pins=document.querySelector('#pins'),
+toggle=document.querySelector('#toggle'), info=document.querySelector('#note'),
+footer=document.querySelector('footer'), detail=document.querySelector('#closeup');
+let mode=0;
+const coffee=['prop_caphe_suada','prop_phin_filter'];
+function pick(id){
+ const obj=objects.find(o=>o.id===id), line=dialogue.find(d=>d.speakerId===id);
+ info.textContent=line?obj.label+' — “'+line.textVi+'”':({
+ prop_table:'Bàn · Cà phê sữa đá và phin cà phê ở trên bàn.',
+ prop_chair:'Ghế · Chiếc ghế ở bên phải bàn.',
+ prop_caphe_suada:'Cà phê sữa đá · Ly bên trái có đá và ống hút.',
+ prop_phin_filter:'Phin cà phê · Chiếc phin đặt trên ly bên phải.'
+ })[id];
+ for(const b of document.querySelectorAll('button[data-id]')) b.setAttribute('aria-pressed',b.dataset.id===id);
+}
+function button(o,text,parent){
+ const b=document.createElement('button');
+ b.dataset.id=o.id;b.setAttribute('aria-label',o.label);
+ b.onclick=()=>pick(o.id);
+ const span=document.createElement('span');span.textContent=text;b.append(span);parent.append(b);
+ return b;
+}
+function view(index){
+ mode=index;
+ nav.forEach((b,i)=>b.setAttribute('aria-pressed',i===mode));
+ pins.replaceChildren();footer.replaceChildren();
+ detail.hidden=!mode;
+ toggle.hidden=!!mode;
+ if(mode){
+   detail.src=photos[index-1];
+   detail.alt=mode===1?'Cô Lan và Alex vẫy tay chào nhau':'Ly cà phê sữa đá và phin cà phê';
+ }
+ const ids=mode===0?['co_lan','alex','prop_table','prop_chair']:mode===1?dialogue.map(d=>d.speakerId):coffee;
+ ids.forEach((id,i)=>{
+   const o=objects.find(obj=>obj.id===id);
+   button(o,(i+1)+'  '+o.label,footer);
+   if(!mode){
+     const b=button(o,i+1,pins); b.className='pin';
+     b.style.left=o.xy[0]/8+'%';b.style.top=o.xy[1]/4.5+'%';
+   }
+ });
+ if(!mode) info.textContent='Chọn người hoặc đồ vật để khám phá quán cà phê.';
+ else pick(ids[0]);
+}
+toggle.onclick=()=>{pins.hidden=!pins.hidden;toggle.textContent=pins.hidden?'Hiện điểm':'Ẩn điểm'};
+nav.forEach((b,i)=>b.onclick=()=>view(i));
+
+view(0);
+</script>
+</html>

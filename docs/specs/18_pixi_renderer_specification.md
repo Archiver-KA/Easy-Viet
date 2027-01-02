@@ -43,7 +43,7 @@ Keep the scene world under a single camera/world root. Keep screen-space overlay
 
 ## 4. Asset strategy
 
-SVG remains the authored source of truth. The build pipeline sanitizes and validates SVG, then emits a manifest and, where beneficial, scale-appropriate raster textures. Keep characters modular when outfit/expression changes are required. Avoid rasterizing text, critical line/shape details, or content that must scale beyond the validated texture resolution.
+New scene artwork uses offline Blender renders under ADR-008. SVG remains the source for retained vectors. The build pipeline sanitizes and validates SVG, then emits a manifest and, where beneficial, scale-appropriate raster textures. Keep characters modular when outfit/expression changes are required. Avoid rasterizing text, critical line/shape details, or content that must scale beyond the validated texture resolution.
 
 Texture cache identity follows document 25: asset ID, version, content hash and variant (including rasterization scale). Private assets remain user scoped. Shared textures use reference counting or an equivalent ownership mechanism. A scene disposal releases only resources it owns; it must not destroy shared cached resources still referenced by another scene.
 

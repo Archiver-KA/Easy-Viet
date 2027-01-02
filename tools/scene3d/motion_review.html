@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Easy Viet · Chuyển động nhân vật</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#253931;background:#f6f1e8;font:16px/1.5 system-ui,sans-serif}
+main{width:min(1090px,100%);padding:clamp(12px,4vw,44px);margin:auto}
+header,nav,footer,.controls,.steps{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header,footer{flex-wrap:wrap}
+small{font-weight:750;font-size:12px;letter-spacing:.15em;color:#934c30}
+h1{font-size:clamp(25px,3.3vw,39px);letter-spacing:-.04em;margin:0;line-height:1.24}
+h2{font-size:24px;letter-spacing:-.025em;line-height:1.25;margin:3px 0 10px}
+p{margin:0;color:#59645d}
+nav{background:#e8dfd2;padding:4px;border-radius:26px}
+button,select{font:inherit;color:inherit;font-size:14px;border:0;border-radius:24px;font-weight:650;cursor:pointer;background:transparent;padding:11px 16px}
+button[aria-pressed=true],#play{color:white;background:#225944}
+#play{min-width:84px}
+section{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(250px,1fr);gap:24px;align-items:center;background:#fffdf8;margin:22px 0 14px;border-radius:25px;box-shadow:0 4px 20px #5c3b1410;padding:14px}
+article{padding:0 12px}
+video{display:block;background:#f4e4ca;aspect-ratio:4/3;border-radius:16px;width:100%}
+.controls{margin:12px 0 0}
+input{flex:1;min-width:36px;accent-color:#245946;cursor:pointer}
+select{background:#f3ede3;padding:10px}
+output{font-size:14px;min-width:66px;text-align:center;font-variant-numeric:tabular-nums}
+.steps{flex-wrap:wrap;margin:15px 0;justify-content:start}
+.steps button{border-radius:10px;background:#f3eee4;font-size:13px;padding:8px 11px}
+.steps button:hover,select:hover{background:#e6ddcb}
+footer{padding:0 6px;font-size:13px;color:#58645c}
+a{font-weight:650;color:#225944;text-underline-offset:3px}
+@media(max-width:760px){
+section{grid-template-columns:100%;gap:14px;padding:10px;margin-top:14px}
+header{gap:16px}article{padding:0 5px}button,select{font-size:13px;padding:10px 12px}
+.steps{margin:12px 0}.controls{gap:4px}p{font-size:14px}nav{width:100%}nav button{flex:1}h2{font-size:21px}
+}
+</style>
+<main>
+<header>
+<div><small>EASY VIET　/　STUDIO 3D</small><h1>Chuyển động nhân vật</h1></div>
+<nav aria-label="Chọn cảnh"><button data-id="0" aria-pressed="true">Vy nâng cốc</button><button data-id="1" aria-pressed="false">Minh bước đi</button></nav>
+</header>
+<section>
+<div>
+<video muted playsinline loop preload="auto" aria-label="Cảnh thử chuyển động"></video>
+<div class="controls">
+<button id="play">Phát</button>
+<input type="range" min="0" max="47" value="0" aria-label="Khung hình">
+<output></output>
+<select aria-label="Tốc độ"><option value="0.25">0,25×</option><option value="0.5">0,5×</option><option value="1" selected>1×</option></select>
+</div></div>
+<article>
+<small id="frame"></small>
+<h2></h2>
+<p></p>
+<div class="steps" aria-label="Các mốc động tác"></div>
+<a id="still">Xem ảnh gốc</a>
+</article>
+</section>
+<footer><span>24 khung hình/giây　·　19 xương　·　Giai đoạn 7</span><span id="time"></span></footer>
+</main>
+<script>
+const shots=[
+  {id:'vy-tea',start:61,title:'Hai tay giữ cốc',text:'Theo dõi khoảng cách giữa lòng bàn tay và thành cốc khi Vy nâng cốc lên rồi đặt xuống. Quan sát khuỷu tay và hai bàn chân khi Vy ngồi.',steps:[[0,'Trên bàn'],[13,'Nâng lên'],[26,'Giữ cốc'],[46,'Đặt xuống']]},
+  {id:'minh-walk',start:1,title:'Chân trụ và bước chuyển',text:'So vị trí đế giày với các đường ghép sàn khi Minh chuyển trọng lượng. Giảm tốc độ để xem đầu gối gập và cánh tay đối diện đưa về trước.',steps:[[0,'Chạm đất'],[7,'Chuyển trụ'],[12,'Đổi chân'],[19,'Chân vung']]}
+];
+const q=s=>document.querySelector(s), video=q('video'), slider=q('input'), play=q('#play'),speed=q('select');
+let shot;
+function label(n){
+  slider.value=n;
+  q('output').textContent=(n+1)+' / 48';
+  q('#time').textContent='Khung Blender '+(shot.start+n);
+}
+function seek(n){
+  video.pause();
+  video.currentTime=(Number(n)+.1)/24;
+  label(Number(n));
+}
+function select(i){
+  video.pause();play.textContent='Phát';shot=shots[i];label(0);
+  document.querySelectorAll('nav button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+  q('#frame').textContent='CẢNH 0'+(i+1)+'　/　02';
+  q('h2').textContent=shot.title;
+  q('p').textContent=shot.text;
+  q('#still').href=shot.id+'.png';
+  q('.steps').replaceChildren(...shot.steps.map(([n,title])=>{
+    const b=document.createElement('button');b.textContent=title;b.onclick=()=>seek(n);return b
+  }));
+  video.src=shot.id+'.mp4';video.defaultPlaybackRate=video.playbackRate=Number(speed.value);
+}
+function update(){
+  if(!video.paused)label(Math.min(47,Math.floor(video.currentTime*24)));
+  if(!video.paused)requestAnimationFrame(update);
+}
+play.onclick=()=>video.paused?video.play():video.pause();
+video.onplay=()=>{play.textContent='Dừng';update()};
+video.onpause=()=>play.textContent='Phát';
+video.onerror=()=>{video.controls=true;q('#time').textContent='Hãy mở trang trong thư mục đã giải nén.'};
+slider.oninput=()=>seek(slider.value);
+speed.onchange=()=>video.playbackRate=Number(speed.value);
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>select(Number(b.dataset.id)));
+select(0);
+</script>
+</html>

@@ -1,5 +1,7 @@
 # Hệ thống Khuôn mẫu Nhân vật Vector (Modular Character Rig System)
 
+> [ADR-008](../adr/ADR-008-shared-3d-authoring.md) governs new scenes, props and characters. The vector rules below apply only to retained vector assets.
+
 Tài liệu quy chuẩn cấu trúc nhân vật hoạt hình vector cho dự án Easy Viet, cho phép **1 file/component SVG duy nhất** hiển thị được cả **Toàn thân (Full-body)** lẫn **Chân dung (Portrait)**, thay đổi linh hoạt **độ tuổi, nghề nghiệp** và **6 biểu cảm** theo đúng style lineless của `05_design_style_guide.md`.
 
 ## 1. Quy chuẩn Khung hình & Tọa độ (`viewBox` Camera System)

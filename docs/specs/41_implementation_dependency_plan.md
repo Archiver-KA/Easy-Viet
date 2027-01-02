@@ -47,3 +47,63 @@ The web kit shows a repeated option only once. Any additional affected slide
 fails the consistency test. The separate heuristic audit in tool 34 flagged
 14 repeated prompt occurrences, 54 repeated distractor occurrences and 43
 absolute-word pairs for editorial review. These counts can overlap.
+
+ADR-008 authorizes phase 1 offline 3D standards, calibration and export only.
+Runtime schema, camera limits, renderer selection and release gates remain open.
+
+Phase 2 extends ADR-008 to the offline Sài Gòn sidewalk café, its characters,
+reusable objects and a local visual review of the first FREE greeting. The
+review tool has no app state or navigation authority. Publication remains gated.
+
+Phase 3 covers an offline Blender rig and a local web trial of the first
+FREE café greeting under ADR-009. Existing release and platform gates remain.
+
+Phase 4 extends the local trial to reusable motion, a handoff and Vietnamese
+mouth cues under ADR-010. Production TTS and publication remain gated by 35.
+
+Phase 5 adds an offline character library and wardrobe to the authoring
+workflow in ADR-011. Runtime, publication and voice gates remain unchanged.
+
+Phase 6 refines the offline cast, clothing fit, footwear and a single-frame
+bakery study under ADR-011. No changes to lessons, runtime or release gates.
+
+Phase 7 adds separate offline full-body takes and contact checks under
+ADR-012. The original café hierarchy and application gates stay in place.
+
+Phase 8 adds an offline two-person bakery exchange and close-up expression
+study under ADR-013. The release, platform and voice gates remain unchanged.
+
+Phase 9 extends offline visual review to 11 human models and a separate
+Buddy V7 copy under ADR-014. No changes to runtime or publication gates.
+
+Phase 10 adds a silent, timed bakery dialogue and a shared facial performance
+study for the human cast under ADR-015. Existing runtime, voice, content and
+publication gates remain unchanged.
+
+Phase 11 adds five offline prop interactions and a portable Blender prop
+library under ADR-016. The application, Buddy V7 rig, authored lessons
+and release gates remain unchanged.
+
+Phase 12 compares an offline classroom render with three registered
+layers, WebP sizes and optional motion under ADR-017. Application camera,
+scene lifecycle, lessons, voice and publication gates remain unchanged.
+
+Phase 13 adds linked Blender assets, metric support surfaces and two
+offline room layouts under ADR-018. Runtime, Buddy source, curriculum,
+voice and release gates remain unchanged.
+
+Phase 14 adds configurable offline room batches and registered day/night
+comparisons under ADR-019. Existing runtime, Buddy source, lesson, voice
+and release gates remain unchanged.
+
+Phase 15 combines two full-body tracks, seated prop contact and timed
+dialogue in a linked offline room under ADR-020. Runtime, Buddy source,
+curriculum, speech and release gates remain unchanged.
+
+Phase 16 refines the seated host's elbow motion and sleeve clearance
+under ADR-020, with frame-matched offline comparison against phase 15.
+The rig, prop track, application and release gates remain unchanged.
+
+Phase 16 also adapts the four seated solo interactions to metric furniture
+and prop locations across the offline cast under ADR-021. Keep the authored
+two-person visit separate. Application and release gates remain unchanged.

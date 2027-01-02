@@ -17,6 +17,7 @@ This pnpm monorepo gives web, mobile, lesson authoring and asset production one 
 | `content/lessons/nodes/`, `content/lessons/reviews/` | Authoring JSON and independent pedagogy approvals tied to JSON SHA-256. |
 | `content/manifests/`, `assets/manifests/` | Generated versioned indexes when production begins; no placeholder URLs. |
 | `assets/source/`, `assets/reference/` | Canonical editable visuals and reference art. |
+| `tools/scene3d/` | Offline Blender calibration and raster export under ADR-008. |
 | `tools/curriculum/`, `tools/tts/` | Offline validators, coverage, quiz audit and NVIDIA TTS inventory. |
 | `docs/specs/`, `docs/adr/` | Architecture contracts and decisions. |
 

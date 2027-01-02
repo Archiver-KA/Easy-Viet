@@ -1,5 +1,7 @@
 # Quy trình Sản xuất SVG & Bộ Prompt Khóa Phong Cách (SOP)
 
+> [ADR-008](../adr/ADR-008-shared-3d-authoring.md) governs new scenes, props and characters. The vector rules below apply only to retained vector assets.
+
 Tài liệu hướng dẫn quy trình chuẩn (Standard Operating Procedure) để sản xuất toàn bộ tài sản Vector cho 50 Nodes trong `content/sources/07_Master_Curriculum_Nodes_A1_to_C2.csv`, khóa chặt theo phong cách ảnh mẫu `assets/reference/sampleimage.png` và các mã màu trong `05_design_style_guide.md`.
 
 ## 1. Phân luồng Sản xuất Theo Loại Asset (`asset_strategy`)
@@ -64,4 +66,4 @@ Dùng cho công cụ tạo ảnh (Flux / Midjourney / Imagen) trước khi đưa
 
 ## Cross-platform documentation draft — audited for merge; implementation gates open
 
-SVG remains canonical; generated textures and authored overscan/depth/focus metadata must conform to 17/19/37. Overscan does not extend hotspot bounds.
+SVG remains canonical for retained vectors; generated textures and authored overscan/depth/focus metadata must conform to 17/19/37. Overscan does not extend hotspot bounds.
