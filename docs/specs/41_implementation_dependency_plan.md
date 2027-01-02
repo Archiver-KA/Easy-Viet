@@ -87,3 +87,7 @@ and release gates remain unchanged.
 Phase 12 compares an offline classroom render with three registered
 layers, WebP sizes and optional motion under ADR-017. Application camera,
 scene lifecycle, lessons, voice and publication gates remain unchanged.
+
+Phase 13 adds linked Blender assets, metric support surfaces and two
+offline room layouts under ADR-018. Runtime, Buddy source, curriculum,
+voice and release gates remain unchanged.
