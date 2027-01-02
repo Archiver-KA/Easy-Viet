@@ -13,7 +13,7 @@ This pnpm monorepo gives web, mobile, lesson authoring and asset production one 
 | `packages/platform-ports/` | Interfaces injected by app-local adapters. |
 | `packages/db/` | Server-only Prisma code and migrations, never imported into mobile. |
 | `packages/asset-compiler/` | Build-time SVG validation and asset-manifest generation. |
-| `content/sources/` | Single source for the curriculum matrix, master nodes, full syllabus and vocabulary catalog. |
+| `content/sources/` | Single source for the curriculum matrix, master nodes, full syllabus, 3D casting (13c), prop briefs (13d) and vocabulary catalog. |
 | `content/lessons/nodes/`, `content/lessons/reviews/` | Authoring JSON and independent pedagogy approvals tied to JSON SHA-256. |
 | `content/manifests/`, `assets/manifests/` | Generated versioned indexes when production begins; no placeholder URLs. |
 | `assets/source/`, `assets/reference/` | Canonical editable visuals and reference art. |
@@ -39,3 +39,7 @@ Run `pnpm check:content` after changing any source or lesson. It checks quotas, 
 | `Vietslide/Character/` | `assets/source/characters/` |
 
 The moved JSON and source CSV bytes are unchanged. Review records and documentation commands now point to the new paths. The workspace lockfile now pins the web backend dependencies listed in document 39. The mobile toolchain is still gated.
+
+## 3D authoring drafts
+
+[Scene planning](../tools/curriculum/SCENES.md) derives the visual fields of 04 and 13b and exports unreviewed drafts outside the reviewed lesson tree. Run `python tools/curriculum/scene_plan.py` after editing the casting plan. Keep the exported drafts outside content/lessons and release manifests.

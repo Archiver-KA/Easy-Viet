@@ -7,6 +7,7 @@ This repository uses one pnpm workspace for the web backend, mobile shell, share
 | Area | Source of truth |
 |---|---|
 | Curriculum targets and vocabulary | `content/sources/` |
+| 3D lesson drafts and prop planning | [Syllabus](content/sources/13b_curriculum_syllabus_full.md) and [export guide](tools/curriculum/SCENES.md) |
 | Authored lessons and pedagogy reviews | `content/lessons/` |
 | Web API and UI | `apps/web/` (Next.js Route Handlers own the backend) |
 | iOS and Android shell | `apps/mobile/` (Vite/Capacitor) |

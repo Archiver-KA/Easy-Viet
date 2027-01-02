@@ -107,3 +107,6 @@ The rig, prop track, application and release gates remain unchanged.
 Phase 16 also adapts the four seated solo interactions to metric furniture
 and prop locations across the offline cast under ADR-021. Keep the authored
 two-person visit separate. Application and release gates remain unchanged.
+
+The 3D syllabus adaptation uses ADR-022 for offline casting and prop planning.
+Reviewed lesson files, vocabulary, TTS, runtime and publication gates stay separate.
