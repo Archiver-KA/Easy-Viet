@@ -87,3 +87,23 @@ and release gates remain unchanged.
 Phase 12 compares an offline classroom render with three registered
 layers, WebP sizes and optional motion under ADR-017. Application camera,
 scene lifecycle, lessons, voice and publication gates remain unchanged.
+
+Phase 13 adds linked Blender assets, metric support surfaces and two
+offline room layouts under ADR-018. Runtime, Buddy source, curriculum,
+voice and release gates remain unchanged.
+
+Phase 14 adds configurable offline room batches and registered day/night
+comparisons under ADR-019. Existing runtime, Buddy source, lesson, voice
+and release gates remain unchanged.
+
+Phase 15 combines two full-body tracks, seated prop contact and timed
+dialogue in a linked offline room under ADR-020. Runtime, Buddy source,
+curriculum, speech and release gates remain unchanged.
+
+Phase 16 refines the seated host's elbow motion and sleeve clearance
+under ADR-020, with frame-matched offline comparison against phase 15.
+The rig, prop track, application and release gates remain unchanged.
+
+Phase 16 also adapts the four seated solo interactions to metric furniture
+and prop locations across the offline cast under ADR-021. Keep the authored
+two-person visit separate. Application and release gates remain unchanged.
