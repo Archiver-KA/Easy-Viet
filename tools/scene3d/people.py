@@ -227,7 +227,11 @@ def animate(group, rig):
     rig.animation_data.action.name = rig.name + " • wave / nod / T"
 
 
-def build_person(scene, b, *, articulated=False):
+def build_person(scene, b, *, articulated=False, performance=None):
+    if performance:
+        from closeup import hand
+
+        articulated = True
     p = b.person
     group = bpy.data.collections.new("EV." + p["id"])
     scene.collection.children.link(group)
@@ -248,7 +252,7 @@ def build_person(scene, b, *, articulated=False):
                     parent = "Thumb" + bone[-2:]
             attach(obj, rig, parent)
 
-    part("Head", sculpt)
+    part("Head", sculpt, bool(performance))
     part("Spine", shirt)
     trousers(m, b, rig)
     for s, suffix in SIDES.items():
@@ -259,7 +263,7 @@ def build_person(scene, b, *, articulated=False):
 
             sleeve(m, b, rig, s, suffix)
         for section in ("Hand",) if articulated else ("Upper", "Forearm", "Hand"):
-            part(section + suffix, arm, s, section)
+            part(section + suffix, hand if performance else arm, s, section)
     for color in b.colors:
         mat = bpy.data.materials.get("Clay " + color)
         if mat and not mat.node_tree.nodes.get("Fine fibre"):
@@ -278,7 +282,9 @@ def build_person(scene, b, *, articulated=False):
             bump.inputs["Distance"].default_value = 0.00068
             mat.node_tree.links.new(noise.outputs["Fac"], bump.inputs["Height"])
             mat.node_tree.links.new(bump.outputs["Normal"], shader.inputs["Normal"])
-    if articulated:
+    if performance:
+        performance(group, rig, b)
+    elif articulated:
         from articulation import choreograph
 
         choreograph(group, rig, b)

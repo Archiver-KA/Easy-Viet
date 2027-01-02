@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "palettes": {
+    "ochre": {
+      "plaster": "F7BD5F",
+      "panel": "6A9894",
+      "trim": "245865",
+      "cloth": "BD4730",
+      "seat": "EBAE51",
+      "wood": "874B33",
+      "roof": "AB4129",
+      "base": "F2C999"
+    },
+    "iris": {
+      "plaster": "DBD7FF",
+      "panel": "AC9BD5",
+      "trim": "574E83",
+      "cloth": "9E84C9",
+      "seat": "E791AC",
+      "wood": "9F6558",
+      "roof": "655886",
+      "base": "E2DBF8"
+    },
+    "jade": {
+      "plaster": "FAE6B1",
+      "panel": "96BDA0",
+      "trim": "245D56",
+      "cloth": "558D71",
+      "seat": "EE9A59",
+      "wood": "97552E",
+      "roof": "276357",
+      "base": "CEE9CE"
+    }
+  },
+  "lights": {
+    "day": {
+      "sky": "9CDEF1",
+      "horizon": "63ABA5",
+      "world": "C7D7F1",
+      "power": [
+        650,
+        440,
+        300
+      ],
+      "tint": [
+        "FFE2B9",
+        "F3F3FF",
+        "FFDBB1"
+      ],
+      "lamp": 0,
+      "stars": false
+    },
+    "night": {
+      "sky": "233671",
+      "horizon": "384F87",
+      "world": "536FBA",
+      "power": [
+        130,
+        205,
+        155
+      ],
+      "tint": [
+        "789BFF",
+        "B2B7FF",
+        "727CFF"
+      ],
+      "lamp": 53,
+      "stars": true
+    }
+  },
+  "sets": {
+    "pages": {
+      "title": "Hiệu sách phố Hội",
+      "layout": "bookshop",
+      "architecture": "tiles",
+      "palette": "ochre",
+      "actor": {
+        "id": "hanh",
+        "at": [
+          1.145,
+          0.746,
+          0
+        ],
+        "yaw": 26
+      },
+      "remove": [
+        "pot",
+        "stationery"
+      ],
+      "add": [
+        {
+          "id": "lamp_b",
+          "asset": "lantern",
+          "on": "west",
+          "at": [
+            -1.54,
+            0,
+            2.48
+          ]
+        },
+        {
+          "id": "pos_plant",
+          "asset": "plant",
+          "on": "desk",
+          "at": [
+            -0.512,
+            0.018,
+            0
+          ]
+        },
+        {
+          "id": "table_pencils",
+          "asset": "pencils",
+          "on": "tea",
+          "at": [
+            0.16,
+            0.13,
+            0
+          ]
+        }
+      ]
+    },
+    "attic": {
+      "title": "Gác nhỏ ngắm sao",
+      "layout": "buddy",
+      "architecture": "gable",
+      "palette": "iris",
+      "actor": {
+        "id": "buddy",
+        "at": [
+          -0.27,
+          -0.46,
+          0.013
+        ],
+        "yaw": 18
+      },
+      "remove": [
+        "lantern",
+        "flowers"
+      ],
+      "add": [
+        {
+          "id": "lamp",
+          "asset": "lantern",
+          "on": "north",
+          "at": [
+            -1.075,
+            0,
+            2.51
+          ]
+        },
+        {
+          "id": "pot",
+          "asset": "plant",
+          "on": "ledge",
+          "at": [
+            -0.516,
+            0.015,
+            0
+          ]
+        }
+      ]
+    },
+    "lotus": {
+      "title": "Quán trà ven hồ",
+      "layout": "terrace",
+      "architecture": "pavilion",
+      "palette": "jade",
+      "actor": {
+        "id": "minh",
+        "at": [
+          0.712,
+          0.421,
+          0
+        ],
+        "yaw": 25
+      },
+      "remove": [],
+      "add": [
+        {
+          "id": "a",
+          "asset": "lantern",
+          "on": "north",
+          "at": [
+            1.36,
+            0,
+            2.51
+          ]
+        },
+        {
+          "id": "b",
+          "asset": "lantern",
+          "on": "north",
+          "at": [
+            -1.33,
+            0,
+            2.51
+          ]
+        },
+        {
+          "id": "c",
+          "asset": "lantern",
+          "on": "west",
+          "at": [
+            -1.36,
+            0,
+            2.51
+          ]
+        },
+        {
+          "id": "bench",
+          "asset": "bench",
+          "at": [
+            -1.47,
+            0.35,
+            0
+          ],
+          "yaw": 90
+        },
+        {
+          "id": "tea",
+          "asset": "table",
+          "at": [
+            -0.582,
+            0.451,
+            0
+          ]
+        },
+        {
+          "id": "vase",
+          "asset": "flowers",
+          "on": "tea",
+          "at": [
+            0.04,
+            0.116,
+            0
+          ]
+        },
+        {
+          "id": "tea_a",
+          "asset": "mug",
+          "on": "tea",
+          "at": [
+            -0.203,
+            -0.078,
+            0
+          ]
+        },
+        {
+          "id": "tea_b",
+          "asset": "mug",
+          "on": "tea",
+          "at": [
+            0.213,
+            -0.089,
+            0
+          ]
+        },
+        {
+          "id": "seat",
+          "asset": "stool",
+          "at": [
+            -0.51,
+            -0.321,
+            0
+          ]
+        },
+        {
+          "id": "seat_b",
+          "asset": "stool",
+          "at": [
+            -0.423,
+            1.186,
+            0
+          ]
+        },
+        {
+          "id": "low",
+          "asset": "table",
+          "at": [
+            1.047,
+            -1.006,
+            0
+          ],
+          "layer": "front"
+        },
+        {
+          "id": "pot",
+          "asset": "plant",
+          "on": "low",
+          "at": [
+            0.16,
+            0.11,
+            0
+          ]
+        },
+        {
+          "id": "cup",
+          "asset": "mug",
+          "on": "low",
+          "at": [
+            -0.154,
+            -0.104,
+            0
+          ]
+        },
+        {
+          "id": "seat_c",
+          "asset": "stool",
+          "at": [
+            0.281,
+            -1.175,
+            0
+          ],
+          "layer": "front"
+        },
+        {
+          "id": "seat_d",
+          "asset": "stool",
+          "at": [
+            1.524,
+            -0.377,
+            0
+          ],
+          "layer": "front"
+        }
+      ]
+    }
+  },
+  "render": [
+    {
+      "set": "lotus",
+      "lights": [
+        "day",
+        "night"
+      ]
+    },
+    {
+      "set": "attic",
+      "lights": [
+        "day",
+        "night"
+      ]
+    },
+    {
+      "set": "pages",
+      "lights": [
+        "day",
+        "night"
+      ]
+    }
+  ]
+}

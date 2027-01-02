@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "room": "lotus-day",
+  "fps": 24,
+  "frames": 144,
+  "tableHeight": 0.71,
+  "seats": {
+    "vy": {"at": [-0.643, 0.356, 0], "yaw": 61},
+    "minh": {"at": [0.756, 0.382, 0], "yaw": -61}
+  },
+  "turns": [
+    {"speaker":"minh", "text":"Chào Vy!", "beats":[["Chào",6,16],["Vy",18,28]]},
+    {"speaker":"vy", "text":"Minh ngồi đi.", "beats":[["Minh",34,43],["ngồi",45,55],["đi",57,66]]},
+    {"speaker":"minh", "text":"Cảm ơn Vy.", "beats":[["Cảm",73,82],["ơn",84,93],["Vy",95,105]]}
+  ]
+}

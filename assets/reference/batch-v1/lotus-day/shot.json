@@ -1,0 +1,375 @@
+{
+  "id": "lotus-day",
+  "spec": {
+    "title": "Quán trà ven hồ",
+    "layout": "terrace",
+    "architecture": "pavilion",
+    "palette": "jade",
+    "actor": {
+      "id": "minh",
+      "at": [
+        0.712,
+        0.421,
+        0
+      ],
+      "yaw": 25
+    },
+    "remove": [],
+    "add": [
+      {
+        "id": "a",
+        "asset": "lantern",
+        "on": "north",
+        "at": [
+          1.36,
+          0,
+          2.51
+        ]
+      },
+      {
+        "id": "b",
+        "asset": "lantern",
+        "on": "north",
+        "at": [
+          -1.33,
+          0,
+          2.51
+        ]
+      },
+      {
+        "id": "c",
+        "asset": "lantern",
+        "on": "west",
+        "at": [
+          -1.36,
+          0,
+          2.51
+        ]
+      },
+      {
+        "id": "bench",
+        "asset": "bench",
+        "at": [
+          -1.47,
+          0.35,
+          0
+        ],
+        "yaw": 90
+      },
+      {
+        "id": "tea",
+        "asset": "table",
+        "at": [
+          -0.582,
+          0.451,
+          0
+        ]
+      },
+      {
+        "id": "vase",
+        "asset": "flowers",
+        "on": "tea",
+        "at": [
+          0.04,
+          0.116,
+          0
+        ]
+      },
+      {
+        "id": "tea_a",
+        "asset": "mug",
+        "on": "tea",
+        "at": [
+          -0.203,
+          -0.078,
+          0
+        ]
+      },
+      {
+        "id": "tea_b",
+        "asset": "mug",
+        "on": "tea",
+        "at": [
+          0.213,
+          -0.089,
+          0
+        ]
+      },
+      {
+        "id": "seat",
+        "asset": "stool",
+        "at": [
+          -0.51,
+          -0.321,
+          0
+        ]
+      },
+      {
+        "id": "seat_b",
+        "asset": "stool",
+        "at": [
+          -0.423,
+          1.186,
+          0
+        ]
+      },
+      {
+        "id": "low",
+        "asset": "table",
+        "at": [
+          1.047,
+          -1.006,
+          0
+        ],
+        "layer": "front"
+      },
+      {
+        "id": "pot",
+        "asset": "plant",
+        "on": "low",
+        "at": [
+          0.16,
+          0.11,
+          0
+        ]
+      },
+      {
+        "id": "cup",
+        "asset": "mug",
+        "on": "low",
+        "at": [
+          -0.154,
+          -0.104,
+          0
+        ]
+      },
+      {
+        "id": "seat_c",
+        "asset": "stool",
+        "at": [
+          0.281,
+          -1.175,
+          0
+        ],
+        "layer": "front"
+      },
+      {
+        "id": "seat_d",
+        "asset": "stool",
+        "at": [
+          1.524,
+          -0.377,
+          0
+        ],
+        "layer": "front"
+      }
+    ],
+    "items": [
+      {
+        "id": "base",
+        "asset": "floor"
+      },
+      {
+        "id": "west",
+        "asset": "wall",
+        "at": [
+          -1.85,
+          0,
+          0
+        ],
+        "yaw": 90
+      },
+      {
+        "id": "north",
+        "asset": "wall",
+        "at": [
+          0,
+          1.85,
+          0
+        ]
+      },
+      {
+        "id": "a",
+        "asset": "lantern",
+        "on": "north",
+        "at": [
+          1.36,
+          0,
+          2.51
+        ]
+      },
+      {
+        "id": "b",
+        "asset": "lantern",
+        "on": "north",
+        "at": [
+          -1.33,
+          0,
+          2.51
+        ]
+      },
+      {
+        "id": "c",
+        "asset": "lantern",
+        "on": "west",
+        "at": [
+          -1.36,
+          0,
+          2.51
+        ]
+      },
+      {
+        "id": "bench",
+        "asset": "bench",
+        "at": [
+          -1.47,
+          0.35,
+          0
+        ],
+        "yaw": 90
+      },
+      {
+        "id": "tea",
+        "asset": "table",
+        "at": [
+          -0.582,
+          0.451,
+          0
+        ]
+      },
+      {
+        "id": "vase",
+        "asset": "flowers",
+        "on": "tea",
+        "at": [
+          0.04,
+          0.116,
+          0
+        ]
+      },
+      {
+        "id": "tea_a",
+        "asset": "mug",
+        "on": "tea",
+        "at": [
+          -0.203,
+          -0.078,
+          0
+        ]
+      },
+      {
+        "id": "tea_b",
+        "asset": "mug",
+        "on": "tea",
+        "at": [
+          0.213,
+          -0.089,
+          0
+        ]
+      },
+      {
+        "id": "seat",
+        "asset": "stool",
+        "at": [
+          -0.51,
+          -0.321,
+          0
+        ]
+      },
+      {
+        "id": "seat_b",
+        "asset": "stool",
+        "at": [
+          -0.423,
+          1.186,
+          0
+        ]
+      },
+      {
+        "id": "low",
+        "asset": "table",
+        "at": [
+          1.047,
+          -1.006,
+          0
+        ],
+        "layer": "front"
+      },
+      {
+        "id": "pot",
+        "asset": "plant",
+        "on": "low",
+        "at": [
+          0.16,
+          0.11,
+          0
+        ]
+      },
+      {
+        "id": "cup",
+        "asset": "mug",
+        "on": "low",
+        "at": [
+          -0.154,
+          -0.104,
+          0
+        ]
+      },
+      {
+        "id": "seat_c",
+        "asset": "stool",
+        "at": [
+          0.281,
+          -1.175,
+          0
+        ],
+        "layer": "front"
+      },
+      {
+        "id": "seat_d",
+        "asset": "stool",
+        "at": [
+          1.524,
+          -0.377,
+          0
+        ],
+        "layer": "front"
+      }
+    ],
+    "colors": {
+      "plaster": "FAE6B1",
+      "panel": "96BDA0",
+      "trim": "245D56",
+      "cloth": "558D71",
+      "seat": "EE9A59",
+      "wood": "97552E",
+      "roof": "276357",
+      "base": "CEE9CE"
+    },
+    "set": "lotus",
+    "time": "day",
+    "light": {
+      "sky": "9CDEF1",
+      "horizon": "63ABA5",
+      "world": "C7D7F1",
+      "power": [
+        650,
+        440,
+        300
+      ],
+      "tint": [
+        "FFE2B9",
+        "F3F3FF",
+        "FFDBB1"
+      ],
+      "lamp": 0,
+      "stars": false
+    },
+    "backdrop": "CEE9CE"
+  },
+  "webp": {
+    "static": 65716,
+    "active": 9830,
+    "front": 12094
+  }
+}
