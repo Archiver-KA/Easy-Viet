@@ -1,0 +1,1902 @@
+{
+  "node_sg_l1_cafe_intro": {
+    "scene": "scene_sg_sidewalk_cafe",
+    "setting": "Quán cà phê vỉa hè Sài Gòn. Hạnh kéo ghế mời khách, Minh dừng bên bàn.",
+    "cast": {
+      "alex": "minh",
+      "co_lan": "hanh"
+    },
+    "address": "cô – cháu",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Cháu chào cô ạ. Cháu là Minh."
+      },
+      {
+        "speakerId": "hanh",
+        "textVi": "Chào cháu. Cháu ngồi đây nhé."
+      }
+    ],
+    "focus": {
+      "Chào cô/chị/anh": "prop_chair",
+      "Hỏi thăm và giới thiệu": "prop_table",
+      "Xin nhờ giúp đỡ": "prop_chair",
+      "Cảm ơn, xin lỗi và tạm biệt": "prop_street_sign"
+    },
+    "also": [
+      "prop_menu"
+    ],
+    "names": {
+      "Cô Lan": "Cô Hạnh",
+      "cô Lan": "cô Hạnh",
+      "cô lan": "cô Hạnh",
+      "chị Mai": "chị Vy",
+      "Chị Mai": "Chị Vy",
+      "người bán lớn tuổi": "chủ quán cà phê"
+    },
+    "sessions": {
+      "P002": {
+        "extras": {
+          "vy": "chị Vy, khách quen"
+        }
+      }
+    }
+  },
+  "node_sg_l2_order_coffee": {
+    "scene": "scene_coffee_closeup",
+    "setting": "Cùng quán, chuyển sang thực đơn trên bàn. Hạnh nhắc lại đơn trước khi thêm đá.",
+    "cast": {
+      "alex": "minh",
+      "co_lan": "hanh"
+    },
+    "address": "cô – cháu",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Cô ơi, cho cháu một ly cà phê sữa đá, ít đá ạ."
+      },
+      {
+        "speakerId": "hanh",
+        "textVi": "Một ly ít đá. Cháu uống ở đây hay mang đi?"
+      }
+    ],
+    "focus": {
+      "Tên đồ uống": "prop_menu",
+      "Đơn vị đếm ly/cốc": "prop_caphe_suada",
+      "Đường, đá và khẩu vị": "prop_ice",
+      "Gọi món và xác nhận đơn": "prop_menu"
+    },
+    "also": [
+      "prop_table",
+      "prop_chair"
+    ],
+    "names": {
+      "Cô Lan": "Cô Hạnh",
+      "cô Lan": "cô Hạnh",
+      "cô lan": "cô Hạnh",
+      "Chào Lan": "Chào cô Hạnh"
+    }
+  },
+  "node_sg_l2_pay_bill": {
+    "scene": "scene_cafe_counter",
+    "setting": "Quầy tính tiền của quán. Đặt tiền nhận và tiền thối ở hai bên hóa đơn.",
+    "cast": {
+      "alex": "minh",
+      "co_lan": "hanh"
+    },
+    "address": "cô – em",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Em đưa cô năm mươi nghìn đồng."
+      },
+      {
+        "speakerId": "hanh",
+        "textVi": "Hai món ba mươi nghìn. Cô thối lại em hai mươi nghìn nhé."
+      }
+    ],
+    "focus": {
+      "Đọc giá tiền": "prop_receipt",
+      "Tiền mặt và mệnh giá": "prop_money_50k",
+      "Hóa đơn và tiền thối": "prop_receipt",
+      "Thanh toán, xác nhận sai lệch": "prop_money_20k"
+    },
+    "also": [
+      "prop_counter"
+    ],
+    "names": {
+      "Cô Lan": "Cô Hạnh",
+      "cô Lan": "cô Hạnh",
+      "cô lan": "cô Hạnh"
+    },
+    "sessions": {
+      "P005": {
+        "cast": {
+          "co_lan": "vy"
+        },
+        "names": {
+          "Cô Lan": "Chị Vy",
+          "cô Lan": "chị Vy"
+        },
+        "address": "chị – em",
+        "focus": "prop_receipt",
+        "setting": "Cùng quầy tính tiền, chị Vy nhận ca. Minh chỉ vào dòng giảm giá trên biên lai."
+      },
+      "P002": {
+        "focus": "prop_money_50k"
+      },
+      "P004": {
+        "focus": "prop_money_20k"
+      }
+    },
+    "repeatFrom": "S01"
+  },
+  "node_sg_l3_phin_brew": {
+    "scene": "scene_phin_brewing",
+    "setting": "Bàn pha chế sau quầy. Hạnh nhấc nắp phin để Minh nhìn rõ lớp cà phê.",
+    "cast": {
+      "co_lan": "hanh",
+      "alex": "minh"
+    },
+    "address": "cô – cháu",
+    "prompt": [
+      {
+        "speakerId": "hanh",
+        "textVi": "Cháu đặt phin lên ly rồi mới rót nước nhé."
+      },
+      {
+        "speakerId": "minh",
+        "textVi": "Dạ, cháu rót một ít trước để ủ cà phê, đúng không cô?"
+      }
+    ],
+    "focus": {
+      "Dụng cụ và nguyên liệu": "prop_phin_filter",
+      "Động tác chuẩn bị": "prop_scale",
+      "Trình tự pha": "prop_kettle",
+      "Điều chỉnh hương vị và giải thích": "prop_condensed_milk"
+    },
+    "also": [
+      "prop_table",
+      "prop_coffee_beans"
+    ],
+    "names": {
+      "Cô Lan": "Cô Hạnh",
+      "cô Lan": "cô Hạnh",
+      "cô lan": "cô Hạnh"
+    }
+  },
+  "node_tn_l4_coffee_farm": {
+    "scene": "scene_taynguyen_farm",
+    "setting": "Vườn cà phê Tây Nguyên. Phúc tách hai mẫu quả ở cùng một cành để Minh so sánh.",
+    "cast": {
+      "alex": "minh",
+      "bac_nong_dan": "phuc"
+    },
+    "address": "bác – cháu",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Bác ơi, sao mình không hái hết một lượt ạ?"
+      },
+      {
+        "speakerId": "phuc",
+        "textVi": "Cháu nhìn chùm này xem, vẫn còn quả xanh bên cạnh quả chín."
+      }
+    ],
+    "focus": {
+      "Cảnh quan và mùa vụ": "prop_coffee_tree",
+      "Trồng, chăm sóc và thu hoạch": "prop_basket",
+      "Lời kể người làm nghề": "prop_coffee_beans",
+      "So sánh điều kiện sản xuất": "prop_scale"
+    },
+    "also": [
+      "prop_notes"
+    ]
+  },
+  "node_hn_l1_old_quarter": {
+    "scene": "scene_hn_old_quarter",
+    "setting": "Ngã phố cổ Hà Nội. Hai người làm quen bên biển phố, xích lô đỗ phía sau.",
+    "cast": {
+      "alex": "minh",
+      "anh_hung": "son"
+    },
+    "address": "tôi – bạn",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Tôi là Minh. Bạn sống ở Hà Nội à?"
+      },
+      {
+        "speakerId": "son",
+        "textVi": "Ừ, tôi là Sơn. Bạn mới đến đây à?"
+      }
+    ],
+    "focus": {
+      "Chào hỏi người lạ": "prop_street_sign",
+      "Tên và quốc tịch": "prop_cyclo",
+      "Nơi ở và nơi đến": "prop_map",
+      "Hỏi lại thông tin cá nhân": "prop_street_sign"
+    },
+    "names": {
+      "Hùng": "Sơn"
+    }
+  },
+  "node_hn_l2_order_pho": {
+    "scene": "scene_pho_stall",
+    "setting": "Quán phở Hà Nội. Vy đối chiếu lời gọi món với tô phở, để đũa và chanh bên cạnh.",
+    "cast": {
+      "alex": "minh",
+      "ba_ban_pho": "vy"
+    },
+    "address": "chị – em",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Chị ơi, cho em một tô phở bò chín, không hành ạ."
+      },
+      {
+        "speakerId": "vy",
+        "textVi": "Một tô bò chín, không hành nhé."
+      }
+    ],
+    "focus": {
+      "Nhận diện thực đơn": "prop_menu",
+      "Bát/tô và loại phở": "prop_pho_bowl",
+      "Gia vị, thêm/bớt": "prop_lime",
+      "Xác nhận món ăn": "prop_chopsticks"
+    },
+    "also": [
+      "prop_table",
+      "prop_chair"
+    ]
+  },
+  "node_hn_l2_direction": {
+    "scene": "scene_hoan_kiem_map",
+    "setting": "Bên Hồ Gươm. Sơn xoay bản đồ cùng hướng với đường trước mặt Minh.",
+    "cast": {
+      "alex": "minh",
+      "anh_hung": "son"
+    },
+    "address": "anh – em khi hỏi đường",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Anh cho em hỏi, đến đèn đỏ thì rẽ bên nào ạ?"
+      },
+      {
+        "speakerId": "son",
+        "textVi": "Em rẽ phải, rồi đi thẳng đến hồ."
+      }
+    ],
+    "focus": {
+      "Địa điểm thường gặp": "prop_map",
+      "Vị trí tương đối": "prop_compass",
+      "Rẽ và đi thẳng": "prop_traffic_light",
+      "Xác nhận chỉ đường": "prop_map"
+    },
+    "names": {
+      "Hùng": "Sơn"
+    }
+  },
+  "node_hn_l3_local_market": {
+    "scene": "scene_hn_market",
+    "setting": "Sạp chợ Hà Nội. Hạnh đặt rau bán theo mớ cạnh giỏ hàng bán theo cân.",
+    "cast": {
+      "alex": "minh",
+      "co_tieu_thuong": "hanh"
+    },
+    "address": "cô – cháu",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Cô ơi, rau này bán theo mớ hay theo cân ạ?"
+      },
+      {
+        "speakerId": "hanh",
+        "textVi": "Theo mớ cháu ạ. Cháu lấy mấy mớ?"
+      }
+    ],
+    "focus": {
+      "Hàng hóa và lượng": "prop_herbs",
+      "Chất lượng, lựa chọn": "prop_meat_basket",
+      "So sánh và trả giá": "prop_scale",
+      "Kết thúc thỏa thuận": "prop_money_20k"
+    },
+    "also": [
+      "prop_basket"
+    ]
+  },
+  "node_hn_l4_craft_village": {
+    "scene": "scene_craft_village",
+    "setting": "Xưởng bánh phở. Liên hướng dẫn Minh đối chiếu khay gạo, cối xay và nồi tráng.",
+    "cast": {
+      "nghe_nhan": "lien",
+      "alex": "minh"
+    },
+    "address": "bác – cháu",
+    "prompt": [
+      {
+        "speakerId": "lien",
+        "textVi": "Bác ngâm gạo trước khi xay."
+      },
+      {
+        "speakerId": "minh",
+        "textVi": "Nếu bột đặc quá thì bánh có bị dày không ạ?"
+      }
+    ],
+    "focus": {
+      "Nguyên liệu và dụng cụ": "prop_rice_mill",
+      "Các công đoạn": "prop_steamer",
+      "Điều kiện chất lượng": "prop_rice_sheet",
+      "Truyền nghề và thay đổi sản xuất": "prop_rice_mill"
+    },
+    "also": [
+      "prop_scale"
+    ]
+  },
+  "node_ha_l1_ancient_town": {
+    "scene": "scene_hoian_river",
+    "setting": "Bến sông Hội An. Vy chỉ lối đi bộ, Minh xin phép trước khi giơ máy ảnh.",
+    "cast": {
+      "alex": "minh",
+      "chi_mai": "vy"
+    },
+    "address": "chị – em",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Chị ơi, em chụp ảnh ở đây được không ạ?"
+      },
+      {
+        "speakerId": "vy",
+        "textVi": "Được em ạ. Đứng bên này sẽ thấy cả dãy đèn lồng."
+      }
+    ],
+    "focus": {
+      "Chào trong dịch vụ": "prop_boat",
+      "Hỏi thăm": "prop_map",
+      "Cảm thán và sở thích": "prop_lantern",
+      "Xin chụp ảnh hoặc giúp đỡ": "prop_camera"
+    },
+    "also": [
+      "prop_street_sign"
+    ],
+    "names": {
+      "Chi Mai": "Chị Vy",
+      "chị Mai": "chị Vy",
+      "Chị Mai": "Chị Vy"
+    }
+  },
+  "node_ha_l2_tailor_shop": {
+    "scene": "scene_tailor_shop",
+    "setting": "Tiệm may phố Hội. Vy đặt hai mẫu vải cạnh áo dài và đánh dấu chiều dài tay áo.",
+    "cast": {
+      "alex": "minh",
+      "chi_mai": "vy"
+    },
+    "address": "chị – em",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Chị sửa tay áo ngắn hơn một chút được không ạ?"
+      },
+      {
+        "speakerId": "vy",
+        "textVi": "Được, em thử lại để chị đo nhé."
+      }
+    ],
+    "focus": {
+      "Màu sắc và kiểu dáng": "prop_fabric",
+      "Kích cỡ và số đo": "prop_measuring_tape",
+      "Thử, chỉnh sửa": "prop_aodai",
+      "Hẹn nhận và xác nhận": "prop_calendar"
+    },
+    "also": [
+      "prop_receipt"
+    ]
+  },
+  "node_ha_l2_food_caolau": {
+    "scene": "scene_hoian_eatery",
+    "setting": "Quán ăn phố Hội. Vy chỉ vào hai tô mẫu, để phần rau và bánh tráng riêng.",
+    "cast": {
+      "alex": "minh",
+      "chi_mai": "vy"
+    },
+    "address": "chị – em",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Chị ơi, tô nào là cao lầu ạ?"
+      },
+      {
+        "speakerId": "vy",
+        "textVi": "Tô ít nước bên này. Em có muốn thêm rau không?"
+      }
+    ],
+    "focus": {
+      "Tên món và thành phần": "prop_caolau_bowl",
+      "Mùi vị và kết cấu": "prop_rice_cracker",
+      "Sở thích và không thích": "prop_menu",
+      "Yêu cầu thay đổi món": "prop_herbs"
+    },
+    "also": [
+      "prop_table",
+      "prop_chopsticks"
+    ]
+  },
+  "node_ha_l3_lantern_making": {
+    "scene": "scene_lantern_workshop",
+    "setting": "Xưởng đèn lồng. Hạnh xoay khung tre, Minh so mép lụa với nan dọc.",
+    "cast": {
+      "alex": "minh",
+      "nghe_nhan_ha": "hanh"
+    },
+    "address": "cô – cháu",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Cô ơi, cháu bọc lụa luôn nhé?"
+      },
+      {
+        "speakerId": "hanh",
+        "textVi": "Khoan đã, cháu chỉnh khung cho cân rồi hãy bọc."
+      }
+    ],
+    "focus": {
+      "Vật liệu và dụng cụ": "prop_bamboo_frame",
+      "Khung và bọc vải": "prop_silk",
+      "Các bước hoàn thiện": "prop_lantern",
+      "Lỗi thường gặp và cách tránh": "prop_bamboo_frame"
+    },
+    "also": [
+      "prop_table"
+    ]
+  },
+  "node_ha_l4_cham_heritage": {
+    "scene": "scene_my_son",
+    "setting": "Bàn thông tin Mỹ Sơn. Sơn tách ảnh tư liệu khỏi mô hình và tuyến tham quan giả định.",
+    "cast": {
+      "huong_dan_vien": "son",
+      "alex": "minh"
+    },
+    "address": "hướng dẫn viên – khách",
+    "prompt": [
+      {
+        "speakerId": "son",
+        "textVi": "Trên sơ đồ học tập, điểm A nằm cạnh cụm tháp."
+      },
+      {
+        "speakerId": "minh",
+        "textVi": "Vậy em có thể dùng ký hiệu đó để mô tả đường đi, nhưng phải kiểm tra biển tại chỗ."
+      }
+    ],
+    "focus": {
+      "Từ ngữ kiến trúc": "prop_cham_tower",
+      "Mốc thời gian": "prop_timeline",
+      "Di sản và bảo tồn": "prop_map",
+      "Thảo luận trách nhiệm du khách": "prop_camera"
+    }
+  },
+  "node_mt_l1_floating_market": {
+    "scene": "scene_mekong_market",
+    "setting": "Chợ nổi Cần Thơ. Minh ngồi trên ghe, Hạnh chỉ trái cây treo trên cây bẹo.",
+    "cast": {
+      "alex": "minh",
+      "co_ba": "hanh"
+    },
+    "address": "cô – con",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Con chào cô. Ghe cô bán gì vậy ạ?"
+      },
+      {
+        "speakerId": "hanh",
+        "textVi": "Cô bán xoài. Con nhìn lên cây bẹo kìa."
+      }
+    ],
+    "focus": {
+      "Khung cảnh chợ nổi": "prop_boat",
+      "Xưng hô và lời chào": "prop_pole",
+      "Hỏi hàng hóa": "prop_fruit_basket",
+      "Hẹn mua và đáp lời": "prop_boat"
+    },
+    "also": [
+      "prop_mango"
+    ],
+    "repeatFrom": "S01",
+    "names": {
+      "Cô Ba": "Cô Hạnh",
+      "cô Ba": "cô Hạnh"
+    }
+  },
+  "node_mt_l2_tropical_fruits": {
+    "scene": "scene_mekong_market",
+    "setting": "Ghe trái cây của Hạnh. Tách trái bán theo ký và theo nải trước khi cân.",
+    "cast": {
+      "alex": "minh",
+      "co_ba": "hanh"
+    },
+    "address": "cô – con",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Cô cân cho con một ký xoài chín nhé."
+      },
+      {
+        "speakerId": "hanh",
+        "textVi": "Ừ, con chọn trái rồi cô cân cho."
+      }
+    ],
+    "focus": {
+      "Tên trái cây": "prop_fruit_basket",
+      "Đơn vị ký/chục/nải": "prop_scale",
+      "Mức chín và chất lượng": "prop_mango",
+      "Cân, tính tiền và xác nhận": "prop_scale"
+    },
+    "also": [
+      "prop_boat"
+    ],
+    "repeatFrom": "S01",
+    "names": {
+      "Cô Ba": "Cô Hạnh",
+      "cô Ba": "cô Hạnh"
+    }
+  },
+  "node_mt_l2_boat_ride": {
+    "scene": "scene_mekong_boat",
+    "setting": "Bến xuồng miền Tây. Hai người xác nhận điểm hẹn trên sơ đồ trước khi lên xuồng.",
+    "cast": {
+      "alex": "minh",
+      "nv": "son"
+    },
+    "address": "anh – em",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Anh đón tụi em ở bến nào vậy?"
+      },
+      {
+        "speakerId": "son",
+        "textVi": "Bến cạnh chợ. Tám giờ anh đón nhé."
+      }
+    ],
+    "focus": {
+      "Loại phương tiện": "prop_sampan",
+      "Điểm đón và đích đến": "prop_map",
+      "Thời gian và giá": "prop_clock",
+      "Chốt lịch, hỏi lại": "prop_calendar"
+    },
+    "also": [
+      "prop_paddle"
+    ]
+  },
+  "node_mt_l3_coconut_candy": {
+    "scene": "scene_coconut_workshop",
+    "setting": "Lò kẹo Bến Tre. Minh hỏi, Hạnh chỉ lần lượt miếng cơm dừa, dừa nạo và ca nước cốt.",
+    "cast": {
+      "alex": "minh",
+      "co_chu_lo": "hanh"
+    },
+    "address": "cô – cháu",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Cô ơi, phần trắng này gọi là gì ạ?"
+      },
+      {
+        "speakerId": "hanh",
+        "textVi": "Ở đây cô gọi là cơm dừa. Cháu nhìn mẫu đã nạo bên cạnh nhé."
+      }
+    ],
+    "focus": {
+      "Nguyên liệu": "prop_coconut",
+      "Chế biến và cô đặc": "prop_pan",
+      "Cắt, gói": "prop_candy_box",
+      "Chất lượng và giải thích": "prop_coconut"
+    },
+    "also": [
+      "prop_scale"
+    ],
+    "turnFix": {
+      "P001-S01": {
+        "from": [
+          "co_chu_lo",
+          "alex"
+        ],
+        "to": [
+          "alex",
+          "co_chu_lo"
+        ]
+      }
+    },
+    "sessions": {
+      "P007": {
+        "focus": "prop_pan"
+      },
+      "P008": {
+        "focus": "prop_pan"
+      },
+      "P009": {
+        "focus": "prop_candy_box"
+      },
+      "P010": {
+        "focus": "prop_candy_box"
+      },
+      "P011": {
+        "focus": "prop_candy_box"
+      },
+      "P012": {
+        "focus": "prop_candy_box"
+      }
+    }
+  },
+  "node_mt_l4_flood_season": {
+    "scene": "scene_flood_story",
+    "setting": "Hiên nhà mùa nước nổi. Hạnh kể theo hai ảnh chụp cùng ngày ở hai vị trí khác nhau.",
+    "cast": {
+      "co_nam": "hanh",
+      "alex": "minh"
+    },
+    "address": "cô – cháu",
+    "prompt": [
+      {
+        "speakerId": "hanh",
+        "textVi": "Sáng nay sân nhà cô ngập mà trước nhà dì Út vẫn khô."
+      },
+      {
+        "speakerId": "minh",
+        "textVi": "Cháu sẽ ghi rõ từng địa điểm để người đọc khỏi hiểu là cả xóm đều ngập."
+      }
+    ],
+    "focus": {
+      "Cảnh quan mùa nước": "prop_water_marker",
+      "Sinh hoạt và sinh kế": "prop_boat",
+      "Khó khăn và thích ứng": "prop_water_marker",
+      "Đối chiếu trải nghiệm": "prop_photo"
+    },
+    "names": {
+      "Cô Năm": "Cô Hạnh",
+      "cô Năm": "cô Hạnh"
+    }
+  },
+  "node_hl_l1_harbor_checkin": {
+    "scene": "scene_halong_ticket",
+    "setting": "Quầy vé tàu Hải Phòng. Vy đưa vé mẫu để Minh đối chiếu với bảng giờ.",
+    "cast": {
+      "alex": "minh",
+      "nv": "vy"
+    },
+    "address": "nhân viên gọi khách là anh",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Tôi mua một vé một chiều đi Hạ Long."
+      },
+      {
+        "speakerId": "vy",
+        "textVi": "Anh đi chuyến mấy giờ ạ?"
+      }
+    ],
+    "focus": {
+      "Bến tàu và loại vé": "prop_ticket",
+      "Ngày giờ": "prop_clock",
+      "Số khách và giá": "prop_price_board",
+      "Xác nhận đặt chỗ": "prop_ticket"
+    },
+    "also": [
+      "prop_map"
+    ]
+  },
+  "node_hl_l2_seafood_market": {
+    "scene": "scene_seafood_market",
+    "setting": "Chợ hải sản Hạ Long. Vy nhấc giỏ lên cân, Minh đọc giá theo ký.",
+    "cast": {
+      "alex": "minh",
+      "co_lan": "vy"
+    },
+    "address": "chị – em",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Chị ơi, ghẹ xanh bao nhiêu một ký?"
+      },
+      {
+        "speakerId": "vy",
+        "textVi": "Em xem giá trên bảng nhé. Chị cân cho em xem trước."
+      }
+    ],
+    "focus": {
+      "Tên hải sản": "prop_seafood_basket",
+      "Cân và khoảng lượng": "prop_scale",
+      "Tươi sống và chế biến": "prop_seafood_basket",
+      "So sánh giá": "prop_price_board"
+    },
+    "also": [
+      "prop_money_50k"
+    ]
+  },
+  "node_hl_l2_kayaking_safety": {
+    "scene": "scene_kayak_dock",
+    "setting": "Bến tập kayak. Đặt biển nội quy cạnh giá áo phao và mái chèo, chỉ diễn tập trên bờ.",
+    "cast": {
+      "chi_huong_dan": "vy",
+      "alex": "minh"
+    },
+    "address": "chị – em",
+    "prompt": [
+      {
+        "speakerId": "vy",
+        "textVi": "Em đọc lại yêu cầu trên biển ở bến nhé."
+      },
+      {
+        "speakerId": "minh",
+        "textVi": "Dạ, trên biển ghi phải mặc áo phao trước khi xuống thuyền."
+      }
+    ],
+    "focus": {
+      "Đọc biển báo": "prop_sign",
+      "Cần/phải/nên": "prop_life_jacket",
+      "Hỏi lại hướng dẫn": "prop_paddle",
+      "Tóm tắt quy tắc có sẵn": "prop_sign"
+    },
+    "also": [
+      "prop_sampan"
+    ]
+  },
+  "node_hl_l3_pearl_farm": {
+    "scene": "scene_pearl_display",
+    "setting": "Tủ trưng bày ngọc trai. Vy điều chỉnh đèn để so hai mẫu dưới cùng nguồn sáng.",
+    "cast": {
+      "chi_thuyet_minh": "vy",
+      "alex": "minh"
+    },
+    "address": "chị – em",
+    "prompt": [
+      {
+        "speakerId": "vy",
+        "textVi": "Em từng xem viên ngọc này dưới đèn chưa?"
+      },
+      {
+        "speakerId": "minh",
+        "textVi": "Em mới xem ngoài trời. Chị cho em nhìn lại dưới đèn được không?"
+      }
+    ],
+    "focus": {
+      "Từ ngữ nuôi cấy": "prop_shell",
+      "Trình tự sản xuất": "prop_process_card",
+      "Đã từng/chưa từng": "prop_pearl",
+      "Kể trải nghiệm và hỏi lại": "prop_pearl"
+    },
+    "also": [
+      "prop_photo"
+    ]
+  },
+  "node_hl_l4_karst_geology": {
+    "scene": "scene_karst_gallery",
+    "setting": "Phòng trưng bày vịnh Hạ Long. Đặt ảnh cảnh quan, thẻ truyền thuyết và mặt cắt ở ba vị trí.",
+    "cast": {
+      "chi_thuyet_minh": "vy",
+      "alex": "minh"
+    },
+    "address": "chị – em",
+    "prompt": [
+      {
+        "speakerId": "vy",
+        "textVi": "Em đang dựa vào hình nào để giải thích địa tầng?"
+      },
+      {
+        "speakerId": "minh",
+        "textVi": "Em dùng mặt cắt. Ảnh chỉ cho thấy phần nhìn được từ mặt nước."
+      }
+    ],
+    "focus": {
+      "Địa hình và cảnh quan": "prop_photo",
+      "Truyền thuyết": "prop_story_card",
+      "Mô tả thông tin địa chất": "prop_karst_model",
+      "So sánh cách lý giải": "prop_karst_model"
+    },
+    "also": [
+      "prop_map"
+    ]
+  },
+  "node_sg_l2_clinic_visit": {
+    "scene": "scene_clinic",
+    "setting": "Phòng khám mô phỏng. Minh theo biển chỉ dẫn từ quầy tiếp nhận tới phòng khám và quầy thuốc.",
+    "cast": {
+      "alex": "minh",
+      "scene_partner": "vy"
+    },
+    "address": "nhân viên – khách đến khám",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Chị ơi, em đăng ký khám ở đâu ạ?"
+      },
+      {
+        "speakerId": "vy",
+        "textVi": "Em đến quầy bên trái, lấy số rồi điền phiếu nhé."
+      }
+    ],
+    "focus": {
+      "Bộ phận cơ thể": "prop_body_chart",
+      "Triệu chứng và thời điểm": "prop_form",
+      "Đăng ký khám": "prop_ticket",
+      "Hỏi lại thông tin được cung cấp": "prop_form"
+    },
+    "also": [
+      "prop_sign"
+    ],
+    "sessions": {
+      "P001": {
+        "focus": "prop_sign"
+      },
+      "P002": {
+        "focus": "prop_form"
+      },
+      "P003": {
+        "focus": "prop_form"
+      },
+      "P009": {
+        "focus": "prop_form"
+      },
+      "P010": {
+        "focus": "prop_form"
+      },
+      "P012": {
+        "focus": "prop_form"
+      },
+      "P013": {
+        "focus": "prop_form",
+        "cast": {
+          "scene_partner": "hanh"
+        },
+        "setting": "Tại quầy thuốc, dược sĩ Hạnh và Minh đọc lại hai cách mô tả trên phiếu minh họa."
+      },
+      "P005": {
+        "cast": {
+          "scene_partner": "son"
+        },
+        "focus": "prop_body_chart",
+        "setting": "Bác sĩ Sơn mời Minh chỉ vị trí trên sơ đồ cơ thể tại bàn khám."
+      },
+      "P006": {
+        "cast": {
+          "scene_partner": "son"
+        },
+        "focus": "prop_body_chart",
+        "setting": "Bác sĩ Sơn mời Minh chỉ vị trí trên sơ đồ cơ thể tại bàn khám."
+      },
+      "P007": {
+        "cast": {
+          "scene_partner": "son"
+        },
+        "focus": "prop_body_chart",
+        "setting": "Bác sĩ Sơn mời Minh chỉ vị trí trên sơ đồ cơ thể tại bàn khám."
+      }
+    }
+  },
+  "node_sg_l3_rent_apartment": {
+    "scene": "scene_rental",
+    "setting": "Bàn xem nhà. Người thuê đối chiếu tin đăng, sơ đồ căn hộ và hợp đồng mẫu.",
+    "cast": {
+      "alex": "minh",
+      "scene_partner": "hanh"
+    },
+    "address": "chị – em",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Nếu em trả nhà sớm thì tiền cọc được tính thế nào ạ?"
+      },
+      {
+        "speakerId": "hanh",
+        "textVi": "Mình xem lại điều khoản báo trước trên bản mẫu nhé."
+      }
+    ],
+    "focus": {
+      "Loại nhà và tiện ích": "prop_floor_plan",
+      "Giá, cọc và thời hạn": "prop_receipt",
+      "Điều kiện giả định": "prop_contract",
+      "Hỏi và xác nhận điều khoản": "prop_contract"
+    },
+    "also": [
+      "prop_contract"
+    ],
+    "sessions": {
+      "P002": {
+        "cast": {
+          "scene_partner": "vy"
+        },
+        "focus": "prop_phone"
+      },
+      "P001": {
+        "focus": "prop_floor_plan"
+      },
+      "P003": {
+        "focus": "prop_calendar"
+      },
+      "P004": {
+        "focus": "prop_price_board"
+      },
+      "P005": {
+        "focus": "prop_receipt"
+      },
+      "P006": {
+        "focus": "prop_receipt"
+      },
+      "P007": {
+        "focus": "prop_notes"
+      },
+      "P008": {
+        "focus": "prop_photo"
+      },
+      "P009": {
+        "focus": "prop_floor_plan"
+      },
+      "P010": {
+        "focus": "prop_notes"
+      },
+      "P011": {
+        "focus": "prop_floor_plan"
+      },
+      "P012": {
+        "focus": "prop_floor_plan"
+      },
+      "P013": {
+        "focus": "prop_photo"
+      },
+      "P014": {
+        "focus": "prop_phone"
+      }
+    }
+  },
+  "node_biz_l1_office_etiquette": {
+    "scene": "scene_office",
+    "setting": "Văn phòng thiết kế TP.HCM. Minh xem thẻ tên và lịch chung khi đổi người đối thoại.",
+    "cast": {
+      "alex": "minh",
+      "scene_partner": "vy"
+    },
+    "address": "mình – bạn",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Mình nhờ bạn xem lại hai con số này được không?"
+      },
+      {
+        "speakerId": "vy",
+        "textVi": "Được, bạn đánh dấu hai ô đó giúp mình nhé."
+      }
+    ],
+    "focus": {
+      "Vai trò và quan hệ": "prop_badge",
+      "Lời nhờ và đề nghị": "prop_desk",
+      "Phản hồi, từ chối lịch sự": "prop_calendar",
+      "Tin nhắn và giao tiếp họp": "prop_monitor"
+    },
+    "also": [
+      "prop_phone"
+    ],
+    "sessions": {
+      "P002": {
+        "cast": {
+          "scene_partner": "son"
+        },
+        "address": "anh – em"
+      },
+      "P006": {
+        "cast": {
+          "scene_partner": "son"
+        },
+        "address": "anh – em"
+      },
+      "P010": {
+        "cast": {
+          "scene_partner": "son"
+        },
+        "address": "anh – em"
+      },
+      "P011": {
+        "cast": {
+          "scene_partner": "son"
+        },
+        "address": "anh – em"
+      },
+      "P013": {
+        "cast": {
+          "scene_partner": "son"
+        },
+        "address": "anh – em"
+      },
+      "P014": {
+        "cast": {
+          "scene_partner": "son"
+        },
+        "address": "anh – em"
+      },
+      "P015": {
+        "cast": {
+          "scene_partner": "son"
+        },
+        "address": "anh – em"
+      },
+      "P008": {
+        "cast": {
+          "scene_partner": "hanh"
+        },
+        "address": "chị – em"
+      },
+      "P009": {
+        "cast": {
+          "scene_partner": "hanh"
+        },
+        "address": "chị – em"
+      }
+    },
+    "names": {
+      "giám đốc Vy": "giám đốc Hoa",
+      "Giám đốc Vy": "Giám đốc Hoa",
+      "Duy": "Sơn",
+      "Mai": "Vy"
+    }
+  },
+  "node_biz_l2_tech_meeting": {
+    "scene": "scene_tech_meeting",
+    "setting": "Phòng họp dự án. Người quản lý và thành viên cập nhật trạng thái trên cùng một bảng việc.",
+    "cast": {
+      "speaker_one": "hanh",
+      "speaker_two": "minh"
+    },
+    "address": "chị – em",
+    "prompt": [
+      {
+        "speakerId": "hanh",
+        "textVi": "Việc nào đang làm chậm đợt bàn giao?"
+      },
+      {
+        "speakerId": "minh",
+        "textVi": "Nhóm em còn chờ kết quả kiểm thử. Em sẽ cập nhật bảng trước giờ họp."
+      }
+    ],
+    "focus": {
+      "Mục tiêu và tiến độ": "prop_task_board",
+      "Trở ngại và nguyên nhân": "prop_monitor",
+      "Đề xuất và phân công": "prop_task_board",
+      "Tóm tắt quyết định": "prop_notes"
+    },
+    "also": [
+      "prop_desk",
+      "prop_chair"
+    ],
+    "sessions": {
+      "P007": {
+        "cast": {
+          "speaker_two": "vy"
+        }
+      }
+    },
+    "names": {
+      "Linh": "Hạnh"
+    }
+  },
+  "node_biz_l3_negotiation": {
+    "scene": "scene_negotiation",
+    "setting": "Bàn đàm phán. Thẻ bên mua và bên bán theo vai từng phiên, hai bản điều khoản đặt song song.",
+    "cast": {
+      "role_one": "hanh",
+      "role_two": "son"
+    },
+    "address": "chúng tôi – quý công ty",
+    "prompt": [
+      {
+        "speakerId": "hanh",
+        "textVi": "Nếu chúng tôi nhận hàng thành hai đợt, quý công ty có thể giữ giá cũ không?"
+      },
+      {
+        "speakerId": "son",
+        "textVi": "Chúng tôi có thể giữ giá nếu hai bên chốt lịch giao ngay hôm nay."
+      }
+    ],
+    "focus": {
+      "Lợi ích và ràng buộc": "prop_contract",
+      "Điều kiện và đánh đổi": "prop_price_board",
+      "Nhượng bộ và phản hồi": "prop_notes",
+      "Chốt điểm thống nhất": "prop_contract"
+    },
+    "also": [
+      "prop_table"
+    ],
+    "sessions": {
+      "P003": {
+        "cast": {
+          "role_one": "son",
+          "role_two": "hanh"
+        }
+      },
+      "P006": {
+        "cast": {
+          "role_one": "son",
+          "role_two": "hanh"
+        }
+      },
+      "P007": {
+        "cast": {
+          "role_one": "son",
+          "role_two": "hanh"
+        }
+      },
+      "P008": {
+        "cast": {
+          "role_one": "son",
+          "role_two": "hanh"
+        }
+      },
+      "P012": {
+        "cast": {
+          "role_one": "son",
+          "role_two": "hanh"
+        }
+      }
+    }
+  },
+  "node_biz_l4_startup_pitch": {
+    "scene": "scene_pitch",
+    "setting": "Phòng trình bày dự án thư viện. Tách số liệu giả định, dự báo và câu hỏi phản biện trên màn hình.",
+    "cast": {
+      "role_one": "minh",
+      "role_two": "hanh"
+    },
+    "address": "tôi – anh hoặc chị theo vai",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Tôi ghi nhận lượt đăng ký tăng. Chị thấy dữ liệu này đủ để kết luận khách hàng sẽ trả phí chưa?"
+      },
+      {
+        "speakerId": "hanh",
+        "textVi": "Chưa đủ. Cần đối chiếu thêm số người thực sự thanh toán và quay lại."
+      }
+    ],
+    "focus": {
+      "Vấn đề và giải pháp": "prop_monitor",
+      "Mô hình và số liệu mẫu": "prop_chart",
+      "Lợi thế và rủi ro": "prop_chart",
+      "Hỏi đáp và kết luận": "prop_notes"
+    },
+    "also": [
+      "prop_desk"
+    ]
+  },
+  "node_cul_l1_tet_holiday": {
+    "scene": "scene_tet_home",
+    "setting": "Phòng khách ngày Tết. Mỗi phiên là một tình huống gia đình riêng, đổi người theo thế hệ.",
+    "cast": {
+      "speaker_one": "minh",
+      "speaker_two": "vy"
+    },
+    "address": "xưng hô theo từng cặp trong gia đình",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Mình hẹn nhau vào Tết nào nhỉ?"
+      },
+      {
+        "speakerId": "vy",
+        "textVi": "Mình xem lại lịch nhé, thiệp này ghi Tết âm lịch."
+      }
+    ],
+    "focus": {
+      "Tết và lịch sinh hoạt": "prop_calendar",
+      "Lời chúc": "prop_greeting_card",
+      "Quan hệ gia đình": "prop_family_photo",
+      "So sánh phong tục có điều kiện": "prop_fruit_tray"
+    },
+    "also": [
+      "prop_photo"
+    ],
+    "sessions": {
+      "P001": {
+        "cast": {
+          "speaker_one": "minh",
+          "speaker_two": "vy"
+        },
+        "address": "mình – bạn"
+      },
+      "P002": {
+        "cast": {
+          "speaker_one": "nhi",
+          "speaker_two": "vy"
+        },
+        "address": "chị – em"
+      },
+      "P003": {
+        "cast": {
+          "speaker_one": "nhi",
+          "speaker_two": "lien"
+        },
+        "address": "bà – cháu"
+      },
+      "P004": {
+        "cast": {
+          "speaker_one": "khoi",
+          "speaker_two": "hanh"
+        },
+        "address": "cô – cháu"
+      },
+      "P005": {
+        "cast": {
+          "speaker_one": "minh",
+          "speaker_two": "vy"
+        },
+        "address": "mình – bạn"
+      },
+      "P006": {
+        "cast": {
+          "speaker_one": "nhi",
+          "speaker_two": "hanh"
+        },
+        "address": "mẹ – con",
+        "extras": {
+          "mi": "em nhỏ đi chúc Tết cùng mẹ"
+        },
+        "focus": "prop_greeting_card",
+        "aside": [
+          {
+            "speakerId": "mi",
+            "textVi": "Mẹ ơi, con chúc bà nhé?"
+          },
+          {
+            "speakerId": "hanh",
+            "textVi": "Ừ, con chúc bà mạnh khỏe nhé."
+          }
+        ]
+      },
+      "P007": {
+        "cast": {
+          "speaker_one": "khoi",
+          "speaker_two": "vy"
+        },
+        "address": "chị – em"
+      },
+      "P008": {
+        "cast": {
+          "speaker_one": "nhi",
+          "speaker_two": "hanh"
+        },
+        "address": "cô – em",
+        "extras": {
+          "bin": "em trai đi cùng chị và người lớn"
+        },
+        "focus": "prop_greeting_card",
+        "aside": [
+          {
+            "speakerId": "bin",
+            "textVi": "Cháu chào cô ạ!"
+          },
+          {
+            "speakerId": "hanh",
+            "textVi": "Cô chào cháu. Chúc cháu hay ăn chóng lớn nhé!"
+          }
+        ]
+      },
+      "P009": {
+        "cast": {
+          "speaker_one": "khoi",
+          "speaker_two": "hanh"
+        },
+        "address": "bác – cháu"
+      },
+      "P010": {
+        "cast": {
+          "speaker_one": "vy",
+          "speaker_two": "hanh"
+        },
+        "address": "dì – con"
+      },
+      "P011": {
+        "cast": {
+          "speaker_one": "phuc",
+          "speaker_two": "lien"
+        },
+        "address": "tớ – cậu, hai bạn lớn tuổi",
+        "focus": "prop_fruit_tray"
+      },
+      "P012": {
+        "cast": {
+          "speaker_one": "nhi",
+          "speaker_two": "nam"
+        },
+        "address": "tớ – cậu"
+      },
+      "P013": {
+        "cast": {
+          "speaker_one": "minh",
+          "speaker_two": "vy"
+        },
+        "address": "đồng nghiệp"
+      },
+      "P014": {
+        "cast": {
+          "speaker_one": "vy",
+          "speaker_two": "hanh"
+        },
+        "address": "hai người quen"
+      },
+      "P015": {
+        "cast": {
+          "speaker_one": "minh",
+          "speaker_two": "vy"
+        },
+        "address": "bạn bè"
+      }
+    }
+  },
+  "node_cul_l2_proverbs_idioms": {
+    "scene": "scene_idiom_desk",
+    "setting": "Bàn biên tập. Hai người ghép tranh tình huống với dải chữ rồi thử đổi ngữ cảnh.",
+    "cast": {
+      "role_one": "vy",
+      "role_two": "minh"
+    },
+    "address": "mình – bạn",
+    "prompt": [
+      {
+        "speakerId": "vy",
+        "textVi": "Câu “nước đến chân mới nhảy” có hợp với cảnh sân ngập không?"
+      },
+      {
+        "speakerId": "minh",
+        "textVi": "Nếu chỉ tả nước dâng, mình sẽ dùng nghĩa đen. Thành ngữ này còn có ý phê bình."
+      }
+    ],
+    "focus": {
+      "Nghĩa đen và nghĩa bóng": "prop_photo",
+      "Cụm cố định": "prop_word_tile",
+      "Sắc thái và ngữ cảnh": "prop_story_card",
+      "Diễn đạt lại và đối chiếu": "prop_notes"
+    },
+    "also": [
+      "prop_book"
+    ]
+  },
+  "node_cul_l3_folk_songs": {
+    "scene": "scene_verse_studio",
+    "setting": "Góc đọc thơ. Khôi xếp từng tiếng trên thẻ, Liên gõ nhịp theo bản tự soạn.",
+    "cast": {
+      "reader": "khoi",
+      "editor": "lien"
+    },
+    "address": "người đọc – người hướng dẫn",
+    "prompt": [
+      {
+        "speakerId": "khoi",
+        "textVi": "Em đếm đủ sáu tiếng rồi. Có nhất thiết phải ngắt thành ba nhịp đều nhau không ạ?"
+      },
+      {
+        "speakerId": "lien",
+        "textVi": "Em thử đọc theo hai cách rồi xem chỗ ngắt nào làm nổi bật hình ảnh hơn."
+      }
+    ],
+    "focus": {
+      "Nhịp lục bát": "prop_book",
+      "Thanh bằng/trắc": "prop_word_tile",
+      "Hình ảnh và ẩn dụ": "prop_photo",
+      "Diễn giải theo bối cảnh": "prop_notes"
+    },
+    "also": [
+      "prop_desk",
+      "prop_chair"
+    ]
+  },
+  "node_cul_l4_kieu_literature": {
+    "scene": "scene_literature",
+    "setting": "Phòng đọc. Phúc và Khôi đặt bản tự soạn bên cạnh bản diễn giải hiện đại.",
+    "cast": {
+      "reader": "khoi",
+      "editor": "phuc"
+    },
+    "address": "người đọc – người hướng dẫn",
+    "prompt": [
+      {
+        "speakerId": "khoi",
+        "textVi": "Nếu thay từ cổ này bằng một từ quen thuộc, ý câu có thay đổi không ạ?"
+      },
+      {
+        "speakerId": "phuc",
+        "textVi": "Em hãy so cả sắc thái lẫn nhịp câu trước khi chọn cách viết lại."
+      }
+    ],
+    "focus": {
+      "Từ cổ và Hán–Việt": "prop_book",
+      "Biện pháp tu từ": "prop_word_tile",
+      "Nhiều tầng nghĩa": "prop_notes",
+      "Viết lại theo phong cách hiện đại": "prop_book"
+    },
+    "also": [
+      "prop_desk",
+      "prop_chair"
+    ]
+  },
+  "node_soc_l1_news_reading": {
+    "scene": "scene_newsroom",
+    "setting": "Tòa soạn mô phỏng. Hạnh đặt bản tin cạnh phiếu nguồn của thư viện để Minh đối chiếu.",
+    "cast": {
+      "bien_tap_vien": "hanh",
+      "alex": "minh"
+    },
+    "address": "biên tập viên – người học",
+    "prompt": [
+      {
+        "speakerId": "hanh",
+        "textVi": "Tít báo viết thư viện đã đổi giờ. Phiếu nguồn nói gì?"
+      },
+      {
+        "speakerId": "minh",
+        "textVi": "Phiếu chỉ nói thử nghiệm trong bốn tuần. Em sẽ giữ giới hạn đó trong bản tóm tắt."
+      }
+    ],
+    "focus": {
+      "Tiêu đề và nguồn": "prop_newspaper",
+      "Từ ngữ báo chí": "prop_word_tile",
+      "Số liệu và trích dẫn": "prop_chart",
+      "Tóm tắt trung lập": "prop_notes"
+    },
+    "also": [
+      "prop_desk"
+    ]
+  },
+  "node_soc_l2_environment": {
+    "scene": "scene_urban_plan",
+    "setting": "Bàn góp ý quy hoạch. So bản đồ đề xuất với ảnh hiện trạng trước khi đặt ký hiệu.",
+    "cast": {
+      "dieu_phoi_vien": "son",
+      "alex": "minh"
+    },
+    "address": "điều phối viên – người học",
+    "prompt": [
+      {
+        "speakerId": "son",
+        "textVi": "Vùng màu xanh trên sơ đồ đã là công viên chưa?"
+      },
+      {
+        "speakerId": "minh",
+        "textVi": "Đó mới là đề xuất. Muốn nói về hiện trạng, mình cần thêm bằng chứng."
+      }
+    ],
+    "focus": {
+      "Vấn đề và khái niệm": "prop_map",
+      "Nguyên nhân nhiều tầng": "prop_chart",
+      "Hệ quả và giải pháp": "prop_plant",
+      "Phản biện có chứng cứ": "prop_notes"
+    },
+    "also": [
+      "prop_photo"
+    ]
+  },
+  "node_soc_l3_legal_rights": {
+    "scene": "scene_paperwork",
+    "setting": "Quầy hướng dẫn hồ sơ giả định. Tách phiếu mẫu khỏi bản trích quy định dùng trong bài.",
+    "cast": {
+      "huong_dan_vien": "hanh",
+      "alex": "minh"
+    },
+    "address": "người hướng dẫn – người đọc",
+    "prompt": [
+      {
+        "speakerId": "hanh",
+        "textVi": "Em đang dựa vào điều khoản nào để kết luận hồ sơ này thiếu giấy tờ?"
+      },
+      {
+        "speakerId": "minh",
+        "textVi": "Em cần đọc cả phần ngoại lệ trước khi kết luận."
+      }
+    ],
+    "focus": {
+      "Thể thức và thuật ngữ": "prop_form",
+      "Yêu cầu hồ sơ mẫu": "prop_folder",
+      "Điều kiện/ngoại lệ": "prop_contract",
+      "Diễn giải và hỏi làm rõ": "prop_form"
+    },
+    "also": [
+      "prop_ticket"
+    ]
+  },
+  "node_soc_l4_public_debate": {
+    "scene": "scene_debate",
+    "setting": "Diễn đàn lớp học. Vy và Minh đối diện, Sơn điều phối bằng thẻ lượt nói.",
+    "cast": {
+      "lan": "vy",
+      "minh": "minh",
+      "giang_vien": "son"
+    },
+    "address": "tôi – bạn, giảng viên điều phối",
+    "prompt": [
+      {
+        "speakerId": "vy",
+        "textVi": "Tôi đề nghị mở phòng đọc buổi tối để người đi làm có thể đến."
+      },
+      {
+        "speakerId": "minh",
+        "textVi": "Tôi đồng ý với mục tiêu. Ta đã hỏi người trực thư viện về lịch làm việc chưa?"
+      }
+    ],
+    "focus": {
+      "Lập trường và giả định": "prop_mic",
+      "Chứng cứ và phản chứng": "prop_chart",
+      "Từ gần nghĩa, hàm ý": "prop_word_tile",
+      "Tổng hợp và phản hồi": "prop_notes"
+    },
+    "also": [
+      "prop_desk"
+    ],
+    "names": {
+      "Lan": "Vy"
+    }
+  },
+  "node_sp_l1_hue_royal": {
+    "scene": "scene_hue_gallery",
+    "setting": "Không gian trưng bày Huế. Vy phân biệt thẻ nguồn với lời diễn giải của người giới thiệu.",
+    "cast": {
+      "thuyet_minh_vien": "vy",
+      "alex": "minh"
+    },
+    "address": "thuyết minh viên – khách",
+    "prompt": [
+      {
+        "speakerId": "vy",
+        "textVi": "Em sẽ giới thiệu thẻ trưng bày này thế nào với khách nhỏ tuổi?"
+      },
+      {
+        "speakerId": "minh",
+        "textVi": "Em sẽ giải thích từ khó trước và giữ nguyên địa danh trên thẻ."
+      }
+    ],
+    "focus": {
+      "Từ ngữ di sản": "prop_timeline",
+      "Văn phong trang trọng": "prop_story_card",
+      "Biến thể địa phương": "prop_word_tile",
+      "Diễn giải theo người nghe": "prop_mic"
+    },
+    "also": [
+      "prop_photo"
+    ]
+  },
+  "node_sp_l2_sapa_highland": {
+    "scene": "scene_sapa_map",
+    "setting": "Bàn biên tập phóng sự Sa Pa. Phân biệt bản đồ giả định, ảnh chợ và lời kể từng người.",
+    "cast": {
+      "bien_tap_vien": "hanh",
+      "alex": "minh"
+    },
+    "address": "biên tập viên – người học",
+    "prompt": [
+      {
+        "speakerId": "hanh",
+        "textVi": "Lời kể này có đại diện cho mọi người ở chợ không?"
+      },
+      {
+        "speakerId": "minh",
+        "textVi": "Em sẽ ghi rõ người kể và hoàn cảnh, tránh suy rộng cho cả cộng đồng."
+      }
+    ],
+    "focus": {
+      "Địa hình và sinh hoạt": "prop_map",
+      "Chợ phiên": "prop_basket",
+      "Phỏng vấn và lời kể": "prop_recorder",
+      "Đối chiếu góc nhìn": "prop_notes"
+    },
+    "also": [
+      "prop_photo"
+    ]
+  },
+  "node_sp_l3_phuquoc_eco": {
+    "scene": "scene_island_review",
+    "setting": "Buổi góp ý tuyến du lịch Phú Quốc. Dùng mô hình bờ biển và thẻ phương án giả định.",
+    "cast": {
+      "dieu_phoi_vien": "son",
+      "alex": "minh"
+    },
+    "address": "điều phối viên – người trình bày",
+    "prompt": [
+      {
+        "speakerId": "son",
+        "textVi": "Nếu chuyển khách sang tuyến B, ta đánh giá tác động lên bãi biển bằng cách nào?"
+      },
+      {
+        "speakerId": "minh",
+        "textVi": "Em đề nghị so sánh hai tuyến theo cùng chỉ số và cùng khoảng thời gian."
+      }
+    ],
+    "focus": {
+      "Hệ sinh thái biển": "prop_reef",
+      "Tác động và bảo tồn": "prop_map",
+      "Đề xuất du lịch": "prop_sign",
+      "Trình bày điều kiện và đánh giá": "prop_chart"
+    },
+    "also": [
+      "prop_photo"
+    ]
+  },
+  "node_pre_alphabet_tones": {
+    "scene": "scene_alphabet",
+    "setting": "Bàn học thấp. Vy chỉ từng thẻ, Nhi ghép chữ và dấu bằng tay.",
+    "cast": {
+      "guide": "vy",
+      "learner": "nhi"
+    },
+    "address": "cô – em",
+    "prompt": [
+      {
+        "speakerId": "vy",
+        "textVi": "Trong ba chữ a, ă, â, chữ nào có dấu trăng?"
+      },
+      {
+        "speakerId": "nhi",
+        "textVi": "Thưa cô, chữ ă ạ."
+      }
+    ],
+    "focus": {
+      "Chữ cái và nguyên âm; Âm đầu, âm cuối": "prop_word_tile",
+      "Sáu dấu thanh": "prop_tone_tile",
+      "Ghép âm tiết và nghe phân biệt": "prop_word_tile"
+    },
+    "also": [
+      "prop_desk",
+      "prop_chair"
+    ],
+    "sessions": {
+      "P003": {
+        "extras": {
+          "nam": "bạn học cùng ghép âm"
+        }
+      }
+    }
+  },
+  "node_pre_spelling_telex": {
+    "scene": "scene_telex",
+    "setting": "Bàn máy tính lớp học. Vy chỉ phím, Nam gõ và so kết quả trên màn hình.",
+    "cast": {
+      "guide": "vy",
+      "learner": "nam"
+    },
+    "address": "cô – em",
+    "prompt": [
+      {
+        "speakerId": "vy",
+        "textVi": "Em gõ hai chữ a liên tiếp trong chế độ Telex thì được chữ gì?"
+      },
+      {
+        "speakerId": "nam",
+        "textVi": "Thưa cô, chữ â ạ."
+      }
+    ],
+    "focus": {
+      "c/k/q và g/gh; ng/ngh và dấu nguyên âm": "prop_keyboard",
+      "Phím Telex dấu thanh": "prop_keyboard",
+      "Gõ, sửa lỗi và đối chiếu": "prop_monitor"
+    },
+    "also": [
+      "prop_desk",
+      "prop_chair"
+    ],
+    "sessions": {
+      "P003": {
+        "extras": {
+          "nhi": "bạn đối chiếu kết quả gõ"
+        }
+      }
+    }
+  },
+  "node_life_time_schedule": {
+    "scene": "scene_schedule",
+    "setting": "Góc hẹn ở hiệu sách. Minh và Vy cùng xem đồng hồ rồi đánh dấu lịch.",
+    "cast": {
+      "alex": "minh",
+      "ban": "vy"
+    },
+    "address": "mình – bạn",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Mình gặp lúc chín giờ nhé?"
+      },
+      {
+        "speakerId": "vy",
+        "textVi": "Được. Mình ghi vào lịch ngay đây."
+      }
+    ],
+    "focus": {
+      "Số và đồng hồ": "prop_clock",
+      "Ngày thứ và lịch": "prop_calendar",
+      "Hỏi giờ/hẹn gặp": "prop_clock",
+      "Đổi lịch và xác nhận": "prop_calendar"
+    },
+    "also": [
+      "prop_book"
+    ]
+  },
+  "node_life_grab_qr": {
+    "scene": "scene_pickup",
+    "setting": "Điểm đón trước cổng. Khách và tài xế xác nhận biển số, chỉ dùng màn hình thanh toán giả lập.",
+    "cast": {
+      "rider": "minh",
+      "driver": "son"
+    },
+    "address": "anh – em",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Anh đón em ở cổng chính nhé. Xe anh màu gì ạ?"
+      },
+      {
+        "speakerId": "son",
+        "textVi": "Xe anh màu xanh. Em kiểm tra cả biển số nhé."
+      }
+    ],
+    "focus": {
+      "Điểm đón và điểm đến": "prop_phone",
+      "Biển số, tên người": "prop_plate",
+      "Số tiền và mã xác nhận": "prop_mock_qr",
+      "Đọc thông báo thanh toán mẫu": "prop_phone"
+    },
+    "also": [
+      "prop_map"
+    ],
+    "names": {
+      "Alex": "Minh"
+    }
+  },
+  "node_life_family_feelings": {
+    "scene": "scene_family_feelings_weather",
+    "setting": "Minh và Vy trao đổi về gia đình và thời tiết. Ảnh gia đình chỉ dùng trong các phiên đầu.",
+    "cast": {
+      "alex": "minh",
+      "mai": "vy",
+      "ba": "lien"
+    },
+    "address": "mình – bạn",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Bạn sống cùng những ai?"
+      },
+      {
+        "speakerId": "vy",
+        "textVi": "Mình sống cùng bố mẹ và em trai."
+      }
+    ],
+    "focus": {
+      "Quan hệ gia đình": "prop_family_photo",
+      "Cảm xúc cơ bản": "prop_photo",
+      "Thời tiết": "prop_weather_card",
+      "Hỏi thăm và chia sẻ": "prop_phone"
+    },
+    "also": [
+      "prop_calendar"
+    ],
+    "sessions": {
+      "P001": {
+        "extras": {
+          "mi": "em bé trong ảnh cùng người lớn",
+          "bin": "em bé trong ảnh cùng người lớn"
+        },
+        "focus": "prop_family_photo"
+      },
+      "P002": {
+        "extras": {
+          "mi": "em bé trong ảnh cùng người lớn",
+          "bin": "em bé trong ảnh cùng người lớn"
+        },
+        "focus": "prop_family_photo"
+      },
+      "P003": {
+        "extras": {
+          "mi": "em bé trong ảnh cùng người lớn",
+          "bin": "em bé trong ảnh cùng người lớn"
+        },
+        "focus": "prop_family_photo"
+      },
+      "P009": {
+        "address": "bà – cháu",
+        "focus": "prop_phone",
+        "setting": "Minh gọi điện hỏi thăm bà Liên. Hiển thị hai đầu cuộc gọi, không đặt cả hai cùng phòng."
+      },
+      "P008": {
+        "focus": "prop_phone"
+      }
+    },
+    "names": {
+      "Mai con về": "Mai con về",
+      "Mai mình kể": "Mai mình kể",
+      "Mai kể cũng": "Mai kể cũng",
+      "Mai": "Vy"
+    }
+  },
+  "node_boss_a1_checkpoint": {
+    "scene": "scene_sg_sidewalk_cafe",
+    "setting": "Trở lại đúng quán của cô Hạnh. Dùng thẻ thanh và thực đơn cho từng phần ôn.",
+    "cast": {
+      "alex": "minh",
+      "co_lan": "hanh"
+    },
+    "address": "cô – cháu",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Cháu chào cô ạ. Cho cháu một ly nước."
+      },
+      {
+        "speakerId": "hanh",
+        "textVi": "Cháu uống ở đây hay mang đi?"
+      }
+    ],
+    "focus": {
+      "Nghe nhận diện; Xưng hô và gọi món; Đọc thông tin và ghép câu; Tự diễn đạt và viết theo rubric": "prop_menu"
+    },
+    "also": [
+      "prop_tone_tile",
+      "prop_table",
+      "prop_chair"
+    ],
+    "names": {
+      "Cô Lan": "Cô Hạnh",
+      "cô Lan": "cô Hạnh",
+      "cô lan": "cô Hạnh"
+    }
+  },
+  "node_boss_a2_checkpoint": {
+    "scene": "scene_tailor_shop",
+    "setting": "Minh nhắn từ bến xe đến tiệm áo dài của Vy. Dùng hai đầu liên lạc và sơ đồ đường đi.",
+    "cast": {
+      "alex": "minh",
+      "linh": "vy"
+    },
+    "address": "anh – em",
+    "prompt": [
+      {
+        "speakerId": "minh",
+        "textVi": "Anh đến thử áo lúc ba giờ được không em?"
+      },
+      {
+        "speakerId": "vy",
+        "textVi": "Dạ được. Anh đi từ bến xe đến ngã tư rồi rẽ trái nhé."
+      }
+    ],
+    "focus": {
+      "Nghe chỉ dẫn; Đọc lịch, bảng giá; Ghép câu theo tình huống; Tự nói và viết theo rubric": "prop_aodai"
+    },
+    "also": [
+      "prop_clock",
+      "prop_map",
+      "prop_price_board",
+      "prop_phone"
+    ]
+  },
+  "node_boss_b1_b2_checkpoint": {
+    "scene": "scene_checkpoint_b",
+    "setting": "Phòng thực hành. Đặt hai phương án xử lý cà phê bên cạnh bảng thời gian giả định.",
+    "cast": {
+      "linh": "hanh",
+      "minh": "minh"
+    },
+    "address": "người điều phối – người báo cáo",
+    "prompt": [
+      {
+        "speakerId": "hanh",
+        "textVi": "Nếu trời mưa thì phương án phơi ngoài trời còn đáp ứng thời hạn không?"
+      },
+      {
+        "speakerId": "minh",
+        "textVi": "Em sẽ so cả thời gian dự phòng trước khi đề xuất phương án."
+      }
+    ],
+    "focus": {
+      "Nghe và tóm tắt; Đọc, xác định luận điểm; Sắp xếp lập luận; Trình bày và viết theo rubric": "prop_chart"
+    },
+    "also": [
+      "prop_coffee_beans",
+      "prop_clock"
+    ]
+  }
+}

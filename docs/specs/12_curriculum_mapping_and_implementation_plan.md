@@ -11,7 +11,7 @@
 | G1 | PRE_A1 đã có trong CSV/shared types/Prisma; không thay ID. Layer 0 có hai foundation node riêng, bản đồ gốc không là node học. |
 | G2 | introducedInNodeId đã có trong schema; danh mục mục từ duy nhất và ràng buộc trước publish còn phải sản xuất/validate. |
 | G3 | 13b bao phủ 50 node: mục tiêu, bốn khối chủ đề, kế hoạch 576 phiên, cấu trúc, ngữ âm, từ/câu mẫu, kiểm tra, chuyển giao, nhu cầu asset. Chưa là LessonSlide JSON hoàn chỉnh. |
-| G4 | 04 bao phủ 50 node, đối chiếu chỉ tiêu 07. 15 asset reference cũ giữ nguyên chưa xác minh; 35 node tài liệu yêu cầu asset nhưng chưa có ID xác thực, để trống. |
+| G4 | 04 bao phủ 50 node, đối chiếu chỉ tiêu 07. Các cột cảnh, nhân vật và đạo cụ của 04 là kế hoạch 3D theo 13c–13d. Trạng thái cast_3d_draft chưa xác nhận tài sản đã sản xuất. |
 | G5 | Seed/migration chưa triển khai; không seed kế hoạch hoặc giả định nội dung hoàn thành. |
 | G6 | Kiểm tra dữ liệu tĩnh: 50 ID không trùng, cha tồn tại, không chu kỳ, arc/parent/layer/tier/phase giữ nguyên, ngưỡng 70–80, checkpoint 0 từ mới, chỉ tiêu 07/04/13b thống nhất. Validator runtime/DB chưa chạy. |
 | G7 | 11 arc, 9 chủ đề + 2 hệ thống; 19/16/15 node. Đã thống nhất 06/07/15. |
