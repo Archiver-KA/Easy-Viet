@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lớp học mùa nắng · Easy Viet</title>
+<style>
+:root{--ink:#173f37;--muted:#576d63;--paper:#fffdf6;--edge:#d9ded0;--soft:#e1ebdc}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#f6f3ea;font:15px/1.45 system-ui,sans-serif}
+main{max-width:1110px;margin:auto;padding:25px 32px 40px}
+header,.brand,.top,.row,footer,.meter,.option,nav{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{border-bottom:1px solid var(--edge);padding-bottom:15px}
+.brand{font-size:20px;font-weight:750;letter-spacing:-.55px}
+small{font-size:11px;letter-spacing:1.6px;font-weight:690;text-transform:uppercase}
+h1{font:normal clamp(32px,4.3vw,48px)/1.1 Georgia,serif;letter-spacing:-1.3px;margin:0}
+.top{margin:23px 0 21px}
+button{font:inherit;background:none;color:inherit;border:0;cursor:pointer;padding:9px 14px;border-radius:10px;font-weight:600;font-size:14px}
+button:disabled,input:disabled{opacity:.55;cursor:default}
+button:focus-visible,input:focus-visible{outline:3px solid #d68d44;outline-offset:3px}
+nav{background:#e6e7da;padding:4px;border-radius:14px;gap:2px}
+nav button[aria-pressed=true]{background:var(--paper);box-shadow:0 2px 4px #173f3710}
+article{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(310px,1fr);gap:30px}
+figure{margin:0;overflow:hidden;border-radius:20px;align-self:start;background:var(--ink)}
+#stage{width:100%;aspect-ratio:1104/1024;position:relative;isolation:isolate;overflow:hidden;background:#ede3d5;touch-action:pan-y;cursor:grab;user-select:none}
+#stage:active{cursor:grabbing}
+#stage div,#stage img{position:absolute;inset:0 auto auto 0;pointer-events:none}
+#stage div{overflow:hidden}
+#stage img{display:block;width:100%;height:100%}
+[hidden]{display:none!important}
+footer{padding:12px 15px;color:white}
+#play{background:#ffda96;color:var(--ink);min-width:82px}
+#play:hover{background:#ffe5b5}
+input{accent-color:var(--ink);cursor:pointer}
+#track{width:100%;min-width:0;flex:1;accent-color:#f8ce87}
+output,.number{font-variant-numeric:tabular-nums;font-size:13px}
+aside{display:grid;align-content:start;gap:18px}
+h2{font-size:18px;margin:0;letter-spacing:-.35px}
+p{color:var(--muted);font-size:14px;margin:0}
+#layers{display:grid;gap:7px}
+.option{padding:12px;border-radius:13px;background:var(--paper);border:1px solid var(--edge);cursor:pointer;justify-content:start}
+.option input{width:18px;height:18px;margin:0}
+.option span{display:grid}
+.option b{font-size:14px}
+.option em{font-style:normal;color:var(--muted);font-size:12px}
+.option .number{margin-left:auto;color:var(--muted)}
+#reset{padding:0;font-weight:500;text-decoration:underline;text-underline-offset:4px}
+section{display:grid;gap:11px}
+hr{margin:0;border:0;border-top:1px solid var(--edge)}
+#sizes{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+#sizes button{background:var(--paper);border:1px solid var(--edge);padding:10px 2px}
+#sizes button[aria-pressed=true]{background:var(--ink);color:white}
+.meter{gap:0}
+.meter div{flex:1;display:grid;gap:3px}
+.meter strong{font-size:24px;font-weight:560;letter-spacing:-.65px;font-variant-numeric:tabular-nums}
+.meter span{font-size:13px;color:var(--muted)}
+#bench{border:1px solid var(--ink)}
+#bench:enabled:hover{background:var(--soft)}
+#result{font-size:13px}
+details{margin-top:18px;padding:12px 0;border-top:1px solid var(--edge);font-size:14px}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:8px;max-width:84ch}
+@media(max-width:850px){main{padding:18px 16px;max-width:670px}article{grid-template-columns:1fr;gap:20px}.top{display:grid;margin:18px 0 12px}nav{justify-self:start}nav button{padding:7px 11px}aside{gap:15px}footer{padding:9px 12px}figure{border-radius:16px}#play{min-width:65px;padding:8px}h1{font-size:clamp(28px,8vw,40px)}}
+</style>
+<main>
+<header><div class="brand"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#1b4839"/><path fill="#ffda94" d="M16 26C4 20 7 12 7 12q9 1 9 14M17 22q-1-11 9-13-1 10-9 13M15 14q-6-4-1-10 6 4 1 10"/></svg>Easy Viet</div><small>Studio 3D · 12</small></header>
+<div class="top"><h1>Lớp học mùa nắng</h1>
+<nav aria-label="Chế độ xem"><button id="layersMode" aria-pressed="true">Cảnh 2,5D</button><button id="originalMode" aria-pressed="false">Ảnh gốc 3D</button></nav></div>
+<article>
+<figure>
+<div id="stage" role="img" aria-label="Cô Vy chỉ bảng, Nam giơ tay và Nhi mở sách trong lớp học">
+<div id="static"><img alt=""></div>
+<div id="active"><img alt=""><img hidden id="strip" alt=""></div>
+<div id="front"><img alt=""></div>
+<img id="original" hidden alt="">
+</div>
+<footer><button id="play">Phát</button><input id="track" type="range" min="0" max="23" value="11" aria-label="Khung hình"><output>23 / 48</output></footer>
+</figure>
+<aside>
+<section>
+<div class="row"><h2>Ba lớp hình</h2><button id="reset">Đặt lại</button></div>
+<p>Kéo trên cảnh để xem độ sâu. Bật hoặc tắt từng lớp để kiểm tra phần bị che.</p>
+<div id="layers"></div>
+</section>
+<hr>
+<section>
+<h2>Độ phân giải</h2>
+<div id="sizes"></div>
+<div class="meter"><div><span>Ảnh ba lớp</span><strong id="bytes"></strong></div><div><span>Thêm chuyển động</span><strong id="extra"></strong></div></div>
+<p id="quality"></p>
+</section>
+<hr>
+<section><h2>Đo trên máy này</h2>
+<button id="bench">Thử chuyển động trong 3 giây</button>
+<p id="result" role="status">Đo nhịp cập nhật của trình duyệt khi chạy hoạt cảnh và dịch các lớp.</p></section>
+</aside>
+</article>
+<details><summary>Cách đọc kết quả</summary>
+<p>Ảnh gốc là một khung render trực tiếp từ Blender. Chế độ 2,5D ghép ba ảnh WebP. Đặt lại để so sánh cùng khung 23. Sai số là chênh lệch tuyệt đối trung bình của các kênh RGB trên thang 255 ở độ phân giải đã chọn.</p>
+<p>Dung lượng tính từ các tệp WebP, 1 kB bằng 1.000 byte. Bản HTML độc lập đã nhúng toàn bộ dữ liệu. Khi dùng bộ tệp rời, trình xem chỉ yêu cầu dải chuyển động lúc cần.</p>
+<p>Cảnh gốc dài 2 giây ở 24 khung/giây. Bản xem dùng 24 khung lẻ ở 12 khung/giây. Phép đo tính nhịp gọi requestAnimationFrame sau khi giải mã ảnh. P95 là khoảng thời gian mà 95% các lần cập nhật không vượt quá. Kết quả phụ thuộc máy và trình duyệt.</p></details>
+</main>
+<script id="review" type="application/json">__REVIEW__</script>
+<script>
+const $=q=>document.querySelector(q)
+const data=JSON.parse($('#review').textContent)
+const src=file=>data.files?.[file]||file
+const names={static:['Phòng học','Tường, bảng và sàn'],active:['Nhân vật','Cô Vy, Nam, Nhi và bàn ghế'],front:['Tiền cảnh','Kệ sách, quả địa cầu và cây']}
+const kb=n=>(n/1000).toLocaleString('vi-VN',{maximumFractionDigits:1})+' kB'
+const choices={}, track=$('#track'), strip=$('#strip'), play=$('#play'), bench=$('#bench'), result=$('#result')
+let profile,playing=false,original=false,index=11,job=0,measuring=false
+const frames=data.frames/data.stride, rate=data.fps/data.stride
+function place(node,item,parent){
+  const [x,y,r,b]=item.box
+  node.style.left=x/parent.width*100+'%'
+  node.style.top=y/parent.height*100+'%'
+  node.style.width=(r-x)/parent.width*100+'%'
+  node.style.height=(b-y)/parent.height*100+'%'
+}
+function visibility(){
+  for(const k in choices)$('#'+k).hidden=original||!choices[k].checked
+  $('#original').hidden=!original
+  $('#layersMode').setAttribute('aria-pressed',!original)
+  $('#originalMode').setAttribute('aria-pressed',original)
+}
+function shift(x=0,y=0){
+  for(const k of ['active','front']){
+    const [a,b]=data.travel[k]
+    const item=k==='active'&&!strip.hidden?data.motion:profile.layers[k]
+    const scale=item===data.motion?data.motion:profile
+    const [l,t,r,d]=item.box
+    $('#'+k).style.transform='translate('+x*a*scale.width/1104/(r-l)*100+'%,'+y*b*scale.height/1024/(d-t)*100+'%)'
+  }
+}
+function showFrame(n,moving){
+  index=n
+  track.value=n
+  $('output').textContent=String(1+n*data.stride).padStart(2,'0')+' / '+data.frames
+  const a=$('#active'),m=data.motion
+  strip.hidden=!moving
+  a.firstElementChild.hidden=moving
+  if(moving){
+    place(a,m,m)
+    strip.style.transform='translate('+(-100*(n%m.cols)/m.cols)+'%,'+(-100*Math.floor(n/m.cols)/m.rows)+'%)'
+  } else place(a,profile.layers.active,profile)
+}
+function stop(){
+  ++job
+  playing=false
+  measuring=false
+  bench.disabled=false
+  play.textContent='Phát'
+  shift()
+  if(result.dataset.busy){result.textContent='Đã dừng phép đo.';delete result.dataset.busy}
+}
+function reset(){
+  stop()
+  original=false
+  for(const c of Object.values(choices))c.checked=true
+  showFrame((data.poster-1)/data.stride,false)
+  visibility()
+}
+function choose(p){
+  profile=p
+  for(const k in choices){
+    const node=$('#'+k)
+    node.firstElementChild.src=src(p.width+'/'+k+'.webp')
+    place(node,p.layers[k],p)
+    choices[k].parentNode.lastChild.textContent=kb(p.layers[k].bytes)
+  }
+  $('#bytes').textContent=kb(p.bytes)
+  $('#quality').textContent='Sai số màu trung bình '+p.error.mae.toFixed(2).replace('.',',')+' / 255.'
+  for(const btn of $('#sizes').children)btn.setAttribute('aria-pressed',+btn.value===p.width)
+  reset()
+}
+for(const [k,[label,desc]] of Object.entries(names)){
+  const el=document.createElement('label')
+  el.className='option'
+  el.innerHTML='<input type="checkbox" checked><span><b>'+label+'</b><em>'+desc+'</em></span><span class="number"></span>'
+  const input=el.firstElementChild
+  input.onchange=()=>{stop();original=false;visibility()}
+  choices[k]=input
+  $('#layers').append(el)
+}
+for(const p of [...data.profiles].reverse()){
+  const btn=document.createElement('button')
+  btn.textContent=p.width+' px'
+  btn.value=p.width
+  btn.onclick=()=>choose(p)
+  $('#sizes').append(btn)
+}
+function slide(e){
+  if(original||measuring)return
+  const box=$('#stage').getBoundingClientRect()
+  shift((e.clientX-box.left)/box.width*2-1,(e.clientY-box.top)/box.height*2-1)
+}
+$('#stage').onpointermove=slide
+$('#stage').onpointerleave=()=>{if(!measuring)shift()}
+$('#stage').onpointerup=()=>{if(!measuring)shift()}
+$('#originalMode').onclick=()=>{
+  reset()
+  if(!$('#original').src)$('#original').src=src('original.png')
+  original=true
+  visibility()
+}
+$('#layersMode').onclick=reset
+$('#reset').onclick=reset
+async function prepare(){
+  original=false
+  choices.active.checked=true
+  visibility()
+  if(!strip.src)strip.src=src('motion.webp')
+  await strip.decode()
+}
+async function run(test){
+  if(test)reset()
+  else stop()
+  const token=job
+  measuring=test
+  playing=true
+  play.textContent='Dừng'
+  if(test){
+    bench.disabled=true
+    result.dataset.busy='true'
+    result.textContent='Đang chuẩn bị…'
+  }
+  try{
+    await prepare()
+    if(test)await Promise.all(Object.keys(choices).map(k=>$('#'+k+' img').decode()))
+  }catch{
+    if(job===token){stop();result.textContent='Không đọc được ảnh chuyển động.'}
+    return
+  }
+  if(token!==job)return
+  let start,prev
+  const times=[]
+  function step(now){
+    if(token!==job)return
+    if(start===undefined){start=now;if(test)result.textContent='Đang đo…'}
+    if(prev!==undefined)times.push(now-prev)
+    prev=now
+    const dt=now-start
+    const n=Math.floor(dt*rate/1000)
+    if(test&&dt>=3000){
+      const hz=(times.length*1000/dt).toFixed(1)
+      times.sort((a,b)=>a-b)
+      const p95=times[Math.ceil(times.length*.95)-1].toFixed(1)
+      delete result.dataset.busy
+      result.textContent=profile.width+' px · '+hz+' Hz · P95 '+p95+' ms'
+      reset()
+      return
+    }
+    if(!test&&n>=frames){stop();return}
+    if(n%frames!==index||strip.hidden)showFrame(n%frames,true)
+    if(test)shift(Math.sin(dt*.0042),Math.cos(dt*.0057))
+    requestAnimationFrame(step)
+  }
+  requestAnimationFrame(step)
+}
+play.onclick=()=>playing?stop():run(false)
+bench.onclick=()=>run(true)
+track.oninput=async()=>{
+  stop()
+  const token=job,n=+track.value
+  try{await prepare();if(job===token)showFrame(n,true)}
+  catch{if(job===token)result.textContent='Không đọc được ảnh chuyển động.'}
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()})
+strip.style.width=data.motion.cols*100+'%'
+strip.style.height=data.motion.rows*100+'%'
+$('#extra').textContent=kb(data.motion.bytes)
+choose(data.profiles[1])
+</script>
+</html>
