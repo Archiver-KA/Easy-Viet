@@ -136,6 +136,28 @@ def drink(b, f, height):
     return pose
 
 
+def fit_tea_sleeves(group, b):
+    """Taper the host's knit sleeves toward the cuffs, leaving the elbow full."""
+    for obj in group.objects:
+        if role(obj) == "Wrist rib":
+            # The rib is a tube along its own Z axis. Keep its length.
+            obj.scale.x *= 0.63
+            obj.scale.y *= 0.63
+        elif role(obj) == "Flexible sleeve":
+            # Work in rest space before the armature bends the fabric.
+            side = next(
+                s
+                for s, suffix in SIDES.items()
+                if "Forearm" + suffix in obj.vertex_groups
+            )
+            _, elbow, wrist = b.arm(side)
+            axis = wrist - elbow
+            for v in obj.data.vertices:
+                t = (v.co - elbow).dot(axis) / axis.length_squared
+                center = elbow + t * axis
+                v.co = v.co.lerp(center, 0.435 * ease(t, 0.05, 0.62))
+
+
 def perform(group, rig, b, plan):
     key = b.person["id"]
     host = key == "vy"
@@ -145,6 +167,7 @@ def perform(group, rig, b, plan):
     controls = face_keys(group, b)
     mouth = make_mouth(group, rig, b)
     if host:
+        fit_tea_sleeves(group, b)
         for o in group.objects:
             if role(o) in ("Finger", "Thumb"):
                 wrap(o, b, 1 if o.parent_bone.endswith(".L") else -1)
@@ -187,9 +210,6 @@ def perform(group, rig, b, plan):
         height = plan["tableHeight"]
         if host:
             pose = drink(b, f, height)
-            # Keep the cuffs clear at rest, relax the elbows as the cup rises.
-            lift = pose.props["Cup"][0].z - height / b.height - 0.035
-            relax = ease(lift, 0.012, 0.092)
         for s, suffix in SIDES.items():
             foot, angle = feet[s]
             solve_limb(
@@ -227,9 +247,8 @@ def perform(group, rig, b, plan):
                 bones,
                 suffix,
                 wrist,
-                V((s * 1.45, 0.65, 0.78 - relax * 2.15))
-                if host
-                else V((s * 1.36, 0.38, -1)),
+                # A fixed outward/downward pole lets each elbow follow the cup.
+                V((s * 1.45, 0.65, -1.37)) if host else V((s * 1.36, 0.38, -1)),
                 f,
                 ("Upper", "Forearm", "Hand"),
                 rotation,

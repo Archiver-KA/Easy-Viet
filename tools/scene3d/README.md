@@ -1,5 +1,7 @@
 # Studio 3D dùng chung cho Easy Viet và Buddy
 
+[Giai đoạn 16 · Vy đặt tách trà](VISIT.md#vy-đặt-tách-trà) đối chiếu chuyển động hai khuỷu tay ở cùng góc máy.
+
 [Giai đoạn 15 · Hẹn bên hồ](VISIT.md) ghép hai nhân vật, cử chỉ và hội thoại trong quán trà ven hồ.
 
 [Giai đoạn 14 · Xưởng bối cảnh](BATCH.md) dựng ba cặp ngày và đêm từ cấu hình, có trình đối chiếu và xuất JSON.

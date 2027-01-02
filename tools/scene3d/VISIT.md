@@ -1,8 +1,8 @@
-# Giai đoạn 15 · Hẹn bên hồ
+# Giai đoạn 15–16 · Hẹn bên hồ
 
-![Vy nâng tách, Minh đặt tay lên bàn](../../assets/reference/visit-v1/visit.png)
+![Vy nâng tách, Minh đặt tay lên bàn](../../assets/reference/visit-v2/visit.png)
 
-Mở [trình xem](../../assets/reference/visit-v1/index.html) sau khi tải tệp về máy. Chọn câu thoại để phát từ đầu câu, đổi tốc độ hoặc tạm dừng rồi dùng hai nút mũi tên để xem từng hình. Phụ đề nằm trong trình xem. [Video](../../assets/reference/visit-v1/visit.mp4) chỉ chứa hình ảnh.
+Mở [trình xem](../../assets/reference/visit-v2/index.html) sau khi tải tệp về máy. Chọn câu thoại để phát từ đầu câu, đổi tốc độ hoặc tạm dừng rồi dùng hai nút mũi tên để xem từng hình. Phụ đề nằm trong trình xem. [Video](../../assets/reference/visit-v2/visit.mp4) chỉ chứa hình ảnh.
 
 | Khung Blender | Chuyển động cần xem |
 | --- | --- |
@@ -12,17 +12,26 @@ Mở [trình xem](../../assets/reference/visit-v1/index.html) sau khi tải tệ
 | 73–105 | Minh cảm ơn Vy. Vy bắt đầu nâng tách bằng hai tay. |
 | 111–144 | Vy hạ tách trở lại đế lót. |
 
+## Vy đặt tách trà
+
+Trong trình xem, chọn **So sánh khuỷu tay của Vy** hoặc mở [video chiếu chậm](../../assets/reference/visit-v2/elbows.mp4). Bên trái là [giai đoạn 15](../../assets/reference/visit-v1/visit.blend), bên phải là bản 16. Hai bên dùng cùng vùng camera và đủ 34 khung từ 111 đến 144. Phát ở 12 hình/giây để xem chậm một nửa. Dừng và dùng mũi tên để kiểm tra từng khung.
+
+Trước đây, hướng gập của cánh tay đổi theo độ cao tách để tránh cho tay áo chạm bàn. Khi đặt tách, khuỷu tay vì thế bật lên. Bản 16 giữ hướng gập xuống và hơi ra ngoài trong hệ tọa độ của Vy. Tay áo len thu dần từ khuỷu tới cổ tay. Thay đổi chỉ áp dụng cho Vy trong cảnh này.
+
+Đo tâm khớp khuỷu trong hệ tọa độ nhân vật, quy đổi ra mét theo rig. Từ khung 111 đến 144, mỗi khuỷu hạ khoảng 9,6 cm. Độ lệch ngang lớn nhất so với khung 111 giảm từ 69,9 mm xuống 2,2 mm. Kiểm thử đối chiếu độ cao, tốc độ, độ lệch ngang, khoảng cách tay áo đến mặt bàn và vị trí tách trên đế.
+
 ## Dựng lại
 
 Dùng môi trường Python đã khóa phiên bản của [Studio](README.md) với Blender 4.4 và FFmpeg có libx264 để xuất phim. Chạy từ thư mục gốc của kho mã, chọn một thư mục đầu ra mới.
 
 ```sh
 python tools/scene3d/visit.py /tmp/ev-visit --movie
-python tools/scene3d/visit_review.py /tmp/ev-visit
+python tools/scene3d/visit_compare.py /tmp/ev-visit
+python tools/scene3d/visit_review.py /tmp/ev-visit --compare
 python tools/scene3d/test_visit.py
 ```
 
-Bỏ `--movie` khi chỉ cần tệp Blender và ảnh tĩnh. Thêm `--draft` để xem nhanh ở nửa độ phân giải. Bước đóng gói tạo tệp HTML tự chứa và ZIP cạnh thư mục đầu ra. Giữ `library.blend` cạnh `visit.blend` khi di chuyển. Mở cảnh chính để xem chuyển động toàn thân. Hai cảnh Edit lưu rig riêng, đường đi của Minh nằm trên instance trong cảnh chính.
+Để dựng video đối chiếu, FFmpeg cần bộ lọc `drawtext` và phông DejaVu Sans. Nếu chỉ cần toàn cảnh, bỏ lệnh `visit_compare.py` và tùy chọn `--compare`. Nếu chỉ cần tệp Blender và ảnh tĩnh, chạy riêng lệnh đầu tiên và bỏ `--movie`. Thêm `--draft` để xem nhanh ở nửa độ phân giải. Bước đóng gói tạo tệp HTML tự chứa và ZIP cạnh thư mục đầu ra. Giữ `library.blend` cạnh `visit.blend` khi di chuyển. Mở cảnh chính để xem chuyển động toàn thân. Hai cảnh Edit lưu rig riêng, đường đi của Minh nằm trên instance trong cảnh chính.
 
 ## Hiệu chuẩn
 
