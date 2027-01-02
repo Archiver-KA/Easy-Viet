@@ -1,6 +1,6 @@
 # Giáo án và dàn cảnh 3D
 
-Mở `index.html` trong gói xuất để chọn bài và phiên, tra cứu thoại từng slide, tìm đạo cụ và xem các bài dùng chung. Các ảnh là mẫu tỉ lệ từ giai đoạn 16. Bộ ảnh không mô tả trang phục hoặc địa điểm cuối cùng.
+Mở `index.html` trong gói xuất và chọn **Bài học** để xem thoại từng phiên. Chọn **Nhân vật** để lọc theo diễn viên. Xem [bàn giao Studio](STUDIO.md) để tra đạo cụ và lịch dựng. Ảnh đứng từ bộ mẫu 3D giai đoạn 6 và ảnh ngồi từ giai đoạn 16 dùng để đối chiếu tỉ lệ.
 
 ## Phân vai
 
@@ -18,7 +18,7 @@ Mở `index.html` trong gói xuất để chọn bài và phiên, tra cứu tho�
 ```sh
 python tools/curriculum/scene_plan.py --sync
 python tools/curriculum/scene_plan.py --out ../giao-an-3d
-python -m unittest discover -s tools/curriculum -p test_scene_plan.py
+python -m unittest discover -s tools/curriculum -p "test_*.py"
 pnpm check:content
 for file in ../giao-an-3d/nodes/*.json; do node tools/curriculum/28_validate_lesson_content.mjs "$file" || exit 1; done
 ```

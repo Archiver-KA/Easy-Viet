@@ -6,9 +6,8 @@ from html import escape
 from io import BytesIO
 from pathlib import Path
 
-from PIL import Image
-
 from contract import STUDIO, read
+from PIL import Image
 
 LABELS = {
     "tea": "Nâng tách trà",
@@ -20,32 +19,39 @@ PAGE = """<!doctype html>
 <html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Easy Viet · Tư thế ngồi</title>
 <style>
-*{box-sizing:border-box}body{margin:auto;max-width:1240px;padding:28px;background:#faf7f1;color:#153e38;font:16px/1.4 Arial,sans-serif}
+/*THEME*/
+body.ev{max-width:var(--ev-max);padding:var(--ev-pad);margin:auto}
 header,nav,summary,li{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
-header{margin-bottom:22px}strong{font-size:12px;letter-spacing:2px;color:#975438}
-h1{margin:3px 0;font:normal 40px/1.16 Georgia,serif;letter-spacing:-1.2px}
-button{font:inherit;font-size:14px;border:1px solid #d2d6cd;color:inherit;background:transparent;padding:8px 13px;border-radius:20px;cursor:pointer}
-button[aria-pressed=true]{background:#164c42;border-color:#164c42;color:white}
-main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,248px),1fr));gap:16px;align-items:start}
-article{border-radius:16px;background:white;overflow:hidden;border:1px solid #e4dfd7}
+header{margin-bottom:var(--ev-pad)}
+strong{font-size:20px;letter-spacing:-.05em}
+strong span{font-weight:400;color:var(--ev-muted)}
+h1{margin:var(--ev-pad) 0}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,248px),1fr));gap:var(--ev-gap);align-items:start}
+article{overflow:hidden}
 img{display:block;width:100%;height:auto}
 img:hover{cursor:zoom-in}
-dialog{padding:0;border:0;border-radius:16px;max-width:min(94vw,82vh,680px)}dialog img:hover{cursor:zoom-out}
-dialog::backdrop{background:#0a2d2ac4}
-details{padding:14px}summary{cursor:pointer;list-style:none;flex-wrap:nowrap}
-summary::-webkit-details-marker{display:none}summary:after{content:'+';font-size:22px;color:#ac5534}details[open] summary:after{content:'−'}
-b{font-size:18px}small{color:#5e6962;font-size:13px}em{margin-left:auto;font-size:14px;font-style:normal}
-ul{padding:0;margin:12px 0 0}li{font-size:13px;border-top:1px solid #eee;padding:5px 0}
-footer{padding:20px 0;color:#56655c;font-size:14px}
-@media(max-width:600px){body{padding:17px}h1{font-size:34px}nav{justify-content:flex-start;gap:6px}button{padding:6px 9px}}
+dialog{padding:0;max-width:min(94vw,82vh,680px)}dialog img:hover{cursor:zoom-out}
+details{padding:14px}summary{list-style:none;flex-wrap:nowrap}
+summary::-webkit-details-marker{display:none}summary:after{content:'+';font-size:22px}details[open] summary:after{content:'−'}
+b{font-size:18px}em{margin-left:auto;font-size:14px;font-style:normal}
+ul{padding:0;margin:12px 0 0}li{font-size:var(--ev-small);border-top:1px solid var(--ev-cell);padding:5px 0}
+@media(max-width:600px){nav{justify-content:flex-start;gap:6px}button{font-size:14px;padding:6px 9px}}
 </style>
-<header><div><strong>EASY VIET &nbsp; / &nbsp; STUDIO 3D &nbsp; · &nbsp; 16</strong>
-<h1>Tư thế ngồi</h1></div><nav aria-label="Lọc theo động tác">FILTERS</nav></header>
+<body class="ev">
+<header><strong>Easy Viet <span>Studio</span></strong><button id="theme"></button></header>
+<header><h1>Tư thế ngồi</h1><nav aria-label="Lọc theo động tác">FILTERS</nav></header>
 <main>SHOTS</main>
 <footer>Chọn ảnh để xem lớn. Mở dấu + để đối chiếu số đo. Mỗi tệp Blender có 48 khung hình ở 24 fps.</footer>
 <dialog aria-label="Ảnh phóng lớn"><img alt=""></dialog>
 <script>
-const buttons=document.querySelectorAll('button'),shots=document.querySelectorAll('article'),pop=document.querySelector('dialog');
+const mode=document.querySelector('#theme');
+function theme(dark){
+ document.body.dataset.theme=dark?'dark':'light';
+ mode.textContent=dark?'Chế độ sáng':'Chế độ tối';
+}
+theme(matchMedia('(prefers-color-scheme: dark)').matches);
+mode.onclick=()=>theme(document.body.dataset.theme!=='dark');
+const buttons=document.querySelectorAll('nav button'),shots=document.querySelectorAll('article'),pop=document.querySelector('dialog');
 for(const b of buttons)b.onclick=()=>{
  for(const other of buttons)other.setAttribute('aria-pressed',other===b);
  for(const shot of shots)shot.hidden=!!b.value&&shot.dataset.action!==b.value;
@@ -97,8 +103,13 @@ def review(folder):
         for k, label in {"": f"Tất cả ({len(items)})", **LABELS}.items()
         if not k or any(j["action"] == k for j in data["jobs"])
     )
+    root = STUDIO.parents[2]
+    theme = (root / "packages/ui/src/theme.css").read_text(encoding="utf8")
+    controls = (root / "tools/studio/controls.css").read_text(encoding="utf8")
     (folder / "index.html").write_text(
-        PAGE.replace("FILTERS", filters).replace("SHOTS", "".join(items)),
+        PAGE.replace("/*THEME*/", theme + controls)
+        .replace("FILTERS", filters)
+        .replace("SHOTS", "".join(items)),
         encoding="utf8",
     )
 
